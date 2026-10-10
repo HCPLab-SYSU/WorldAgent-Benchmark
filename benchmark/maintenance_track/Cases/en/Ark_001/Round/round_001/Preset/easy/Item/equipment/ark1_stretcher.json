@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "The stretcher bed actually pushed by the nurse",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_stretcher",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Emergency room stretcher bed",
+  "properties": {
+    "function": "The stretcher bed actually pushed by the nurse",
+    "name": "Emergency room stretcher bed"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_vestibule",
+  "parent_id": "station",
+  "name": "接收后廊",
+  "description": "接收室通向后勤区的人员缓冲空间",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

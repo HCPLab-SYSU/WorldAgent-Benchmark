@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gu",
+  "item_type_id": "person",
+  "name": "顾岚",
+  "description": "顾岚，初在休息室",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "source": "顾岚，初在休息室"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "analyzing": false,
+    "testimony": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "salon"
+  }
+}

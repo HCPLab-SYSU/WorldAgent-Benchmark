@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "医生使用送达的抗毒血清治疗病人；单项写入 state.treated",
+  "id": "treat_patient_1",
+  "kind": "logic",
+  "name": "医生使用送达的抗毒血清治疗病人",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "触发时提供的 doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "触发时提供的 medicine",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "触发时提供的 patient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.treated",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": true
+  }
+}

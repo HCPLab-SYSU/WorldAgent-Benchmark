@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "End one started original-item custody registration, changing only that document's custody state to handover_complete; does not automatically transfer or create any exhibit.",
+  "id": "finish_custody",
+  "kind": "logic",
+  "name": "Complete custody handover registration",
+  "trigger_inputs": {
+    "actor": {
+      "description": "registrar",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "existing custody-registration document",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.custody",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "handover_complete"
+  }
+}

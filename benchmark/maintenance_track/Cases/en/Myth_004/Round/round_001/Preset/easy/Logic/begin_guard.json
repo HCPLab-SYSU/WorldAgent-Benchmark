@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person begins continuous guarding of the sealed samples; this only starts the guarding and does not automatically check or correct labels",
+  "id": "begin_guard",
+  "kind": "logic",
+  "name": "Begin continuous sample guarding",
+  "trigger_inputs": {
+    "person": {
+      "description": "The guard",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.guarding",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

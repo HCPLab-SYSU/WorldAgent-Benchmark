@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Confirm that the same lathe in the machine bay has actually passed an idle test run; it does not spin the distribution circuit and does not claim the spindle is permanently idling",
+  "id": "spin_test_tool",
+  "kind": "logic",
+  "name": "Spindle idle test run normal",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.spin_tested",
+    "target_id": "lathe",
+    "target_kind": "item",
+    "value": true
+  }
+}

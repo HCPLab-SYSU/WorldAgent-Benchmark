@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "layby_nook",
+  "parent_id": "portal_camp",
+  "name": "洞内避车洞",
+  "description": "营区东端避车洞室，不与洞内跨空直连",
+  "q": 4,
+  "r": 1,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

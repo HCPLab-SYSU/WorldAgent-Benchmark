@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "The walkie-talkie used by the intersection traffic police; secured indicates the unit is intact.",
+  "holder": {
+    "id": "traffic_cop",
+    "kind": "item"
+  },
+  "id": "traffic_radio",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "traffic police walkie-talkie",
+  "properties": {
+    "function": "The walkie-talkie used by the intersection traffic police; secured indicates the unit is intact.",
+    "name": "traffic police walkie-talkie"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

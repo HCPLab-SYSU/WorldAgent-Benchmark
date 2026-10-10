@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "request_reception",
+  "name": "发送接收请求",
+  "description": "调度员经电台向城郊诊所实际发出接收两批药品的请求；本次不生成医院回执。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于通信的电台"
+    }
+  },
+  "write": null
+}

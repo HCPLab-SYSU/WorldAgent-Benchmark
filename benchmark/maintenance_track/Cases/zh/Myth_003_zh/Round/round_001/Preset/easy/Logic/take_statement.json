@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "take_statement",
+  "name": "听取供述",
+  "description": "询问者听取一位当事人的一次说法并保存原话含义，不判定供述真假",
+  "asset_path": null,
+  "trigger_inputs": {
+    "interviewer": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "询问者"
+    },
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立说话者"
+    },
+    "statement": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该人实际陈述的说法"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$speaker",
+    "path": "state.statement",
+    "value": "$statement"
+  }
+}

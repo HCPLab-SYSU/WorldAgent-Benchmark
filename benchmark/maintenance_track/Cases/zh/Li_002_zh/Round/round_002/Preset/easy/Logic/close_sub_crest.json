@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把子埝合龙状态写入埝体；单项写入 state.status",
+  "id": "close_sub_crest",
+  "kind": "logic",
+  "name": "登记子埝合龙",
+  "trigger_inputs": {
+    "crest": {
+      "description": "触发时提供的 crest",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$crest",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

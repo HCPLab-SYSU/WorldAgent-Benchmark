@@ -1,0 +1,28 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化贫民区整体：北侧旧住宅街巷、水塔周围、西侧院地和学校边缘，以及逐轮显露的南侧危楼、住宅与临时收容空间。",
+  "id": "slum_detail",
+  "kind": "graph",
+  "name": "贫民区详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "slum_entry",
+    "water_tower",
+    "slum_north",
+    "slum_deep",
+    "slum_school_lane",
+    "slum_west_court",
+    "slum_north_stairs",
+    "slum_north_tenement",
+    "slum_north_passage",
+    "slum_pump_court",
+    "slum_west_bend",
+    "slum_south_court",
+    "slum_water_shadow",
+    "slum_roof_access",
+    "slum_rubble_yard",
+    "slum_tenement_hall"
+  ],
+  "type": "first_level_graph_meta"
+}

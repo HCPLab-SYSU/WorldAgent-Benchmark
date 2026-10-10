@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Control tower personnel on duty who actually sent the lockdown order and subsequent notices; not evidence that the message content had been sent.",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "tower_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Control tower personnel on duty",
+  "properties": {
+    "name": "Control tower personnel on duty",
+    "role": "Command communication"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

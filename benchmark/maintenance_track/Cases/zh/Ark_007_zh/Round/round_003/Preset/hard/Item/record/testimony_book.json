@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "testimony_book",
+  "item_type_id": "record",
+  "name": "证词册",
+  "description": "阅览室的空白证词载体，尚未写入陈述",
+  "asset_path": "Assets/objects/Ark/archive_testimony.json",
+  "properties": {
+    "purpose": "阅览室的空白证词载体，尚未写入陈述"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": false,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reading"
+  }
+}

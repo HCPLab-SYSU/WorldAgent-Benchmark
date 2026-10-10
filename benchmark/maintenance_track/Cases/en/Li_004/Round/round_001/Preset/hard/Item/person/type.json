@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Person or Specialized Crew Whose Headcount Is Not Scored; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Person or Specialized Crew Whose Headcount Is Not Scored",
+  "properties": {
+    "name": {
+      "description": "Name or Crew Name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "Duty; the grain transport officer includes the whole carrying crew he leads",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "battle_report": {
+      "description": "Independent battle report",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "Report completion marker",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

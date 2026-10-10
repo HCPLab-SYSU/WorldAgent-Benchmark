@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store",
+  "parent_id": "north_station",
+  "name": "药仓",
+  "description": "两批药与携药者的出发点",
+  "q": -3,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [
+    "medical"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_object",
+  "name": "收取实体",
+  "description": "行动者从当前存放处收取一个实体，只改变该实体的直接持有者。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}
+

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "South-Bank Passage Obstacle; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "clear_gap",
+    "kind": "second_level_graph"
+  },
+  "id": "clear_gap_kit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "South-Bank Passage Obstacle",
+  "properties": {
+    "name": "South-Bank Passage Obstacle"
+  },
+  "state": {
+    "phase": "clear"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the hall connector passage",
+  "id": "hall_lane",
+  "kind": "graph",
+  "name": "Hall Connector Passage",
+  "parent_id": "echo_cave",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

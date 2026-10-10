@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "standalone corridor inside the main building, where the evidence locker is fixed",
+  "id": "study_gallery",
+  "kind": "graph",
+  "name": "Study Gallery",
+  "parent_id": "moor_estate",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "corridor"
+  ],
+  "terrain": "indoor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "Covered maintenance passage outside the cloakroom",
+  "id": "garden_path",
+  "kind": "graph",
+  "name": "West courtyard stone path",
+  "parent_id": "hall",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

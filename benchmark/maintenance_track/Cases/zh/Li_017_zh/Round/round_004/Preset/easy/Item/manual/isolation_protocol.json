@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "isolation_protocol",
+  "item_type_id": "manual",
+  "name": "隔离规程",
+  "description": "隔离规程；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "隔离规程"
+  },
+  "state": {
+    "content": "两柱立妥、阖界、配水、浇注净化、封存、复核、归档后撤界",
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "examiner"
+  }
+}

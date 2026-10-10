@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "announce_arrival",
+  "name": "Announce Relay Arrival",
+  "description": "The dispatcher actually notifies the specified clinic receiver that both couriers have arrived; this does not include cabinet transfer or acceptance.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio used for the notice"
+    },
+    "receiver": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "worker receiving the notice"
+    }
+  },
+  "write": null
+}

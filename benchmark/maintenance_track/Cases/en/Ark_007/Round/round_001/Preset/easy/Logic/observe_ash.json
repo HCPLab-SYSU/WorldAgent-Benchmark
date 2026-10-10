@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The observer confirms this ash-cloud phenomenon on site, leaving only a trigger with the observation and conclusion; does not write an alarm record, does not automatically convey a message and does not stand in for the next observation.",
+  "id": "observe_ash",
+  "kind": "logic",
+  "name": "Observe on site and confirm the ash-cloud phenomenon",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual observer this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "The phenomenon actually confirmed by this observation",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

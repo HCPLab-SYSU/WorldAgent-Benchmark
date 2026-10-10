@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "确认污染源后关闭总阀；单项写入 state.closed",
+  "id": "close_water_component",
+  "kind": "logic",
+  "name": "确认污染源后关闭总阀",
+  "trigger_inputs": {
+    "source": {
+      "description": "触发时提供的 source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "valve": {
+      "description": "触发时提供的 valve",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.closed",
+    "target_id": "$valve",
+    "target_kind": "item",
+    "value": true
+  }
+}

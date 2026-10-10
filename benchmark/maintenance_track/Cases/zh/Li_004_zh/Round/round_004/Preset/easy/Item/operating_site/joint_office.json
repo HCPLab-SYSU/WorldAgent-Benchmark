@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "joint_office",
+  "item_type_id": "operating_site",
+  "name": "共管衙署",
+  "description": "共管衙署；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "co_manage_office"
+  },
+  "properties": {
+    "name": "共管衙署"
+  },
+  "state": {
+    "status": "未开衙",
+    "channel_open": null
+  }
+}

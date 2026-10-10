@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "检修区域东侧的维护道路。",
+  "id": "industry_east_service",
+  "kind": "graph",
+  "name": "机组东侧维护路",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

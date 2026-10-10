@@ -1,0 +1,39 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "seed_lot",
+  "name": "种包",
+  "description": "原始种子包的来源和实际剩余份数",
+  "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+  "properties": {
+    "origin": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原种子的来源"
+    }
+  },
+  "state": {
+    "provenance_confirmed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "来源核实结果已经登记；核实行为本身不改写此标志，须另行登记后才置为 true"
+    },
+    "released": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "领取已获授权"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "尚未从包内划出使用的份数"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

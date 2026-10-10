@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "登记真传弟子姓名的名册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "true_hall"
+  },
+  "id": "true_roll",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "真传名册",
+  "properties": {
+    "category": "真传名册",
+    "name": "真传名册"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

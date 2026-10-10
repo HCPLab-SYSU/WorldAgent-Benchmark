@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "perimeter_road",
+  "parent_id": "yard",
+  "name": "西围场路",
+  "description": "仓库外侧的巡检路",
+  "q": -3,
+  "r": 0,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

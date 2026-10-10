@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "speak",
+  "name": "在现场陈述一次口供或进行一次问询对答",
+  "description": "在现场陈述一次口供或进行一次问询对答；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "说话者"
+    },
+    "listener": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同址听取者"
+    },
+    "statement": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "具体说话内容"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

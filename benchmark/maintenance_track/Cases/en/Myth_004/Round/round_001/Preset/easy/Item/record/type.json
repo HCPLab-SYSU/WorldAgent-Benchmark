@@ -1,0 +1,79 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "Keeps the separate identity of each box, card, report and evidence folder; identification changes only understanding without replacing contents",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record"
+    ],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Sealed samples and independent document carriers",
+  "properties": {},
+  "state": {
+    "approved": {
+      "description": "Whether the case board has approved installing new cards",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "colour": {
+      "description": "Actually observed cold-light colour",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "comparison": {
+      "description": "Comparison result of existing materials",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "compartment": {
+      "description": "Actual storage pocket of an original card",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "completed": {
+      "description": "Whether the case board has completed the correction handover",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "Actual text of a card or independent report",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "finding": {
+      "description": "What is directly seen when reading the current evidence",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "inference": {
+      "description": "Stage case judgement",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "known_kind": {
+      "description": "Recipe identified after intersecting two conditions, with reasons",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "pattern": {
+      "description": "Actually observed transmission pattern",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "seal_checked": {
+      "description": "Whether the seal line has actually been verified",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Sealing state of a sample or evidence folder",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

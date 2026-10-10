@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Personnel exit from the Logistics Work Corridor to the rear yard",
+  "id": "service_exit",
+  "kind": "graph",
+  "name": "Grounds Service Gate",
+  "parent_id": "station",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

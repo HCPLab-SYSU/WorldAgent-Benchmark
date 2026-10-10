@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "consume_tank_water",
+  "name": "Meter tank water consumption",
+  "description": "One hose actually uses a batch of water and deducts it from the tank remaining; different batches of a shared tank must be submitted separately",
+  "asset_path": null,
+  "trigger_inputs": {
+    "tank": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The water tank that actually supplies water"
+    },
+    "hose": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The hose used this time"
+    },
+    "used": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "The number of buckets actually consumed this time"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "Actual remaining amount after deducting this batch"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$tank",
+    "path": "state.remaining",
+    "value": "$remaining"
+  }
+}

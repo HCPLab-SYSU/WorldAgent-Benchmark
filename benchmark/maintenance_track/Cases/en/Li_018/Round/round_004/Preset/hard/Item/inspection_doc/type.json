@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "A kind of inspection document that can carry dimension and tolerance conclusions",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "inspection_doc",
+  "kind": "item",
+  "name": "Inspection document",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "conclusion": {
+      "description": "judgment conclusion",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "diameter": {
+      "description": "the actual world state of diameter",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "length": {
+      "description": "the actual world state of length",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recheck": {
+      "description": "the actual world state of recheck",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "signed": {
+      "description": "the actual world state of signed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

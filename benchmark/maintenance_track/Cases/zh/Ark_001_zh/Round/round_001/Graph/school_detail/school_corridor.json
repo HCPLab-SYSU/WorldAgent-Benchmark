@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "教务主任与教师把学生赶回教室的走廊。",
+  "id": "school_corridor",
+  "kind": "graph",
+  "name": "学校走廊",
+  "parent_id": "school_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "weigh_box",
+  "name": "独立称量箱体",
+  "description": "在指定秤上对一只箱实际读数，只写该箱本次实测公斤数；相同数值的再次称量仍需独立触发，前次读数留在Log。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "读数者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "称量箱体"
+    },
+    "scale": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际使用的独立秤"
+    },
+    "kilograms": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "本次实测公斤数"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.mass",
+    "value": "$kilograms"
+  }
+}

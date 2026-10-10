@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Pickup location for three sets of carried supplies.",
+  "id": "supply_room",
+  "kind": "graph",
+  "name": "Outpost Supplies Area",
+  "parent_id": "outpost_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "storage",
+  "type": "second_level_graph_meta"
+}

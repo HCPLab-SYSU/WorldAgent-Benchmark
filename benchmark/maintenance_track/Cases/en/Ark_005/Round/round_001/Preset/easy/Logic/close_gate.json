@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor closes the passage of one isolation gate; it does not automatically handle contamination or operate vent equipment.",
+  "id": "close_gate",
+  "kind": "logic",
+  "name": "Close Isolation Gate",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "the isolation gate to close",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$gate",
+    "target_kind": "connection",
+    "value": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "warning_board",
+  "item_type_id": "site_landmark",
+  "name": "黑风暴牌",
+  "description": "黑风暴牌；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "黑风暴牌",
+    "kind": "黑风暴牌"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "clear"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "canyon_mouth"
+  }
+}

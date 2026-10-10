@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Treasury Seal-Inspector; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "custodian",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Treasury Seal-Inspector",
+  "properties": {
+    "name": "Treasury Seal-Inspector"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

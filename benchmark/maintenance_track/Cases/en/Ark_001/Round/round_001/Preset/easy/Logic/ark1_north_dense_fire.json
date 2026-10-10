@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The military police at the North Gate actually organize intensive return fire; only change the state.status of this object; do not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_north_dense_fire",
+  "kind": "logic",
+  "name": "Military police at the North Gate actually organize intensive return fire",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_fire",
+    "target_kind": "item",
+    "value": "dense"
+  }
+}

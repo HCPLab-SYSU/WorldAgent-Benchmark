@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Sand Sled; the same real identity as described in every Round",
+  "holder": {
+    "id": "cargo_team",
+    "kind": "item"
+  },
+  "id": "sled",
+  "item_type_id": "beast_gear",
+  "kind": "item",
+  "name": "Sand Sled",
+  "properties": {
+    "name": "Sand Sled",
+    "role": "Sand Sled"
+  },
+  "state": {
+    "phase": "unchecked",
+    "ready": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

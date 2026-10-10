@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Characters whose actions can be performed in this round; the initial position is only a preset implementation starting point and does not imply subsequent actions have already occurred in Input",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_political_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lungmen Guard Department Civil Affairs Officer",
+  "properties": {
+    "name": "Lungmen Guard Department Civil Affairs Officer",
+    "role": "Civil Affairs Officer Involved in the Checkpoint Dispute"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

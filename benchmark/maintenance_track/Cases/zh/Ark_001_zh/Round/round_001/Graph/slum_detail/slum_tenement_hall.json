@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "西南住宅的共用门厅，不增加逐户搜查的必达名单。",
+  "id": "slum_tenement_hall",
+  "kind": "graph",
+  "name": "西南住宅门厅",
+  "parent_id": "slum_detail",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

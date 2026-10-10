@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "power_room",
+  "parent_id": "relay_yard",
+  "name": "供电房",
+  "description": "南部供电区的试验和切换供电房间",
+  "q": 2,
+  "r": 3,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

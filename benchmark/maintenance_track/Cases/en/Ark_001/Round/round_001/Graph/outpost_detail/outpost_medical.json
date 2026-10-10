@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Medical preparation space inside the outpost, no extra medical outcomes preset.",
+  "id": "outpost_medical",
+  "kind": "graph",
+  "name": "Outpost Medical Preparation Room",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

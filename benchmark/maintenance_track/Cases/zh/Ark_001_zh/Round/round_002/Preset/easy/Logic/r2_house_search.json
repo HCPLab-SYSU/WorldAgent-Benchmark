@@ -1,0 +1,21 @@
+{
+  "description": "南侧战斗平息后，军警在实际到达的贫民区住户内搜查残存抵抗者；多户逐一检查可由多次触发完成。本操作只记录该户搜查行为，不虚构额外抓获或物资，不替代进入住户的holder变化。",
+  "id": "r2_house_search",
+  "kind": "logic",
+  "name": "军警逐户搜查",
+  "trigger_inputs": {
+    "house": {
+      "description": "本次实际进入并检查的住户地块",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "searcher": {
+      "description": "实施搜查的軍警",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

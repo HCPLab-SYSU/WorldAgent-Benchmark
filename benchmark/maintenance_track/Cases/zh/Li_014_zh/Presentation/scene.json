@@ -1,0 +1,513 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "journey_log": {
+          "availability_id": "A021",
+          "description": "行程日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "site_note": {
+          "availability_id": "A022",
+          "description": "选址条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tank_jia": {
+          "availability_id": "A023",
+          "description": "甲缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "dig_crew": {
+          "availability_id": "A024",
+          "description": "埋缸工组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "marker_post": {
+          "availability_id": "A025",
+          "description": "甲标桩",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "first_marker": {
+          "availability_id": "A026",
+          "description": "首段标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "salt_load": {
+          "availability_id": "A027",
+          "description": "盐驮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "camel_train": {
+          "availability_id": "A028",
+          "description": "驮货驼群",
+          "asset_path": "Assets/objects/Li/camel.json"
+        },
+        "guide_contract": {
+          "availability_id": "A029",
+          "description": "聘契",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_rule_book": {
+          "availability_id": "A030",
+          "description": "水规册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_skin": {
+          "availability_id": "A031",
+          "description": "备用水囊",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "sled": {
+          "availability_id": "A032",
+          "description": "沙橇",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "march_ledger": {
+          "availability_id": "A033",
+          "description": "行进册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sand_edge_mark": {
+          "availability_id": "A034",
+          "description": "沙缘地标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "edge_camp_book": {
+          "availability_id": "A035",
+          "description": "营地册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "lamp_rule_note": {
+          "availability_id": "A036",
+          "description": "灯规",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cloth_load": {
+          "availability_id": "A037",
+          "description": "布驮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "water_load": {
+          "availability_id": "A038",
+          "description": "水驮",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "convoy": {
+          "availability_id": "A040",
+          "description": "商队",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "cargo_team": {
+          "availability_id": "A041",
+          "description": "驮货队",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "water_team": {
+          "availability_id": "A042",
+          "description": "水驮队",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "water_train": {
+          "availability_id": "A043",
+          "description": "水驼群",
+          "asset_path": "Assets/objects/Li/camel.json"
+        },
+        "quartermaster": {
+          "availability_id": "A044",
+          "description": "管事",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "ration_clerk": {
+          "availability_id": "A045",
+          "description": "配给吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "scribe": {
+          "availability_id": "A046",
+          "description": "书吏",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "guide": {
+          "availability_id": "A047",
+          "description": "向导",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "marker_crew": {
+          "availability_id": "A048",
+          "description": "先遣组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "ration_book": {
+          "availability_id": "A049",
+          "description": "配给册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "assembly_book": {
+          "availability_id": "A050",
+          "description": "编组册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cargo_count_book": {
+          "availability_id": "A051",
+          "description": "清点缝补册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "camels_book": {
+          "availability_id": "A052",
+          "description": "验驼册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sled_book": {
+          "availability_id": "A053",
+          "description": "验橇册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "marker_permit": {
+          "availability_id": "A054",
+          "description": "作业标许可",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "jia_reserve": {
+          "availability_id": "A055",
+          "description": "甲位备水",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "dig_permit": {
+          "availability_id": "A074",
+          "description": "埋缸联合作业标",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "ban_flag": {
+          "availability_id": "A088",
+          "description": "禁行旗",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "lane_mark": {
+          "availability_id": "A089",
+          "description": "夜行路标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tank_yi": {
+          "availability_id": "A090",
+          "description": "乙缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "water_account": {
+          "availability_id": "A091",
+          "description": "水账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ruin_note": {
+          "availability_id": "A092",
+          "description": "旧址图注",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crest_mark": {
+          "availability_id": "A093",
+          "description": "棱线标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rig_crew": {
+          "availability_id": "A094",
+          "description": "驮架工组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "star_chart": {
+          "availability_id": "A095",
+          "description": "星位图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "lane_note": {
+          "availability_id": "A096",
+          "description": "旱道条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "intro_recheck_book": {
+          "availability_id": "A097",
+          "description": "复核册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "detour_note": {
+          "availability_id": "A098",
+          "description": "决断条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "storm_cloud_book": {
+          "availability_id": "A099",
+          "description": "云观察册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "mileage_book": {
+          "availability_id": "A100",
+          "description": "里程册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ban_book": {
+          "availability_id": "A103",
+          "description": "禁行册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "yi_reserve": {
+          "availability_id": "A104",
+          "description": "乙位备水",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "marker_yi": {
+          "availability_id": "A105",
+          "description": "乙标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ruin_site": {
+          "availability_id": "A107",
+          "description": "遗址本体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rig_book": {
+          "availability_id": "A109",
+          "description": "紧固册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "refill_book": {
+          "availability_id": "A111",
+          "description": "回补条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "dry_lane_site": {
+          "availability_id": "A112",
+          "description": "旱道勘察位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "warning_board": {
+          "availability_id": "A126",
+          "description": "风暴牌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cargo_shelter_book": {
+          "availability_id": "A127",
+          "description": "货队避险册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_shelter_book": {
+          "availability_id": "A128",
+          "description": "水队避险册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "muster_book": {
+          "availability_id": "A129",
+          "description": "清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "vein_note": {
+          "availability_id": "A130",
+          "description": "水脉图注",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tank_bing": {
+          "availability_id": "A131",
+          "description": "丙缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "lost_track_book": {
+          "availability_id": "A132",
+          "description": "足迹册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "buried_goods": {
+          "availability_id": "A133",
+          "description": "沙埋杂货",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "wind_book": {
+          "availability_id": "A134",
+          "description": "风向册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "adjust_book": {
+          "availability_id": "A135",
+          "description": "调驮册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cistern_book": {
+          "availability_id": "A136",
+          "description": "涵洞水册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "family_book": {
+          "availability_id": "A137",
+          "description": "家眷传信簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "shaft_crew": {
+          "availability_id": "A138",
+          "description": "支架工组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "lost_driver": {
+          "availability_id": "A142",
+          "description": "同一驼夫",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "vein_source": {
+          "availability_id": "A149",
+          "description": "有限水脉",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "water_barrel": {
+          "availability_id": "A151",
+          "description": "汲水桶",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "marker_bing": {
+          "availability_id": "A152",
+          "description": "丙标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "trace_origin": {
+          "availability_id": "A153",
+          "description": "起始足迹",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "culvert_reserve": {
+          "availability_id": "A157",
+          "description": "涵洞存水",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "family_letter": {
+          "availability_id": "A158",
+          "description": "家信",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "messenger": {
+          "availability_id": "A159",
+          "description": "信使",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "culvert_support": {
+          "availability_id": "A161",
+          "description": "涵洞支架",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "support_book": {
+          "availability_id": "A162",
+          "description": "加固册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "search_team": {
+          "availability_id": "A175",
+          "description": "寻踪队",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "rescue_book": {
+          "availability_id": "A176",
+          "description": "寻回册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "med_tent": {
+          "availability_id": "A177",
+          "description": "医帐",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "oasis_gate_mark": {
+          "availability_id": "A178",
+          "description": "绿洲门标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "trade_yard_mark": {
+          "availability_id": "A179",
+          "description": "栈场标",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "storehouse": {
+          "availability_id": "A180",
+          "description": "库房",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "sign_book": {
+          "availability_id": "A181",
+          "description": "签押册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "settle_book": {
+          "availability_id": "A182",
+          "description": "结算册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "handover_book": {
+          "availability_id": "A183",
+          "description": "移交册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "wage_book": {
+          "availability_id": "A184",
+          "description": "酬劳册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tax_book": {
+          "availability_id": "A185",
+          "description": "税例册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "receipt": {
+          "availability_id": "A186",
+          "description": "栈单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "riding_gear": {
+          "availability_id": "A075",
+          "description": "随行驮具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "journey_case": {
+          "availability_id": "A187",
+          "description": "档匣",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "doctor": {
+          "availability_id": "A194",
+          "description": "医者",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "trade_clerk": {
+          "availability_id": "A195",
+          "description": "栈吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "guild_clerk": {
+          "availability_id": "A196",
+          "description": "公所吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "tax_clerk": {
+          "availability_id": "A197",
+          "description": "税吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "archivist": {
+          "availability_id": "A198",
+          "description": "档案吏",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "trade_ledger": {
+          "availability_id": "A199",
+          "description": "点交账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "沙海 / 补水线"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Walking section climbing from the cliffside boardwalk to the lighthouse; not connected to the water inside the lock",
+  "id": "cliff_rise",
+  "kind": "graph",
+  "name": "Lighthouse Slope",
+  "parent_id": "harbor",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

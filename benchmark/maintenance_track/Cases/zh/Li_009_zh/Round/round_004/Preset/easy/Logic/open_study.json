@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_study",
+  "name": "从前室开放进入书房的通行",
+  "description": "从前室开放进入书房的通行；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在前室的管家"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "study_entry_study",
+    "path": "state.enterable",
+    "value": true
+  },
+  "asset_path": null
+}

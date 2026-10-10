@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "new stone transport batch, whose amount and position are independent of other batches",
+  "holder": {
+    "id": "quarry_face",
+    "kind": "second_level_graph"
+  },
+  "id": "fresh_stone",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "new stone transport batch",
+  "properties": {
+    "name": "new stone transport batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

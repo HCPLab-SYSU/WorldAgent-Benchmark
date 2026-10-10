@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the power restoration in the power skid status; single-item write to state.status",
+  "id": "restore_power_light",
+  "kind": "logic",
+  "name": "register power and lighting restoration",
+  "trigger_inputs": {
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "unit": {
+      "description": "the unit provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$unit",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

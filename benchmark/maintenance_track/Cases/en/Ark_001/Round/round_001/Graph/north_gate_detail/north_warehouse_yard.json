@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "External unloading apron outside the warehouse; no additional door to the warehouse interior is opened, and the original back door remains the actual entrance.",
+  "id": "north_warehouse_yard",
+  "kind": "graph",
+  "name": "Unloading apron outside the warehouse",
+  "parent_id": "north_gate_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

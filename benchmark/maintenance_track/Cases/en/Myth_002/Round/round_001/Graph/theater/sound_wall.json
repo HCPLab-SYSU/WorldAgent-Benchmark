@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "no direct doorway between the control room and the audience side",
+  "id": "sound_wall",
+  "kind": "graph",
+  "name": "control partition wall",
+  "parent_id": "theater",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

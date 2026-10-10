@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Door-lock no-load fixture beside the alarm fixture on the service room test bench; not the original lock outside the compartment; initially unpressed; releases when let go",
+  "holder": {
+    "id": "service_bench",
+    "kind": "second_level_graph"
+  },
+  "id": "lock_rig",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Service room door-lock no-load fixture",
+  "properties": {
+    "source": "Door-lock no-load fixture beside the alarm fixture on the service room test bench; not the original lock outside the compartment; initially unpressed; releases when let go"
+  },
+  "state": {
+    "measurement": [],
+    "pressed": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

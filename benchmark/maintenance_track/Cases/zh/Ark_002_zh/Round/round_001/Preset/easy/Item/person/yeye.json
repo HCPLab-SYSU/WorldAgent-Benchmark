@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "yeye",
+  "item_type_id": "person",
+  "name": "叶叶",
+  "description": "检疫门待观察的发热患者",
+  "properties": {
+    "duty": "等待检疫及诊疗"
+  },
+  "state": {
+    "health": "发热咳嗽",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "尚未入室",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "quarantine"
+  },
+  "asset_path": "Assets/objects/Ark/relay_patient.json"
+}

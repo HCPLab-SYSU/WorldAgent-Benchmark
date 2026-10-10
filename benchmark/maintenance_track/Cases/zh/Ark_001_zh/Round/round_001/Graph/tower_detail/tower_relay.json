@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "中继遭破坏及工程组修复的物理位置。",
+  "id": "tower_relay",
+  "kind": "graph",
+  "name": "通讯中继机房",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "communications",
+  "type": "second_level_graph_meta"
+}

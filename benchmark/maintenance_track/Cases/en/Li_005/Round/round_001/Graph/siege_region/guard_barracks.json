@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Relief Barracks; an actual plot in the limited map",
+  "id": "guard_barracks",
+  "kind": "graph",
+  "name": "Relief Barracks",
+  "parent_id": "siege_region",
+  "q": 8,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

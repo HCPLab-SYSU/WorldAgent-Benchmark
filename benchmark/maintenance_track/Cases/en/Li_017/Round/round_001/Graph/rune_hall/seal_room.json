@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Purification tray, pure water and canopy-barrier control point; does not block the pedestrian passage",
+  "id": "seal_room",
+  "kind": "graph",
+  "name": "Seal Room",
+  "parent_id": "rune_hall",
+  "q": 8,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

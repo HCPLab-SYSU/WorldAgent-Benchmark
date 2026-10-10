@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "扣车场的管理空间，与司机单独询问地点区分。",
+  "id": "lg_impound_office",
+  "kind": "graph",
+  "name": "扣车场管理房",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

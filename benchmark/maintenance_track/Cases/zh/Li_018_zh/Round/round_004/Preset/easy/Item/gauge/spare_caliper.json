@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "配电室的第二把卡尺，未校准",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "spare_caliper",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "第二把备用卡尺",
+  "properties": {
+    "name": "第二把备用卡尺"
+  },
+  "state": {
+    "calibrated": false,
+    "valid_until": "未检定",
+    "thermal": "unsettled",
+    "comparison": "pending",
+    "correction": "未读数"
+  },
+  "type": "item_instance"
+}

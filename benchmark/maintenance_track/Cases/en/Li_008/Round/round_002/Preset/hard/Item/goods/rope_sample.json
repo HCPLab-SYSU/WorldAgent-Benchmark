@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rope.json",
+  "description": "A real rope sample at the mooring stones bank platform, not yet compared with the heavy cart rut record",
+  "holder": {
+    "id": "mooring_stones",
+    "kind": "second_level_graph"
+  },
+  "id": "rope_sample",
+  "item_type_id": "goods",
+  "kind": "item",
+  "name": "Boat Rope Sample",
+  "properties": {
+    "name": "Boat Rope Sample",
+    "unit": "sample"
+  },
+  "state": {
+    "amount": 1,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "type": "item_instance"
+}

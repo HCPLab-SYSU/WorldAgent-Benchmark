@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually purchase one raw silk cargo bundle at the corresponding silk shop; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "buy_raw_package",
+  "kind": "logic",
+  "name": "Actually purchase one raw silk cargo bundle at the corresponding silk shop",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.purchased",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

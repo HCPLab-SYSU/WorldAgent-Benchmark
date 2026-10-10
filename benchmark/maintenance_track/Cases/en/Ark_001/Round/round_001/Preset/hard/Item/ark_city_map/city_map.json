@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "The same Chernobog map the Doctor uses across rounds; its folded state and handwritten annotations in the outskirts persist separately, with holder as the actual current location.",
+  "holder": {
+    "id": "doctor",
+    "kind": "item"
+  },
+  "id": "city_map",
+  "item_type_id": "ark_city_map",
+  "kind": "item",
+  "name": "Chernobog map",
+  "properties": {
+    "name": "Chernobog map",
+    "purpose": "The same Chernobog map the Doctor uses across rounds; its folded state and handwritten annotations in the outskirts persist separately, with holder as the actual current location."
+  },
+  "state": {
+    "annotation": "Unannotated",
+    "unfolded": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Walkable maintenance corridor north of the Dry Room",
+  "id": "north_walk",
+  "kind": "graph",
+  "name": "Dry North Corridor",
+  "parent_id": "archive",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

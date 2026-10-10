@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "actually open the station for business; one trigger writes only one target field",
+  "id": "open_station_state",
+  "kind": "logic",
+  "name": "actually open the station for business",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "facility": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$facility",
+    "target_kind": "item",
+    "value": "in operation"
+  }
+}

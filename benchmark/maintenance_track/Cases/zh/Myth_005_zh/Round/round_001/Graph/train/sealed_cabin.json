@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sealed_cabin",
+  "parent_id": "train",
+  "name": "封存案发包厢",
+  "description": "遇害所在的实际室内，仅有通向门前的一扇门，当前封闭",
+  "q": -3,
+  "r": 2,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

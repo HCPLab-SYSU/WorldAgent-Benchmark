@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The plaza duty officer actually keeps broadcasting to maintain order; at this time the power supply is still unstable, and the broadcast does not mean the crowd has stopped stampeding.",
+  "id": "crowd_order",
+  "kind": "logic",
+  "name": "Broadcast to maintain plaza order",
+  "trigger_inputs": {
+    "station": {
+      "description": "Plaza broadcast station",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$station",
+    "target_kind": "item",
+    "value": "order_broadcast_unstable"
+  }
+}

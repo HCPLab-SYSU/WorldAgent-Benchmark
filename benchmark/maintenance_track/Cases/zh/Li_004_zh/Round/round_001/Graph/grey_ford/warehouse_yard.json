@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "warehouse_yard",
+  "parent_id": "grey_ford",
+  "name": "仓后院道",
+  "description": "原粮仓至备荒仓、守卫营房的连续院道",
+  "q": 5,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

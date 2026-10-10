@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/clock.json",
+  "description": "the desk clock; in the background it runs a steady two minutes slow and is uncalibrated",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "desk_clock",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "desk clock",
+  "properties": {
+    "source": "the desk clock; in the background it runs a steady two minutes slow and is uncalibrated"
+  },
+  "state": {
+    "measurement": [],
+    "running": false
+  },
+  "type": "item_instance"
+}

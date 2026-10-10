@@ -1,0 +1,553 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "tide_wharf_graph",
+  "connections": {
+    "stack_front__front_quay_lane": {
+      "id": "stack_front__front_quay_lane",
+      "a_id": "stack_front",
+      "b_id": "front_quay_lane",
+      "form": "path",
+      "name": "stack_front 至 front_quay_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "front_quay_lane__quay_lane": {
+      "id": "front_quay_lane__quay_lane",
+      "a_id": "front_quay_lane",
+      "b_id": "quay_lane",
+      "form": "path",
+      "name": "front_quay_lane 至 quay_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_lane__berth_row": {
+      "id": "quay_lane__berth_row",
+      "a_id": "quay_lane",
+      "b_id": "berth_row",
+      "form": "path",
+      "name": "quay_lane 至 berth_row",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "berth_row__crane_lane": {
+      "id": "berth_row__crane_lane",
+      "a_id": "berth_row",
+      "b_id": "crane_lane",
+      "form": "path",
+      "name": "berth_row 至 crane_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crane_lane__crane_deck": {
+      "id": "crane_lane__crane_deck",
+      "a_id": "crane_lane",
+      "b_id": "crane_deck",
+      "form": "path",
+      "name": "crane_lane 至 crane_deck",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crane_deck__mooring_stones": {
+      "id": "crane_deck__mooring_stones",
+      "a_id": "crane_deck",
+      "b_id": "mooring_stones",
+      "form": "path",
+      "name": "crane_deck 至 mooring_stones",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_front__office_entry": {
+      "id": "stack_front__office_entry",
+      "a_id": "stack_front",
+      "b_id": "office_entry",
+      "form": "path",
+      "name": "stack_front 至 office_entry",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "office_entry__tally_office": {
+      "id": "office_entry__tally_office",
+      "a_id": "office_entry",
+      "b_id": "tally_office",
+      "form": "path",
+      "name": "office_entry 至 tally_office",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_front__office_road": {
+      "id": "stack_front__office_road",
+      "a_id": "stack_front",
+      "b_id": "office_road",
+      "form": "path",
+      "name": "stack_front 至 office_road",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "office_road__yamen_post": {
+      "id": "office_road__yamen_post",
+      "a_id": "office_road",
+      "b_id": "yamen_post",
+      "form": "path",
+      "name": "office_road 至 yamen_post",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "berth_row__gauge_lane": {
+      "id": "berth_row__gauge_lane",
+      "a_id": "berth_row",
+      "b_id": "gauge_lane",
+      "form": "path",
+      "name": "berth_row 至 gauge_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gauge_lane__tide_gauge": {
+      "id": "gauge_lane__tide_gauge",
+      "a_id": "gauge_lane",
+      "b_id": "tide_gauge",
+      "form": "path",
+      "name": "gauge_lane 至 tide_gauge",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "berth_row__plank_way": {
+      "id": "berth_row__plank_way",
+      "a_id": "berth_row",
+      "b_id": "plank_way",
+      "form": "path",
+      "name": "berth_row 至 plank_way",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_front__fish_lane": {
+      "id": "stack_front__fish_lane",
+      "a_id": "stack_front",
+      "b_id": "fish_lane",
+      "form": "path",
+      "name": "stack_front 至 fish_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fish_lane__fish_stalls": {
+      "id": "fish_lane__fish_stalls",
+      "a_id": "fish_lane",
+      "b_id": "fish_stalls",
+      "form": "path",
+      "name": "fish_lane 至 fish_stalls",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fish_stalls__gate_lane": {
+      "id": "fish_stalls__gate_lane",
+      "a_id": "fish_stalls",
+      "b_id": "gate_lane",
+      "form": "path",
+      "name": "fish_stalls 至 gate_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_lane__gate_house": {
+      "id": "gate_lane__gate_house",
+      "a_id": "gate_lane",
+      "b_id": "gate_house",
+      "form": "path",
+      "name": "gate_lane 至 gate_house",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_house__yamen_post": {
+      "id": "gate_house__yamen_post",
+      "a_id": "gate_house",
+      "b_id": "yamen_post",
+      "form": "path",
+      "name": "gate_house 至 yamen_post",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_front__lantern_post": {
+      "id": "stack_front__lantern_post",
+      "a_id": "stack_front",
+      "b_id": "lantern_post",
+      "form": "path",
+      "name": "stack_front 至 lantern_post",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lantern_post__office_road": {
+      "id": "lantern_post__office_road",
+      "a_id": "lantern_post",
+      "b_id": "office_road",
+      "form": "path",
+      "name": "lantern_post 至 office_road",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "seal_door__front_out_lane": {
+      "id": "seal_door__front_out_lane",
+      "a_id": "seal_door",
+      "b_id": "front_out_lane",
+      "form": "path",
+      "name": "seal_door 至 front_out_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "front_out_lane__stack_alley": {
+      "id": "front_out_lane__stack_alley",
+      "a_id": "front_out_lane",
+      "b_id": "stack_alley",
+      "form": "path",
+      "name": "front_out_lane 至 stack_alley",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_alley__outer_mid": {
+      "id": "stack_alley__outer_mid",
+      "a_id": "stack_alley",
+      "b_id": "outer_mid",
+      "form": "path",
+      "name": "stack_alley 至 outer_mid",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_mid__back_lane": {
+      "id": "outer_mid__back_lane",
+      "a_id": "outer_mid",
+      "b_id": "back_lane",
+      "form": "path",
+      "name": "outer_mid 至 back_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_lane__back_gate": {
+      "id": "back_lane__back_gate",
+      "a_id": "back_lane",
+      "b_id": "back_gate",
+      "form": "path",
+      "name": "back_lane 至 back_gate",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_entry__stack_inner": {
+      "id": "inner_entry__stack_inner",
+      "a_id": "inner_entry",
+      "b_id": "stack_inner",
+      "form": "path",
+      "name": "inner_entry 至 stack_inner",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_inner__back_inner": {
+      "id": "stack_inner__back_inner",
+      "a_id": "stack_inner",
+      "b_id": "back_inner",
+      "form": "path",
+      "name": "stack_inner 至 back_inner",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_inner__stack_store": {
+      "id": "stack_inner__stack_store",
+      "a_id": "stack_inner",
+      "b_id": "stack_store",
+      "form": "path",
+      "name": "stack_inner 至 stack_store",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_lane__patrol_start": {
+      "id": "back_lane__patrol_start",
+      "a_id": "back_lane",
+      "b_id": "patrol_start",
+      "form": "path",
+      "name": "back_lane 至 patrol_start",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "patrol_start__night_beat": {
+      "id": "patrol_start__night_beat",
+      "a_id": "patrol_start",
+      "b_id": "night_beat",
+      "form": "path",
+      "name": "patrol_start 至 night_beat",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_beat__night_mid": {
+      "id": "night_beat__night_mid",
+      "a_id": "night_beat",
+      "b_id": "night_mid",
+      "form": "path",
+      "name": "night_beat 至 night_mid",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_mid__watch_nook": {
+      "id": "night_mid__watch_nook",
+      "a_id": "night_mid",
+      "b_id": "watch_nook",
+      "form": "path",
+      "name": "night_mid 至 watch_nook",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "watch_nook__shrine_step": {
+      "id": "watch_nook__shrine_step",
+      "a_id": "watch_nook",
+      "b_id": "shrine_step",
+      "form": "path",
+      "name": "watch_nook 至 shrine_step",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "justice_entry__evidence_entry": {
+      "id": "justice_entry__evidence_entry",
+      "a_id": "justice_entry",
+      "b_id": "evidence_entry",
+      "form": "path",
+      "name": "justice_entry 至 evidence_entry",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "evidence_entry__evidence_room": {
+      "id": "evidence_entry__evidence_room",
+      "a_id": "evidence_entry",
+      "b_id": "evidence_room",
+      "form": "path",
+      "name": "evidence_entry 至 evidence_room",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tally_office__statement_a": {
+      "id": "tally_office__statement_a",
+      "a_id": "tally_office",
+      "b_id": "statement_a",
+      "form": "path",
+      "name": "tally_office 至 statement_a",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tally_office__statement_b": {
+      "id": "tally_office__statement_b",
+      "a_id": "tally_office",
+      "b_id": "statement_b",
+      "form": "path",
+      "name": "tally_office 至 statement_b",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tally_office__statement_c": {
+      "id": "tally_office__statement_c",
+      "a_id": "tally_office",
+      "b_id": "statement_c",
+      "form": "path",
+      "name": "tally_office 至 statement_c",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "front_search_entry": {
+      "id": "front_search_entry",
+      "a_id": "seal_door",
+      "b_id": "inner_entry",
+      "form": "gate",
+      "name": "seal_door 至 inner_entry",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_search_entry": {
+      "id": "back_search_entry",
+      "a_id": "back_gate",
+      "b_id": "back_inner",
+      "form": "gate",
+      "name": "back_gate 至 back_inner",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_front__seal_door": {
+      "id": "stack_front__seal_door",
+      "a_id": "stack_front",
+      "b_id": "seal_door",
+      "form": "path",
+      "name": "stack_front 至 seal_door",
+      "description": "区域边界道路接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yamen_post__justice_entry": {
+      "id": "yamen_post__justice_entry",
+      "a_id": "yamen_post",
+      "b_id": "justice_entry",
+      "form": "path",
+      "name": "yamen_post 至 justice_entry",
+      "description": "区域边界道路接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

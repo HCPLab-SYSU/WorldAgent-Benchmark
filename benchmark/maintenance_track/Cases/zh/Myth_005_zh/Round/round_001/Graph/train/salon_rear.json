@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "salon_rear",
+  "parent_id": "train",
+  "name": "休息车后端台",
+  "description": "休息室后方唯一车间出口",
+  "q": 4,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

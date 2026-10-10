@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "stove; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "stove",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "stove",
+  "properties": {
+    "name": "stove"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "cold"
+  },
+  "type": "item_instance"
+}

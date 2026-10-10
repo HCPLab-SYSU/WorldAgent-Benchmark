@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "平台上天线附近的维护空间，不代表中继已修好。",
+  "id": "tower_antenna",
+  "kind": "graph",
+  "name": "天线维护坪",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Put an original ledger actually carried to the cabinet into the cabinet; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "put_ledger_in_cabinet",
+  "kind": "logic",
+  "name": "Put an original ledger actually carried to the cabinet into the cabinet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$cabinet",
+      "kind": "item"
+    }
+  }
+}

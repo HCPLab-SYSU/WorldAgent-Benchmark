@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "freight_depot",
+  "parent_id": "granite_reach",
+  "name": "货栈",
+  "description": "货栈容量三十件的实际存放地点",
+  "q": 1,
+  "r": -1,
+  "terrain": "depot",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

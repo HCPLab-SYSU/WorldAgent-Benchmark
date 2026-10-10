@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pump_point",
+  "parent_id": "old_lane",
+  "name": "人力水泵位",
+  "description": "操作员和十二桶水箱；水带通仓内",
+  "q": 1,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

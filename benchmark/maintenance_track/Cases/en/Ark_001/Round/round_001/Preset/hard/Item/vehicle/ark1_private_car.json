@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+  "description": "Private car stopped in front of the outpatient building after being stopped",
+  "holder": {
+    "id": "hospital_front",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_private_car",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Private car at the hospital entrance",
+  "properties": {
+    "kind": "Private car stopped in front of the outpatient building after being stopped",
+    "name": "Private car at the hospital entrance"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "经点名的登记救援队伍",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "access_road"
+  },
+  "id": "rescue_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "一号救援班三人",
+  "properties": {
+    "name": "救援队",
+    "role": "person",
+    "count": 3
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

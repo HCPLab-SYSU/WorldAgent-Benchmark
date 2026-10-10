@@ -1,0 +1,33 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "granite_reach_graph",
+  "connections": {
+    "eastlane_fodder": {
+      "id": "eastlane_fodder",
+      "a_id": "east_stable_lane",
+      "b_id": "fodder_shed",
+      "form": "road",
+      "name": "厩东料道至棚址",
+      "description": "草料建材运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "well_fodder": {
+      "id": "well_fodder",
+      "a_id": "well_point",
+      "b_id": "fodder_shed",
+      "form": "road",
+      "name": "井台至棚址",
+      "description": "工地北侧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

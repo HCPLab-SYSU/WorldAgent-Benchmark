@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pharmacy",
+  "parent_id": "hospital_region",
+  "name": "医院药柜区",
+  "description": "既有医院药柜所在，收药检验与验收在此进行",
+  "q": 0,
+  "r": 1,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

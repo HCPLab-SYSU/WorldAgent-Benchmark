@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Shaosheng sends a reception request to the outer-bay hospital via the harbor radio; this only means the call was sent, and does not replace the hospital's reply or the radio archive",
+  "id": "call_hospital",
+  "kind": "logic",
+  "name": "Call the outer-bay hospital",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The harbor dispatcher who sends the reception request",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The harbor radio used for the call",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

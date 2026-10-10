@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "roof",
+  "item_type_id": "fixture",
+  "name": "连排客货房共用墙顶",
+  "description": "连排客货房共用墙顶；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "连排客货房共用墙顶"
+  },
+  "state": {
+    "phase": "unbuilt",
+    "capacity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "build_site"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

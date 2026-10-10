@@ -1,0 +1,21 @@
+{
+  "description": "工程组实际到位并修复受损中继线路，只写该中继恢复可用，不自动移动工程组或交付电文。",
+  "id": "restore_relay",
+  "kind": "logic",
+  "name": "中继线路修复",
+  "trigger_inputs": {
+    "relay": {
+      "description": "实际修复的塔内中继",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$relay",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "考官记录验符结论的评定记录",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  },
+  "id": "assessment_note",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "评定记录",
+  "properties": {
+    "category": "评定记录",
+    "name": "评定记录"
+  },
+  "state": {
+    "content": "未评定",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

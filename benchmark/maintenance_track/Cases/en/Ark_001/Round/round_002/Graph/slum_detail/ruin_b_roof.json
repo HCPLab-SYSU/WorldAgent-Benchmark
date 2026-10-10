@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "The second Reunion sniper firepower position; it can be struck separately from Building A's rooftop.",
+  "id": "ruin_b_roof",
+  "kind": "graph",
+  "name": "Dilapidated Building B Rooftop",
+  "parent_id": "slum_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "roof",
+  "type": "second_level_graph_meta"
+}

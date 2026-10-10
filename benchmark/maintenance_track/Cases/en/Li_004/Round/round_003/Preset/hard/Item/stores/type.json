@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Physical Collection of Weapons and Bodies; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "stores",
+  "kind": "item",
+  "name": "Physical Collection of Weapons and Bodies",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "The collection's actual handling state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_pasture",
+  "parent_id": "grey_ford",
+  "name": "南营后侧草地",
+  "description": "南营后勤整备空间，不通到对岸",
+  "q": -3,
+  "r": 5,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

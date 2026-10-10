@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Write the gable wall damage status into the object; single-item write to state.status",
+  "id": "log_wall_check",
+  "kind": "logic",
+  "name": "Register dangerous wall determination",
+  "trigger_inputs": {
+    "status": {
+      "description": "status provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "wall": {
+      "description": "wall provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$wall",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

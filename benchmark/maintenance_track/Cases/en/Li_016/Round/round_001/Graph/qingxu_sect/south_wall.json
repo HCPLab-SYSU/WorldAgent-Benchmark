@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/rubble.json",
+  "description": "fixed boundary on the south side of the Manual Pavilion",
+  "id": "south_wall",
+  "kind": "graph",
+  "name": "South Wall",
+  "parent_id": "qingxu_sect",
+  "q": 2,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

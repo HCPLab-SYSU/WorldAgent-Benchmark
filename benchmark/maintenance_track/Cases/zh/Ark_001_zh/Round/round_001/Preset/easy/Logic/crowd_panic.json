@@ -1,0 +1,17 @@
+{
+  "description": "爆炸声使广场集市人群惊散，地点人流状态变为恐慌。",
+  "id": "crowd_panic",
+  "kind": "logic",
+  "name": "广场人群受惊奔逃",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "central_square",
+    "target_kind": "second_level_graph",
+    "value": [
+      "panicking_crowd"
+    ]
+  },
+  "asset_path": null
+}

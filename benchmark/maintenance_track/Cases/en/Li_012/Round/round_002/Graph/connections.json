@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "road_outer__town_lane1": {
+      "a_id": "road_outer",
+      "b_id": "town_lane1",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "road_outer__town_lane1",
+      "name": "road_outer to town_lane1",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "town_lane1__town_lane2": {
+      "a_id": "town_lane1",
+      "b_id": "town_lane2",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "town_lane1__town_lane2",
+      "name": "town_lane1 to town_lane2",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "town_lane2__town_market": {
+      "a_id": "town_lane2",
+      "b_id": "town_market",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "town_lane2__town_market",
+      "name": "town_lane2 to town_market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "town_market__grain_shop": {
+      "a_id": "town_market",
+      "b_id": "grain_shop",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "town_market__grain_shop",
+      "name": "town_market to grain_shop",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "storm_inn_graph",
+  "type": "graph_connections"
+}

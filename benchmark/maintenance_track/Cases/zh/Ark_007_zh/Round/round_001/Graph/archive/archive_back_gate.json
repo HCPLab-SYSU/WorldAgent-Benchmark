@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_back_gate",
+  "parent_id": "archive",
+  "name": "档案楼后勤门",
+  "description": "档案楼通往园区后院的独立人员入口",
+  "q": 2,
+  "r": 2,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "发电机位冷却水箱，刻度一百升；首次为空，本轮接头渗漏五升后补至刻度",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "water_tank",
+  "item_type_id": "fluid_loop",
+  "kind": "item",
+  "name": "冷却水箱",
+  "properties": {
+    "name": "冷却水箱"
+  },
+  "state": {
+    "flowing": false,
+    "powered": false,
+    "amount": 0,
+    "fill_phase": "idle",
+    "running": false
+  },
+  "type": "item_instance"
+}

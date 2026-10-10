@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "塌体段二次衬砌作业段",
+  "holder": {
+    "id": "final_lining_seg",
+    "kind": "second_level_graph"
+  },
+  "id": "final_lining_work",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "二次衬砌段",
+  "properties": {
+    "category": "fixture",
+    "name": "二次衬砌段"
+  },
+  "state": {
+    "status": "未开工"
+  },
+  "type": "item_instance"
+}

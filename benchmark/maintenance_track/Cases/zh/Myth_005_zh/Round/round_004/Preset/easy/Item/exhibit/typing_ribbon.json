@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "typing_ribbon",
+  "item_type_id": "exhibit",
+  "name": "行李室原打字色带",
+  "description": "行李室原打字色带，连续击字痕对应三卡",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": "行李室原打字色带，连续击字痕对应三卡"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "baggage_table"
+  }
+}

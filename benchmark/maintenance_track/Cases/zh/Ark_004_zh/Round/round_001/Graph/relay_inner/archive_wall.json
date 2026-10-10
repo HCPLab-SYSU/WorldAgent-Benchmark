@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_wall",
+  "parent_id": "relay_inner",
+  "name": "档案东墙",
+  "description": "档案区东侧不可穿过的厚墙",
+  "q": 4,
+  "r": 3,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

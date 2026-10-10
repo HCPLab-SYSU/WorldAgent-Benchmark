@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "notice_a_copy",
+  "item_type_id": "cargo",
+  "name": "甲巷榜文",
+  "description": "甲巷榜文；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "甲巷榜文"
+  },
+  "state": {
+    "status": "备妥"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "main_camp"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Joint-Administration Storekeeper and Warehouse Crew; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "guard_barracks",
+    "kind": "second_level_graph"
+  },
+  "id": "storekeeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Joint-Administration Storekeeper and Warehouse Crew",
+  "properties": {
+    "name": "Joint-Administration Storekeeper and Warehouse Crew",
+    "role": "Warehouse crew; transports 60 shi as one batch"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

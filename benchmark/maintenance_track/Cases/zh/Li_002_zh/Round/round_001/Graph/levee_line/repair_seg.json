@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "repair_seg",
+  "parent_id": "levee_line",
+  "name": "修复堤段",
+  "description": "既有堤顶修复工段，原先可通行但尚未整平",
+  "q": 5,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

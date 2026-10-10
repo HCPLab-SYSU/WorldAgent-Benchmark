@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "南部生活街区的一处住宅空间，不把新增住宅数量写入搜查要求。",
+  "id": "slum_south_housing",
+  "kind": "graph",
+  "name": "南部低层住宅",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

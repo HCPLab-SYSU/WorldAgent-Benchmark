@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_bench",
+  "parent_id": "train",
+  "name": "空载检修台",
+  "description": "报警与锁柄夹具并排，复现局部机制，不冒充原外锁位置",
+  "q": -22,
+  "r": -2,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

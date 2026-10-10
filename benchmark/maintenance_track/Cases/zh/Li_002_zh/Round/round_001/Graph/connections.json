@@ -1,0 +1,814 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "flood_levee_graph",
+  "connections": {
+    "patrol_post__approach_road": {
+      "id": "patrol_post__approach_road",
+      "a_id": "patrol_post",
+      "b_id": "approach_road",
+      "form": "path",
+      "name": "巡堤哨棚至进场便道",
+      "description": "哨棚接进场路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "approach_road__levee_head": {
+      "id": "approach_road__levee_head",
+      "a_id": "approach_road",
+      "b_id": "levee_head",
+      "form": "path",
+      "name": "进场便道至堤头段",
+      "description": "进场路抵堤头",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "levee_head__levee_mid": {
+      "id": "levee_head__levee_mid",
+      "a_id": "levee_head",
+      "b_id": "levee_mid",
+      "form": "path",
+      "name": "堤头段至堤腰段",
+      "description": "堤顶连续步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "levee_mid__watch_shed": {
+      "id": "levee_mid__watch_shed",
+      "a_id": "levee_mid",
+      "b_id": "watch_shed",
+      "form": "path",
+      "name": "堤腰段至观测棚",
+      "description": "堤顶连续步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "watch_shed__repair_seg": {
+      "id": "watch_shed__repair_seg",
+      "a_id": "watch_shed",
+      "b_id": "repair_seg",
+      "form": "path",
+      "name": "观测棚至修复堤段",
+      "description": "沿堤顶到修复工段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_seg__levee_tail": {
+      "id": "repair_seg__levee_tail",
+      "a_id": "repair_seg",
+      "b_id": "levee_tail",
+      "form": "path",
+      "name": "修复堤段至堤尾巡查段",
+      "description": "沿堤顶到堤尾",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_seg__sod_slope": {
+      "id": "repair_seg__sod_slope",
+      "a_id": "repair_seg",
+      "b_id": "sod_slope",
+      "form": "path",
+      "name": "修复堤段至植草护坡",
+      "description": "修复段下草坡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sod_slope__gauge_up": {
+      "id": "sod_slope__gauge_up",
+      "a_id": "sod_slope",
+      "b_id": "gauge_up",
+      "form": "path",
+      "name": "植草护坡至上游水尺岸台",
+      "description": "草坡接水尺岸台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gauge_up__back_slope": {
+      "id": "gauge_up__back_slope",
+      "a_id": "gauge_up",
+      "b_id": "back_slope",
+      "form": "path",
+      "name": "上游水尺岸台至背水坡脚",
+      "description": "上游岸台接背水坡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "watch_shed__gauge_up": {
+      "id": "watch_shed__gauge_up",
+      "a_id": "watch_shed",
+      "b_id": "gauge_up",
+      "form": "path",
+      "name": "观测棚至上游水尺岸台",
+      "description": "更棚到读尺岸台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "levee_mid__back_slope": {
+      "id": "levee_mid__back_slope",
+      "a_id": "levee_mid",
+      "b_id": "back_slope",
+      "form": "path",
+      "name": "堤腰段至背水坡脚",
+      "description": "坡脚入口；管制生效时仅抢险、医疗和经核实转移人员可过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_slope__seepage_point": {
+      "id": "back_slope__seepage_point",
+      "a_id": "back_slope",
+      "b_id": "seepage_point",
+      "form": "path",
+      "name": "背水坡脚至管涌点",
+      "description": "管涌现场入口；管制生效时仅抢险、医疗和经核实转移人员可过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_slope__filter_trench": {
+      "id": "back_slope__filter_trench",
+      "a_id": "back_slope",
+      "b_id": "filter_trench",
+      "form": "path",
+      "name": "背水坡脚至导滤沟口",
+      "description": "背坡接滤沟口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "filter_trench__cofferdam_site": {
+      "id": "filter_trench__cofferdam_site",
+      "a_id": "filter_trench",
+      "b_id": "cofferdam_site",
+      "form": "path",
+      "name": "导滤沟口至围井桩位",
+      "description": "滤沟口接围井桩位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cofferdam_site__seepage_point": {
+      "id": "cofferdam_site__seepage_point",
+      "a_id": "cofferdam_site",
+      "b_id": "seepage_point",
+      "form": "path",
+      "name": "围井桩位至管涌点",
+      "description": "围井桩位接管涌点",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "patrol_post__sand_stock": {
+      "id": "patrol_post__sand_stock",
+      "a_id": "patrol_post",
+      "b_id": "sand_stock",
+      "form": "path",
+      "name": "巡堤哨棚至沙袋堆场",
+      "description": "哨棚到料场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sand_stock__stone_yard": {
+      "id": "sand_stock__stone_yard",
+      "a_id": "sand_stock",
+      "b_id": "stone_yard",
+      "form": "path",
+      "name": "沙袋堆场至石料场",
+      "description": "相邻料场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stone_yard__stone_dock": {
+      "id": "stone_yard__stone_dock",
+      "a_id": "stone_yard",
+      "b_id": "stone_dock",
+      "form": "path",
+      "name": "石料场至装石码头",
+      "description": "料场通装船岸坎",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sand_stock__shore_link": {
+      "id": "sand_stock__shore_link",
+      "a_id": "sand_stock",
+      "b_id": "shore_link",
+      "form": "path",
+      "name": "沙袋堆场至料场滨河连接段",
+      "description": "料场接滨河支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shore_link__riverside_path": {
+      "id": "shore_link__riverside_path",
+      "a_id": "shore_link",
+      "b_id": "riverside_path",
+      "form": "path",
+      "name": "料场滨河连接段至滨河小道",
+      "description": "滨河支路连续",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "riverside_path__levee_head": {
+      "id": "riverside_path__levee_head",
+      "a_id": "riverside_path",
+      "b_id": "levee_head",
+      "form": "path",
+      "name": "滨河小道至堤头段",
+      "description": "河岸路上堤头",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "riverside_path__crest_mid": {
+      "id": "riverside_path__crest_mid",
+      "a_id": "riverside_path",
+      "b_id": "crest_mid",
+      "form": "path",
+      "name": "滨河小道至堤顶连续中段",
+      "description": "堤顶道路西段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crest_mid__crest_road": {
+      "id": "crest_mid__crest_road",
+      "a_id": "crest_mid",
+      "b_id": "crest_road",
+      "form": "path",
+      "name": "堤顶连续中段至堤顶道",
+      "description": "堤顶道路东段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crest_road__watch_shed": {
+      "id": "crest_road__watch_shed",
+      "a_id": "crest_road",
+      "b_id": "watch_shed",
+      "form": "path",
+      "name": "堤顶道至观测棚",
+      "description": "堤顶路接更棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crest_road__repair_seg": {
+      "id": "crest_road__repair_seg",
+      "a_id": "crest_road",
+      "b_id": "repair_seg",
+      "form": "path",
+      "name": "堤顶道至修复堤段",
+      "description": "堤顶路接修复段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "riverside_path__west_entry": {
+      "id": "riverside_path__west_entry",
+      "a_id": "riverside_path",
+      "b_id": "west_entry",
+      "form": "path",
+      "name": "滨河小道至西岸区界",
+      "description": "相邻区界：滨河小道东端接河湾西岸",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_entry__shore_walk": {
+      "id": "west_entry__shore_walk",
+      "a_id": "west_entry",
+      "b_id": "shore_walk",
+      "form": "path",
+      "name": "西岸区界至西岸连续步道",
+      "description": "西岸连续道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shore_walk__bend_observation": {
+      "id": "shore_walk__bend_observation",
+      "a_id": "shore_walk",
+      "b_id": "bend_observation",
+      "form": "path",
+      "name": "西岸连续步道至湾口水尺岸台",
+      "description": "西岸步道接观测台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "bend_observation__gravel_yard": {
+      "id": "bend_observation__gravel_yard",
+      "a_id": "bend_observation",
+      "b_id": "gravel_yard",
+      "form": "path",
+      "name": "湾口水尺岸台至砾料场",
+      "description": "岸台接砾料施工坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gravel_yard__overflow_ditch": {
+      "id": "gravel_yard__overflow_ditch",
+      "a_id": "gravel_yard",
+      "b_id": "overflow_ditch",
+      "form": "path",
+      "name": "砾料场至导流沟口",
+      "description": "岸坪接导流沟口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "overflow_ditch__peak_observation": {
+      "id": "overflow_ditch__peak_observation",
+      "a_id": "overflow_ditch",
+      "b_id": "peak_observation",
+      "form": "path",
+      "name": "导流沟口至洪峰水尺岸台",
+      "description": "沟口外侧陆路接洪峰岸台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gravel_yard__village_gate": {
+      "id": "gravel_yard__village_gate",
+      "a_id": "gravel_yard",
+      "b_id": "village_gate",
+      "form": "path",
+      "name": "砾料场至村口",
+      "description": "相邻区界：砾料坪东端接村口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "village_gate__east_field": {
+      "id": "village_gate__east_field",
+      "a_id": "village_gate",
+      "b_id": "east_field",
+      "form": "path",
+      "name": "村口至村东田",
+      "description": "村内东西通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_field__well_lane": {
+      "id": "east_field__well_lane",
+      "a_id": "east_field",
+      "b_id": "well_lane",
+      "form": "path",
+      "name": "村东田至井台巷",
+      "description": "田边路至水井",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "well_lane__village_houses": {
+      "id": "well_lane__village_houses",
+      "a_id": "well_lane",
+      "b_id": "village_houses",
+      "form": "path",
+      "name": "井台巷至东岸村户区",
+      "description": "村户区入口；村道管制时仅任务人员及凭册转移/返家村民可过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic_tent__village_houses": {
+      "id": "clinic_tent__village_houses",
+      "a_id": "clinic_tent",
+      "b_id": "village_houses",
+      "form": "path",
+      "name": "医疗棚至东岸村户区",
+      "description": "住区南侧入口；村道管制时仅任务人员及凭册转移/返家村民可过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "village_gate__shelter_yard": {
+      "id": "village_gate__shelter_yard",
+      "a_id": "village_gate",
+      "b_id": "shelter_yard",
+      "form": "path",
+      "name": "村口至安置院",
+      "description": "村口进入安置院",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shelter_yard__clinic_tent": {
+      "id": "shelter_yard__clinic_tent",
+      "a_id": "shelter_yard",
+      "b_id": "clinic_tent",
+      "form": "path",
+      "name": "安置院至医疗棚",
+      "description": "院外医疗棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_field__granary_check": {
+      "id": "east_field__granary_check",
+      "a_id": "east_field",
+      "b_id": "granary_check",
+      "form": "path",
+      "name": "村东田至粮仓查验点",
+      "description": "田边仓廒支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "granary_check__well_lane": {
+      "id": "granary_check__well_lane",
+      "a_id": "granary_check",
+      "b_id": "well_lane",
+      "form": "path",
+      "name": "粮仓查验点至井台巷",
+      "description": "仓廒接井台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "village_gate__west_lane": {
+      "id": "village_gate__west_lane",
+      "a_id": "village_gate",
+      "b_id": "west_lane",
+      "form": "path",
+      "name": "村口至村西巷",
+      "description": "村西巷口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_lane__return_lane": {
+      "id": "west_lane__return_lane",
+      "a_id": "west_lane",
+      "b_id": "return_lane",
+      "form": "path",
+      "name": "村西巷至返家村道",
+      "description": "西巷接返家旁路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_lane__shelter_yard": {
+      "id": "return_lane__shelter_yard",
+      "a_id": "return_lane",
+      "b_id": "shelter_yard",
+      "form": "path",
+      "name": "返家村道至安置院",
+      "description": "西侧安置院入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_lane__west_field": {
+      "id": "return_lane__west_field",
+      "a_id": "return_lane",
+      "b_id": "west_field",
+      "form": "path",
+      "name": "返家村道至村西田",
+      "description": "村道边普通耕地",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "riverside_path__pump_house": {
+      "id": "riverside_path__pump_house",
+      "a_id": "riverside_path",
+      "b_id": "pump_house",
+      "form": "path",
+      "name": "滨河小道至泵房",
+      "description": "相邻区界：滨河小道旁泵站入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_house__pump_pad": {
+      "id": "pump_house__pump_pad",
+      "a_id": "pump_house",
+      "b_id": "pump_pad",
+      "form": "path",
+      "name": "泵房至泵机基座",
+      "description": "控制室接泵台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_house__fuel_dump": {
+      "id": "pump_house__fuel_dump",
+      "a_id": "pump_house",
+      "b_id": "fuel_dump",
+      "form": "path",
+      "name": "泵房至油料棚",
+      "description": "泵房接油料棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fuel_dump__drain_gate": {
+      "id": "fuel_dump__drain_gate",
+      "a_id": "fuel_dump",
+      "b_id": "drain_gate",
+      "form": "path",
+      "name": "油料棚至排水闸",
+      "description": "油棚外到闸岸台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_pad__drain_gate": {
+      "id": "pump_pad__drain_gate",
+      "a_id": "pump_pad",
+      "b_id": "drain_gate",
+      "form": "path",
+      "name": "泵机基座至排水闸",
+      "description": "泵台到闸岸台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_pad__pump_slip": {
+      "id": "pump_pad__pump_slip",
+      "a_id": "pump_pad",
+      "b_id": "pump_slip",
+      "form": "path",
+      "name": "泵机基座至泵机撤场滑道",
+      "description": "检修滑道接泵台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_pad__channel_patrol_start": {
+      "id": "pump_pad__channel_patrol_start",
+      "a_id": "pump_pad",
+      "b_id": "channel_patrol_start",
+      "form": "path",
+      "name": "泵机基座至渠外岸道起点",
+      "description": "泵台到渠外岸道起点",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "channel_patrol_start__channel_patrol_mid": {
+      "id": "channel_patrol_start__channel_patrol_mid",
+      "a_id": "channel_patrol_start",
+      "b_id": "channel_patrol_mid",
+      "form": "path",
+      "name": "渠外岸道起点至渠外岸道中段",
+      "description": "仅岸上巡查道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "channel_patrol_mid__channel_patrol_end": {
+      "id": "channel_patrol_mid__channel_patrol_end",
+      "a_id": "channel_patrol_mid",
+      "b_id": "channel_patrol_end",
+      "form": "path",
+      "name": "渠外岸道中段至渠外岸道末端",
+      "description": "仅岸上巡查道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_pad__outfall_channel": {
+      "id": "pump_pad__outfall_channel",
+      "a_id": "pump_pad",
+      "b_id": "outfall_channel",
+      "form": "path",
+      "name": "泵机基座至出水渠",
+      "description": "渠内检修入口；三机全部停机才允许人员下渠",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stone_dock__loading_water": {
+      "id": "stone_dock__loading_water",
+      "a_id": "stone_dock",
+      "b_id": "loading_water",
+      "form": "path",
+      "name": "装石码头至装石码头外水面",
+      "description": "码头泊船进出水面；不允许人员沿此边步行",
+      "tags": [
+        "boat_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loading_water__river_entry": {
+      "id": "loading_water__river_entry",
+      "a_id": "loading_water",
+      "b_id": "river_entry",
+      "form": "path",
+      "name": "装石码头外水面至河湾入航水面",
+      "description": "相邻区界：装石码头外水面接河湾入口",
+      "tags": [
+        "boat_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_entry__stone_barge": {
+      "id": "river_entry__stone_barge",
+      "a_id": "river_entry",
+      "b_id": "stone_barge",
+      "form": "path",
+      "name": "河湾入航水面至卸石驳位",
+      "description": "连续水路到卸石驳位",
+      "tags": [
+        "boat_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stone_barge__river_run": {
+      "id": "stone_barge__river_run",
+      "a_id": "stone_barge",
+      "b_id": "river_run",
+      "form": "path",
+      "name": "卸石驳位至河湾中航水面",
+      "description": "连续中航水路",
+      "tags": [
+        "boat_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_run__barge_leave": {
+      "id": "river_run__barge_leave",
+      "a_id": "river_run",
+      "b_id": "barge_leave",
+      "form": "path",
+      "name": "河湾中航水面至空驳回程泊位",
+      "description": "中航水路到空驳泊区",
+      "tags": [
+        "boat_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stone_barge__gravel_yard": {
+      "id": "stone_barge__gravel_yard",
+      "a_id": "stone_barge",
+      "b_id": "gravel_yard",
+      "form": "path",
+      "name": "卸石驳位至砾料场",
+      "description": "专用装卸接口：只允许把船载货物卸到岸坪；不是人行捷径",
+      "tags": [
+        "cargo_transfer_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gravel_yard__riprap_zone": {
+      "id": "gravel_yard__riprap_zone",
+      "a_id": "gravel_yard",
+      "b_id": "riprap_zone",
+      "form": "path",
+      "name": "砾料场至外坡抛石落区",
+      "description": "只允许把石料从岸坪抛到外坡，不允许人物通行",
+      "tags": [
+        "material_placement_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

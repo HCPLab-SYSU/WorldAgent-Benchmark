@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Treasury; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "treasury_front",
+    "kind": "second_level_graph"
+  },
+  "id": "treasury",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Treasury",
+  "properties": {
+    "name": "Treasury"
+  },
+  "state": {
+    "status": "Reserved"
+  },
+  "type": "item_instance"
+}

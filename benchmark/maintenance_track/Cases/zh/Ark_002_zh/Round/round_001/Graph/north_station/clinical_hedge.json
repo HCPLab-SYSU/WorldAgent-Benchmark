@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinical_hedge",
+  "parent_id": "north_station",
+  "name": "封闭药园",
+  "description": "围墙完整的药园，不可穿过抄近路",
+  "q": 2,
+  "r": 0,
+  "terrain": "forest",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

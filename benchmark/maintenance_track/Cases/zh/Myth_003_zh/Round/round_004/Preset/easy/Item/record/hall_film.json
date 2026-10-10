@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hall_film",
+  "item_type_id": "record",
+  "name": "正门连续影像",
+  "description": "十八点整至二十分无跳段的独立影像；唯一通往红夹内室的正门只有莫岑十分进入十八分出来，其他人未进入；历史摄录点在 duty_entry，正对 inner_front_sealed 门面；此为已移交 duty 的原始影像载体，当前播放不是历史摄录重演。",
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "连续影像载体",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "duty"
+  }
+}

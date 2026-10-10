@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "三处指定观测点之外的普通山脊，不新增观测点证据。",
+  "id": "east_north_ridge",
+  "kind": "graph",
+  "name": "北部低山脊",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

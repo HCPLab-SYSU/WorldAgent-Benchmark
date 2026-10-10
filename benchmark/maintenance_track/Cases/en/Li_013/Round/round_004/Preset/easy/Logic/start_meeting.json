@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Begin a debrief meeting on site; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "start_meeting",
+  "kind": "logic",
+  "name": "Begin a debrief meeting on site",
+  "trigger_inputs": {
+    "chair": {
+      "description": "Meeting chair",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "Meeting site",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

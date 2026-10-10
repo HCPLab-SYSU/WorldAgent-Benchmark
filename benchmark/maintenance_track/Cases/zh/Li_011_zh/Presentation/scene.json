@@ -1,0 +1,427 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "silver_book": {
+          "availability_id": "A015",
+          "description": "账房银册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "silk_shop_a_kit": {
+          "availability_id": "A016",
+          "description": "丝行甲铺",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "raw_silk": {
+          "availability_id": "A017",
+          "description": "甲铺八担生丝货包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "store_stock": {
+          "availability_id": "A018",
+          "description": "织坊库房",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "outage_letter": {
+          "availability_id": "A019",
+          "description": "断供信",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "silk_shop_b_kit": {
+          "availability_id": "A020",
+          "description": "丝行乙铺",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tally_book": {
+          "availability_id": "A021",
+          "description": "库房清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "reeling_bench_kit": {
+          "availability_id": "A022",
+          "description": "络丝位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "warp_bench_kit": {
+          "availability_id": "A023",
+          "description": "牵经位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "looms": {
+          "availability_id": "A024",
+          "description": "一号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "deadline_note": {
+          "availability_id": "A025",
+          "description": "交期议定条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sample_tickets": {
+          "availability_id": "A026",
+          "description": "商号原持样票",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "dye_hire": {
+          "availability_id": "A027",
+          "description": "染场雇契",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "shipping_note": {
+          "availability_id": "A028",
+          "description": "船期问条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "order_book": {
+          "availability_id": "A029",
+          "description": "订单册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "raw_silk_b": {
+          "availability_id": "A030",
+          "description": "乙铺四担生丝货包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "silk_inventory": {
+          "availability_id": "A031",
+          "description": "库中归并生丝库存",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "owner_sample": {
+          "availability_id": "A032",
+          "description": "坊主原持样票",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "loom_2": {
+          "availability_id": "A033",
+          "description": "二号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "loom_3": {
+          "availability_id": "A034",
+          "description": "三号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "loom_4": {
+          "availability_id": "A035",
+          "description": "四号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "loom_5": {
+          "availability_id": "A036",
+          "description": "五号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "loom_6": {
+          "availability_id": "A037",
+          "description": "六号织机",
+          "asset_path": "Assets/objects/Li/loom.json"
+        },
+        "owner": {
+          "availability_id": "A038",
+          "description": "织坊主",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "merchant_steward": {
+          "availability_id": "A039",
+          "description": "商号管家",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "porter": {
+          "availability_id": "A040",
+          "description": "本单运货脚夫",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "clerk": {
+          "availability_id": "A041",
+          "description": "账房先生",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "loom_bay_a_book": {
+          "availability_id": "A066",
+          "description": "织机位甲",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "loom_bay_b_book": {
+          "availability_id": "A067",
+          "description": "织机位乙",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cloth_rack": {
+          "availability_id": "A068",
+          "description": "布架",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "inspect_book": {
+          "availability_id": "A069",
+          "description": "验布案与验布册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sub_rack_kit": {
+          "availability_id": "A070",
+          "description": "次布架",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "summary_book": {
+          "availability_id": "A071",
+          "description": "验布汇总册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "preview_book": {
+          "availability_id": "A072",
+          "description": "初验条目册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cloth_batch": {
+          "availability_id": "A073",
+          "description": "布批",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "first_silk_charge": {
+          "availability_id": "A074",
+          "description": "首批九担半用丝",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "weaver_a": {
+          "availability_id": "A075",
+          "description": "甲织工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "warp_charge_a": {
+          "availability_id": "A076",
+          "description": "首批甲组经绞",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "warp_charge_b": {
+          "availability_id": "A077",
+          "description": "首批乙组经绞",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "first_cloth_a": {
+          "availability_id": "A079",
+          "description": "首批甲组三十匹坯布",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "weaver_b": {
+          "availability_id": "A080",
+          "description": "乙织工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "first_cloth_b": {
+          "availability_id": "A081",
+          "description": "首批乙组三十匹坯布",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "good_cloth": {
+          "availability_id": "A082",
+          "description": "首批五十六匹合格白坯",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "bad_cloth": {
+          "availability_id": "A083",
+          "description": "首批四匹次品白坯",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "dye_yard_kit": {
+          "availability_id": "A097",
+          "description": "染场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "vat_one_stock": {
+          "availability_id": "A098",
+          "description": "一号染缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "vat_row_kit": {
+          "availability_id": "A099",
+          "description": "染缸列",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "vat_two_stock": {
+          "availability_id": "A100",
+          "description": "二号染缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "dry_rack_stock": {
+          "availability_id": "A101",
+          "description": "晾架列",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rain_alarm": {
+          "availability_id": "A102",
+          "description": "雨警牌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "salvage_book": {
+          "availability_id": "A103",
+          "description": "抢收册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tarp_kit": {
+          "availability_id": "A104",
+          "description": "苫盖苫布",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "vat_cloth_one": {
+          "availability_id": "A105",
+          "description": "一号缸反复周转的四匹布包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "vat_cloth_two": {
+          "availability_id": "A106",
+          "description": "二号缸反复周转的四匹布包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "dry_color_cloth": {
+          "availability_id": "A107",
+          "description": "在架色布归并批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "second_silk_charge": {
+          "availability_id": "A112",
+          "description": "第二批半担用丝",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "second_cloth": {
+          "availability_id": "A113",
+          "description": "第二批三匹新白坯",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "dyer_one": {
+          "availability_id": "A114",
+          "description": "一号染工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "dyer_two": {
+          "availability_id": "A115",
+          "description": "二号染工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "wash_yard_kit": {
+          "availability_id": "A127",
+          "description": "拆洗场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "dye_check_book": {
+          "availability_id": "A128",
+          "description": "染场点验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cloth_cart": {
+          "availability_id": "A129",
+          "description": "运布货车",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        },
+        "verify_shed_book": {
+          "availability_id": "A130",
+          "description": "验色棚与验色册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "contract_book": {
+          "availability_id": "A131",
+          "description": "交割册与画押笔",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "merchant_ship": {
+          "availability_id": "A132",
+          "description": "商船",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "return_case": {
+          "availability_id": "A133",
+          "description": "回单案",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "dye_settle_book": {
+          "availability_id": "A134",
+          "description": "染场账房结账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "third_silk_charge": {
+          "availability_id": "A135",
+          "description": "第三批半担用丝",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "third_cloth": {
+          "availability_id": "A136",
+          "description": "第三批三匹新白坯",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "delivery_one": {
+          "availability_id": "A138",
+          "description": "首批二十匹交割布",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_cart": {
+          "availability_id": "A146",
+          "description": "可牵引运布货车类别",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "receipt_letter": {
+          "availability_id": "A148",
+          "description": "商号回执",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "archive_cabinet": {
+          "availability_id": "A150",
+          "description": "归档柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "supplement_cloth": {
+          "availability_id": "A152",
+          "description": "四匹补染新坯",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "delivery_two": {
+          "availability_id": "A153",
+          "description": "第二批二十匹交割布",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "merchant_ship_two": {
+          "availability_id": "A154",
+          "description": "第二只商船",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "contract_two": {
+          "availability_id": "A155",
+          "description": "第二批交割文契",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "delivery_three": {
+          "availability_id": "A156",
+          "description": "第三批二十匹交割布",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "merchant_ship_three": {
+          "availability_id": "A157",
+          "description": "第三只商船",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "contract_three": {
+          "availability_id": "A158",
+          "description": "第三批交割文契",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "织坊 / 大单"
+}

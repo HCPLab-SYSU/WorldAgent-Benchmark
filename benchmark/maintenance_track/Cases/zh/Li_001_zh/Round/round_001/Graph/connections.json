@@ -1,0 +1,563 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "old_lane_graph",
+  "connections": {
+    "west_01": {
+      "id": "west_01",
+      "a_id": "shelter",
+      "b_id": "shelter_access",
+      "form": "road",
+      "name": "安置院门路",
+      "description": "安置院出入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_02": {
+      "id": "west_02",
+      "a_id": "shelter_access",
+      "b_id": "lane_west",
+      "form": "road",
+      "name": "西主巷",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_03": {
+      "id": "west_03",
+      "a_id": "lane_west",
+      "b_id": "lane_street",
+      "form": "road",
+      "name": "集合点西路",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_01": {
+      "id": "main_01",
+      "a_id": "lane_street",
+      "b_id": "night_watch",
+      "form": "road",
+      "name": "集合点中路",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_02": {
+      "id": "main_02",
+      "a_id": "night_watch",
+      "b_id": "lane_east",
+      "form": "road",
+      "name": "更夫点东路",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_03": {
+      "id": "main_03",
+      "a_id": "lane_east",
+      "b_id": "power_box",
+      "form": "road",
+      "name": "配电箱前路",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_04": {
+      "id": "main_04",
+      "a_id": "power_box",
+      "b_id": "lane_east_gate",
+      "form": "road",
+      "name": "配电箱东路",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_05": {
+      "id": "main_05",
+      "a_id": "lane_east_gate",
+      "b_id": "lane_mouth",
+      "form": "road",
+      "name": "东口街道",
+      "description": "连续街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_01": {
+      "id": "outer_01",
+      "a_id": "lane_mouth",
+      "b_id": "exterior_street",
+      "form": "road",
+      "name": "站前西街",
+      "description": "巷口接站前街",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_02": {
+      "id": "outer_02",
+      "a_id": "exterior_street",
+      "b_id": "fire_station",
+      "form": "road",
+      "name": "站前东街",
+      "description": "消防站出口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_01": {
+      "id": "shop_01",
+      "a_id": "shelter_access",
+      "b_id": "granary_lane",
+      "form": "road",
+      "name": "支巷口",
+      "description": "主巷连接北侧支巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_02": {
+      "id": "shop_02",
+      "a_id": "granary_lane",
+      "b_id": "grain_shop",
+      "form": "door",
+      "name": "粮油铺后门",
+      "description": "警戒生效时仅救灾人员和受控物资进出",
+      "tags": [
+        "cordon_controlled"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_03": {
+      "id": "shop_03",
+      "a_id": "granary_lane",
+      "b_id": "grain_yard",
+      "form": "road",
+      "name": "装卸横路",
+      "description": "油料铺与粮栈卸货坪相接",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_04": {
+      "id": "shop_04",
+      "a_id": "grain_yard",
+      "b_id": "granary",
+      "form": "door",
+      "name": "粮栈主门",
+      "description": "粮袋出门的门道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_05": {
+      "id": "shop_05",
+      "a_id": "grain_yard",
+      "b_id": "lane_west",
+      "form": "road",
+      "name": "卸货坪出口",
+      "description": "运粮到主巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shop_06": {
+      "id": "shop_06",
+      "a_id": "granary_lane",
+      "b_id": "market_shutters",
+      "form": "road",
+      "name": "小铺支路",
+      "description": "普通商铺门前支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_01": {
+      "id": "warehouse_01",
+      "a_id": "night_watch",
+      "b_id": "warehouse_west",
+      "form": "road",
+      "name": "西门前路",
+      "description": "通至西门外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_02": {
+      "id": "warehouse_02",
+      "a_id": "warehouse_west",
+      "b_id": "west_inside",
+      "form": "door",
+      "name": "西仓门道",
+      "description": "仅西仓门实体开启可通行；警戒时仅救灾人员",
+      "tags": [
+        "west_door_controlled"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_03": {
+      "id": "warehouse_03",
+      "a_id": "west_inside",
+      "b_id": "store_corridor",
+      "form": "road",
+      "name": "西仓走道",
+      "description": "连续仓内路程",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_04": {
+      "id": "warehouse_04",
+      "a_id": "store_corridor",
+      "b_id": "east_inside",
+      "form": "road",
+      "name": "东仓走道",
+      "description": "连续仓内路程",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_05": {
+      "id": "warehouse_05",
+      "a_id": "east_inside",
+      "b_id": "warehouse_east",
+      "form": "door",
+      "name": "东仓门道",
+      "description": "仅东仓门实体开启可通行；警戒时仅救灾人员",
+      "tags": [
+        "east_door_controlled"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_06": {
+      "id": "warehouse_06",
+      "a_id": "warehouse_east",
+      "b_id": "power_box",
+      "form": "road",
+      "name": "箱前门路",
+      "description": "东门外接配电箱",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_07": {
+      "id": "warehouse_07",
+      "a_id": "warehouse_east",
+      "b_id": "lane_east",
+      "form": "road",
+      "name": "东门斜巷",
+      "description": "另一条门前接近路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "power_room_door": {
+      "id": "power_room_door",
+      "a_id": "power_box",
+      "b_id": "power_room",
+      "form": "door",
+      "name": "配电房门",
+      "description": "街边控制位通设备房",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_01": {
+      "id": "house_01",
+      "a_id": "lane_west",
+      "b_id": "residence_south",
+      "form": "door",
+      "name": "民居前门",
+      "description": "外围警戒未撤前禁止疏散居民返家，救灾人员可通行",
+      "tags": [
+        "cordon_controlled"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_02": {
+      "id": "house_02",
+      "a_id": "residence_south",
+      "b_id": "residence_courtyard",
+      "form": "door",
+      "name": "前屋侧门",
+      "description": "居民撤至院坪的出口；外围警戒未撤前禁止疏散居民由此返家",
+      "tags": [
+        "cordon_controlled"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_03": {
+      "id": "house_03",
+      "a_id": "residence_courtyard",
+      "b_id": "lane_street",
+      "form": "road",
+      "name": "院坪巷口",
+      "description": "院坪通主巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_04": {
+      "id": "house_04",
+      "a_id": "residence_courtyard",
+      "b_id": "residence_back",
+      "form": "door",
+      "name": "后屋院门",
+      "description": "后屋独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_05": {
+      "id": "house_05",
+      "a_id": "residence_courtyard",
+      "b_id": "aid_point",
+      "form": "road",
+      "name": "急救坪短路",
+      "description": "院坪至急救坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "house_06": {
+      "id": "house_06",
+      "a_id": "aid_point",
+      "b_id": "night_watch",
+      "form": "road",
+      "name": "急救坪出口",
+      "description": "接主巷运伤者",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_01": {
+      "id": "garden_01",
+      "a_id": "shelter_access",
+      "b_id": "garden",
+      "form": "road",
+      "name": "菜圃小路口",
+      "description": "安置院外步行支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_02": {
+      "id": "garden_02",
+      "a_id": "garden",
+      "b_id": "relatives_house",
+      "form": "door",
+      "name": "亲友院门",
+      "description": "安全亲友居所入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_01": {
+      "id": "pump_01",
+      "a_id": "lane_east",
+      "b_id": "pump_point",
+      "form": "road",
+      "name": "水泵支路",
+      "description": "接主巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_02": {
+      "id": "pump_02",
+      "a_id": "pump_point",
+      "b_id": "second_water",
+      "form": "road",
+      "name": "取水岸路",
+      "description": "两取水位之间陆路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_03": {
+      "id": "pump_03",
+      "a_id": "second_water",
+      "b_id": "water_bay",
+      "form": "road",
+      "name": "运水岸道",
+      "description": "水车可行岸路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pump_04": {
+      "id": "pump_04",
+      "a_id": "water_bay",
+      "b_id": "lane_east_gate",
+      "form": "road",
+      "name": "岸道街口",
+      "description": "岸路接主巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "safe_01": {
+      "id": "safe_01",
+      "a_id": "lane_mouth",
+      "b_id": "safety_zone",
+      "form": "road",
+      "name": "安全区入口",
+      "description": "受控物资进存放坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic_01": {
+      "id": "clinic_01",
+      "a_id": "lane_mouth",
+      "b_id": "clinic_point",
+      "form": "door",
+      "name": "救治点入口",
+      "description": "北侧收治室入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gear_01": {
+      "id": "gear_01",
+      "a_id": "fire_station",
+      "b_id": "gear_store",
+      "form": "door",
+      "name": "器材库门",
+      "description": "消防站内归还入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forecourt_west": {
+      "id": "forecourt_west",
+      "a_id": "warehouse_forecourt",
+      "b_id": "warehouse_west",
+      "form": "road",
+      "name": "前院西侧",
+      "description": "双门外院内通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forecourt_east": {
+      "id": "forecourt_east",
+      "a_id": "warehouse_forecourt",
+      "b_id": "warehouse_east",
+      "form": "road",
+      "name": "前院东侧",
+      "description": "双门外院内通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forecourt_street": {
+      "id": "forecourt_street",
+      "a_id": "warehouse_forecourt",
+      "b_id": "night_watch",
+      "form": "road",
+      "name": "前院街口",
+      "description": "院落接主巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

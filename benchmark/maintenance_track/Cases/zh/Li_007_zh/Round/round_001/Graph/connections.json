@@ -1,0 +1,245 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "moor_graph",
+  "connections": {
+    "hall_gallery": {
+      "id": "hall_gallery",
+      "a_id": "manor_hall",
+      "b_id": "study_gallery",
+      "form": "door",
+      "name": "正厅外廊门",
+      "description": "主楼内通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gallery_study": {
+      "id": "gallery_study",
+      "a_id": "study_gallery",
+      "b_id": "study",
+      "form": "door",
+      "name": "书房门",
+      "description": "现场封存防止无关人员扰动；侦探核证与结案归匣公务仍可访问",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gallery_window": {
+      "id": "gallery_window",
+      "a_id": "study_gallery",
+      "b_id": "nephew_window",
+      "form": "door",
+      "name": "外廊侧门",
+      "description": "到侄子窗台外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_court": {
+      "id": "hall_court",
+      "a_id": "manor_hall",
+      "b_id": "front_court",
+      "form": "door",
+      "name": "主楼正门",
+      "description": "通往前庭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "court_walk": {
+      "id": "court_walk",
+      "a_id": "front_court",
+      "b_id": "lodge_walk",
+      "form": "road",
+      "name": "前庭步道",
+      "description": "到门房步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_lodge": {
+      "id": "walk_lodge",
+      "a_id": "lodge_walk",
+      "b_id": "lodge_gate",
+      "form": "road",
+      "name": "门房院路",
+      "description": "白天通行的内院道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gallery_garden": {
+      "id": "gallery_garden",
+      "a_id": "study_gallery",
+      "b_id": "garden_lane",
+      "form": "door",
+      "name": "外廊花园门",
+      "description": "通往泥地园径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_servant": {
+      "id": "garden_servant",
+      "a_id": "garden_lane",
+      "b_id": "servant_walk",
+      "form": "road",
+      "name": "园径南段",
+      "description": "连续足迹经过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "servant_row_road": {
+      "id": "servant_row_road",
+      "a_id": "servant_walk",
+      "b_id": "servant_row",
+      "form": "road",
+      "name": "仆舍前路南段",
+      "description": "通往仆舍",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "servant_stable": {
+      "id": "servant_stable",
+      "a_id": "servant_walk",
+      "b_id": "stable_yard",
+      "form": "road",
+      "name": "服务院横路",
+      "description": "普通支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_walk": {
+      "id": "stable_walk",
+      "a_id": "stable_yard",
+      "b_id": "lodge_walk",
+      "form": "road",
+      "name": "马厩西路",
+      "description": "回接门房步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_service": {
+      "id": "hall_service",
+      "a_id": "manor_hall",
+      "b_id": "service_passage",
+      "form": "door",
+      "name": "服务廊门",
+      "description": "通往后勤房间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_store": {
+      "id": "service_store",
+      "a_id": "service_passage",
+      "b_id": "store_room",
+      "form": "door",
+      "name": "库房门前通道",
+      "description": "到锁具检查点",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_cellar": {
+      "id": "service_cellar",
+      "a_id": "service_passage",
+      "b_id": "cellar_room",
+      "form": "door",
+      "name": "酒窖门前通道",
+      "description": "到另一处锁具检查点",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_kitchen": {
+      "id": "service_kitchen",
+      "a_id": "service_passage",
+      "b_id": "kitchen",
+      "form": "door",
+      "name": "厨房通门",
+      "description": "服务区内部通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_silver": {
+      "id": "kitchen_silver",
+      "a_id": "kitchen",
+      "b_id": "silver_chamber",
+      "form": "door",
+      "name": "银器间门",
+      "description": "封护不等于永久封死通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_pond_border": {
+      "id": "garden_pond_border",
+      "a_id": "garden_lane",
+      "b_id": "garden_pond",
+      "form": "border",
+      "name": "池塘岸线",
+      "description": "陆路不跨水面",
+      "tags": [
+        "water_barrier"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "study_wall_border": {
+      "id": "study_wall_border",
+      "a_id": "study",
+      "b_id": "east_wall",
+      "form": "border",
+      "name": "书房外墙",
+      "description": "不可穿墙",
+      "tags": [
+        "solid_wall"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

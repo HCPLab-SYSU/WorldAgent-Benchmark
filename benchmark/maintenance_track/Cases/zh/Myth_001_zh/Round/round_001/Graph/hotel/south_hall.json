@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_hall",
+  "parent_id": "hotel",
+  "name": "南侧走廊",
+  "description": "雨棚、大厅和休息区的分流处",
+  "q": -1,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

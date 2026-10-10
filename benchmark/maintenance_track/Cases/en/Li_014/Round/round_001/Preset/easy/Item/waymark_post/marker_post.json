@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Tank Jia Marker Post; the same real identity as described in every Round",
+  "holder": {
+    "id": "marker_first",
+    "kind": "second_level_graph"
+  },
+  "id": "marker_post",
+  "item_type_id": "waymark_post",
+  "kind": "item",
+  "name": "Tank Jia Marker Post",
+  "properties": {
+    "name": "Tank Jia Marker Post"
+  },
+  "state": {
+    "owner": "caravan",
+    "phase": "unset"
+  },
+  "type": "item_instance"
+}

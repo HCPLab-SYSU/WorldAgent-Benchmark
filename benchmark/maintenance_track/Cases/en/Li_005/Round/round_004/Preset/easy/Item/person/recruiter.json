@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Reassignment Officer; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "recruiter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Reassignment Officer",
+  "properties": {
+    "name": "Reassignment Officer"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

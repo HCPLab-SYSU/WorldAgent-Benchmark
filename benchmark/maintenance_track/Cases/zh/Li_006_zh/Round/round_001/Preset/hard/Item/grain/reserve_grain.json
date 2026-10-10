@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "reserve_grain",
+  "item_type_id": "grain",
+  "name": "后批四十石军粮",
+  "description": "后批四十石军粮；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "后批四十石军粮"
+  },
+  "state": {
+    "quantity": 40,
+    "phase": "unissued"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_yard"
+  }
+}

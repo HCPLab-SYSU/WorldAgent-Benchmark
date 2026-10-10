@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "R1整合运动主动后撤进入的区域。",
+  "id": "slum_deep",
+  "kind": "graph",
+  "name": "贫民区深处",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

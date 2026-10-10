@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The destination cell must equal the carrier's real position before the operation; only one object is unloaded, with no teleporting along the way.",
+  "id": "unload",
+  "kind": "logic",
+  "name": "In-Place Unloading",
+  "trigger_inputs": {
+    "destination": {
+      "description": "A single-edge destination cell or a legal in-place unload cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The sole object modified this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

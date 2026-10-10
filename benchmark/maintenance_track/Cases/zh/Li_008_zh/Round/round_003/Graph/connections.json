@@ -1,0 +1,98 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "tide_wharf_graph",
+  "connections": {
+    "clock_tower__borrow_lane": {
+      "id": "clock_tower__borrow_lane",
+      "a_id": "clock_tower",
+      "b_id": "borrow_lane",
+      "form": "path",
+      "name": "clock_tower 至 borrow_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "borrow_lane__borrow_office": {
+      "id": "borrow_lane__borrow_office",
+      "a_id": "borrow_lane",
+      "b_id": "borrow_office",
+      "form": "path",
+      "name": "borrow_lane 至 borrow_office",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "borrow_office__pawn_lane": {
+      "id": "borrow_office__pawn_lane",
+      "a_id": "borrow_office",
+      "b_id": "pawn_lane",
+      "form": "path",
+      "name": "borrow_office 至 pawn_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pawn_lane__pawn_row": {
+      "id": "pawn_lane__pawn_row",
+      "a_id": "pawn_lane",
+      "b_id": "pawn_row",
+      "form": "path",
+      "name": "pawn_lane 至 pawn_row",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pawn_row__mud_flat": {
+      "id": "pawn_row__mud_flat",
+      "a_id": "pawn_row",
+      "b_id": "mud_flat",
+      "form": "path",
+      "name": "pawn_row 至 mud_flat",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clock_tower__court_lane": {
+      "id": "clock_tower__court_lane",
+      "a_id": "clock_tower",
+      "b_id": "court_lane",
+      "form": "path",
+      "name": "clock_tower 至 court_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "court_lane__court_yard": {
+      "id": "court_lane__court_yard",
+      "a_id": "court_lane",
+      "b_id": "court_yard",
+      "form": "path",
+      "name": "court_lane 至 court_yard",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

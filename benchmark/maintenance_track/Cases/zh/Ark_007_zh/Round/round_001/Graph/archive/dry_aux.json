@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dry_aux",
+  "parent_id": "archive",
+  "name": "干燥辅助间",
+  "description": "干燥区的日常维护空间，带有工作人员通行的内门",
+  "q": 1,
+  "r": -2,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

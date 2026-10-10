@@ -1,0 +1,28 @@
+{
+  "description": "侦察组在原路撤回经过的路口留下可持续识别的标记",
+  "id": "mark_return_junction",
+  "kind": "logic",
+  "name": "标记返回路口",
+  "trigger_inputs": {
+    "actor": {
+      "description": "正在返回的侦察员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "junction": {
+      "description": "实际经过并标记的路口",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "$junction",
+    "target_kind": "second_level_graph",
+    "value": [
+      "recon_return_marker"
+    ]
+  },
+  "asset_path": null
+}

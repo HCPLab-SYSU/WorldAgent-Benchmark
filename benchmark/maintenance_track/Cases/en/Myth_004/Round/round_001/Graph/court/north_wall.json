@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Building boundary formed by fixed glass and a light-blocking layer",
+  "id": "north_wall",
+  "kind": "graph",
+  "name": "North Cataloguing Wing Outer Wall",
+  "parent_id": "court",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

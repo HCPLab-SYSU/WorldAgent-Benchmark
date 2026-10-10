@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "可装入地图的封存袋，尚未封口",
+  "holder": {
+    "id": "farm_corner",
+    "kind": "second_level_graph"
+  },
+  "id": "evidence_bag",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "证物袋",
+  "properties": {
+    "function": "封存地图原件",
+    "name": "证物袋"
+  },
+  "state": {
+    "active": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

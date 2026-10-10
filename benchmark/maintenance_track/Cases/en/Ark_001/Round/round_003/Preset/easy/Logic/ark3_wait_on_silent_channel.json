@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "After sending the materials, the Doctor keeps listening while the other end of the communicator remains silent for a while; this records the actual waiting process and does not invent a number of waiting seconds or any action by the ship.",
+  "id": "ark3_wait_on_silent_channel",
+  "kind": "logic",
+  "name": "Waits for a reply on the silent channel",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

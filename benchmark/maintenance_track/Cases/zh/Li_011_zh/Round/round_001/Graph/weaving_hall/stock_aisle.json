@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stock_aisle",
+  "parent_id": "weaving_hall",
+  "name": "库南通道",
+  "description": "不穿库存的后院搬运通道",
+  "q": 1,
+  "r": 1,
+  "terrain": "indoor",
+  "tags": [
+    "aisle"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把试机就绪记入备用发电机组状态；单项写入 state.status",
+  "id": "test_backup_power",
+  "kind": "logic",
+  "name": "登记备用电源试机",
+  "trigger_inputs": {
+    "gen": {
+      "description": "触发时提供的 gen",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$gen",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

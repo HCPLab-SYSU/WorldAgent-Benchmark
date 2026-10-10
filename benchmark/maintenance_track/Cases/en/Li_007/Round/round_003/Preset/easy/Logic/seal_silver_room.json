@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Record the sealing state of the silver chamber; single-field write to state.sealed",
+  "id": "seal_silver_room",
+  "kind": "logic",
+  "name": "Seal the silver chamber",
+  "trigger_inputs": {
+    "room": {
+      "description": "the room provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "state": {
+      "description": "the state provided at trigger time",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.sealed",
+    "target_id": "$room",
+    "target_kind": "item",
+    "value": "$state"
+  }
+}

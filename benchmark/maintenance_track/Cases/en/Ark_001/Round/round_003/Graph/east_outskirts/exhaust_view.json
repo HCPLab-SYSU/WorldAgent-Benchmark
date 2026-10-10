@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "One of the observation points circled on the half map; it has direct line of sight to heat_tower; line of sight is not a traversable Connection.",
+  "id": "exhaust_view",
+  "kind": "graph",
+  "name": "First outskirt vantage point",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sightline:heat_tower"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

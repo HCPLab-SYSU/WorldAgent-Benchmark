@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relief_granary",
+  "item_type_id": "operating_site",
+  "name": "备荒仓",
+  "description": "备荒仓；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "relief_granary"
+  },
+  "properties": {
+    "name": "备荒仓"
+  },
+  "state": {
+    "status": "未启用",
+    "channel_open": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Temporary holding area after exhibits are handed in; not the endpoint of sample examination",
+  "id": "loading_bay",
+  "kind": "graph",
+  "name": "Internal Loading Bay",
+  "parent_id": "court",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

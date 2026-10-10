@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "Full-details entry point for the slum, connecting to the north streets, the old water tower, and the school direction.",
+  "id": "slum_entry",
+  "kind": "graph",
+  "name": "Slum Edge Entrance",
+  "parent_id": "slum_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

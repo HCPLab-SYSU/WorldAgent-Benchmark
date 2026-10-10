@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vault",
+  "parent_id": "archive",
+  "name": "密存室",
+  "description": "最终档案柜所在房间，前后均有明确进出门路",
+  "q": 3,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

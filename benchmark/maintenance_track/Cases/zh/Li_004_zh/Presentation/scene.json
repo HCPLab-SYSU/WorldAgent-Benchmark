@@ -1,0 +1,372 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "north_beacon": {
+          "availability_id": "A024",
+          "description": "北岸号火堆",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "beacon_pile": {
+          "availability_id": "A025",
+          "description": "能表达号火状态的类别",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "watch_post": {
+          "availability_id": "A027",
+          "description": "望楼哨位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "south_river_boom": {
+          "availability_id": "A029",
+          "description": "南线河栅，与北线河栅是不同的实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boom": {
+          "availability_id": "A030",
+          "description": "能表达河栅位置及未设、封锁、破损、拆除状态的设施类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "north_engineers": {
+          "availability_id": "A031",
+          "description": "黑鸦帮北线工匠组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "south_engineers": {
+          "availability_id": "A032",
+          "description": "黑鸦帮南线工匠组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wolf_runner": {
+          "availability_id": "A033",
+          "description": "青狼口令信使",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "kite_runner": {
+          "availability_id": "A034",
+          "description": "赤鸢口令信使",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "wolf_pact_copy": {
+          "availability_id": "A035",
+          "description": "青狼盟约实物副本",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "kite_pact_copy": {
+          "availability_id": "A036",
+          "description": "赤鸢盟约实物副本",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "physical_document": {
+          "availability_id": "A037",
+          "description": "可携带、可放置并有文字内容的实物文书类别",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "person": {
+          "availability_id": "A018",
+          "description": "人员与专业班组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "gear": {
+          "availability_id": "A019",
+          "description": "整队筏舟",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "gatework": {
+          "availability_id": "A020",
+          "description": "城门与哨位",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "banner_record": {
+          "availability_id": "A021",
+          "description": "盟约与战时册簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "south_beacon": {
+          "availability_id": "A057",
+          "description": "南岸号火堆",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "stretcher": {
+          "availability_id": "A060",
+          "description": "后送担架",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "stretcher_status": {
+          "availability_id": "A061",
+          "description": "能表达伤员后送状态的类别",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "wolf_wounded": {
+          "availability_id": "A063",
+          "description": "青狼伤员队：战前随青狼主力的健康士卒子队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "kite_wounded": {
+          "availability_id": "A064",
+          "description": "赤鸢伤员队：战前随赤鸢主力的健康士卒子队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "kite_stretcher": {
+          "availability_id": "A065",
+          "description": "赤鸢后送担架队",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "drawn_rations": {
+          "availability_id": "A066",
+          "description": "守军支取的五十石口粮批次，初始数量零",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "force": {
+          "availability_id": "A051",
+          "description": "独立队伍",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "casualty": {
+          "availability_id": "A052",
+          "description": "独立伤员队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "grain": {
+          "availability_id": "A055",
+          "description": "独立实粮库存",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "office_site_map": {
+          "availability_id": "A084",
+          "description": "共管衙署址图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "guard_register": {
+          "availability_id": "A086",
+          "description": "共管守卫名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "channel_chart": {
+          "availability_id": "A089",
+          "description": "航道图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "charter": {
+          "availability_id": "A090",
+          "description": "能表达渡口文书与册簿的类别",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "seal_writ": {
+          "availability_id": "A091",
+          "description": "粮仓封验文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "route_report": {
+          "availability_id": "A092",
+          "description": "商队探路文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ford_operating": {
+          "availability_id": "A093",
+          "description": "灰河渡口经营设施，初始封航且停止通商",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "granary_door": {
+          "availability_id": "A094",
+          "description": "渡口原粮仓仓门，初始未封",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "parley_tent_item": {
+          "availability_id": "A095",
+          "description": "粮仓旁未搭建的谈判帐",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "fallen_bodies": {
+          "availability_id": "A098",
+          "description": "城内街市待安葬的战死者遗体组",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "stores": {
+          "availability_id": "A099",
+          "description": "可置于现场或由队伍携带、有处理状态的兵器与遗体集合类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "burial_crew": {
+          "availability_id": "A100",
+          "description": "双方联合收殓队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "merchant_scout": {
+          "availability_id": "A102",
+          "description": "商队探路人",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "channel_surveyor": {
+          "availability_id": "A103",
+          "description": "联合航道测绘员",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "first_guard": {
+          "availability_id": "A104",
+          "description": "共管首班守渡兵",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "relief_guard": {
+          "availability_id": "A105",
+          "description": "共管接班守渡兵",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "operating_site": {
+          "availability_id": "A078",
+          "description": "真实经营及仓储设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "duty_roster": {
+          "availability_id": "A110",
+          "description": "渡口轮值册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pass_writ": {
+          "availability_id": "A112",
+          "description": "通关文牒",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tariff_rule": {
+          "availability_id": "A114",
+          "description": "关税则例",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "surrender_roster": {
+          "availability_id": "A116",
+          "description": "降卒安置册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "relief_granary": {
+          "availability_id": "A118",
+          "description": "备荒仓",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "remnant_report": {
+          "availability_id": "A120",
+          "description": "残部动向探报",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "refusal_note": {
+          "availability_id": "A122",
+          "description": "拒使文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ford_tax_register": {
+          "availability_id": "A126",
+          "description": "渡口税册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "dock_record": {
+          "availability_id": "A127",
+          "description": "栈桥修缮文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "joint_office": {
+          "availability_id": "A128",
+          "description": "已选定地址的共管衙署实体，尚未开衙",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wolf_grain_batch": {
+          "availability_id": "A129",
+          "description": "青狼分拨粮批次，初始0石，最终存放北岸营粮库",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "kite_grain_batch": {
+          "availability_id": "A130",
+          "description": "赤鸢分拨粮批次，初始0石，最终存放南岸营粮库",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "reserve_grain_batch": {
+          "availability_id": "A131",
+          "description": "备荒粮批次，初始0石，最终存放备荒仓",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "wolf_quartermaster": {
+          "availability_id": "A132",
+          "description": "青狼运粮吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "kite_quartermaster": {
+          "availability_id": "A133",
+          "description": "赤鸢运粮吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "storekeeper": {
+          "availability_id": "A134",
+          "description": "共管库吏",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "first_caravan": {
+          "availability_id": "A135",
+          "description": "首批商队实际队伍",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "crow_remnant": {
+          "availability_id": "A136",
+          "description": "上游黑鸦残部，独立于已经投降的原守军",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "remnant_envoy": {
+          "availability_id": "A137",
+          "description": "上游残部使者",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "dock_structure": {
+          "availability_id": "A138",
+          "description": "渡口码头栈桥实体，初始待修",
+          "asset_path": "Assets/objects/Li/bridge.json"
+        },
+        "dock_crew": {
+          "availability_id": "A139",
+          "description": "码头修缮工匠组",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "granary_grain": {
+          "availability_id": "A054",
+          "description": "粮仓存粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "north_beacon": {
+          "availability_id": "A024",
+          "description": "北岸号火堆",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "remnant_weapons": {
+          "availability_id": "A151",
+          "description": "上游残部所携兵器，与原守军已交兵器不是同一物",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "riverside_market_item": {
+          "availability_id": "A152",
+          "description": "渡口河畔市场实体，承接通商已营业",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "market_warden": {
+          "availability_id": "A153",
+          "description": "渡口守市吏",
+          "asset_path": "Assets/objects/Li/guard.json"
+        }
+      }
+    }
+  },
+  "title": "灰河 / 渡口争夺"
+}

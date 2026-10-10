@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "An on-site actor completes one actual stage change of this category on one same-location object; object displacement, other field changes, and text registration each trigger separately.",
+  "id": "battle",
+  "kind": "logic",
+  "name": "Single Army or City-Defense Engagement Stage",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor actually present at a public work station",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The sole object modified this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The actual new value of the single field this time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

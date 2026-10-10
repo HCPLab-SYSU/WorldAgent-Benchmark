@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "control_landing",
+  "parent_id": "understage",
+  "name": "控制楼梯下口",
+  "description": "控制间门厅下来的着陆处",
+  "q": 2,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "stairs"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Treasury Official-Seal Chest; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "treasury_inside",
+    "kind": "second_level_graph"
+  },
+  "id": "treasury_chest",
+  "item_type_id": "cargo",
+  "kind": "item",
+  "name": "Treasury Official-Seal Chest",
+  "properties": {
+    "name": "Treasury Official-Seal Chest"
+  },
+  "state": {
+    "status": "Sealed Pending Inspection"
+  },
+  "type": "item_instance"
+}

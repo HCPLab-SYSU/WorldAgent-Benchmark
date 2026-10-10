@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Vent Blocking Rubble; keeps the same identity, and recorded content does not replace physical change",
+  "holder": {
+    "id": "rubble_gap",
+    "kind": "second_level_graph"
+  },
+  "id": "rubble",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "Vent Blocking Rubble",
+  "properties": {
+    "name": "Vent Blocking Rubble"
+  },
+  "state": {
+    "phase": "blocked",
+    "quantity": 10
+  },
+  "type": "item_instance"
+}

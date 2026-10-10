@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "The route along which the assault squad advances north after dismounting.",
+  "id": "north_sidewalk",
+  "kind": "graph",
+  "name": "northbound sidewalk",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sidewalk",
+  "type": "second_level_graph_meta"
+}

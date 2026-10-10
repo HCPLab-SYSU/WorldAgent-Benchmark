@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Forward Road Markers; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "marker_row",
+    "kind": "second_level_graph"
+  },
+  "id": "marker_row_kit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Forward Road Markers",
+  "properties": {
+    "name": "Forward Road Markers"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "type": "item_instance"
+}

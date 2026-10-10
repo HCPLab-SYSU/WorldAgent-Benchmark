@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "electric_pump",
+  "item_type_id": "fixture",
+  "name": "电动泵",
+  "description": "电动泵；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pump_point"
+  },
+  "properties": {
+    "name": "电动泵",
+    "category": "fixture"
+  },
+  "state": {
+    "status": "停用"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tool_return_shed",
+  "parent_id": "portal_camp",
+  "name": "器材回库棚",
+  "description": "救援器材回库的棚屋",
+  "q": 5,
+  "r": 0,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

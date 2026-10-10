@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/civilian.png",
+  "tint": "#E5ECEF",
+  "priority": 26,
+  "state_overlays": [
+    {
+      "field": "condition",
+      "equals": "injured",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "stable",
+      "icon": "Assets/icons/Ark/medical.svg"
+    }
+  ]
+}

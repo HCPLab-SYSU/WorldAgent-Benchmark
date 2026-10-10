@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "emergency room doctor",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "emergency room doctor",
+  "properties": {
+    "name": "emergency room doctor",
+    "role": "doctor"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "瞭望员确认暴雨带将沿北支流抵达；单项写入 state.ready",
+  "id": "confirm_northern_storm",
+  "kind": "logic",
+  "name": "瞭望员确认暴雨带将沿北支流抵达",
+  "trigger_inputs": {
+    "watcher": {
+      "description": "触发时提供的 watcher",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$watcher",
+    "target_kind": "item",
+    "value": true
+  }
+}

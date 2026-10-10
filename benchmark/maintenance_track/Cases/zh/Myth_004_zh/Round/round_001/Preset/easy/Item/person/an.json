@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "an",
+  "item_type_id": "person",
+  "name": "安宁",
+  "description": "策展人，初始在接收台，尚未开始样本看护",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {},
+  "state": {
+    "guarding": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reception"
+  }
+}

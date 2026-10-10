@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "adjust_light",
+  "name": "调整既有照射方向",
+  "description": "在器材保持通电时调整本次照射方向，供后续斜光观察；不关灯，不移动纸页，不产生检验结果。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际调光者"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "当前已开启的照明器材"
+    },
+    "mode": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际照射方式"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "state.light_mode",
+    "value": "$mode"
+  }
+}

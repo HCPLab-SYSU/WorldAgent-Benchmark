@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_interview",
+  "name": "开启独立访谈记录",
+  "description": "一位询问者开启独立访谈记录窗口，不同时产生被询問者供述",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "开启记录的询问者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.interviewing",
+    "value": true
+  }
+}

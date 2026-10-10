@@ -1,0 +1,36 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_record.json",
+  "description": "Record carrier that independently holds observation or certification facts",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Greenhouse Record",
+  "properties": {},
+  "state": {
+    "alarm": {
+      "description": "The temperature alarm has been registered",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "certified": {
+      "description": "The restoration certification has been signed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "readings": {
+      "description": "Actual temperature readings or observation descriptions appended one by one, keeping existing entries",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "stable": {
+      "description": "The environment-stable reading has been confirmed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

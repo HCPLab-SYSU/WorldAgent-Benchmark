@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generator.json",
+  "description": "The pre-existing physical operating state of the Chernobog mobile engine; it has been running at full load for three consecutive days at the start of this round—this fact is not created by any report, nor does it mean the city has newly shifted at this moment.",
+  "holder": {
+    "id": "industrial",
+    "kind": "second_level_graph"
+  },
+  "id": "ark2_city_engine",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Chernobog mobile engine",
+  "properties": {
+    "name": "Chernobog mobile engine",
+    "purpose": "drives the mobile city"
+  },
+  "state": {
+    "operational": true,
+    "status": "full_load_for_three_days"
+  },
+  "type": "item_instance"
+}

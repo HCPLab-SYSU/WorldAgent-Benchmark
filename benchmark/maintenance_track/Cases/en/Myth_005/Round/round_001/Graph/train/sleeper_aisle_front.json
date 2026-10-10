@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Passage outside other passengers' compartments",
+  "id": "sleeper_aisle_front",
+  "kind": "graph",
+  "name": "Sleeper front aisle",
+  "parent_id": "train",
+  "q": -5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

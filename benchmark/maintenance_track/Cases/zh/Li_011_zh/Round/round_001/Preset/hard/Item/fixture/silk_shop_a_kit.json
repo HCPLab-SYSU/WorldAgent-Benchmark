@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silk_shop_a_kit",
+  "item_type_id": "fixture",
+  "name": "丝行甲铺",
+  "description": "丝行甲铺",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "silk_shop_a"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "丝行甲铺",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "营业中",
+    "note": "尚无登记"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "北门主闸门",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "main_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北门主闸",
+  "properties": {
+    "name": "北门主闸",
+    "purpose": "城门关闭"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

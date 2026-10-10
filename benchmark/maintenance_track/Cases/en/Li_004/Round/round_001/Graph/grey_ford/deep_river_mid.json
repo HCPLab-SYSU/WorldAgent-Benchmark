@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Continuous river boundary separating the north and south banks",
+  "id": "deep_river_mid",
+  "kind": "graph",
+  "name": "Deep Rapid Channel Middle Section",
+  "parent_id": "grey_ford",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "put the seven stones into the bag without increasing the amount; implements only this single-path write and does not replace arrival or other stages",
+  "id": "bundle_stones",
+  "kind": "logic",
+  "name": "put the seven stones into the bag without increasing the amount",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.bundled",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

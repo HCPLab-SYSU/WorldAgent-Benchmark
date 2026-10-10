@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A main force that has returned to camp sets out along an adjacent segment of its own camp after the distress signal; two armies cannot be moved at once",
+  "id": "join_forces",
+  "kind": "logic",
+  "name": "One Reinforcement Force Actually Sets Out",
+  "trigger_inputs": {
+    "destination": {
+      "description": "Adjacent destination cell currently open to passage",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The sole direct mover of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

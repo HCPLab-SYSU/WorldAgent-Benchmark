@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Record the actual compartment on an already archived carrier, without changing its holding relation or replacing a placement",
+  "id": "record_compartment",
+  "kind": "logic",
+  "name": "Register the actual archive compartment",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The registering person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "compartment": {
+      "description": "The carrier's actual compartment",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "record": {
+      "description": "Archived carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.compartment",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": "$compartment"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "connections": {
+    "east_fork_east_traces": {
+      "a_id": "east_fork",
+      "b_id": "east_traces",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "east_fork_east_traces",
+      "name": "east_fork to east_traces",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_traces_east_end_pad": {
+      "a_id": "east_traces",
+      "b_id": "east_end_pad",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "east_traces_east_end_pad",
+      "name": "east_traces to east_end_pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_lane_main_hall": {
+      "a_id": "hall_lane",
+      "b_id": "main_hall",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "hall_lane_main_hall",
+      "name": "hall_lane to main_hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_hall_east_fork": {
+      "a_id": "main_hall",
+      "b_id": "east_fork",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "main_hall_east_fork",
+      "name": "main_hall to east_fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mouth_alcove_hall_lane": {
+      "a_id": "mouth_alcove",
+      "b_id": "hall_lane",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "mouth_alcove_hall_lane",
+      "name": "mouth_alcove to hall_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "echo_cave_graph",
+  "type": "graph_connections"
+}

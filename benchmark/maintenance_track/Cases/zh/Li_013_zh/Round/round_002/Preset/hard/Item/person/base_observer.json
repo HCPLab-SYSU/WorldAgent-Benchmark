@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "base_observer",
+  "item_type_id": "person",
+  "name": "基地留守观察员（不属于外出救援大队）",
+  "description": "基地留守观察员（不属于外出救援大队）；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "基地留守观察员（不属于外出救援大队）"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wall_site"
+  },
+  "asset_path": "Assets/objects/Li/winter_explorer.json"
+}

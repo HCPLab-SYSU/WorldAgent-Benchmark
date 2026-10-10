@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Storage space beside the dining rear aisle",
+  "id": "dining_pantry",
+  "kind": "graph",
+  "name": "Food storage room",
+  "parent_id": "train",
+  "q": 9,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

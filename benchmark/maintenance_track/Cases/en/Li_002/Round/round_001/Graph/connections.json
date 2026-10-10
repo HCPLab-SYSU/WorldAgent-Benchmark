@@ -1,0 +1,814 @@
+{
+  "connections": {
+    "approach_road__levee_head": {
+      "a_id": "approach_road",
+      "b_id": "levee_head",
+      "description": "the approach road reaches the levee head",
+      "form": "path",
+      "id": "approach_road__levee_head",
+      "name": "approach road to levee head segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "back_slope__filter_trench": {
+      "a_id": "back_slope",
+      "b_id": "filter_trench",
+      "description": "the back slope connects to the filter trench mouth",
+      "form": "path",
+      "id": "back_slope__filter_trench",
+      "name": "back slope toe to filter trench mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "back_slope__seepage_point": {
+      "a_id": "back_slope",
+      "b_id": "seepage_point",
+      "description": "seepage site entrance; when control is in effect, only rescue, medical and verified evacuation personnel may pass",
+      "form": "path",
+      "id": "back_slope__seepage_point",
+      "name": "back slope toe to seepage point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "bend_observation__gravel_yard": {
+      "a_id": "bend_observation",
+      "b_id": "gravel_yard",
+      "description": "the bank platform connects to the gravel construction platform",
+      "form": "path",
+      "id": "bend_observation__gravel_yard",
+      "name": "bend gauge bank platform to gravel yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "channel_patrol_mid__channel_patrol_end": {
+      "a_id": "channel_patrol_mid",
+      "b_id": "channel_patrol_end",
+      "description": "onshore patrol road only",
+      "form": "path",
+      "id": "channel_patrol_mid__channel_patrol_end",
+      "name": "onshore road mid-segment to onshore road end",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "channel_patrol_start__channel_patrol_mid": {
+      "a_id": "channel_patrol_start",
+      "b_id": "channel_patrol_mid",
+      "description": "onshore patrol road only",
+      "form": "path",
+      "id": "channel_patrol_start__channel_patrol_mid",
+      "name": "onshore road start to onshore road mid-segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clinic_tent__village_houses": {
+      "a_id": "clinic_tent",
+      "b_id": "village_houses",
+      "description": "south entrance of the residential area; when the village road is controlled, only task personnel and roster-verified evacuated or returning villagers may pass",
+      "form": "path",
+      "id": "clinic_tent__village_houses",
+      "name": "medical tent to East Village household area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cofferdam_site__seepage_point": {
+      "a_id": "cofferdam_site",
+      "b_id": "seepage_point",
+      "description": "the cofferdam pile position connects to the seepage point",
+      "form": "path",
+      "id": "cofferdam_site__seepage_point",
+      "name": "cofferdam pile position to seepage point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crest_mid__crest_road": {
+      "a_id": "crest_mid",
+      "b_id": "crest_road",
+      "description": "east section of the crest road",
+      "form": "path",
+      "id": "crest_mid__crest_road",
+      "name": "continuous crest mid-section to crest road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crest_road__repair_seg": {
+      "a_id": "crest_road",
+      "b_id": "repair_seg",
+      "description": "the crest road connects to the repair segment",
+      "form": "path",
+      "id": "crest_road__repair_seg",
+      "name": "crest road to repair segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crest_road__watch_shed": {
+      "a_id": "crest_road",
+      "b_id": "watch_shed",
+      "description": "the crest road connects to the watch shed",
+      "form": "path",
+      "id": "crest_road__watch_shed",
+      "name": "crest road to watch shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_field__granary_check": {
+      "a_id": "east_field",
+      "b_id": "granary_check",
+      "description": "the granary branch road beside the field",
+      "form": "path",
+      "id": "east_field__granary_check",
+      "name": "east field to granary check point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_field__well_lane": {
+      "a_id": "east_field",
+      "b_id": "well_lane",
+      "description": "from the field-side road to the well",
+      "form": "path",
+      "id": "east_field__well_lane",
+      "name": "east field to well lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "filter_trench__cofferdam_site": {
+      "a_id": "filter_trench",
+      "b_id": "cofferdam_site",
+      "description": "the filter trench mouth connects to the cofferdam pile position",
+      "form": "path",
+      "id": "filter_trench__cofferdam_site",
+      "name": "filter trench mouth to cofferdam pile position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "fuel_dump__drain_gate": {
+      "a_id": "fuel_dump",
+      "b_id": "drain_gate",
+      "description": "from outside the fuel shed to the gate bank platform",
+      "form": "path",
+      "id": "fuel_dump__drain_gate",
+      "name": "fuel shed to drain gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gauge_up__back_slope": {
+      "a_id": "gauge_up",
+      "b_id": "back_slope",
+      "description": "the upstream bank platform connects to the back slope",
+      "form": "path",
+      "id": "gauge_up__back_slope",
+      "name": "upstream gauge bank platform to back slope toe",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "granary_check__well_lane": {
+      "a_id": "granary_check",
+      "b_id": "well_lane",
+      "description": "the granary connects to the well platform",
+      "form": "path",
+      "id": "granary_check__well_lane",
+      "name": "granary check point to well lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gravel_yard__overflow_ditch": {
+      "a_id": "gravel_yard",
+      "b_id": "overflow_ditch",
+      "description": "the bank platform connects to the diversion ditch mouth",
+      "form": "path",
+      "id": "gravel_yard__overflow_ditch",
+      "name": "gravel yard to diversion ditch mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gravel_yard__riprap_zone": {
+      "a_id": "gravel_yard",
+      "b_id": "riprap_zone",
+      "description": "only allows stone to be placed from the bank platform onto the outer slope; persons are not allowed through",
+      "form": "path",
+      "id": "gravel_yard__riprap_zone",
+      "name": "gravel yard to outer-slope riprap placement zone",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "material_placement_only"
+      ]
+    },
+    "gravel_yard__village_gate": {
+      "a_id": "gravel_yard",
+      "b_id": "village_gate",
+      "description": "adjacent area boundary: the east end of the gravel platform meets the village gate",
+      "form": "path",
+      "id": "gravel_yard__village_gate",
+      "name": "gravel yard to village gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "levee_head__levee_mid": {
+      "a_id": "levee_head",
+      "b_id": "levee_mid",
+      "description": "continuous crest walkway",
+      "form": "path",
+      "id": "levee_head__levee_mid",
+      "name": "levee head segment to levee mid segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "levee_mid__back_slope": {
+      "a_id": "levee_mid",
+      "b_id": "back_slope",
+      "description": "slope toe entrance; when control is in effect, only rescue, medical and verified evacuation personnel may pass",
+      "form": "path",
+      "id": "levee_mid__back_slope",
+      "name": "levee mid segment to back slope toe",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "levee_mid__watch_shed": {
+      "a_id": "levee_mid",
+      "b_id": "watch_shed",
+      "description": "continuous crest walkway",
+      "form": "path",
+      "id": "levee_mid__watch_shed",
+      "name": "levee mid segment to watch shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loading_water__river_entry": {
+      "a_id": "loading_water",
+      "b_id": "river_entry",
+      "description": "adjacent area boundary: the water outside the stone dock meets the river bend entrance",
+      "form": "path",
+      "id": "loading_water__river_entry",
+      "name": "water outside the stone dock to river bend entry water",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "boat_only"
+      ]
+    },
+    "overflow_ditch__peak_observation": {
+      "a_id": "overflow_ditch",
+      "b_id": "peak_observation",
+      "description": "the land route outside the ditch mouth connects to the peak bank platform",
+      "form": "path",
+      "id": "overflow_ditch__peak_observation",
+      "name": "diversion ditch mouth to peak gauge bank platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "patrol_post__approach_road": {
+      "a_id": "patrol_post",
+      "b_id": "approach_road",
+      "description": "the watch shed connects to the approach road",
+      "form": "path",
+      "id": "patrol_post__approach_road",
+      "name": "patrol watch shed to approach road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "patrol_post__sand_stock": {
+      "a_id": "patrol_post",
+      "b_id": "sand_stock",
+      "description": "from the watch shed to the material yard",
+      "form": "path",
+      "id": "patrol_post__sand_stock",
+      "name": "patrol watch shed to sandbag yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_house__fuel_dump": {
+      "a_id": "pump_house",
+      "b_id": "fuel_dump",
+      "description": "the pump house connects to the fuel shed",
+      "form": "path",
+      "id": "pump_house__fuel_dump",
+      "name": "pump house to fuel shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_house__pump_pad": {
+      "a_id": "pump_house",
+      "b_id": "pump_pad",
+      "description": "the control room connects to the pump pad",
+      "form": "path",
+      "id": "pump_house__pump_pad",
+      "name": "pump house to pump pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_pad__channel_patrol_start": {
+      "a_id": "pump_pad",
+      "b_id": "channel_patrol_start",
+      "description": "from the pump pad to the onshore patrol road start",
+      "form": "path",
+      "id": "pump_pad__channel_patrol_start",
+      "name": "pump pad to onshore patrol road start",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_pad__drain_gate": {
+      "a_id": "pump_pad",
+      "b_id": "drain_gate",
+      "description": "from the pump pad to the gate bank platform",
+      "form": "path",
+      "id": "pump_pad__drain_gate",
+      "name": "pump pad to drain gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_pad__outfall_channel": {
+      "a_id": "pump_pad",
+      "b_id": "outfall_channel",
+      "description": "channel maintenance entrance; personnel may enter the channel only after all three units have stopped",
+      "form": "path",
+      "id": "pump_pad__outfall_channel",
+      "name": "pump pad to outfall channel",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pump_pad__pump_slip": {
+      "a_id": "pump_pad",
+      "b_id": "pump_slip",
+      "description": "the maintenance slipway connects to the pump pad",
+      "form": "path",
+      "id": "pump_pad__pump_slip",
+      "name": "pump pad to pump removal slipway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "repair_seg__levee_tail": {
+      "a_id": "repair_seg",
+      "b_id": "levee_tail",
+      "description": "along the crest to the levee tail",
+      "form": "path",
+      "id": "repair_seg__levee_tail",
+      "name": "repair segment to levee tail patrol segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "repair_seg__sod_slope": {
+      "a_id": "repair_seg",
+      "b_id": "sod_slope",
+      "description": "from the repair segment down the grass slope",
+      "form": "path",
+      "id": "repair_seg__sod_slope",
+      "name": "repair segment to sodding slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_lane__shelter_yard": {
+      "a_id": "return_lane",
+      "b_id": "shelter_yard",
+      "description": "west shelter entrance",
+      "form": "path",
+      "id": "return_lane__shelter_yard",
+      "name": "return lane to shelter",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_lane__west_field": {
+      "a_id": "return_lane",
+      "b_id": "west_field",
+      "description": "ordinary farmland beside the village road",
+      "form": "path",
+      "id": "return_lane__west_field",
+      "name": "return lane to west field",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "river_entry__stone_barge": {
+      "a_id": "river_entry",
+      "b_id": "stone_barge",
+      "description": "continuous waterway to the stone barge berth",
+      "form": "path",
+      "id": "river_entry__stone_barge",
+      "name": "river bend entry water to stone barge berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "boat_only"
+      ]
+    },
+    "river_run__barge_leave": {
+      "a_id": "river_run",
+      "b_id": "barge_leave",
+      "description": "mid-channel waterway to the empty barge berth",
+      "form": "path",
+      "id": "river_run__barge_leave",
+      "name": "river bend mid-channel water to empty barge return berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "boat_only"
+      ]
+    },
+    "riverside_path__crest_mid": {
+      "a_id": "riverside_path",
+      "b_id": "crest_mid",
+      "description": "west section of the crest road",
+      "form": "path",
+      "id": "riverside_path__crest_mid",
+      "name": "riverside path to continuous crest mid-section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "riverside_path__levee_head": {
+      "a_id": "riverside_path",
+      "b_id": "levee_head",
+      "description": "from the riverbank road onto the levee head",
+      "form": "path",
+      "id": "riverside_path__levee_head",
+      "name": "riverside path to levee head segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "riverside_path__pump_house": {
+      "a_id": "riverside_path",
+      "b_id": "pump_house",
+      "description": "adjacent area boundary: pump station entrance beside the riverside path",
+      "form": "path",
+      "id": "riverside_path__pump_house",
+      "name": "riverside path to pump house",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "riverside_path__west_entry": {
+      "a_id": "riverside_path",
+      "b_id": "west_entry",
+      "description": "adjacent area boundary: the east end of the riverside path meets the west bank of the river bend",
+      "form": "path",
+      "id": "riverside_path__west_entry",
+      "name": "riverside path to west bank area boundary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sand_stock__shore_link": {
+      "a_id": "sand_stock",
+      "b_id": "shore_link",
+      "description": "the material yard connects to the riverside branch road",
+      "form": "path",
+      "id": "sand_stock__shore_link",
+      "name": "sandbag yard to material yard riverside link segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sand_stock__stone_yard": {
+      "a_id": "sand_stock",
+      "b_id": "stone_yard",
+      "description": "adjacent material yards",
+      "form": "path",
+      "id": "sand_stock__stone_yard",
+      "name": "sandbag yard to stone yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shelter_yard__clinic_tent": {
+      "a_id": "shelter_yard",
+      "b_id": "clinic_tent",
+      "description": "medical tent outside the shelter",
+      "form": "path",
+      "id": "shelter_yard__clinic_tent",
+      "name": "shelter to medical tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shore_link__riverside_path": {
+      "a_id": "shore_link",
+      "b_id": "riverside_path",
+      "description": "the riverside branch road is continuous",
+      "form": "path",
+      "id": "shore_link__riverside_path",
+      "name": "material yard riverside link segment to riverside path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shore_walk__bend_observation": {
+      "a_id": "shore_walk",
+      "b_id": "bend_observation",
+      "description": "the west bank walkway connects to the observation platform",
+      "form": "path",
+      "id": "shore_walk__bend_observation",
+      "name": "west bank continuous walkway to bend gauge bank platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sod_slope__gauge_up": {
+      "a_id": "sod_slope",
+      "b_id": "gauge_up",
+      "description": "the grass slope connects to the gauge bank platform",
+      "form": "path",
+      "id": "sod_slope__gauge_up",
+      "name": "sodding slope to upstream gauge bank platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stone_barge__gravel_yard": {
+      "a_id": "stone_barge",
+      "b_id": "gravel_yard",
+      "description": "dedicated transfer interface: only cargo carried on the vessel may be unloaded onto the bank platform; not a pedestrian shortcut",
+      "form": "path",
+      "id": "stone_barge__gravel_yard",
+      "name": "stone barge berth to gravel yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "cargo_transfer_only"
+      ]
+    },
+    "stone_barge__river_run": {
+      "a_id": "stone_barge",
+      "b_id": "river_run",
+      "description": "continuous mid-channel waterway",
+      "form": "path",
+      "id": "stone_barge__river_run",
+      "name": "stone barge berth to river bend mid-channel water",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "boat_only"
+      ]
+    },
+    "stone_dock__loading_water": {
+      "a_id": "stone_dock",
+      "b_id": "loading_water",
+      "description": "water for vessels entering and leaving the dock berth; persons may not walk along this edge",
+      "form": "path",
+      "id": "stone_dock__loading_water",
+      "name": "stone dock to water outside the stone dock",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "boat_only"
+      ]
+    },
+    "stone_yard__stone_dock": {
+      "a_id": "stone_yard",
+      "b_id": "stone_dock",
+      "description": "the material yard leads to the loading bank",
+      "form": "path",
+      "id": "stone_yard__stone_dock",
+      "name": "stone yard to stone dock",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "village_gate__east_field": {
+      "a_id": "village_gate",
+      "b_id": "east_field",
+      "description": "the village east-west passage",
+      "form": "path",
+      "id": "village_gate__east_field",
+      "name": "village gate to east field",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "village_gate__shelter_yard": {
+      "a_id": "village_gate",
+      "b_id": "shelter_yard",
+      "description": "from the village gate into the shelter",
+      "form": "path",
+      "id": "village_gate__shelter_yard",
+      "name": "village gate to shelter",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "village_gate__west_lane": {
+      "a_id": "village_gate",
+      "b_id": "west_lane",
+      "description": "west lane mouth",
+      "form": "path",
+      "id": "village_gate__west_lane",
+      "name": "village gate to west lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watch_shed__gauge_up": {
+      "a_id": "watch_shed",
+      "b_id": "gauge_up",
+      "description": "from the watch shed to the gauge-reading bank platform",
+      "form": "path",
+      "id": "watch_shed__gauge_up",
+      "name": "watch shed to upstream gauge bank platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watch_shed__repair_seg": {
+      "a_id": "watch_shed",
+      "b_id": "repair_seg",
+      "description": "along the crest to the repair work segment",
+      "form": "path",
+      "id": "watch_shed__repair_seg",
+      "name": "watch shed to repair segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_lane__village_houses": {
+      "a_id": "well_lane",
+      "b_id": "village_houses",
+      "description": "household area entrance; when the village road is controlled, only task personnel and roster-verified evacuated or returning villagers may pass",
+      "form": "path",
+      "id": "well_lane__village_houses",
+      "name": "well lane to East Village household area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_entry__shore_walk": {
+      "a_id": "west_entry",
+      "b_id": "shore_walk",
+      "description": "west bank continuous road",
+      "form": "path",
+      "id": "west_entry__shore_walk",
+      "name": "west bank area boundary to west bank continuous walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_lane__return_lane": {
+      "a_id": "west_lane",
+      "b_id": "return_lane",
+      "description": "the west lane connects to the return bypass",
+      "form": "path",
+      "id": "west_lane__return_lane",
+      "name": "west lane to return lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "flood_levee_graph",
+  "type": "graph_connections"
+}

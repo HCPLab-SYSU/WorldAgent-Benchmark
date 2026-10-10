@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Reagents for use at the existing screening point in this round's request for support",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "screen_reagent_store",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Screening point reagent stock",
+  "properties": {
+    "name": "Screening point reagent stock",
+    "purpose": "Reagents for use at the existing screening point in this round's request for support"
+  },
+  "state": {
+    "status": "insufficient"
+  },
+  "type": "item_instance"
+}

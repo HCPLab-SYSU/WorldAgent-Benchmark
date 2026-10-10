@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "经手以灵石换取丹药的执事",
+  "holder": {
+    "id": "alchemy_room",
+    "kind": "second_level_graph"
+  },
+  "id": "alchemy_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "丹房执事",
+  "properties": {
+    "name": "丹房执事",
+    "role": "丹房执事"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

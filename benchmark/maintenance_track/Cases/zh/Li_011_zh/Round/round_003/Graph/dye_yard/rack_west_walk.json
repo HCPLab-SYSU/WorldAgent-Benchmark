@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rack_west_walk",
+  "parent_id": "dye_yard",
+  "name": "架西通道",
+  "description": "二号缸通往晾架和苫棚的转运通道",
+  "q": 2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

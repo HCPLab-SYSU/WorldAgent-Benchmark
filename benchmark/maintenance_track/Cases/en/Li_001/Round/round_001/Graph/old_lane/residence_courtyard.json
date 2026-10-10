@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "residence_courtyard",
+  "parent_id": "old_lane",
+  "name": "Residence front courtyard",
+  "description": "Assembly point between the front and rear houses and the aid point",
+  "q": -1,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_rescue_fan",
+  "name": "实际启动救援送风",
+  "description": "电工在已公开电源滑台远控已就位风机；临时风管必须已接通，不代替浓度实测。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "fan": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际通风机"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "电源滑台的电工"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$fan",
+    "path": "state.status",
+    "value": "救援供风"
+  }
+}

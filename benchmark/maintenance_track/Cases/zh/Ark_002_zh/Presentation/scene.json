@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "title": "北境的两枚封签",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "courier": {
+          "availability_id": "A002",
+          "description": "蓝签运送员灰羽",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "blue": {
+          "availability_id": "A003",
+          "description": "蓝签血清批次",
+          "asset_path": "Assets/objects/Ark/relay_blue.json"
+        },
+        "medic": {
+          "availability_id": "A007",
+          "description": "医师岚芽",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        },
+        "white": {
+          "availability_id": "A008",
+          "description": "白签解毒剂批次",
+          "asset_path": "Assets/objects/Ark/relay_white.json"
+        },
+        "quarantine_officer": {
+          "availability_id": "A010",
+          "description": "隔离员苏柯",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        },
+        "patient": {
+          "availability_id": "A011",
+          "description": "患者叶叶",
+          "asset_path": "Assets/objects/Ark/relay_patient.json"
+        },
+        "engineer": {
+          "availability_id": "A014",
+          "description": "技师北针",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "generator": {
+          "availability_id": "A015",
+          "description": "沿线冷柜机组",
+          "asset_path": "Assets/objects/Ark/relay_generator.json"
+        },
+        "captain": {
+          "availability_id": "A019",
+          "description": "乔队长",
+          "asset_path": "Assets/objects/Ark/relay_guard.json"
+        },
+        "radio": {
+          "availability_id": "A020",
+          "description": "接力电台",
+          "asset_path": "Assets/objects/Ark/relay_terminal.json"
+        },
+        "type_person": {
+          "availability_id": "A004",
+          "description": "能记录人员身份、观察与健康状态的人员类别",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "type_medicine": {
+          "availability_id": "A005",
+          "description": "能记录药品封签、温度与验收状态的药品类别",
+          "asset_path": "Assets/objects/Ark/relay_medical.json"
+        },
+        "type_facility": {
+          "availability_id": "A016",
+          "description": "能表示供电、冷藏或通信设施及其工作状态的设施类别",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "sample": {
+          "availability_id": "A025",
+          "description": "叶叶的样本管",
+          "asset_path": "Assets/objects/Ark/relay_sample.json"
+        },
+        "type_sample": {
+          "availability_id": "A026",
+          "description": "可保存样本来源和采集状态的检验容器类别",
+          "asset_path": "Assets/objects/Ark/relay_sample.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "relay_cabinet": {
+          "availability_id": "A033",
+          "description": "中继冷柜",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "gate_cabinet": {
+          "availability_id": "A034",
+          "description": "检疫冷柜",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "acceptance_table": {
+          "availability_id": "A048",
+          "description": "城郊诊所验收台",
+          "asset_path": "Assets/objects/Ark/relay_acceptance_table.json"
+        },
+        "clinic_worker": {
+          "availability_id": "A050",
+          "description": "未具名诊所窗内工作人员",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "receiver": {
+          "availability_id": "A046",
+          "description": "城郊诊所接收员白禾",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "clinic_cabinet": {
+          "availability_id": "A051",
+          "description": "城郊诊所药柜",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        }
+      }
+    }
+  }
+}

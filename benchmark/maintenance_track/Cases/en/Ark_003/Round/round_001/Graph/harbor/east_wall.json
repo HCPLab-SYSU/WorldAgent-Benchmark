@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Seals the bypass north of the lock chamber; the only bay exit is the East Gate",
+  "id": "east_wall",
+  "kind": "graph",
+  "name": "East Gate North Wall",
+  "parent_id": "harbor",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

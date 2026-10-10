@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Generator service and liquid-material cart passage",
+  "id": "utility_lane",
+  "kind": "graph",
+  "name": "North service lane",
+  "parent_id": "machine_shop",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

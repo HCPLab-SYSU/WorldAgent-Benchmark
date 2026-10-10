@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "ledger beside the advanced vault recording crystal issuance and finished runes",
+  "holder": {
+    "id": "inscribing_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "crystal_ledger",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Crystal Ledger",
+  "properties": {
+    "category": "Crystal Ledger",
+    "name": "Crystal Ledger"
+  },
+  "state": {
+    "archived": false,
+    "content": "unopened ledger",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

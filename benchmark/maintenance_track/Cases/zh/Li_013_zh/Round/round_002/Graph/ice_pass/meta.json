@@ -1,0 +1,30 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "ice_pass",
+  "parent_id": "frostbelt_graph",
+  "name": "冰峡",
+  "description": "西营地、两道并列冰缝和东侧避风洞与雪坡组成的有限峡段",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "snow_entry",
+    "pass_gate",
+    "pass_camp",
+    "west_join",
+    "near_one",
+    "crevasse_one",
+    "far_one",
+    "near_two",
+    "crevasse_two",
+    "far_two",
+    "rift_wall",
+    "east_join",
+    "cave_path",
+    "ice_cave",
+    "wreck_path",
+    "wreck_slope",
+    "ice_shelf",
+    "north_ice"
+  ]
+}

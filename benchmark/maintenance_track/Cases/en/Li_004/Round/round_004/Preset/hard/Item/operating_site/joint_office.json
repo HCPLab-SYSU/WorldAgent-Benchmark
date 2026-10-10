@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Joint-Administration Office; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "co_manage_office",
+    "kind": "second_level_graph"
+  },
+  "id": "joint_office",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Joint-Administration Office",
+  "properties": {
+    "name": "Joint-Administration Office"
+  },
+  "state": {
+    "channel_open": null,
+    "status": "office_not_open"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Entering through the back door leads first to the entrance hall, then via the medical corridor to the emergency room; the back door does not lead directly to the emergency room.",
+  "id": "hospital_rear_lobby",
+  "kind": "graph",
+  "name": "Hospital Back Entrance Hall",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "lobby",
+  "type": "second_level_graph_meta"
+}

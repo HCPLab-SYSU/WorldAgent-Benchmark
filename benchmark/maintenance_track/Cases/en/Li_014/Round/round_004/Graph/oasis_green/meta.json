@@ -1,0 +1,30 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Arrival, handover, acceptance, storage and case-closing area",
+  "id": "oasis_green",
+  "kind": "graph",
+  "name": "Oasis",
+  "parent_id": "dune_caravan_graph",
+  "second_level_graph_ids": [
+    "marker_end",
+    "oasis_approach",
+    "oasis_gate",
+    "palm_rows",
+    "yard_lane",
+    "trade_yard",
+    "storage_lane",
+    "stash_row",
+    "weigh_dune",
+    "tax_lane",
+    "tax_desk",
+    "archive_lane",
+    "archive_box",
+    "guild_lane",
+    "guild_hall",
+    "oasis_pool",
+    "palm_thicket",
+    "warehouse_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

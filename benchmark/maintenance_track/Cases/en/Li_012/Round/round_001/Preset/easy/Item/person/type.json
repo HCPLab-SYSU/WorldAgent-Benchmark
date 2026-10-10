@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "inn staff and craftsmen",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "inn staff and craftsmen",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "actual work phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

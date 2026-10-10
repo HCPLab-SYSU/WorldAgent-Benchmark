@@ -1,0 +1,46 @@
+{
+  "asset_path": null,
+  "description": "所有防洪与救治工作完成后宣布第一轮危机解除；单项写入 state.status",
+  "id": "declare_crisis_controlled",
+  "kind": "logic",
+  "name": "所有防洪与救治工作完成后宣布第一轮危机解除",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "culvert": {
+      "description": "触发时提供的 culvert",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "east_winch": {
+      "description": "触发时提供的 east_winch",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outcome": {
+      "description": "触发时提供的 outcome",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "触发时提供的 patient",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "west_winch": {
+      "description": "触发时提供的 west_winch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$outcome",
+    "target_kind": "item",
+    "value": "round1_safe"
+  }
+}

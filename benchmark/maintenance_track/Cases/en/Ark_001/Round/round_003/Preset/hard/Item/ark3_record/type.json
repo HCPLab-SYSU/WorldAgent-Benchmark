@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The observation, judgment, order, or message content actually written down; an unrecorded initial value is merely an unfinished sentry and cannot substitute for character position and health status",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "ark3_record",
+  "kind": "item",
+  "name": "Investigation records and communication payload",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "Purpose and static identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "text": {
+      "description": "The observation, judgment, order, or message content actually written down; an unrecorded initial value is merely an unfinished sentry and cannot substitute for character position and health status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

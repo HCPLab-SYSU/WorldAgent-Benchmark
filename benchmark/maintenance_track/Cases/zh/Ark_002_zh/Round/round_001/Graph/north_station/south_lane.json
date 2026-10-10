@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_lane",
+  "parent_id": "north_station",
+  "name": "南侧绕路",
+  "description": "沿雪墙绕行的外侧驿道",
+  "q": -1,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

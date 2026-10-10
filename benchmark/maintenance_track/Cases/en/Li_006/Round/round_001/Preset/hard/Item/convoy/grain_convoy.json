@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Main Transport Organization; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "wagon_line",
+    "kind": "second_level_graph"
+  },
+  "id": "grain_convoy",
+  "item_type_id": "convoy",
+  "kind": "item",
+  "name": "Main Transport Organization",
+  "properties": {
+    "name": "Main Transport Organization"
+  },
+  "state": {
+    "count": 0,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "type": "item_instance"
+}

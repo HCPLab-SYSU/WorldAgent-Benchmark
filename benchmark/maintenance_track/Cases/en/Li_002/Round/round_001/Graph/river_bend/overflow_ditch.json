@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "onshore diversion ditch construction mouth; personnel work on the bank and do not stand in the river water",
+  "id": "overflow_ditch",
+  "kind": "graph",
+  "name": "diversion ditch mouth",
+  "parent_id": "river_bend",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

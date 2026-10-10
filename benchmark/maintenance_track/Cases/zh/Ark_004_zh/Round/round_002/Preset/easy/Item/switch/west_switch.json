@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_switch",
+  "item_type_id": "switch",
+  "name": "西闸",
+  "description": "独立西供电闸",
+  "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+  "properties": {},
+  "state": {
+    "engaged": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  }
+}

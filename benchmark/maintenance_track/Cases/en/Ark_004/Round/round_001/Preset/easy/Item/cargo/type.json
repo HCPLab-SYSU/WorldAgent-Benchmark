@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_component.json",
+  "description": "Physical spare that can be collected, carried, handed over and installed",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "antenna"
+    ],
+    "mode": "required"
+  },
+  "id": "cargo",
+  "kind": "item",
+  "name": "Repair Supplies",
+  "properties": {},
+  "state": {
+    "released": {
+      "description": "Stock released",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

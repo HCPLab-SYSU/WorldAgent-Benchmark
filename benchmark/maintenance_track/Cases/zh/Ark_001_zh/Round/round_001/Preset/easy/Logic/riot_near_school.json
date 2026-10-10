@@ -1,0 +1,15 @@
+{
+  "description": "贫民区冲突蔓延到学校附近，写入周边威胁状态。",
+  "id": "riot_near_school",
+  "kind": "logic",
+  "name": "骚乱蔓延学校周边",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "school_perimeter",
+    "target_kind": "item",
+    "value": "riots_nearby"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "light_water_root",
+  "name": "水灵光实际亮起",
+  "description": "水灵光实际亮起；仅实施本项单路径写入，不代替到达或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际作用对象 的实际状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.water_light",
+    "value": true
+  }
+}

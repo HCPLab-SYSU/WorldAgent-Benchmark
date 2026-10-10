@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Auxiliary machine room around the control room; does not change the control room's power supply status.",
+  "id": "industry_service_annex",
+  "kind": "graph",
+  "name": "Control Zone Auxiliary Machine Room",
+  "parent_id": "industrial_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

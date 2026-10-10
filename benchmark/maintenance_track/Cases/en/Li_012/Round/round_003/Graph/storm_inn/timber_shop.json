@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "timber shop; the physical object is located in this cell",
+  "id": "timber_shop",
+  "kind": "graph",
+  "name": "timber shop",
+  "parent_id": "storm_inn",
+  "q": -6,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

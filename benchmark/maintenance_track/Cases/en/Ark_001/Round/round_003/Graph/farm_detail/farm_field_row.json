@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Old experimental field beds outside the yard; no new search-and-recover requirements are to be introduced.",
+  "id": "farm_field_row",
+  "kind": "graph",
+  "name": "experimental field beds within the station",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

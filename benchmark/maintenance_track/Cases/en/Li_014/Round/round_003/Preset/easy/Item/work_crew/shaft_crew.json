@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Culvert Support Crew; the same real identity as described in every Round",
+  "holder": {
+    "id": "culvert_hole",
+    "kind": "second_level_graph"
+  },
+  "id": "shaft_crew",
+  "item_type_id": "work_crew",
+  "kind": "item",
+  "name": "Culvert Support Crew",
+  "properties": {
+    "name": "Culvert Support Crew",
+    "task": "Culvert Support Crew"
+  },
+  "state": {
+    "phase": "idle",
+    "ready": true
+  },
+  "type": "item_instance"
+}

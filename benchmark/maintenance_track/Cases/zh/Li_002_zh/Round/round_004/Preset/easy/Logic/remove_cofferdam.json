@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "remove_cofferdam",
+  "name": "开始围井拆除",
+  "description": "现场抢险队仅开始围井拆除；不包括完成或转场",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行现场行为的人员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "施工中"
+  }
+}

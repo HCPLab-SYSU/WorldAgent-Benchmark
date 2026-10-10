@@ -1,0 +1,199 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grain_route_graph",
+  "connections": {
+    "ford_south__clear_gap": {
+      "id": "ford_south__clear_gap",
+      "a_id": "ford_south",
+      "b_id": "clear_gap",
+      "form": "path",
+      "name": "ford_south 至 clear_gap",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clear_gap__ferry_raft": {
+      "id": "clear_gap__ferry_raft",
+      "a_id": "clear_gap",
+      "b_id": "ferry_raft",
+      "form": "path",
+      "name": "clear_gap 至 ferry_raft",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_north__stack_lane": {
+      "id": "ford_north__stack_lane",
+      "a_id": "ford_north",
+      "b_id": "stack_lane",
+      "form": "path",
+      "name": "ford_north 至 stack_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_lane__ford_stack": {
+      "id": "stack_lane__ford_stack",
+      "a_id": "stack_lane",
+      "b_id": "ford_stack",
+      "form": "path",
+      "name": "stack_lane 至 ford_stack",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_stack__medic_point_f": {
+      "id": "ford_stack__medic_point_f",
+      "a_id": "ford_stack",
+      "b_id": "medic_point_f",
+      "form": "path",
+      "name": "ford_stack 至 medic_point_f",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_south__fight_line": {
+      "id": "ford_south__fight_line",
+      "a_id": "ford_south",
+      "b_id": "fight_line",
+      "form": "path",
+      "name": "ford_south 至 fight_line",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fight_line__ambush_bluff": {
+      "id": "fight_line__ambush_bluff",
+      "a_id": "fight_line",
+      "b_id": "ambush_bluff",
+      "form": "path",
+      "name": "fight_line 至 ambush_bluff",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_south__wreck_row": {
+      "id": "ford_south__wreck_row",
+      "a_id": "ford_south",
+      "b_id": "wreck_row",
+      "form": "path",
+      "name": "ford_south 至 wreck_row",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ferry_raft__river_near": {
+      "id": "ferry_raft__river_near",
+      "a_id": "ferry_raft",
+      "b_id": "river_near",
+      "form": "waterway",
+      "name": "ferry_raft 至 river_near",
+      "description": "同区相邻路段",
+      "tags": [
+        "raft_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_near__river_mid": {
+      "id": "river_near__river_mid",
+      "a_id": "river_near",
+      "b_id": "river_mid",
+      "form": "waterway",
+      "name": "river_near 至 river_mid",
+      "description": "同区相邻路段",
+      "tags": [
+        "raft_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_mid__river_far": {
+      "id": "river_mid__river_far",
+      "a_id": "river_mid",
+      "b_id": "river_far",
+      "form": "waterway",
+      "name": "river_mid 至 river_far",
+      "description": "同区相邻路段",
+      "tags": [
+        "raft_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_far__ford_north": {
+      "id": "river_far__ford_north",
+      "a_id": "river_far",
+      "b_id": "ford_north",
+      "form": "waterway",
+      "name": "river_far 至 ford_north",
+      "description": "同区相邻路段",
+      "tags": [
+        "raft_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "river_mid__river_sink": {
+      "id": "river_mid__river_sink",
+      "a_id": "river_mid",
+      "b_id": "river_sink",
+      "form": "accident",
+      "name": "river_mid 至 river_sink",
+      "description": "同区相邻路段",
+      "tags": [
+        "sunk_objects_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "marker_row__ford_south": {
+      "id": "marker_row__ford_south",
+      "a_id": "marker_row",
+      "b_id": "ford_south",
+      "form": "path",
+      "name": "marker_row 至 ford_south",
+      "description": "区域边界接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "整合残部准备抬入地窖的伤员；不强制等同于随后全部收容伤兵",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_wounded",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "地窖转移伤员",
+  "properties": {
+    "name": "地窖转移伤员",
+    "role": "整合伤员"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "wounded",
+    "screening": "not_applicable"
+  },
+  "type": "item_instance"
+}

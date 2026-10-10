@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "equipment entity kind in the workshop-lighting case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "equipment",
+  "kind": "item",
+  "name": "equipment",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "the current status of status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fresh_receipt",
+  "item_type_id": "document",
+  "name": "新回执",
+  "description": "待接收本次密件回执的独立载体，正文初始未填写；批次说明不是已接收到达，也不代替核验",
+  "asset_path": "Assets/objects/Ark/relay_station_receipt.json",
+  "properties": {
+    "batch": "current-order"
+  },
+  "state": {
+    "content": "未填写",
+    "sealed": false,
+    "sent": false,
+    "archived": false,
+    "recognized": false,
+    "quarantined": false,
+    "verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "telegraph"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "rescue team muster and command ground",
+  "id": "muster_yard",
+  "kind": "graph",
+  "name": "Muster Yard",
+  "parent_id": "portal_camp",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "camp",
+  "type": "second_level_graph_meta"
+}

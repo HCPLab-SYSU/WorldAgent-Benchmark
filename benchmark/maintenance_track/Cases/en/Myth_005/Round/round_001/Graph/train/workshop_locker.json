@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Side room of the workshop car; entered only from the front aisle",
+  "id": "workshop_locker",
+  "kind": "graph",
+  "name": "Tool cabinet room",
+  "parent_id": "train",
+  "q": -23,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

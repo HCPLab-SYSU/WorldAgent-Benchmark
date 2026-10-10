@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "主干道接驳位置以外的路肩，仍在护栏外侧。",
+  "id": "square_arterial_shoulder",
+  "kind": "graph",
+  "name": "主干道路肩",
+  "parent_id": "square_detail",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

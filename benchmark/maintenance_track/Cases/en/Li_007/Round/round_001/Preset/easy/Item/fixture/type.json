@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "manor fixture type in the Moorlight Manor case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "fixture",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "sealed": {
+      "description": "current state of sealed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "status": {
+      "description": "current state of status ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

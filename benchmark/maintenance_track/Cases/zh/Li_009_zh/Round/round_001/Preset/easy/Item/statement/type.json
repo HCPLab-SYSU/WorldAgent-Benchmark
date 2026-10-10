@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "statement",
+  "name": "独立口供文书",
+  "description": "独立口供文书",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原陈述和补充陈述"
+    },
+    "verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "有对应独立证据的核验结论"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

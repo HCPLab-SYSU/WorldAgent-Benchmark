@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Deep water west of the shallows; cannot be forded or entered by this case's rafts or boats",
+  "id": "deep_river_west",
+  "kind": "graph",
+  "name": "Deep Rapid Channel East Section",
+  "parent_id": "grey_ford",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

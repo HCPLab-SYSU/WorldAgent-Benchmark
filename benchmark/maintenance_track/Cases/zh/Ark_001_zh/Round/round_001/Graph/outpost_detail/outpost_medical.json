@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "前哨内的医疗准备空间，不预置额外医疗成果。",
+  "id": "outpost_medical",
+  "kind": "graph",
+  "name": "前哨医疗准备间",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

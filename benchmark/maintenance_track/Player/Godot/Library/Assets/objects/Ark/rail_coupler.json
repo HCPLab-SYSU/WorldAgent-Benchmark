@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "winch",
+  "sprite": null,
+  "tint": "#8298AA",
+  "priority": 52,
+  "state_overlays": [
+    {
+      "field": "inspection",
+      "equals": null,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stock",
+  "name": "实际粮石或箭支库存",
+  "description": "实际粮石或箭支库存；单一身份，holder是唯一位置事实，不保存人数位置重复索引",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立实体名称"
+    }
+  },
+  "state": {
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "该对象的实际数量"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

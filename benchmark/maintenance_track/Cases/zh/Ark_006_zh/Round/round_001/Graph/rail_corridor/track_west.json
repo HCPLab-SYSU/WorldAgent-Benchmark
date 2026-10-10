@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "track_west",
+  "parent_id": "rail_corridor",
+  "name": "外缘西轨段",
+  "description": "出场后第一段露天钢轨",
+  "q": 0,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

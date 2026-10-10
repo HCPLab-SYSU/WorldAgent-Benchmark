@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "ten units of retained caravan cargo; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "cargo_cart",
+    "kind": "item"
+  },
+  "id": "cargo_keep",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "ten units of retained caravan cargo",
+  "properties": {
+    "name": "ten units of retained caravan cargo"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 10
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medic",
+  "item_type_id": "person",
+  "name": "队医",
+  "description": "队医；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "队医"
+  },
+  "state": {},
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/medic.json"
+}

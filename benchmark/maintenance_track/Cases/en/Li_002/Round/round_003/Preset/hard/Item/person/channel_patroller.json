@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "channel patroller with an independent position and state",
+  "holder": {
+    "id": "pump_house",
+    "kind": "second_level_graph"
+  },
+  "id": "channel_patroller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "channel patroller",
+  "properties": {
+    "name": "channel patroller",
+    "role": "channel patroller"
+  },
+  "state": {
+    "status": "standing by"
+  },
+  "type": "item_instance"
+}

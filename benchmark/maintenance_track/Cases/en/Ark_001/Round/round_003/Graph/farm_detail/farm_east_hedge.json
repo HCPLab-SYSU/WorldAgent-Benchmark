@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "Fence edge outside the shrub; must not replace the location of the intact radio.",
+  "id": "farm_east_hedge",
+  "kind": "graph",
+  "name": "fence edge on the east side of the farm station",
+  "parent_id": "farm_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

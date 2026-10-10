@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A single interviewer ends his or her own independent interview record window",
+  "id": "end_interview",
+  "kind": "logic",
+  "name": "End independent interview record",
+  "trigger_inputs": {
+    "person": {
+      "description": "The interviewer who ends the record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.interviewing",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_cargo_in_hospital_cabinet",
+  "name": "药箱交入医院药柜",
+  "description": "持药人员把已携到医院药柜旁的原药箱交入同地药柜；只改变药箱的直接持有关系，领取、下艇和携行分别记录，不隐含检验或正式接收入库",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "当时持有药箱并在药柜旁完成交接的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被交入医院药柜的原药箱"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收原药箱的医院药柜"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$cabinet"
+    }
+  }
+}

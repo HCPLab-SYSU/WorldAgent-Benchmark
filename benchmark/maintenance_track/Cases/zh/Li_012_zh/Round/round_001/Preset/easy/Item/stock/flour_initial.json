@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "flour_initial",
+  "item_type_id": "stock",
+  "name": "首夜面粉三十份",
+  "description": "首夜面粉三十份；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "首夜面粉三十份"
+  },
+  "state": {
+    "quantity": 30,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kitchen"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

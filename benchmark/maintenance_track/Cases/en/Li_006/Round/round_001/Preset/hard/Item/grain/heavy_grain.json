@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Heavy-Wagon Grain Batch, 40 dan; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "heavy_grain",
+  "item_type_id": "grain",
+  "kind": "item",
+  "name": "Heavy-Wagon Grain Batch, 40 dan",
+  "properties": {
+    "name": "Heavy-Wagon Grain Batch, 40 dan"
+  },
+  "state": {
+    "phase": "unissued",
+    "quantity": 40
+  },
+  "type": "item_instance"
+}

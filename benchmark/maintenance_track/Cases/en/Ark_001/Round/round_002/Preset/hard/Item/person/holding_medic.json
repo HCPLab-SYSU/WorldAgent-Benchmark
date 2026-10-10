@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "Operator providing medical care in Chernobog; must enter the containment point only after authorization, and must not take away persons under interrogation",
+  "holder": {
+    "id": "hospital",
+    "kind": "second_level_graph"
+  },
+  "id": "holding_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Containment point medical operator",
+  "properties": {
+    "name": "Containment point medical operator",
+    "role": "medical operator"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

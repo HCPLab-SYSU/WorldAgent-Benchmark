@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "broadcast_summary",
+  "name": "从终端发布获准副本摘要",
+  "description": "实际完成此前已开始的副本摘要发送；只保存发送完成标志，已发送的本次具体摘要保留在触发日志，不代替此前接收、副本许可或眠的松键。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作对象"
+    },
+    "source": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "终端收到的获准扫描副本"
+    },
+    "summary": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次已经完整发送的获准副本摘要，留在实际发送日志中"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.published",
+    "value": true
+  }
+}

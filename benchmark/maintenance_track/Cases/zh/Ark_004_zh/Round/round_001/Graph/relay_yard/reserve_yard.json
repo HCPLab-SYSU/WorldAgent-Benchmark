@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reserve_yard",
+  "parent_id": "relay_yard",
+  "name": "备用场",
+  "description": "库后路线上的备用物资通行场地，靠供电房一侧留有东西两组独立的储备电池充电位",
+  "q": 1,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

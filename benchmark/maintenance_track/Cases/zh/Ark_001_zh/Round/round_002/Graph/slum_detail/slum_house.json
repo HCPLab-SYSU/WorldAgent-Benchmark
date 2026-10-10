@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "逐户搜查的一个代表住户；原文未限定总户数。",
+  "id": "slum_house",
+  "kind": "graph",
+  "name": "搜查住宅甲",
+  "parent_id": "slum_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "representative_house"
+  ],
+  "terrain": "residence",
+  "type": "second_level_graph_meta"
+}

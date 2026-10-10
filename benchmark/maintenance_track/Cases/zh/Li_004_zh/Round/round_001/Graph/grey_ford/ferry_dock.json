@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ferry_dock",
+  "parent_id": "grey_ford",
+  "name": "渡口岸头",
+  "description": "东侧渡口管理与停靠位，中央进岸需两栅俱通",
+  "q": 1,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

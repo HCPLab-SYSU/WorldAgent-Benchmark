@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "hall floor; the physical object is located in this cell",
+  "id": "dining_hall",
+  "kind": "graph",
+  "name": "hall floor",
+  "parent_id": "storm_inn",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

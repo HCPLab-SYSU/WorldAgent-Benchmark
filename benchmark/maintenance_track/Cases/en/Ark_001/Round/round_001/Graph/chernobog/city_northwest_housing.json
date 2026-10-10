@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A residential yard bordering the northern ring road.",
+  "id": "city_northwest_housing",
+  "kind": "graph",
+  "name": "Northwest residential yard",
+  "parent_id": "chernobog",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

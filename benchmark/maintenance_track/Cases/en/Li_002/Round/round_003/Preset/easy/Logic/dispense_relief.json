@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "issue the determined relief supplies from the shelter inventory and write the balance after deduction; the original stock of 176 should reach 0 once fully distributed, and the inventory change together with the operation record proves distribution",
+  "id": "dispense_relief",
+  "kind": "logic",
+  "name": "actually distribute shelter relief supplies",
+  "trigger_inputs": {
+    "quantity": {
+      "description": "the balance after this actual receipt or payment, not an arbitrary number",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "target": {
+      "description": "inventory or batch written in a single operation",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$quantity"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "paved space beside the maintenance passage; does not connect to the in-store scenery-rack aisle",
+  "id": "packing",
+  "kind": "graph",
+  "name": "maintenance rest spot",
+  "parent_id": "scenery",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "北门与工业带之间的日常居民街坊，未预置住民行动。",
+  "id": "city_north_housing",
+  "kind": "graph",
+  "name": "北部住宅街坊",
+  "parent_id": "chernobog",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

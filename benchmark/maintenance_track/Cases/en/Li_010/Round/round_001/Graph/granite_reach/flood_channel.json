@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "deep channel cut by the flood, impassable without a bridge",
+  "id": "flood_channel",
+  "kind": "graph",
+  "name": "Flood Channel",
+  "parent_id": "granite_reach",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "obstacle"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

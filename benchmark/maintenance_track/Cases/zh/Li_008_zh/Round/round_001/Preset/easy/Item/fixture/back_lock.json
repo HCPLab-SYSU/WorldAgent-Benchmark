@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "back_lock",
+  "item_type_id": "fixture",
+  "name": "后门锁及门闩",
+  "description": "后门外可观察的锁及门闩，保留潮夜后实际撬痕，尚待勘验",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "后门锁及门闩",
+    "capacity": null
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "back_gate"
+  }
+}

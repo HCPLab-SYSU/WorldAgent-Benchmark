@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Checks a state or record that has already occurred; the specific basis and conclusion stay in the trigger and the target is not modified. Dispatch verification may rely on actual logs or genuine reports; on-site door confirmation still requires a person beside the door.",
+  "id": "confirm_results",
+  "kind": "logic",
+  "name": "Verify an actual state or acceptance result",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the verifier this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the specific result and basis verified this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "subjects": {
+      "description": "the objects actually verified this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,15 @@
+{
+  "description": "北门军警实际组织密集还击，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_north_dense_fire",
+  "kind": "logic",
+  "name": "北门军警实际组织密集还击",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_fire",
+    "target_kind": "item",
+    "value": "dense"
+  },
+  "asset_path": null
+}

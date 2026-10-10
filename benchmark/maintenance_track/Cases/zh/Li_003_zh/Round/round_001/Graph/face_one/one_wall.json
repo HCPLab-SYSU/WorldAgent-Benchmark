@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "one_wall",
+  "parent_id": "face_one",
+  "name": "一号面侧岩壁",
+  "description": "不可穿过的岩壁边界",
+  "q": 2,
+  "r": 1,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

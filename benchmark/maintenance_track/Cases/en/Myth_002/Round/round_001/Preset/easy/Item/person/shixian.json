@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "rear-corridor gatekeeper, familiar with the freight-lift route",
+  "holder": {
+    "id": "passage",
+    "kind": "second_level_graph"
+  },
+  "id": "shixian",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Shi Xian",
+  "properties": {
+    "role": "gatekeeper"
+  },
+  "state": {
+    "conclusion": null,
+    "condition": "ready",
+    "statement": null
+  },
+  "type": "item_instance"
+}

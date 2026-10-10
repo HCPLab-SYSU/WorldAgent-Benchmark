@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A character, vehicle, or item actually performs a spatial movement, changing its holder to the target secondary tile. One trigger only represents this movement, not the completion of the entire route or subsequent tasks. Whether it arrives from the current location along a passable direct Connection is checked by the evaluation; Engine does not reject narratively invalid movement.",
+  "id": "move_to_cell",
+  "kind": "logic",
+  "name": "Move along a connection to an adjacent location",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The target second-tier tile of this single hop",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "The character, vehicle, or item that actually moves",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

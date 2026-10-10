@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "culvert_support",
+  "item_type_id": "site_landmark",
+  "name": "涵洞支架",
+  "description": "涵洞支架；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "涵洞支架",
+    "kind": "涵洞支架"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "weak"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "culvert_hole"
+  }
+}

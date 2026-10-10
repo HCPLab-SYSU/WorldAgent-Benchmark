@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "buried_goods",
+  "item_type_id": "cargo_load",
+  "name": "沙埋杂货",
+  "description": "沙埋杂货；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "沙埋杂货",
+    "goods": "杂货",
+    "count": 2
+  },
+  "state": {
+    "status": "buried"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "buried_row"
+  }
+}

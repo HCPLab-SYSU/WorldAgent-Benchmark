@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "The duty officer at the control tower who issued the clearance order, received the document clue, and decided to expand the search",
+  "holder": {
+    "id": "command_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "r2_tower_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Control tower duty officer",
+  "properties": {
+    "name": "Control tower duty officer",
+    "role": "Control tower officer"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

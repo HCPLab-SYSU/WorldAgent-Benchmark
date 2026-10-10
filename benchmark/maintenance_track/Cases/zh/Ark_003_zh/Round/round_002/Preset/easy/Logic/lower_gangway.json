@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "lower_gangway",
+  "name": "放下跳板",
+  "description": "放下指定艇的跳板；不让乘客自动登艇",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被操作的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$boat",
+    "path": "state.gangway",
+    "value": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "exterior_seals",
+  "item_type_id": "exhibit",
+  "name": "连接平台本车封车原记录",
+  "description": "连接平台本车封车原记录，待实际检查",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": "连接平台本车封车原记录，待实际检查"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vestibule"
+  }
+}

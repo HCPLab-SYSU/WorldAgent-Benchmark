@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The detail entry for the Lungmen Guard Department as a whole, leading only to the forecourt in front of the main gate.",
+  "id": "lg_hq_entry",
+  "kind": "graph",
+  "name": "Lungmen Guard Department Main Gate Forecourt",
+  "parent_id": "lg_hq_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

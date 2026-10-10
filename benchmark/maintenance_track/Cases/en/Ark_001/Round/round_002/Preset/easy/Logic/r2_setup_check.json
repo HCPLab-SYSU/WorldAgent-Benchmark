@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "On-site military police activate the designated checkpoint and begin verification; the checkpoint used must match the actual location, recording the checking status does not automatically intercept or move any specific personnel.",
+  "id": "r2_setup_check",
+  "kind": "logic",
+  "name": "Establish and activate a checkpoint",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "Military police conducting the checkpoint verification",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "post": {
+      "description": "Checkpoint facility",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$post",
+    "target_kind": "item",
+    "value": "checking"
+  }
+}

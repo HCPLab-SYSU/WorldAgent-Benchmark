@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_sterilization",
+  "name": "开始灭菌",
+  "description": "行动者启动一处污染床的封闭灭菌阶段。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "sterilizing"
+  }
+}
+

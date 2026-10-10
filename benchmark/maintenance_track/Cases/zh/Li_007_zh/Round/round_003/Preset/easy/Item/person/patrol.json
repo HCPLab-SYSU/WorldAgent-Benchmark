@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "庄园巡役，本轮首次可用时已在渡口，尚未设伏",
+  "holder": {
+    "id": "ferry_wharf",
+    "kind": "second_level_graph"
+  },
+  "id": "patrol",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "巡役",
+  "properties": {
+    "name": "巡役",
+    "role": "巡役"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

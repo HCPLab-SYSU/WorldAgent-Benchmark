@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "passage",
+  "parent_id": "understage",
+  "name": "后廊",
+  "description": "后送轨道穿过的工作廊道，后部机最初设于此；后送线有本地点动操作位，操作者可在此控制箱车逐段运动",
+  "q": 2,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

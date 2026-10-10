@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "A set of locks at the store-room entrance, different from the cellar lock.",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "cellar_store",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Store-Room Lock",
+  "properties": {
+    "name": "Store Room Cellar"
+  },
+  "state": {
+    "sealed": false,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

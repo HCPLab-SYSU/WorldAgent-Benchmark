@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "前哨入口内侧的车棚，不新增车辆对象。",
+  "id": "outpost_garage",
+  "kind": "graph",
+  "name": "前哨车棚",
+  "parent_id": "outpost_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

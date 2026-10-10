@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "伯爵的侄子",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "nephew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "侄子",
+  "properties": {
+    "name": "侄子",
+    "role": "庄园亲属"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

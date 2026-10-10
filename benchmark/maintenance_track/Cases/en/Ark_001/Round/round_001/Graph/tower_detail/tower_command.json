@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The place for issuing orders, receiving reports, comparing intelligence, and holding meetings.",
+  "id": "tower_command",
+  "kind": "graph",
+  "name": "Command and meeting room",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "command",
+  "type": "second_level_graph_meta"
+}

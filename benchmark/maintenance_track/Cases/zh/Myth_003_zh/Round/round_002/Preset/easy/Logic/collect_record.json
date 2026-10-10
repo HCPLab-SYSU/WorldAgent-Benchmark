@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_record",
+  "name": "领取证据载体",
+  "description": "从现场领取一份载体，使该载体由领取者携带；不自动移动领取者",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取人员"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取的一份载体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$person"
+    }
+  }
+}

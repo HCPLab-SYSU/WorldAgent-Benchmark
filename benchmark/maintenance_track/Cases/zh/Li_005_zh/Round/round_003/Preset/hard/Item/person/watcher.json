@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "watcher",
+  "item_type_id": "person",
+  "name": "观闸哨",
+  "description": "观闸哨；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "观闸哨"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shore_path"
+  }
+}

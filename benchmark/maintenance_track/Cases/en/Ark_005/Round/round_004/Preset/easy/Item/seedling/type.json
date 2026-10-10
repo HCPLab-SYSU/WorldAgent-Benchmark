@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+  "description": "An independent group of seedlings from the original tray",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "tray"
+    ],
+    "mode": "required"
+  },
+  "id": "seedling",
+  "kind": "item",
+  "name": "Seedling Group",
+  "properties": {
+    "source_tray": {
+      "description": "The original tray this seedling group belongs to",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "state": {
+    "emerged": {
+      "description": "Whether the seedlings have actually emerged",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "health": {
+      "description": "Independent seedling inspection conclusion; unknown before inspection",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source_verified": {
+      "description": "Whether the seedling receiver has separately verified the original source for this group",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

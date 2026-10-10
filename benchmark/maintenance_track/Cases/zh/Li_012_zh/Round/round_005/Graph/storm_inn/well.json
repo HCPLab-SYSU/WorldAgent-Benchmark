@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "well",
+  "parent_id": "storm_inn",
+  "name": "井边取水位",
+  "description": "井边取水位；实物在本格定位",
+  "q": 6,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "announce_arrival",
+  "name": "通报接力到齐",
+  "description": "调度员向指定诊所接收员实际通报两名携药者到齐；不包含交柜或验收。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于通报的电台"
+    },
+    "receiver": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收通报的工作人员"
+    }
+  },
+  "write": null
+}

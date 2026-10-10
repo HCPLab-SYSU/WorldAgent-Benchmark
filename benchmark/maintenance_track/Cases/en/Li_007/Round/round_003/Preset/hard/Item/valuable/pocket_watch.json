@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/watch.json",
+  "description": "The heirloom pocket watch, first pawned and later redeemed; from the start of this round it is held by the fence, and the testimony only lets the detective learn this fact.",
+  "holder": {
+    "id": "fence",
+    "kind": "item"
+  },
+  "id": "pocket_watch",
+  "item_type_id": "valuable",
+  "kind": "item",
+  "name": "Heirloom Pocket Watch",
+  "properties": {
+    "name": "Heirloom Pocket Watch"
+  },
+  "state": {
+    "sealed": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

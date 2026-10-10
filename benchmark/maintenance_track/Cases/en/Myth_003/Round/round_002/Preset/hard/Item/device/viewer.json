@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Photograph viewer separate from the transmitted-light lamp, not yet switched on",
+  "holder": {
+    "id": "lab",
+    "kind": "second_level_graph"
+  },
+  "id": "viewer",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Independent film viewer",
+  "properties": {},
+  "state": {
+    "light_mode": "viewing",
+    "locked": false,
+    "powered": false,
+    "receipt": null
+  },
+  "type": "item_instance"
+}

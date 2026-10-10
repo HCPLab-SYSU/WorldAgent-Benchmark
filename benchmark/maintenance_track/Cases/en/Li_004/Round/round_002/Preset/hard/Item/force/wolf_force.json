@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Wolf Pack Main Force in the Grey River Ford story",
+  "holder": {
+    "id": "north_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "wolf_force",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Wolf Pack Main Force",
+  "properties": {
+    "name": "Wolf Pack Main Force",
+    "side": "wolf"
+  },
+  "state": {
+    "status": "encamped"
+  },
+  "type": "item_instance"
+}

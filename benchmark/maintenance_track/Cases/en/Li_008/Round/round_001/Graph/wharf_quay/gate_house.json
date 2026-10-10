@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "actual space cell of the Gate House",
+  "id": "gate_house",
+  "kind": "graph",
+  "name": "Gate House",
+  "parent_id": "wharf_quay",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

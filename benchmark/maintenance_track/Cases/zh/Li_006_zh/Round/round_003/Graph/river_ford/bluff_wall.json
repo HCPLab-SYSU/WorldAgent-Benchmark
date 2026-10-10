@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "bluff_wall",
+  "parent_id": "river_ford",
+  "name": "伏兵台外陡崖",
+  "description": "伏兵台外陡崖的实际空间地块",
+  "q": -2,
+  "r": -1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

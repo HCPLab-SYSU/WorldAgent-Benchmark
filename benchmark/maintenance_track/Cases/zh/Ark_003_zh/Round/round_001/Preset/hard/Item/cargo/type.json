@@ -1,0 +1,46 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cargo",
+  "name": "防水药箱",
+  "description": "有独立身份的原药箱，可封装和移交",
+  "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    }
+  },
+  "state": {
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "防水外套是否封妥"
+    },
+    "wet": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "海水是否已浸入"
+    },
+    "inspection": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际检查封签与浸水所得记录"
+    },
+    "accepted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "医院是否正式接收"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "boat",
+      "storage"
+    ]
+  }
+}

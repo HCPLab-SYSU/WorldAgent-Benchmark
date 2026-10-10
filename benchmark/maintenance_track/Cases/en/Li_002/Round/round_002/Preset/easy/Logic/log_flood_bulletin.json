@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the flood peak bulletin receipt into the bulletin book; a single write to state.content",
+  "id": "log_flood_bulletin",
+  "kind": "logic",
+  "name": "register flood bulletin",
+  "trigger_inputs": {
+    "bulletin": {
+      "description": "the bulletin provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$bulletin",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

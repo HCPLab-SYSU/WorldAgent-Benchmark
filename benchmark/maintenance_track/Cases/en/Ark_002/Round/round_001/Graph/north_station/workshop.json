@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "workshop",
+  "parent_id": "north_station",
+  "name": "Workshop",
+  "description": "Holds the faulty generator and the pre-stored spare fuse",
+  "q": -1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Garrison Deployment Register; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "garrison_team",
+    "kind": "item"
+  },
+  "id": "guard_plan",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Garrison Deployment Register",
+  "properties": {
+    "name": "Garrison Deployment Register"
+  },
+  "state": {
+    "content": "no entry yet",
+    "phase": "blank"
+  },
+  "type": "item_instance"
+}

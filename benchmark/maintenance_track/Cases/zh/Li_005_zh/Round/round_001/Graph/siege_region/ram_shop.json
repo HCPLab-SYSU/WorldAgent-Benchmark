@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ram_shop",
+  "parent_id": "siege_region",
+  "name": "独立造车坊",
+  "description": "独立造车坊；有限地图中的实际地块",
+  "q": -6,
+  "r": 1,
+  "terrain": "hall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

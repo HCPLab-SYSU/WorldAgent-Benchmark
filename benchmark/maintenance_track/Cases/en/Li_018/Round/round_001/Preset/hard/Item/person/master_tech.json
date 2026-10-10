@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Master technician in the workshop-lighting story",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "master_tech",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Master technician",
+  "properties": {
+    "name": "Master technician",
+    "role": "Master service technician"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "where the jewel box and the original key ring are kept",
+  "id": "study",
+  "kind": "graph",
+  "name": "Study",
+  "parent_id": "moor_estate",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "indoor"
+  ],
+  "terrain": "indoor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Copy the text or directional information of an existing carrier onto an independent working carrier, completing exactly one reproduction",
+  "id": "copy_record",
+  "kind": "logic",
+  "name": "Copy a working duplicate",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The copier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The content actually copied this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "copy": {
+      "description": "Independent working carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "The original information source",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.copy_text",
+    "target_id": "$copy",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

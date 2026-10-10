@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "First Evacuation Stretcher Squad; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "infirmary",
+    "kind": "second_level_graph"
+  },
+  "id": "rescue1",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "First Evacuation Stretcher Squad",
+  "properties": {
+    "name": "First Evacuation Stretcher Squad"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

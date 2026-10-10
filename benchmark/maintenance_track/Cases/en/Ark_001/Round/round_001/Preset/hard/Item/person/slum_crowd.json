@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Infected crowd gathered through agitation; a different identity from the agitator and the military police maintaining order.",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "slum_crowd",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Infected gathered at the old water tower",
+  "properties": {
+    "name": "Infected gathered at the old water tower",
+    "role": "Infected crowd"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

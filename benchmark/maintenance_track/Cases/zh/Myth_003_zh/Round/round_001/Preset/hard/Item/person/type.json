@@ -1,0 +1,51 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "档案调查人员",
+  "description": "独立身份、所在地、持续工作和供述",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否持续看护涉案契据纸页；其他独立记录由各核验人保管"
+    },
+    "interviewing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "独立访谈记录窗口是否开启"
+    },
+    "searching": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "独立档案查阅是否进行中"
+    },
+    "comparing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "物证比对工作是否进行中"
+    },
+    "statement": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "当事人的原始说法"
+    },
+    "verification": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "对已有说法的待核、获外证支持或否定的认识，原说法及历史版本仍保留"
+    },
+    "archiving": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本人本路材料归档过程是否进行中，与原纸看护不同"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

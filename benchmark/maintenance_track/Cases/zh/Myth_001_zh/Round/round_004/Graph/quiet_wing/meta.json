@@ -1,0 +1,24 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "quiet_wing",
+  "parent_id": "thirteenth_chime",
+  "name": "静区与后厨",
+  "description": "设独立门厅的书房餐厅、修复间及服务环路，边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "quiet_entry",
+    "quiet_hall",
+    "study_ante",
+    "study",
+    "repair_room",
+    "quiet_wall",
+    "service_turn",
+    "dining",
+    "kitchen",
+    "dining_ante",
+    "pantry",
+    "service_yard"
+  ]
+}

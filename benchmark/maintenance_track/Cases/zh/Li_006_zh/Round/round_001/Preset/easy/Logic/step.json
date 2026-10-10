@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "step",
+  "name": "沿一条相邻通路移动或同地离载",
+  "description": "沿一条相邻通路移动或同地离载；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一移动者"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "相邻目的格，或离载时同地格"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  },
+  "asset_path": null
+}

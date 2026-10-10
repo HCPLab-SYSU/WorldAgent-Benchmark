@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "store_finished",
+  "name": "登记已入库成品数量",
+  "description": "成品已经实际进入成品库后，库账增加本次入库数量",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.amount",
+    "value": "$value"
+  }
+}

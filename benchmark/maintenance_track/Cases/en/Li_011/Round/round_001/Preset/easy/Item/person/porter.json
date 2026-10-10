@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Porter for this order",
+  "holder": {
+    "id": "porter_guild",
+    "kind": "second_level_graph"
+  },
+  "id": "porter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Porter for this order",
+  "properties": {
+    "category": "person",
+    "name": "Porter for this order"
+  },
+  "state": {
+    "activity": "Idle"
+  },
+  "type": "item_instance"
+}

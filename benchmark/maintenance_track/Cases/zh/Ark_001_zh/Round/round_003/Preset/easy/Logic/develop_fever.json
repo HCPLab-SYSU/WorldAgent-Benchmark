@@ -1,0 +1,21 @@
+{
+  "description": "本轮被扣货车乘客出现发热，实际改变该人的可观察病情；不表示转移本身造成发热",
+  "id": "develop_fever",
+  "kind": "logic",
+  "name": "出现发烧症状",
+  "trigger_inputs": {
+    "patient": {
+      "description": "出现发热的本轮感染者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "发热"
+  },
+  "asset_path": null
+}

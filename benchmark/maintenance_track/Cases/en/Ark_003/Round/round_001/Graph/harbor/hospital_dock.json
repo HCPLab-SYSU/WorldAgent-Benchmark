@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/floating_dock.json",
+  "description": "Floating boat-reception berth and landing platform adjacent to the lighthouse, fitted with buoys, bollards and rubber fenders; boats berth from the hospital harbor-approach water, and people reach the hospital courtyard or the lighthouse platform along shore paths",
+  "id": "hospital_dock",
+  "kind": "graph",
+  "name": "Hospital Floating Dock",
+  "parent_id": "harbor",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "dock",
+  "type": "second_level_graph_meta"
+}

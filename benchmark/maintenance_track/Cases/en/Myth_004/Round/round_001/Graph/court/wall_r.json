@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Fixed glass perimeter; not walking ground",
+  "id": "wall_r",
+  "kind": "graph",
+  "name": "North Boundary 3",
+  "parent_id": "court",
+  "q": 2,
+  "r": -4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

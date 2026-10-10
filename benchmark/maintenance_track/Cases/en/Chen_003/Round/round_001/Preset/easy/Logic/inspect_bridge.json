@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The engineer completes the pre-storm inspection of the North Bridge; single-field write to state.assessment",
+  "id": "inspect_bridge",
+  "kind": "logic",
+  "name": "The engineer completes the pre-storm inspection of the North Bridge",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "inspector": {
+      "description": "the inspector provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.assessment",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": "storm_checked"
+  }
+}

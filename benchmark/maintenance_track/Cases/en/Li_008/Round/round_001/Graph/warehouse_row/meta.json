@@ -1,0 +1,28 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited adjacent roads and functional rooms of the Warehouse Street",
+  "id": "warehouse_row",
+  "kind": "graph",
+  "name": "Warehouse Street",
+  "parent_id": "tide_wharf_graph",
+  "second_level_graph_ids": [
+    "seal_door",
+    "inner_entry",
+    "stack_inner",
+    "back_inner",
+    "stack_store",
+    "back_gate",
+    "front_out_lane",
+    "stack_alley",
+    "outer_mid",
+    "back_lane",
+    "patrol_start",
+    "night_beat",
+    "night_mid",
+    "watch_nook",
+    "shrine_step",
+    "stack_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

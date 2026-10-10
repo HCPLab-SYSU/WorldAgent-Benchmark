@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_fence",
+  "parent_id": "refuge",
+  "name": "北东围栏",
+  "description": "隔开避风台与外缘坡地",
+  "q": 2,
+  "r": -1,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

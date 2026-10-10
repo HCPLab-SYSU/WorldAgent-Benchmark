@@ -1,0 +1,753 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "alert_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A057",
+          "description": "storm warning register"
+        },
+        "assistant": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A014",
+          "description": "assistant"
+        },
+        "camp_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A039",
+          "description": "camp construction register"
+        },
+        "camp_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A036",
+          "description": "forward camp facility"
+        },
+        "codebook": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "call-sign codebook"
+        },
+        "creek_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A018",
+          "description": "creek-side survey crew"
+        },
+        "map_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A041",
+          "description": "survey map"
+        },
+        "med_tent": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A053",
+          "description": "medical tent"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A013",
+          "description": "medic"
+        },
+        "medkit_a": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A007",
+          "description": "squad medical kit A"
+        },
+        "medkit_b": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A008",
+          "description": "stored medical kit B"
+        },
+        "order_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A058",
+          "description": "ice-pass advance order"
+        },
+        "patrol_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A019",
+          "description": "patrol crew"
+        },
+        "patrol_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A056",
+          "description": "patrol clearance register"
+        },
+        "quota_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "ration quota register"
+        },
+        "radio_operator": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A015",
+          "description": "radio operator"
+        },
+        "ration_pack": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A003",
+          "description": "eight-day ration batch"
+        },
+        "relay": {
+          "asset_path": "Assets/objects/Li/radio.json",
+          "availability_id": "A048",
+          "description": "camp radio relay"
+        },
+        "relay_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "signal bearing record"
+        },
+        "rescue_team": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A012",
+          "description": "rescue party"
+        },
+        "rope_one": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A004",
+          "description": "Rope Pack One (two coils)"
+        },
+        "rope_one_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A023",
+          "description": "rope crew one"
+        },
+        "rope_ridge": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A006",
+          "description": "Climb Rope Pack (two coils)"
+        },
+        "rope_two": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A005",
+          "description": "Rope Pack Two (two coils)"
+        },
+        "rope_two_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A024",
+          "description": "rope crew two"
+        },
+        "slope_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A017",
+          "description": "south-slope survey crew"
+        },
+        "snow_pit_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A046",
+          "description": "snow-layer profile record"
+        },
+        "snow_trench": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "south-slope snow trench"
+        },
+        "snow_wall": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A052",
+          "description": "camp snow wall"
+        },
+        "supply_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "supply inventory register"
+        },
+        "team_leader": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A002",
+          "description": "team leader"
+        },
+        "tent_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A021",
+          "description": "tent crew"
+        },
+        "type_aircraft_type": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A028",
+          "description": "pickup helicopter type"
+        },
+        "type_gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "carryable equipment"
+        },
+        "type_litter_type": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A027",
+          "description": "stretcher type"
+        },
+        "type_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A042",
+          "description": "survey map"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A025",
+          "description": "rescue party and accompanying transport unit"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A009",
+          "description": "persons and specialist crews that either work detached or travel with the main rescue party"
+        },
+        "type_radio": {
+          "asset_path": "Assets/objects/Li/radio.json",
+          "availability_id": "A049",
+          "description": "radio and signal tower equipment"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "unlocated standalone register"
+        },
+        "type_supply": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A010",
+          "description": "ration batch"
+        },
+        "type_survivor": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A026",
+          "description": "survivor of the same identity"
+        },
+        "type_work": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "construction work"
+        },
+        "valley_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A016",
+          "description": "valley-mouth survey crew"
+        },
+        "wall_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A020",
+          "description": "snow-wall crew"
+        },
+        "weather_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A022",
+          "description": "weather crew"
+        },
+        "weather_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A055",
+          "description": "weather observation register"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A014",
+          "description": "assistant"
+        },
+        "base_observer": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A075",
+          "description": "base-stay observer (not part of the outbound rescue party)"
+        },
+        "camp_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A039",
+          "description": "camp construction register"
+        },
+        "cave_inventory": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "ice-cave storage register"
+        },
+        "channel_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A060",
+          "description": "route opening record"
+        },
+        "ice_camp_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A061",
+          "description": "ice-pass camp facility"
+        },
+        "map_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A041",
+          "description": "survey map"
+        },
+        "mark_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A082",
+          "description": "wreck marker flag"
+        },
+        "medkit_b": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A008",
+          "description": "stored medical kit B"
+        },
+        "patrol_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A019",
+          "description": "patrol crew"
+        },
+        "radio_operator": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A015",
+          "description": "radio operator"
+        },
+        "relay_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "signal bearing record"
+        },
+        "repair_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A080",
+          "description": "wreck wiring, battery and tool box"
+        },
+        "rescue_team": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A012",
+          "description": "rescue party"
+        },
+        "ridge_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A083",
+          "description": "ridge advance order"
+        },
+        "rift_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A077",
+          "description": "crevasse probe recheck register"
+        },
+        "rope_one": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A004",
+          "description": "Rope Pack One (two coils)"
+        },
+        "rope_one_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A023",
+          "description": "rope crew one"
+        },
+        "rope_two": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A005",
+          "description": "Rope Pack Two (two coils)"
+        },
+        "rope_two_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A024",
+          "description": "rope crew two"
+        },
+        "route_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A076",
+          "description": "in-pass route recheck register"
+        },
+        "sentry_post": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A067",
+          "description": "pass-gate sentry post"
+        },
+        "signal_mirror": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A079",
+          "description": "wreck signal mirror"
+        },
+        "snow_wall": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A052",
+          "description": "camp snow wall"
+        },
+        "storm": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "whiteout storm"
+        },
+        "storm_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "storm and snow-wall damage confirmation register"
+        },
+        "team_leader": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A002",
+          "description": "team leader"
+        },
+        "type_aircraft_type": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A028",
+          "description": "pickup helicopter type"
+        },
+        "type_gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "carryable equipment"
+        },
+        "type_litter_type": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A027",
+          "description": "stretcher type"
+        },
+        "type_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A042",
+          "description": "survey map"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A025",
+          "description": "rescue party and accompanying transport unit"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A009",
+          "description": "persons and specialist crews that either work detached or travel with the main rescue party"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "unlocated standalone register"
+        },
+        "type_survivor": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A026",
+          "description": "survivor of the same identity"
+        },
+        "type_weather": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A071",
+          "description": "environmental storm"
+        },
+        "type_work": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "construction work"
+        },
+        "valley_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A016",
+          "description": "valley-mouth survey crew"
+        },
+        "wreck_medkit": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A078",
+          "description": "wreck medical kit"
+        },
+        "wreck_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A081",
+          "description": "wreck discovery and location file"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A014",
+          "description": "assistant"
+        },
+        "blanket_a": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A088",
+          "description": "survivor A blanket"
+        },
+        "blanket_b": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A089",
+          "description": "survivor B blanket"
+        },
+        "codebook": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "call-sign codebook"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A013",
+          "description": "medic"
+        },
+        "medkit_a": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A007",
+          "description": "squad medical kit A"
+        },
+        "radio_operator": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A015",
+          "description": "radio operator"
+        },
+        "relay_confirm": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A101",
+          "description": "confirmation signal relay register"
+        },
+        "repair_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A080",
+          "description": "wreck wiring, battery and tool box"
+        },
+        "rescue_team": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A012",
+          "description": "rescue party"
+        },
+        "rope_one_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A023",
+          "description": "rope crew one"
+        },
+        "rope_ridge": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A006",
+          "description": "Climb Rope Pack (two coils)"
+        },
+        "shelter_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A087",
+          "description": "snow-hollow capacity and placement register"
+        },
+        "stretcher": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A090",
+          "description": "survivor A stretcher"
+        },
+        "survivor_a": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A085",
+          "description": "survivor A"
+        },
+        "survivor_b": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A086",
+          "description": "survivor B"
+        },
+        "team_leader": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A002",
+          "description": "team leader"
+        },
+        "tower": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A096",
+          "description": "abandoned signal tower"
+        },
+        "treatment_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A094",
+          "description": "casualty treatment register"
+        },
+        "type_aircraft_type": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A028",
+          "description": "pickup helicopter type"
+        },
+        "type_gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "carryable equipment"
+        },
+        "type_litter_type": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A027",
+          "description": "stretcher type"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A025",
+          "description": "rescue party and accompanying transport unit"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A009",
+          "description": "persons and specialist crews that either work detached or travel with the main rescue party"
+        },
+        "type_radio": {
+          "asset_path": "Assets/objects/Li/radio.json",
+          "availability_id": "A049",
+          "description": "radio and signal tower equipment"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "unlocated standalone register"
+        },
+        "type_survivor": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A026",
+          "description": "survivor of the same identity"
+        },
+        "wreck_medkit": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A078",
+          "description": "wreck medical kit"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A014",
+          "description": "assistant"
+        },
+        "cave_inventory": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "ice-cave storage register"
+        },
+        "debrief_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A111",
+          "description": "debrief meeting minutes"
+        },
+        "equipment_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A105",
+          "description": "equipment return register"
+        },
+        "evac_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A113",
+          "description": "airlift pickup closing register"
+        },
+        "handover_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A106",
+          "description": "survivor handover register"
+        },
+        "helicopter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A112",
+          "description": "pickup helicopter"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A013",
+          "description": "medic"
+        },
+        "medkit_a": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A007",
+          "description": "squad medical kit A"
+        },
+        "medkit_b": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A008",
+          "description": "stored medical kit B"
+        },
+        "rescue_team": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A012",
+          "description": "rescue party"
+        },
+        "roll_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A109",
+          "description": "full roll-call register"
+        },
+        "rope_one": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A004",
+          "description": "Rope Pack One (two coils)"
+        },
+        "rope_one_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A023",
+          "description": "rope crew one"
+        },
+        "rope_ridge": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A006",
+          "description": "Climb Rope Pack (two coils)"
+        },
+        "rope_two": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A005",
+          "description": "Rope Pack Two (two coils)"
+        },
+        "rope_two_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A024",
+          "description": "rope crew two"
+        },
+        "snow_wall": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A052",
+          "description": "camp snow wall"
+        },
+        "survivor_a": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A085",
+          "description": "survivor A"
+        },
+        "survivor_b": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A086",
+          "description": "survivor B"
+        },
+        "team_leader": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A002",
+          "description": "team leader"
+        },
+        "type_aircraft_type": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A028",
+          "description": "pickup helicopter type"
+        },
+        "type_gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "carryable equipment"
+        },
+        "type_litter_type": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A027",
+          "description": "stretcher type"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A025",
+          "description": "rescue party and accompanying transport unit"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A009",
+          "description": "persons and specialist crews that either work detached or travel with the main rescue party"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "unlocated standalone register"
+        },
+        "type_survivor": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A026",
+          "description": "survivor of the same identity"
+        },
+        "type_work": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "construction work"
+        },
+        "wall_crew": {
+          "asset_path": "Assets/objects/Li/winter_explorer.json",
+          "availability_id": "A020",
+          "description": "snow-wall crew"
+        },
+        "wreck_medkit": {
+          "asset_path": "Assets/objects/Li/medical_case.json",
+          "availability_id": "A078",
+          "description": "wreck medical kit"
+        }
+      }
+    }
+  },
+  "title": "Li_013: Frostbelt Search and Rescue"
+}

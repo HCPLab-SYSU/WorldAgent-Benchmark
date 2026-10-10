@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "The defender may pass; the attacker must actually breach the gate to enter the town",
+  "id": "south_gate",
+  "kind": "graph",
+  "name": "South Gate Passage",
+  "parent_id": "grey_ford",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

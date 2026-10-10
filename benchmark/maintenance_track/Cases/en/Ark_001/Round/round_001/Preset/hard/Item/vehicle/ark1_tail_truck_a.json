@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "First tail vehicle, placed crosswise to block motor vehicle traffic",
+  "holder": {
+    "id": "street_south",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_tail_truck_a",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Tail truck A",
+  "properties": {
+    "kind": "First tail vehicle, placed crosswise to block motor vehicle traffic",
+    "name": "Tail truck A"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

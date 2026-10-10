@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Entry point for the overall details of the farm station grounds.",
+  "id": "farm_entry",
+  "kind": "graph",
+  "name": "farm station entrance",
+  "parent_id": "farm_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

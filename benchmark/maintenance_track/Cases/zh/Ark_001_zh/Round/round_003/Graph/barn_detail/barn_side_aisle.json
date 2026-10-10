@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "谷仓内部东侧过道，横梁检视位置仍是独立地点。",
+  "id": "barn_side_aisle",
+  "kind": "graph",
+  "name": "谷仓东侧过道",
+  "parent_id": "barn_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "desk",
+  "parent_id": "inquiry",
+  "name": "问询室",
+  "description": "独立取证与推断整理室；联动隔声门组覆盖问询内门和问询南门两口，关闭后无其他进出口",
+  "q": 0,
+  "r": 0,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

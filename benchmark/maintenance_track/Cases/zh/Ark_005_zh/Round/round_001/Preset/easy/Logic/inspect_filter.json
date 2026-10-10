@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_filter",
+  "name": "检查过滤机",
+  "description": "行动者现场检查一台过滤机的工作状况，只留下检查触发，不持久写入检查结论、不同时登记或启动换气。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": null
+}

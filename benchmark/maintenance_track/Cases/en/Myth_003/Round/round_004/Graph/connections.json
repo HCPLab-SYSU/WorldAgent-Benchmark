@@ -1,0 +1,79 @@
+{
+  "connections": {
+    "duty_entry_duty": {
+      "a_id": "duty_entry",
+      "b_id": "duty",
+      "description": "Enter the independent verification scene",
+      "form": "door",
+      "id": "duty_entry_duty",
+      "name": "Duty archive room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_fixed_window": {
+      "a_id": "inner_archive",
+      "b_id": "wall_r",
+      "description": "The fixed window on the north side of the inner room adjoins the perimeter wall, with no openable passage; it is not a third door",
+      "form": "border",
+      "id": "inner_fixed_window",
+      "name": "Inner room fixed-glass window boundary",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "fixed_glass",
+        "sealed_boundary"
+      ]
+    },
+    "inner_front_sealed": {
+      "a_id": "duty_entry",
+      "b_id": "inner_archive",
+      "description": "Historical entry and exit occurred here and are covered by the footage; it is sealed during this investigation",
+      "form": "door",
+      "id": "inner_front_sealed",
+      "name": "Inner room front door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "sealed"
+      ]
+    },
+    "inner_rear_sealed": {
+      "a_id": "duty",
+      "b_id": "inner_archive",
+      "description": "Has remained under original seal since 17:00; the seal can be inspected from the duty-room side",
+      "form": "door",
+      "id": "inner_rear_sealed",
+      "name": "Inner room rear door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "sealed"
+      ]
+    },
+    "north_corridor_duty_entry": {
+      "a_id": "north_corridor",
+      "b_id": "duty_entry",
+      "description": "The main gallery enters the work wing through the porch",
+      "form": "road",
+      "id": "north_corridor_duty_entry",
+      "name": "North archive wing segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "rain_archive",
+  "type": "graph_connections"
+}

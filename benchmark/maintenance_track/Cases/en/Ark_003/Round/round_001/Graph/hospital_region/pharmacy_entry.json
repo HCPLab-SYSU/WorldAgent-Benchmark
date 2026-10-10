@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Indoor entrance corresponding to the hospital courtyard; walking and hand-carried handover only",
+  "id": "pharmacy_entry",
+  "kind": "graph",
+  "name": "Pharmacy Entry Hall",
+  "parent_id": "hospital_region",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

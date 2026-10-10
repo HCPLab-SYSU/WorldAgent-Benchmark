@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "A broadcast capable of airing Lungmen Guard Department notices; this round's checkpoint notice has not yet been played",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_broadcast",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Lungmen broadcast equipment",
+  "properties": {
+    "function": "checkpoint notice broadcast",
+    "name": "Lungmen broadcast equipment"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

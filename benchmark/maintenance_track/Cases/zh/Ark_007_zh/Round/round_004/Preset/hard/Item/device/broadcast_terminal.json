@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "broadcast_terminal",
+  "item_type_id": "device",
+  "name": "广播终端",
+  "description": "阅览室终端，尚无副本且未广播",
+  "asset_path": "Assets/objects/Ark/archive_broadcast.json",
+  "properties": {
+    "purpose": "阅览室终端，尚无副本且未广播"
+  },
+  "state": {
+    "power": "off",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reading"
+  }
+}

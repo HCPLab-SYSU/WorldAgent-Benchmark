@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Record the tallied tank remaining water; single-item write to state.remaining",
+  "id": "record_tank_remaining",
+  "kind": "logic",
+  "name": "Tally tank remaining water",
+  "trigger_inputs": {
+    "remaining": {
+      "description": "remaining provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "tank": {
+      "description": "tank provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remaining",
+    "target_id": "$tank",
+    "target_kind": "item",
+    "value": "$remaining"
+  }
+}

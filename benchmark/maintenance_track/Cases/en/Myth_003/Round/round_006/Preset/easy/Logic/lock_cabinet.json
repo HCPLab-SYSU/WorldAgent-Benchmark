@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Lock one filing cabinet, changing only the locked state of the cabinet door",
+  "id": "lock_cabinet",
+  "kind": "logic",
+  "name": "Lock the filing cabinet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The one who locks the cabinet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "The cabinet being locked",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.locked",
+    "target_id": "$cabinet",
+    "target_kind": "item",
+    "value": true
+  }
+}

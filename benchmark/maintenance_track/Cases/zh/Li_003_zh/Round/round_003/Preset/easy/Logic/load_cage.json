@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "load_cage",
+  "name": "同平台装入罐笼",
+  "description": "只在停止罐笼所在平台装入一个对象，含嵌套伤员时按总人数检查六人上限",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次载入的人员/担架/货物"
+    },
+    "container": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "与对象同地且可用的对应承载容器"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$container"
+    }
+  }
+}

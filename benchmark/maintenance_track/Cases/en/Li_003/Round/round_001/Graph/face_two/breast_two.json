@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Face Two boundary; its rear is reachable via the existing bypass side drift",
+  "id": "breast_two",
+  "kind": "graph",
+  "name": "Face Two Collapse Face",
+  "parent_id": "face_two",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

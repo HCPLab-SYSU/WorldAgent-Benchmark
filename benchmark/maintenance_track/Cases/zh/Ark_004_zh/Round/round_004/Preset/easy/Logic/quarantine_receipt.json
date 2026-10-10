@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "quarantine_receipt",
+  "name": "隔离回执",
+  "description": "行动者将指定旧回执标记为隔离，不改动原正文和批次。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.quarantined",
+    "value": true
+  }
+}
+

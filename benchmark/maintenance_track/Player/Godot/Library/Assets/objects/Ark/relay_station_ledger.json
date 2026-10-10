@@ -1,0 +1,40 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#DBCDA8",
+  "priority": 75,
+  "state_overlays": [
+    {
+      "field": "handed_over",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "recovered",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "convoy_ack",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "repair_authorized",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "weather_warning",
+      "equals": true,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "weather_warning",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}
+

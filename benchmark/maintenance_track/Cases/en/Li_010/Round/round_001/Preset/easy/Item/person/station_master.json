@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Station Master in the Granite Reach Station story",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "station_master",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Station Master",
+  "properties": {
+    "name": "Station Master",
+    "role": "station master"
+  },
+  "state": {
+    "activity": "idle",
+    "employment": "existing post",
+    "ready": false
+  },
+  "type": "item_instance"
+}

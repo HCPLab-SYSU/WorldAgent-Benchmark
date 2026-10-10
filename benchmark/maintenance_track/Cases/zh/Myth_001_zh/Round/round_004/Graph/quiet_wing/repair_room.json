@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "repair_room",
+  "parent_id": "quiet_wing",
+  "name": "修复间",
+  "description": "影片所示昨夜作业室，如今可见但不重演历史",
+  "q": 2,
+  "r": -2,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

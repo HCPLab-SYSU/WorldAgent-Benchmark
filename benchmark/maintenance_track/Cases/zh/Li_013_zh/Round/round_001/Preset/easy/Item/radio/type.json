@@ -1,0 +1,47 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "radio",
+  "name": "无线电与信号塔设备",
+  "description": "无线电与信号塔设备；字段只表示本类别的物理状态或记录内容",
+  "asset_path": "Assets/objects/Li/radio.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定的对象名称"
+    }
+  },
+  "state": {
+    "ready": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "设备实际可用"
+    },
+    "cleared": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "塔基积雪已清"
+    },
+    "repaired": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "设备已实际修复"
+    },
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "设备实际通电点亮"
+    },
+    "sent": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "确认信号实际发出"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

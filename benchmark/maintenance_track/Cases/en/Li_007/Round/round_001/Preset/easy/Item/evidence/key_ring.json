@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/keys.json",
+  "description": "the study key ring, including the spare key",
+  "holder": {
+    "id": "study",
+    "kind": "second_level_graph"
+  },
+  "id": "key_ring",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "Study Key Ring",
+  "properties": {
+    "name": "Study Key Ring"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "not yet inspected",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "open_station_state",
+  "name": "实际开放驿站营业",
+  "description": "实际开放驿站营业；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "facility": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$facility",
+    "path": "state.status",
+    "value": "营业中"
+  }
+}

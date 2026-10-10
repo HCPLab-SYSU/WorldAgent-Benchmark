@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "A stable identity for this truck passenger in the current round; not to be mixed with the three suspected cases from the previous round",
+  "holder": {
+    "id": "smuggler_truck",
+    "kind": "item"
+  },
+  "id": "ark3_patient_6",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "Truck Infected 6",
+  "properties": {
+    "name": "Truck Infected 6",
+    "role": "Truck Infected without registration proof"
+  },
+  "state": {
+    "care": "Has not yet received this round's recheck",
+    "condition": "No fever has appeared this round",
+    "screening": "Unregistered, not yet checked by the sentry"
+  },
+  "type": "item_instance"
+}

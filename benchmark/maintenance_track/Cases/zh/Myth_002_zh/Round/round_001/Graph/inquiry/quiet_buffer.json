@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quiet_buffer",
+  "parent_id": "inquiry",
+  "name": "问询门厅",
+  "description": "询问时关门隔声，与观众席边不能通声",
+  "q": 1,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

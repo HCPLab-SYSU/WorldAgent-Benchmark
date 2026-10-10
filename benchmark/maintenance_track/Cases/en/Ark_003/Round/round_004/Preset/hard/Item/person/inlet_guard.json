@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "description": "Unnamed harbor duty guard, responsible for watching the West Gate inlet",
+  "holder": {
+    "id": "tide_monitor",
+    "kind": "second_level_graph"
+  },
+  "id": "inlet_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "West Gate duty guard",
+  "properties": {
+    "medical_record": null,
+    "role": "West Gate inlet duty",
+    "wristband": null
+  },
+  "state": {
+    "registered": false
+  },
+  "type": "item_instance"
+}

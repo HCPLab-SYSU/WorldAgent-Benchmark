@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/garden.json",
+  "description": "Planting and drainage isolation strip north of the receiving bay",
+  "id": "loading_garden",
+  "kind": "graph",
+  "name": "Receiving bay isolation strip",
+  "parent_id": "hall",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

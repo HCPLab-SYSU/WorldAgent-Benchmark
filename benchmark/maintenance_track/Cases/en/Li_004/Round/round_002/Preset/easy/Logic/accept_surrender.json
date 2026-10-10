@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A single genuinely defeated unit raises the white flag and surrenders; it does not register as already received and does not hand over its weapons for it",
+  "id": "accept_surrender",
+  "kind": "logic",
+  "name": "On-Site Unit Raises White Flag and Surrenders",
+  "trigger_inputs": {
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "surrender"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fodder_pack",
+  "item_type_id": "store",
+  "name": "备料队运草包",
+  "description": "备料队运草包；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "备料队运草包",
+    "capacity": 60
+  },
+  "state": {
+    "quantity": 0,
+    "checked": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "fodder_team"
+  }
+}

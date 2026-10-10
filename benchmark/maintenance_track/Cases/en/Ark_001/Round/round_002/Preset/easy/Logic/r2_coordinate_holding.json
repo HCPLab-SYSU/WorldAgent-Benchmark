@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The Lungmen Guard Department liaison officer already at the containment point actually coordinates order, recording the coordination in the record; this action does not replace medical treatment or moving the wounded soldier.",
+  "id": "r2_coordinate_holding",
+  "kind": "logic",
+  "name": "Coordinate order at the containment point",
+  "trigger_inputs": {
+    "officer": {
+      "description": "Liaison officer of the Lungmen Guard Department on site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "Order coordination record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#B9CAD4",
+  "priority": 52,
+  "state_overlays": [
+    {
+      "field": "ready",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    }
+  ]
+}

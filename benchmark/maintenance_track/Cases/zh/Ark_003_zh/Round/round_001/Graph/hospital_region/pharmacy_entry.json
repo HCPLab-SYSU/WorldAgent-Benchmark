@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pharmacy_entry",
+  "parent_id": "hospital_region",
+  "name": "药房门厅",
+  "description": "医院院落对应的室内入口，仅供步行与手持物资交接",
+  "q": 0,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

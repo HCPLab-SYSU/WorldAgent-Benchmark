@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Writes only one fact of a single record; does not replace movement, construction, switching, handover, or resource consumption",
+  "id": "compile_guard",
+  "kind": "logic",
+  "name": "Compilation of the Two Guard Rotations' Roster",
+  "trigger_inputs": {
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The actual state produced by this single action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

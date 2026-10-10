@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "stretcher lane connecting the underground gallery to the shaft bottom; not a shortcut from the shaft collar",
+  "id": "stretcher_lane",
+  "kind": "graph",
+  "name": "Stretcher Lane",
+  "parent_id": "shaft_vent",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

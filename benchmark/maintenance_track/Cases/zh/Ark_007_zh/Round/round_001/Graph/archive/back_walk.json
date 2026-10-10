@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "back_walk",
+  "parent_id": "archive",
+  "name": "档案后廊",
+  "description": "连接设备后坪与后侧出口的备用通路",
+  "q": 0,
+  "r": 2,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

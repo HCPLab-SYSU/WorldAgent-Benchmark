@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "map_type",
+  "name": "洞窟草图",
+  "description": "洞窟草图",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "known": {
+      "value_type": "second_level_graph_ref_list",
+      "nullable": false,
+      "description": "有先前成功现场观察依据的地块"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "地貌与观察方向注记"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "使用中或归档"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "指挥塔根据信标判断，将明天主攻方向由城郊改为切城移动引擎维护区；实际把本次内容写入记录。",
+  "id": "redirect_search_to_engine",
+  "kind": "logic",
+  "name": "指挥塔调整主攻方向",
+  "trigger_inputs": {
+    "staff": {
+      "description": "指挥塔参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "engine_direction_order",
+    "target_kind": "item",
+    "value": "根据信标判断，明天主攻方向改为切城移动引擎维护区"
+  },
+  "asset_path": null
+}

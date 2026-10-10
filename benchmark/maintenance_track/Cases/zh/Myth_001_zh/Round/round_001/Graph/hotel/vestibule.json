@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vestibule",
+  "parent_id": "hotel",
+  "name": "正门门厅",
+  "description": "街沿进入大厅的缓冲空间；设另一扇固定隔声见证窗，同组陈述者与听述者可分处窗两侧，与北廊转角见证窗的回答互不相闻，窗不作为通路",
+  "q": -1,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [
+    "soundproof_witness_window"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

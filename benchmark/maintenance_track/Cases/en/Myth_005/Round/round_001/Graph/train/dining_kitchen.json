@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Separated from the dining area by a wall; only the front-aisle door allows entry or exit",
+  "id": "dining_kitchen",
+  "kind": "graph",
+  "name": "Dining car kitchen",
+  "parent_id": "train",
+  "q": 7,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

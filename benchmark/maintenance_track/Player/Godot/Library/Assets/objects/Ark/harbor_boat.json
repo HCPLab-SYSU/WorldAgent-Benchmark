@@ -1,0 +1,24 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/rescue_boat.png",
+  "tint": "#FFFFFF",
+  "priority": 30,
+  "state_overlays": [
+    {
+      "field": "gangway",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "moored",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "moored",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    }
+  ]
+}

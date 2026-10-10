@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "东侧出城口周围的设备维护地带。",
+  "id": "city_east_belt",
+  "kind": "graph",
+  "name": "东侧城界设备带",
+  "parent_id": "chernobog",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

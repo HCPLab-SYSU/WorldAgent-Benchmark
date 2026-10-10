@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_tail",
+  "parent_id": "train",
+  "name": "车尾雪坡",
+  "description": "尾端车体外不可活动边界",
+  "q": 18,
+  "r": 0,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

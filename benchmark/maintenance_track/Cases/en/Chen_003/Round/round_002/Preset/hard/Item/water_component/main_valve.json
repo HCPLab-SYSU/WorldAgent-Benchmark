@@ -1,0 +1,23 @@
+{
+  "description": "Main Valve in the Copper Valley story",
+  "holder": {
+    "id": "waterworks",
+    "kind": "second_level_graph"
+  },
+  "id": "main_valve",
+  "item_type_id": "water_component",
+  "kind": "item",
+  "name": "Main Valve",
+  "properties": {
+    "category": "valve",
+    "name": "Main Valve"
+  },
+  "state": {
+    "closed": false,
+    "remediation": "not_needed",
+    "safe": true,
+    "source_confirmed": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

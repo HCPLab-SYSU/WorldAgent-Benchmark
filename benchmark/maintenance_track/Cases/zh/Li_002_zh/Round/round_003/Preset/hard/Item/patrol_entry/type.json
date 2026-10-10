@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Li_002 案例中的分段巡查条目类型",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "patrol_entry",
+  "kind": "item",
+  "name": "patrol_entry",
+  "properties": {
+    "segment": {
+      "description": "巡查段落",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "条目内容",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

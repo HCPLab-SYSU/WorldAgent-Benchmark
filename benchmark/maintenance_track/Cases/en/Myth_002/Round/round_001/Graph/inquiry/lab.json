@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "twin-scale cross-measurement bench; equipment enters from the preparation bench",
+  "id": "lab",
+  "kind": "graph",
+  "name": "examination room",
+  "parent_id": "inquiry",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

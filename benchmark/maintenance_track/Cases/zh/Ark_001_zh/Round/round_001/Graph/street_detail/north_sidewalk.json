@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "冲击队下车后向北推进的路线。",
+  "id": "north_sidewalk",
+  "kind": "graph",
+  "name": "向北人行道",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sidewalk",
+  "type": "second_level_graph_meta"
+}

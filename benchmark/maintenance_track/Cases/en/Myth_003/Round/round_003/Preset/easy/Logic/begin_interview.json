@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A single interviewer opens an independent interview record window, without simultaneously producing a statement from the person questioned",
+  "id": "begin_interview",
+  "kind": "logic",
+  "name": "Open an independent interview record",
+  "trigger_inputs": {
+    "person": {
+      "description": "The interviewer who opens the record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.interviewing",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

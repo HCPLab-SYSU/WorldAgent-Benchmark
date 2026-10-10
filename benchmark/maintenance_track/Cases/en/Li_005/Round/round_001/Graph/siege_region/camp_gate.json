@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "Curfew Camp Gate; an actual plot in the limited map",
+  "id": "camp_gate",
+  "kind": "graph",
+  "name": "Curfew Camp Gate",
+  "parent_id": "siege_region",
+  "q": -6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

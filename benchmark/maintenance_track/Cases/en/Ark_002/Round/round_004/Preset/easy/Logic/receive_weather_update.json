@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "receive_weather_update",
+  "name": "Receive Weather Update",
+  "description": "The dispatcher actually receives the weather station's update that the storm is weakening via radio; this does not simultaneously record the report.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person receiving the update"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio used to receive the update"
+    },
+    "report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "weather station's actual weather update"
+    }
+  },
+  "write": null
+}

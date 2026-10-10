@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dining_pantry",
+  "parent_id": "train",
+  "name": "食品储间",
+  "description": "餐车后廊旁的储存空间",
+  "q": 9,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

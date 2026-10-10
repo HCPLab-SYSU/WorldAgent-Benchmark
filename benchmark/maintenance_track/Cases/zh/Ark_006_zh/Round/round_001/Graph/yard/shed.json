@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shed",
+  "parent_id": "yard",
+  "name": "维修棚",
+  "description": "备用机组、冷却管和备件保管点",
+  "q": -1,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

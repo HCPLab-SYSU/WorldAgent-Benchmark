@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Gable wall of the old warehouse east hall",
+  "holder": {
+    "id": "east_inside",
+    "kind": "second_level_graph"
+  },
+  "id": "east_wall",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "East hall gable wall",
+  "properties": {
+    "category": "fixture",
+    "name": "East hall gable wall"
+  },
+  "state": {
+    "status": "cracked, pending inspection"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "A service passage behind the loading area, available for movement within the scene.",
+  "id": "lg_dock_service",
+  "kind": "graph",
+  "name": "Dock logistics side path",
+  "parent_id": "lg_dock_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

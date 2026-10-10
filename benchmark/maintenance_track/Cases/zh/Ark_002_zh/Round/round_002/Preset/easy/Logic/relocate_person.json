@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "relocate_person",
+  "name": "人员位置转移",
+  "description": "一位人员沿当前可进入的相邻地块或开放 Connection 完成一次到下一地块的位置转移；本次只改变该人员的位置，携带物保持原持有关系。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "发生位置变化的人员"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "沿当前可进入的相邻地块或开放 Connection 到达的下一所在地"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

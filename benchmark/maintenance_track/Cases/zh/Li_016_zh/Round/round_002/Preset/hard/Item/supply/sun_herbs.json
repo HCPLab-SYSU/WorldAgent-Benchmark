@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sun_herbs",
+  "item_type_id": "supply",
+  "name": "阳坡原生灵草",
+  "description": "阳坡原生灵草；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "阳坡原生灵草"
+  },
+  "state": {
+    "amount": 2,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sunny_slope"
+  }
+}

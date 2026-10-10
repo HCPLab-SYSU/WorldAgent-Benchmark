@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person ends one sustained physical-evidence comparison, ending only that working state",
+  "id": "end_comparison",
+  "kind": "logic",
+  "name": "End sustained physical-evidence comparison",
+  "trigger_inputs": {
+    "person": {
+      "description": "The comparer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.comparing",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

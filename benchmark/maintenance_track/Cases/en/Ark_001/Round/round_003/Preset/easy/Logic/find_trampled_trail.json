@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The scout discovers in the woodland northeast of the farm station a heavily trampled trail leading to the barn; actually write this entry into the record.",
+  "id": "find_trampled_trail",
+  "kind": "logic",
+  "name": "Found a heavily trampled trail",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Reconnaissance operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "trail_notes",
+    "target_kind": "item",
+    "value": "Discovered a frequently trampled trail in the woodland northeast of the farm station"
+  }
+}

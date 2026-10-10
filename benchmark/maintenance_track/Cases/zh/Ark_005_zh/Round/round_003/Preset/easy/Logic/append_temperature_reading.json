@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "append_temperature_reading",
+  "name": "追加实际温度观察记录",
+  "description": "在温度记录上追加本次实际稳定读数或读数描述，保留旧观察与告警；不自动确认稳定或产生幼苗。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际记录者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同场温度记录"
+    },
+    "readings": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "保留此前所有条目后追加本次实际读数；不固定温度数字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.readings",
+    "value": "$readings"
+  }
+}

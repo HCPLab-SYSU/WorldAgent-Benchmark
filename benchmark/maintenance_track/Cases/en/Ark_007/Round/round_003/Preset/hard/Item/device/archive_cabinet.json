@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_cabinet.json",
+  "description": "Empty cabinet in the Vault, initially unlocked",
+  "holder": {
+    "id": "vault",
+    "kind": "second_level_graph"
+  },
+  "id": "archive_cabinet",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Archive Cabinet",
+  "properties": {
+    "purpose": "Empty cabinet in the Vault, initially unlocked"
+  },
+  "state": {
+    "alarm": null,
+    "broadcast_started": false,
+    "closed": false,
+    "handover": null,
+    "inspection": null,
+    "locked": false,
+    "power": "off",
+    "published": false,
+    "repair": "pending"
+  },
+  "type": "item_instance"
+}

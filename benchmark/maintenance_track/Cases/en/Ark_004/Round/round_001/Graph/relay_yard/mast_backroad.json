@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Road behind the aerial pad connecting the east perimeter and the cable walk",
+  "id": "mast_backroad",
+  "kind": "graph",
+  "name": "Aerial Back Road",
+  "parent_id": "relay_yard",
+  "q": 5,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Alternative entrance from the east gallery to the cold-light buffer room, without crossing the workbench",
+  "id": "technicians_corridor",
+  "kind": "graph",
+  "name": "Technicians' Side Corridor",
+  "parent_id": "court",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

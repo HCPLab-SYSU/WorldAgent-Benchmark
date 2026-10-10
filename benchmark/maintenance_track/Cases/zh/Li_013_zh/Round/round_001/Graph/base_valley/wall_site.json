@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wall_site",
+  "parent_id": "base_valley",
+  "name": "雪墙工位",
+  "description": "雪墙工位；本有限区域中的真实地块",
+  "q": 2,
+  "r": -1,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow.json"
+}

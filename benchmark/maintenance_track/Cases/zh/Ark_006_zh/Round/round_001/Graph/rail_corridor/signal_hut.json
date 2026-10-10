@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "signal_hut",
+  "parent_id": "rail_corridor",
+  "name": "信号维护亭",
+  "description": "供人员停留的信号维护点，不承担列车通行",
+  "q": 3,
+  "r": -1,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

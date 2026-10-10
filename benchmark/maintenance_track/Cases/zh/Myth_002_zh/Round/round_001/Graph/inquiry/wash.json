@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wash",
+  "parent_id": "inquiry",
+  "name": "清洗间",
+  "description": "检验室的替代服务通路",
+  "q": 1,
+  "r": 2,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

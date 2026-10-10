@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "relay",
+  "parent_id": "north_station",
+  "name": "Relay Station",
+  "description": "Holds the blue-tag relay cabinet",
+  "q": 1,
+  "r": -1,
+  "terrain": "checkpoint",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

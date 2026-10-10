@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The engineer ends the generator's warm-reserve state and sets the operating mode to standby.",
+  "id": "set_standby",
+  "kind": "logic",
+  "name": "generator standby",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "equipment": {
+      "description": "generator entering standby",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.mode",
+    "target_id": "$equipment",
+    "target_kind": "item",
+    "value": "standby"
+  }
+}

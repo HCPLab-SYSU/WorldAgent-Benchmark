@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "continuous office-area road outside the tent",
+  "id": "assess_lane",
+  "kind": "graph",
+  "name": "Office Front Lane",
+  "parent_id": "portal_camp",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

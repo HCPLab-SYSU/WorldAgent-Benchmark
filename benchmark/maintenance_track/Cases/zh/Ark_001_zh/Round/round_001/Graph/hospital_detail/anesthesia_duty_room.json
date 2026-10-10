@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "麻醉科医生被叫醒并出发支援的位置。",
+  "id": "anesthesia_duty_room",
+  "kind": "graph",
+  "name": "麻醉科值班室",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "staff_room",
+  "type": "second_level_graph_meta"
+}

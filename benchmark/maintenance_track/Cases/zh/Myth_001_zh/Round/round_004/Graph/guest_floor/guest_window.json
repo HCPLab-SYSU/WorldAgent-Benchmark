@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guest_window",
+  "parent_id": "guest_floor",
+  "name": "外窗护墙",
+  "description": "不能翻越的外窗边界，不能由此直下钟庭",
+  "q": 0,
+  "r": -1,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

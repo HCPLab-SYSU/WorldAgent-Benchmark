@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_warehouse_door",
+  "name": "开启仓门",
+  "description": "对应门外值守员开启一扇仓门；该门状态决定对应仓内门道的通行",
+  "asset_path": null,
+  "trigger_inputs": {
+    "door": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$door",
+    "path": "state.status",
+    "value": "开启"
+  }
+}

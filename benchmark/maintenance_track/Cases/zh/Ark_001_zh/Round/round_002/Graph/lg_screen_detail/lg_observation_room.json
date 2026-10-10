@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "完成筛查后的常规观察床位，与阳性者隔离间及旧货仓隔离区分开。",
+  "id": "lg_observation_room",
+  "kind": "graph",
+  "name": "常规观察室",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "medical",
+  "type": "second_level_graph_meta"
+}

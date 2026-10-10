@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rest_yard",
+  "parent_id": "refuge",
+  "name": "值守休息院",
+  "description": "诊所外侧可步行通行与停留的院落",
+  "q": 0,
+  "r": 2,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

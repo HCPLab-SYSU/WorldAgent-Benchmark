@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "send_supply_hole",
+  "name": "补给穿过细探孔",
+  "description": "仅补给包在细探孔已贯通时由一号面送入相邻被困空腔；不允许人员或担架穿孔",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次移动的直接对象"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "沿一条当前对该类对象开放连接的相邻目的地"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

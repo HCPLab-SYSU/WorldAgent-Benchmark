@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Issue the shipment release order; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "release_shipment",
+  "kind": "logic",
+  "name": "Issue the shipment release order",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "shipment_order",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

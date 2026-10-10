@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "deliver_loads",
+  "name": "签押后单货实卸入同地库房",
+  "description": "签押后单货实卸入同地库房；仅写本路径，不替代到场或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际对象 的真实状态或固定属性"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "recipient 的真实状态或固定属性"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  }
+}

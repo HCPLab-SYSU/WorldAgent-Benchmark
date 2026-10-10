@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "remnant_weapons",
+  "item_type_id": "stores",
+  "name": "上游残部兵器",
+  "description": "上游残部兵器；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "item",
+    "id": "crow_remnant"
+  },
+  "properties": {
+    "name": "上游残部兵器"
+  },
+  "state": {
+    "content": "可用兵器"
+  }
+}

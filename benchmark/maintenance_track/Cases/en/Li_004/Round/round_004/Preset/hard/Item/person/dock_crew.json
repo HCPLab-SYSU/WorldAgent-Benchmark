@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Dock Repair Artisan Group; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "guard_barracks",
+    "kind": "second_level_graph"
+  },
+  "id": "dock_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Dock Repair Artisan Group",
+  "properties": {
+    "name": "Dock Repair Artisan Group",
+    "role": "Dock Repair Artisan Group"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

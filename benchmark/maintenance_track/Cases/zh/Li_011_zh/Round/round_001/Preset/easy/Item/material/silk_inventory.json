@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silk_inventory",
+  "item_type_id": "material",
+  "name": "库中归并生丝库存",
+  "description": "库中归并生丝库存",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store_room"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "库中归并生丝库存",
+    "category": "material",
+    "unit": "担"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "生丝",
+    "quality": "原料",
+    "finish": "生丝",
+    "covered": false
+  }
+}

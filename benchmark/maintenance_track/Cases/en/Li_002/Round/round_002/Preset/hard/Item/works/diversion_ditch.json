@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the diversion ditch excavated at the diversion ditch mouth",
+  "holder": {
+    "id": "overflow_ditch",
+    "kind": "second_level_graph"
+  },
+  "id": "diversion_ditch",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "diversion ditch",
+  "properties": {
+    "category": "diversion ditch",
+    "name": "diversion ditch"
+  },
+  "state": {
+    "content": "none",
+    "status": "not excavated"
+  },
+  "type": "item_instance"
+}

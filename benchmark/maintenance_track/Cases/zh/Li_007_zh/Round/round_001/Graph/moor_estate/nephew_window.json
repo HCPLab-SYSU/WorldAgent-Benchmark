@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "nephew_window",
+  "parent_id": "moor_estate",
+  "name": "侄子窗台外",
+  "description": "另一扇窗外的平台，半张当票落在此",
+  "q": 2,
+  "r": -1,
+  "terrain": "courtyard",
+  "tags": [
+    "window_exterior"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

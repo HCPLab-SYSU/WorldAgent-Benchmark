@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "move a person or co-traveling group edge by edge, not including on-site actions after arrival",
+  "id": "move_person",
+  "kind": "logic",
+  "name": "move a person along one Connection",
+  "trigger_inputs": {
+    "destination": {
+      "description": "a pre-operation valid Connection to an adjacent cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the object moved this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

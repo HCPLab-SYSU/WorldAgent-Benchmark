@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "独立历史账册",
+  "description": "独立历史账册",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保留历史的实际事实记录"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本册是否封存"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

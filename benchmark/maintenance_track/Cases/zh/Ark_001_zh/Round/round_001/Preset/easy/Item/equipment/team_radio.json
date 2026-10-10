@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "学生组与学校自治团联络用的通讯器",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "team_radio",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "学生组通讯器",
+  "properties": {
+    "function": "通讯联络",
+    "name": "学生组通讯器"
+  },
+  "state": {
+    "active": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

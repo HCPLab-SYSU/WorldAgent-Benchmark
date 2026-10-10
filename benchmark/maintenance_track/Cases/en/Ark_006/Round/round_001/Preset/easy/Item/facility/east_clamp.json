@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_clamp.json",
+  "description": "independent wheel-rail clamp under Laish's charge",
+  "holder": {
+    "id": "switch",
+    "kind": "second_level_graph"
+  },
+  "id": "east_clamp",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "east wheel-rail clamp",
+  "properties": {
+    "purpose": "independent wheel-rail clamp under Laish's charge"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

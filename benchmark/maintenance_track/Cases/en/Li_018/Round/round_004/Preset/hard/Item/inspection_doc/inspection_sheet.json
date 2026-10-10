@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Workpiece dimension and tolerance inspection sheet, not yet judged",
+  "holder": null,
+  "id": "inspection_sheet",
+  "item_type_id": "inspection_doc",
+  "kind": "item",
+  "name": "Workpiece inspection sheet",
+  "properties": {
+    "name": "Workpiece inspection sheet"
+  },
+  "state": {
+    "conclusion": "not judged",
+    "diameter": "not measured",
+    "length": "not measured",
+    "recheck": "not re-measured",
+    "signed": false
+  },
+  "type": "item_instance"
+}

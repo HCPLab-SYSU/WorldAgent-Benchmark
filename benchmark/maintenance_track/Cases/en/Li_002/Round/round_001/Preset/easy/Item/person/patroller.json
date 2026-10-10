@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "the patroller on the autumn-flood night levee patrol",
+  "holder": {
+    "id": "back_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "patroller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "patroller",
+  "properties": {
+    "name": "Old Zhou",
+    "role": "patroller"
+  },
+  "state": {
+    "status": "on patrol"
+  },
+  "type": "item_instance"
+}

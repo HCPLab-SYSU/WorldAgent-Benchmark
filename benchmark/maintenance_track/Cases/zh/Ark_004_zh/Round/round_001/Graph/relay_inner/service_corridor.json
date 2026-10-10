@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_corridor",
+  "parent_id": "relay_inner",
+  "name": "后勤走廊",
+  "description": "连接冷却后廊和档案前室的室内走廊",
+  "q": 2,
+  "r": 3,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

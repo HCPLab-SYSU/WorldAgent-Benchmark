@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "由外场进入码头的通行空间。",
+  "id": "lg_dock_access",
+  "kind": "graph",
+  "name": "码头进场通道",
+  "parent_id": "lg_dock_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

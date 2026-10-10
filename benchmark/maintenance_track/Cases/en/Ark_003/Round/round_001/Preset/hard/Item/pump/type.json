@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_pump.json",
+  "description": "Pump with an independent strainer",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "pump",
+  "kind": "item",
+  "name": "Drainage pump",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "clean": {
+      "description": "Whether the strainer is clean",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "maintenance": {
+      "description": "Dry maintenance after shutdown and the casing-side maintenance-tag state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "running": {
+      "description": "Whether the pump is running",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

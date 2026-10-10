@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A reply from the ship comes through the communicator: prepare according to the Doctor's judgment; the ship will reach the outskirts of Chernobog within twelve hours; this does not mean the ship has already arrived at this moment; actually write this content into the record.",
+  "id": "receive_main_ship_reply",
+  "kind": "logic",
+  "name": "Receive the ship's action commitment",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The Doctor who received the ship's reply",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Communication equipment",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ship_reply",
+    "target_kind": "item",
+    "value": "Prepare according to the Doctor's judgment; the ship commits to reaching the outskirts of Chernobog within twelve hours"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/horse.json",
+  "description": "第二匹驮马，独立位置与身份",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "draught_horse_b",
+  "item_type_id": "livestock",
+  "kind": "item",
+  "name": "驮马乙",
+  "properties": {
+    "name": "驮马乙"
+  },
+  "state": {
+    "status": "可供驮运"
+  },
+  "type": "item_instance"
+}

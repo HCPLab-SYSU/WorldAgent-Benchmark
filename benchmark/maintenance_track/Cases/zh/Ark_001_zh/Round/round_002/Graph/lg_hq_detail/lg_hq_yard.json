@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "总部院内通行空间，不预置额外人员或装备。",
+  "id": "lg_hq_yard",
+  "kind": "graph",
+  "name": "近卫局内院",
+  "parent_id": "lg_hq_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

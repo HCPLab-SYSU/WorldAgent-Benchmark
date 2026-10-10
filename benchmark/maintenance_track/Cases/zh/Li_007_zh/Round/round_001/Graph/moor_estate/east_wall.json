@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_wall",
+  "parent_id": "moor_estate",
+  "name": "主楼外墙",
+  "description": "书房东侧封闭墙体，没有穿墙通道",
+  "q": 3,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [
+    "solid_wall"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

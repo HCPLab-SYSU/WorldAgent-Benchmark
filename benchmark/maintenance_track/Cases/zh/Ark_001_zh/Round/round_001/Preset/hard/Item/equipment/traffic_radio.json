@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "路口交警使用的对讲机；secured表示机身完好",
+  "holder": {
+    "id": "traffic_cop",
+    "kind": "item"
+  },
+  "id": "traffic_radio",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "交警对讲机",
+  "properties": {
+    "function": "路口交警使用的对讲机；secured表示机身完好",
+    "name": "交警对讲机"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

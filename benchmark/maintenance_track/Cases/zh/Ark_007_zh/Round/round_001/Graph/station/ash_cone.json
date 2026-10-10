@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ash_cone",
+  "parent_id": "station",
+  "name": "西北积灰丘",
+  "description": "观测站北缘的陡峭积灰丘，不作为人员通路",
+  "q": -1,
+  "r": -3,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

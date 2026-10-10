@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tank_bing",
+  "item_type_id": "water_tank",
+  "name": "丙缸",
+  "description": "丙缸；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "丙缸",
+    "site": "丙缸",
+    "capacity": 20
+  },
+  "state": {
+    "status": "unburied",
+    "stock": 0,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tank_bing"
+  }
+}

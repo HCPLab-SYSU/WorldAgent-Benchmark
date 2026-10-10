@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "实际写下的观察、判断、命令或收发内容；初值尚未记录只是未完成哨兵，不能代替人物位置和健康状态",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "ark3_record",
+  "kind": "item",
+  "name": "调查记录与通讯载荷",
+  "properties": {
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "用途与静态身份",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "text": {
+      "description": "实际写下的观察、判断、命令或收发内容；初值尚未记录只是未完成哨兵，不能代替人物位置和健康状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

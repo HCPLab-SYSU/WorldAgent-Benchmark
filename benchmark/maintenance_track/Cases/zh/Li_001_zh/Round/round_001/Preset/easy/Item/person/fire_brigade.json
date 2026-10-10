@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "旧仓巷故事中的救火队",
+  "holder": {
+    "id": "lane_street",
+    "kind": "second_level_graph"
+  },
+  "id": "fire_brigade",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "救火队",
+  "properties": {
+    "name": "救火队",
+    "role": "救火队"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

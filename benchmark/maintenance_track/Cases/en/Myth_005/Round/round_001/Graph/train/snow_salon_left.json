@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Outside the cabinet is a solid car wall, not an exit for hiding",
+  "id": "snow_salon_left",
+  "kind": "graph",
+  "name": "Snow left of the salon car",
+  "parent_id": "train",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

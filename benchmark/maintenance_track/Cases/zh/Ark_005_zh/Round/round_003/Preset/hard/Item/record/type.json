@@ -1,0 +1,36 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "温室记录",
+  "description": "独立保存观察或认证事实的记录载体",
+  "asset_path": "Assets/objects/Ark/greenhouse_record.json",
+  "properties": {},
+  "state": {
+    "alarm": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "温度告警已登记"
+    },
+    "stable": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "环境稳定读数已确认"
+    },
+    "certified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "恢复认证已签署"
+    },
+    "readings": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "逐次追加的实际温度读数或观察描述，保留既有条目"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

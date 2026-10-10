@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Cargo gate outside the racks leading to the wharf",
+  "id": "dye_east_gate",
+  "kind": "graph",
+  "name": "Dye Yard East Cargo Gate",
+  "parent_id": "dye_yard",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

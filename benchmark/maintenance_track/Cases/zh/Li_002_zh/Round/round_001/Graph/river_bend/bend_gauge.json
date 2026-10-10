@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "bend_gauge",
+  "parent_id": "river_bend",
+  "name": "湾口水尺",
+  "description": "水中尺柱，只能从岸侧观测台读数，不是人行道路",
+  "q": -1,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

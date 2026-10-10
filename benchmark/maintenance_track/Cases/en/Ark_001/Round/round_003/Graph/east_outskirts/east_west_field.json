@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Wasteland south of the outbound road.",
+  "id": "east_west_field",
+  "kind": "graph",
+  "name": "Wasteland to the west",
+  "parent_id": "east_outskirts",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

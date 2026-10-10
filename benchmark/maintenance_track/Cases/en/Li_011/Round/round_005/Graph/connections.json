@@ -1,0 +1,214 @@
+{
+  "connections": {
+    "bay_a_to_receipt": {
+      "a_id": "loom_bay_a",
+      "b_id": "receipt_desk",
+      "description": "Follow the north passage cell by cell to the desk",
+      "form": "path",
+      "id": "bay_a_to_receipt",
+      "name": "Loom Bay A to the receipt desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "berth_ship__final_shed": {
+      "a_id": "berth_ship",
+      "b_id": "final_shed",
+      "description": "Wharf passage (existing endpoint)",
+      "form": "path",
+      "id": "berth_ship__final_shed",
+      "name": "berth_ship to final_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_passage_to_idle": {
+      "a_id": "east_passage",
+      "b_id": "idle_rack",
+      "description": "South working passage outside the room",
+      "form": "path",
+      "id": "east_passage_to_idle",
+      "name": "East Corridor to the utensil rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_passage_to_ledger": {
+      "a_id": "east_passage",
+      "b_id": "ledger_room",
+      "description": "Room entrance, not directly connected to the counting room across cells",
+      "form": "door",
+      "id": "east_passage_to_ledger",
+      "name": "East Corridor to the Ledger Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "final_shed_to_third_berth": {
+      "a_id": "final_shed",
+      "b_id": "berth_three",
+      "description": "Third-batch ship-side loading entrance",
+      "form": "path",
+      "id": "final_shed_to_third_berth",
+      "name": "Final-Batch Shed to the third ship berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "land"
+      ]
+    },
+    "inspect_to_east_passage": {
+      "a_id": "inspect_bench",
+      "b_id": "east_passage",
+      "description": "Archiving actually reaches the East Corridor along the existing internal workshop roads",
+      "form": "path",
+      "id": "inspect_to_east_passage",
+      "name": "Inspection bench to the East Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_channel_to_main": {
+      "a_id": "north_channel",
+      "b_id": "river_channel",
+      "description": "Turn into the continuous main channel that can leave this river section",
+      "form": "waterway",
+      "id": "north_channel_to_main",
+      "name": "North Berth Departure Bend to the main channel",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "ship_only"
+      ]
+    },
+    "quay_to_final_shed": {
+      "a_id": "quay_walk",
+      "b_id": "final_shed",
+      "description": "Wharf south continuous cargo road",
+      "form": "path",
+      "id": "quay_to_final_shed",
+      "name": "Bank lane to the Final-Batch Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quay_to_second_berth": {
+      "a_id": "quay_walk",
+      "b_id": "berth_two",
+      "description": "Second-batch ship-side loading entrance",
+      "form": "path",
+      "id": "quay_to_second_berth",
+      "name": "Bank lane to the second ship berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "land"
+      ]
+    },
+    "ramp_to_second_berth": {
+      "a_id": "cargo_ramp",
+      "b_id": "berth_two",
+      "description": "North loading branch",
+      "form": "path",
+      "id": "ramp_to_second_berth",
+      "name": "North slope to the second ship berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "land"
+      ]
+    },
+    "second_berth_to_north_channel": {
+      "a_id": "berth_two",
+      "b_id": "north_channel",
+      "description": "The second ship leaves the north berth first",
+      "form": "waterway",
+      "id": "second_berth_to_north_channel",
+      "name": "Second ship berth to the North Berth Departure Bend",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "ship_only"
+      ]
+    },
+    "service_to_idle": {
+      "a_id": "service_walk",
+      "b_id": "idle_rack",
+      "description": "Hauling road for returning utensils",
+      "form": "path",
+      "id": "service_to_idle",
+      "name": "South passage to the utensil rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "subrack_to_ledger": {
+      "a_id": "sub_rack",
+      "b_id": "ledger_room",
+      "description": "North alternative passage",
+      "form": "path",
+      "id": "subrack_to_ledger",
+      "name": "Defect cloth rack to the Ledger Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "subrack_to_receipt": {
+      "a_id": "sub_rack",
+      "b_id": "receipt_desk",
+      "description": "The Receipt Desk and the north road form a loop",
+      "form": "path",
+      "id": "subrack_to_receipt",
+      "name": "Defect cloth rack to the receipt desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "third_berth_to_channel": {
+      "a_id": "berth_three",
+      "b_id": "river_channel",
+      "description": "Waterway on which the three ships actually depart",
+      "form": "waterway",
+      "id": "third_berth_to_channel",
+      "name": "Third ship berth to the channel",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "ship_only"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "weaving_order_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic",
+  "parent_id": "north_station",
+  "name": "城郊诊所",
+  "description": "接收、验收与候诊区域所在的诊所室内；与室外院落分格",
+  "q": 3,
+  "r": 0,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

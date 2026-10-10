@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "post_register",
+  "item_type_id": "exhibit",
+  "name": "行李室寄件原簿",
+  "description": "行李室寄件原簿，三卡准确21:00已经封存",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "行李室寄件原簿，三卡准确21:00已经封存"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "baggage_table"
+  }
+}

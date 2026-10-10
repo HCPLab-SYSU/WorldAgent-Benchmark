@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "power_box",
+  "parent_id": "old_lane",
+  "name": "Power box",
+  "description": "Place for switching off, line repair, switching on, and remote device testing",
+  "q": 2,
+  "r": 0,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

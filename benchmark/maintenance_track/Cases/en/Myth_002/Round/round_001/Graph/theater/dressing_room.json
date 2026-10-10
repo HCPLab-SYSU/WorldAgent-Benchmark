@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "inner actor preparation space; the outer wall has no entrance",
+  "id": "dressing_room",
+  "kind": "graph",
+  "name": "dressing room",
+  "parent_id": "theater",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

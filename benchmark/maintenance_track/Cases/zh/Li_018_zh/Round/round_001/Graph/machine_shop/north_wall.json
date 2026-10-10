@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_wall",
+  "parent_id": "machine_shop",
+  "name": "北墙根",
+  "description": "库房北侧围墙不可作为绕行路线",
+  "q": -1,
+  "r": -2,
+  "terrain": "industrial",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

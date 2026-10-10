@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "only make the alarm actually sound; do not write the alarm book",
+  "id": "register_collapse_alarm",
+  "kind": "logic",
+  "name": "collapse alarm sounds",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "sounding"
+  }
+}

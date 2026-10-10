@@ -1,0 +1,7 @@
+# Round 3: A Reading Through Glass
+
+After daybreak, Huiyu hands the blue tag to the relay cabinet and Lanya hands the white tag to the quarantine cabinet. Both crates keep their original seals and identities; the blue and white marks on the cabinet doors are only for recognition and are not new medicine batches. After the cabinets regain power, Huiyu and Lanya agree to read out the temperature inside their own crates at the same time; the two re-check the crate temperatures, and the reading is still 4 degrees.
+
+Suke tests the sample collected the previous night, confirms it is an ordinary cold rather than a quarantine disease, and records the negative conclusion on Yeye's chart. Yeye stays in the isolation ward awaiting formal clearance; the negative slip does not make the isolation door open by itself. Beizhen performs a cabinet load test on the powered generator and, after the test ends, certifies the power supply as stable.
+
+Only after the clinic's reception receipt, the two new temperature records and the stable-power conclusion are all ready does Captain Qiao make the relay passage notice effective; he then pauses the loading traffic beside the medicine store to clear the entrance for the later couriers. This round closes on the early morning when the two crates each sit in a cabinet, Yeye awaits release, and the passage arrangement is in effect, with no one yet declaring the mission complete.

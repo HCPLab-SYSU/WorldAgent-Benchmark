@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Three gas cylinders in the grain-and-oil shop back room",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "gas_tanks",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "Three gas cylinders in the grain-and-oil shop",
+  "properties": {
+    "category": "hazard",
+    "name": "Three gas cylinders in the grain-and-oil shop"
+  },
+  "state": {
+    "count": 3,
+    "status": "heated, pending cooling"
+  },
+  "type": "item_instance"
+}

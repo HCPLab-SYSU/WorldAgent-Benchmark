@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Joint Burial Team; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "cemetery",
+    "kind": "second_level_graph"
+  },
+  "id": "burial_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Joint Burial Team",
+  "properties": {
+    "name": "Joint Burial Team",
+    "role": "Joint Burial Team"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rescue_road_barrier",
+  "item_type_id": "fixture",
+  "name": "救护道口障碍",
+  "description": "救护道口障碍；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "decon_mat"
+  },
+  "properties": {
+    "name": "救护道口障碍",
+    "category": "救护道口障碍"
+  },
+  "state": {
+    "status": "阻塞"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/medical_railcar.png",
+  "tint": "#FFFFFF",
+  "priority": 34,
+  "state_overlays": [
+    {
+      "field": "stairs_open",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "door_open",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "brake_checked",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "door_open",
+      "equals": false,
+      "icon": "Assets/icons/Ark/closed.svg"
+    }
+  ]
+}

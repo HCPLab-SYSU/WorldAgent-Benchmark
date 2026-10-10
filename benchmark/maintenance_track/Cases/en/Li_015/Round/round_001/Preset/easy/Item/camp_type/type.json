@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Foldable Camp Gear",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "camp_type",
+  "kind": "item",
+  "name": "Foldable Camp Gear",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "packed, building, ready or folded",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

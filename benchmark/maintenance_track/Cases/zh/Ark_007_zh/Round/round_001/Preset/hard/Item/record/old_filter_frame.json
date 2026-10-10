@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "old_filter_frame",
+  "item_type_id": "record",
+  "name": "旧过滤架",
+  "description": "初始装在通风机中的旧过滤架",
+  "asset_path": "Assets/objects/Ark/archive_filter_old.json",
+  "properties": {
+    "purpose": "初始装在通风机中的旧过滤架"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": false,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ventilator"
+  }
+}

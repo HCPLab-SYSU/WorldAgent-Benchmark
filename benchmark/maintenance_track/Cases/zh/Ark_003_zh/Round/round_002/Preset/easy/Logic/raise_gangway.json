@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "raise_gangway",
+  "name": "收起跳板",
+  "description": "收起指定艇的跳板，不解缆或驶离",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被操作的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$boat",
+    "path": "state.gangway",
+    "value": false
+  }
+}

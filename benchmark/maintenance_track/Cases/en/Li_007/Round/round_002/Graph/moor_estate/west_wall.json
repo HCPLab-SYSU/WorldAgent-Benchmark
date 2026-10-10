@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "solid perimeter wall beside the side gate",
+  "id": "west_wall",
+  "kind": "graph",
+  "name": "West Perimeter Wall",
+  "parent_id": "moor_estate",
+  "q": -3,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "solid_wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

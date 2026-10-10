@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "持有者把携带的实物放到当前所在的地块。只改变该物 holder；不声称实物自行沿道路行进。",
+  "id": "put_down_item",
+  "kind": "logic",
+  "name": "把实物放到所在地点",
+  "trigger_inputs": {
+    "object": {
+      "description": "被放下的实物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "持有者所在的放置地点",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

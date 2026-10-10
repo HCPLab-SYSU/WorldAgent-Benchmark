@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "shoot",
+  "name": "箭递文书",
+  "description": "仅递书箭由阵前射书位至对岸城头接书位，跨公开射界但不是人员通道；只移箭，所绑文书随holder同行。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "单边目的格或合法原地卸载格"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在公开工作岗位实际到位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

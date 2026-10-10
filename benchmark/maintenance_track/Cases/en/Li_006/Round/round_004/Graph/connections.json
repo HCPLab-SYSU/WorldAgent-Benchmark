@@ -1,0 +1,254 @@
+{
+  "connections": {
+    "branch_gully__false_entry": {
+      "a_id": "branch_gully",
+      "b_id": "false_entry",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "branch_gully__false_entry",
+      "name": "branch_gully to false_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "branch_gully__gully_lane": {
+      "a_id": "branch_gully",
+      "b_id": "gully_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "branch_gully__gully_lane",
+      "name": "branch_gully to gully_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_entry__med_lane": {
+      "a_id": "camp_entry",
+      "b_id": "med_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_entry__med_lane",
+      "name": "camp_entry to med_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dawn_turn__outpost_pick": {
+      "a_id": "dawn_turn",
+      "b_id": "outpost_pick",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "dawn_turn__outpost_pick",
+      "name": "dawn_turn to outpost_pick",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "false_entry__false_trail": {
+      "a_id": "false_entry",
+      "b_id": "false_trail",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "false_entry__false_trail",
+      "name": "false_entry to false_trail",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "false_trail__side_approach": {
+      "a_id": "false_trail",
+      "b_id": "side_approach",
+      "description": "district boundary junction",
+      "form": "path",
+      "id": "false_trail__side_approach",
+      "name": "false_trail to side_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_stack__branch_gully": {
+      "a_id": "ford_stack",
+      "b_id": "branch_gully",
+      "description": "district boundary junction",
+      "form": "path",
+      "id": "ford_stack__branch_gully",
+      "name": "ford_stack to branch_gully",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_stack__side_path": {
+      "a_id": "ford_stack",
+      "b_id": "side_path",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_stack__side_path",
+      "name": "ford_stack to side_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_gate__camp_entry": {
+      "a_id": "front_gate",
+      "b_id": "camp_entry",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "front_gate__camp_entry",
+      "name": "front_gate to camp_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_approach__gate_pick": {
+      "a_id": "gate_approach",
+      "b_id": "gate_pick",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "gate_approach__gate_pick",
+      "name": "gate_approach to gate_pick",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_pick__front_gate": {
+      "a_id": "gate_pick",
+      "b_id": "front_gate",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "gate_pick__front_gate",
+      "name": "gate_pick to front_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gully_lane__night_camp_g": {
+      "a_id": "gully_lane",
+      "b_id": "night_camp_g",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "gully_lane__night_camp_g",
+      "name": "gully_lane to night_camp_g",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "med_lane__medic_front": {
+      "a_id": "med_lane",
+      "b_id": "medic_front",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "med_lane__medic_front",
+      "name": "med_lane to medic_front",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_camp_g__night_road": {
+      "a_id": "night_camp_g",
+      "b_id": "night_road",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "night_camp_g__night_road",
+      "name": "night_camp_g to night_road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_road__dawn_turn": {
+      "a_id": "night_road",
+      "b_id": "dawn_turn",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "night_road__dawn_turn",
+      "name": "night_road to dawn_turn",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outpost_pick__gate_approach": {
+      "a_id": "outpost_pick",
+      "b_id": "gate_approach",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "outpost_pick__gate_approach",
+      "name": "outpost_pick to gate_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_approach__side_gate": {
+      "a_id": "side_approach",
+      "b_id": "side_gate",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "side_approach__side_gate",
+      "name": "side_approach to side_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_gate__side_zhai": {
+      "a_id": "side_gate",
+      "b_id": "side_zhai",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "side_gate__side_zhai",
+      "name": "side_gate to side_zhai",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_path__side_approach": {
+      "a_id": "side_path",
+      "b_id": "side_approach",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "side_path__side_approach",
+      "name": "side_path to side_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grain_route_graph",
+  "type": "graph_connections"
+}

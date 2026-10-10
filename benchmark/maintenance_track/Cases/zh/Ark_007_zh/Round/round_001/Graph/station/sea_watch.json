@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sea_watch",
+  "parent_id": "station",
+  "name": "海湾观察坪",
+  "description": "塔下可停留的观察空地，不承担档案存放",
+  "q": 3,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

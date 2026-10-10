@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The medic recognizes at the hospital shore that those landing are the two evacuees registered separately earlier; does not modify or merge their identities",
+  "id": "recognize_registered_evacuees",
+  "kind": "logic",
+  "name": "Verify registered evacuees",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The medic performing the identity check",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "people": {
+      "description": "The separately verified registered evacuees",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

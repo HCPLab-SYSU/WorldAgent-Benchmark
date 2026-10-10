@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hall_floor",
+  "item_type_id": "fixture",
+  "name": "堂面地坪",
+  "description": "堂面地坪；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "堂面地坪"
+  },
+  "state": {
+    "phase": "dirty",
+    "capacity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dining_hall"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

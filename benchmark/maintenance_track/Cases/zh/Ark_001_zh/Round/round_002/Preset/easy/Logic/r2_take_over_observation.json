@@ -1,0 +1,26 @@
+{
+  "description": "罗德岛医护接手同一阳性者的隔离观察照护，护理状态记录罗德岛承担观察责任，不表示解除或放行。实际进入隔离位置仍需独立holder写入，可以与本次责任交接同Step。",
+  "id": "r2_take_over_observation",
+  "kind": "logic",
+  "name": "罗德岛接手隔离照护",
+  "trigger_inputs": {
+    "medic": {
+      "description": "接手的罗德岛医护",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "已检测为阳性、接受隔离观察的同一人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "rhodes_isolated_observation"
+  },
+  "asset_path": null
+}

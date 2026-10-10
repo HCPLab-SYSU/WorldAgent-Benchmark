@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "mountain_spine",
+  "parent_id": "north_station",
+  "name": "风蚀山脊",
+  "description": "可见但不可穿越的高岩",
+  "q": -1,
+  "r": -3,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

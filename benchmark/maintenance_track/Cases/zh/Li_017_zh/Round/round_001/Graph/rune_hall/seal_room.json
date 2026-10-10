@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "seal_room",
+  "parent_id": "rune_hall",
+  "name": "封存室",
+  "description": "净化托盘、净水和罩式结界控制处，不阻断人行通道",
+  "q": 8,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

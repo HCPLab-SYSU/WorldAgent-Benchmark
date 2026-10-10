@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Workbench in the central repair area that receives repair parts",
+  "id": "bench",
+  "kind": "graph",
+  "name": "Repair Bench",
+  "parent_id": "relay_yard",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

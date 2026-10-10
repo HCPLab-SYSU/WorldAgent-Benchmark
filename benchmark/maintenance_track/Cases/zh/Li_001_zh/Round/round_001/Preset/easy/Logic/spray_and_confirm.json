@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "spray_and_confirm",
+  "name": "开启水枪出水",
+  "description": "操作员在水泵位开启一条水枪线，只使该线开始出水",
+  "asset_path": null,
+  "trigger_inputs": {
+    "hose": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$hose",
+    "path": "state.status",
+    "value": "出水中"
+  }
+}

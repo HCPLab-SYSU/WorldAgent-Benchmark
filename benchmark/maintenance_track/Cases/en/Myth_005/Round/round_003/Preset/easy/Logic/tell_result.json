@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "One person actually tells an explicit recipient present at the same scene a completed result or message; does not release a device or end a watch on the recipient's behalf, and produces no persistent write.",
+  "id": "tell_result",
+  "kind": "logic",
+  "name": "Tell a completed result face to face",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual teller",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "message": {
+      "description": "The completed result actually told",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "Recipients present at the same scene",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "person entity type in case Li_001",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "Role",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "Current status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

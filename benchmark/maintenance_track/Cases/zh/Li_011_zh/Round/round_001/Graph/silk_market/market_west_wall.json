@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "market_west_wall",
+  "parent_id": "silk_market",
+  "name": "西货墙",
+  "description": "甲铺和脚夫行外缘实墙，不可穿行",
+  "q": -1,
+  "r": -1,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

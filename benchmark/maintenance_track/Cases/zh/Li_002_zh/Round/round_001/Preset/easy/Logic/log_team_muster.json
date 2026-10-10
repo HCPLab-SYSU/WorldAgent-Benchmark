@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把队伍集结点名状态写入队伍；单项写入 state.status",
+  "id": "log_team_muster",
+  "kind": "logic",
+  "name": "登记集结点名",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "team": {
+      "description": "触发时提供的 team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$team",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

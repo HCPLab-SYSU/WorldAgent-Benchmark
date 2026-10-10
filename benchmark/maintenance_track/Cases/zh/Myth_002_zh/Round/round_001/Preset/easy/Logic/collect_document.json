@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_document",
+  "name": "领取一份原文书",
+  "description": "操作者在文书可接触的同一现场领取原载体，只改变持有者，不移动人员或改写内容。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原文书"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

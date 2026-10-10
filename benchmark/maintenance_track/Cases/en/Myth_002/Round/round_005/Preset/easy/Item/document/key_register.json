@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "the original page from the theater's custody office for that night; this round's verification is not yet complete",
+  "holder": {
+    "id": "records",
+    "kind": "second_level_graph"
+  },
+  "id": "key_register",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "key-register original page",
+  "properties": {
+    "source": "continuous page of the original key-custody register"
+  },
+  "state": {
+    "conclusion": null,
+    "content": "the only work key that night was signed out by Han Jun; the spare key's custody seal stayed intact all night, and the original page numbering is continuous.",
+    "custody": "unregistered",
+    "sealed": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

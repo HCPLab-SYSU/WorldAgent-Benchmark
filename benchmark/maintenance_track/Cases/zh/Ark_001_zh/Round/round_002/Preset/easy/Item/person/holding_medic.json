@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "在切城提供医疗的干员，须获准后进入收容点，不得带走受审人员",
+  "holder": {
+    "id": "hospital",
+    "kind": "second_level_graph"
+  },
+  "id": "holding_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "收容点医疗干员",
+  "properties": {
+    "name": "收容点医疗干员",
+    "role": "医疗干员"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

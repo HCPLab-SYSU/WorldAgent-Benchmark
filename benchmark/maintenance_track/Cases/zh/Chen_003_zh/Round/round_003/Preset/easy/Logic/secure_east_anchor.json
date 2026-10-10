@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "东桥台支撑与应急方案就绪后锁定一台东锚机；单项写入 state.secured",
+  "id": "secure_east_anchor",
+  "kind": "logic",
+  "name": "东桥台支撑与应急方案就绪后锁定一台东锚机",
+  "trigger_inputs": {
+    "anchor": {
+      "description": "触发时提供的 anchor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "operator": {
+      "description": "触发时提供的 operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "plan": {
+      "description": "触发时提供的 plan",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "support": {
+      "description": "触发时提供的 support",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$anchor",
+    "target_kind": "item",
+    "value": true
+  }
+}

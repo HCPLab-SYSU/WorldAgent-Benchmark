@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "water bucket; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "helper_b",
+    "kind": "item"
+  },
+  "id": "water_bucket",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "water bucket",
+  "properties": {
+    "name": "water bucket"
+  },
+  "state": {
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

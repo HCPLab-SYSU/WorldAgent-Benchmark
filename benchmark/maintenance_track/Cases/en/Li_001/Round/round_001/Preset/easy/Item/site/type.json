@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "site entity type in case Li_001",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "site",
+  "kind": "item",
+  "name": "site",
+  "properties": {
+    "category": {
+      "description": "Category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "Capacity limit",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "counted_snapshot": {
+      "description": "Latest roll-call snapshot count",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

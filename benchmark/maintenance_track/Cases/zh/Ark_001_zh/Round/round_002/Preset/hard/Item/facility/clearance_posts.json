@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "供清剿军警在推进沿途启用的检查哨设施集合；未启用不代表故事已设哨",
+  "holder": {
+    "id": "main_street",
+    "kind": "second_level_graph"
+  },
+  "id": "clearance_posts",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "大道沿途检查哨",
+  "properties": {
+    "name": "大道沿途检查哨",
+    "purpose": "清剿检查"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

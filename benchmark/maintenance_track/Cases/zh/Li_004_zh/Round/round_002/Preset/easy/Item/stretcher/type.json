@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stretcher",
+  "name": "独立本方担架队",
+  "description": "独立本方担架队；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "队具可用状态"
+    }
+  }
+}

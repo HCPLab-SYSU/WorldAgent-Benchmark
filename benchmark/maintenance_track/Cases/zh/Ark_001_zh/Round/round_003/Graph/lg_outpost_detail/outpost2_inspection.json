@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "拦查区旁的检查地坪，不等于已完成检查。",
+  "id": "outpost2_inspection",
+  "kind": "graph",
+  "name": "临时哨检查侧坪",
+  "parent_id": "lg_outpost_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

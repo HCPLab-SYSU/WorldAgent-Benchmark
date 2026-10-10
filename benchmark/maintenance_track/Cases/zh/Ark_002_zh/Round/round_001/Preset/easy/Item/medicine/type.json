@@ -1,0 +1,45 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "medicine",
+  "name": "医疗药品批次",
+  "description": "可封签、冷藏、交接及验收的独立药品批次",
+  "asset_path": "Assets/objects/Ark/relay_medical.json",
+  "properties": {
+    "medicine": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "药品用途与批次身份"
+    }
+  },
+  "state": {
+    "counted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已完成清点"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "封签是否完好"
+    },
+    "temperature": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "实际保存温度，摄氏度"
+    },
+    "acceptance": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "城郊诊所验收状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "cabinet"
+    ]
+  }
+}

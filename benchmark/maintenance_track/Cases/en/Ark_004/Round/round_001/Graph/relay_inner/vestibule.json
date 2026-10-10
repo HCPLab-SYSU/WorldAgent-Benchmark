@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "West vestibule from the entry hall to the cooling machine room",
+  "id": "vestibule",
+  "kind": "graph",
+  "name": "West Vestibule",
+  "parent_id": "relay_inner",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

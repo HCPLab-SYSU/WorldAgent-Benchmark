@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "an enclosed mechanical protection space beside the entrance",
+  "id": "gear_cage",
+  "kind": "graph",
+  "name": "gear cage",
+  "parent_id": "tower",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

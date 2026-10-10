@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "The collective lighting state of street lamps along the entire block",
+  "holder": {
+    "id": "north_approach",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_north_lamps",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Street lamp group in the North Gate block",
+  "properties": {
+    "name": "Street lamp group in the North Gate block",
+    "purpose": "The collective lighting state of street lamps along the entire block"
+  },
+  "state": {
+    "status": "lit"
+  },
+  "type": "item_instance"
+}

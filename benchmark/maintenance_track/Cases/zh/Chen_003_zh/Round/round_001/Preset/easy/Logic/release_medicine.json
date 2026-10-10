@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "仓库管理员在封桥后放行急救药；单项写入 state.released",
+  "id": "release_medicine",
+  "kind": "logic",
+  "name": "仓库管理员在封桥后放行急救药",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "keeper": {
+      "description": "触发时提供的 keeper",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "触发时提供的 medicine",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.released",
+    "target_id": "$medicine",
+    "target_kind": "item",
+    "value": true
+  }
+}

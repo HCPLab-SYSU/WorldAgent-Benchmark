@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The actor inspects the device's coil beside the aerial, leaving only this inspection trigger, without writing a device diagnosis record or changing the isolation or power state.",
+  "id": "inspect_aerial",
+  "kind": "logic",
+  "name": "Inspect Aerial On Site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person performing the on-site inspection",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The original aerial inspected this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

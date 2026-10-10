@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/gate.json",
+  "description": "inn door leaf; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "inn_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "door",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "inn door leaf",
+  "properties": {
+    "name": "inn door leaf"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "open"
+  },
+  "type": "item_instance"
+}

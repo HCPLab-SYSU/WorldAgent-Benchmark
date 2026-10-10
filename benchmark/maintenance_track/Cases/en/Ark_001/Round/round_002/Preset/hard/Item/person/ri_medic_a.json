@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "A medic stationed at the Lungmen liaison office, not yet ordered to the Lungmen Guard Department",
+  "holder": {
+    "id": "lg_liaison",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_medic_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Rhodes Island medical operator A",
+  "properties": {
+    "name": "Rhodes Island medical operator A",
+    "role": "medical operator"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

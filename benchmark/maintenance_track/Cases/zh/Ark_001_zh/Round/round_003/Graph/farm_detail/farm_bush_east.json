@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "找到仍能使用、频率锁定的无线电的位置。",
+  "id": "farm_bush_east",
+  "kind": "graph",
+  "name": "爆炸点东侧灌木",
+  "parent_id": "farm_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "bush",
+  "type": "second_level_graph_meta"
+}

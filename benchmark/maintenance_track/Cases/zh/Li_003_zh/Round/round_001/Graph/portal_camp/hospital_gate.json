@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hospital_gate",
+  "parent_id": "portal_camp",
+  "name": "医院接收口",
+  "description": "本案例地理边界的送医接收端",
+  "q": -4,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

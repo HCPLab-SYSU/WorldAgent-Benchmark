@@ -1,0 +1,15 @@
+{
+  "description": "医院设备使用恢复的城市供电而稳定运行。",
+  "id": "hospital_power_stable",
+  "kind": "logic",
+  "name": "医院设备恢复稳定供电",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "hospital_power",
+    "target_kind": "item",
+    "value": "stable"
+  },
+  "asset_path": null
+}

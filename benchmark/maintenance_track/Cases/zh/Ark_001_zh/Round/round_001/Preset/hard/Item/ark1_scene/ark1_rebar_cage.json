@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "吊臂下钢筋笼是否被实际用作掩体",
+  "holder": {
+    "id": "west_loading",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_rebar_cage",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "悬挂钢筋笼",
+  "properties": {
+    "name": "悬挂钢筋笼",
+    "purpose": "吊臂下钢筋笼是否被实际用作掩体"
+  },
+  "state": {
+    "status": "hanging_unused"
+  },
+  "type": "item_instance"
+}

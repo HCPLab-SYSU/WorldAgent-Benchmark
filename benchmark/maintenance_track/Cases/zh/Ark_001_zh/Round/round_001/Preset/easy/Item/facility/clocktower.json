@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "狙击手占据的钟楼，status记录其当前控制状态",
+  "holder": {
+    "id": "clock_window_a",
+    "kind": "second_level_graph"
+  },
+  "id": "clocktower",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "中央大道钟楼",
+  "properties": {
+    "name": "中央大道钟楼",
+    "purpose": "狙击手占据的钟楼，status记录其当前控制状态"
+  },
+  "state": {
+    "operational": true,
+    "status": "unoccupied"
+  },
+  "type": "item_instance"
+}

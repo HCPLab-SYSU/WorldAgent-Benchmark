@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "timberseller",
+  "item_type_id": "person",
+  "name": "木商",
+  "description": "木商；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "木商"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "timber_shop"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json"
+}

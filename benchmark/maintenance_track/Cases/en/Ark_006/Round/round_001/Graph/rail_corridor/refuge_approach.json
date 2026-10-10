@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "last segment of the outer rail corridor, connecting to the wind-shelter area entrance track",
+  "id": "refuge_approach",
+  "kind": "graph",
+  "name": "Wind-Shelter Approach Track",
+  "parent_id": "rail_corridor",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

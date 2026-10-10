@@ -1,0 +1,18 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "记录发现和报汛事实的册簿，不兼任报警器",
+  "holder": null,
+  "id": "flood_book",
+  "item_type_id": "flood_record",
+  "kind": "item",
+  "name": "汛情册",
+  "properties": {
+    "category": "汛情记录",
+    "name": "汛情册与报警器"
+  },
+  "state": {
+    "finding": "未发现",
+    "reported": "未报汛"
+  },
+  "type": "item_instance"
+}

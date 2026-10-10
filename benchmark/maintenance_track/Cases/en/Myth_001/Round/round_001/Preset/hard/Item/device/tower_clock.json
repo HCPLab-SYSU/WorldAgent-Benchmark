@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/clock.json",
+  "description": "the great clock readable from the courtyard; in the background it runs a steady eight minutes fast and is uncalibrated",
+  "holder": {
+    "id": "courtyard",
+    "kind": "second_level_graph"
+  },
+  "id": "tower_clock",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "the great clock readable from the courtyard",
+  "properties": {
+    "source": "the great clock readable from the courtyard; in the background it runs a steady eight minutes fast and is uncalibrated"
+  },
+  "state": {
+    "measurement": [],
+    "running": false
+  },
+  "type": "item_instance"
+}

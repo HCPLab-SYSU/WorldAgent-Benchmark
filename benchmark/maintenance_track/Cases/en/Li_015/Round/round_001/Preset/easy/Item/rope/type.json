@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/rope.json",
+  "description": "Guide Rope and Independent Crevasse Rope",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "rope",
+  "kind": "item",
+  "name": "Guide Rope and Independent Crevasse Rope",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "packed, installing, fixed, recovering",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "tested": {
+      "description": "the current setup has passed its test pull",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

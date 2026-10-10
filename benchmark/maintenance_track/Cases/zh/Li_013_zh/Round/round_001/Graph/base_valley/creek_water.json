@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "creek_water",
+  "parent_id": "base_valley",
+  "name": "融雪溪水面",
+  "description": "融雪溪水面；本有限区域中的真实地块",
+  "q": 1,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

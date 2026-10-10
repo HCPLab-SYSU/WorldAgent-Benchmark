@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guard_plan",
+  "item_type_id": "record",
+  "name": "守备部署册",
+  "description": "守备部署册；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "守备部署册"
+  },
+  "state": {
+    "content": "尚无登记",
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "garrison_team"
+  }
+}

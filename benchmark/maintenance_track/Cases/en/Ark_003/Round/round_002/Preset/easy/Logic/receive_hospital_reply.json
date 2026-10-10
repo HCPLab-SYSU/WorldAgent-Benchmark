@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Shaosheng actually receives, via the harbor radio, the hospital's reply that the floating dock and medicine cabinet have been vacated and it agrees to receive; this only means the reply was received and does not store it in the radio at the same time",
+  "id": "receive_hospital_reply",
+  "kind": "logic",
+  "name": "Receive the hospital's acceptance reply",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The harbor dispatcher receiving the reply",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The harbor radio receiving the reply",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reply": {
+      "description": "The hospital's actual reply content, which should state that the floating dock and medicine cabinet are vacated and it agrees to receive",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

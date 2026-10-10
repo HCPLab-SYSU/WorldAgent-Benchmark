@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "build_site",
+  "parent_id": "storm_inn",
+  "name": "连排房施工点",
+  "description": "连排房施工点；实物在本格定位",
+  "q": 2,
+  "r": 3,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

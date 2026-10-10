@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Salvage book",
+  "holder": null,
+  "id": "salvage_book",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Salvage book",
+  "properties": {
+    "category": "record",
+    "name": "Salvage book",
+    "source_text": "None"
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

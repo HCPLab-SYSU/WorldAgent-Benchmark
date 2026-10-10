@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "authorize_convoy",
+  "name": "Enable Relay Passage",
+  "description": "The dispatcher makes the relay passage notice effective.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio storing the passage arrangement"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.convoy",
+    "value": true
+  }
+}

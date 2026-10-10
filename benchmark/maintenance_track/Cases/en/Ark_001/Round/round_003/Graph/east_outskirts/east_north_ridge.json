@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "An ordinary ridge outside the three designated observation points, with no additional observation point evidence.",
+  "id": "east_north_ridge",
+  "kind": "graph",
+  "name": "Low northern ridge",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

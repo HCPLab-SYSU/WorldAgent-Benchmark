@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "accept_surrender",
+  "name": "现场队伍举旗投降",
+  "description": "单支真实败退队伍举旗投降；不登记已经被接收，也不替它交械",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "举旗投降"
+  }
+}

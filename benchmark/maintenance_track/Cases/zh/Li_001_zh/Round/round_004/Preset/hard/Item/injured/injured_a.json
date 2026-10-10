@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "巷南民居内的伤者甲",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "residence_back"
+  },
+  "id": "injured_a",
+  "item_type_id": "injured",
+  "kind": "item",
+  "name": "被困伤者甲",
+  "properties": {
+    "injury": "伤情待登记",
+    "name": "被困伤者甲"
+  },
+  "state": {
+    "condition": "待救"
+  },
+  "type": "item_instance"
+}

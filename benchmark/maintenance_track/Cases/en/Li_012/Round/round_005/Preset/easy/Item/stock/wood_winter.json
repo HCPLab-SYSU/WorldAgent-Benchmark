@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "twelve bundles of winter firewood; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "town_market",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_winter",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "twelve bundles of winter firewood",
+  "properties": {
+    "name": "twelve bundles of winter firewood"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 12
+  },
+  "type": "item_instance"
+}

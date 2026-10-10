@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance yard linking the personnel door at the back of the archive building",
+  "id": "service_yard",
+  "kind": "graph",
+  "name": "Archive Rear Yard",
+  "parent_id": "station",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

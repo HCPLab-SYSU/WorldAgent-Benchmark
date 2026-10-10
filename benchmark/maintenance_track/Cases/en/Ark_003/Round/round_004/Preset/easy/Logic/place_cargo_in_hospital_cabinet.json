@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The carrier hands the original medicine box, already carried to beside the hospital medicine cabinet, into the cabinet in the same cell; it changes only the box's direct holding relation, with taking, disembarking and carrying recorded separately, and it does not imply inspection or formal acceptance into inventory",
+  "id": "place_cargo_in_hospital_cabinet",
+  "kind": "logic",
+  "name": "Hand the medicine box into the hospital medicine cabinet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who held the medicine box at the time and completed the handover beside the cabinet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "The hospital medicine cabinet receiving the original medicine box",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The original medicine box handed into the hospital medicine cabinet",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": {
+      "id": "$cabinet",
+      "kind": "item"
+    }
+  }
+}

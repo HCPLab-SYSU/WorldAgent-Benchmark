@@ -1,0 +1,254 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "thirteenth_chime",
+  "connections": {
+    "service_quiet_entry": {
+      "id": "service_quiet_entry",
+      "a_id": "service_hall",
+      "b_id": "quiet_entry",
+      "form": "detail",
+      "name": "静区总门",
+      "description": "本轮由主楼服务走廊开放的区间门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quiet_entry_hall": {
+      "id": "quiet_entry_hall",
+      "a_id": "quiet_entry",
+      "b_id": "quiet_hall",
+      "form": "road",
+      "name": "北支前廊",
+      "description": "通往书房的独立分支",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quiet_hall_ante": {
+      "id": "quiet_hall_ante",
+      "a_id": "quiet_hall",
+      "b_id": "study_ante",
+      "form": "door",
+      "name": "书房外门",
+      "description": "隔声门厅外侧",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ante_study": {
+      "id": "ante_study",
+      "a_id": "study_ante",
+      "b_id": "study",
+      "form": "door",
+      "name": "书房内门",
+      "description": "询问时关门隔声，进出须先结束隔离询问",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "study_repair": {
+      "id": "study_repair",
+      "a_id": "study",
+      "b_id": "repair_room",
+      "form": "door",
+      "name": "修复间门",
+      "description": "可用的室内通路，询问时保持关闭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_service": {
+      "id": "repair_service",
+      "a_id": "repair_room",
+      "b_id": "service_turn",
+      "form": "door",
+      "name": "修复间后门",
+      "description": "外侧服务路线接入处",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "turn_kitchen": {
+      "id": "turn_kitchen",
+      "a_id": "service_turn",
+      "b_id": "kitchen",
+      "form": "road",
+      "name": "后勤直段",
+      "description": "修复区至厨房的逐格通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_dining_ante": {
+      "id": "entry_dining_ante",
+      "a_id": "quiet_entry",
+      "b_id": "dining_ante",
+      "form": "road",
+      "name": "南支前廊",
+      "description": "与书房分支分开的餐厅入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ante_dining": {
+      "id": "ante_dining",
+      "a_id": "dining_ante",
+      "b_id": "dining",
+      "form": "door",
+      "name": "餐厅内门",
+      "description": "询问时关闭，原件看守不因此中断",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_kitchen": {
+      "id": "dining_kitchen",
+      "a_id": "dining",
+      "b_id": "kitchen",
+      "form": "door",
+      "name": "厨房门",
+      "description": "询问时关闭以隔开后勤动静",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ante_pantry": {
+      "id": "ante_pantry",
+      "a_id": "dining_ante",
+      "b_id": "pantry",
+      "form": "door",
+      "name": "配餐间门",
+      "description": "门厅到后勤环路的替代通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pantry_kitchen": {
+      "id": "pantry_kitchen",
+      "a_id": "pantry",
+      "b_id": "kitchen",
+      "form": "door",
+      "name": "配餐口通道",
+      "description": "可供人员通行的配餐间内门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pantry_yard": {
+      "id": "pantry_yard",
+      "a_id": "pantry",
+      "b_id": "service_yard",
+      "form": "door",
+      "name": "后勤院门",
+      "description": "进入封闭小院",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_yard": {
+      "id": "kitchen_yard",
+      "a_id": "kitchen",
+      "b_id": "service_yard",
+      "form": "door",
+      "name": "厨房侧门",
+      "description": "后勤环路的另一条接入段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "guest_stair_landing": {
+      "id": "guest_stair_landing",
+      "a_id": "guest_stair",
+      "b_id": "guest_landing",
+      "form": "detail",
+      "name": "客房楼梯",
+      "description": "本轮开放的上下层尺度切换，人在梯段内步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "landing_corridor": {
+      "id": "landing_corridor",
+      "a_id": "guest_landing",
+      "b_id": "guest_corridor",
+      "form": "road",
+      "name": "梯顶走廊段",
+      "description": "着陆处进入客房走廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_lu_room": {
+      "id": "corridor_lu_room",
+      "a_id": "guest_corridor",
+      "b_id": "lu_room",
+      "form": "door",
+      "name": "陆衡客房门",
+      "description": "客房走廊的独立房门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_other_room": {
+      "id": "corridor_other_room",
+      "a_id": "guest_corridor",
+      "b_id": "other_room",
+      "form": "door",
+      "name": "另一客房门",
+      "description": "不穿越陆衡房间即可进出",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_linen": {
+      "id": "corridor_linen",
+      "a_id": "guest_corridor",
+      "b_id": "linen_room",
+      "form": "door",
+      "name": "布草间门",
+      "description": "独立服务入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "控制区的常规资料存放空间，不含新增关键证据。",
+  "id": "industry_control_archive",
+  "kind": "graph",
+  "name": "控制区资料间",
+  "parent_id": "industrial_detail",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

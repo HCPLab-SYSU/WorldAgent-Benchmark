@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "scan_copy",
+  "item_type_id": "record",
+  "name": "扫描载体",
+  "description": "独立空白扫描载体；不是原始账册",
+  "asset_path": "Assets/objects/Ark/archive_copy.json",
+  "properties": {
+    "purpose": "独立空白扫描载体；不是原始账册"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": false,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reading"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "certify_caliper",
+  "name": "校准通过的量具资格",
+  "description": "本次校准记录签发时的资格写入，不实施量块比对",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.calibrated",
+    "value": true
+  }
+}

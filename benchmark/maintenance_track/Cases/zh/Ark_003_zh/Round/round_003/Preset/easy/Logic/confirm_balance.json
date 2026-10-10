@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_balance",
+  "name": "记录水位平衡",
+  "description": "确认内外潮尺相同并记录平衡认证，水位本身须有实际排水变化支持",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "basin": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被确认水体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$basin",
+    "path": "state.equalized",
+    "value": true
+  }
+}

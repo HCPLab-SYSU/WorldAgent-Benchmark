@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "old_moon",
+  "item_type_id": "record",
+  "name": "月盒星砂旧卡",
+  "description": "最初插在月扣盒外槽的原卡，原文星砂，必须保留该纸片和原字",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "content": "星砂",
+    "finding": null,
+    "comparison": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "moon"
+  }
+}

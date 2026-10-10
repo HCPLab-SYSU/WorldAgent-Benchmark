@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic_approach",
+  "parent_id": "north_station",
+  "name": "Clinic Approach",
+  "description": "Junction of the roads from the relay and the quarantine",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

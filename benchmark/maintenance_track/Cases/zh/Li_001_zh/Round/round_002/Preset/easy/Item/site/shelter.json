@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的临时安置点",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "shelter",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "临时安置点",
+  "properties": {
+    "category": "site",
+    "name": "临时安置点"
+  },
+  "state": {
+    "capacity": 40,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

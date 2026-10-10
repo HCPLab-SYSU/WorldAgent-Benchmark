@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "码头外侧的不可步行水面，仅补齐临水地理环境。",
+  "id": "lg_harbor_water",
+  "kind": "graph",
+  "name": "码头外水面",
+  "parent_id": "lungmen",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

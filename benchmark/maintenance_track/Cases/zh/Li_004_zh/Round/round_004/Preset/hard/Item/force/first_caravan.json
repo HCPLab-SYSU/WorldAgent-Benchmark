@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "first_caravan",
+  "item_type_id": "force",
+  "name": "首批商队",
+  "description": "首批商队；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upstream_outer"
+  },
+  "properties": {
+    "name": "首批商队",
+    "side": "商旅"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

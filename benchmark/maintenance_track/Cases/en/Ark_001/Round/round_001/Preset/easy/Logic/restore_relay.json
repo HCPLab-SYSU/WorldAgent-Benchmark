@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The engineering team actually arrives in place and repairs the damaged relay line, recording only that the relay is usable again; does not automatically move the engineering team or deliver the telegram.",
+  "id": "restore_relay",
+  "kind": "logic",
+  "name": "Relay line repaired",
+  "trigger_inputs": {
+    "relay": {
+      "description": "The actually repaired relay inside the tower",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$relay",
+    "target_kind": "item",
+    "value": true
+  }
+}

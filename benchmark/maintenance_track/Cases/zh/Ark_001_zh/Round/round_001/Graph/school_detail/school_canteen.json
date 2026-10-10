@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "宿舍一侧的校内食堂，不新建通向校外的门。",
+  "id": "school_canteen",
+  "kind": "graph",
+  "name": "学生食堂",
+  "parent_id": "school_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "药圃采集的灵草",
+  "holder": {
+    "kind": "item",
+    "id": "lin_han"
+  },
+  "id": "herb",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "灵草",
+  "properties": {
+    "name": "灵草"
+  },
+  "state": {
+    "amount": 0,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

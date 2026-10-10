@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "the main gate locked by the school when the school riot broke out",
+  "holder": {
+    "id": "school_front",
+    "kind": "second_level_graph"
+  },
+  "id": "school_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "school main gate",
+  "properties": {
+    "name": "school main gate",
+    "purpose": "the main gate locked by the school when the school riot broke out"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

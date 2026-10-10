@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Stretcher B Escort (two people); independent identity and actual state",
+  "holder": {
+    "id": "camp_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "escort_b",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Stretcher B Escort (two people)",
+  "properties": {
+    "count": 2,
+    "name": "Stretcher B Escort (two people)",
+    "role": "Stretcher B Escort (two people)"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

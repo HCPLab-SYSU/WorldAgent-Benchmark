@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cable_walk",
+  "parent_id": "relay_yard",
+  "name": "缆线步道",
+  "description": "西测量坪至堡门的可通行缆线步道",
+  "q": 4,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

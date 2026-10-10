@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drainage",
+  "parent_id": "yard",
+  "name": "排水明沟",
+  "description": "切断作业坪直穿东侧的明沟，只能由南侧盖沟通路绕行",
+  "q": 1,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

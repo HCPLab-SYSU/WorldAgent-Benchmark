@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "approach_entry_slope": {
+      "a_id": "approach",
+      "b_id": "entry_slope",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "approach_entry_slope",
+      "name": "approach to entry_slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cave_mouth_entrance_passage": {
+      "a_id": "cave_mouth",
+      "b_id": "entrance_passage",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "cave_mouth_entrance_passage",
+      "name": "cave_mouth to entrance_passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entrance_passage_mouth_alcove": {
+      "a_id": "entrance_passage",
+      "b_id": "mouth_alcove",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "entrance_passage_mouth_alcove",
+      "name": "entrance_passage to mouth_alcove",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_slope_cave_mouth": {
+      "a_id": "entry_slope",
+      "b_id": "cave_mouth",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "entry_slope_cave_mouth",
+      "name": "entry_slope to cave_mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "echo_cave_graph",
+  "type": "graph_connections"
+}

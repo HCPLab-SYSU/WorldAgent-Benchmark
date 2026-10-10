@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "extract_exhibit",
+  "name": "从开箱中取出物证",
+  "description": "从实际打开的容器取出同一物证，由取物者本人持有；不顺带交给另一人，也不作鉴定。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "取物并持有者"
+    },
+    "container": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已开容器"
+    },
+    "exhibit": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被取物证"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$exhibit",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

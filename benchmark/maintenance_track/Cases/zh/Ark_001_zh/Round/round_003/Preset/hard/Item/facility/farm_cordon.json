@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "结构可用不代表已执行设立、损毁、启用或警戒行动",
+  "holder": {
+    "id": "farm_station",
+    "kind": "second_level_graph"
+  },
+  "id": "farm_cordon",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "爆炸点外围警戒线",
+  "properties": {
+    "name": "爆炸点外围警戒线",
+    "purpose": "爆炸点周围两公里警戒布设"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

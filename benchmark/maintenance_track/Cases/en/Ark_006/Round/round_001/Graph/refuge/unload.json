@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "ground yard receiving personnel and hand-carried supplies",
+  "id": "unload",
+  "kind": "graph",
+  "name": "Unloading Apron",
+  "parent_id": "refuge",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

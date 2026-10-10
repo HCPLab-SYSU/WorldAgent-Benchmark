@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_reinforce_arrival",
+  "name": "Register reinforcement arrival",
+  "description": "Record the reinforcement team that has arrived at the lane mouth; does not replace actual movement along the route",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The book that receives this registration"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "Registration content containing existing valid records plus this newly added fact"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

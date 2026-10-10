@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Energizes an aerial's working power, without automatically aligning it or sending a message.",
+  "id": "power_aerial",
+  "kind": "logic",
+  "name": "Energize Aerial",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor who energizes the aerial's working power on site this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.powered",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

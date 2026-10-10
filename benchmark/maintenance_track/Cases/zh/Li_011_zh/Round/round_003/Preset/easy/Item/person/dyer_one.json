@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dyer_one",
+  "item_type_id": "person",
+  "name": "一号染工",
+  "description": "一号染工",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vat_one"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "一号染工",
+    "category": "person"
+  },
+  "state": {
+    "activity": "空闲"
+  }
+}

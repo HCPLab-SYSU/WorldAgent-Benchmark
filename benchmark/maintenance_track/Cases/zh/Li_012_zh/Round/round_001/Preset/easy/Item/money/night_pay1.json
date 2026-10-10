@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "night_pay1",
+  "item_type_id": "money",
+  "name": "前两桌合付饭钱袋",
+  "description": "前两桌合付饭钱袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "前两桌合付饭钱袋"
+  },
+  "state": {
+    "quantity": 8
+  },
+  "holder": {
+    "kind": "item",
+    "id": "night_1"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

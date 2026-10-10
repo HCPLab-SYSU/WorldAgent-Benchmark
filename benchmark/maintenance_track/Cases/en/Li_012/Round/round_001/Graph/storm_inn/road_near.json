@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "road near the inn; the physical object is located in this cell",
+  "id": "road_near",
+  "kind": "graph",
+  "name": "road near the inn",
+  "parent_id": "storm_inn",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

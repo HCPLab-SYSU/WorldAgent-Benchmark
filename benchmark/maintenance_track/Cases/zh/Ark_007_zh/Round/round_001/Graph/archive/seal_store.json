@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "seal_store",
+  "parent_id": "archive",
+  "name": "封装材料间",
+  "description": "日常封装用品存放的房间，连接归档封装间",
+  "q": 3,
+  "r": -2,
+  "terrain": "warehouse",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

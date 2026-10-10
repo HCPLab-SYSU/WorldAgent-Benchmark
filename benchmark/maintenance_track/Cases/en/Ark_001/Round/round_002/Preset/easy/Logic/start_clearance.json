@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actual execution begins per the issued clearance order for this round; issuing the order is not equated with execution, nor does it mean all fights are complete.",
+  "id": "start_clearance",
+  "kind": "logic",
+  "name": "Begin executing the clearance deployment",
+  "trigger_inputs": {
+    "operation": {
+      "description": "The actual phase carrier of the same clearance operation",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The occurred source that establishes this phase change",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$operation",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The plainclothes officer actually arrives at the East Dock and conducts surveillance, recording this observation action; this does not stipulate any anomalous findings or seizure of the warehouse.",
+  "id": "r2_watch_dock",
+  "kind": "logic",
+  "name": "Surveillance at the East Dock",
+  "trigger_inputs": {
+    "plainclothes": {
+      "description": "The plainclothes officer at the East Dock",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "This stakeout record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

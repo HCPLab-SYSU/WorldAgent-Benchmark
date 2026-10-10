@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "request_note",
+  "item_type_id": "document",
+  "name": "北方车队请求记录",
+  "description": "独立收讯记录，尚未接收正文",
+  "asset_path": "Assets/objects/Ark/relay_station_reception.json",
+  "properties": {
+    "batch": "north-request"
+  },
+  "state": {
+    "content": "未填写",
+    "sealed": false,
+    "sent": false,
+    "archived": false,
+    "recognized": false,
+    "quarantined": false,
+    "verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "telegraph"
+  }
+}

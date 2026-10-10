@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "engage_machine_cooling",
+  "name": "投入机床冷却",
+  "description": "投入机床冷却；只完成本次独立状态变化",
+  "asset_path": null,
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "item",
+    "target_id": "lathe",
+    "path": "state.cooling",
+    "value": true
+  }
+}

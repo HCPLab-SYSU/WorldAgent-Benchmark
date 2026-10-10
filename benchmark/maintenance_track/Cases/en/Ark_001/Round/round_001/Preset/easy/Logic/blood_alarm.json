@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Industrial power fluctuation lights the alarm on the hospital blood bank refrigerator; do not treat the alarm as blood failure.",
+  "id": "blood_alarm",
+  "kind": "logic",
+  "name": "Blood bank refrigerator power alarm",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "blood_fridge_alarm",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "description": "The agitator actually shouts inciting slogans under the old water tower, triggering a record of this shouting; it does not automatically make the Infected gather, nor does a military police clash automatically occur.",
+  "id": "slum_agitate",
+  "kind": "logic",
+  "name": "Incite the Infected to gather under the old water tower",
+  "trigger_inputs": {
+    "agitator": {
+      "description": "The agitator who actually incited gathering in the slum",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

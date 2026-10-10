@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "approve_installation",
+  "name": "登记新卡安装许可",
+  "description": "为已成稿的四张对应新卡登记安装许可，只批准安装，不自动移动或换卡",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "批准者"
+    },
+    "board": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记许可的案卷板"
+    },
+    "cards": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次批准的已成稿新卡"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$board",
+    "path": "state.approved",
+    "value": true
+  }
+}

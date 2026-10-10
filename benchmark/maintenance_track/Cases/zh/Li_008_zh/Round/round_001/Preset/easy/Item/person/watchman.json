@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "watchman",
+  "item_type_id": "person",
+  "name": "原守夜人",
+  "description": "原守夜人；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "原守夜人"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "watch_nook"
+  }
+}

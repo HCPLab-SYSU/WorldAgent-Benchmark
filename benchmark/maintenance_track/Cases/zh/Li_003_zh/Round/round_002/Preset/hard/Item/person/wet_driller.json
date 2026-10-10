@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wet_driller",
+  "item_type_id": "person",
+  "name": "电动湿钻技师",
+  "description": "电动湿钻技师；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "portal_gate"
+  },
+  "properties": {
+    "name": "电动湿钻技师",
+    "role": "电动湿钻技师",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/clinic.json",
+  "description": "first aid room admitting patients",
+  "id": "first_aid_room",
+  "kind": "graph",
+  "name": "First Aid Room",
+  "parent_id": "portal_camp",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "camp",
+  "type": "second_level_graph_meta"
+}

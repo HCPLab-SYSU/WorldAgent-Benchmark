@@ -1,0 +1,15 @@
+{
+  "description": "改装卡车到中央大道路口后停止行驶。",
+  "id": "stop_shock_car",
+  "kind": "logic",
+  "name": "冲击队卡车在路口停车",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "shock_car",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

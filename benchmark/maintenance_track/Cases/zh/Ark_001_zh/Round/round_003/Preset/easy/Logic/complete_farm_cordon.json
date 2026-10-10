@@ -1,0 +1,21 @@
+{
+  "description": "搜索队在天亮前完成爆炸点周围两公里警戒布设；实际写入警戒设施状态",
+  "id": "complete_farm_cordon",
+  "kind": "logic",
+  "name": "完成爆炸点外围警戒",
+  "trigger_inputs": {
+    "team": {
+      "description": "执行警戒布设的搜索队",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "farm_cordon",
+    "target_kind": "item",
+    "value": "guarded_2km"
+  },
+  "asset_path": null
+}

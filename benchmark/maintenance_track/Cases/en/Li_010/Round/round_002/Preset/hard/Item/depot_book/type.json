@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "depot_book entity type in the Granite Reach Station case",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "depot_book",
+  "kind": "item",
+  "name": "depot_book",
+  "properties": {
+    "capacity": {
+      "description": "fixed site capacity, not a freely increasable state",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "count": {
+      "description": "current state of count",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

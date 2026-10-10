@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "闸门旁的设备支间，未增加可用工具对象。",
+  "id": "lg_pipe_service",
+  "kind": "graph",
+  "name": "管道设备支间",
+  "parent_id": "lg_pipeline_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

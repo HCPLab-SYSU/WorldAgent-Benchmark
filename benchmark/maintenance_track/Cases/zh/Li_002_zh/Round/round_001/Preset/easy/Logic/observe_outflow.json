@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把反滤出流状态写入围井出流栏；单项写入 state.outflow",
+  "id": "observe_outflow",
+  "kind": "logic",
+  "name": "登记出流观测",
+  "trigger_inputs": {
+    "cofferdam": {
+      "description": "触发时提供的 cofferdam",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outflow": {
+      "description": "触发时提供的 outflow",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.outflow",
+    "target_id": "$cofferdam",
+    "target_kind": "item",
+    "value": "$outflow"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Clean room holding two seedling trays east of the main corridor",
+  "id": "nursery",
+  "kind": "graph",
+  "name": "Nursery",
+  "parent_id": "cultivation",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "clean"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

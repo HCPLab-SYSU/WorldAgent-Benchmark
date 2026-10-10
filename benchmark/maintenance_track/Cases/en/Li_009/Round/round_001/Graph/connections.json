@@ -1,0 +1,176 @@
+{
+  "connections": {
+    "corridor_flower_lane": {
+      "a_id": "corridor",
+      "b_id": "flower_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "corridor_flower_lane",
+      "name": "corridor to flower_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "flower_gate_flower_window": {
+      "a_id": "flower_gate",
+      "b_id": "flower_window",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "flower_gate_flower_window",
+      "name": "flower_gate to flower_window",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "flower_lane_flower_gate": {
+      "a_id": "flower_lane",
+      "b_id": "flower_gate",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "flower_lane_flower_gate",
+      "name": "flower_lane to flower_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "flower_window_flower_dark": {
+      "a_id": "flower_window",
+      "b_id": "flower_dark",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "flower_window_flower_dark",
+      "name": "flower_window to flower_dark",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_house_gate_lane": {
+      "a_id": "gate_house",
+      "b_id": "gate_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "gate_house_gate_lane",
+      "name": "gate_house to gate_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_lane_hall_entry": {
+      "a_id": "gate_lane",
+      "b_id": "hall_entry",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "gate_lane_hall_entry",
+      "name": "gate_lane to hall_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_entry_maids_lane": {
+      "a_id": "hall_entry",
+      "b_id": "maids_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "hall_entry_maids_lane",
+      "name": "hall_entry to maids_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_entry_manor_hall": {
+      "a_id": "hall_entry",
+      "b_id": "manor_hall",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "hall_entry_manor_hall",
+      "name": "hall_entry to manor_hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "maids_lane_maids_room": {
+      "a_id": "maids_lane",
+      "b_id": "maids_room",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "maids_lane_maids_room",
+      "name": "maids_lane to maids_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "manor_hall_study_lane": {
+      "a_id": "manor_hall",
+      "b_id": "study_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "manor_hall_study_lane",
+      "name": "manor_hall to study_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "study_entry_study": {
+      "a_id": "study_entry",
+      "b_id": "study",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "study_entry_study",
+      "name": "study_entry to study",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "study_lane_corridor": {
+      "a_id": "study_lane",
+      "b_id": "corridor",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "study_lane_corridor",
+      "name": "study_lane to corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "study_lane_study_entry": {
+      "a_id": "study_lane",
+      "b_id": "study_entry",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "study_lane_study_entry",
+      "name": "study_lane to study_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "willow_manor_graph",
+  "type": "graph_connections"
+}

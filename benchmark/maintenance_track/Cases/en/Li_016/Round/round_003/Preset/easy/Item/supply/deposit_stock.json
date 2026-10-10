@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Deposit Box; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "manual_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "deposit_stock",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Deposit Box",
+  "properties": {
+    "name": "Deposit Box"
+  },
+  "state": {
+    "amount": 0,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "同一名本轮货车乘客的稳定身份；不与前轮三名疑例混用",
+  "holder": {
+    "id": "smuggler_truck",
+    "kind": "item"
+  },
+  "id": "ark3_patient_4",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "货车感染者4",
+  "properties": {
+    "name": "货车感染者4",
+    "role": "没有登记证明的货车感染者"
+  },
+  "state": {
+    "care": "尚未接受本轮复查",
+    "condition": "尚未出现本轮发热",
+    "screening": "未登记，尚未被哨兵核查"
+  },
+  "type": "item_instance"
+}

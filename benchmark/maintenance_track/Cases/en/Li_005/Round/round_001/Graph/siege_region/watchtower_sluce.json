@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "Land Sluice-Watch Tower; an actual plot in the limited map",
+  "id": "watchtower_sluce",
+  "kind": "graph",
+  "name": "Land Sluice-Watch Tower",
+  "parent_id": "siege_region",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

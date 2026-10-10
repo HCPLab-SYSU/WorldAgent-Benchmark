@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Continuous road from the central passage to the west examination wing",
+  "id": "west_approach",
+  "kind": "graph",
+  "name": "West Gallery",
+  "parent_id": "court",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

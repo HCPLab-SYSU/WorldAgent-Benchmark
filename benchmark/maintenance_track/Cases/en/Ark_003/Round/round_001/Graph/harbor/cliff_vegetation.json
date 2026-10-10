@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "Vegetation covers the cliff; it cannot serve as a boardwalk",
+  "id": "cliff_vegetation",
+  "kind": "graph",
+  "name": "Cliff-Edge Shrub",
+  "parent_id": "harbor",
+  "q": -3,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

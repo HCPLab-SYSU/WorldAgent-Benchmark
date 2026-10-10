@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "dock_hoist",
+  "name": "码头绳吊",
+  "description": "固定在码头地块、用于把物品吊运到艇上并记录是否占用的设施",
+  "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设施的现实职责"
+    }
+  },
+  "state": {
+    "occupied": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "绳吊当前是否仍承载待转运对象"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

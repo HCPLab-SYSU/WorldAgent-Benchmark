@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "hall floor slab; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "dining_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "hall_floor",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "hall floor slab",
+  "properties": {
+    "name": "hall floor slab"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "dirty"
+  },
+  "type": "item_instance"
+}

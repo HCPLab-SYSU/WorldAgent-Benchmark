@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "life_detector",
+  "item_type_id": "fixture",
+  "name": "电动生命探测仪",
+  "description": "电动生命探测仪；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "breast_one"
+  },
+  "properties": {
+    "name": "电动生命探测仪",
+    "category": "电动生命探测仪"
+  },
+  "state": {
+    "status": "就绪"
+  }
+}

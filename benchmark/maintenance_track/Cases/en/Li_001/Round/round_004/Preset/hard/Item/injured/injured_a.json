@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Injured A inside the south lane residence",
+  "holder": {
+    "id": "residence_back",
+    "kind": "second_level_graph"
+  },
+  "id": "injured_a",
+  "item_type_id": "injured",
+  "kind": "item",
+  "name": "Trapped injured A",
+  "properties": {
+    "injury": "Injury pending registration",
+    "name": "Trapped injured A"
+  },
+  "state": {
+    "condition": "awaiting rescue"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Re-check the seal record; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "review_seal_record",
+  "kind": "logic",
+  "name": "Re-check the seal record",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.review",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "passed"
+  }
+}

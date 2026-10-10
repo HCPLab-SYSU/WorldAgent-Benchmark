@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Fixed boundary, no through-wall road",
+  "id": "perimeter_wall",
+  "kind": "graph",
+  "name": "South Compound Wall",
+  "parent_id": "rune_hall",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,7 @@
+# Round 4: The Door Opening Toward the Clinic
+
+Captain Qiao receives from the weather station the update that the storm is weakening and records it. After the relay passage notice is effective and the loading traffic is paused, Huiyu takes the blue tag out of the relay cabinet again and Lanya takes the white tag out of the quarantine cabinet again; the two coordinate their journey and, at the same moment, arrive with their own crates in the suburban clinic's yard. Arrival only means the people and medicine have reached the yard; the crates are still held by the two, and the acceptance cabinet has not yet taken them over.
+
+Suke issues Yeye's isolation clearance based on the earlier negative conclusion. Only after obtaining clearance does Yeye come from the isolation ward to the clinic waiting area, waiting for Lanya to deal with the still-unresolved cold. Yeye still walks somewhat slowly, the cough has not faded, and the chart keeps the fever record from admission.
+
+After the two crates leave the cabinets, Beizhen checks the generator's return line once more and, after confirming there is no anomaly, switches the generator to warm reserve. After the news that both couriers have arrived and the snow is weakening is recorded, Captain Qiao notifies the clinic receiver Baihe that the relay team has all arrived. The worker inside the window begins to clear the acceptance table, and the round ends with Yeye sitting down to wait and the two crates not yet handed to the cabinet.

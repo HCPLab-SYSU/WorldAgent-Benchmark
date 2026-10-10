@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Actual cargo road from outside the east cargo gate to the wharf",
+  "id": "wharf_approach",
+  "kind": "graph",
+  "name": "Riverside Cargo Road",
+  "parent_id": "dye_yard",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

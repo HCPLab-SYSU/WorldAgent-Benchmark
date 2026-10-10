@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "leader of the thirty-six self-governance group members, who actually wrote and passed the name slip through the iron railing; moves with the group's location as a group member.",
+  "holder": {
+    "id": "school_students",
+    "kind": "item"
+  },
+  "id": "school_council_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "student self-governance group leader",
+  "properties": {
+    "name": "student self-governance group leader",
+    "role": "self-governance group leader"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

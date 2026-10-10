@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/culvert.json",
+  "description": "铜谷故事中的北侧涵洞",
+  "holder": {
+    "id": "north_culvert",
+    "kind": "second_level_graph"
+  },
+  "id": "north_culvert_asset",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北侧涵洞",
+  "properties": {
+    "name": "北侧涵洞",
+    "purpose": "排洪"
+  },
+  "state": {
+    "operational": true,
+    "status": "blocked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "贫民区深处相邻的居民院地，不新增加入冲突的群体。",
+  "id": "slum_west_court",
+  "kind": "graph",
+  "name": "西侧居民院地",
+  "parent_id": "slum_detail",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,5255 @@
+{
+  "connections": {
+    "central_square__command_tower": {
+      "a_id": "central_square",
+      "b_id": "command_tower",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "central_square__command_tower",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "central_square__hospital": {
+      "a_id": "central_square",
+      "b_id": "hospital",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "central_square__hospital",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "central_square__square_edge": {
+      "a_id": "central_square",
+      "b_id": "square_edge",
+      "description": "The plaza as a whole shifts to market, diverging exits, and facility layout.",
+      "form": "detail",
+      "id": "central_square__square_edge",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "city_east_housing__city_south_civic": {
+      "a_id": "city_south_civic",
+      "b_id": "city_east_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_east_housing__city_south_civic",
+      "name": "Eastern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_east_housing__rhodes_outpost": {
+      "a_id": "rhodes_outpost",
+      "b_id": "city_east_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_east_housing__rhodes_outpost",
+      "name": "Eastern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_east_service__cloud_observation": {
+      "a_id": "cloud_observation",
+      "b_id": "city_east_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_east_service__cloud_observation",
+      "name": "Eastern equipment road connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_east_service__command_tower": {
+      "a_id": "command_tower",
+      "b_id": "city_east_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_east_service__command_tower",
+      "name": "Eastern equipment road connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_north_boulevard__gate_north": {
+      "a_id": "gate_north",
+      "b_id": "city_north_boulevard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_north_boulevard__gate_north",
+      "name": "Northern ring road connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_north_housing__city_north_boulevard": {
+      "a_id": "city_north_boulevard",
+      "b_id": "city_north_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_north_housing__city_north_boulevard",
+      "name": "Northern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_north_housing__gate_north": {
+      "a_id": "gate_north",
+      "b_id": "city_north_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_north_housing__gate_north",
+      "name": "Northern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_north_housing__industrial": {
+      "a_id": "industrial",
+      "b_id": "city_north_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_north_housing__industrial",
+      "name": "Northern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_north_wallwalk__city_north_boulevard": {
+      "a_id": "city_north_boulevard",
+      "b_id": "city_north_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_north_wallwalk__city_north_boulevard",
+      "name": "Northern city wall patrol path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northeast_housing__city_east_service": {
+      "a_id": "city_east_service",
+      "b_id": "city_northeast_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northeast_housing__city_east_service",
+      "name": "Northeast residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northeast_housing__cloud_observation": {
+      "a_id": "cloud_observation",
+      "b_id": "city_northeast_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northeast_housing__cloud_observation",
+      "name": "Northeast residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northeast_wallwalk__city_north_boulevard": {
+      "a_id": "city_north_boulevard",
+      "b_id": "city_northeast_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northeast_wallwalk__city_north_boulevard",
+      "name": "Northeast city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northeast_wallwalk__city_northeast_housing": {
+      "a_id": "city_northeast_housing",
+      "b_id": "city_northeast_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northeast_wallwalk__city_northeast_housing",
+      "name": "Northeast city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northeast_wallwalk__cloud_observation": {
+      "a_id": "cloud_observation",
+      "b_id": "city_northeast_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northeast_wallwalk__cloud_observation",
+      "name": "Northeast city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northwest_housing__city_north_housing": {
+      "a_id": "city_north_housing",
+      "b_id": "city_northwest_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northwest_housing__city_north_housing",
+      "name": "Northwest residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northwest_housing__city_north_wallwalk": {
+      "a_id": "city_north_wallwalk",
+      "b_id": "city_northwest_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northwest_housing__city_north_wallwalk",
+      "name": "Northwest residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northwest_square__city_north_housing": {
+      "a_id": "city_north_housing",
+      "b_id": "city_northwest_square",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northwest_square__city_north_housing",
+      "name": "Northwest street-center open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northwest_square__city_northwest_housing": {
+      "a_id": "city_northwest_housing",
+      "b_id": "city_northwest_square",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northwest_square__city_northwest_housing",
+      "name": "Northwest street-center open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_northwest_square__gate_west": {
+      "a_id": "gate_west",
+      "b_id": "city_northwest_square",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_northwest_square__gate_west",
+      "name": "Northwest street-center open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_outer_service__city_north_wallwalk": {
+      "a_id": "city_north_wallwalk",
+      "b_id": "city_outer_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_outer_service__city_north_wallwalk",
+      "name": "Northern city boundary maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_outer_service__city_northeast_wallwalk": {
+      "a_id": "city_northeast_wallwalk",
+      "b_id": "city_outer_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_outer_service__city_northeast_wallwalk",
+      "name": "Northern city boundary maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_service_ring__city_west_supply": {
+      "a_id": "city_west_supply",
+      "b_id": "city_service_ring",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_service_ring__city_west_supply",
+      "name": "Southwest municipal side street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_service_ring__school": {
+      "a_id": "school",
+      "b_id": "city_service_ring",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_service_ring__school",
+      "name": "Southwest municipal side street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_service_ring__slum": {
+      "a_id": "slum",
+      "b_id": "city_service_ring",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_service_ring__slum",
+      "name": "Southwest municipal side street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_civic__city_south_road": {
+      "a_id": "city_south_road",
+      "b_id": "city_south_civic",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_civic__city_south_road",
+      "name": "Southern public service area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_civic__hospital": {
+      "a_id": "hospital",
+      "b_id": "city_south_civic",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_civic__hospital",
+      "name": "Southern public service area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_civic__rhodes_outpost": {
+      "a_id": "rhodes_outpost",
+      "b_id": "city_south_civic",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_civic__rhodes_outpost",
+      "name": "Southern public service area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_housing__hospital": {
+      "a_id": "hospital",
+      "b_id": "city_south_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_housing__hospital",
+      "name": "Southern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_housing__school": {
+      "a_id": "school",
+      "b_id": "city_south_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_housing__school",
+      "name": "Southern residential block connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_road__city_south_housing": {
+      "a_id": "city_south_housing",
+      "b_id": "city_south_road",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_road__city_south_housing",
+      "name": "Southern ring road connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_south_road__hospital": {
+      "a_id": "hospital",
+      "b_id": "city_south_road",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_south_road__hospital",
+      "name": "Southern ring road connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_southwest_housing__city_service_ring": {
+      "a_id": "city_service_ring",
+      "b_id": "city_southwest_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_southwest_housing__city_service_ring",
+      "name": "Southwest residential courtyard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_southwest_housing__city_south_housing": {
+      "a_id": "city_south_housing",
+      "b_id": "city_southwest_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_southwest_housing__city_south_housing",
+      "name": "Southwest residential courtyard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_southwest_housing__school": {
+      "a_id": "school",
+      "b_id": "city_southwest_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_southwest_housing__school",
+      "name": "Southwest residential courtyard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_housing__city_west_supply": {
+      "a_id": "city_west_supply",
+      "b_id": "city_west_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_housing__city_west_supply",
+      "name": "Western worker housing connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_housing__gate_west": {
+      "a_id": "gate_west",
+      "b_id": "city_west_housing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_housing__gate_west",
+      "name": "Western worker housing connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_supply__gate_west": {
+      "a_id": "gate_west",
+      "b_id": "city_west_supply",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_supply__gate_west",
+      "name": "Western supply street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_supply__industrial": {
+      "a_id": "industrial",
+      "b_id": "city_west_supply",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_supply__industrial",
+      "name": "Western supply street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_supply__slum": {
+      "a_id": "slum",
+      "b_id": "city_west_supply",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_supply__slum",
+      "name": "Western supply street connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_wallwalk__city_northwest_square": {
+      "a_id": "city_northwest_square",
+      "b_id": "city_west_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_wallwalk__city_northwest_square",
+      "name": "Western city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_wallwalk__city_west_housing": {
+      "a_id": "city_west_housing",
+      "b_id": "city_west_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_wallwalk__city_west_housing",
+      "name": "Western city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "city_west_wallwalk__gate_west": {
+      "a_id": "gate_west",
+      "b_id": "city_west_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "city_west_wallwalk__gate_west",
+      "name": "Western city wall inner edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_front_court__clock_tower": {
+      "a_id": "clock_tower",
+      "b_id": "clock_front_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "clock_front_court__clock_tower",
+      "name": "Open ground south of the clock tower connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_front_court__street_south_road": {
+      "a_id": "street_south_road",
+      "b_id": "clock_front_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "clock_front_court__street_south_road",
+      "name": "Open ground south of the clock tower connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_service_landing__clock_upper_store": {
+      "a_id": "clock_upper_store",
+      "b_id": "clock_service_landing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "clock_service_landing__clock_upper_store",
+      "name": "Clock tower side maintenance platform connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_service_landing__clock_window_b": {
+      "a_id": "clock_window_b",
+      "b_id": "clock_service_landing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "clock_service_landing__clock_window_b",
+      "name": "Clock tower side maintenance platform connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_stairs__clock_window_a": {
+      "a_id": "clock_stairs",
+      "b_id": "clock_window_a",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "stairs",
+      "id": "clock_stairs__clock_window_a",
+      "name": "First window stairway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clock_stairs__clock_window_b": {
+      "a_id": "clock_stairs",
+      "b_id": "clock_window_b",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "stairs",
+      "id": "clock_stairs__clock_window_b",
+      "name": "Another window stairway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clock_tower__clock_stairs": {
+      "a_id": "clock_tower",
+      "b_id": "clock_stairs",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "clock_tower__clock_stairs",
+      "name": "Clock tower approach and internal passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clock_upper_store__clock_window_a": {
+      "a_id": "clock_window_a",
+      "b_id": "clock_upper_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "clock_upper_store__clock_window_a",
+      "name": "Clock tower upper storage room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "clock_upper_store__clock_window_b": {
+      "a_id": "clock_window_b",
+      "b_id": "clock_upper_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "clock_upper_store__clock_window_b",
+      "name": "Clock tower upper storage room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "cloud_observation__command_tower": {
+      "a_id": "cloud_observation",
+      "b_id": "command_tower",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "cloud_observation__command_tower",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "command_tower__tower_entry": {
+      "a_id": "command_tower",
+      "b_id": "tower_entry",
+      "description": "Control tower switches entirely to the command space and communications maintenance space.",
+      "form": "detail",
+      "id": "command_tower__tower_entry",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "control_corridor__control_room": {
+      "a_id": "control_corridor",
+      "b_id": "control_room",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "control_corridor__control_room",
+      "name": "Control room passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_north__cloud_observation": {
+      "a_id": "gate_north",
+      "b_id": "cloud_observation",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "gate_north__cloud_observation",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_north__main_street": {
+      "a_id": "gate_north",
+      "b_id": "main_street",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "gate_north__main_street",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_north__north_approach": {
+      "a_id": "gate_north",
+      "b_id": "north_approach",
+      "description": "North Gate switches entirely to the entrance in front of the full checkpoint layout.",
+      "form": "detail",
+      "id": "gate_north__north_approach",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "gate_west__industrial": {
+      "a_id": "gate_west",
+      "b_id": "industrial",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "gate_west__industrial",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_west__west_entry": {
+      "a_id": "gate_west",
+      "b_id": "west_entry",
+      "description": "West Gate freight area switches entirely to the gate, freight yard, and office area layout.",
+      "form": "detail",
+      "id": "gate_west__west_entry",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "generator_bay_2__control_corridor": {
+      "a_id": "generator_bay_2",
+      "b_id": "control_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "generator_bay_2__control_corridor",
+      "name": "Control room passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital__hospital_front": {
+      "a_id": "hospital",
+      "b_id": "hospital_front",
+      "description": "The hospital overall switches to a complete layout including the front door, back door, internal corridors, and all departments.",
+      "form": "detail",
+      "id": "hospital__hospital_front",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "hospital__rhodes_outpost": {
+      "a_id": "hospital",
+      "b_id": "rhodes_outpost",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "hospital__rhodes_outpost",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital__school": {
+      "a_id": "hospital",
+      "b_id": "school",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "hospital__school",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_corridor__blood_bank": {
+      "a_id": "hospital_corridor",
+      "b_id": "blood_bank",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_corridor__blood_bank",
+      "name": "Blood bank door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_corridor__emergency_room": {
+      "a_id": "hospital_corridor",
+      "b_id": "emergency_room",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_corridor__emergency_room",
+      "name": "Hospital front door and in-hospital emergency room route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_corridor__surgical_corridor": {
+      "a_id": "hospital_corridor",
+      "b_id": "surgical_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_corridor__surgical_corridor",
+      "name": "Operating area corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_emergency_lane__emergency_room": {
+      "a_id": "hospital_emergency_lane",
+      "b_id": "emergency_room",
+      "description": "The emergency room approach corridor passes through the entrance door before entering the emergency room.",
+      "form": "door",
+      "id": "hospital_emergency_lane__emergency_room",
+      "name": "Emergency room entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_front__hospital_emergency_lane": {
+      "a_id": "hospital_front",
+      "b_id": "hospital_emergency_lane",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "hospital_front__hospital_emergency_lane",
+      "name": "Emergency room approach route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_front__hospital_lobby": {
+      "a_id": "hospital_front",
+      "b_id": "hospital_lobby",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_front__hospital_lobby",
+      "name": "Hospital front door and in-hospital emergency room route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_front__outpatient_front": {
+      "a_id": "hospital_front",
+      "b_id": "outpatient_front",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "hospital_front__outpatient_front",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_lobby__hospital_corridor": {
+      "a_id": "hospital_lobby",
+      "b_id": "hospital_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_lobby__hospital_corridor",
+      "name": "Hospital front door and in-hospital emergency room route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_logistics_room__anesthesia_duty_room": {
+      "a_id": "anesthesia_duty_room",
+      "b_id": "hospital_logistics_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_logistics_room__anesthesia_duty_room",
+      "name": "Logistics receiving room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_logistics_room__hospital_rear": {
+      "a_id": "hospital_rear",
+      "b_id": "hospital_logistics_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_logistics_room__hospital_rear",
+      "name": "Logistics receiving room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_outpatient_lobby__hospital_registration": {
+      "a_id": "hospital_registration",
+      "b_id": "hospital_outpatient_lobby",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_outpatient_lobby__hospital_registration",
+      "name": "Outpatient building entrance hall connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_outpatient_lobby__outpatient_front": {
+      "a_id": "outpatient_front",
+      "b_id": "hospital_outpatient_lobby",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_outpatient_lobby__outpatient_front",
+      "name": "Outpatient building entrance hall connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_pharmacy__hospital_outpatient_lobby": {
+      "a_id": "hospital_outpatient_lobby",
+      "b_id": "hospital_pharmacy",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_pharmacy__hospital_outpatient_lobby",
+      "name": "Outpatient pharmacy connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_pharmacy__outpatient_front": {
+      "a_id": "outpatient_front",
+      "b_id": "hospital_pharmacy",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_pharmacy__outpatient_front",
+      "name": "Outpatient pharmacy connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_rear__hospital_rear_lobby": {
+      "a_id": "hospital_rear",
+      "b_id": "hospital_rear_lobby",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_rear__hospital_rear_lobby",
+      "name": "Hospital back door and entrance hall route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_rear_lobby__hospital_corridor": {
+      "a_id": "hospital_rear_lobby",
+      "b_id": "hospital_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "hospital_rear_lobby__hospital_corridor",
+      "name": "Hospital back door and entrance hall route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hospital_recovery__hospital_ward_corridor": {
+      "a_id": "hospital_ward_corridor",
+      "b_id": "hospital_recovery",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_recovery__hospital_ward_corridor",
+      "name": "Post-operative observation room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_recovery__operating_room": {
+      "a_id": "operating_room",
+      "b_id": "hospital_recovery",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_recovery__operating_room",
+      "name": "Post-operative observation room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_registration__hospital_front": {
+      "a_id": "hospital_front",
+      "b_id": "hospital_registration",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_registration__hospital_front",
+      "name": "Outpatient registration entrance hall connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_service_yard__hospital_logistics_room": {
+      "a_id": "hospital_logistics_room",
+      "b_id": "hospital_service_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_service_yard__hospital_logistics_room",
+      "name": "Hospital logistics outer yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_service_yard__hospital_rear": {
+      "a_id": "hospital_rear",
+      "b_id": "hospital_service_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "hospital_service_yard__hospital_rear",
+      "name": "Hospital logistics outer yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_staff_wash__hospital_recovery": {
+      "a_id": "hospital_recovery",
+      "b_id": "hospital_staff_wash",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_staff_wash__hospital_recovery",
+      "name": "Medical staff cleaning room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_staff_wash__hospital_sterile_room": {
+      "a_id": "hospital_sterile_room",
+      "b_id": "hospital_staff_wash",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_staff_wash__hospital_sterile_room",
+      "name": "Medical staff cleaning room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_sterile_room__anesthesia_duty_room": {
+      "a_id": "anesthesia_duty_room",
+      "b_id": "hospital_sterile_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_sterile_room__anesthesia_duty_room",
+      "name": "Instrument disinfection room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_sterile_room__operating_room": {
+      "a_id": "operating_room",
+      "b_id": "hospital_sterile_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_sterile_room__operating_room",
+      "name": "Instrument disinfection room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_triage__emergency_room": {
+      "a_id": "emergency_room",
+      "b_id": "hospital_triage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_triage__emergency_room",
+      "name": "Emergency triage area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_triage__hospital_emergency_lane": {
+      "a_id": "hospital_emergency_lane",
+      "b_id": "hospital_triage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_triage__hospital_emergency_lane",
+      "name": "Emergency triage area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_waiting__hospital_triage": {
+      "a_id": "hospital_triage",
+      "b_id": "hospital_waiting",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_waiting__hospital_triage",
+      "name": "Emergency waiting area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_waiting__outpatient_front": {
+      "a_id": "outpatient_front",
+      "b_id": "hospital_waiting",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_waiting__outpatient_front",
+      "name": "Emergency waiting area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_ward__emergency_room": {
+      "a_id": "emergency_room",
+      "b_id": "hospital_ward",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_ward__emergency_room",
+      "name": "Inpatient ward corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_ward__hospital_ward_corridor": {
+      "a_id": "hospital_ward_corridor",
+      "b_id": "hospital_ward",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_ward__hospital_ward_corridor",
+      "name": "Inpatient ward corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_ward_corridor__blood_bank": {
+      "a_id": "blood_bank",
+      "b_id": "hospital_ward_corridor",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_ward_corridor__blood_bank",
+      "name": "Inpatient ward corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "hospital_ward_corridor__operating_room": {
+      "a_id": "operating_room",
+      "b_id": "hospital_ward_corridor",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "hospital_ward_corridor__operating_room",
+      "name": "Inpatient ward corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industrial__industry_entrance": {
+      "a_id": "industrial",
+      "b_id": "industry_entrance",
+      "description": "The Industrial Zone fully switches to a maintenance, power generation, and control spatial layout.",
+      "form": "detail",
+      "id": "industrial__industry_entrance",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "industrial__main_street": {
+      "a_id": "industrial",
+      "b_id": "main_street",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "industrial__main_street",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "industry_control_archive__control_room": {
+      "a_id": "control_room",
+      "b_id": "industry_control_archive",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_control_archive__control_room",
+      "name": "Control zone records room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_control_archive__industry_service_annex": {
+      "a_id": "industry_service_annex",
+      "b_id": "industry_control_archive",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_control_archive__industry_service_annex",
+      "name": "Control zone records room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_cooling_loop__backup_power": {
+      "a_id": "backup_power",
+      "b_id": "industry_cooling_loop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_cooling_loop__backup_power",
+      "name": "Cooling facility outer edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_cooling_loop__generator_bay_3": {
+      "a_id": "generator_bay_3",
+      "b_id": "industry_cooling_loop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_cooling_loop__generator_bay_3",
+      "name": "Cooling facility outer edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_cooling_loop__industry_switchyard": {
+      "a_id": "industry_switchyard",
+      "b_id": "industry_cooling_loop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_cooling_loop__industry_switchyard",
+      "name": "Cooling facility outer edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_crew_room__control_room": {
+      "a_id": "control_room",
+      "b_id": "industry_crew_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_crew_room__control_room",
+      "name": "Maintenance crew break room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_east_service__control_room": {
+      "a_id": "control_room",
+      "b_id": "industry_east_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_east_service__control_room",
+      "name": "Generator unit east-side maintenance path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_east_service__generator_bay_2": {
+      "a_id": "generator_bay_2",
+      "b_id": "industry_east_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_east_service__generator_bay_2",
+      "name": "Generator unit east-side maintenance path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_east_service__generator_bay_3": {
+      "a_id": "generator_bay_3",
+      "b_id": "industry_east_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_east_service__generator_bay_3",
+      "name": "Generator unit east-side maintenance path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_entrance__maintenance_corridor": {
+      "a_id": "industry_entrance",
+      "b_id": "maintenance_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "industry_entrance__maintenance_corridor",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "industry_exhaust_base__industry_pipe_yard": {
+      "a_id": "industry_pipe_yard",
+      "b_id": "industry_exhaust_base",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_exhaust_base__industry_pipe_yard",
+      "name": "Heat exhaust facility perimeter ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_fuel_apron__backup_power": {
+      "a_id": "backup_power",
+      "b_id": "industry_fuel_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_fuel_apron__backup_power",
+      "name": "Backup generator fuel access apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_fuel_apron__industry_entrance": {
+      "a_id": "industry_entrance",
+      "b_id": "industry_fuel_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_fuel_apron__industry_entrance",
+      "name": "Backup generator fuel access apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_north_gantry__generator_bay_1": {
+      "a_id": "generator_bay_1",
+      "b_id": "industry_north_gantry",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_north_gantry__generator_bay_1",
+      "name": "Generator unit north-side walkway connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_north_gantry__industry_tool_store": {
+      "a_id": "industry_tool_store",
+      "b_id": "industry_north_gantry",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_north_gantry__industry_tool_store",
+      "name": "Generator unit north-side walkway connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_pipe_yard__industry_cooling_loop": {
+      "a_id": "industry_cooling_loop",
+      "b_id": "industry_pipe_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_pipe_yard__industry_cooling_loop",
+      "name": "Cooling pipeline yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_service_annex__control_corridor": {
+      "a_id": "control_corridor",
+      "b_id": "industry_service_annex",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_service_annex__control_corridor",
+      "name": "Control zone auxiliary machine room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_service_annex__control_room": {
+      "a_id": "control_room",
+      "b_id": "industry_service_annex",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_service_annex__control_room",
+      "name": "Control zone auxiliary machine room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_switchyard__backup_power": {
+      "a_id": "backup_power",
+      "b_id": "industry_switchyard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_switchyard__backup_power",
+      "name": "Power distribution maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_switchyard__industry_fuel_apron": {
+      "a_id": "industry_fuel_apron",
+      "b_id": "industry_switchyard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_switchyard__industry_fuel_apron",
+      "name": "Power distribution maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_tool_store__industry_workshop": {
+      "a_id": "industry_workshop",
+      "b_id": "industry_tool_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_tool_store__industry_workshop",
+      "name": "Maintenance tool storage connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_tool_store__maintenance_corridor": {
+      "a_id": "maintenance_corridor",
+      "b_id": "industry_tool_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_tool_store__maintenance_corridor",
+      "name": "Maintenance tool storage connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_vent_hall__generator_bay_1": {
+      "a_id": "generator_bay_1",
+      "b_id": "industry_vent_hall",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_vent_hall__generator_bay_1",
+      "name": "Ventilation equipment room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_vent_hall__industry_north_gantry": {
+      "a_id": "industry_north_gantry",
+      "b_id": "industry_vent_hall",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "industry_vent_hall__industry_north_gantry",
+      "name": "Ventilation equipment room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "industry_workshop__industry_entrance": {
+      "a_id": "industry_entrance",
+      "b_id": "industry_workshop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "industry_workshop__industry_entrance",
+      "name": "Repair workshop connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lamp_exposure__clock_tower": {
+      "a_id": "lamp_exposure",
+      "b_id": "clock_tower",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "lamp_exposure__clock_tower",
+      "name": "Clock tower approach and internal passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lamp_exposure__evac_alley": {
+      "a_id": "lamp_exposure",
+      "b_id": "evac_alley",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "lamp_exposure__evac_alley",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_street__central_square": {
+      "a_id": "main_street",
+      "b_id": "central_square",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "main_street__central_square",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_street__street_south": {
+      "a_id": "main_street",
+      "b_id": "street_south",
+      "description": "The main road fully switches to a complete north-south segment and roadside scene layout; the entrance is not the clock tower street corner.",
+      "form": "detail",
+      "id": "main_street__street_south",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "maintenance_corridor__backup_power": {
+      "a_id": "maintenance_corridor",
+      "b_id": "backup_power",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "maintenance_corridor__backup_power",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "maintenance_corridor__generator_bay_1": {
+      "a_id": "maintenance_corridor",
+      "b_id": "generator_bay_1",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "maintenance_corridor__generator_bay_1",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "maintenance_corridor__generator_bay_2": {
+      "a_id": "maintenance_corridor",
+      "b_id": "generator_bay_2",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "maintenance_corridor__generator_bay_2",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "maintenance_corridor__generator_bay_3": {
+      "a_id": "maintenance_corridor",
+      "b_id": "generator_bay_3",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "maintenance_corridor__generator_bay_3",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_approach__north_checkpoint": {
+      "a_id": "north_approach",
+      "b_id": "north_checkpoint",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_approach__north_checkpoint",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_checkpoint__north_guard_booth": {
+      "a_id": "north_checkpoint",
+      "b_id": "north_guard_booth",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_checkpoint__north_guard_booth",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_checkpoint__north_main_gate": {
+      "a_id": "north_checkpoint",
+      "b_id": "north_main_gate",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_checkpoint__north_main_gate",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_checkpoint__north_registry": {
+      "a_id": "north_checkpoint",
+      "b_id": "north_registry",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "north_checkpoint__north_registry",
+      "name": "Registration area adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_cover__north_approach": {
+      "a_id": "north_cover",
+      "b_id": "north_approach",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_cover__north_approach",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_east_inspection__north_approach": {
+      "a_id": "north_approach",
+      "b_id": "north_east_inspection",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_east_inspection__north_approach",
+      "name": "East-side checkpoint apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_east_inspection__north_registry": {
+      "a_id": "north_registry",
+      "b_id": "north_east_inspection",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_east_inspection__north_registry",
+      "name": "East-side checkpoint apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_east_inspection__north_warehouse_rear": {
+      "a_id": "north_warehouse_rear",
+      "b_id": "north_east_inspection",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_east_inspection__north_warehouse_rear",
+      "name": "East-side checkpoint apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_guard_booth__north_cover": {
+      "a_id": "north_guard_booth",
+      "b_id": "north_cover",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_guard_booth__north_cover",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_main_gate__north_side_gate": {
+      "a_id": "north_main_gate",
+      "b_id": "north_side_gate",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_main_gate__north_side_gate",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_outer_apron__north_main_gate": {
+      "a_id": "north_main_gate",
+      "b_id": "north_outer_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_outer_apron__north_main_gate",
+      "name": "Main gate inner inspection apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_queue_shoulder__north_approach": {
+      "a_id": "north_approach",
+      "b_id": "north_queue_shoulder",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_queue_shoulder__north_approach",
+      "name": "Open ground west of the formation area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_queue_shoulder__north_cover": {
+      "a_id": "north_cover",
+      "b_id": "north_queue_shoulder",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_queue_shoulder__north_cover",
+      "name": "Open ground west of the formation area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_queue_turn__north_approach": {
+      "a_id": "north_approach",
+      "b_id": "north_queue_turn",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_queue_turn__north_approach",
+      "name": "Turn south of the formation area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_queue_turn__north_east_inspection": {
+      "a_id": "north_east_inspection",
+      "b_id": "north_queue_turn",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_queue_turn__north_east_inspection",
+      "name": "Turn south of the formation area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_queue_turn__north_queue_shoulder": {
+      "a_id": "north_queue_shoulder",
+      "b_id": "north_queue_turn",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_queue_turn__north_queue_shoulder",
+      "name": "Turn south of the formation area connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_registry__north_registry_desk": {
+      "a_id": "north_registry",
+      "b_id": "north_registry_desk",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "north_registry__north_registry_desk",
+      "name": "Registration area adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_registry__north_warehouse_rear": {
+      "a_id": "north_registry",
+      "b_id": "north_warehouse_rear",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "north_registry__north_warehouse_rear",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_registry_archive__north_registry_desk": {
+      "a_id": "north_registry_desk",
+      "b_id": "north_registry_archive",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "north_registry_archive__north_registry_desk",
+      "name": "Registration office archive room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_secondary_booth__north_outer_apron": {
+      "a_id": "north_outer_apron",
+      "b_id": "north_secondary_booth",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_secondary_booth__north_outer_apron",
+      "name": "Connection in front of the spare sentry box",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_secondary_booth__north_side_gate": {
+      "a_id": "north_side_gate",
+      "b_id": "north_secondary_booth",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_secondary_booth__north_side_gate",
+      "name": "Connection in front of the spare sentry box",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_sidewalk__north_approach": {
+      "a_id": "north_sidewalk",
+      "b_id": "north_approach",
+      "description": "The north end of Central Avenue borders the area in front of the checkpoint.",
+      "form": "road",
+      "id": "north_sidewalk__north_approach",
+      "name": "From the avenue to the checkpoint front door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_sidewalk__north_warehouse_rear": {
+      "a_id": "north_sidewalk",
+      "b_id": "north_warehouse_rear",
+      "description": "An on-the-ground passage interface between different level-one blocks; not a detail refinement.",
+      "form": "road",
+      "id": "north_sidewalk__north_warehouse_rear",
+      "name": "From the sidewalk to the warehouse back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_staff_room__north_cover": {
+      "a_id": "north_cover",
+      "b_id": "north_staff_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "north_staff_room__north_cover",
+      "name": "Checkpoint lounge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_staff_room__north_west_lane": {
+      "a_id": "north_west_lane",
+      "b_id": "north_staff_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "north_staff_room__north_west_lane",
+      "name": "Checkpoint lounge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_wallwalk__north_secondary_booth": {
+      "a_id": "north_secondary_booth",
+      "b_id": "north_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_wallwalk__north_secondary_booth",
+      "name": "Patrol path west of the checkpoint connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_wallwalk__north_side_gate": {
+      "a_id": "north_side_gate",
+      "b_id": "north_wallwalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_wallwalk__north_side_gate",
+      "name": "Patrol path west of the checkpoint connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_warehouse_rear__north_warehouse": {
+      "a_id": "north_warehouse_rear",
+      "b_id": "north_warehouse",
+      "description": "The warehouse back door is initially closed; the door-prying event must be written into the door's state and this Connection opened, not merely claimed in the name.",
+      "form": "door",
+      "id": "north_warehouse_rear__north_warehouse",
+      "name": "Warehouse back door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "requires:warehouse_door_open"
+      ]
+    },
+    "north_warehouse_yard__north_warehouse_rear": {
+      "a_id": "north_warehouse_rear",
+      "b_id": "north_warehouse_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_warehouse_yard__north_warehouse_rear",
+      "name": "Warehouse exterior loading apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_west_lane__north_guard_booth": {
+      "a_id": "north_guard_booth",
+      "b_id": "north_west_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_west_lane__north_guard_booth",
+      "name": "Passage west of the sentry box connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "north_west_lane__north_wallwalk": {
+      "a_id": "north_wallwalk",
+      "b_id": "north_west_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "north_west_lane__north_wallwalk",
+      "name": "Passage west of the sentry box connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_approach__outpost_entry": {
+      "a_id": "outpost_approach",
+      "b_id": "outpost_entry",
+      "description": "The short route from outside the outpost to the entrance, not a detail scaling relation.",
+      "form": "road",
+      "id": "outpost_approach__outpost_entry",
+      "name": "From outside the outpost to the entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outpost_archive__outpost_comms": {
+      "a_id": "outpost_comms",
+      "b_id": "outpost_archive",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_archive__outpost_comms",
+      "name": "Command data room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_archive__outpost_dispatch": {
+      "a_id": "outpost_dispatch",
+      "b_id": "outpost_archive",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_archive__outpost_dispatch",
+      "name": "Command data room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_briefing__assembly_yard": {
+      "a_id": "assembly_yard",
+      "b_id": "outpost_briefing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_briefing__assembly_yard",
+      "name": "Grouping area south-side open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_briefing__outpost_staff_shelter": {
+      "a_id": "outpost_staff_shelter",
+      "b_id": "outpost_briefing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_briefing__outpost_staff_shelter",
+      "name": "Grouping area south-side open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_comms__command_table": {
+      "a_id": "command_table",
+      "b_id": "outpost_comms",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_comms__command_table",
+      "name": "Outpost communications room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_comms__outpost_dispatch": {
+      "a_id": "outpost_dispatch",
+      "b_id": "outpost_comms",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_comms__outpost_dispatch",
+      "name": "Outpost communications room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_comms__supply_room": {
+      "a_id": "supply_room",
+      "b_id": "outpost_comms",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_comms__supply_room",
+      "name": "Outpost communications room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_dispatch__command_table": {
+      "a_id": "command_table",
+      "b_id": "outpost_dispatch",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_dispatch__command_table",
+      "name": "Mission coordination room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_dispatch__outpost_workbench": {
+      "a_id": "outpost_workbench",
+      "b_id": "outpost_dispatch",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_dispatch__outpost_workbench",
+      "name": "Mission coordination room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_entry__assembly_yard": {
+      "a_id": "outpost_entry",
+      "b_id": "assembly_yard",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "outpost_entry__assembly_yard",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outpost_entry__command_table": {
+      "a_id": "outpost_entry",
+      "b_id": "command_table",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "outpost_entry__command_table",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outpost_entry__supply_room": {
+      "a_id": "outpost_entry",
+      "b_id": "supply_room",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "outpost_entry__supply_room",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outpost_garage__outpost_entry": {
+      "a_id": "outpost_entry",
+      "b_id": "outpost_garage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_garage__outpost_entry",
+      "name": "Outpost vehicle shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_garage__supply_room": {
+      "a_id": "supply_room",
+      "b_id": "outpost_garage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_garage__supply_room",
+      "name": "Outpost vehicle shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_medical__assembly_yard": {
+      "a_id": "assembly_yard",
+      "b_id": "outpost_medical",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_medical__assembly_yard",
+      "name": "Outpost medical preparation room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_medical__outpost_entry": {
+      "a_id": "outpost_entry",
+      "b_id": "outpost_medical",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_medical__outpost_entry",
+      "name": "Outpost medical preparation room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_perimeter__outpost_approach": {
+      "a_id": "outpost_approach",
+      "b_id": "outpost_perimeter",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_perimeter__outpost_approach",
+      "name": "Outpost west-side outer edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_perimeter__outpost_medical": {
+      "a_id": "outpost_medical",
+      "b_id": "outpost_perimeter",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_perimeter__outpost_medical",
+      "name": "Outpost west-side outer edge connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_staff_shelter__assembly_yard": {
+      "a_id": "assembly_yard",
+      "b_id": "outpost_staff_shelter",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_staff_shelter__assembly_yard",
+      "name": "Personnel rest shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_staff_shelter__outpost_medical": {
+      "a_id": "outpost_medical",
+      "b_id": "outpost_staff_shelter",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "outpost_staff_shelter__outpost_medical",
+      "name": "Personnel rest shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_supply_loading__outpost_garage": {
+      "a_id": "outpost_garage",
+      "b_id": "outpost_supply_loading",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_supply_loading__outpost_garage",
+      "name": "Supplies loading connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_supply_loading__supply_room": {
+      "a_id": "supply_room",
+      "b_id": "outpost_supply_loading",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_supply_loading__supply_room",
+      "name": "Supplies loading connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_workbench__assembly_yard": {
+      "a_id": "assembly_yard",
+      "b_id": "outpost_workbench",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_workbench__assembly_yard",
+      "name": "Engineering preparation shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "outpost_workbench__command_table": {
+      "a_id": "command_table",
+      "b_id": "outpost_workbench",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "outpost_workbench__command_table",
+      "name": "Engineering preparation shed connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "rhodes_outpost__central_square": {
+      "a_id": "rhodes_outpost",
+      "b_id": "central_square",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "rhodes_outpost__central_square",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rhodes_outpost__command_tower": {
+      "a_id": "rhodes_outpost",
+      "b_id": "command_tower",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "rhodes_outpost__command_tower",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rhodes_outpost__outpost_entry": {
+      "a_id": "rhodes_outpost",
+      "b_id": "outpost_entry",
+      "description": "The outpost switches entirely to the command, grouping, and supplies layout.",
+      "form": "detail",
+      "id": "rhodes_outpost__outpost_entry",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "school__school_front": {
+      "a_id": "school",
+      "b_id": "school_front",
+      "description": "The school switches entirely to the full campus and the approach outside the gate; the entrance remains at the front door.",
+      "form": "detail",
+      "id": "school__school_front",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "school__slum": {
+      "a_id": "school",
+      "b_id": "slum",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "school__slum",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_back_lane__school_rear": {
+      "a_id": "school_back_lane",
+      "b_id": "school_rear",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "school_back_lane__school_rear",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_bike_stand__school_hospital_lane": {
+      "a_id": "school_hospital_lane",
+      "b_id": "school_bike_stand",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_bike_stand__school_hospital_lane",
+      "name": "Vehicle shed outside the front door connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_canteen__school_dormitory": {
+      "a_id": "school_dormitory",
+      "b_id": "school_canteen",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_canteen__school_dormitory",
+      "name": "Student cafeteria connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_canteen__school_wall": {
+      "a_id": "school_wall",
+      "b_id": "school_canteen",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_canteen__school_wall",
+      "name": "Student cafeteria connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_classroom_east__school_classroom": {
+      "a_id": "school_classroom",
+      "b_id": "school_classroom_east",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_classroom_east__school_classroom",
+      "name": "East-side classroom connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_corridor__school_classroom": {
+      "a_id": "school_corridor",
+      "b_id": "school_classroom",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "school_corridor__school_classroom",
+      "name": "Campus internal passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_corridor__school_yard": {
+      "a_id": "school_corridor",
+      "b_id": "school_yard",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "school_corridor__school_yard",
+      "name": "Schoolyard to inside the back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_dorm_annex__school_canteen": {
+      "a_id": "school_canteen",
+      "b_id": "school_dorm_annex",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_dorm_annex__school_canteen",
+      "name": "Dormitory annex corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_dorm_annex__school_dormitory": {
+      "a_id": "school_dormitory",
+      "b_id": "school_dorm_annex",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_dorm_annex__school_dormitory",
+      "name": "Dormitory annex corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_dormitory__school_wall": {
+      "a_id": "school_dormitory",
+      "b_id": "school_wall",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "school_dormitory__school_wall",
+      "name": "Dormitory to wall side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_front__school_corridor": {
+      "a_id": "school_front",
+      "b_id": "school_corridor",
+      "description": "Passage from the front door to the school interior; during emergency lockdown events, the enterable of this Connection must be changed to false.",
+      "form": "door",
+      "id": "school_front__school_corridor",
+      "name": "Campus internal passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "school_front_gate"
+      ]
+    },
+    "school_front__school_dormitory": {
+      "a_id": "school_front",
+      "b_id": "school_dormitory",
+      "description": "Passage from the front door to the school interior; during emergency lockdown events, the enterable of this Connection must be changed to false.",
+      "form": "road",
+      "id": "school_front__school_dormitory",
+      "name": "Dormitory to wall side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "school_front_gate"
+      ]
+    },
+    "school_front__school_hospital_lane": {
+      "a_id": "school_front",
+      "b_id": "school_hospital_lane",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "school_front__school_hospital_lane",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_front_facade__school_bike_stand": {
+      "a_id": "school_bike_stand",
+      "b_id": "school_front_facade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_front_facade__school_bike_stand",
+      "name": "Connection to the street-side area outside the front door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_front_facade__school_front": {
+      "a_id": "school_front",
+      "b_id": "school_front_facade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_front_facade__school_front",
+      "name": "Connection to the street-side area outside the front door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_garden__school_rear_inner": {
+      "a_id": "school_rear_inner",
+      "b_id": "school_garden",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_garden__school_rear_inner",
+      "name": "Connection to the flowerbed path on the south side of the schoolyard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_garden__school_wall": {
+      "a_id": "school_wall",
+      "b_id": "school_garden",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_garden__school_wall",
+      "name": "Connection to the flowerbed path on the south side of the schoolyard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_headmaster_room__school_corridor": {
+      "a_id": "school_corridor",
+      "b_id": "school_headmaster_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_headmaster_room__school_corridor",
+      "name": "Connection to the school affairs office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_headmaster_room__school_staff_room": {
+      "a_id": "school_staff_room",
+      "b_id": "school_headmaster_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_headmaster_room__school_staff_room",
+      "name": "Connection to the school affairs office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_hospital_lane__hospital_rear": {
+      "a_id": "school_hospital_lane",
+      "b_id": "hospital_rear",
+      "description": "Passage between the two protected targets explicitly indicated by Input.",
+      "form": "road",
+      "id": "school_hospital_lane__hospital_rear",
+      "name": "Alley connecting the school gate to the hospital back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_library__school_classroom_east": {
+      "a_id": "school_classroom_east",
+      "b_id": "school_library",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_library__school_classroom_east",
+      "name": "Connection to the school library",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_library__school_staff_room": {
+      "a_id": "school_staff_room",
+      "b_id": "school_library",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_library__school_staff_room",
+      "name": "Connection to the school library",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_playing_field__school_rear_inner": {
+      "a_id": "school_rear_inner",
+      "b_id": "school_playing_field",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "school_playing_field__school_rear_inner",
+      "name": "Connection to the paved ground southeast of the schoolyard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_rear_inner__school_rear": {
+      "a_id": "school_rear_inner",
+      "b_id": "school_rear",
+      "description": "The bar gap of the locked iron gate only allows small items such as notes to be passed through directly; people, vehicles, or large objects may not pass through. enterable=true only indicates that the small-item passage is available, not that the back door is open.",
+      "form": "passage",
+      "id": "school_rear_inner__school_rear",
+      "name": "Small-item delivery gap in the iron bars of the school back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "small_items_only",
+        "through_bars",
+        "school_rear_gate"
+      ]
+    },
+    "school_staff_room__school_classroom": {
+      "a_id": "school_classroom",
+      "b_id": "school_staff_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_staff_room__school_classroom",
+      "name": "Connection to the faculty office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_staff_room__school_corridor": {
+      "a_id": "school_corridor",
+      "b_id": "school_staff_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "school_staff_room__school_corridor",
+      "name": "Connection to the faculty office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "school_wall__slum_school_lane": {
+      "a_id": "school_wall",
+      "b_id": "slum_school_lane",
+      "description": "Input explicitly states that two students climbed over the wall into the slum; the school gate lockdown must not be interpreted as this route not existing.",
+      "form": "climb",
+      "id": "school_wall__slum_school_lane",
+      "name": "Wall-climbing route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "school_yard__school_rear": {
+      "a_id": "school_yard",
+      "b_id": "school_rear_inner",
+      "description": "In-school passage from the schoolyard to the inner side of the school back door; its endpoint remains within the campus and does not pass through the locked iron gate.",
+      "form": "road",
+      "id": "school_yard__school_rear",
+      "name": "Schoolyard to inside the back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum__main_street": {
+      "a_id": "slum",
+      "b_id": "main_street",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "slum__main_street",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum__slum_entry": {
+      "a_id": "slum",
+      "b_id": "slum_entry",
+      "description": "The slum switches entirely to the water tower, North Street, school edge, and the subsequently revealed southern layout.",
+      "form": "detail",
+      "id": "slum__slum_entry",
+      "name": "Detail entry for the overall area",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "slum_entry__slum_deep": {
+      "a_id": "slum_entry",
+      "b_id": "slum_deep",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "slum_entry__slum_deep",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_entry__slum_north": {
+      "a_id": "slum_entry",
+      "b_id": "slum_north",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "slum_entry__slum_north",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_entry__slum_school_lane": {
+      "a_id": "slum_entry",
+      "b_id": "slum_school_lane",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "slum_entry__slum_school_lane",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_entry__water_tower": {
+      "a_id": "slum_entry",
+      "b_id": "water_tower",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "slum_entry__water_tower",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_north_passage__slum_north": {
+      "a_id": "slum_north",
+      "b_id": "slum_north_passage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_north_passage__slum_north",
+      "name": "Connection to the back alley of northern residences",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_passage__slum_north_tenement": {
+      "a_id": "slum_north_tenement",
+      "b_id": "slum_north_passage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_north_passage__slum_north_tenement",
+      "name": "Connection to the back alley of northern residences",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_stairs__slum_deep": {
+      "a_id": "slum_deep",
+      "b_id": "slum_north_stairs",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_north_stairs__slum_deep",
+      "name": "Connection to the northern slope steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_stairs__slum_north": {
+      "a_id": "slum_north",
+      "b_id": "slum_north_stairs",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_north_stairs__slum_north",
+      "name": "Connection to the northern slope steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_stairs__slum_west_court": {
+      "a_id": "slum_west_court",
+      "b_id": "slum_north_stairs",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_north_stairs__slum_west_court",
+      "name": "Connection to the northern slope steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_tenement__slum_north": {
+      "a_id": "slum_north",
+      "b_id": "slum_north_tenement",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "slum_north_tenement__slum_north",
+      "name": "northern old residential connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_north_tenement__slum_north_stairs": {
+      "a_id": "slum_north_stairs",
+      "b_id": "slum_north_tenement",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "slum_north_tenement__slum_north_stairs",
+      "name": "northern old residential connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_pump_court__slum_north": {
+      "a_id": "slum_north",
+      "b_id": "slum_pump_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_pump_court__slum_north",
+      "name": "connection to the pump apron north of the water tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_pump_court__slum_north_passage": {
+      "a_id": "slum_north_passage",
+      "b_id": "slum_pump_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_pump_court__slum_north_passage",
+      "name": "connection to the pump apron north of the water tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_pump_court__water_tower": {
+      "a_id": "water_tower",
+      "b_id": "slum_pump_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_pump_court__water_tower",
+      "name": "connection to the pump apron north of the water tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_roof_access__slum_north_passage": {
+      "a_id": "slum_north_passage",
+      "b_id": "slum_roof_access",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "slum_roof_access__slum_north_passage",
+      "name": "northern terrace passage connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_roof_access__slum_water_shadow": {
+      "a_id": "slum_water_shadow",
+      "b_id": "slum_roof_access",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "slum_roof_access__slum_water_shadow",
+      "name": "northern terrace passage connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_rubble_yard__slum_west_bend": {
+      "a_id": "slum_west_bend",
+      "b_id": "slum_rubble_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_rubble_yard__slum_west_bend",
+      "name": "western old demolition open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_rubble_yard__slum_west_court": {
+      "a_id": "slum_west_court",
+      "b_id": "slum_rubble_yard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_rubble_yard__slum_west_court",
+      "name": "western old demolition open ground connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_school_lane__school_back_lane": {
+      "a_id": "slum_school_lane",
+      "b_id": "school_back_lane",
+      "description": "Field approach route for the student team to reach the back door.",
+      "form": "road",
+      "id": "slum_school_lane__school_back_lane",
+      "name": "slum edge to the school back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_south_court__slum_deep": {
+      "a_id": "slum_deep",
+      "b_id": "slum_south_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_south_court__slum_deep",
+      "name": "school-direction residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_court__slum_school_lane": {
+      "a_id": "slum_school_lane",
+      "b_id": "slum_south_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_south_court__slum_school_lane",
+      "name": "school-direction residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_court__slum_west_bend": {
+      "a_id": "slum_west_bend",
+      "b_id": "slum_south_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_south_court__slum_west_bend",
+      "name": "school-direction residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_tenement_hall__slum_south_court": {
+      "a_id": "slum_south_court",
+      "b_id": "slum_tenement_hall",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "slum_tenement_hall__slum_south_court",
+      "name": "southwest residential entrance hall connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_tenement_hall__slum_west_bend": {
+      "a_id": "slum_west_bend",
+      "b_id": "slum_tenement_hall",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "slum_tenement_hall__slum_west_bend",
+      "name": "southwest residential entrance hall connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_water_shadow__slum_pump_court": {
+      "a_id": "slum_pump_court",
+      "b_id": "slum_water_shadow",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_water_shadow__slum_pump_court",
+      "name": "narrow alley connection east of the water tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_water_shadow__water_tower": {
+      "a_id": "water_tower",
+      "b_id": "slum_water_shadow",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_water_shadow__water_tower",
+      "name": "narrow alley connection east of the water tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_west_bend__slum_deep": {
+      "a_id": "slum_deep",
+      "b_id": "slum_west_bend",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_west_bend__slum_deep",
+      "name": "western winding alley connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_west_bend__slum_west_court": {
+      "a_id": "slum_west_court",
+      "b_id": "slum_west_bend",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_west_bend__slum_west_court",
+      "name": "western winding alley connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_west_court__slum_deep": {
+      "a_id": "slum_deep",
+      "b_id": "slum_west_court",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "slum_west_court__slum_deep",
+      "name": "western residential yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_arcade__square_colonnade": {
+      "a_id": "square_colonnade",
+      "b_id": "square_arcade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_arcade__square_colonnade",
+      "name": "plaza outer connecting corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_arcade__square_goods_bay": {
+      "a_id": "square_goods_bay",
+      "b_id": "square_arcade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_arcade__square_goods_bay",
+      "name": "plaza outer connecting corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_arterial__street_south": {
+      "a_id": "square_arterial",
+      "b_id": "street_south",
+      "description": "Field interface between the road outside the plaza railing and the southern section of the avenue.",
+      "form": "road",
+      "id": "square_arterial__street_south",
+      "name": "plaza outer main road connecting to Central Avenue",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_arterial_shoulder__square_arterial": {
+      "a_id": "square_arterial",
+      "b_id": "square_arterial_shoulder",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_arterial_shoulder__square_arterial",
+      "name": "main road shoulder connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_broadcast_room__square_market_storage": {
+      "a_id": "square_market_storage",
+      "b_id": "square_broadcast_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "square_broadcast_room__square_market_storage",
+      "name": "broadcast station duty room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_broadcast_room__square_radio_steps": {
+      "a_id": "square_radio_steps",
+      "b_id": "square_broadcast_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "square_broadcast_room__square_radio_steps",
+      "name": "broadcast station duty room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_colonnade__square_edge": {
+      "a_id": "square_edge",
+      "b_id": "square_colonnade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_colonnade__square_edge",
+      "name": "western plaza eave corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_colonnade__square_west_alley": {
+      "a_id": "square_west_alley",
+      "b_id": "square_colonnade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_colonnade__square_west_alley",
+      "name": "western plaza eave corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_east_alley__square_rail": {
+      "a_id": "square_east_alley",
+      "b_id": "square_rail",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_east_alley__square_rail",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_east_market__square_east_alley": {
+      "a_id": "square_east_alley",
+      "b_id": "square_east_market",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_east_market__square_east_alley",
+      "name": "southeast market paving connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_east_market__square_fountain": {
+      "a_id": "square_fountain",
+      "b_id": "square_east_market",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_east_market__square_fountain",
+      "name": "southeast market paving connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_east_market__square_fountain_apron": {
+      "a_id": "square_fountain_apron",
+      "b_id": "square_east_market",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_east_market__square_fountain_apron",
+      "name": "southeast market paving connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_east_steps__square_east_market": {
+      "a_id": "square_east_market",
+      "b_id": "square_east_steps",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_east_steps__square_east_market",
+      "name": "Connected via the low steps at the plaza's southeast",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_east_steps__square_rail": {
+      "a_id": "square_rail",
+      "b_id": "square_east_steps",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_east_steps__square_rail",
+      "name": "Connected via the low steps at the plaza's southeast",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_edge__hospital_rear": {
+      "a_id": "square_edge",
+      "b_id": "hospital_rear",
+      "description": "Input indicates the medical team crosses the plaza's edge to reach the back door; this is an actual passage route, not a scene-detail link.",
+      "form": "road",
+      "id": "square_edge__hospital_rear",
+      "name": "Plaza edge to hospital back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_edge__square_market": {
+      "a_id": "square_edge",
+      "b_id": "square_market",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_edge__square_market",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_edge__square_west_alley": {
+      "a_id": "square_edge",
+      "b_id": "square_west_alley",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_edge__square_west_alley",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_fountain_apron__square_fountain": {
+      "a_id": "square_fountain",
+      "b_id": "square_fountain_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_fountain_apron__square_fountain",
+      "name": "Connected via the paved ground south of the fountain",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_fountain_apron__square_south_promenade": {
+      "a_id": "square_south_promenade",
+      "b_id": "square_fountain_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_fountain_apron__square_south_promenade",
+      "name": "Connected via the paved ground south of the fountain",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_goods_bay__square_colonnade": {
+      "a_id": "square_colonnade",
+      "b_id": "square_goods_bay",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_goods_bay__square_colonnade",
+      "name": "Connected via the small unloading yard on the west side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_goods_bay__square_west_alley": {
+      "a_id": "square_west_alley",
+      "b_id": "square_goods_bay",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_goods_bay__square_west_alley",
+      "name": "Connected via the small unloading yard on the west side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_market__square_east_alley": {
+      "a_id": "square_market",
+      "b_id": "square_east_alley",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_market__square_east_alley",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_market__square_fountain": {
+      "a_id": "square_market",
+      "b_id": "square_fountain",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_market__square_fountain",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_market__square_police_booth": {
+      "a_id": "square_market",
+      "b_id": "square_police_booth",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "square_market__square_police_booth",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_market__square_radio_steps": {
+      "a_id": "square_market",
+      "b_id": "square_radio_steps",
+      "description": "From the plaza market area, go up to the broadcast station steps.",
+      "form": "stairs",
+      "id": "square_market__square_radio_steps",
+      "name": "Broadcast station steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_market_storage__square_market": {
+      "a_id": "square_market",
+      "b_id": "square_market_storage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "square_market_storage__square_market",
+      "name": "Connected via the cargo shed behind the market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_market_storage__square_west_alley": {
+      "a_id": "square_west_alley",
+      "b_id": "square_market_storage",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_market_storage__square_west_alley",
+      "name": "Connected via the cargo shed behind the market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_rail__square_arterial": {
+      "a_id": "square_rail",
+      "b_id": "square_arterial",
+      "description": "Climb over from the railing position to the outer side and flee toward the main road.",
+      "form": "climb",
+      "id": "square_rail__square_arterial",
+      "name": "Climb over the railing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "square_south_entrance__square_south_promenade": {
+      "a_id": "square_south_promenade",
+      "b_id": "square_south_entrance",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_south_entrance__square_south_promenade",
+      "name": "Connected to the outer edge on the plaza's south side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_south_entrance__square_west_walk": {
+      "a_id": "square_west_walk",
+      "b_id": "square_south_entrance",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_south_entrance__square_west_walk",
+      "name": "Connected to the outer edge on the plaza's south side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_south_promenade__square_fountain": {
+      "a_id": "square_fountain",
+      "b_id": "square_south_promenade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_south_promenade__square_fountain",
+      "name": "Connected via the walkway on the plaza's south side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_south_promenade__square_police_booth": {
+      "a_id": "square_police_booth",
+      "b_id": "square_south_promenade",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_south_promenade__square_police_booth",
+      "name": "Connected via the walkway on the plaza's south side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_west_walk__square_colonnade": {
+      "a_id": "square_colonnade",
+      "b_id": "square_west_walk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_west_walk__square_colonnade",
+      "name": "Connected via the walkway on the plaza's southwest side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_west_walk__square_edge": {
+      "a_id": "square_edge",
+      "b_id": "square_west_walk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_west_walk__square_edge",
+      "name": "Connected via the walkway on the plaza's southwest side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "square_west_walk__square_police_booth": {
+      "a_id": "square_police_booth",
+      "b_id": "square_west_walk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "square_west_walk__square_police_booth",
+      "name": "Connected via the walkway on the plaza's southwest side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_east_courtyard__evac_alley": {
+      "a_id": "evac_alley",
+      "b_id": "street_east_courtyard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_east_courtyard__evac_alley",
+      "name": "Connected to the enclosed yard on the east side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_east_courtyard__street_east_lane": {
+      "a_id": "street_east_lane",
+      "b_id": "street_east_courtyard",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_east_courtyard__street_east_lane",
+      "name": "Connected to the enclosed yard on the east side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_east_lane__evac_alley": {
+      "a_id": "evac_alley",
+      "b_id": "street_east_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_east_lane__evac_alley",
+      "name": "Connected via the back alley behind the east-side shops",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_junction__north_sidewalk": {
+      "a_id": "street_junction",
+      "b_id": "north_sidewalk",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_junction__north_sidewalk",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_junction__street_shopfront_east": {
+      "a_id": "street_junction",
+      "b_id": "street_shopfront_east",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_junction__street_shopfront_east",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_junction__street_shopfront_west": {
+      "a_id": "street_junction",
+      "b_id": "street_shopfront_west",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_junction__street_shopfront_west",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_mid__lamp_exposure": {
+      "a_id": "street_mid",
+      "b_id": "lamp_exposure",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_mid__lamp_exposure",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_mid__street_junction": {
+      "a_id": "street_mid",
+      "b_id": "street_junction",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_mid__street_junction",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_north_extension__north_sidewalk": {
+      "a_id": "north_sidewalk",
+      "b_id": "street_north_extension",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_north_extension__north_sidewalk",
+      "name": "Connected to the approach road on the northern section of the avenue",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_north_shop_lane__north_sidewalk": {
+      "a_id": "north_sidewalk",
+      "b_id": "street_north_shop_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_north_shop_lane__north_sidewalk",
+      "name": "Connected via the back alley behind the shops on the northern section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_north_shop_lane__street_shopfront_east": {
+      "a_id": "street_shopfront_east",
+      "b_id": "street_north_shop_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "street_north_shop_lane__street_shopfront_east",
+      "name": "Connected via the back alley behind the shops on the northern section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_northeast_shop__street_north_extension": {
+      "a_id": "street_north_extension",
+      "b_id": "street_northeast_shop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "street_northeast_shop__street_north_extension",
+      "name": "Small shop on the northern section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_northeast_shop__street_north_shop_lane": {
+      "a_id": "street_north_shop_lane",
+      "b_id": "street_northeast_shop",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "street_northeast_shop__street_north_shop_lane",
+      "name": "Small shop on the northern section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_south__street_mid": {
+      "a_id": "street_south",
+      "b_id": "street_mid",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "street_south__street_mid",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_south_road__street_south": {
+      "a_id": "street_south",
+      "b_id": "street_south_road",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_south_road__street_south",
+      "name": "South end of the avenue extension connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_south_sidewalk__street_south_road": {
+      "a_id": "street_south_road",
+      "b_id": "street_south_sidewalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_south_sidewalk__street_south_road",
+      "name": "Street corner at the south end connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_south_sidewalk__street_southwest_walk": {
+      "a_id": "street_southwest_walk",
+      "b_id": "street_south_sidewalk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_south_sidewalk__street_southwest_walk",
+      "name": "Street corner at the south end connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_southwest_walk__street_south": {
+      "a_id": "street_south",
+      "b_id": "street_southwest_walk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_southwest_walk__street_south",
+      "name": "Southwest sidewalk of the avenue connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_southwest_walk__street_west_lane": {
+      "a_id": "street_west_lane",
+      "b_id": "street_southwest_walk",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_southwest_walk__street_west_lane",
+      "name": "Southwest sidewalk of the avenue connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_west_lane__street_mid": {
+      "a_id": "street_mid",
+      "b_id": "street_west_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "street_west_lane__street_mid",
+      "name": "Back alley behind the western shops connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "street_west_lane__street_shopfront_west": {
+      "a_id": "street_shopfront_west",
+      "b_id": "street_west_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "street_west_lane__street_shopfront_west",
+      "name": "Back alley behind the western shops connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "surgical_corridor__anesthesia_duty_room": {
+      "a_id": "surgical_corridor",
+      "b_id": "anesthesia_duty_room",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "surgical_corridor__anesthesia_duty_room",
+      "name": "On-duty support passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "surgical_corridor__operating_room": {
+      "a_id": "surgical_corridor",
+      "b_id": "operating_room",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "surgical_corridor__operating_room",
+      "name": "Operating area corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_antenna__tower_roof": {
+      "a_id": "tower_roof",
+      "b_id": "tower_antenna",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "tower_antenna__tower_roof",
+      "name": "Antenna maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_antenna__tower_stairs": {
+      "a_id": "tower_stairs",
+      "b_id": "tower_antenna",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "tower_antenna__tower_stairs",
+      "name": "Antenna maintenance apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_corridor__tower_relay": {
+      "a_id": "tower_corridor",
+      "b_id": "tower_relay",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "tower_corridor__tower_relay",
+      "name": "Relay machine room approach route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_entry__tower_command": {
+      "a_id": "tower_entry",
+      "b_id": "tower_command",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "tower_entry__tower_command",
+      "name": "Control room entrance hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_entry__tower_corridor": {
+      "a_id": "tower_entry",
+      "b_id": "tower_corridor",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "tower_entry__tower_corridor",
+      "name": "Relay machine room approach route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_landing__tower_entry": {
+      "a_id": "tower_entry",
+      "b_id": "tower_landing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "tower_landing__tower_entry",
+      "name": "Upper stairway platform connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_landing__tower_stairs": {
+      "a_id": "tower_stairs",
+      "b_id": "tower_landing",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "tower_landing__tower_stairs",
+      "name": "Upper stairway platform connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_power_room__tower_corridor": {
+      "a_id": "tower_corridor",
+      "b_id": "tower_power_room",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_power_room__tower_corridor",
+      "name": "In-tower power supply room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_records__tower_command": {
+      "a_id": "tower_command",
+      "b_id": "tower_records",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_records__tower_command",
+      "name": "Control archive room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_records__tower_relay": {
+      "a_id": "tower_relay",
+      "b_id": "tower_records",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_records__tower_relay",
+      "name": "Control archive room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_roof__tower_landing": {
+      "a_id": "tower_landing",
+      "b_id": "tower_roof",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "tower_roof__tower_landing",
+      "name": "Control tower outer edge platform connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_security__tower_entry": {
+      "a_id": "tower_entry",
+      "b_id": "tower_security",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_security__tower_entry",
+      "name": "Control tower guard room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_service__tower_corridor": {
+      "a_id": "tower_corridor",
+      "b_id": "tower_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "tower_service__tower_corridor",
+      "name": "Control tower logistics corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_service__tower_security": {
+      "a_id": "tower_security",
+      "b_id": "tower_service",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_service__tower_security",
+      "name": "Control tower logistics corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_staff_office__tower_command": {
+      "a_id": "tower_command",
+      "b_id": "tower_staff_office",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_staff_office__tower_command",
+      "name": "Staff work room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_staff_office__tower_records": {
+      "a_id": "tower_records",
+      "b_id": "tower_staff_office",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_staff_office__tower_records",
+      "name": "Staff work room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_stairs__tower_command": {
+      "a_id": "tower_command",
+      "b_id": "tower_stairs",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_stairs__tower_command",
+      "name": "In-tower ascending stairway connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_stairs__tower_entry": {
+      "a_id": "tower_entry",
+      "b_id": "tower_stairs",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "stairs",
+      "id": "tower_stairs__tower_entry",
+      "name": "In-tower ascending stairway connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_switching__tower_power_room": {
+      "a_id": "tower_power_room",
+      "b_id": "tower_switching",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_switching__tower_power_room",
+      "name": "Communications wiring room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "tower_switching__tower_relay": {
+      "a_id": "tower_relay",
+      "b_id": "tower_switching",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "tower_switching__tower_relay",
+      "name": "Communications wiring room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_container_back__west_container_row": {
+      "a_id": "west_container_row",
+      "b_id": "west_container_back",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_container_back__west_container_row",
+      "name": "Rear passage of the container connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_container_back__west_crane_lane": {
+      "a_id": "west_crane_lane",
+      "b_id": "west_container_back",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_container_back__west_crane_lane",
+      "name": "Rear passage of the container connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_container_row__west_containers": {
+      "a_id": "west_containers",
+      "b_id": "west_container_row",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_container_row__west_containers",
+      "name": "North-side container row connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_crane_lane__west_containers": {
+      "a_id": "west_containers",
+      "b_id": "west_crane_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_crane_lane__west_containers",
+      "name": "Crane maintenance side path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_crane_lane__west_loading": {
+      "a_id": "west_loading",
+      "b_id": "west_crane_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_crane_lane__west_loading",
+      "name": "Crane maintenance side path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_crane_lane__west_warehouse_bay": {
+      "a_id": "west_warehouse_bay",
+      "b_id": "west_crane_lane",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_crane_lane__west_warehouse_bay",
+      "name": "Crane maintenance side path connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_entry__west_gate": {
+      "a_id": "west_entry",
+      "b_id": "west_gate",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "west_entry__west_gate",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_gate__west_fence": {
+      "a_id": "west_gate",
+      "b_id": "west_fence",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "west_gate__west_fence",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_gate__west_ticket": {
+      "a_id": "west_gate",
+      "b_id": "west_ticket",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "west_gate__west_ticket",
+      "name": "Freight yard office passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_gate__west_yard": {
+      "a_id": "west_gate",
+      "b_id": "west_yard",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "west_gate__west_yard",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_loading_apron__west_loading": {
+      "a_id": "west_loading",
+      "b_id": "west_loading_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_loading_apron__west_loading",
+      "name": "Loading apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_loading_apron__west_office": {
+      "a_id": "west_office",
+      "b_id": "west_loading_apron",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_loading_apron__west_office",
+      "name": "Loading apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_logistics_store__west_office": {
+      "a_id": "west_office",
+      "b_id": "west_logistics_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_logistics_store__west_office",
+      "name": "Freight yard tool room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_logistics_store__west_ticket": {
+      "a_id": "west_ticket",
+      "b_id": "west_logistics_store",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_logistics_store__west_ticket",
+      "name": "Freight yard tool room connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_marshalling__west_entry": {
+      "a_id": "west_entry",
+      "b_id": "west_marshalling",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_marshalling__west_entry",
+      "name": "Freight yard shunting apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_marshalling__west_ticket": {
+      "a_id": "west_ticket",
+      "b_id": "west_marshalling",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_marshalling__west_ticket",
+      "name": "Freight yard shunting apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_office_corridor__west_logistics_store": {
+      "a_id": "west_logistics_store",
+      "b_id": "west_office_corridor",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_office_corridor__west_logistics_store",
+      "name": "Office area back corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_office_corridor__west_office": {
+      "a_id": "west_office",
+      "b_id": "west_office_corridor",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_office_corridor__west_office",
+      "name": "Office area back corridor connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_road_shoulder__west_entry": {
+      "a_id": "west_entry",
+      "b_id": "west_road_shoulder",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_road_shoulder__west_entry",
+      "name": "Freight yard roadside approach connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_road_shoulder__west_weighbridge": {
+      "a_id": "west_weighbridge",
+      "b_id": "west_road_shoulder",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_road_shoulder__west_weighbridge",
+      "name": "Freight yard roadside approach connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_staff_parking__west_logistics_store": {
+      "a_id": "west_logistics_store",
+      "b_id": "west_staff_parking",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_staff_parking__west_logistics_store",
+      "name": "Freight yard staff parking apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_staff_parking__west_marshalling": {
+      "a_id": "west_marshalling",
+      "b_id": "west_staff_parking",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_staff_parking__west_marshalling",
+      "name": "Freight yard staff parking apron connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_ticket__west_office": {
+      "a_id": "west_ticket",
+      "b_id": "west_office",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "door",
+      "id": "west_ticket__west_office",
+      "name": "Freight yard office passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_warehouse_bay__west_warehouse_front": {
+      "a_id": "west_warehouse_front",
+      "b_id": "west_warehouse_bay",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "door",
+      "id": "west_warehouse_bay__west_warehouse_front",
+      "name": "Freight warehouse interior connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_warehouse_front__west_loading": {
+      "a_id": "west_loading",
+      "b_id": "west_warehouse_front",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_warehouse_front__west_loading",
+      "name": "Freight warehouse front yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_warehouse_front__west_loading_apron": {
+      "a_id": "west_loading_apron",
+      "b_id": "west_warehouse_front",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_warehouse_front__west_loading_apron",
+      "name": "Freight warehouse front yard connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_weighbridge__west_entry": {
+      "a_id": "west_entry",
+      "b_id": "west_weighbridge",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_weighbridge__west_entry",
+      "name": "Entrance weighbridge lane connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_weighbridge__west_fence": {
+      "a_id": "west_fence",
+      "b_id": "west_weighbridge",
+      "description": "Connects adjacent playable spaces, without presetting character actions.",
+      "form": "road",
+      "id": "west_weighbridge__west_fence",
+      "name": "Entrance weighbridge lane connection",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "west_yard__west_containers": {
+      "a_id": "west_yard",
+      "b_id": "west_containers",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "west_yard__west_containers",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_yard__west_loading": {
+      "a_id": "west_yard",
+      "b_id": "west_loading",
+      "description": "Connects adjacent scenes; does not presuppose characters have passed through.",
+      "form": "road",
+      "id": "west_yard__west_loading",
+      "name": "Adjacent passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "chernobog_graph",
+  "type": "graph_connections"
+}

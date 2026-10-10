@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A teaching room adjacent to the existing classroom, with no additional students pre-placed.",
+  "id": "school_classroom_east",
+  "kind": "graph",
+  "name": "East classroom",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

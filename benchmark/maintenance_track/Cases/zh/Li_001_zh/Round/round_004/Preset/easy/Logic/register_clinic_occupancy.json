@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把救治点在治人数写入容纳账；单项写入 state.counted_snapshot",
+  "id": "register_clinic_occupancy",
+  "kind": "logic",
+  "name": "登记救治点收治",
+  "trigger_inputs": {
+    "clinic": {
+      "description": "触发时提供的 clinic",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "counted_snapshot": {
+      "description": "本次已到场后点名所得的独立快照人数；不随 holder 移动自动更新",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.counted_snapshot",
+    "target_id": "$clinic",
+    "target_kind": "item",
+    "value": "$counted_snapshot"
+  }
+}

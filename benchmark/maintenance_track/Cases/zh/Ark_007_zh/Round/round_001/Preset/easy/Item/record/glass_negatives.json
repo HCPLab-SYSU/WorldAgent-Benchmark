@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "glass_negatives",
+  "item_type_id": "record",
+  "name": "玻璃底片原盒",
+  "description": "仅存原始观测玻璃底片，不是副本，尚未低温稳定",
+  "asset_path": "Assets/objects/Ark/archive_negatives.json",
+  "properties": {
+    "purpose": "仅存原始观测玻璃底片，不是副本，尚未低温稳定"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": true,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reception"
+  }
+}

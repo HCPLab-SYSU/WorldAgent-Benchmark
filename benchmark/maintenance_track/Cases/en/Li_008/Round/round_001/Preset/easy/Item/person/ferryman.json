@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Ferryman Witness; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "berth_row",
+    "kind": "second_level_graph"
+  },
+  "id": "ferryman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ferryman Witness",
+  "properties": {
+    "name": "Ferryman Witness"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

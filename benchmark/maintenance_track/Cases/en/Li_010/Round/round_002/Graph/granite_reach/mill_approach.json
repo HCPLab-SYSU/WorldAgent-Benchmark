@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "connecting road between the workshop and the kiln path",
+  "id": "mill_approach",
+  "kind": "graph",
+  "name": "Mill East Approach",
+  "parent_id": "granite_reach",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

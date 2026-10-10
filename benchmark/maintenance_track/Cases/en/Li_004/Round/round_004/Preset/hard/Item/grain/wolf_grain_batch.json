@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Wolf Allocated Grain Batch; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "wolf_grain_batch",
+  "item_type_id": "grain",
+  "kind": "item",
+  "name": "Wolf Allocated Grain Batch",
+  "properties": {
+    "name": "Wolf Allocated Grain Batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

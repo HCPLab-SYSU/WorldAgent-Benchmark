@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "Both optical devices are in the same room, so the custodian can guard the disputed page nearby",
+  "id": "lab",
+  "kind": "graph",
+  "name": "Paper examination room",
+  "parent_id": "hall",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

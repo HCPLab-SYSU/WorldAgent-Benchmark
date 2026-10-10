@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "offshore_reef",
+  "parent_id": "harbor",
+  "name": "北海暗礁",
+  "description": "不可进入的礁石水域",
+  "q": 1,
+  "r": -4,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "couple_car",
+  "name": "将拖车联挂到牵引车",
+  "description": "将拖车联挂到牵引车；本次只改变这一对象的直接持有或位置关系，不隐含前后的其他行为。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次作用对象"
+    },
+    "destination": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "牵引车辆"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$destination"
+    }
+  }
+}

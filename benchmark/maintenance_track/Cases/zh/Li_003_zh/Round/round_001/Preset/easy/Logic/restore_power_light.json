@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把送电恢复记入电源滑台状态；单项写入 state.status",
+  "id": "restore_power_light",
+  "kind": "logic",
+  "name": "登记电力照明恢复",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "unit": {
+      "description": "触发时提供的 unit",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$unit",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

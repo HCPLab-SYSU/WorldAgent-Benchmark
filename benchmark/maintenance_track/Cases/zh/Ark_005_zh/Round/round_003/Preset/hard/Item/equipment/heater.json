@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "heater",
+  "item_type_id": "equipment",
+  "name": "夹层加热器",
+  "description": "配电间向夹层供热的设备，不接收苗盘烘烤",
+  "asset_path": "Assets/objects/Ark/greenhouse_heater.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "open": false,
+    "checked": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "electric_room"
+  }
+}

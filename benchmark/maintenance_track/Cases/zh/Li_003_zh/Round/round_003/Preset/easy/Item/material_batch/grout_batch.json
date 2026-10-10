@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "grout_batch",
+  "item_type_id": "material_batch",
+  "name": "十八袋浆料领取批次",
+  "description": "十八袋浆料领取批次；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grout_shed"
+  },
+  "properties": {
+    "name": "十八袋浆料领取批次",
+    "category": "十八袋浆料领取批次"
+  },
+  "state": {
+    "remaining": 0,
+    "unit": "袋"
+  }
+}

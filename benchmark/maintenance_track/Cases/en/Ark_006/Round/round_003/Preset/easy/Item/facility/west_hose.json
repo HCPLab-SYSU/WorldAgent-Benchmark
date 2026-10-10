@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_hose.json",
+  "description": "independent brake hose under Pan's charge",
+  "holder": {
+    "id": "tractor",
+    "kind": "item"
+  },
+  "id": "west_hose",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "west brake hose",
+  "properties": {
+    "purpose": "independent brake hose under Pan's charge"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

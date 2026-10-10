@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Temporary treatment point in the Old Granary Lane story",
+  "holder": {
+    "id": "clinic_point",
+    "kind": "second_level_graph"
+  },
+  "id": "clinic_point",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Temporary treatment point",
+  "properties": {
+    "category": "site",
+    "name": "Temporary treatment point"
+  },
+  "state": {
+    "capacity": 6,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

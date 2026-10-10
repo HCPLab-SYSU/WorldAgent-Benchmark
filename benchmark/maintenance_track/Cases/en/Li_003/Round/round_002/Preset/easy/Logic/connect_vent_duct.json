@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record duct connection and supply in the supply duct status; single-item write to state.status",
+  "id": "connect_vent_duct",
+  "kind": "logic",
+  "name": "register supply duct connection",
+  "trigger_inputs": {
+    "duct": {
+      "description": "the duct provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$duct",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

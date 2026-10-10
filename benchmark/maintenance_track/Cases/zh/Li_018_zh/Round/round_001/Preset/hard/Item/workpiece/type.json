@@ -1,0 +1,39 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "workpiece",
+  "name": "实际加工工件",
+  "description": "实际加工工件",
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name"
+    }
+  },
+  "state": {
+    "stage": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "stage 的实际状态"
+    },
+    "temperature": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "temperature 的实际状态"
+    },
+    "inspected": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "inspected 的实际状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

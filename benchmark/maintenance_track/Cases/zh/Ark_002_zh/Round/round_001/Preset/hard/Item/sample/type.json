@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "sample",
+  "name": "检验样本容器",
+  "description": "可持有指定患者采集物的独立样本管",
+  "asset_path": "Assets/objects/Ark/relay_sample.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "采样用途"
+    }
+  },
+  "state": {
+    "source": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "实际已采集样本所属患者"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

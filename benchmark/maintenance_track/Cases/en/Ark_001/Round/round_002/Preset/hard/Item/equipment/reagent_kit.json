@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Testing reagents available at this round's screening point; no conclusions about other suspected cases are predetermined",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "reagent_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "screening reagents",
+  "properties": {
+    "function": "Infection screening",
+    "name": "screening reagents"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

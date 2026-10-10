@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "cargo_lane__rear_yard": {
+      "a_id": "cargo_lane",
+      "b_id": "rear_yard",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "cargo_lane__rear_yard",
+      "name": "cargo_lane to rear_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rear_yard__stable": {
+      "a_id": "rear_yard",
+      "b_id": "stable",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "rear_yard__stable",
+      "name": "rear_yard to stable",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "storehouse__cargo_lane": {
+      "a_id": "storehouse",
+      "b_id": "cargo_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "storehouse__cargo_lane",
+      "name": "storehouse to cargo_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "storm_inn_graph",
+  "type": "graph_connections"
+}

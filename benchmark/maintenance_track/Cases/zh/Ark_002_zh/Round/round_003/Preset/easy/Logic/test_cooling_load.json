@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "test_cooling_load",
+  "name": "冷柜负载试验",
+  "description": "技师对正在供电的机组进行实际冷柜负载试验；本次不生成稳定认证。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "受试机组"
+    }
+  },
+  "write": null
+}

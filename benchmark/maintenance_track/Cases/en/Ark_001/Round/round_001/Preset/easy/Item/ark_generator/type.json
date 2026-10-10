@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "A generator unit whose intake valve, fan belt, and cooling pipe joint can be checked independently; the inspection status is world knowledge obtained through actual inspection.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "ark_generator",
+  "kind": "item",
+  "name": "generator unit",
+  "properties": {
+    "function": {
+      "description": "equipment purpose",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "equipment name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "active": {
+      "description": "whether the unit is currently running",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "belt_ok": {
+      "description": "whether the fan belt is correctly installed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "inspected": {
+      "description": "whether the maintenance crew has actually inspected this unit",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "joint_leaking": {
+      "description": "whether the cooling pipe joint is leaking",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "the confirmed overall preservation status of the unit; does not replace the individual fault fields",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "valve_open": {
+      "description": "whether the intake valve is open",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

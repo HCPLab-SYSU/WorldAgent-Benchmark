@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Actual cell of the inaccessible deep pool",
+  "id": "drip_pool",
+  "kind": "graph",
+  "name": "Inaccessible Deep Pool",
+  "parent_id": "echo_cave",
+  "q": 4,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

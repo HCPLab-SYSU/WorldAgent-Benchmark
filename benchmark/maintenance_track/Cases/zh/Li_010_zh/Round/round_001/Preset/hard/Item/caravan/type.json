@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "灰岩驿站案例中的 caravan 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "caravan",
+  "kind": "item",
+  "name": "caravan",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "ready 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

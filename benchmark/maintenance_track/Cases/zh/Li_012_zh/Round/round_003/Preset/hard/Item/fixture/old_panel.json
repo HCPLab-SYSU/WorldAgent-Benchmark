@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "old_panel",
+  "item_type_id": "fixture",
+  "name": "待修门扇",
+  "description": "待修门扇；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "待修门扇"
+  },
+  "state": {
+    "phase": "damaged",
+    "capacity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "build_site"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

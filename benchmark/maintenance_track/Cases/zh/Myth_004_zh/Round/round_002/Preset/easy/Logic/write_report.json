@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write_report",
+  "name": "写独立检验报告",
+  "description": "把本人已经完成的一组检测观察写入独立报告载体，保留盒身份与操作者；不代替受检观察",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际观察及撰稿者"
+    },
+    "sources": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本报告记录的受检盒"
+    },
+    "report": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立报告纸"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次报告的实际文字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$report",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "堤腰段查出的散浸险段",
+  "holder": {
+    "id": "levee_mid",
+    "kind": "second_level_graph"
+  },
+  "id": "weak_segment",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "堤腰险段",
+  "properties": {
+    "category": "险段",
+    "name": "堤腰险段"
+  },
+  "state": {
+    "content": "无",
+    "status": "未查出险情"
+  },
+  "type": "item_instance"
+}

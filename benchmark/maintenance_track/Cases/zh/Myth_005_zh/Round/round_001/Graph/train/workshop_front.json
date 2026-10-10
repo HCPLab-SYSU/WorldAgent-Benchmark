@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "workshop_front",
+  "parent_id": "train",
+  "name": "检修车前端台",
+  "description": "止于封闭机车隔壁的车内端台",
+  "q": -24,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

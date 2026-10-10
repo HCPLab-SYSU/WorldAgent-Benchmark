@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "Barricades and sandbags sealing the jammed main gate",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "north_barricade",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "North Gate temporary sealing fortification",
+  "properties": {
+    "name": "North Gate temporary sealing fortification",
+    "purpose": "Barricades and sandbags sealing the jammed main gate"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_deployed"
+  },
+  "type": "item_instance"
+}

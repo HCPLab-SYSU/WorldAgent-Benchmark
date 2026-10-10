@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Make a vat that has finished dyeing end this bundle's dyeing; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "stop_vat",
+  "kind": "logic",
+  "name": "Make a vat that has finished dyeing end this bundle's dyeing",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "Idle"
+  }
+}

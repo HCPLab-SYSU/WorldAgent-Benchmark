@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Vat Two's repeatedly cycled four-bolt cloth bundle",
+  "holder": {
+    "id": "dye_vat_row",
+    "kind": "second_level_graph"
+  },
+  "id": "vat_cloth_two",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Vat Two's repeatedly cycled four-bolt cloth bundle",
+  "properties": {
+    "category": "material",
+    "name": "Vat Two's repeatedly cycled four-bolt cloth bundle",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Conforming"
+  },
+  "type": "item_instance"
+}

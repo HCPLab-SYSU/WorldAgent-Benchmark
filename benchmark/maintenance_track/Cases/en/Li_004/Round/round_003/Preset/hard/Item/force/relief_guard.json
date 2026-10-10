@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Joint-Administration Relief Ford Guard; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "guard_barracks",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_guard",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Joint-Administration Relief Ford Guard",
+  "properties": {
+    "name": "Joint-Administration Relief Ford Guard",
+    "side": "joint_administration"
+  },
+  "state": {
+    "status": "standing_by"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "closing_note",
+  "item_type_id": "paper",
+  "name": "结案文书",
+  "description": "结案文书；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "结案文书"
+  },
+  "state": {
+    "content": "未填写",
+    "filed": false,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "clerk"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

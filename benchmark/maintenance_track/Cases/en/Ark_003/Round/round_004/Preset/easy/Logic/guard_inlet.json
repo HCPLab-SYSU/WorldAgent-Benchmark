@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The harbor duty guard watches the West Gate inlet from the shore inflow observation platform; it does not enter the waterway, open the gate or change equipment states",
+  "id": "guard_inlet",
+  "kind": "logic",
+  "name": "Guard the West Gate inlet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The harbor duty guard performing the watch",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "The West Gate, kept closed and under watch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

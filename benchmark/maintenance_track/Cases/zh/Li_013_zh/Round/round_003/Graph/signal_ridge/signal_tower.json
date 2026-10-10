@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "signal_tower",
+  "parent_id": "signal_ridge",
+  "name": "废弃信号塔",
+  "description": "废弃信号塔；本有限区域中的真实地块",
+  "q": 3,
+  "r": 2,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

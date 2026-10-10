@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "schematic",
+  "item_type_id": "exhibit",
+  "name": "原车结构图",
+  "description": "原车结构图，原报警端在服务间，原锁柄在隔间门外，两处相隔数节且不可联动；同桌空载夹具只复现局部机制",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "原车结构图，原报警端在服务间，原锁柄在隔间门外，两处相隔数节且不可联动；同桌空载夹具只复现局部机制"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service_bench"
+  }
+}

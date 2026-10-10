@@ -1,0 +1,54 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "vehicle",
+  "name": "可联挂车辆",
+  "description": "可联挂车辆；实例具有独立身份；各状态字段按对象职责使用，不适用字段保持默认值",
+  "asset_path": "Assets/objects/Ark/rail_vehicle.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该对象的固定职责或来源"
+    }
+  },
+  "state": {
+    "inspection": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际检查结论，null表示尚未检查"
+    },
+    "door_open": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "车辆门是否打开"
+    },
+    "stairs_open": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "登车踏板是否放下"
+    },
+    "brakes": {
+      "value_type": "boolean",
+      "nullable": true,
+      "description": "牵引车驾驶制动是否扣住；无独立驾驶控制的诊疗拖车为 null，其联挂行车制动由牵引车与已接妥软管共同控制"
+    },
+    "brake_checked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "单车静态制动检查是否通过"
+    },
+    "brake_test": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "整组制动试验阶段：pending、loading或passed"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle"
+    ]
+  }
+}

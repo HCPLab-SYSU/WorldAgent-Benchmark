@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "First Aid Room (admission limit 4)",
+  "holder": {
+    "id": "first_aid_room",
+    "kind": "second_level_graph"
+  },
+  "id": "aid_room",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "First Aid Room",
+  "properties": {
+    "category": "site",
+    "name": "First Aid Room"
+  },
+  "state": {
+    "capacity": 4,
+    "cycle_advance": null,
+    "registered_count": 0,
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

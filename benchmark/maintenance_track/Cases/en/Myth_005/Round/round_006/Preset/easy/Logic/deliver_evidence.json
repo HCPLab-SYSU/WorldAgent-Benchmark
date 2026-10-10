@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The executor, at the location of the storage cabinet, delivers one carried original into the device container, only changing that object's holder; does not automatically move people, other originals, or registration.",
+  "id": "deliver_evidence",
+  "kind": "logic",
+  "name": "Deliver one original object into a device container; only changes that object's holder, does not replace registration",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The storage cabinet at the scene that receives the original",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The one original actually delivered into the cabinet this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "item"
+    }
+  }
+}

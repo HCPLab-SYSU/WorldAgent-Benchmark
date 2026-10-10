@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "农业站外围东侧的废弃田边。",
+  "id": "east_field_edge",
+  "kind": "graph",
+  "name": "东侧废弃田边",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

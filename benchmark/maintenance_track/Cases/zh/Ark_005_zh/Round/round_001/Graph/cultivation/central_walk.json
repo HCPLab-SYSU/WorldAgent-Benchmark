@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "central_walk",
+  "parent_id": "cultivation",
+  "name": "中央通廊",
+  "description": "分开联系西床正门、东床和收存区的主通廊",
+  "q": 2,
+  "r": 2,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

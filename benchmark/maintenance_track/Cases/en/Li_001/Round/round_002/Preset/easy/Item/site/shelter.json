@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Temporary shelter in the Old Granary Lane story",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "shelter",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Temporary shelter",
+  "properties": {
+    "category": "site",
+    "name": "Temporary shelter"
+  },
+  "state": {
+    "capacity": 40,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

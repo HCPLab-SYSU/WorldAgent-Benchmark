@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "append one running unit's entry to the existing water ledger; the three submissions must preserve the earlier valid entries",
+  "id": "log_pump_ledger",
+  "kind": "logic",
+  "name": "append the pump water ledger unit by unit",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the field value actually produced by this operation, not including other stages",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

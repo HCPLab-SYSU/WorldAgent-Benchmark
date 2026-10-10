@@ -1,0 +1,1146 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grey_ridge",
+  "connections": {
+    "rail_inlet__siding": {
+      "id": "rail_inlet__siding",
+      "a_id": "siding",
+      "b_id": "rail_inlet",
+      "form": "rail",
+      "name": "诊疗侧线—侧线咽喉",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rail_inlet__switch": {
+      "id": "rail_inlet__switch",
+      "a_id": "rail_inlet",
+      "b_id": "switch",
+      "form": "rail",
+      "name": "侧线咽喉—西道岔",
+      "description": "西道岔公共进路，车辆在 switch 按当前岔向进入 loading__switch 或 main_gate；轨旁安全带供人员通行",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_gate": {
+      "id": "main_gate",
+      "a_id": "switch",
+      "b_id": "throat",
+      "form": "rail",
+      "name": "主线闸门：西道岔—出站轨段",
+      "description": "避风干线入口；车辆通过须西道岔当前 direction 为 refuge 且本闸 enterable 为 true。现场操作端在 switch 或 throat，关闭只阻断本段，独立人员步道和诊所通路不受影响",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_exit__throat": {
+      "id": "east_exit__throat",
+      "a_id": "throat",
+      "b_id": "east_exit",
+      "form": "rail",
+      "name": "出站轨段—编组场轨道出口",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_exit__track_west": {
+      "id": "east_exit__track_west",
+      "a_id": "east_exit",
+      "b_id": "track_west",
+      "form": "rail",
+      "name": "编组场轨道出口—外缘西轨段",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "track_west__wind_cut": {
+      "id": "track_west__wind_cut",
+      "a_id": "track_west",
+      "b_id": "wind_cut",
+      "form": "rail",
+      "name": "外缘西轨段—切风轨段",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "relay__wind_cut": {
+      "id": "relay__wind_cut",
+      "a_id": "wind_cut",
+      "b_id": "relay",
+      "form": "rail",
+      "name": "切风轨段—中继轨台",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "relay__track_east": {
+      "id": "relay__track_east",
+      "a_id": "relay",
+      "b_id": "track_east",
+      "form": "rail",
+      "name": "中继轨台—外缘东轨段",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "refuge_approach__track_east": {
+      "id": "refuge_approach__track_east",
+      "a_id": "track_east",
+      "b_id": "refuge_approach",
+      "form": "rail",
+      "name": "外缘东轨段—避风前进场轨",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_rail__refuge_approach": {
+      "id": "entry_rail__refuge_approach",
+      "a_id": "refuge_approach",
+      "b_id": "entry_rail",
+      "form": "rail",
+      "name": "避风前进场轨—避风入口轨",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_rail__platform": {
+      "id": "entry_rail__platform",
+      "a_id": "entry_rail",
+      "b_id": "platform",
+      "form": "rail",
+      "name": "避风入口轨—避风台",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buffer_end__platform": {
+      "id": "buffer_end__platform",
+      "a_id": "platform",
+      "b_id": "buffer_end",
+      "form": "rail",
+      "name": "避风台—避风终端轨",
+      "description": "诊疗侧线至避风终端的连续钢轨，轨旁设人员安全带",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loading__switch": {
+      "id": "loading__switch",
+      "a_id": "switch",
+      "b_id": "loading",
+      "form": "rail",
+      "name": "西道岔—装卸线",
+      "description": "车辆通过须西道岔当前 direction 为 loading 且本段 enterable 为 true；止于装卸尽端，不通避风台；轨旁安全带不受岔向限制",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loading__loading_end": {
+      "id": "loading__loading_end",
+      "a_id": "loading",
+      "b_id": "loading_end",
+      "form": "rail",
+      "name": "装卸线—装卸线尽端",
+      "description": "西道岔装卸岔向的钢轨支线，止于装卸尽端",
+      "tags": [
+        "rail",
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "perimeter_road__west_gate": {
+      "id": "perimeter_road__west_gate",
+      "a_id": "perimeter_road",
+      "b_id": "west_gate",
+      "form": "road",
+      "name": "西围场路—西侧人员门",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_front__west_gate": {
+      "id": "store_front__west_gate",
+      "a_id": "west_gate",
+      "b_id": "store_front",
+      "form": "road",
+      "name": "西侧人员门—仓库前院",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_front__supply_court": {
+      "id": "store_front__supply_court",
+      "a_id": "store_front",
+      "b_id": "supply_court",
+      "form": "road",
+      "name": "仓库前院—备用物资院",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fuel_pad__supply_court": {
+      "id": "fuel_pad__supply_court",
+      "a_id": "supply_court",
+      "b_id": "fuel_pad",
+      "form": "road",
+      "name": "备用物资院—机组后坪",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cable_lane__fuel_pad": {
+      "id": "cable_lane__fuel_pad",
+      "a_id": "fuel_pad",
+      "b_id": "cable_lane",
+      "form": "road",
+      "name": "机组后坪—电缆巡检路",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cable_lane__drain_cover": {
+      "id": "cable_lane__drain_cover",
+      "a_id": "cable_lane",
+      "b_id": "drain_cover",
+      "form": "road",
+      "name": "电缆巡检路—盖沟便道",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "drain_cover__walkway": {
+      "id": "drain_cover__walkway",
+      "a_id": "drain_cover",
+      "b_id": "walkway",
+      "form": "road",
+      "name": "盖沟便道—东侧检修步道",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walkway__yard_foot_east": {
+      "id": "walkway__yard_foot_east",
+      "a_id": "walkway",
+      "b_id": "yard_foot_east",
+      "form": "road",
+      "name": "东侧检修步道—步道出场口",
+      "description": "仓库外围人员巡检与物资周转路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_apron__scrap_bay": {
+      "id": "north_apron__scrap_bay",
+      "a_id": "north_apron",
+      "b_id": "scrap_bay",
+      "form": "road",
+      "name": "北侧压实场—旧轨料堆场",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_yard__scrap_bay": {
+      "id": "control_yard__scrap_bay",
+      "a_id": "scrap_bay",
+      "b_id": "control_yard",
+      "form": "road",
+      "name": "旧轨料堆场—调度前坪",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_yard__loading_apron": {
+      "id": "control_yard__loading_apron",
+      "a_id": "control_yard",
+      "b_id": "loading_apron",
+      "form": "road",
+      "name": "调度前坪—装卸前坪",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loading__loading_apron": {
+      "id": "loading__loading_apron",
+      "a_id": "loading_apron",
+      "b_id": "loading",
+      "form": "road",
+      "name": "装卸前坪—装卸线",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_exit__loading_end": {
+      "id": "east_exit__loading_end",
+      "a_id": "loading_end",
+      "b_id": "east_exit",
+      "form": "road",
+      "name": "装卸线尽端—编组场轨道出口",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_exit__yard_foot_east": {
+      "id": "east_exit__yard_foot_east",
+      "a_id": "east_exit",
+      "b_id": "yard_foot_east",
+      "form": "road",
+      "name": "编组场轨道出口—步道出场口",
+      "description": "控制塔与装卸前坪的人员作业路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_apron__tower": {
+      "id": "north_apron__tower",
+      "a_id": "north_apron",
+      "b_id": "tower",
+      "form": "road",
+      "name": "北侧压实场—控制塔",
+      "description": "控制塔与维修棚前后的地面通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "siding__tower": {
+      "id": "siding__tower",
+      "a_id": "tower",
+      "b_id": "siding",
+      "form": "road",
+      "name": "控制塔—诊疗侧线",
+      "description": "控制塔与维修棚前后的地面通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shed__siding": {
+      "id": "shed__siding",
+      "a_id": "siding",
+      "b_id": "shed",
+      "form": "road",
+      "name": "诊疗侧线—维修棚",
+      "description": "控制塔与维修棚前后的地面通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fuel_pad__shed": {
+      "id": "fuel_pad__shed",
+      "a_id": "shed",
+      "b_id": "fuel_pad",
+      "form": "road",
+      "name": "维修棚—机组后坪",
+      "description": "控制塔与维修棚前后的地面通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "perimeter_road__store": {
+      "id": "perimeter_road__store",
+      "a_id": "perimeter_road",
+      "b_id": "store",
+      "form": "road",
+      "name": "西围场路—仓库",
+      "description": "仓库内外的人员装卸通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store__store_front": {
+      "id": "store__store_front",
+      "a_id": "store",
+      "b_id": "store_front",
+      "form": "road",
+      "name": "仓库—仓库前院",
+      "description": "仓库内外的人员装卸通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shed__store_front": {
+      "id": "shed__store_front",
+      "a_id": "store_front",
+      "b_id": "shed",
+      "form": "road",
+      "name": "仓库前院—维修棚",
+      "description": "仓库内外的人员装卸通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_yard__shed": {
+      "id": "service_yard__shed",
+      "a_id": "shed",
+      "b_id": "service_yard",
+      "form": "road",
+      "name": "维修棚—检修作业坪",
+      "description": "仓库内外的人员装卸通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rail_inlet__service_yard": {
+      "id": "rail_inlet__service_yard",
+      "a_id": "service_yard",
+      "b_id": "rail_inlet",
+      "form": "road",
+      "name": "检修作业坪—侧线咽喉",
+      "description": "仓库内外的人员装卸通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_yard__tower": {
+      "id": "control_yard__tower",
+      "a_id": "tower",
+      "b_id": "control_yard",
+      "form": "road",
+      "name": "控制塔—调度前坪",
+      "description": "道岔旁检修通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_yard__rail_inlet": {
+      "id": "control_yard__rail_inlet",
+      "a_id": "control_yard",
+      "b_id": "rail_inlet",
+      "form": "road",
+      "name": "调度前坪—侧线咽喉",
+      "description": "道岔旁检修通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cable_lane__service_yard": {
+      "id": "cable_lane__service_yard",
+      "a_id": "service_yard",
+      "b_id": "cable_lane",
+      "form": "road",
+      "name": "检修作业坪—电缆巡检路",
+      "description": "南侧盖沟绕行与东步道接驳",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "throat__walkway": {
+      "id": "throat__walkway",
+      "a_id": "walkway",
+      "b_id": "throat",
+      "form": "road",
+      "name": "东侧检修步道—出站轨段",
+      "description": "南侧盖沟绕行与东步道接驳",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "siding__store": {
+      "id": "siding__store",
+      "a_id": "store",
+      "b_id": "siding",
+      "form": "road",
+      "name": "仓库—诊疗侧线",
+      "description": "仓库至侧线的人员进货通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_west__yard_foot_east": {
+      "id": "path_west__yard_foot_east",
+      "a_id": "yard_foot_east",
+      "b_id": "path_west",
+      "form": "road",
+      "name": "步道出场口—西巡检步道",
+      "description": "编组场与外缘轨廊之间的独立人员入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_drain__path_west": {
+      "id": "path_drain__path_west",
+      "a_id": "path_west",
+      "b_id": "path_drain",
+      "form": "road",
+      "name": "西巡检步道—涵沟巡检段",
+      "description": "贯穿外缘轨廊的人员步道，不能承载车组",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_drain__path_relay": {
+      "id": "path_drain__path_relay",
+      "a_id": "path_drain",
+      "b_id": "path_relay",
+      "form": "road",
+      "name": "涵沟巡检段—中继旁步道",
+      "description": "贯穿外缘轨廊的人员步道，不能承载车组",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_east__path_relay": {
+      "id": "path_east__path_relay",
+      "a_id": "path_relay",
+      "b_id": "path_east",
+      "form": "road",
+      "name": "中继旁步道—东巡检步道",
+      "description": "贯穿外缘轨廊的人员步道，不能承载车组",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_border__path_east": {
+      "id": "path_border__path_east",
+      "a_id": "path_east",
+      "b_id": "path_border",
+      "form": "road",
+      "name": "东巡检步道—避风区步行入口",
+      "description": "贯穿外缘轨廊的人员步道，不能承载车组",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_walk__path_border": {
+      "id": "entry_walk__path_border",
+      "a_id": "path_border",
+      "b_id": "entry_walk",
+      "form": "road",
+      "name": "避风区步行入口—避风接收门",
+      "description": "贯穿外缘轨廊的人员步道，不能承载车组",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cinder_west__track_west": {
+      "id": "cinder_west__track_west",
+      "a_id": "cinder_west",
+      "b_id": "track_west",
+      "form": "road",
+      "name": "西侧道床空地—外缘西轨段",
+      "description": "巡检人员接近西轨段的侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_west__track_west": {
+      "id": "path_west__track_west",
+      "a_id": "track_west",
+      "b_id": "path_west",
+      "form": "road",
+      "name": "外缘西轨段—西巡检步道",
+      "description": "巡检人员接近西轨段的侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_west__wind_cut": {
+      "id": "path_west__wind_cut",
+      "a_id": "path_west",
+      "b_id": "wind_cut",
+      "form": "road",
+      "name": "西巡检步道—切风轨段",
+      "description": "巡检人员接近西轨段的侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_drain__wind_cut": {
+      "id": "path_drain__wind_cut",
+      "a_id": "wind_cut",
+      "b_id": "path_drain",
+      "form": "road",
+      "name": "切风轨段—涵沟巡检段",
+      "description": "巡检人员接近西轨段的侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_relay__relay": {
+      "id": "path_relay__relay",
+      "a_id": "path_relay",
+      "b_id": "relay",
+      "form": "road",
+      "name": "中继旁步道—中继轨台",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "relay__signal_hut": {
+      "id": "relay__signal_hut",
+      "a_id": "relay",
+      "b_id": "signal_hut",
+      "form": "road",
+      "name": "中继轨台—信号维护亭",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "observation_toe__signal_hut": {
+      "id": "observation_toe__signal_hut",
+      "a_id": "signal_hut",
+      "b_id": "observation_toe",
+      "form": "road",
+      "name": "信号维护亭—东侧瞭望坪",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "observation_toe__track_east": {
+      "id": "observation_toe__track_east",
+      "a_id": "observation_toe",
+      "b_id": "track_east",
+      "form": "road",
+      "name": "东侧瞭望坪—外缘东轨段",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_east__track_east": {
+      "id": "path_east__track_east",
+      "a_id": "track_east",
+      "b_id": "path_east",
+      "form": "road",
+      "name": "外缘东轨段—东巡检步道",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_east__refuge_approach": {
+      "id": "path_east__refuge_approach",
+      "a_id": "path_east",
+      "b_id": "refuge_approach",
+      "form": "road",
+      "name": "东巡检步道—避风前进场轨",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "path_border__refuge_approach": {
+      "id": "path_border__refuge_approach",
+      "a_id": "refuge_approach",
+      "b_id": "path_border",
+      "form": "road",
+      "name": "避风前进场轨—避风区步行入口",
+      "description": "中继信号与东轨段的巡检侧路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_walk__unload": {
+      "id": "entry_walk__unload",
+      "a_id": "entry_walk",
+      "b_id": "unload",
+      "form": "road",
+      "name": "避风接收门—卸车前坪",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shelter_path__unload": {
+      "id": "shelter_path__unload",
+      "a_id": "unload",
+      "b_id": "shelter_path",
+      "form": "road",
+      "name": "卸车前坪—诊所步道",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic__shelter_path": {
+      "id": "clinic__shelter_path",
+      "a_id": "shelter_path",
+      "b_id": "clinic",
+      "form": "road",
+      "name": "诊所步道—避风诊所",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic__clinic_back": {
+      "id": "clinic__clinic_back",
+      "a_id": "clinic",
+      "b_id": "clinic_back",
+      "form": "road",
+      "name": "避风诊所—诊所后门路",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic_back__rest_yard": {
+      "id": "clinic_back__rest_yard",
+      "a_id": "clinic_back",
+      "b_id": "rest_yard",
+      "form": "road",
+      "name": "诊所后门路—值守休息院",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rest_yard__water_store": {
+      "id": "rest_yard__water_store",
+      "a_id": "rest_yard",
+      "b_id": "water_store",
+      "form": "road",
+      "name": "值守休息院—后勤水料坪",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forecourt__water_store": {
+      "id": "forecourt__water_store",
+      "a_id": "water_store",
+      "b_id": "forecourt",
+      "form": "road",
+      "name": "后勤水料坪—接收外院",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_walk__forecourt": {
+      "id": "entry_walk__forecourt",
+      "a_id": "forecourt",
+      "b_id": "entry_walk",
+      "form": "road",
+      "name": "接收外院—避风接收门",
+      "description": "避风区接收前院与诊所的主步行通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "unload__water_store": {
+      "id": "unload__water_store",
+      "a_id": "unload",
+      "b_id": "water_store",
+      "form": "road",
+      "name": "卸车前坪—后勤水料坪",
+      "description": "避风区后院和备用诊所通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rest_yard__shelter_path": {
+      "id": "rest_yard__shelter_path",
+      "a_id": "rest_yard",
+      "b_id": "shelter_path",
+      "form": "road",
+      "name": "值守休息院—诊所步道",
+      "description": "避风区后院和备用诊所通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "platform__shelter_path": {
+      "id": "platform__shelter_path",
+      "a_id": "shelter_path",
+      "b_id": "platform",
+      "form": "road",
+      "name": "诊所步道—避风台",
+      "description": "避风区后院和备用诊所通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buffer_end__yard_corner": {
+      "id": "buffer_end__yard_corner",
+      "a_id": "buffer_end",
+      "b_id": "yard_corner",
+      "form": "road",
+      "name": "避风终端轨—东侧站坪",
+      "description": "避风区后院和备用诊所通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "clinic__yard_corner": {
+      "id": "clinic__yard_corner",
+      "a_id": "yard_corner",
+      "b_id": "clinic",
+      "form": "road",
+      "name": "东侧站坪—避风诊所",
+      "description": "避风区后院和备用诊所通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_rail__unload": {
+      "id": "entry_rail__unload",
+      "a_id": "entry_rail",
+      "b_id": "unload",
+      "form": "road",
+      "name": "避风入口轨—卸车前坪",
+      "description": "停靠轨下车后进入接收前坪的地面通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "platform__unload": {
+      "id": "platform__unload",
+      "a_id": "unload",
+      "b_id": "platform",
+      "form": "road",
+      "name": "卸车前坪—避风台",
+      "description": "停靠轨下车后进入接收前坪的地面通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rest_yard__shelter_exit": {
+      "id": "rest_yard__shelter_exit",
+      "a_id": "rest_yard",
+      "b_id": "shelter_exit",
+      "form": "road",
+      "name": "值守休息院—后院巡检口",
+      "description": "休息院至后侧巡检终点的步道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

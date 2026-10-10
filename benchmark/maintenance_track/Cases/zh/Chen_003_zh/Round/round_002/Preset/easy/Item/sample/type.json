@@ -1,0 +1,37 @@
+{
+  "description": "铜谷案例中的 sample 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "sample",
+  "kind": "item",
+  "name": "sample",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "site": {
+      "description": "site 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "clean": {
+      "description": "clean 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "collected": {
+      "description": "collected 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type",
+  "asset_path": null
+}

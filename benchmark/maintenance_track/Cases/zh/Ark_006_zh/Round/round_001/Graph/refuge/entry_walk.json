@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "entry_walk",
+  "parent_id": "refuge",
+  "name": "避风接收门",
+  "description": "巡检步道接入避风区的人员入口",
+  "q": -2,
+  "r": 1,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_germination",
+  "name": "开始保温萌发",
+  "description": "行动者开始一只已经播种的苗盘的保温萌发过程，不自动长成幼苗。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "germinating"
+  }
+}
+

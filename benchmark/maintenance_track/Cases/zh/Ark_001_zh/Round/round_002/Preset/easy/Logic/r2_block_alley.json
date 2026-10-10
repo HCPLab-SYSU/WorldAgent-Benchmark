@@ -1,0 +1,26 @@
+{
+  "description": "整合残部将位于贫民区巷口的沙袋布设为封堵，secured记录已布设；此行为不封地窖入口，也不代替伤员入地窖。",
+  "id": "r2_block_alley",
+  "kind": "logic",
+  "name": "沙袋封堵巷口",
+  "trigger_inputs": {
+    "force": {
+      "description": "布设的整合残部",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sandbags": {
+      "description": "巷口沙袋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$sandbags",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

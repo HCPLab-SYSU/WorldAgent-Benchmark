@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_snowdrift",
+  "parent_id": "north_station",
+  "name": "西南雪堆",
+  "description": "堆积超过人高的封路雪堆",
+  "q": -4,
+  "r": 4,
+  "terrain": "ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

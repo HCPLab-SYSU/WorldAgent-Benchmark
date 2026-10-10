@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "田畦与篱边之间的干燥步行坪，不凭空生成过沟动作。",
+  "id": "farm_drain_crossing",
+  "kind": "graph",
+  "name": "田沟旁步行坪",
+  "parent_id": "farm_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

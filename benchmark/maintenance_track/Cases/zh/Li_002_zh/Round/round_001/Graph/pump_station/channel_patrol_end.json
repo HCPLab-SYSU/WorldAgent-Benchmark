@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_patrol_end",
+  "parent_id": "pump_station",
+  "name": "渠外岸道末端",
+  "description": "渠外岸道巡查终点",
+  "q": -1,
+  "r": -2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

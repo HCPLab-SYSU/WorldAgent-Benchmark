@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Change the holder of one piece of evidence or item to the specified holder; single-field write to holder",
+  "id": "transfer_item",
+  "kind": "logic",
+  "name": "Transfer evidence or item",
+  "trigger_inputs": {
+    "object": {
+      "description": "the object provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "the recipient provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

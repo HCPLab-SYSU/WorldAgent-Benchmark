@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Seal Inspector; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "seal_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "seal_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Seal Inspector",
+  "properties": {
+    "name": "Seal Inspector"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

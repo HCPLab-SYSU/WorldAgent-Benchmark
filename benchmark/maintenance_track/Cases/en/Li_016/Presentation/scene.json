@@ -1,0 +1,282 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "cultivation_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A017",
+          "description": "Cultivation Record"
+        },
+        "elder": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A034",
+          "description": "Elder"
+        },
+        "gate_steward": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A033",
+          "description": "Gate Steward"
+        },
+        "incense": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A015",
+          "description": "Spirit Incense"
+        },
+        "inner_roll": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "Inner-Disciple Roll"
+        },
+        "inner_steward": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A030",
+          "description": "Inner Steward"
+        },
+        "inner_token": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Inner Token"
+        },
+        "lin_han": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A003",
+          "description": "Lin Han"
+        },
+        "name_card": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A036",
+          "description": "Name Card"
+        },
+        "outer_token": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A004",
+          "description": "Outer Token"
+        },
+        "pavilion_steward": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A012",
+          "description": "Scripture Pavilion Steward"
+        },
+        "platform_master": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A006",
+          "description": "Spirit-Testing Platform Master"
+        },
+        "quiet_room": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A038",
+          "description": "Quiet Room Facility"
+        },
+        "realm_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A023",
+          "description": "Realm Ledger"
+        },
+        "realm_steward": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A035",
+          "description": "Merit-Checking Steward"
+        },
+        "root_archive": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A007",
+          "description": "Spirit-Root Archive"
+        },
+        "root_stone": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A039",
+          "description": "Spirit-Testing Stone"
+        },
+        "tuna_manual": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Breathing Formula"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "alchemy_cash": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A077",
+          "description": "Alchemy Room Cashbox"
+        },
+        "alchemy_steward": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A061",
+          "description": "Alchemy Steward"
+        },
+        "garden_herb_store": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A075",
+          "description": "Keeper's Herb Store"
+        },
+        "garden_keeper": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A054",
+          "description": "Garden Keeper"
+        },
+        "garden_reward": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A076",
+          "description": "Keeper's Reward Money Box"
+        },
+        "herb": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A053",
+          "description": "Carried Herb Basket"
+        },
+        "herb_slip": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Herb-Gathering Slip"
+        },
+        "shade_herbs": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A073",
+          "description": "Shaded-Valley Native Herbs"
+        },
+        "spirit_pill": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A062",
+          "description": "Qi-Gathering Pill"
+        },
+        "spirit_stone": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A056",
+          "description": "Lin Han's Money Pouch"
+        },
+        "stone_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Spirit-Stone Ledger"
+        },
+        "sun_herbs": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A072",
+          "description": "Sunny-Slope Native Herbs"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "allowance_stock": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A098",
+          "description": "Monthly-Allowance Money Box"
+        },
+        "deposit_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A090",
+          "description": "Deposit Ledger"
+        },
+        "deposit_stock": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A097",
+          "description": "Actual Deposit Box"
+        },
+        "manual_yufeng": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A087",
+          "description": "Wind-Riding Art"
+        },
+        "martial_arena": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A104",
+          "description": "Martial Ground Facility"
+        },
+        "martial_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A086",
+          "description": "Martial Record"
+        },
+        "martial_teacher": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A105",
+          "description": "Instructor"
+        },
+        "vault_keeper": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A088",
+          "description": "Manual Pavilion Vault Keeper"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "deep_ore": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A133",
+          "description": "Deep Ore Deposit"
+        },
+        "east_ore": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A132",
+          "description": "East-Wall Ore Deposit"
+        },
+        "mine_gate": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A116",
+          "description": "Mine Cave Door"
+        },
+        "mine_lamp": {
+          "asset_path": "Assets/objects/Li/lantern.json",
+          "availability_id": "A122",
+          "description": "Mine Lamp"
+        },
+        "stone_barrier": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A118",
+          "description": "Cave-Mouth Stone Barrier"
+        },
+        "trial_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A124",
+          "description": "Trial Record"
+        },
+        "trial_token": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A112",
+          "description": "Trial Token"
+        },
+        "ward_talisman": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A114",
+          "description": "Barrier-Breaking Talisman"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "manual_zhuji": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A138",
+          "description": "Foundation Method"
+        },
+        "sect_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A147",
+          "description": "Sect Cultivation Record"
+        },
+        "sect_scribe": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A152",
+          "description": "Scribe"
+        },
+        "true_roll": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A143",
+          "description": "True-Disciple Roll"
+        },
+        "true_token": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A145",
+          "description": "True-Disciple Jade Token"
+        }
+      }
+    }
+  },
+  "title": "Drawing Qi / Entering the Body"
+}

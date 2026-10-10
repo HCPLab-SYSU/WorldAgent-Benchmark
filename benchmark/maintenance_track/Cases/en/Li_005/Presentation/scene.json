@@ -1,0 +1,752 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "archer": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A036",
+          "description": "Letter Archer"
+        },
+        "arrow": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "Letter Arrow"
+        },
+        "bridge_timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A064",
+          "description": "Moat-Bridge Timber and Plank Batch"
+        },
+        "camp_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A008",
+          "description": "Three-Camp Construction Ledger"
+        },
+        "camp_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A027",
+          "description": "Camp Granary Grain"
+        },
+        "camp_grain_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Camp Granary Grain Ledger"
+        },
+        "cargo": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Material or Physical Token"
+        },
+        "city_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A047",
+          "description": "City Granary Grain"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A007",
+          "description": "Central Army Clerk"
+        },
+        "code_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A052",
+          "description": "Inside Contact Code Ledger"
+        },
+        "commander": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A051",
+          "description": "Rebel-Suppression Commander"
+        },
+        "curfew": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A017",
+          "description": "Main Camp Gate"
+        },
+        "defender": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A040",
+          "description": "Wall-Top Defense Squad"
+        },
+        "delivery_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A039",
+          "description": "Delivery Record"
+        },
+        "document": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Physical Document"
+        },
+        "east_builder": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A002",
+          "description": "East Camp Construction Crew"
+        },
+        "east_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A004",
+          "description": "East Camp"
+        },
+        "envoy": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A067",
+          "description": "Tally-Bearing Envoy"
+        },
+        "envoy_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A068",
+          "description": "Envoy Tally Ledger"
+        },
+        "envoy_tally": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "Envoy Tally"
+        },
+        "flagbearer": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A042",
+          "description": "Truce Flag Bearer"
+        },
+        "fleet": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A035",
+          "description": "Eight-Boat Formation with Fixed Crews"
+        },
+        "force": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A033",
+          "description": "Whole Independent Army"
+        },
+        "gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A034",
+          "description": "Movable Siege Equipment"
+        },
+        "gear_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Equipment Finished-Goods Ledger"
+        },
+        "general": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A048",
+          "description": "Remnant-City Defender General"
+        },
+        "incoming_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A024",
+          "description": "Camp Grain Incoming Shipment"
+        },
+        "infirmary_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A020",
+          "description": "Wounded Camp Facility"
+        },
+        "inside_contact": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A046",
+          "description": "Inside Contact"
+        },
+        "intel_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A045",
+          "description": "Grain Intelligence Ledger"
+        },
+        "ladder1": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A054",
+          "description": "No. 1 Siege-Ladder Set (two)"
+        },
+        "ladder2": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A055",
+          "description": "No. 2 Siege-Ladder Set (two)"
+        },
+        "ladder3": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A056",
+          "description": "No. 3 Siege-Ladder Set (two)"
+        },
+        "ladder_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A053",
+          "description": "Ladder-Making Crew"
+        },
+        "letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Surrender Demand Letter"
+        },
+        "main_builder": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A012",
+          "description": "Central Camp Construction Crew"
+        },
+        "main_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A013",
+          "description": "Central Army Main Camp"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A019",
+          "description": "Camp Medic and Rescue Squad"
+        },
+        "medical_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A021",
+          "description": "Casualty Intake Ledger"
+        },
+        "muster_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Troop Roster"
+        },
+        "person": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A003",
+          "description": "Personnel and Independent Dedicated Crews"
+        },
+        "quartermaster": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A023",
+          "description": "Camp Granary Clerk and Porter Squad"
+        },
+        "ram_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A057",
+          "description": "Ram-Making Crew"
+        },
+        "rams": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A058",
+          "description": "Ram Set (two)"
+        },
+        "record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A009",
+          "description": "Non-Physical Ledger Record"
+        },
+        "refusal_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "Refusal Record"
+        },
+        "refusal_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A049",
+          "description": "Wall-Top Refusal Flag"
+        },
+        "site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A005",
+          "description": "Fixed Camp Sites and City-Defense Facilities"
+        },
+        "spy": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A044",
+          "description": "Outside Spy"
+        },
+        "staff_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A018",
+          "description": "Deployment War Record"
+        },
+        "stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A025",
+          "description": "Actual Grain or Arrow Stock"
+        },
+        "timber_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A065",
+          "description": "Bridge-Material Handover Ledger"
+        },
+        "timber_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A063",
+          "description": "Moat-Bridge Baggage Crew"
+        },
+        "treb_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A060",
+          "description": "Trebuchet Porter Crew"
+        },
+        "trebuchet": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A061",
+          "description": "Trebuchet"
+        },
+        "truce_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A043",
+          "description": "Truce Flag"
+        },
+        "west_builder": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "West Camp Construction Crew"
+        },
+        "west_site": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A011",
+          "description": "West Camp"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "ammo_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A090",
+          "description": "Defender Arrow-Store Resupply Squad"
+        },
+        "arrow_batch": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A092",
+          "description": "Wall-Top Arrow Replenishment Batch"
+        },
+        "arrow_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A093",
+          "description": "Defender Arrow Ledger"
+        },
+        "arrow_reserve": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A091",
+          "description": "Inner-City Arrow Store Stock"
+        },
+        "battle_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A075",
+          "description": "Attack-and-Defense War Record"
+        },
+        "casualty": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A088",
+          "description": "Camp-Following Wounded Group with Independent Identity"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A069",
+          "description": "Moat-Filling and Bridge-Laying Team"
+        },
+        "gate_yard_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A085",
+          "description": "Barbican Alley Mouth"
+        },
+        "l1crew": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A079",
+          "description": "No. 1 Ladder-Raising Team"
+        },
+        "l2crew": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A080",
+          "description": "No. 2 Ladder-Raising Team"
+        },
+        "l3crew": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A081",
+          "description": "No. 3 Ladder-Raising Team"
+        },
+        "moat_bridge": {
+          "asset_path": "Assets/objects/Li/bridge.json",
+          "availability_id": "A071",
+          "description": "Moat Bridge"
+        },
+        "moat_fill": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "North Gate Outer-Moat Fill Section"
+        },
+        "night_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A094",
+          "description": "Night-Watch Rotation Ledger"
+        },
+        "north_gate_item": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A083",
+          "description": "North Gate Door Leaf"
+        },
+        "rescue1": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A089",
+          "description": "First Evacuation Stretcher Squad"
+        },
+        "second_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A078",
+          "description": "Second Admonition Letter"
+        },
+        "shield_crew": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A076",
+          "description": "Shield-Cart Advance Team"
+        },
+        "shields": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A077",
+          "description": "Shield-Cart Line (four)"
+        },
+        "surveyor": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A072",
+          "description": "Battle-Zone Survey Watch"
+        },
+        "terrain_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A073",
+          "description": "North Gate Terrain Map"
+        },
+        "vanguard": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A084",
+          "description": "Assault Vanguard"
+        },
+        "wall_arrows": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A074",
+          "description": "Wall-Top Arrow Stock"
+        },
+        "wounded1": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A087",
+          "description": "Assault Lightly-Wounded Sub-Squad"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "barricade": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A111",
+          "description": "Street Barricade"
+        },
+        "breach_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A106",
+          "description": "Night-Widening Record"
+        },
+        "breach_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A104",
+          "description": "North Gate Breach"
+        },
+        "fleet": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A095",
+          "description": "Eight-Fast-Boat Formation with Crews"
+        },
+        "fleet_torches": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A097",
+          "description": "Fleet Torch Bundle"
+        },
+        "iron_sluce": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A101",
+          "description": "Water Gate Iron Sluice"
+        },
+        "rescue2": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A107",
+          "description": "Seriously-Wounded Evacuation Stretcher Squad"
+        },
+        "rubble": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A105",
+          "description": "North Gate Debris"
+        },
+        "scout": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A109",
+          "description": "Alley-Mouth Scout"
+        },
+        "scout_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A110",
+          "description": "Barricade Reconnaissance Map"
+        },
+        "sluice_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A100",
+          "description": "Water Gate Observation Ledger"
+        },
+        "watcher": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A099",
+          "description": "Sluice-Watch Sentry"
+        },
+        "water_gate_item": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A098",
+          "description": "Water Gate Portal"
+        },
+        "widen_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A103",
+          "description": "Night-Widening Engineer Team"
+        },
+        "wounded2": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A108",
+          "description": "North Gate Left-Behind Seriously-Wounded Group"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "break_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A113",
+          "description": "Independent Barricade-Breaking Team"
+        },
+        "captives_home": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A133",
+          "description": "Defender Squad That Later Chose to Return Home"
+        },
+        "captives_stay": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A132",
+          "description": "Defender Squad That Later Chose to Stay"
+        },
+        "city_grain_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A141",
+          "description": "City Granary Grain Ledger"
+        },
+        "city_keeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A140",
+          "description": "City Granary Clerk and Porter Squad"
+        },
+        "civic_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A128",
+          "description": "Courtyard Pacification Ledger"
+        },
+        "civic_clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A123",
+          "description": "Pacification Officer"
+        },
+        "clear_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A138",
+          "description": "Cleanup Squad"
+        },
+        "custodian": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A117",
+          "description": "Treasury Seal-Inspector"
+        },
+        "disarm_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A137",
+          "description": "Disarmament and Reassignment Ledger"
+        },
+        "guard_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A131",
+          "description": "Defender Flag"
+        },
+        "handover_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A142",
+          "description": "City-Defense Handover Ledger"
+        },
+        "home_a": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A126",
+          "description": "Courtyard A"
+        },
+        "home_b": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A127",
+          "description": "Courtyard B"
+        },
+        "main_force": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A112",
+          "description": "Rebel-Suppression Main Force"
+        },
+        "mark_a": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A124",
+          "description": "Courtyard A Pacification Marker"
+        },
+        "mark_b": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A125",
+          "description": "Courtyard B Pacification Marker"
+        },
+        "peace_envoy": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A129",
+          "description": "Defender General's Surrender Envoy"
+        },
+        "recruiter": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A136",
+          "description": "Reassignment Officer"
+        },
+        "remnants": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A139",
+          "description": "Small Refusing-Enemy Remnant"
+        },
+        "rescue3": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A116",
+          "description": "Street-Fighting Evacuation Stretcher Squad"
+        },
+        "seal": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A118",
+          "description": "Treasury Physical Seal"
+        },
+        "street_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A114",
+          "description": "First Street"
+        },
+        "surrender_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A130",
+          "description": "Surrender-Request and Surrender-Acceptance Ledger"
+        },
+        "treasury": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A119",
+          "description": "Treasury"
+        },
+        "treasury_bolts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A122",
+          "description": "Treasury Sealed Silk Chest"
+        },
+        "treasury_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A120",
+          "description": "Treasury Inspection Ledger"
+        },
+        "treasury_chest": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A121",
+          "description": "Treasury Official-Seal Chest"
+        },
+        "weapons_home": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A135",
+          "description": "Weapons of Surrendered Troops Going Home"
+        },
+        "weapons_stay": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A134",
+          "description": "Weapons of Surrendered Troops Staying"
+        },
+        "wounded3": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A115",
+          "description": "Street-Fighting Wounded Sub-Squad"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "archive_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A159",
+          "description": "Battle Report Archive Record"
+        },
+        "buyers": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A152",
+          "description": "Grain-Buying Civilians Who Have Paid"
+        },
+        "damage_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A157",
+          "description": "Battle Damage Ledger"
+        },
+        "defense_control": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A156",
+          "description": "City-Defense Takeover Command Post"
+        },
+        "grain_sold": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A151",
+          "description": "Grain Batch Already Sold to Civilians"
+        },
+        "grain_transfer": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A154",
+          "description": "City Granary Replenishment Grain Batch"
+        },
+        "march_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A158",
+          "description": "Troop-Withdrawal Departure Ledger"
+        },
+        "new_garrison": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A155",
+          "description": "Relief Garrison"
+        },
+        "notice_a_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A145",
+          "description": "Alley A Notice Copy"
+        },
+        "notice_b_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A146",
+          "description": "Alley B Notice Copy"
+        },
+        "notice_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A147",
+          "description": "Notice-Posting Ledger"
+        },
+        "notice_clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A143",
+          "description": "Notice Clerk"
+        },
+        "notice_wall_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A144",
+          "description": "Notice-Wall Notice Copy"
+        },
+        "release_tally": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A149",
+          "description": "Homeward Pass"
+        },
+        "sale_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A150",
+          "description": "This Round's 200-Shi Flat-Sale In-Transit Batch"
+        },
+        "sale_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A153",
+          "description": "Flat-Sale Ledger"
+        },
+        "sale_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A148",
+          "description": "Inner-City Grain Shed"
+        }
+      }
+    }
+  },
+  "title": "Remnant City / Two-Gate Siege"
+}

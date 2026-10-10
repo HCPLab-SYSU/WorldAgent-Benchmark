@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Inspect source text or observe an actual object on site; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "inspect",
+  "kind": "logic",
+  "name": "Inspect source text or observe an actual object on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "The content actually obtained or compared in this action",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "objects": {
+      "description": "The original object actually inspected or observed in this action",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

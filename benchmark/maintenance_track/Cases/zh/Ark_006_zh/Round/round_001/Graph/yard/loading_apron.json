@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_apron",
+  "parent_id": "yard",
+  "name": "装卸前坪",
+  "description": "装卸支线旁的地面作业坪",
+  "q": 1,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inner_hall",
+  "parent_id": "rune_hall",
+  "name": "中厅",
+  "description": "工作廊、图书廊与庭院交汇",
+  "q": 2,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

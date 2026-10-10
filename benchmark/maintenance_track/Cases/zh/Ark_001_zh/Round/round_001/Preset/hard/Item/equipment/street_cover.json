@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "先锋干员在避险巷口利用的掩护阵位；active表示实际掩护行动已展开，不表示平民已移动",
+  "holder": {
+    "id": "evac_alley",
+    "kind": "second_level_graph"
+  },
+  "id": "street_cover",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "巷口掩体",
+  "properties": {
+    "function": "掩护转移",
+    "name": "巷口掩体"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

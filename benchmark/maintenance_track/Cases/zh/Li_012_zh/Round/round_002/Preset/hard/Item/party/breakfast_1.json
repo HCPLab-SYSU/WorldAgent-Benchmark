@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "breakfast_1",
+  "item_type_id": "party",
+  "name": "一桌两位晨客",
+  "description": "一桌两位晨客；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "一桌两位晨客"
+  },
+  "state": {
+    "count": 2,
+    "phase": "arriving",
+    "lodging": "none"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "road_outer"
+  },
+  "asset_path": "Assets/objects/Li/civilian.json"
+}

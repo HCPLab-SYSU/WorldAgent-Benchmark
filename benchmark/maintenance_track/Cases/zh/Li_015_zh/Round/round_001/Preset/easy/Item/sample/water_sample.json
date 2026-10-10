@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_sample",
+  "item_type_id": "sample",
+  "name": "潭水取样瓶",
+  "description": "潭水取样瓶；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "潭水取样瓶"
+  },
+  "state": {
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_che"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

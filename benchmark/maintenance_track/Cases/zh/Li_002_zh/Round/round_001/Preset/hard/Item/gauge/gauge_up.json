@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "堤段上游的水位尺",
+  "holder": {
+    "id": "gauge_up",
+    "kind": "second_level_graph"
+  },
+  "id": "gauge_up",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "上水位尺",
+  "properties": {
+    "category": "水位尺",
+    "name": "上水位尺"
+  },
+  "state": {
+    "note": "无",
+    "reading": "未观测"
+  },
+  "type": "item_instance"
+}

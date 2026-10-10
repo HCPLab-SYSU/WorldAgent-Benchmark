@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "count_fuel",
+  "name": "核点剩余燃料",
+  "description": "技师实际核点指定机组的剩余燃料；本次不转换机组工作模式。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接受燃料核点的机组"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_gate",
+  "name": "关闭隔离门",
+  "description": "行动者关闭一扇隔离门的通行，不自动处理污染或操作排风设备。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "gate": {
+      "value_type": "connection_ref",
+      "nullable": false,
+      "description": "要关闭的隔离门"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$gate",
+    "path": "state.enterable",
+    "value": false
+  }
+}
+

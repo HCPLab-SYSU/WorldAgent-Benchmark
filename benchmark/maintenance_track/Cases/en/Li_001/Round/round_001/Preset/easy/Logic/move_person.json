@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_person",
+  "name": "Move person along route",
+  "description": "A single person or a group moving together moves to an adjacent cell along exactly one available connection; includes no on-site work after arrival",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The person or supply moving this time"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "A destination cell adjacent via one currently available connection"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wage_purse",
+  "item_type_id": "money",
+  "name": "两名帮工共有工资袋",
+  "description": "两名帮工共有工资袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "两名帮工共有工资袋"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "helper_a"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

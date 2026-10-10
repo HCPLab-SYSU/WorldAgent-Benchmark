@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "baggage_aisle_rear",
+  "parent_id": "train",
+  "name": "行李车后廊",
+  "description": "行李员值班间门外通路",
+  "q": 15,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

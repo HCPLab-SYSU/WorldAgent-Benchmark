@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "被困在一号塌体面的掘进工乙",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "trapped_pocket"
+  },
+  "id": "worker_b",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "被困掘进工乙",
+  "properties": {
+    "name": "被困掘进工乙",
+    "role": "person",
+    "count": 1
+  },
+  "state": {
+    "status": "被困"
+  },
+  "type": "item_instance"
+}

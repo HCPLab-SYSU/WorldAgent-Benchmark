@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "pump",
+  "name": "排水泵",
+  "description": "带独立滤网的水泵",
+  "asset_path": "Assets/objects/Ark/harbor_pump.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    }
+  },
+  "state": {
+    "clean": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "滤网是否清洁"
+    },
+    "running": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "泵是否正在运行"
+    },
+    "maintenance": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "停机后的干燥保养与机壳旁保养签状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

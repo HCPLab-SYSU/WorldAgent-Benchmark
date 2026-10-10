@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medkit_b",
+  "item_type_id": "gear",
+  "name": "暂存医药箱乙",
+  "description": "暂存医药箱乙；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "暂存医药箱乙"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "base_camp"
+  },
+  "asset_path": "Assets/objects/Li/medical_case.json"
+}

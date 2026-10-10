@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "role_board",
+  "item_type_id": "exhibit",
+  "name": "休息室责任记录板",
+  "description": "休息室责任记录板，初无结论，分别保留三人责任",
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "properties": {
+    "source": "休息室责任记录板，初无结论，分别保留三人责任"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "salon"
+  }
+}

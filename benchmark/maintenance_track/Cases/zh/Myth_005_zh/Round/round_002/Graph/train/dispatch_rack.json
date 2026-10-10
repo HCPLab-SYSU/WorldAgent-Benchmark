@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dispatch_rack",
+  "parent_id": "train",
+  "name": "原卷保管架",
+  "description": "调度室内侧储架，无第二出入口",
+  "q": -15,
+  "r": -2,
+  "terrain": "archive",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/archive.json"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "奉命设卡、核查及移交疑似人员的巡警",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_gate_patrol",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "北入口巡警",
+  "properties": {
+    "name": "北入口巡警",
+    "role": "巡警"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

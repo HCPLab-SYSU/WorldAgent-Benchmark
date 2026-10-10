@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "five carts of old muck at Face Two; independent identity and actual state",
+  "holder": {
+    "id": "breast_two",
+    "kind": "second_level_graph"
+  },
+  "id": "muck_batch_two",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "five carts of old muck at Face Two",
+  "properties": {
+    "category": "five carts of old muck at Face Two",
+    "name": "five carts of old muck at Face Two"
+  },
+  "state": {
+    "remaining": 5,
+    "unit": "cart"
+  },
+  "type": "item_instance"
+}

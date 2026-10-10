@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the corridor outside the archive side door; the examination wing opens at its east end in a later round",
+  "id": "corridor",
+  "kind": "graph",
+  "name": "examination corridor",
+  "parent_id": "hotel",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

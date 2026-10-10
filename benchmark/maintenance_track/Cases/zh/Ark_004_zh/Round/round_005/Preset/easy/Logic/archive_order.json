@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "archive_order",
+  "name": "归档原始密件",
+  "description": "行动者将既有原始密件归档，仅改变归档标志；保留正文、封口、发送记录及既有有效回执关联，不以重发或新建电文代替归档。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "receipt": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已核验且与原密件对应的原有效回执，不在归档时重新制造或重新核验"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.archived",
+    "value": true
+  }
+}

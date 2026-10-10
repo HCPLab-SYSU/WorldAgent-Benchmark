@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The holder places the physical item they carry on the tile they currently occupy. This only changes the item's holder; do not claim the item itself travels along the road.",
+  "id": "put_down_item",
+  "kind": "logic",
+  "name": "Place the physical item at the current location",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The placement location of the holder",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "The placed physical item",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

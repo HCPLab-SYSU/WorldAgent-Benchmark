@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "stone_clerk",
+  "item_type_id": "person",
+  "name": "石料清点员",
+  "description": "石料清点员，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stone_yard"
+  },
+  "properties": {
+    "name": "石料清点员",
+    "role": "石料清点员"
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

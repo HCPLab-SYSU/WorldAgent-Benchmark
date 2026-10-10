@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tidal_flat",
+  "parent_id": "harbor",
+  "name": "泥沙浅滩",
+  "description": "淤积水域不可行船，也不是陆路",
+  "q": 0,
+  "r": -3,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Room for archive staff's daily duty watch and short rests",
+  "id": "rest_alcove",
+  "kind": "graph",
+  "name": "Duty Rest Alcove",
+  "parent_id": "archive",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

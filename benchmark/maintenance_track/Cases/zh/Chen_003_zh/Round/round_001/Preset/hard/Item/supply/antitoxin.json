@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/medicine.json",
+  "description": "铜谷故事中的抗毒血清",
+  "holder": {
+    "id": "warehouse",
+    "kind": "second_level_graph"
+  },
+  "id": "antitoxin",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "抗毒血清",
+  "properties": {
+    "category": "急救药",
+    "name": "抗毒血清"
+  },
+  "state": {
+    "consumed": false,
+    "released": false
+  },
+  "type": "item_instance"
+}

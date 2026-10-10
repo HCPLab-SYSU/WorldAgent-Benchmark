@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "博士",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "博士",
+  "properties": {
+    "name": "博士",
+    "role": "罗德岛指挥者"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

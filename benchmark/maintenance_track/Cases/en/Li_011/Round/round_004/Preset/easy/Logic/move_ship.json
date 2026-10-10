@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A merchant ship sails one step along a currently adjacent open waterway; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "move_ship",
+  "kind": "logic",
+  "name": "A merchant ship sails one step along a currently adjacent open waterway",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The cell actually involved in this action",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "ship": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$ship",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

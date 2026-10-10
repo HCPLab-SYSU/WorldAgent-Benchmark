@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "班长原本手持、闻声后放下的工具",
+  "holder": {
+    "id": "engineer_leader",
+    "kind": "item"
+  },
+  "id": "ark1_wrench",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "维护班扳手",
+  "properties": {
+    "function": "班长原本手持、闻声后放下的工具",
+    "name": "维护班扳手"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

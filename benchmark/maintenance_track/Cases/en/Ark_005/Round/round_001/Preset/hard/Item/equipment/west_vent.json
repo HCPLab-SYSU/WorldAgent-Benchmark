@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_vent.json",
+  "description": "Vent valve between the west bed and the public air-exchange trunk",
+  "holder": {
+    "id": "west_bed",
+    "kind": "second_level_graph"
+  },
+  "id": "west_vent",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "West Vent Valve",
+  "properties": {},
+  "state": {
+    "checked": false,
+    "open": true,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

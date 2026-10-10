@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rescue_team_two",
+  "item_type_id": "person",
+  "name": "二号救援班三人",
+  "description": "二号救援班三人；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "access_road"
+  },
+  "properties": {
+    "name": "二号救援班三人",
+    "role": "二号救援班三人",
+    "count": 3
+  },
+  "state": {
+    "status": "待命"
+  }
+}

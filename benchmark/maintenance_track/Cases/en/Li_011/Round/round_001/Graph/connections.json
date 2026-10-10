@@ -1,0 +1,293 @@
+{
+  "connections": {
+    "accounts_to_reel": {
+      "a_id": "counting_room",
+      "b_id": "reeling_bench",
+      "description": "Small workshop internal work-link door",
+      "form": "door",
+      "id": "accounts_to_reel",
+      "name": "Counting room to the reeling bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "counting_room__store_room": {
+      "a_id": "counting_room",
+      "b_id": "store_room",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "counting_room__store_room",
+      "name": "counting_room to store_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courier_alley__workshop_gate": {
+      "a_id": "courier_alley",
+      "b_id": "workshop_gate",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "courier_alley__workshop_gate",
+      "name": "courier_alley to workshop_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courier_to_accounts": {
+      "a_id": "courier_alley",
+      "b_id": "counting_room",
+      "description": "Workshop internal original-order delivery door",
+      "form": "door",
+      "id": "courier_to_accounts",
+      "name": "Courier Alley to Counting Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_to_inner": {
+      "a_id": "workshop_gate",
+      "b_id": "gate_inner",
+      "description": "Inner unloading passage",
+      "form": "path",
+      "id": "gate_to_inner",
+      "name": "Workshop Gate to inner lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "guild_to_street": {
+      "a_id": "porter_guild",
+      "b_id": "market_street",
+      "description": "Main supply road; no shortcut toward the cargo wall",
+      "form": "road",
+      "id": "guild_to_street",
+      "name": "Porter Guild to Market Street",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_to_stock_aisle": {
+      "a_id": "gate_inner",
+      "b_id": "stock_aisle",
+      "description": "Continuous hauling passage",
+      "form": "path",
+      "id": "inner_to_stock_aisle",
+      "name": "Inner lane to the south storehouse passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loom_bay_a__loom_row": {
+      "a_id": "loom_bay_a",
+      "b_id": "loom_row",
+      "description": "Internal workshop passage (existing endpoint)",
+      "form": "path",
+      "id": "loom_bay_a__loom_row",
+      "name": "loom_bay_a to loom_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loom_bay_b__loom_row": {
+      "a_id": "loom_bay_b",
+      "b_id": "loom_row",
+      "description": "Internal workshop passage (existing endpoint)",
+      "form": "path",
+      "id": "loom_bay_b__loom_row",
+      "name": "loom_bay_b to loom_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loom_row__warp_bench": {
+      "a_id": "loom_row",
+      "b_id": "warp_bench",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "loom_row__warp_bench",
+      "name": "loom_row to warp_bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_gate_to_workshop": {
+      "a_id": "market_gate",
+      "b_id": "workshop_gate",
+      "description": "Boundary gate segment between two adjacent regions",
+      "form": "gate",
+      "id": "market_gate_to_workshop",
+      "name": "East Market Gate to Workshop Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reel_aisle_to_reel": {
+      "a_id": "reel_aisle",
+      "b_id": "reeling_bench",
+      "description": "Reeling bench south work entrance",
+      "form": "path",
+      "id": "reel_aisle_to_reel",
+      "name": "South workstation lane to the reeling bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reeling_bench__store_room": {
+      "a_id": "reeling_bench",
+      "b_id": "store_room",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "reeling_bench__store_room",
+      "name": "reeling_bench to store_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reeling_bench__warp_bench": {
+      "a_id": "reeling_bench",
+      "b_id": "warp_bench",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "reeling_bench__warp_bench",
+      "name": "reeling_bench to warp_bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "samples_to_b": {
+      "a_id": "sample_desk",
+      "b_id": "silk_shop_b",
+      "description": "Optional branch in front of the shop",
+      "form": "path",
+      "id": "samples_to_b",
+      "name": "Sample ticket desk to Shop B",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "samples_to_market_gate": {
+      "a_id": "sample_desk",
+      "b_id": "market_gate",
+      "description": "Actual road segment before the east exit",
+      "form": "road",
+      "id": "samples_to_market_gate",
+      "name": "Sample ticket desk to East Market Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stock_aisle_to_store": {
+      "a_id": "stock_aisle",
+      "b_id": "store_room",
+      "description": "Storehouse south loading door",
+      "form": "door",
+      "id": "stock_aisle_to_store",
+      "name": "Storehouse south gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stock_to_reel_aisle": {
+      "a_id": "stock_aisle",
+      "b_id": "reel_aisle",
+      "description": "Continuous walkway that does not pass through the storehouse",
+      "form": "path",
+      "id": "stock_to_reel_aisle",
+      "name": "South storehouse lane to the south workstation passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "store_room__workshop_gate": {
+      "a_id": "store_room",
+      "b_id": "workshop_gate",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "store_room__workshop_gate",
+      "name": "store_room to workshop_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_to_a": {
+      "a_id": "market_street",
+      "b_id": "silk_shop_a",
+      "description": "Shop A street-side branch road",
+      "form": "road",
+      "id": "street_to_a",
+      "name": "Market Street to Shop A",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_to_b": {
+      "a_id": "market_street",
+      "b_id": "silk_shop_b",
+      "description": "Shop B street-side branch road",
+      "form": "road",
+      "id": "street_to_b",
+      "name": "Market Street to Shop B",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_to_samples": {
+      "a_id": "market_street",
+      "b_id": "sample_desk",
+      "description": "East section of Market Street",
+      "form": "road",
+      "id": "street_to_samples",
+      "name": "Market Street to the sample ticket desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "weaving_order_graph",
+  "type": "graph_connections"
+}

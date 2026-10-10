@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lamp",
+  "item_type_id": "device",
+  "name": "透射灯",
+  "description": "检验室独立透射灯，初始未开启；保持通电时可调整照射角度，用于随后对同一纸页的斜光检查",
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "properties": {},
+  "state": {
+    "powered": false,
+    "locked": false,
+    "receipt": null,
+    "light_mode": "transmitted"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

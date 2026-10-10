@@ -1,0 +1,21 @@
+{
+  "description": "在已有部分开放的撤离走廊上完成其余通路的开通，使实际走廊可通行状态成为全线开放；不会自动写入会议确认。",
+  "id": "r2_complete_corridor",
+  "kind": "logic",
+  "name": "打通撤离走廊剩余通路",
+  "trigger_inputs": {
+    "corridor": {
+      "description": "前轮已部分打通的走廊",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$corridor",
+    "target_kind": "item",
+    "value": "fully_open"
+  },
+  "asset_path": null
+}

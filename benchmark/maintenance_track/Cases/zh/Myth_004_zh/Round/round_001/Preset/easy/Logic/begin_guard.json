@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_guard",
+  "name": "开始持续样本看护",
+  "description": "一名人员开始持续看护封闭样本，只开始看护，不自动检查或更正标签",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "看护者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.guarding",
+    "value": true
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "format_version": 1,
+  "title": "Li_009：午夜书房失窃",
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "butler": {
+          "availability_id": "A002",
+          "description": "管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "庄园人员",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "silver_ink_box": {
+          "availability_id": "A005",
+          "description": "失窃的银墨水盒",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "study_desk": {
+          "availability_id": "A006",
+          "description": "书房书桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_ink_box_type": {
+          "availability_id": "A007",
+          "description": "银墨水盒",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_fixture": {
+          "availability_id": "A008",
+          "description": "书房家具与花房门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "case_log": {
+          "availability_id": "A010",
+          "description": "案情记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立案件记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "scene_record": {
+          "availability_id": "A012",
+          "description": "现场勘验记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "desk_drawer": {
+          "availability_id": "A014",
+          "description": "书桌抽屉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clerk": {
+          "availability_id": "A016",
+          "description": "书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "interview_book": {
+          "availability_id": "A017",
+          "description": "问询记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "footman": {
+          "availability_id": "A018",
+          "description": "男仆",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "maid": {
+          "availability_id": "A019",
+          "description": "女仆",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "assistant": {
+          "availability_id": "A020",
+          "description": "取证副手",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "mud_print": {
+          "availability_id": "A022",
+          "description": "花房窗下泥印取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_evidence": {
+          "availability_id": "A023",
+          "description": "可携带实物和取样载体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_container": {
+          "availability_id": "A024",
+          "description": "证物匣与档案柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "maid_statement": {
+          "availability_id": "A025",
+          "description": "女仆口供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_statement": {
+          "availability_id": "A026",
+          "description": "独立口供文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A028",
+          "description": "门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "cook": {
+          "availability_id": "A029",
+          "description": "厨娘",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "gatekeeper_statement": {
+          "availability_id": "A030",
+          "description": "门房陈述",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cook_statement": {
+          "availability_id": "A031",
+          "description": "厨娘口供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_register": {
+          "availability_id": "A032",
+          "description": "门房出入册原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_paper": {
+          "availability_id": "A033",
+          "description": "可携带正式文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ledger_transcript": {
+          "availability_id": "A034",
+          "description": "出入册誊本纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evidence_box": {
+          "availability_id": "A035",
+          "description": "四格证物匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "slot_book": {
+          "availability_id": "A037",
+          "description": "四格证物匣格账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "butler": {
+          "availability_id": "A002",
+          "description": "管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "庄园人员",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "corridor_sample": {
+          "availability_id": "A040",
+          "description": "回廊泥迹取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_evidence": {
+          "availability_id": "A023",
+          "description": "可携带实物和取样载体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_container": {
+          "availability_id": "A024",
+          "description": "证物匣与档案柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "scene_record": {
+          "availability_id": "A012",
+          "description": "现场勘验记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立案件记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "assistant": {
+          "availability_id": "A020",
+          "description": "取证副手",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "boot_cast_one": {
+          "availability_id": "A041",
+          "description": "花圃第一枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "soil_sample": {
+          "availability_id": "A042",
+          "description": "花圃土样容器",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_cast_two": {
+          "availability_id": "A043",
+          "description": "花圃第二枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "muddy_clothes": {
+          "availability_id": "A044",
+          "description": "泥污上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "kitchen_log": {
+          "availability_id": "A045",
+          "description": "厨房整夜值勤原簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_paper": {
+          "availability_id": "A033",
+          "description": "可携带正式文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "footman_boots": {
+          "availability_id": "A046",
+          "description": "男仆靴子",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_suspect": {
+          "availability_id": "A047",
+          "description": "男仆靴底拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clean_clothes": {
+          "availability_id": "A048",
+          "description": "男仆留在仆舍的备用上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gardener": {
+          "availability_id": "A049",
+          "description": "园丁",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "gardener_statement": {
+          "availability_id": "A050",
+          "description": "园丁口供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_statement": {
+          "availability_id": "A026",
+          "description": "独立口供文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "flower_key": {
+          "availability_id": "A051",
+          "description": "花房钥匙",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "flower_lock": {
+          "availability_id": "A052",
+          "description": "花房门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_key_type": {
+          "availability_id": "A053",
+          "description": "花房实物钥匙",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "type_fixture": {
+          "availability_id": "A008",
+          "description": "书房家具与花房门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "garden_log": {
+          "availability_id": "A054",
+          "description": "园丁夜间育苗温控原簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "clerk": {
+          "availability_id": "A016",
+          "description": "书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "case_log": {
+          "availability_id": "A010",
+          "description": "案情记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cook_statement": {
+          "availability_id": "A031",
+          "description": "厨娘口供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cook": {
+          "availability_id": "A029",
+          "description": "厨娘",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "mud_print": {
+          "availability_id": "A022",
+          "description": "花房窗下泥印取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "evidence_box": {
+          "availability_id": "A035",
+          "description": "四格证物匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "mud_report": {
+          "availability_id": "A055",
+          "description": "泥迹同源报告",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A028",
+          "description": "门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "gate_register": {
+          "availability_id": "A032",
+          "description": "门房出入册原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_supplement": {
+          "availability_id": "A056",
+          "description": "车马补查册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "butler": {
+          "availability_id": "A002",
+          "description": "管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "mud_print": {
+          "availability_id": "A022",
+          "description": "花房窗下泥印取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "庄园人员",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "type_evidence": {
+          "availability_id": "A023",
+          "description": "可携带实物和取样载体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_container": {
+          "availability_id": "A024",
+          "description": "证物匣与档案柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "boot_suspect": {
+          "availability_id": "A047",
+          "description": "男仆靴底拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clerk": {
+          "availability_id": "A016",
+          "description": "书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "comparison_note": {
+          "availability_id": "A059",
+          "description": "泥印比对结论文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_paper": {
+          "availability_id": "A033",
+          "description": "可携带正式文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evidence_box": {
+          "availability_id": "A035",
+          "description": "四格证物匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "slot_book": {
+          "availability_id": "A037",
+          "description": "四格证物匣格账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ledger_transcript": {
+          "availability_id": "A034",
+          "description": "出入册誊本纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立案件记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A028",
+          "description": "门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "assistant": {
+          "availability_id": "A020",
+          "description": "取证副手",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "boot_cast_one": {
+          "availability_id": "A041",
+          "description": "花圃第一枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_cast_two": {
+          "availability_id": "A043",
+          "description": "花圃第二枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "soil_sample": {
+          "availability_id": "A042",
+          "description": "花圃土样容器",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_recheck": {
+          "availability_id": "A061",
+          "description": "靴印复核册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "soil_report": {
+          "availability_id": "A062",
+          "description": "泥源复核册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "muddy_clothes": {
+          "availability_id": "A044",
+          "description": "泥污上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clean_clothes": {
+          "availability_id": "A048",
+          "description": "男仆留在仆舍的备用上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clothes_report": {
+          "availability_id": "A063",
+          "description": "衣物尺寸核验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "interview_book": {
+          "availability_id": "A017",
+          "description": "问询记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_supplement": {
+          "availability_id": "A056",
+          "description": "车马补查册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "route_report": {
+          "availability_id": "A064",
+          "description": "男仆行踪核验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "footman": {
+          "availability_id": "A018",
+          "description": "男仆",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "boot_brush": {
+          "availability_id": "A065",
+          "description": "灰堆中被弃的靴刷",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gate_register": {
+          "availability_id": "A032",
+          "description": "门房出入册原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "recheck_note": {
+          "availability_id": "A066",
+          "description": "门房复证册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "desk_drawer": {
+          "availability_id": "A014",
+          "description": "书桌抽屉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_fixture": {
+          "availability_id": "A008",
+          "description": "书房家具与花房门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "reset_note": {
+          "availability_id": "A068",
+          "description": "书房复位册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_log": {
+          "availability_id": "A010",
+          "description": "案情记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "butler": {
+          "availability_id": "A002",
+          "description": "管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "庄园人员",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "clerk": {
+          "availability_id": "A016",
+          "description": "书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "comparison_note": {
+          "availability_id": "A059",
+          "description": "泥印比对结论文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_paper": {
+          "availability_id": "A033",
+          "description": "可携带正式文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_container": {
+          "availability_id": "A024",
+          "description": "证物匣与档案柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "footman": {
+          "availability_id": "A018",
+          "description": "男仆",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "confront_note": {
+          "availability_id": "A070",
+          "description": "对质记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立案件记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_log": {
+          "availability_id": "A010",
+          "description": "案情记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "interview_book": {
+          "availability_id": "A017",
+          "description": "问询记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "silver_ink_box": {
+          "availability_id": "A005",
+          "description": "失窃的银墨水盒",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_ink_box_type": {
+          "availability_id": "A007",
+          "description": "银墨水盒",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_fixture": {
+          "availability_id": "A008",
+          "description": "书房家具与花房门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "flower_search": {
+          "availability_id": "A072",
+          "description": "花房搜查册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "study_desk": {
+          "availability_id": "A006",
+          "description": "书房书桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "unseal_note": {
+          "availability_id": "A074",
+          "description": "书房解禁册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evidence_box": {
+          "availability_id": "A035",
+          "description": "四格证物匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "assistant": {
+          "availability_id": "A020",
+          "description": "取证副手",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "muddy_clothes": {
+          "availability_id": "A044",
+          "description": "泥污上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "mud_print": {
+          "availability_id": "A022",
+          "description": "花房窗下泥印取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_evidence": {
+          "availability_id": "A023",
+          "description": "可携带实物和取样载体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clothes_recheck": {
+          "availability_id": "A075",
+          "description": "衣物泥源复核册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A028",
+          "description": "门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "gate_register": {
+          "availability_id": "A032",
+          "description": "门房出入册原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "penalty_note": {
+          "availability_id": "A076",
+          "description": "责罚议定呈报文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "butler": {
+          "availability_id": "A002",
+          "description": "管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "evidence_box": {
+          "availability_id": "A035",
+          "description": "四格证物匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "mud_print": {
+          "availability_id": "A022",
+          "description": "花房窗下泥印取样载片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ledger_transcript": {
+          "availability_id": "A034",
+          "description": "出入册誊本纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "comparison_note": {
+          "availability_id": "A059",
+          "description": "泥印比对结论文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "slot_book": {
+          "availability_id": "A037",
+          "description": "四格证物匣格账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "庄园人员",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "type_container": {
+          "availability_id": "A024",
+          "description": "证物匣与档案柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "clerk": {
+          "availability_id": "A016",
+          "description": "书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "type_evidence": {
+          "availability_id": "A023",
+          "description": "可携带实物和取样载体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_paper": {
+          "availability_id": "A033",
+          "description": "可携带正式文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A028",
+          "description": "门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立案件记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "count_note": {
+          "availability_id": "A077",
+          "description": "证物清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_log": {
+          "availability_id": "A010",
+          "description": "案情记录簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gardener": {
+          "availability_id": "A049",
+          "description": "园丁",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "assistant": {
+          "availability_id": "A020",
+          "description": "取证副手",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "muddy_clothes": {
+          "availability_id": "A044",
+          "description": "泥污上衣",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_cast_one": {
+          "availability_id": "A041",
+          "description": "花圃第一枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_cast_two": {
+          "availability_id": "A043",
+          "description": "花圃第二枚靴印拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "boot_suspect": {
+          "availability_id": "A047",
+          "description": "男仆靴底拓样纸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "flower_key": {
+          "availability_id": "A051",
+          "description": "花房钥匙",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "type_key_type": {
+          "availability_id": "A053",
+          "description": "花房实物钥匙",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "archive_cabinet": {
+          "availability_id": "A078",
+          "description": "档案室物证柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "key_note": {
+          "availability_id": "A079",
+          "description": "钥匙归还册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_register": {
+          "availability_id": "A032",
+          "description": "门房出入册原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "notice": {
+          "availability_id": "A080",
+          "description": "三人排除公告",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "closing_note": {
+          "availability_id": "A081",
+          "description": "结案文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  }
+}

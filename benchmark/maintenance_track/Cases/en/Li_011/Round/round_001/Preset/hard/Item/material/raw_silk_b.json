@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Shop B four-dan raw silk cargo bundle",
+  "holder": {
+    "id": "silk_shop_b",
+    "kind": "second_level_graph"
+  },
+  "id": "raw_silk_b",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Shop B four-dan raw silk cargo bundle",
+  "properties": {
+    "category": "material",
+    "name": "Shop B four-dan raw silk cargo bundle",
+    "unit": "dan"
+  },
+  "state": {
+    "amount": 4,
+    "covered": false,
+    "finish": "Raw silk",
+    "process": "Raw silk",
+    "purchased": false,
+    "quality": "Raw material"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Grain sacks of the grain depot in Old Granary Lane",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "grain_bags",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Grain depot sacks",
+  "properties": {
+    "category": "supply",
+    "name": "Grain depot sacks"
+  },
+  "state": {
+    "quantity": 120,
+    "unit": "bags"
+  },
+  "type": "item_instance"
+}

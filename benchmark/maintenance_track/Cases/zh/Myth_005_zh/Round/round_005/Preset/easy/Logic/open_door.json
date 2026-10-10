@@ -1,0 +1,11 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "open_door",
+  "name": "重新开启询问室门",
+  "description": "人在对应 Connection 端点一侧实际打开已结束隔离的询问室门，只恢复该门通行，不移动人员。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "门边操作者"},
+    "target": {"value_type": "connection_ref", "nullable": false, "description": "该门的真实 Connection"}
+  },
+  "write": {"target_kind": "connection", "target_id": "$target", "path": "state.enterable", "value": true}
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/harbor_quay.json",
+  "description": "Fixed quay wall and boarding platform in front of the waiting shelter, fitted with bollards, fenders and a rope-hoist berth; pedestrians arrive along the shore road and board via the boat's gangway, and boats leave through the inner-harbor berth lane",
+  "id": "wharf",
+  "kind": "graph",
+  "name": "Inner-Harbor Wharf",
+  "parent_id": "harbor",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "dock",
+  "type": "second_level_graph_meta"
+}

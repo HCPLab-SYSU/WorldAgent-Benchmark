@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "First diesel drum on the loading dock",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "drum_one",
+  "item_type_id": "fuel",
+  "kind": "item",
+  "name": "First diesel drum",
+  "properties": {
+    "name": "First diesel drum"
+  },
+  "state": {
+    "amount": 20
+  },
+  "type": "item_instance"
+}

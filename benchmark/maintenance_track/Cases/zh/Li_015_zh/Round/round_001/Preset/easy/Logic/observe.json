@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe",
+  "name": "在所在地点实地观察或复核",
+  "description": "在所在地点实地观察或复核；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "观察者"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "观察者真实所在的地块"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次观察目标与明确观察范围"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

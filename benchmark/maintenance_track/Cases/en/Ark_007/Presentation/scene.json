@@ -1,0 +1,128 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "alarm_console": {
+          "asset_path": "Assets/objects/Ark/archive_alarm.json",
+          "availability_id": "A009",
+          "description": "Tower Alarm Console"
+        },
+        "clean_filter": {
+          "asset_path": "Assets/objects/Ark/archive_filter_new.json",
+          "availability_id": "A016",
+          "description": "Clean Filter Cartridge"
+        },
+        "devices": {
+          "asset_path": "Assets/objects/Ark/archive_device.json",
+          "availability_id": "A002",
+          "description": "Separate station-device category"
+        },
+        "east_shutter": {
+          "asset_path": "Assets/objects/Ark/archive_shutter.json",
+          "availability_id": "A011",
+          "description": "East Shutter"
+        },
+        "glass_negatives": {
+          "asset_path": "Assets/objects/Ark/archive_negatives.json",
+          "availability_id": "A015",
+          "description": "Sole Original Glass Negatives Box"
+        },
+        "old_filter": {
+          "asset_path": "Assets/objects/Ark/archive_filter_old.json",
+          "availability_id": "A013",
+          "description": "Old Filter Frame"
+        },
+        "original_ledger": {
+          "asset_path": "Assets/objects/Ark/archive_ledger.json",
+          "availability_id": "A014",
+          "description": "Sole Original Tidal Ledger"
+        },
+        "records": {
+          "asset_path": "Assets/objects/Ark/archive_record.json",
+          "availability_id": "A003",
+          "description": "Archivable media category"
+        },
+        "staff": {
+          "asset_path": "Assets/objects/Ark/archive_crew.json",
+          "availability_id": "A001",
+          "description": "Archive station staff category"
+        },
+        "ventilator": {
+          "asset_path": "Assets/objects/Ark/archive_ventilator.json",
+          "availability_id": "A012",
+          "description": "Ventilator and filter seat"
+        },
+        "west_shutter": {
+          "asset_path": "Assets/objects/Ark/archive_shutter.json",
+          "availability_id": "A010",
+          "description": "West Shutter"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "east_cooler": {
+          "asset_path": "Assets/objects/Ark/archive_cooler.json",
+          "availability_id": "A029",
+          "description": "East Cooler"
+        },
+        "east_toolkit": {
+          "asset_path": "Assets/objects/Ark/archive_device.json",
+          "availability_id": "A059",
+          "description": "Mian's separate toolkit"
+        },
+        "west_cooler": {
+          "asset_path": "Assets/objects/Ark/archive_cooler.json",
+          "availability_id": "A028",
+          "description": "West Cooler"
+        },
+        "west_toolkit": {
+          "asset_path": "Assets/objects/Ark/archive_device.json",
+          "availability_id": "A058",
+          "description": "Koen's separate toolkit"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "public_copy": {
+          "asset_path": "Assets/objects/Ark/archive_copy.json",
+          "availability_id": "A038",
+          "description": "Separate Scan Medium"
+        },
+        "storage_cabinet": {
+          "asset_path": "Assets/objects/Ark/archive_cabinet.json",
+          "availability_id": "A039",
+          "description": "Vault Archive Cabinet"
+        },
+        "testimony": {
+          "asset_path": "Assets/objects/Ark/archive_testimony.json",
+          "availability_id": "A037",
+          "description": "Testimony Book"
+        },
+        "witness_heri": {
+          "asset_path": "Assets/objects/Ark/archive_witness.json",
+          "availability_id": "A035",
+          "description": "Witness Heri"
+        },
+        "witness_noan": {
+          "asset_path": "Assets/objects/Ark/archive_witness.json",
+          "availability_id": "A036",
+          "description": "Witness Noan"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "broadcast": {
+          "asset_path": "Assets/objects/Ark/archive_broadcast.json",
+          "availability_id": "A051",
+          "description": "Reading Room Broadcast Terminal"
+        }
+      }
+    }
+  },
+  "title": "The Originals in the Ash"
+}

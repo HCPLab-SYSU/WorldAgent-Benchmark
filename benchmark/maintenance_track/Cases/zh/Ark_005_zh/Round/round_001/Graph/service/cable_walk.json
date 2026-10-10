@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cable_walk",
+  "parent_id": "service",
+  "name": "机房前路",
+  "description": "交接厅至配电间的维修支路",
+  "q": 2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

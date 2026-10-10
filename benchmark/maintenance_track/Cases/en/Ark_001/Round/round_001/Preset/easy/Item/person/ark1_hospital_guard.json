@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "The security guard who stops vehicles and directs parking",
+  "holder": {
+    "id": "hospital_front",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_hospital_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "security guard at the hospital entrance",
+  "properties": {
+    "name": "security guard at the hospital entrance",
+    "role": "The security guard who stops vehicles and directs parking"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

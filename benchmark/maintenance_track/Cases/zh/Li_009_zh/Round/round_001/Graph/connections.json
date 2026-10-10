@@ -1,0 +1,176 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "willow_manor_graph",
+  "connections": {
+    "gate_house_gate_lane": {
+      "id": "gate_house_gate_lane",
+      "a_id": "gate_house",
+      "b_id": "gate_lane",
+      "form": "path",
+      "name": "gate_house 至 gate_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_lane_hall_entry": {
+      "id": "gate_lane_hall_entry",
+      "a_id": "gate_lane",
+      "b_id": "hall_entry",
+      "form": "path",
+      "name": "gate_lane 至 hall_entry",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_entry_manor_hall": {
+      "id": "hall_entry_manor_hall",
+      "a_id": "hall_entry",
+      "b_id": "manor_hall",
+      "form": "path",
+      "name": "hall_entry 至 manor_hall",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_entry_maids_lane": {
+      "id": "hall_entry_maids_lane",
+      "a_id": "hall_entry",
+      "b_id": "maids_lane",
+      "form": "path",
+      "name": "hall_entry 至 maids_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "maids_lane_maids_room": {
+      "id": "maids_lane_maids_room",
+      "a_id": "maids_lane",
+      "b_id": "maids_room",
+      "form": "path",
+      "name": "maids_lane 至 maids_room",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "manor_hall_study_lane": {
+      "id": "manor_hall_study_lane",
+      "a_id": "manor_hall",
+      "b_id": "study_lane",
+      "form": "path",
+      "name": "manor_hall 至 study_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "study_lane_study_entry": {
+      "id": "study_lane_study_entry",
+      "a_id": "study_lane",
+      "b_id": "study_entry",
+      "form": "path",
+      "name": "study_lane 至 study_entry",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "study_entry_study": {
+      "id": "study_entry_study",
+      "a_id": "study_entry",
+      "b_id": "study",
+      "form": "path",
+      "name": "study_entry 至 study",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "study_lane_corridor": {
+      "id": "study_lane_corridor",
+      "a_id": "study_lane",
+      "b_id": "corridor",
+      "form": "path",
+      "name": "study_lane 至 corridor",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_flower_lane": {
+      "id": "corridor_flower_lane",
+      "a_id": "corridor",
+      "b_id": "flower_lane",
+      "form": "path",
+      "name": "corridor 至 flower_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "flower_lane_flower_gate": {
+      "id": "flower_lane_flower_gate",
+      "a_id": "flower_lane",
+      "b_id": "flower_gate",
+      "form": "path",
+      "name": "flower_lane 至 flower_gate",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "flower_gate_flower_window": {
+      "id": "flower_gate_flower_window",
+      "a_id": "flower_gate",
+      "b_id": "flower_window",
+      "form": "path",
+      "name": "flower_gate 至 flower_window",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "flower_window_flower_dark": {
+      "id": "flower_window_flower_dark",
+      "a_id": "flower_window",
+      "b_id": "flower_dark",
+      "form": "path",
+      "name": "flower_window 至 flower_dark",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

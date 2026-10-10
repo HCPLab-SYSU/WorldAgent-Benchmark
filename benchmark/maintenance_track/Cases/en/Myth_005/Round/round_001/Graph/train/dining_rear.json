@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "Leads to the baggage car vestibule",
+  "id": "dining_rear",
+  "kind": "graph",
+  "name": "Dining rear platform",
+  "parent_id": "train",
+  "q": 10,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

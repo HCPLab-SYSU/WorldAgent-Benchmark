@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "assessment_officer",
+  "item_type_id": "person",
+  "name": "复工评估员",
+  "description": "复工评估员；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "assess_office"
+  },
+  "properties": {
+    "name": "复工评估员",
+    "role": "复工评估员",
+    "count": 1
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

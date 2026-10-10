@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "Covered cataloguing workshop; the case bench can separately lay out the certificate, the case board and the four original reports, plus a writing surface for the four new cards, so that Ding Xi, Qi Xu and the two card writers work in the same room; the physical samples stay in the cold-light room",
+  "id": "catalogue",
+  "kind": "graph",
+  "name": "Cataloguing Room",
+  "parent_id": "court",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

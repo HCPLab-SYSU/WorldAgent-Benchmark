@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "marker_row_kit",
+  "item_type_id": "fixture",
+  "name": "前行路标",
+  "description": "前行路标；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "前行路标"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "marker_row"
+  }
+}

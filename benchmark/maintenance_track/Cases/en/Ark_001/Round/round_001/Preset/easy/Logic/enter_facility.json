@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A character who has already arrived at the facility's location actually enters the facility's accommodating space. Only changes holder of the character; does not automatically complete spatial movement along the way, medical treatment, or gaining control of the facility.",
+  "id": "enter_facility",
+  "kind": "logic",
+  "name": "Enter the interior of an arrived facility",
+  "trigger_inputs": {
+    "container": {
+      "description": "The facility actually arrived at and allowed to enter",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The character entering the facility",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

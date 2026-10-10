@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "连接检修区域与控制室的辅助通道，不新增评分事件。",
+  "id": "control_corridor",
+  "kind": "graph",
+  "name": "控制室外通道",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

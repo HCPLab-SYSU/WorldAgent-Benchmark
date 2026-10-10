@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gate_receipt",
+  "item_type_id": "record",
+  "name": "门房收条",
+  "description": "叶松提供的当事人材料，原读数十八点零九分至二十九分；原数须保留，尚未独立校时",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "门房收条",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ye"
+  }
+}

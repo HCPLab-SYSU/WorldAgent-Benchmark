@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "ward pillar on the east side of the seal room",
+  "holder": {
+    "id": "ward_east",
+    "kind": "second_level_graph"
+  },
+  "id": "ward_pillar_east",
+  "item_type_id": "ward",
+  "kind": "item",
+  "name": "East Ward Pillar",
+  "properties": {
+    "name": "East Ward Pillar"
+  },
+  "state": {
+    "status": "down"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Continuous corridor from the east side of the cloth inspection bench to the archive room and the utensil rack",
+  "id": "east_passage",
+  "kind": "graph",
+  "name": "East Corridor",
+  "parent_id": "weaving_hall",
+  "q": 6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "aisle"
+  ],
+  "terrain": "indoor",
+  "type": "second_level_graph_meta"
+}

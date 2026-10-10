@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Open a crevasse or climb cell after rope installation; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "open_crossing",
+  "kind": "logic",
+  "name": "Open a crevasse or climb cell after rope installation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Executor at the corresponding work site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single passage object being opened/closed",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$target",
+    "target_kind": "second_level_graph",
+    "value": true
+  }
+}

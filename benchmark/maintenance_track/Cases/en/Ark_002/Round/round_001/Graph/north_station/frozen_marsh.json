@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "frozen_marsh",
+  "parent_id": "north_station",
+  "name": "Frozen Marsh",
+  "description": "Mud hollow under thin ice, cannot be crossed",
+  "q": 0,
+  "r": 3,
+  "terrain": "ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/medical_case.json",
+  "description": "wreck medical kit; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "wreck_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "wreck_medkit",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "wreck medical kit",
+  "properties": {
+    "name": "wreck medical kit"
+  },
+  "state": {
+    "phase": "available",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

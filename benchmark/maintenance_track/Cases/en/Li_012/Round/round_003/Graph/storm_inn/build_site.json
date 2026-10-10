@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "row-building construction site; the physical object is located in this cell",
+  "id": "build_site",
+  "kind": "graph",
+  "name": "row-building construction site",
+  "parent_id": "storm_inn",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

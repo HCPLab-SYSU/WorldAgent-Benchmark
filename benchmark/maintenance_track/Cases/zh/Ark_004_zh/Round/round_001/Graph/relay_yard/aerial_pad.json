@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "aerial_pad",
+  "parent_id": "relay_yard",
+  "name": "天线台座",
+  "description": "维修台东侧的中继天线和接地端",
+  "q": 5,
+  "r": 2,
+  "terrain": "tower",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

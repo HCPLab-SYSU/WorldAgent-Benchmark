@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "extract_sheet",
+  "name": "从夹层取出原有纸页",
+  "description": "从已经打开的夹层取出同一原有纸页，由取出者本人持有，不顺带把纸放到另一承载者，不复制或鉴真。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际取出并持有者"
+    },
+    "container": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已经打开的原夹层载体"
+    },
+    "sheet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "夹层原有纸页"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$sheet",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

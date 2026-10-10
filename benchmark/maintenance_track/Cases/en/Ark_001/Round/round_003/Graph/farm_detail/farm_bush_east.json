@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "The location where a still-usable radio with a locked frequency can be found.",
+  "id": "farm_bush_east",
+  "kind": "graph",
+  "name": "Shrubs east of the explosion site",
+  "parent_id": "farm_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "bush",
+  "type": "second_level_graph_meta"
+}

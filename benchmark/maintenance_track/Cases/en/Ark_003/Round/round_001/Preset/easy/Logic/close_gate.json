@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Close the specified single gate via the control linkage; does not replace the action on any other gate",
+  "id": "close_gate",
+  "kind": "logic",
+  "name": "Close the gate",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "The gate closed this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.open",
+    "target_id": "$gate",
+    "target_kind": "item",
+    "value": false
+  }
+}

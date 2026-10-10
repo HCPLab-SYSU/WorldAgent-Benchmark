@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "horizontal receiving position on the understage front side, the endpoint of the rear line's front-of-house setting; not the same place as the upper display stage; personnel may enter from the side-stage stair bottom",
+  "id": "front_side_port",
+  "kind": "graph",
+  "name": "front side-port receiving position",
+  "parent_id": "understage",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "front_track"
+  ],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

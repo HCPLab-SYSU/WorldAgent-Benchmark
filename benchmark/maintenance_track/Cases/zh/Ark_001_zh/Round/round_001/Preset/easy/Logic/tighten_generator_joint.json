@@ -1,0 +1,15 @@
+{
+  "description": "技工拧紧三号机组冷却接头螺栓，解除渗漏。",
+  "id": "tighten_generator_joint",
+  "kind": "logic",
+  "name": "拧紧三号机组接头",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.joint_leaking",
+    "target_id": "generator_3",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

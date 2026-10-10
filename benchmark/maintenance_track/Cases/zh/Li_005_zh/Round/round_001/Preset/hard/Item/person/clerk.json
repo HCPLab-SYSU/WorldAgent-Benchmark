@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clerk",
+  "item_type_id": "person",
+  "name": "中军书记",
+  "description": "中军书记；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": "中军书记"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "staff_desk"
+  }
+}

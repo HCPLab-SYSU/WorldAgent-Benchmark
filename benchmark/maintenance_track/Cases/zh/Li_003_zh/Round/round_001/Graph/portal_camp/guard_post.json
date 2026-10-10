@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guard_post",
+  "parent_id": "portal_camp",
+  "name": "警戒哨",
+  "description": "洞口警戒哨与拒马位",
+  "q": 1,
+  "r": 0,
+  "terrain": "mountain",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

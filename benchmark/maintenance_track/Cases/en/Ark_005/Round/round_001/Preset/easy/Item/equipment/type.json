@@ -1,0 +1,33 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_equipment.json",
+  "description": "The equipment's own work phase, open/closed and inspection state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "equipment",
+  "kind": "item",
+  "name": "Greenhouse Equipment",
+  "properties": {},
+  "state": {
+    "checked": {
+      "description": "Whether the workable-inspection result has been registered; the inspection trigger itself does not change this field",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "open": {
+      "description": "Whether a switch device such as a valve is currently open",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "phase": {
+      "description": "Current work phase of the equipment",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

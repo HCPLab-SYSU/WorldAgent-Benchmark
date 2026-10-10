@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tiya",
+  "item_type_id": "person",
+  "name": "缇雅",
+  "description": "负责原件清点查阅和最终交接的档案员",
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "properties": {
+    "purpose": "负责原件清点查阅和最终交接的档案员"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reception"
+  }
+}

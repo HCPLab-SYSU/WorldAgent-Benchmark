@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Based on the beacon assessment, the control tower changes tomorrow's main attack direction from the outskirts to the Chernobog mobile engine maintenance area; actually write this content into the record.",
+  "id": "redirect_search_to_engine",
+  "kind": "logic",
+  "name": "The control tower adjusts the main attack direction",
+  "trigger_inputs": {
+    "staff": {
+      "description": "Control Tower Staff Officer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "engine_direction_order",
+    "target_kind": "item",
+    "value": "Based on the beacon assessment, tomorrow's main attack direction is changed to the Chernobog mobile engine maintenance area"
+  }
+}

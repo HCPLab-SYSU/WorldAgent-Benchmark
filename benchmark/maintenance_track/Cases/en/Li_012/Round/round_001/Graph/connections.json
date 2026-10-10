@@ -1,0 +1,215 @@
+{
+  "connections": {
+    "counter__room_lane": {
+      "a_id": "counter",
+      "b_id": "room_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "counter__room_lane",
+      "name": "counter to room_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_hall__counter": {
+      "a_id": "dining_hall",
+      "b_id": "counter",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "dining_hall__counter",
+      "name": "dining_hall to counter",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_hall__hall_east": {
+      "a_id": "dining_hall",
+      "b_id": "hall_east",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "dining_hall__hall_east",
+      "name": "dining_hall to hall_east",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_hall__table1": {
+      "a_id": "dining_hall",
+      "b_id": "table1",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "dining_hall__table1",
+      "name": "dining_hall to table1",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_hall__table2": {
+      "a_id": "dining_hall",
+      "b_id": "table2",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "dining_hall__table2",
+      "name": "dining_hall to table2",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_hall__table3": {
+      "a_id": "dining_hall",
+      "b_id": "table3",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "dining_hall__table3",
+      "name": "dining_hall to table3",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_lane__dining_hall": {
+      "a_id": "entry_lane",
+      "b_id": "dining_hall",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "entry_lane__dining_hall",
+      "name": "entry_lane to dining_hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_threshold": {
+      "a_id": "porch",
+      "b_id": "inn_gate",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "gate_threshold",
+      "name": "porch to inn_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_east__kitchen_entry": {
+      "a_id": "hall_east",
+      "b_id": "kitchen_entry",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "hall_east__kitchen_entry",
+      "name": "hall_east to kitchen_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inn_gate__entry_lane": {
+      "a_id": "inn_gate",
+      "b_id": "entry_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "inn_gate__entry_lane",
+      "name": "inn_gate to entry_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen__wood_lane": {
+      "a_id": "kitchen",
+      "b_id": "wood_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "kitchen__wood_lane",
+      "name": "kitchen to wood_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_entry__kitchen": {
+      "a_id": "kitchen_entry",
+      "b_id": "kitchen",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "kitchen_entry__kitchen",
+      "name": "kitchen_entry to kitchen",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "road_near__porch": {
+      "a_id": "road_near",
+      "b_id": "porch",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "road_near__porch",
+      "name": "road_near to porch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "road_outer__road_near": {
+      "a_id": "road_outer",
+      "b_id": "road_near",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "road_outer__road_near",
+      "name": "road_outer to road_near",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_lane__common_room": {
+      "a_id": "room_lane",
+      "b_id": "common_room",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "room_lane__common_room",
+      "name": "room_lane to common_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wood_lane__wood_shed": {
+      "a_id": "wood_lane",
+      "b_id": "wood_shed",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "wood_lane__wood_shed",
+      "name": "wood_lane to wood_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "storm_inn_graph",
+  "type": "graph_connections"
+}

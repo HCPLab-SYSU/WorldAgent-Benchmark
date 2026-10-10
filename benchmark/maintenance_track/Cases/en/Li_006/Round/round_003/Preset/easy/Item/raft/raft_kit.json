@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "Actual ferry raft group; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "ferry_raft",
+    "kind": "second_level_graph"
+  },
+  "id": "raft_kit",
+  "item_type_id": "raft",
+  "kind": "item",
+  "name": "Actual ferry raft group",
+  "properties": {
+    "capacity": 24,
+    "name": "Actual ferry raft group"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

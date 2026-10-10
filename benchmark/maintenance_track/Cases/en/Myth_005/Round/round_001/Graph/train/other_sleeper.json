@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "Private compartments not permitted to enter; not used as a detour",
+  "id": "other_sleeper",
+  "kind": "graph",
+  "name": "Other passengers' compartments",
+  "parent_id": "train",
+  "q": -5,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

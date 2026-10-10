@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Personnel and fixed-member teams; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy",
+      "raft",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Personnel and fixed-member teams",
+  "properties": {
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "captive": {
+      "description": "real captive; not replaced by a record",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "health": {
+      "description": "real health; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

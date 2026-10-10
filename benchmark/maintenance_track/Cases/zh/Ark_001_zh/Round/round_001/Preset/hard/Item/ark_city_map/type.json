@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "id": "ark_city_map",
+  "kind": "item",
+  "type": "item_type",
+  "name": "可标注的实物地图",
+  "description": "具有独立折叠状态和持久文字图形注记的实物地图，不充当事件成功账本。",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "equipment"
+    ]
+  },
+  "properties": {
+    "name": {
+      "description": "地图名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "地图实际用途",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "unfolded": {
+      "description": "地图是否已摊开",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "annotation": {
+      "description": "实际写在地图上的注记文字",
+      "nullable": false,
+      "value_type": "string"
+    }
+  }
+}

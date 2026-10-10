@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "封住灵脉洞口的石障",
+  "holder": {
+    "id": "spirit_mine_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_barrier",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "洞口石障",
+  "properties": {
+    "name": "洞口石障"
+  },
+  "state": {
+    "phase": "未破",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

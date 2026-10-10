@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the shelter capacity Type in case Li_002",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "shelter_capacity",
+  "kind": "item",
+  "name": "shelter_capacity",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "registered_count": {
+      "description": "registered count",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

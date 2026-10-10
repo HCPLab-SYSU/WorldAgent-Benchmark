@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Side-Camp Feint Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "ford_stack",
+    "kind": "second_level_graph"
+  },
+  "id": "feint_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Side-Camp Feint Team",
+  "properties": {
+    "name": "Side-Camp Feint Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

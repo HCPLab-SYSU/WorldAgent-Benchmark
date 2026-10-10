@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "二号面渣土堆场（容量 20 车）",
+  "holder": {
+    "id": "muck_heap_two",
+    "kind": "second_level_graph"
+  },
+  "id": "muck_heap_two_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "二号渣场",
+  "properties": {
+    "category": "site",
+    "name": "二号渣场"
+  },
+  "state": {
+    "capacity": 20,
+    "status": "空",
+    "registered_count": 0,
+    "cycle_advance": null
+  },
+  "type": "item_instance"
+}

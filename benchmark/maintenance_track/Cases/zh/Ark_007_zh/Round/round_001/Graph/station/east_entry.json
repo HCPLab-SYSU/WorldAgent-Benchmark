@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_entry",
+  "parent_id": "station",
+  "name": "东入口",
+  "description": "从东庭进入观测站的另一独立门口",
+  "q": 3,
+  "r": -1,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

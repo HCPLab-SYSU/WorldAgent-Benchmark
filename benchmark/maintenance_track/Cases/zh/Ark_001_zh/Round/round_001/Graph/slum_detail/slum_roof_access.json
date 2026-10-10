@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "旧住宅高台之间的接近路线，不是后轮两栋危楼的狙击楼顶。",
+  "id": "slum_roof_access",
+  "kind": "graph",
+  "name": "北部高台通路",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "爆炸点周围两公里警戒范围的南侧表达。",
+  "id": "farm_cordon_south",
+  "kind": "graph",
+  "name": "爆炸点外围南侧警戒区",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "scope:two_km"
+  ],
+  "terrain": "perimeter",
+  "type": "second_level_graph_meta"
+}

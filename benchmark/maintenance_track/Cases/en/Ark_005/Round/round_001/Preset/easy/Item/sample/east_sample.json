@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+  "description": "The original east sample tube handled by White Leaf",
+  "holder": {
+    "id": "white_leaf",
+    "kind": "item"
+  },
+  "id": "east_sample",
+  "item_type_id": "sample",
+  "kind": "item",
+  "name": "East Air Sample Tube",
+  "properties": {
+    "source": "East Old Bed"
+  },
+  "state": {
+    "collected": false,
+    "result": "unknown"
+  },
+  "type": "item_instance"
+}

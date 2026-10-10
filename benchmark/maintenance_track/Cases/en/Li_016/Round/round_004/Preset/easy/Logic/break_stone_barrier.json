@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "break the actual stone barrier with the talisman outside the cave; implements only this single-path write and does not replace arrival or other stages",
+  "id": "break_stone_barrier",
+  "kind": "logic",
+  "name": "break the actual stone barrier with the talisman outside the cave",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "broken"
+  }
+}

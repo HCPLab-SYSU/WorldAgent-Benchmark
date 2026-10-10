@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rain_garden",
+  "parent_id": "hall",
+  "name": "下凹雨水花池",
+  "description": "分隔前厅与维护石径的蓄水地面",
+  "q": -1,
+  "r": 3,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

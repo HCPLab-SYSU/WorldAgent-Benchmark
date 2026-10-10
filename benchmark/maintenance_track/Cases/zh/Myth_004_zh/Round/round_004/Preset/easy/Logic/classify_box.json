@@ -1,0 +1,46 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "classify_box",
+  "name": "交叉两项条件鉴别配方",
+  "description": "将同一铜扣盒的两份实际报告与证书求交集，把唯一配方连同两条件交集理由写成完整鉴别认识；不改变盒内物，也不制造原始观察或报告",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际推理者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "要鉴别的固定铜扣盒"
+    },
+    "pattern_report": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有透射报告"
+    },
+    "colour_report": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有冷光报告"
+    },
+    "certificate": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "制造方分类证书"
+    },
+    "identification": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "写入的完整鉴别记录，包含铜扣身份、两项实测条件、候选交集及唯一配方；不能只填配方名称或用剩余法省略本盒理由"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.known_kind",
+    "value": "$identification"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "muddy garden lane beside the gallery running toward the servant row",
+  "id": "garden_lane",
+  "kind": "graph",
+  "name": "Garden Lane",
+  "parent_id": "moor_estate",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "mud_path"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

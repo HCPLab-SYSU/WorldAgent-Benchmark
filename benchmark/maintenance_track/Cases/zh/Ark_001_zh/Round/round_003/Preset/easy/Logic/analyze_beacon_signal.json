@@ -1,0 +1,26 @@
+{
+  "description": "工程兵检查无线电锁定的整合惯用波段和三秒杂音，判断为加密信标启动信号；实际把本次内容写入记录。",
+  "id": "analyze_beacon_signal",
+  "kind": "logic",
+  "name": "识别加密信标启动信号",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "实际识别的工程兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "已发现的无线电",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "beacon_analysis",
+    "target_kind": "item",
+    "value": "无线电锁定整合惯用波段，三秒杂音被判断为加密信标启动信号"
+  },
+  "asset_path": null
+}

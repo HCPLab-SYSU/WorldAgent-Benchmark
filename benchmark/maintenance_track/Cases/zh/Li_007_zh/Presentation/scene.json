@@ -1,0 +1,287 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "butler": {
+          "availability_id": "A016",
+          "description": "雾灯庄园的管家",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "case_register": {
+          "availability_id": "A026",
+          "description": "侦探登记案件结论的单一册簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "detective": {
+          "availability_id": "A014",
+          "description": "受伯爵之邀勘查失窃案的侦探",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "earl": {
+          "availability_id": "A015",
+          "description": "雾灯庄园的主人",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "earl_briefing": {
+          "availability_id": "A027",
+          "description": "向老伯爵通报结论的记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evidence_locker": {
+          "availability_id": "A024",
+          "description": "书房外廊建立的证物柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "gardener": {
+          "availability_id": "A018",
+          "description": "雾灯庄园的园丁",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "gatekeeper": {
+          "availability_id": "A019",
+          "description": "雾灯庄园的门房",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "jewel_box": {
+          "availability_id": "A021",
+          "description": "书房内存放传家怀表的首饰匣",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "key_ring": {
+          "availability_id": "A022",
+          "description": "书房的钥匙串，含备用钥匙",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "mud_cast": {
+          "availability_id": "A023",
+          "description": "书房窗台提取的泥印拓样",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "nephew": {
+          "availability_id": "A017",
+          "description": "伯爵的侄子",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "pawn_ticket": {
+          "availability_id": "A025",
+          "description": "在侄子窗台外扣得的半张当票",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "watchman": {
+          "availability_id": "A020",
+          "description": "案发夜的值夜人",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "duty_log": {
+          "availability_id": "A034",
+          "description": "门房值夜更档",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_person": {
+          "availability_id": "A028",
+          "description": "Type person；人物类别，Type identity 为 person；表达身份、holder 位置、knowledge、watching、restrained、summoned、ambush 与 ready 状态",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "type_evidence": {
+          "availability_id": "A029",
+          "description": "Type evidence；证物类别，Type identity 为 evidence；表达名称、content、cataloged、sealed 及必须的 holder，身形记录、住宿条与勘验拓样仍是这一类原证",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_case_register": {
+          "availability_id": "A030",
+          "description": "Type case_register；案件原始卷宗册独立类别，Type identity 为 case_register；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_fixture": {
+          "availability_id": "A031",
+          "description": "Type fixture；设施类别，Type identity 为 fixture；表达名称、status、sealed 及地块 holder",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_earl_briefing": {
+          "availability_id": "A035",
+          "description": "Type earl_briefing；伯爵通报录独立类别，Type identity 为 earl_briefing；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_duty_log": {
+          "availability_id": "A036",
+          "description": "Type duty_log；门房值夜更档独立类别，Type identity 为 duty_log；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "cellar_store": {
+          "availability_id": "A054",
+          "description": "库房锁具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "estate_openings": {
+          "availability_id": "A050",
+          "description": "书房门窗锁具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "side_gate_latch": {
+          "availability_id": "A055",
+          "description": "门房侧门锁具与门闩",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cellar_lock": {
+          "availability_id": "A056",
+          "description": "酒窖锁具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "footprint_record": {
+          "availability_id": "A053",
+          "description": "足迹追踪登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "garden_cast": {
+          "availability_id": "A048",
+          "description": "在园径复取的第二组泥印拓样",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "inquiry_letter": {
+          "availability_id": "A051",
+          "description": "侄子行踪查询函",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "key_wear_record": {
+          "availability_id": "A052",
+          "description": "钥匙磨损检查记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "watchman_statement": {
+          "availability_id": "A049",
+          "description": "值夜人二次证词记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_inquiry_letter": {
+          "availability_id": "A057",
+          "description": "Type inquiry_letter；客栈查证函独立类别，Type identity 为 inquiry_letter；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_watchman_statement": {
+          "availability_id": "A058",
+          "description": "Type watchman_statement；值夜人补充证词独立类别，Type identity 为 watchman_statement；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "brass_token": {
+          "availability_id": "A080",
+          "description": "黑影惊逃时遗落的门房铜钥匙牌",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "fence": {
+          "availability_id": "A075",
+          "description": "赌坊的窝赃人",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "figure_record": {
+          "availability_id": "A079",
+          "description": "银器间夜间监视记下的身形记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inn_note": {
+          "availability_id": "A081",
+          "description": "侄子呈送的镇客栈住宿条，系伪造",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "innkeeper": {
+          "availability_id": "A076",
+          "description": "镇客栈的掌柜",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "patrol": {
+          "availability_id": "A077",
+          "description": "庄园巡役",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "pawnbroker": {
+          "availability_id": "A074",
+          "description": "灰阜镇当铺的掌柜",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "silver_room": {
+          "availability_id": "A082",
+          "description": "庄园存放银器的房间",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "silver_set": {
+          "availability_id": "A078",
+          "description": "庄园的银器",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_valuable": {
+          "availability_id": "A060",
+          "description": "Type valuable；财物类别，Type identity 为 valuable；表达名称、verified、sealed 与 holder，怀表、钱袋及银器属于本类",
+          "asset_path": "Assets/objects/Li/chest.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "bribe_purse": {
+          "availability_id": "A095",
+          "description": "门房住所搜出的收买钱袋",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "gatekeeper_trail_record": {
+          "availability_id": "A098",
+          "description": "门房行踪往来记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "house_search_record": {
+          "availability_id": "A096",
+          "description": "门房住所搜查记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "stakeout_record": {
+          "availability_id": "A097",
+          "description": "赌坊布控记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pocket_watch": {
+          "availability_id": "A087",
+          "description": "窝赃人实际持有的传家怀表",
+          "asset_path": "Assets/objects/Li/watch.json"
+        },
+        "type_house_search_record": {
+          "availability_id": "A101",
+          "description": "Type house_search_record；住所搜查记录独立类别，Type identity 为 house_search_record；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_stakeout_record": {
+          "availability_id": "A102",
+          "description": "Type stakeout_record；赌坊布控记录独立类别，Type identity 为 stakeout_record；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_gatekeeper_trail_record": {
+          "availability_id": "A103",
+          "description": "Type gatekeeper_trail_record；门房行踪往来记录独立类别，Type identity 为 gatekeeper_trail_record；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "case_file": {
+          "availability_id": "A114",
+          "description": "结案登记的卷宗",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_case_file": {
+          "availability_id": "A118",
+          "description": "Type case_file；结案卷宗独立类别，Type identity 为 case_file；properties.name，state.content 与 state.sealed，必有 holder，可位于地块、人物或设施内；不以通用案件记录类覆盖其他独立 Type",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "雾灯庄园"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把诱局假消息的放出登记在册；单项写入 state.content",
+  "id": "release_decoy_rumor",
+  "kind": "logic",
+  "name": "放出假消息",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "register": {
+      "description": "触发时提供的 register",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$register",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

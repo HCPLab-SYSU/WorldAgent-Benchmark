@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Change the custodian of a fixed premises at the prescribed procedure site; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "set_custodian",
+  "kind": "logic",
+  "name": "Change the custodian of a fixed premises at the prescribed procedure site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The final value of this single field",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.custodian",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

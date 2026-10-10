@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_wall",
+  "parent_id": "qingxu_sect",
+  "name": "功法院南墙",
+  "description": "功法阁南侧固定边界",
+  "q": 2,
+  "r": 4,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/rubble.json"
+}

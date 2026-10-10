@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "marker_post",
+  "item_type_id": "waymark_post",
+  "name": "甲缸标桩",
+  "description": "甲缸标桩；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "甲缸标桩"
+  },
+  "state": {
+    "phase": "unset",
+    "owner": "caravan"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "marker_first"
+  }
+}

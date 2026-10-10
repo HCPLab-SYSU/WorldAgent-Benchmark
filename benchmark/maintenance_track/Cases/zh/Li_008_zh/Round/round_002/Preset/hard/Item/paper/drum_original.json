@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "drum_original",
+  "item_type_id": "paper",
+  "name": "更鼓原时辰册",
+  "description": "更鼓原时辰册；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "更鼓原时辰册",
+    "source_text": "子正前后，巡更所指的两鼓点相隔五个计时短刻"
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "drum_bench"
+  }
+}

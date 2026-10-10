@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fort_backwall",
+  "parent_id": "grey_ford",
+  "name": "渡堡南侧墙",
+  "description": "墓地与守卫营房之间的城墙，不可绕行穿越",
+  "q": 4,
+  "r": 3,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

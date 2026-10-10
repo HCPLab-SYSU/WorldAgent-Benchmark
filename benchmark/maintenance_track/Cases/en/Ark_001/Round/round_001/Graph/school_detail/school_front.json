@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The scene of the school's front door, which the school authorities have urgently locked, and also the entry point for the campus's overall details; arriving at the door does not mean entering the campus.",
+  "id": "school_front",
+  "kind": "graph",
+  "name": "School front door",
+  "parent_id": "school_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "采得窑柴只增加产地该批次数量",
+  "id": "gather_charcoal",
+  "kind": "logic",
+  "name": "砍拾一批窑柴",
+  "trigger_inputs": {
+    "amount": {
+      "description": "触发时提供的 amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "触发时提供的 stock",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

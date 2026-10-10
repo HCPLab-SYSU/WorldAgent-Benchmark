@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Grain porter; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "grain_porter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Grain porter",
+  "properties": {
+    "name": "Grain porter",
+    "role": "Grain porter"
+  },
+  "state": {
+    "status": "guarding grain"
+  },
+  "type": "item_instance"
+}

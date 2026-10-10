@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance ground for pipelines outside the cooling facility.",
+  "id": "industry_pipe_yard",
+  "kind": "graph",
+  "name": "Cooling Pipeline Yard",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

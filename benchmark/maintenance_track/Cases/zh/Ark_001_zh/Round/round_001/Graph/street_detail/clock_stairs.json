@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "连通门厅与两处射击窗口的塔内通道。",
+  "id": "clock_stairs",
+  "kind": "graph",
+  "name": "钟楼内部梯道",
+  "parent_id": "street_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "stairs",
+  "type": "second_level_graph_meta"
+}

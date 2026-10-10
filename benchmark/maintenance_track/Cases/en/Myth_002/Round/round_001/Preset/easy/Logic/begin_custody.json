@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Begin one original-item custody registration, setting only the designated document's custody state to in_progress, without automatically taking custody of or moving items.",
+  "id": "begin_custody",
+  "kind": "logic",
+  "name": "Begin custody registration",
+  "trigger_inputs": {
+    "actor": {
+      "description": "registrar",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "custody document",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.custody",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "in_progress"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Artisans work at the corresponding gate passage, writing the start or completion state respectively",
+  "id": "reinforce_gate",
+  "kind": "logic",
+  "name": "Gate Reinforcement Phase",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The actual state produced by this single action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The blood bank technician opens the refrigerator door; only change the state.status of this object; do not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_open_fridge",
+  "kind": "logic",
+  "name": "Blood bank technician opens the refrigerator door",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_fridge_door",
+    "target_kind": "item",
+    "value": "open"
+  }
+}

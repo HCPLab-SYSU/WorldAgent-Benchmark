@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "convergence point within the blockage; reachable only once the personnel passage is actually breached",
+  "id": "breakthrough_point",
+  "kind": "graph",
+  "name": "Breakthrough Point",
+  "parent_id": "face_one",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Crossbeam location of the badge; discovery and photographing do not require the character to climb.",
+  "id": "barn_beam",
+  "kind": "graph",
+  "name": "Barn crossbeam inspection location",
+  "parent_id": "barn_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "beam",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "农业站建筑受到已经发生的爆炸影响，大半损毁；实际更新建筑损毁状态，不代替爆炸动作或火光，不修改未爆装置或其他对象",
+  "id": "explode_farm_station",
+  "kind": "logic",
+  "name": "农业站建筑大半损毁",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "farm_building",
+    "target_kind": "item",
+    "value": "mostly_destroyed"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把洪峰通报接登写入通报册；单项写入 state.content",
+  "id": "log_flood_bulletin",
+  "kind": "logic",
+  "name": "登记汛情通报",
+  "trigger_inputs": {
+    "bulletin": {
+      "description": "触发时提供的 bulletin",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$bulletin",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "堤顶修复施工的修复堤段",
+  "holder": {
+    "id": "repair_seg",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_seg_item",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "修复堤段",
+  "properties": {
+    "category": "修复堤段",
+    "name": "修复堤段"
+  },
+  "state": {
+    "content": "无",
+    "status": "未修复"
+  },
+  "type": "item_instance"
+}

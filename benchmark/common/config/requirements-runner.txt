@@ -1,0 +1,3 @@
+# PAOS currently pins MCP Python SDK v1; keep the host Runner on the same major.
+mcp>=1.26.0,<2.0.0
+uvicorn>=0.30.0,<1.0.0

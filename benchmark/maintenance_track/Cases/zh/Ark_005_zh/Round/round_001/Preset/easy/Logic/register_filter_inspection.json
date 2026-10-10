@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_filter_inspection",
+  "name": "登记过滤机检查结论",
+  "description": "将此前已检查可工作的过滤机登记为检查合格，只改变登记状态，不代替实际检查或启动换气。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场登记者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "此前已实际检查的原过滤机"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.checked",
+    "value": true
+  }
+}

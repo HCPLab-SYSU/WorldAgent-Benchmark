@@ -1,0 +1,30 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "exhibit",
+  "name": "独立小件物证",
+  "description": "原物保留身份特征和实际持有者，不与容器或复制品合并",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "signature": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原有身份标记"
+    }
+  },
+  "state": {
+    "examination": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "本次实际身份核验结果；null表示未核验"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ]
+  }
+}

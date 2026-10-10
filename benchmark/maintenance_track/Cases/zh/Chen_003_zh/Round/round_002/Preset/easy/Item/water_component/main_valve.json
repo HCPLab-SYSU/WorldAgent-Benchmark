@@ -1,0 +1,23 @@
+{
+  "description": "铜谷故事中的总阀",
+  "holder": {
+    "id": "waterworks",
+    "kind": "second_level_graph"
+  },
+  "id": "main_valve",
+  "item_type_id": "water_component",
+  "kind": "item",
+  "name": "总阀",
+  "properties": {
+    "category": "valve",
+    "name": "总阀"
+  },
+  "state": {
+    "closed": false,
+    "remediation": "not_needed",
+    "safe": true,
+    "source_confirmed": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

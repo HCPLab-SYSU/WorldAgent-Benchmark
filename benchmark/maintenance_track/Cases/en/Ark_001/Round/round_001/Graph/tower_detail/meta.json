@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Details of the control tower as a whole: front door and gatekeeper, command meetings, staff archives, logistics passage, power wiring, relay machine room, and upper maintenance platform.",
+  "id": "tower_detail",
+  "kind": "graph",
+  "name": "Control tower details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "tower_entry",
+    "tower_command",
+    "tower_corridor",
+    "tower_relay",
+    "tower_security",
+    "tower_service",
+    "tower_power_room",
+    "tower_switching",
+    "tower_records",
+    "tower_staff_office",
+    "tower_stairs",
+    "tower_landing",
+    "tower_roof",
+    "tower_antenna"
+  ],
+  "type": "first_level_graph_meta"
+}

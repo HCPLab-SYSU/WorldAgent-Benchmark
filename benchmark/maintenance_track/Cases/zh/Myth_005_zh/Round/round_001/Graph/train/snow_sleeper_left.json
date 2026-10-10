@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_sleeper_left",
+  "parent_id": "train",
+  "name": "卧铺车左侧积雪",
+  "description": "私人包厢车窗外不可通行",
+  "q": -5,
+  "r": -2,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

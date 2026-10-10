@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "old_leaf",
+  "item_type_id": "record",
+  "name": "叶盒暮铁旧卡",
+  "description": "最初插在叶扣盒外槽的原卡，原文暮铁，必须保留该纸片和原字",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "content": "暮铁",
+    "finding": null,
+    "comparison": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "leaf"
+  }
+}

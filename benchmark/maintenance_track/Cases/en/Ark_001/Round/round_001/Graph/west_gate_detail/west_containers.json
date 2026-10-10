@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "The location where security guards and military police exchanged fire.",
+  "id": "west_containers",
+  "kind": "graph",
+  "name": "Between the Containers",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "container_yard",
+  "type": "second_level_graph_meta"
+}

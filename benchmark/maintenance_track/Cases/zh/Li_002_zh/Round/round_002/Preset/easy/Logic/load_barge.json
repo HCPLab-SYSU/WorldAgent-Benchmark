@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "load_barge",
+  "name": "从码头装石上驳",
+  "description": "把已领取石料由石料场经装石码头送到泊船旁，再装入船内；装载瞬间货物与驳船必须同在码头",
+  "asset_path": null,
+  "trigger_inputs": {
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际石料批次"
+    },
+    "barge": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "停靠装石码头的船"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$barge"
+    }
+  }
+}

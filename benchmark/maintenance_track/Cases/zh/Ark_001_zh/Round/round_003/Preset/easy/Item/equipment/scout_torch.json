@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "用于照看谷仓地面和横梁",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "scout_torch",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "侦察手电",
+  "properties": {
+    "function": "现场照明",
+    "name": "侦察手电"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

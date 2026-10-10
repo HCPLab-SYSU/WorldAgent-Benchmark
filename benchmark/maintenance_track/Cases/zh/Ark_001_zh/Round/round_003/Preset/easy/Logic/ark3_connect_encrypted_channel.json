@@ -1,0 +1,26 @@
+{
+  "description": "博士拿起通讯器后接通罗德岛本舰加密频道，实际使通讯器从未通联变为正在通联；加密能力由设备属性与secured状态表明，本次不代替发送材料。",
+  "id": "ark3_connect_encrypted_channel",
+  "kind": "logic",
+  "name": "接通本舰加密频道",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

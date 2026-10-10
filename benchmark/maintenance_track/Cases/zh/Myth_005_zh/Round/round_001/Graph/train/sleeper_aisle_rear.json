@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sleeper_aisle_rear",
+  "parent_id": "train",
+  "name": "卧铺车后廊",
+  "description": "通往原包厢门前的分岔段",
+  "q": -3,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

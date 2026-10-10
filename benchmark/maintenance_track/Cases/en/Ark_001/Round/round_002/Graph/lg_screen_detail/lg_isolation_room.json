@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A separate room housing the isolation observation facility for R2 positive cases, not shared with the R3 four routine observers.",
+  "id": "lg_isolation_room",
+  "kind": "graph",
+  "name": "Screening point isolation observation room",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "isolation",
+  "type": "second_level_graph_meta"
+}

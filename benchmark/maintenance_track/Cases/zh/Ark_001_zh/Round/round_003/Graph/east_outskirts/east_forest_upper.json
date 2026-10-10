@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "树林沿山脊延伸的空间，不引入新的脚印线索。",
+  "id": "east_forest_upper",
+  "kind": "graph",
+  "name": "东北林脊",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

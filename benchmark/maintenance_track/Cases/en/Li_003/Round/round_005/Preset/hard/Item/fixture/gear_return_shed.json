@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "rescue equipment tool return shed",
+  "holder": {
+    "id": "tool_return_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "gear_return_shed",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Tool Return Shed",
+  "properties": {
+    "category": "fixture",
+    "name": "Tool Return Shed"
+  },
+  "state": {
+    "status": "pending return"
+  },
+  "type": "item_instance"
+}

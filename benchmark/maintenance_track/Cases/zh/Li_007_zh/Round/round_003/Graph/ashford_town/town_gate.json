@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "town_gate",
+  "parent_id": "ashford_town",
+  "name": "镇口栅门",
+  "description": "堤上路抵达镇子的实际入口",
+  "q": -2,
+  "r": 0,
+  "terrain": "gatehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

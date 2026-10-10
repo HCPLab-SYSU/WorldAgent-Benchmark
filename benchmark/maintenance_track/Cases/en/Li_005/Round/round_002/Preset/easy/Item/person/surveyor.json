@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Battle-Zone Survey Watch; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "surveyor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Battle-Zone Survey Watch",
+  "properties": {
+    "name": "Battle-Zone Survey Watch"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

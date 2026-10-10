@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "the wounded that the Reunion remnant is preparing to carry into the cellar; not necessarily identical to all wounded soldiers subsequently contained",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_wounded",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "Cellar transfer of the wounded",
+  "properties": {
+    "name": "Cellar transfer of the wounded",
+    "role": "Reunion wounded"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "wounded",
+    "screening": "not_applicable"
+  },
+  "type": "item_instance"
+}

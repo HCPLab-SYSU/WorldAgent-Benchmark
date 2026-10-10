@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_record",
+  "name": "领取一份载体",
+  "description": "领取一份载体；只改变被操作对象的这一项直接位置或持有关系。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作对象"
+    },
+    "destination": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$destination"
+    }
+  }
+}

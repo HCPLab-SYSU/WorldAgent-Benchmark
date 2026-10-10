@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lane_mouth",
+  "parent_id": "old_lane",
+  "name": "Lane mouth",
+  "description": "Entrance through which reinforcement enters Old Granary Lane",
+  "q": 4,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

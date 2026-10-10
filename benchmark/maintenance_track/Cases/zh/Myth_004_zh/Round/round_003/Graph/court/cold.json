@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cold",
+  "parent_id": "court",
+  "name": "冷光室",
+  "description": "有顶冷光工作间；北南两台仪器光路独立，观察位共享室内背景光及口头提示，两操作者、四盒和安宁同处近旁看护范围，祁序可在旁见证。丁溪的报告记录台与受检位分开，不朝操作者展示预测内容；同室台面可并排摆四盒供末轮换卡",
+  "q": 2,
+  "r": -2,
+  "terrain": "laboratory",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

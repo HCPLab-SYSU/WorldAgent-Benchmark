@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "contract_book",
+  "item_type_id": "record",
+  "name": "交割册与画押笔",
+  "description": "交割册与画押笔",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sign_desk"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "交割册与画押笔",
+    "category": "record",
+    "source_text": "首批二十匹交割文契，尚未署押或交割。"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

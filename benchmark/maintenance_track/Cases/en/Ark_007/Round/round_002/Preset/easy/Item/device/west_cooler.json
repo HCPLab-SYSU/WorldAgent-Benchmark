@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_cooler.json",
+  "description": "Independent device with loose heat-dissipation fins, initially stopped and unrepaired",
+  "holder": {
+    "id": "coldroom",
+    "kind": "second_level_graph"
+  },
+  "id": "west_cooler",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "West Cooler",
+  "properties": {
+    "purpose": "Independent device with loose heat-dissipation fins, initially stopped and unrepaired"
+  },
+  "state": {
+    "alarm": null,
+    "broadcast_started": false,
+    "closed": false,
+    "handover": null,
+    "inspection": null,
+    "locked": false,
+    "power": "off",
+    "published": false,
+    "repair": "pending"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "waste_bag",
+  "name": "污染废物袋",
+  "description": "保留污染来源并可密封的废物容器",
+  "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+  "properties": {
+    "origin": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "废物不可由改名抹去的来源"
+    }
+  },
+  "state": {
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "废物袋是否封妥"
+    },
+    "contaminated": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "所含废物的污染身份"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "locker"
+    ]
+  }
+}

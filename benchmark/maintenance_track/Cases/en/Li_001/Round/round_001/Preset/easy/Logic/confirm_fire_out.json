@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_fire_out",
+  "name": "Register overall extinguishment conclusion",
+  "description": "After verifying each independent fire source is extinguished, register the overall conclusion; does not replace the fire source state transitions",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The book that receives this registration"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "Registration content containing existing valid records plus this newly added fact"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

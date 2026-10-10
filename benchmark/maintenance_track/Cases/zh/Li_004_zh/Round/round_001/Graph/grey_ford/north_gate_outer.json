@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_gate_outer",
+  "parent_id": "grey_ford",
+  "name": "北门外阵地",
+  "description": "攻击北门及本方伤员救护位",
+  "q": 2,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "decontamination is completed only after the patient actually reaches the decon mat",
+  "id": "decontaminate_patient",
+  "kind": "logic",
+  "name": "complete decontamination of one patient",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "decontaminated"
+  }
+}

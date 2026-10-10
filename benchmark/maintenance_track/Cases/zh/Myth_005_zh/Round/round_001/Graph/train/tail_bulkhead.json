@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tail_bulkhead",
+  "parent_id": "train",
+  "name": "尾端封板",
+  "description": "列车尾端外门封闭，不得下车",
+  "q": 17,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_turn",
+  "parent_id": "understage",
+  "name": "后送轨道转角",
+  "description": "台车进入后廊前的转向段",
+  "q": 1,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

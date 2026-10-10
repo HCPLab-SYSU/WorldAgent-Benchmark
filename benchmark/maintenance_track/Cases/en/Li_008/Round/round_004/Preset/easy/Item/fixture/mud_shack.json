@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Actual hidden shed facility; after the original chest is recovered and one exits, sealing may be performed at the shed's outer entrance, and the entrance connection is closed separately",
+  "holder": {
+    "id": "hidden_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "mud_shack",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Mudflat Hidden Shed",
+  "properties": {
+    "capacity": null,
+    "name": "Mudflat Hidden Shed"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

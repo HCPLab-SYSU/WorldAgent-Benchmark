@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "由北方接近临时哨的来路。",
+  "id": "lg_outer_north_approach",
+  "kind": "graph",
+  "name": "城外北侧来路",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "rescue tent and first-aid shed",
+  "id": "camp_tent",
+  "kind": "graph",
+  "name": "Rescue Tent",
+  "parent_id": "portal_camp",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "camp",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "actual space cell of the Plank Way",
+  "id": "plank_way",
+  "kind": "graph",
+  "name": "Plank Way",
+  "parent_id": "wharf_quay",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

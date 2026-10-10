@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Clear the North Culvert after the northern storm is confirmed; single-field write to state.status",
+  "id": "clear_north_culvert",
+  "kind": "logic",
+  "name": "Clear the North Culvert after the northern storm is confirmed",
+  "trigger_inputs": {
+    "culvert": {
+      "description": "the culvert provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "watcher": {
+      "description": "the watcher provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$culvert",
+    "target_kind": "item",
+    "value": "clear"
+  }
+}

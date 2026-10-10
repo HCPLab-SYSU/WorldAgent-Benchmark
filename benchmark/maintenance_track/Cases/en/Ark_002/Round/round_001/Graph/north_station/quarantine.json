@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quarantine",
+  "parent_id": "north_station",
+  "name": "Quarantine Gate",
+  "description": "Outdoor checkpoint with the observation and quarantine cabinets",
+  "q": -3,
+  "r": 3,
+  "terrain": "checkpoint",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

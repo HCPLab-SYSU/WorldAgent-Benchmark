@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Industrial power supply fluctuates, and the backup generator unit still has not started automatically; write in an unstable state for the city power grid.",
+  "id": "power_fluctuation",
+  "kind": "logic",
+  "name": "Industrial power fluctuation",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "power_grid",
+    "target_kind": "item",
+    "value": "unstable"
+  }
+}

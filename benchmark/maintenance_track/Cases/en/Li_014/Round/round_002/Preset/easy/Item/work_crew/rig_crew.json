@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Night Camp Rigging Crew; the same real identity as described in every Round",
+  "holder": {
+    "id": "night_lane_b",
+    "kind": "second_level_graph"
+  },
+  "id": "rig_crew",
+  "item_type_id": "work_crew",
+  "kind": "item",
+  "name": "Night Camp Rigging Crew",
+  "properties": {
+    "name": "Night Camp Rigging Crew",
+    "task": "Night Camp Rigging Crew"
+  },
+  "state": {
+    "phase": "idle",
+    "ready": true
+  },
+  "type": "item_instance"
+}

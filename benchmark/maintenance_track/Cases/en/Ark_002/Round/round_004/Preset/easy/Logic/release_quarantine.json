@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The isolation officer issues a patient's isolation clearance based on the quarantine conclusion without simultaneously moving the patient or treating them.",
+  "id": "release_quarantine",
+  "kind": "logic",
+  "name": "Grant Isolation Clearance",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "patient granted clearance",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.isolation",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "released"
+  }
+}

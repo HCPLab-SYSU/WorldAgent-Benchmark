@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The sentry formally detains the stopped freight truck per procedure, placing the vehicle in a detained state forbidding self-departure; passenger detention and towing happen separately.",
+  "id": "ark3_detain_smuggler_truck",
+  "kind": "logic",
+  "name": "Detain the detouring freight truck",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "patrol",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.blocked",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "spot where the constabulary holds the two involved persons",
+  "id": "town_lockup",
+  "kind": "graph",
+  "name": "Town Lockup",
+  "parent_id": "ashford_town",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "lockup",
+  "type": "second_level_graph_meta"
+}

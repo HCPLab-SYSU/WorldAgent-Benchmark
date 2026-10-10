@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "zero the shelter registered headcount after the villagers return home; a single write to state.registered_count",
+  "id": "register_return_home",
+  "kind": "logic",
+  "name": "register villager return home",
+  "trigger_inputs": {
+    "registered_count": {
+      "description": "a snapshot of the checked shelter registration headcount, not a live cache of holder occupancy",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "shelter": {
+      "description": "the shelter provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.registered_count",
+    "target_id": "$shelter",
+    "target_kind": "item",
+    "value": "$registered_count"
+  }
+}

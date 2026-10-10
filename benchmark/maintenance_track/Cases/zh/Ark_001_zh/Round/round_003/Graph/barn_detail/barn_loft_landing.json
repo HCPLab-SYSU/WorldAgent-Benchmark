@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "内侧梯台提供建筑结构背景，不要求侦察员攀登。",
+  "id": "barn_loft_landing",
+  "kind": "graph",
+  "name": "谷仓内侧梯台",
+  "parent_id": "barn_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "前哨入口外的实地接近位置；外勤干员从这里跨过入口抵达，不能把 detail 视图切换本身当作已经抵达前哨。",
+  "id": "outpost_approach",
+  "kind": "graph",
+  "name": "前哨外接近处",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "approach",
+  "type": "second_level_graph_meta"
+}

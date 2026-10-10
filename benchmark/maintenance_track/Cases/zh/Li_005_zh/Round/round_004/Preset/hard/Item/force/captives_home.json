@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "captives_home",
+  "item_type_id": "force",
+  "name": "后来愿归的守军分队",
+  "description": "后来愿归的守军分队；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "后来愿归的守军分队"
+  },
+  "state": {
+    "status": "尚未投降"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mustering_court"
+  }
+}

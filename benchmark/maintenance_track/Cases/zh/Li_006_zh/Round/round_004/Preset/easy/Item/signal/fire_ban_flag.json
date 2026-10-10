@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fire_ban_flag",
+  "item_type_id": "signal",
+  "name": "禁火命令旗",
+  "description": "禁火命令旗；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "禁火命令旗"
+  },
+  "state": {
+    "phase": "lifted"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "scribe"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Non-navigable north-edge water",
+  "id": "north_reef",
+  "kind": "graph",
+  "name": "North-Edge Reef",
+  "parent_id": "harbor",
+  "q": 3,
+  "r": -4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

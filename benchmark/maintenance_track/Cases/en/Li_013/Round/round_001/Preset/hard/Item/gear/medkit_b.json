@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/medical_case.json",
+  "description": "stored medical kit B; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "base_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "medkit_b",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "stored medical kit B",
+  "properties": {
+    "name": "stored medical kit B"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

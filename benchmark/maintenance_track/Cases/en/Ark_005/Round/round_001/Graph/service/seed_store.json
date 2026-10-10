@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Clean warehouse in the northwest storage area holding the original clean seed lot",
+  "id": "seed_store",
+  "kind": "graph",
+  "name": "Clean Seed Storehouse",
+  "parent_id": "service",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "clean"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

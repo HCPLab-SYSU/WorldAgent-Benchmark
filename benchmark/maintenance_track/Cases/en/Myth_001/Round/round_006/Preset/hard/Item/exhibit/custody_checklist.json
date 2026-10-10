@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "a separate exhibit checklist on the front desk for Tao Ning to sign, initially unsigned; it is separate from the custody ledger that records receipt when the item is actually returned to the cabinet, and the checklist does not mean the original has been returned",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "custody_checklist",
+  "item_type_id": "exhibit",
+  "kind": "item",
+  "name": "pre-return exhibit inventory checklist",
+  "properties": {
+    "source": "the blank checklist used to close out this investigation; it is not the receipt custody ledger or any pre-existing sealed evidence"
+  },
+  "state": {
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "finding": [],
+    "image": null,
+    "published": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

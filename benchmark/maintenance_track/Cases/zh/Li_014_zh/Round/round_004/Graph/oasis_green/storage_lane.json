@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "storage_lane",
+  "parent_id": "oasis_green",
+  "name": "卸货入库通路",
+  "description": "卸货入库通路的真实空间地块",
+  "q": 4,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

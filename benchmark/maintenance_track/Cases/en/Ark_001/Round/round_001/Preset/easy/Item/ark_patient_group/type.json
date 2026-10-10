@@ -1,0 +1,50 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "one or more wounded receiving this treatment together; used only for plaza wounded or independent traffic police whose individual disposition need not be distinguished, and does not represent the identity of other patients.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark_patient_group",
+  "kind": "item",
+  "name": "wounded at the same location",
+  "properties": {
+    "name": {
+      "description": "name of the wounded person or group",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "origin": {
+      "description": "character background",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "admitted": {
+      "description": "whether already admitted to the emergency room",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "injured": {
+      "description": "whether this injury has already occurred",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "iv_access": {
+      "description": "whether intravenous access has been established",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "posture": {
+      "description": "actual posture",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

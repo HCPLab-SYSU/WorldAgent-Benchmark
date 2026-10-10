@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "delivery_walk",
+  "parent_id": "service",
+  "name": "东运送步道",
+  "description": "服务前庭至接苗外围场地的步道",
+  "q": 4,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

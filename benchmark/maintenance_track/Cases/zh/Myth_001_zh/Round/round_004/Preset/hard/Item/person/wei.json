@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wei",
+  "item_type_id": "person",
+  "name": "厨师魏冬",
+  "description": "厨师魏冬，初在餐厅",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "source": "厨师魏冬，初在餐厅"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "displaying": false,
+    "analyzing": false,
+    "testimony": [],
+    "conclusion": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dining"
+  }
+}

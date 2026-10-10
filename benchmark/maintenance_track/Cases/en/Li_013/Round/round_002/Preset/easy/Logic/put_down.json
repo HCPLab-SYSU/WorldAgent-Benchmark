@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Place an item or position a person on site; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "put_down",
+  "kind": "logic",
+  "name": "Place an item or position a person on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Person performing the placement/positioning",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "Co-located cell; rope installation is only permitted at the corresponding near-bank anchor",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The single placed entity",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$place",
+      "kind": "second_level_graph"
+    }
+  }
+}

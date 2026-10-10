@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clearing_tool",
+  "item_type_id": "tool",
+  "name": "清石工具",
+  "description": "清石工具；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "清石工具"
+  },
+  "state": {
+    "phase": "packed"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the villager roster Type in case Li_002",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "roster_village",
+  "kind": "item",
+  "name": "roster_village",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "roster content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

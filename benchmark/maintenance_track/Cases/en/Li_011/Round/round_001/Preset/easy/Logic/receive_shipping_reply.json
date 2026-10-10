@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Obtain this order's wharf-confirmed shipping date from public round-trip letters; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "receive_shipping_reply",
+  "kind": "logic",
+  "name": "Obtain this order's wharf-confirmed shipping date from public round-trip letters",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

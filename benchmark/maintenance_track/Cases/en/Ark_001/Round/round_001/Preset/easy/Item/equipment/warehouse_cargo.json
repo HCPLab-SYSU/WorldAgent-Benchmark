@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "Cargo batches of military rations and first-aid kits in the warehouse loaded entirely onto the assault vehicle",
+  "holder": {
+    "id": "warehouse",
+    "kind": "item"
+  },
+  "id": "warehouse_cargo",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Military rations and first-aid kit cargo batches",
+  "properties": {
+    "function": "Cargo batches of military rations and first-aid kits in the warehouse loaded entirely onto the assault vehicle",
+    "name": "Military rations and first-aid kit cargo batches"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

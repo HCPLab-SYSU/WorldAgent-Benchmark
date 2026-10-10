@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "recognize_registered_evacuees",
+  "name": "核对已登记避难人员",
+  "description": "医护在医院岸边认出到岸者正是先前分别登记的两名避难人员；不修改或合并人员身份",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "执行身份核对的医护"
+    },
+    "people": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "被分别核对的已登记避难人员"
+    }
+  },
+  "write": null
+}

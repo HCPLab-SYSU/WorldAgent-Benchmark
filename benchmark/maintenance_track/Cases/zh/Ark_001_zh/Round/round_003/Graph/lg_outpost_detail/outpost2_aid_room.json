@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "勤务区附属的急救准备空间，不替代筛查点或旧货仓隔离区。",
+  "id": "outpost2_aid_room",
+  "kind": "graph",
+  "name": "临时哨急救准备间",
+  "parent_id": "lg_outpost_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "workstation",
+  "name": "Clinic Workstation",
+  "description": "A fixed fixture usable for clinic work such as acceptance that records its readiness state",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "workstation's designated purpose"
+    }
+  },
+  "state": {
+    "ready": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether the workstation is cleared and ready"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "asset_path": "Assets/objects/Ark/relay_acceptance_table.json"
+}

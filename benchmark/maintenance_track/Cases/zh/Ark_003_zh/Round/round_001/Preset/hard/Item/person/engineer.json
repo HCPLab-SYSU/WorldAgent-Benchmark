@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "engineer",
+  "item_type_id": "person",
+  "name": "砾冬",
+  "description": "泵房技师",
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "properties": {
+    "role": "泵房技师",
+    "wristband": null,
+    "medical_record": null
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_pump_room"
+  }
+}

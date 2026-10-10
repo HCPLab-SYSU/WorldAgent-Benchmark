@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Portable Medic Tent Kit; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "medic_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "medic_tent_kit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Portable Medic Tent Kit",
+  "properties": {
+    "name": "Portable Medic Tent Kit"
+  },
+  "state": {
+    "phase": "packed"
+  },
+  "type": "item_instance"
+}

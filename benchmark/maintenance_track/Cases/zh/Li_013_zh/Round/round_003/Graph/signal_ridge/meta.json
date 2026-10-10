@@ -1,0 +1,22 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "signal_ridge",
+  "parent_id": "frostbelt_graph",
+  "name": "号角山脊",
+  "description": "从登山锚点到雪洞与信号塔的有限山脊区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "ridge_foot",
+    "rope_anchor",
+    "ridge_climb",
+    "ridge_base",
+    "hollow_mouth",
+    "snow_hollow",
+    "ridge_lane",
+    "tower_path",
+    "signal_tower",
+    "ridge_cliff"
+  ]
+}

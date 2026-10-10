@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "West warehouse door in the Old Granary Lane story",
+  "holder": {
+    "id": "warehouse_west",
+    "kind": "second_level_graph"
+  },
+  "id": "west_door",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "West warehouse door",
+  "properties": {
+    "category": "fixture",
+    "name": "West warehouse door"
+  },
+  "state": {
+    "status": "closed"
+  },
+  "type": "item_instance"
+}

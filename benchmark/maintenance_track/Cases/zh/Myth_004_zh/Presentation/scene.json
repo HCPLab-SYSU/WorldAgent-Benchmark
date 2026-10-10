@@ -1,0 +1,182 @@
+{
+  "format_version": 1,
+  "title": "玻璃庭院的四只样本盒",
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "people": {
+          "availability_id": "A001",
+          "description": "独立人员类别",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "records": {
+          "availability_id": "A002",
+          "description": "独立证据载体类别",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "curator": {
+          "availability_id": "A004",
+          "description": "持续看护四盒的策展人安宁",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "optical_examiner": {
+          "availability_id": "A006",
+          "description": "光学员白珂",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "colour_examiner": {
+          "availability_id": "A007",
+          "description": "色检员陈砚",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "recorder": {
+          "availability_id": "A008",
+          "description": "记录员丁溪",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "detective": {
+          "availability_id": "A005",
+          "description": "侦探祁序",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "star": {
+          "availability_id": "A009",
+          "description": "星扣样本盒",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "moon": {
+          "availability_id": "A010",
+          "description": "月扣样本盒",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "bridge": {
+          "availability_id": "A011",
+          "description": "桥扣样本盒",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "leaf": {
+          "availability_id": "A012",
+          "description": "叶扣样本盒",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "old_star": {
+          "availability_id": "A013",
+          "description": "星盒原插卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "old_moon": {
+          "availability_id": "A014",
+          "description": "月盒原插卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "old_bridge": {
+          "availability_id": "A015",
+          "description": "桥盒原插卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "old_leaf": {
+          "availability_id": "A016",
+          "description": "叶盒原插卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "certificate": {
+          "availability_id": "A017",
+          "description": "制造方分类证书",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "case_board": {
+          "availability_id": "A018",
+          "description": "记录边界、归属及更正交班的案卷板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "devices": {
+          "availability_id": "A003",
+          "description": "独立照明检验设备类别",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "north_transmission": {
+          "availability_id": "A027",
+          "description": "北透射架",
+          "asset_path": "Assets/objects/Myth/lamp.json"
+        },
+        "south_transmission": {
+          "availability_id": "A028",
+          "description": "南透射架",
+          "asset_path": "Assets/objects/Myth/lamp.json"
+        },
+        "north_pattern_report": {
+          "availability_id": "A029",
+          "description": "白珂的独立北架透射报告纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "south_pattern_report": {
+          "availability_id": "A030",
+          "description": "陈砚的独立南架透射报告纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "north_cold": {
+          "availability_id": "A035",
+          "description": "北冷光仪",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "south_cold": {
+          "availability_id": "A036",
+          "description": "南冷光仪",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "north_colour_report": {
+          "availability_id": "A037",
+          "description": "陈砚的独立北台冷光报告纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "south_colour_report": {
+          "availability_id": "A038",
+          "description": "白珂的独立南台冷光报告纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "new_star": {
+          "availability_id": "A040",
+          "description": "星新卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "new_moon": {
+          "availability_id": "A041",
+          "description": "月新卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "new_bridge": {
+          "availability_id": "A042",
+          "description": "桥新卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "new_leaf": {
+          "availability_id": "A043",
+          "description": "叶新卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "evidence_folder": {
+          "availability_id": "A047",
+          "description": "收存四原卡的证据夹",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    }
+  }
+}

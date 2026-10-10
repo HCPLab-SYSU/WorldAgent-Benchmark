@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "可对温度与压力留存读数的仪表类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "meter",
+  "kind": "item",
+  "name": "测量仪表",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "reading": {
+      "description": "最近一次留存读数",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

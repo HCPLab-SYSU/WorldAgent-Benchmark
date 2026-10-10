@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The reinforcement team completes taking over the intake line at the second water point; water is not yet supplied",
+  "id": "log_second_water",
+  "kind": "logic",
+  "name": "Take over manual water supply line",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": "connected"
+  }
+}

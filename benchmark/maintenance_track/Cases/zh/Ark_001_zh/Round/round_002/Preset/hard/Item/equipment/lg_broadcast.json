@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "可播出近卫局通知的广播，尚未播放本轮设卡通知",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_broadcast",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "龙门广播设备",
+  "properties": {
+    "function": "设卡通知广播",
+    "name": "龙门广播设备"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "utility_lane",
+  "parent_id": "machine_shop",
+  "name": "北检修道",
+  "description": "机组检修与液料推车通道",
+  "q": 1,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

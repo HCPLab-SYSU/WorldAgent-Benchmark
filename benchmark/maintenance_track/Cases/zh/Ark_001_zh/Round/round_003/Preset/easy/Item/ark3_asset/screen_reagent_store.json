@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "本轮求援时供现有筛查点使用的试剂",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "screen_reagent_store",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "筛查点试剂库存",
+  "properties": {
+    "name": "筛查点试剂库存",
+    "purpose": "本轮求援时供现有筛查点使用的试剂"
+  },
+  "state": {
+    "status": "insufficient"
+  },
+  "type": "item_instance"
+}

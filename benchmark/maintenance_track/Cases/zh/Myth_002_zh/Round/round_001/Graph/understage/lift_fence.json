@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lift_fence",
+  "parent_id": "understage",
+  "name": "升降井护栏",
+  "description": "无可通行地板，人员不能横穿井口",
+  "q": 1,
+  "r": 0,
+  "terrain": "void",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/void.json"
+}

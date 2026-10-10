@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Obtain one carrier from the scene so that the obtainer carries it; the obtainer is not automatically moved",
+  "id": "collect_record",
+  "kind": "logic",
+  "name": "Obtain an evidence carrier",
+  "trigger_inputs": {
+    "person": {
+      "description": "The obtaining person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "One carrier obtained",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": {
+      "id": "$person",
+      "kind": "item"
+    }
+  }
+}

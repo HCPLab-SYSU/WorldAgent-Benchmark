@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Dorm warden",
+  "holder": {
+    "id": "school_dormitory",
+    "kind": "second_level_graph"
+  },
+  "id": "dorm_manager",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Dorm warden",
+  "properties": {
+    "name": "Dorm warden",
+    "role": "Dorm warden"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "the backbone rescue team for levee emergency work",
+  "holder": {
+    "id": "patrol_post",
+    "kind": "second_level_graph"
+  },
+  "id": "dike_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "rescue team",
+  "properties": {
+    "name": "rescue team",
+    "role": "rescue team"
+  },
+  "state": {
+    "status": "standing by"
+  },
+  "type": "item_instance"
+}

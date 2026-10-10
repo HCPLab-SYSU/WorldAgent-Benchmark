@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "table_wall",
+  "parent_id": "storm_inn",
+  "name": "餐区墙",
+  "description": "餐区墙；实物在本格定位",
+  "q": 3,
+  "r": -2,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

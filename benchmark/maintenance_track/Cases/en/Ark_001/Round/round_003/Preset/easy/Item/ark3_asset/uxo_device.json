@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/weapon.json",
+  "description": "Unexploded device with Reunion markings at the farm station",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "uxo_device",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Unexploded device",
+  "properties": {
+    "name": "Unexploded device",
+    "purpose": "Unexploded device with Reunion markings at the farm station"
+  },
+  "state": {
+    "status": "unexploded_unlocated"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "test_selector",
+  "name": "用钥匙试转选择器",
+  "description": "在检修断开状态下用指定工作钥匙主动试转选择器，只改变该器材的选择档位；不自动启动线路、移动箱体、核验签名或判定责任。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "检修操作者"
+    },
+    "key": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际试用钥匙"
+    },
+    "selector": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际控制选择器"
+    },
+    "selection": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次主动选择的档位"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$selector",
+    "path": "state.setting",
+    "value": "$selection"
+  }
+}

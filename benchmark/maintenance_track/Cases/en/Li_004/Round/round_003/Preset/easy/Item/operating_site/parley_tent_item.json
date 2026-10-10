@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Joint-Administration Parley Tent; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "parley_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "parley_tent_item",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Joint-Administration Parley Tent",
+  "properties": {
+    "name": "Joint-Administration Parley Tent"
+  },
+  "state": {
+    "channel_open": null,
+    "status": "not_pitched"
+  },
+  "type": "item_instance"
+}

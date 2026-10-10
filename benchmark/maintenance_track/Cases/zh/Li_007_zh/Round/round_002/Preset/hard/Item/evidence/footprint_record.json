@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "园径至门房侧门的足迹追踪登记",
+  "holder": {
+    "kind": "item",
+    "id": "detective"
+  },
+  "id": "footprint_record",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "足迹追踪登记册",
+  "properties": {
+    "name": "足迹追踪登记册"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "尚未勘验",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

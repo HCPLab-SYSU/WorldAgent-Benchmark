@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "血库技工用于转运可用血袋的自带电池箱",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "battery_blood_box",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "电池血液转运箱",
+  "properties": {
+    "function": "血库技工用于转运可用血袋的自带电池箱",
+    "name": "电池血液转运箱"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

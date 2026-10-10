@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Marker Bing; the same real identity as described in every Round",
+  "holder": {
+    "id": "tank_bing",
+    "kind": "second_level_graph"
+  },
+  "id": "marker_bing",
+  "item_type_id": "waymark_post",
+  "kind": "item",
+  "name": "Marker Bing",
+  "properties": {
+    "name": "Marker Bing"
+  },
+  "state": {
+    "owner": "caravan",
+    "phase": "unset"
+  },
+  "type": "item_instance"
+}

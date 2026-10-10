@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_pump_readiness",
+  "name": "确认抽水准备状态",
+  "description": "核对两道闸均已关闭且两台泵的滤网均已清理；只留下本次确认触发，不替代关闸、清污或启动水泵",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "执行核对的人员"
+    },
+    "gates": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次核对的两道闸"
+    },
+    "pumps": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次核对滤网状态的两台泵"
+    }
+  },
+  "write": null
+}

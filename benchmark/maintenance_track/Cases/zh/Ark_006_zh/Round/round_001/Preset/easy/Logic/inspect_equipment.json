@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_equipment",
+  "name": "检查一件设备或车辆",
+  "description": "检查一件设备或车辆；本次只完成此项直接状态变化，不自动执行其他行为。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次作用对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际检查结论"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.inspection",
+    "value": "$finding"
+  }
+}

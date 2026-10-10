@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "grain",
+  "name": "实际粮食库存或批次",
+  "description": "实际粮食库存或批次；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "该身份实际持有的石数，不包含账面数量"
+    }
+  }
+}

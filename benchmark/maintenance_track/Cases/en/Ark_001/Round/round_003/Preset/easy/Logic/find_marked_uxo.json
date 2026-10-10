@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The search team finds an unexploded device bearing the Reunion mark in the farm station explosion rubble and confirms it has not yet detonated; discovery does not mean it has already been recovered",
+  "id": "find_marked_uxo",
+  "kind": "logic",
+  "name": "Found Reunion-marked unexploded device",
+  "trigger_inputs": {
+    "actor": {
+      "description": "On-site search team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "uxo_device",
+    "target_kind": "item",
+    "value": "unexploded_found_reunion_mark"
+  }
+}

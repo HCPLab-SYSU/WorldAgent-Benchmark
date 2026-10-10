@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the well technician unseals and enables the well after a separate passing re-test",
+  "id": "enable_well",
+  "kind": "logic",
+  "name": "enable the well that passed re-inspection",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person who actually performs the on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "enabled"
+  }
+}

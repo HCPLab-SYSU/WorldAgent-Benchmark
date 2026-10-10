@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "受湮灭污染、初在进阶料库的符坯",
+  "holder": {
+    "id": "advanced_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "foul_rune",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "污符坯",
+  "properties": {
+    "element": "void",
+    "name": "污符坯"
+  },
+  "state": {
+    "status": "tainted",
+    "inspected": false,
+    "slot": "none"
+  },
+  "type": "item_instance"
+}

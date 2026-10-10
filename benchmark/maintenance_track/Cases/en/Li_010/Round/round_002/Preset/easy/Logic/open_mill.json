@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "put up the sawmill's sign and start work; a single write to state.status",
+  "id": "open_mill",
+  "kind": "logic",
+  "name": "put up the sawmill's sign and start work",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "facility": {
+      "description": "facility provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "status provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$facility",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

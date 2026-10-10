@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_shallow",
+  "parent_id": "grey_ford",
+  "name": "北线浅水航段",
+  "description": "仅本渡浅水网络可涉渡或划行",
+  "q": -1,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

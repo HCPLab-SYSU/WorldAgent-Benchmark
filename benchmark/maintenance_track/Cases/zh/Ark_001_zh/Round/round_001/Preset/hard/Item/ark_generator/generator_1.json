@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Ark/generator.json",
+  "description": "工业区机组；各故障与实际巡检状态独立保存",
+  "holder": {
+    "id": "generator_bay_1",
+    "kind": "second_level_graph"
+  },
+  "id": "generator_1",
+  "item_type_id": "ark_generator",
+  "kind": "item",
+  "name": "一号发电机组",
+  "properties": {
+    "function": "发电",
+    "name": "一号发电机组"
+  },
+  "state": {
+    "active": true,
+    "belt_ok": true,
+    "inspected": false,
+    "joint_leaking": false,
+    "secured": true,
+    "valve_open": true
+  },
+  "type": "item_instance"
+}

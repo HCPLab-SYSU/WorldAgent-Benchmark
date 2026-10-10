@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Storage room for unused packaging",
+  "id": "store",
+  "kind": "graph",
+  "name": "Packing Materials Store",
+  "parent_id": "court",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

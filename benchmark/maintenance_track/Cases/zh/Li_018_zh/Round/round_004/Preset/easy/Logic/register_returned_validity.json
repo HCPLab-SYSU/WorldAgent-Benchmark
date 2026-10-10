@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_returned_validity",
+  "name": "归位后登记原检定期限",
+  "description": "归位后登记原检定期限；仅记录已发生事实，保留此前历史，不执行被记录的其他行为",
+  "asset_path": null,
+  "trigger_inputs": {
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "calib_ledger",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

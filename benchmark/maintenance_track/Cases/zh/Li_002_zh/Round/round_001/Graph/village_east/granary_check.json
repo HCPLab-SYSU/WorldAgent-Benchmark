@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "granary_check",
+  "parent_id": "village_east",
+  "name": "粮仓查验点",
+  "description": "返家后查验粮仓的点",
+  "q": 2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

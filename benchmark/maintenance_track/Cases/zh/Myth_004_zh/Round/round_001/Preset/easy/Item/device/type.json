@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "光学检验设备",
+  "description": "相互独立的透射架与冷光仪，只保存照明状态",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {},
+  "state": {
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "设备是否处于照明期间"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "巡警在城外两公里哨位位置布设临时检查哨，实际令哨位可用于拦查；巡警到位另有 holder 证据",
+  "id": "establish_outer_checkpoint",
+  "kind": "logic",
+  "name": "建成城外临时检查哨",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "执行设哨的巡警",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark3_checkpoint",
+    "target_kind": "item",
+    "value": "established"
+  },
+  "asset_path": null
+}

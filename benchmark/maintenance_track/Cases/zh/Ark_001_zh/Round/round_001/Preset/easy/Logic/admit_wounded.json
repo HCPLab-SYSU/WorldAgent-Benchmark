@@ -1,0 +1,15 @@
+{
+  "description": "急诊医护实际接收已经送到急诊的广场伤员，本次只写收治状态；移动必须另有真实holder变化。",
+  "id": "admit_wounded",
+  "kind": "logic",
+  "name": "急诊接收广场伤员",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.admitted",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "The actual space cell beneath the flower house window",
+  "id": "flower_window",
+  "kind": "graph",
+  "name": "Beneath the Flower House Window",
+  "parent_id": "willow_manor",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

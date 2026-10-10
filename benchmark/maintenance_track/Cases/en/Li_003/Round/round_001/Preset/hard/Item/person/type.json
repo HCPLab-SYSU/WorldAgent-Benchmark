@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "person entity type in case Li_003",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle",
+      "cage",
+      "stretcher"
+    ],
+    "mode": "optional"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "count": {
+      "description": "actual number of people this identity represents",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "role",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "current status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

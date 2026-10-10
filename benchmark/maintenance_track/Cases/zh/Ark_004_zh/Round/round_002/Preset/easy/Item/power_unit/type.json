@@ -1,0 +1,31 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "power_unit",
+  "name": "电力散热设备",
+  "description": "电力或散热设备自身阶段、隔离和主供电状态",
+  "asset_path": "Assets/objects/Ark/relay_station_power_device.json",
+  "properties": {},
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设备的测试、充电或散热阶段，无此类过程时为 none"
+    },
+    "isolated": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "当前供电是否断开隔离，true 表示断开，false 表示未隔离；临时馈线据此表示断开或接通"
+    },
+    "main_supply": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已经接入正式主供电"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": ["person"]
+  }
+}

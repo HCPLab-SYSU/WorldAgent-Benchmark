@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "Industrial Zone engine maintenance team leader",
+  "holder": {
+    "id": "industry_entrance",
+    "kind": "second_level_graph"
+  },
+  "id": "engineer_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Engine maintenance team leader",
+  "properties": {
+    "name": "Maintenance team leader",
+    "role": "Technician"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

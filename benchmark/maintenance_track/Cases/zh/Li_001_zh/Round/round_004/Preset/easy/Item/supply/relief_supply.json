@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "旧仓巷故事中的安置物资",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_supply",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "安置点饮水与食物",
+  "properties": {
+    "category": "supply",
+    "name": "安置点饮水与食物"
+  },
+  "state": {
+    "quantity": 120,
+    "unit": "份"
+  },
+  "type": "item_instance"
+}

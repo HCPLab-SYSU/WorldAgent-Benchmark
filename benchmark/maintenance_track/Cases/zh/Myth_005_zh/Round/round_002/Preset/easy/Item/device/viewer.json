@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "viewer",
+  "item_type_id": "device",
+  "name": "调度室原卷检视器",
+  "description": "调度室内侧投影台的原卷检视器",
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "properties": {
+    "source": "调度室内侧投影台的原卷检视器"
+  },
+  "state": {
+    "sealed": false,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dispatch_projection"
+  }
+}

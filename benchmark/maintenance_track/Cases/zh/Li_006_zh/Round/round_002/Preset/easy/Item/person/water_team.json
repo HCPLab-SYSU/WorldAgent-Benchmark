@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_team",
+  "item_type_id": "person",
+  "name": "独立取水队",
+  "description": "独立取水队；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "独立取水队"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "grain_convoy"
+  }
+}

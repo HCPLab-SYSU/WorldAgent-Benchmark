@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "transport road from the stable to the stock yard and the later shed site",
+  "id": "east_stable_lane",
+  "kind": "graph",
+  "name": "East Stable Lane",
+  "parent_id": "granite_reach",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_search",
+  "name": "结束独立档案查阅",
+  "description": "一名人员结束持续独立档案查阅，不自动生成汇总时间线",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "查阅者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.searching",
+    "value": false
+  }
+}

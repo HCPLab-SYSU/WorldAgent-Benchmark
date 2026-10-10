@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "the theater's stage manager awaiting investigation",
+  "holder": {
+    "id": "console",
+    "kind": "second_level_graph"
+  },
+  "id": "hanjun",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Han Jun",
+  "properties": {
+    "role": "stage manager"
+  },
+  "state": {
+    "conclusion": null,
+    "condition": "ready",
+    "statement": null
+  },
+  "type": "item_instance"
+}

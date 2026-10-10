@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Closes only the specified Connection and does not change other routes.",
+  "id": "close_partition",
+  "kind": "logic",
+  "name": "Close a partition door",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "door": {
+      "description": "The partition door to close",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$door",
+    "target_kind": "connection",
+    "value": false
+  }
+}

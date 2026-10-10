@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "snowbound_testimony",
+  "connections": {
+    "dining_baggage": {
+      "id": "dining_baggage",
+      "a_id": "baggage_passage",
+      "b_id": "baggage",
+      "form": "door",
+      "name": "行李室内门",
+      "description": "仅从行李车中廊进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "baggage_table_access": {
+      "id": "baggage_table_access",
+      "a_id": "baggage",
+      "b_id": "baggage_table",
+      "form": "road",
+      "name": "检验桌内道",
+      "description": "门内区到内侧工作桌",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "baggage_rack_access": {
+      "id": "baggage_rack_access",
+      "a_id": "baggage_table",
+      "b_id": "baggage_racks",
+      "form": "road",
+      "name": "封存架内道",
+      "description": "室内尽端，没有第二出口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

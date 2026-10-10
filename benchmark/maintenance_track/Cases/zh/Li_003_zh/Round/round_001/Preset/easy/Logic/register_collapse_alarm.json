@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_collapse_alarm",
+  "name": "塌方报警器鸣响",
+  "description": "只令报警器实际鸣响，不写报警册",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一状态变化的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "鸣响"
+  }
+}

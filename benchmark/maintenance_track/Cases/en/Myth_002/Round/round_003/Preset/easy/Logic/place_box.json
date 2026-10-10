@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Put one already-carried box at the current cell; does not move the person, use equipment lines, or replace earlier collection or carrying.",
+  "id": "place_box",
+  "kind": "logic",
+  "name": "Place a hand-held box at the same location",
+  "trigger_inputs": {
+    "actor": {
+      "description": "placer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "already-held box",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the operator's current cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

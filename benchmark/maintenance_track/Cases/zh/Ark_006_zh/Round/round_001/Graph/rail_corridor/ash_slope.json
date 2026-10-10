@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ash_slope",
+  "parent_id": "rail_corridor",
+  "name": "场外积灰坡",
+  "description": "移动城外缘裸坡，不构成捷径",
+  "q": 2,
+  "r": 2,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

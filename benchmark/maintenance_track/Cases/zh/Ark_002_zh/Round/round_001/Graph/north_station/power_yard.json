@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "power_yard",
+  "parent_id": "north_station",
+  "name": "机组外场",
+  "description": "检修棚的接线维护外场",
+  "q": 0,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

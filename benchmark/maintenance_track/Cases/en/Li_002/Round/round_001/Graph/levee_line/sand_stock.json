@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "the yard where sandbags are stockpiled",
+  "id": "sand_stock",
+  "kind": "graph",
+  "name": "sandbag yard",
+  "parent_id": "levee_line",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

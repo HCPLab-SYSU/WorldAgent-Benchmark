@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_on_scale",
+  "name": "把一只箱放到秤盘",
+  "description": "将一只箱体放到一台独立秤的秤盘，使该秤承托箱体；不替另一箱换位，也不进行读数。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "搬放者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次箱体"
+    },
+    "scale": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "目标秤"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$scale"
+    }
+  }
+}

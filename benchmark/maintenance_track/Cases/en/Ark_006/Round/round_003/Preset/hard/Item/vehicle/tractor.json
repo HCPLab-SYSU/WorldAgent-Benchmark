@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_engine.json",
+  "description": "tractor vehicle initially holding its brake on the siding",
+  "holder": {
+    "id": "siding",
+    "kind": "second_level_graph"
+  },
+  "id": "tractor",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "tractor",
+  "properties": {
+    "purpose": "tractor vehicle initially holding its brake on the siding"
+  },
+  "state": {
+    "brake_checked": false,
+    "brake_test": "pending",
+    "brakes": true,
+    "door_open": false,
+    "inspection": null,
+    "stairs_open": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "First Caravan; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "upstream_outer",
+    "kind": "second_level_graph"
+  },
+  "id": "first_caravan",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "First Caravan",
+  "properties": {
+    "name": "First Caravan",
+    "side": "caravan"
+  },
+  "state": {
+    "status": "standing_by"
+  },
+  "type": "item_instance"
+}

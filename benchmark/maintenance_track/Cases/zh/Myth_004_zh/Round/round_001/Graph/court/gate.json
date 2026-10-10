@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate",
+  "parent_id": "court",
+  "name": "庭院正门",
+  "description": "访客与材料交入场馆的正式入口内侧",
+  "q": 0,
+  "r": 4,
+  "terrain": "floor",
+  "tags": [
+    "entrance"
+  ],
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

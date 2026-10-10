@@ -1,0 +1,28 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited roads and functional areas of Ford District",
+  "id": "river_ford",
+  "kind": "graph",
+  "name": "Ford District",
+  "parent_id": "grain_route_graph",
+  "second_level_graph_ids": [
+    "ford_south",
+    "clear_gap",
+    "ferry_raft",
+    "river_near",
+    "river_mid",
+    "river_far",
+    "ford_north",
+    "stack_lane",
+    "ford_stack",
+    "medic_point_f",
+    "fight_line",
+    "ambush_bluff",
+    "bluff_wall",
+    "wreck_row",
+    "river_sink",
+    "deep_river"
+  ],
+  "type": "first_level_graph_meta"
+}

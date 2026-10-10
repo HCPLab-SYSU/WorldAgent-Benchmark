@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "检查后开始稳定北桥桥面；单项写入 state.work_phase",
+  "id": "start_aftershock_stabilization",
+  "kind": "logic",
+  "name": "检查后开始稳定北桥桥面",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.work_phase",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": "aftershock_active"
+  }
+}

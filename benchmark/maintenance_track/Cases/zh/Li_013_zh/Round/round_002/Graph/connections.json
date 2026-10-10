@@ -1,0 +1,228 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "frostbelt_graph",
+  "connections": {
+    "valley_mouth_snow_entry": {
+      "id": "valley_mouth_snow_entry",
+      "a_id": "valley_mouth",
+      "b_id": "snow_entry",
+      "form": "trail",
+      "name": "valley_mouth 至 snow_entry",
+      "description": "跨一级区块边界的相邻谷口—雪径入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "snow_entry_pass_gate": {
+      "id": "snow_entry_pass_gate",
+      "a_id": "snow_entry",
+      "b_id": "pass_gate",
+      "form": "road",
+      "name": "snow_entry 至 pass_gate",
+      "description": "初始积雪堵塞的雪径；一号架绳组在入口清通后才能经过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "pass_gate_pass_camp": {
+      "id": "pass_gate_pass_camp",
+      "a_id": "pass_gate",
+      "b_id": "pass_camp",
+      "form": "road",
+      "name": "pass_gate 至 pass_camp",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pass_camp_west_join": {
+      "id": "pass_camp_west_join",
+      "a_id": "pass_camp",
+      "b_id": "west_join",
+      "form": "road",
+      "name": "pass_camp 至 west_join",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_join_near_one": {
+      "id": "west_join_near_one",
+      "a_id": "west_join",
+      "b_id": "near_one",
+      "form": "road",
+      "name": "west_join 至 near_one",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_join_near_two": {
+      "id": "west_join_near_two",
+      "a_id": "west_join",
+      "b_id": "near_two",
+      "form": "road",
+      "name": "west_join 至 near_two",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "near_one_crevasse_one": {
+      "id": "near_one_crevasse_one",
+      "a_id": "near_one",
+      "b_id": "crevasse_one",
+      "form": "road",
+      "name": "near_one 至 crevasse_one",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crevasse_one_far_one": {
+      "id": "crevasse_one_far_one",
+      "a_id": "crevasse_one",
+      "b_id": "far_one",
+      "form": "road",
+      "name": "crevasse_one 至 far_one",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "far_one_east_join": {
+      "id": "far_one_east_join",
+      "a_id": "far_one",
+      "b_id": "east_join",
+      "form": "road",
+      "name": "far_one 至 east_join",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "near_two_crevasse_two": {
+      "id": "near_two_crevasse_two",
+      "a_id": "near_two",
+      "b_id": "crevasse_two",
+      "form": "road",
+      "name": "near_two 至 crevasse_two",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crevasse_two_far_two": {
+      "id": "crevasse_two_far_two",
+      "a_id": "crevasse_two",
+      "b_id": "far_two",
+      "form": "road",
+      "name": "crevasse_two 至 far_two",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "far_two_east_join": {
+      "id": "far_two_east_join",
+      "a_id": "far_two",
+      "b_id": "east_join",
+      "form": "road",
+      "name": "far_two 至 east_join",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_join_cave_path": {
+      "id": "east_join_cave_path",
+      "a_id": "east_join",
+      "b_id": "cave_path",
+      "form": "road",
+      "name": "east_join 至 cave_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cave_path_ice_cave": {
+      "id": "cave_path_ice_cave",
+      "a_id": "cave_path",
+      "b_id": "ice_cave",
+      "form": "road",
+      "name": "cave_path 至 ice_cave",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cave_path_wreck_path": {
+      "id": "cave_path_wreck_path",
+      "a_id": "cave_path",
+      "b_id": "wreck_path",
+      "form": "road",
+      "name": "cave_path 至 wreck_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wreck_path_wreck_slope": {
+      "id": "wreck_path_wreck_slope",
+      "a_id": "wreck_path",
+      "b_id": "wreck_slope",
+      "form": "road",
+      "name": "wreck_path 至 wreck_slope",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ice_cave_wreck_slope": {
+      "id": "ice_cave_wreck_slope",
+      "a_id": "ice_cave",
+      "b_id": "wreck_slope",
+      "form": "road",
+      "name": "ice_cave 至 wreck_slope",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

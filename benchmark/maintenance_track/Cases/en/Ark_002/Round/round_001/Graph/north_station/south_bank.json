@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_bank",
+  "parent_id": "north_station",
+  "name": "South Bank",
+  "description": "Untreadable snow slope outside the southern post road",
+  "q": -1,
+  "r": 4,
+  "terrain": "ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Military police separately question the freight truck driver who has already been brought to the sentry post questioning room; the trigger only records the questioning act and cannot substitute for arrival",
+  "id": "question_detained_driver",
+  "kind": "logic",
+  "name": "Separately question the driver",
+  "trigger_inputs": {
+    "driver": {
+      "description": "Freight truck driver being questioned",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "Questioning military police",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

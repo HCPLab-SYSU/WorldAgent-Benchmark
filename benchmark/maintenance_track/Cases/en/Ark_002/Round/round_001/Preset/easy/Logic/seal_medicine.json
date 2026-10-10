@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seal_medicine",
+  "name": "Seal Medicine",
+  "description": "A person seals a medicine batch, changing only that batch's seal state.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "medicine batch sealed this time"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.sealed",
+    "value": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "certify_restoration",
+  "name": "签署温室恢复证明",
+  "description": "行动者签署温室恢复证明，不补写此前行为。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.certified",
+    "value": true
+  }
+}
+

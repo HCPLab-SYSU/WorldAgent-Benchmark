@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "granite_reach_graph",
+  "connections": {
+    "depot_kitchen": {
+      "id": "depot_kitchen",
+      "a_id": "freight_depot",
+      "b_id": "kitchen_yard",
+      "form": "road",
+      "name": "货栈至灶房后院",
+      "description": "备冬粮专用后院道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_mill": {
+      "id": "kitchen_mill",
+      "a_id": "kitchen_yard",
+      "b_id": "sawmill",
+      "form": "road",
+      "name": "灶房后院至锯木坊",
+      "description": "后院通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_outerroad": {
+      "id": "kitchen_outerroad",
+      "a_id": "kitchen_yard",
+      "b_id": "outer_road",
+      "form": "road",
+      "name": "灶房后院至外驿道",
+      "description": "后院外侧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

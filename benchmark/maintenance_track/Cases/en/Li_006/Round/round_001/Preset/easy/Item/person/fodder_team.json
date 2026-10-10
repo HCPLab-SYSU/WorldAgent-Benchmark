@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Fodder Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "mule_stable",
+    "kind": "second_level_graph"
+  },
+  "id": "fodder_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Fodder Team",
+  "properties": {
+    "name": "Fodder Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ridge.json",
+  "description": "Camp Impassable Steep Dune's real spatial cell",
+  "id": "camp_dune",
+  "kind": "graph",
+  "name": "Camp Impassable Steep Dune",
+  "parent_id": "caravan_camp",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ridge",
+  "type": "second_level_graph_meta"
+}

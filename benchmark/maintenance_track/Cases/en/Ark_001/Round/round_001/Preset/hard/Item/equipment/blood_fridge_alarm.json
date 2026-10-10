@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "active indicates that the refrigerator is issuing a power supply alarm, not that the blood has spoiled",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "blood_fridge_alarm",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Blood bank refrigerator alarm light",
+  "properties": {
+    "function": "active indicates that the refrigerator is issuing a power supply alarm, not that the blood has spoiled",
+    "name": "Blood bank refrigerator alarm light"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

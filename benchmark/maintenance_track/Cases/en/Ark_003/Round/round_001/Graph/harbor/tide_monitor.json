@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "Shore platform beside the pump house for observing the tide and the West Gate inlet, used for duty watch; beyond the railing there is no waterway connection",
+  "id": "tide_monitor",
+  "kind": "graph",
+  "name": "Inflow Observation Platform",
+  "parent_id": "harbor",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "treasury_inside",
+  "parent_id": "siege_region",
+  "name": "府库内库藏",
+  "description": "府库内库藏；有限地图中的实际地块",
+  "q": 7,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

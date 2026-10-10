@@ -1,0 +1,313 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "pump_two": {
+          "availability_id": "A043",
+          "description": "二号排水机组",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "pump_three": {
+          "availability_id": "A044",
+          "description": "三号排水机组",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "sand_clerk": {
+          "availability_id": "A045",
+          "description": "沙袋清点员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "stone_clerk": {
+          "availability_id": "A046",
+          "description": "石料清点员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "well_technician": {
+          "availability_id": "A047",
+          "description": "围井技术员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "pump_operator": {
+          "availability_id": "A048",
+          "description": "驻泵房操作员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "sandbag_lot_cofferdam": {
+          "availability_id": "A055",
+          "description": "围井沙袋批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "patroller": {
+          "availability_id": "A024",
+          "description": "巡堤人",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "dike_team": {
+          "availability_id": "A025",
+          "description": "抢险队",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "flood_book": {
+          "availability_id": "A026",
+          "description": "汛情册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gauge_up": {
+          "availability_id": "A027",
+          "description": "上水位尺",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "sand_stock": {
+          "availability_id": "A028",
+          "description": "沙袋堆场",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "stone_yard": {
+          "availability_id": "A029",
+          "description": "石料场",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "trench_filter": {
+          "availability_id": "A030",
+          "description": "导滤沟",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cofferdam_work": {
+          "availability_id": "A031",
+          "description": "围井",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "seepage_zone": {
+          "availability_id": "A032",
+          "description": "管涌点围定区",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "judgement_book": {
+          "availability_id": "A033",
+          "description": "险情判定册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "plan_book": {
+          "availability_id": "A034",
+          "description": "转移预案册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "approach_sign": {
+          "availability_id": "A035",
+          "description": "便道管制牌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "medical_tent": {
+          "availability_id": "A036",
+          "description": "医疗棚",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "light_bank": {
+          "availability_id": "A037",
+          "description": "照明灯组",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "duty_book": {
+          "availability_id": "A038",
+          "description": "值班表",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pump_units": {
+          "availability_id": "A039",
+          "description": "一号排水机组",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "villager_group_176": {
+          "availability_id": "A085",
+          "description": "176 人村民群体",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "riprap_crew": {
+          "availability_id": "A086",
+          "description": "抛石施工组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "crest_crew": {
+          "availability_id": "A087",
+          "description": "子埝施工组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "riprap_work": {
+          "availability_id": "A088",
+          "description": "岸侧抛石工程",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "sandbag_lot_crest": {
+          "availability_id": "A089",
+          "description": "子埝沙袋批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "stone_lot_barge": {
+          "availability_id": "A090",
+          "description": "驳运石料批次",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "relief_batch": {
+          "availability_id": "A097",
+          "description": "粮水补给批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "bulletin_book": {
+          "availability_id": "A100",
+          "description": "汛情通报册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_village": {
+          "availability_id": "A075",
+          "description": "东岸村",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_shelter": {
+          "availability_id": "A076",
+          "description": "安置院",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "village_well": {
+          "availability_id": "A077",
+          "description": "村内水井",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "bend_gauge": {
+          "availability_id": "A078",
+          "description": "湾口水尺",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "barge_berth": {
+          "availability_id": "A079",
+          "description": "卸石驳",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "riprap_book": {
+          "availability_id": "A080",
+          "description": "抛石收方册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sub_crest": {
+          "availability_id": "A081",
+          "description": "子埝",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "diversion_ditch": {
+          "availability_id": "A082",
+          "description": "导流沟",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "village_sign": {
+          "availability_id": "A083",
+          "description": "村道管制牌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "relief_store": {
+          "availability_id": "A084",
+          "description": "安置物资库",
+          "asset_path": "Assets/objects/Li/crate.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "channel_patroller": {
+          "availability_id": "A114",
+          "description": "渠外巡查员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "head_patrol_team": {
+          "availability_id": "A116",
+          "description": "堤头巡查组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "mid_patrol_team": {
+          "availability_id": "A117",
+          "description": "堤腰巡查组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "tail_patrol_team": {
+          "availability_id": "A118",
+          "description": "堤尾巡查组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "patrol_head": {
+          "availability_id": "A119",
+          "description": "堤头巡查记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "patrol_mid": {
+          "availability_id": "A120",
+          "description": "堤腰巡查记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "patrol_tail": {
+          "availability_id": "A121",
+          "description": "堤尾巡查记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "peak_record_note": {
+          "availability_id": "A125",
+          "description": "洪峰过境确认记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pump_ledger": {
+          "availability_id": "A110",
+          "description": "泵站水账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "channel_patrol_way": {
+          "availability_id": "A111",
+          "description": "渠外岸上巡查道",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "peak_gauge": {
+          "availability_id": "A112",
+          "description": "洪峰水尺",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "weak_segment": {
+          "availability_id": "A113",
+          "description": "堤腰险段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "cofferdam_wood": {
+          "availability_id": "A142",
+          "description": "围井旧桩木批次",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "repair_seg_item": {
+          "availability_id": "A133",
+          "description": "修复堤段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "sod_rolls": {
+          "availability_id": "A134",
+          "description": "草皮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "recover_book": {
+          "availability_id": "A135",
+          "description": "回收账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "close_book": {
+          "availability_id": "A136",
+          "description": "结案册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "秋汛堤防 / 管涌抢险"
+}

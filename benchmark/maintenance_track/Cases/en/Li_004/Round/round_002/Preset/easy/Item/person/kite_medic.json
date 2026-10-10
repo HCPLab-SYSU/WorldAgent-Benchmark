@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Kite Medic in the Grey River Ford story",
+  "holder": {
+    "id": "south_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Kite Medic",
+  "properties": {
+    "name": "Kite Medic",
+    "role": "medic"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "整合冲击队改装卡车",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "shock_car",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "改装卡车",
+  "properties": {
+    "kind": "卡车",
+    "name": "改装卡车"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "store_gear",
+  "name": "随行驮具真实同地卸库",
+  "description": "随行驮具真实同地卸库；仅写本路径，不替代到场或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际对象 的真实状态或固定属性"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "destination 的真实状态或固定属性"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

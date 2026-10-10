@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "east_sample",
+  "item_type_id": "sample",
+  "name": "东空气样管",
+  "description": "白叶负责的原东样管",
+  "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+  "properties": {
+    "source": "东旧床"
+  },
+  "state": {
+    "collected": false,
+    "result": "unknown"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "white_leaf"
+  }
+}

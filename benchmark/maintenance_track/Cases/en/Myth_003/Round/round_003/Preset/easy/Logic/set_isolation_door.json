@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "A person opens or closes a sound-isolation door from the side of its actual connection endpoint; when closed the connection is impassable, and when reopened passage is restored; interview records are not automatically opened or ended.",
+  "id": "set_isolation_door",
+  "kind": "logic",
+  "name": "Open or close the actual sound-isolation door",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The operator at the door",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "door": {
+      "description": "The actual connection of this door",
+      "nullable": false,
+      "value_type": "connection_ref"
+    },
+    "opened": {
+      "description": "Whether it is actually opened",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$door",
+    "target_kind": "connection",
+    "value": "$opened"
+  }
+}

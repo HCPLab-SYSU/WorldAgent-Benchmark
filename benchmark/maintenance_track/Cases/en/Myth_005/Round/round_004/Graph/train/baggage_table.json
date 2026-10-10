@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "description": "Inner table for inspecting original paper and for Wen Zhou's later independent interview; a work-signal repeater at the table edge still shows the light signal after the baggage room door is closed, without carrying other rooms' sound or text",
+  "id": "baggage_table",
+  "kind": "graph",
+  "name": "Baggage inspection table",
+  "parent_id": "train",
+  "q": 14,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "work_signal_repeater"
+  ],
+  "terrain": "archive",
+  "type": "second_level_graph_meta"
+}

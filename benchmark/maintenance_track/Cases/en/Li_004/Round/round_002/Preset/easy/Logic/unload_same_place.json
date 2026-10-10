@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Unloads a direct load only to the carrier's current actual position and not to any other cell; this is not movement along a route",
+  "id": "unload_same_place",
+  "kind": "logic",
+  "name": "Unload at Same Location",
+  "trigger_inputs": {
+    "destination": {
+      "description": "Adjacent destination cell currently open to passage",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The sole direct mover of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

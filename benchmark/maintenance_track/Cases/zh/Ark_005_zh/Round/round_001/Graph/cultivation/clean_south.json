@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clean_south",
+  "parent_id": "cultivation",
+  "name": "育苗南廊",
+  "description": "收存区外侧通往育苗后廊的通道",
+  "q": 3,
+  "r": 3,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

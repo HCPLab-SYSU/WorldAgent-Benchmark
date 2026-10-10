@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "existing tunnel section requiring final lining; does not by itself mean construction is complete",
+  "id": "final_lining_seg",
+  "kind": "graph",
+  "name": "Final Lining Segment",
+  "parent_id": "face_one",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

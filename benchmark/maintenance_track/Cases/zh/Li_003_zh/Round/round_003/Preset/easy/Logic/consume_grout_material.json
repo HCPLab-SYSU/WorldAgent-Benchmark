@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "consume_grout_material",
+  "name": "分账领用救援材料",
+  "description": "一次领用在源库存和本批次分别原子提交；源remaining减少与批次remaining增加守恒，不允许重复算入库存",
+  "asset_path": null,
+  "trigger_inputs": {
+    "stock": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单独写入的源库存或领取批次"
+    },
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次真实领用后的余量"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$stock",
+    "path": "state.remaining",
+    "value": "$count"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Storehouse merged raw silk inventory",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "silk_inventory",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Storehouse merged raw silk inventory",
+  "properties": {
+    "category": "material",
+    "name": "Storehouse merged raw silk inventory",
+    "unit": "dan"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Raw silk",
+    "process": "Raw silk",
+    "purchased": false,
+    "quality": "Raw material"
+  },
+  "type": "item_instance"
+}

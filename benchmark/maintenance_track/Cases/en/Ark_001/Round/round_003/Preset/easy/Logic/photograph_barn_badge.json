@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The scout photographs the Reunion badge already discovered on the barn crossbeam as evidence; this does not substitute for the discovery, nor claim the badge was taken; actually leave an image record.",
+  "id": "photograph_barn_badge",
+  "kind": "logic",
+  "name": "Photograph badge as evidence",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Reconnaissance operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "badge": {
+      "description": "Crossbeam badge",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "badge_photo",
+    "target_kind": "item",
+    "value": "The Reunion badge on the barn crossbeam has been photographed as evidence"
+  }
+}

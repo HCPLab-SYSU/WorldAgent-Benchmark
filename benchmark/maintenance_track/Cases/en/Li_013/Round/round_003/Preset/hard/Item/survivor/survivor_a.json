@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/winter_explorer.json",
+  "description": "survivor A; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "hollow_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "survivor_a",
+  "item_type_id": "survivor",
+  "kind": "item",
+  "name": "survivor A",
+  "properties": {
+    "name": "survivor A"
+  },
+  "state": {
+    "condition": "frostbite",
+    "found": false,
+    "warm": false
+  },
+  "type": "item_instance"
+}

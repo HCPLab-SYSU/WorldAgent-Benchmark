@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_temperature_record.json",
+  "description": "Registers the cold-wave alarm and the subsequent environment-stable conclusion",
+  "holder": {
+    "id": "med_corner",
+    "kind": "second_level_graph"
+  },
+  "id": "temperature_note",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Temperature Record",
+  "properties": {},
+  "state": {
+    "alarm": false,
+    "certified": false,
+    "readings": [],
+    "stable": false
+  },
+  "type": "item_instance"
+}

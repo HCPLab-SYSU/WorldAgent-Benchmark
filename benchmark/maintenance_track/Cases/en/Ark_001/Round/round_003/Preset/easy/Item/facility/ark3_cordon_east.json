@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A feasible spatial segment for a two-kilometer alert perimeter around the explosion point; other complete-range models may be used equivalently, fixed four segments are not required",
+  "holder": {
+    "id": "farm_cordon_east",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_cordon_east",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Farm station outer perimeter east alert segment",
+  "properties": {
+    "name": "Farm station outer perimeter east alert segment",
+    "purpose": "The east direction covering two kilometers around the farm station blast site"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

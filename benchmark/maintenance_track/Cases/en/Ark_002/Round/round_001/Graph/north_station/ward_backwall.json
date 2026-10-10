@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ward_backwall",
+  "parent_id": "north_station",
+  "name": "Ward Backwall",
+  "description": "Sealed back wall and snow, no path",
+  "q": -2,
+  "r": 4,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

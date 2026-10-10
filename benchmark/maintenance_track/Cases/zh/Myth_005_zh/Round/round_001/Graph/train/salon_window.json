@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "salon_window",
+  "parent_id": "train",
+  "name": "窗边座位",
+  "description": "后区敞开凹位，无隔断藏身空间，原片可见",
+  "q": 3,
+  "r": 1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

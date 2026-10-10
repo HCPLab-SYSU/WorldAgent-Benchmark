@@ -1,0 +1,14 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "show_evidence",
+  "name": "持有人向在场读者出示一件原件",
+  "description": "持有人在原件所在的现场向指定读者出示这一原件；原件身份、内容和持有关系不变。这是一次实际呈示，不代替读者随后检视，也不自动形成观察或结论。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际出示原件的持有人"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "实际出示的同一原件"},
+    "reader": {"value_type": "item_ref", "nullable": false, "description": "同处现场、被出示原件的读者"}
+  },
+  "write": null
+}

@@ -1,0 +1,31 @@
+{
+  "description": "工程队实际在地下管道口检查指定闸门，记录检查已经发生；不自行把闸门状态改为完好、损坏或加锁。",
+  "id": "r2_inspect_gate",
+  "kind": "logic",
+  "name": "检查管道闸门",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "现场工程队",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "受检闸门",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "检查记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

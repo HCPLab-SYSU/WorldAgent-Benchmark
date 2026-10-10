@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "经手功法抄本出借与归还的执事",
+  "holder": {
+    "id": "scripture_pavilion",
+    "kind": "second_level_graph"
+  },
+  "id": "pavilion_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "藏经阁执事",
+  "properties": {
+    "name": "藏经阁执事",
+    "role": "藏经阁执事"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

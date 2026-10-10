@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A patrol officer sets up a temporary checkpoint at the sentry position two kilometers outside the city, actually making the sentry position available for stops and checks; the patrol officer being in place is written by a separate holder evidence",
+  "id": "establish_outer_checkpoint",
+  "kind": "logic",
+  "name": "Temporary checkpoint outside the city established",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "The patrol officer carrying out the post setup",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark3_checkpoint",
+    "target_kind": "item",
+    "value": "established"
+  }
+}

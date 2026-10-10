@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The courier unloads and delivers the medicine they carry at their current cell; this trigger only changes the medicine's holder from the courier to that cell, does not change the courier's position, and does not include transport or treatment.",
+  "id": "deliver_medicine",
+  "kind": "logic",
+  "name": "Deliver medicine to the receiving location",
+  "trigger_inputs": {
+    "courier": {
+      "description": "the courier performing this delivery",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "the medicine held by this courier before this delivery",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient_location": {
+      "description": "the second-level cell where the courier is currently located and which receives this delivery",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$medicine",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient_location",
+      "kind": "second_level_graph"
+    }
+  }
+}

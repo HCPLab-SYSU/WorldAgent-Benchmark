@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "无影灯照明与首批核对血袋送达的位置。",
+  "id": "operating_room",
+  "kind": "graph",
+  "name": "手术室",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "operating",
+  "type": "second_level_graph_meta"
+}

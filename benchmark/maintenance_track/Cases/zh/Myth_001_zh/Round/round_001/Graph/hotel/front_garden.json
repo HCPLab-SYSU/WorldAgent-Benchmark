@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "front_garden",
+  "parent_id": "hotel",
+  "name": "门前花坛",
+  "description": "石沿内种植区，不属于步行路面",
+  "q": -2,
+  "r": 2,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/courtyard.json"
+}

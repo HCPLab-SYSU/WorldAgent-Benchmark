@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "The actual space cell of the gatehouse",
+  "id": "gate_house",
+  "kind": "graph",
+  "name": "Gatehouse",
+  "parent_id": "willow_manor",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

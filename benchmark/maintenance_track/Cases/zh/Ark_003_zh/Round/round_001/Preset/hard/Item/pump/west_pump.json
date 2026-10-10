@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_pump",
+  "item_type_id": "pump",
+  "name": "西泵",
+  "description": "西泵房独立排水设备",
+  "asset_path": "Assets/objects/Ark/harbor_pump.json",
+  "properties": {
+    "role": "西泵房独立排水设备"
+  },
+  "state": {
+    "clean": false,
+    "running": false,
+    "maintenance": "pending"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_pump_room"
+  }
+}

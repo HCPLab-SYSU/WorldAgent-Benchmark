@@ -1,0 +1,74 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_facility.json",
+  "description": "yard facility; instances have independent identities; each state field is used according to the object's role, and inapplicable fields keep their defaults",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "facility",
+  "kind": "item",
+  "name": "yard facility",
+  "properties": {
+    "purpose": {
+      "description": "the fixed role or origin of this object",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "direction": {
+      "description": "current direction of the manual turnout",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "inspection": {
+      "description": "actual inspection conclusion; null means not yet inspected",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "locked": {
+      "description": "whether this clamp is locked",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "permission": {
+      "description": "whether power-on permission has been granted",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "power": {
+      "description": "power state: off, on, isolated; the three are mutually exclusive",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "pressure": {
+      "description": "current pressure in the pipe",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "repair": {
+      "description": "maintenance phase: pending, working or complete",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "whether the hose is sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stage": {
+      "description": "current stage-acceptance record on the dispatch desk",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "weather": {
+      "description": "latest recorded weather message",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

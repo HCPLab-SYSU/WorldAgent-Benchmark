@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A custodian begins sustained guard of the deed pages involved in the case and must stay at the same scene as the pages; other independent records are kept by their respective verifiers",
+  "id": "begin_guard",
+  "kind": "logic",
+  "name": "Begin original-page guard",
+  "trigger_inputs": {
+    "person": {
+      "description": "The custodian who begins guard",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.guarding",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

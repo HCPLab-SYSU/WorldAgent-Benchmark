@@ -1,0 +1,46 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "beast_gear",
+  "name": "beast_gear",
+  "description": "沙海补水线 beast_gear 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/camel.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "role 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "ready": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "ready 的真实状态或固定属性"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "phase 的真实状态或固定属性"
+    },
+    "secured": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "secured 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy_team",
+      "beast_gear",
+      "site_landmark"
+    ]
+  }
+}

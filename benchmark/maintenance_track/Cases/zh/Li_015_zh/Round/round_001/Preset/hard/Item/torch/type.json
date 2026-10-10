@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "torch",
+  "name": "可补充燃料的探洞火把",
+  "description": "可补充燃料的探洞火把",
+  "asset_path": "Assets/objects/Li/torch.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "lit": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "实际点燃"
+    },
+    "fuel": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原装或已补充燃料"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  }
+}

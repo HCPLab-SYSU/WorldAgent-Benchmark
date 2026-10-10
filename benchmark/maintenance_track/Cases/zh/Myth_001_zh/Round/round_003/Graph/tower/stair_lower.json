@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stair_lower",
+  "parent_id": "tower",
+  "name": "下段梯道",
+  "description": "从入口间登向转角的第一步段",
+  "q": 0,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "stairs"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

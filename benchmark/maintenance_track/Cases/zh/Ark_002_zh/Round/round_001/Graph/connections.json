@@ -1,0 +1,748 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "north_medical_graph",
+  "connections": {
+    "c01": {
+      "id": "c01",
+      "a_id": "store",
+      "b_id": "radio",
+      "form": "road",
+      "name": "电台路",
+      "description": "药仓至西侧电台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c02": {
+      "id": "c02",
+      "a_id": "store",
+      "b_id": "loading_lane",
+      "form": "road",
+      "name": "药仓东门路",
+      "description": "药仓经装卸巷向检修棚出发",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c03": {
+      "id": "c03",
+      "a_id": "store",
+      "b_id": "ridge",
+      "form": "road",
+      "name": "山脊入口路",
+      "description": "药仓接入北侧避风支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c04": {
+      "id": "c04",
+      "a_id": "ridge",
+      "b_id": "bypass",
+      "form": "road",
+      "name": "山脊路",
+      "description": "入口至山脊支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c05": {
+      "id": "c05",
+      "a_id": "bypass",
+      "b_id": "ridge_pass",
+      "form": "road",
+      "name": "山口西路",
+      "description": "沿支路进入山口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c06": {
+      "id": "c06",
+      "a_id": "workshop",
+      "b_id": "main_coldroad",
+      "form": "road",
+      "name": "冷柜主路西段",
+      "description": "检修棚至冷柜主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c07": {
+      "id": "c07",
+      "a_id": "store",
+      "b_id": "quarantine_approach",
+      "form": "road",
+      "name": "检疫北路",
+      "description": "药仓南行进入检疫前路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c08": {
+      "id": "c08",
+      "a_id": "quarantine",
+      "b_id": "ward",
+      "form": "door",
+      "name": "隔离室门",
+      "description": "医护可通行，叶叶离室受个人检疫与许可约束",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c09": {
+      "id": "c09",
+      "a_id": "ward",
+      "b_id": "quarantine_exit",
+      "form": "door",
+      "name": "隔离室东门",
+      "description": "隔离室至检疫东路，叶叶离室同样受个人许可约束",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c10": {
+      "id": "c10",
+      "a_id": "relay",
+      "b_id": "relay_exit",
+      "form": "road",
+      "name": "中继东路",
+      "description": "中继站离站下坡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c11": {
+      "id": "c11",
+      "a_id": "gate",
+      "b_id": "clinic",
+      "form": "door",
+      "name": "诊所西门",
+      "description": "入口至验收和候诊区域所在室内，不能与院落位置混同",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c12": {
+      "id": "c12",
+      "a_id": "relay",
+      "b_id": "northern_storetrail",
+      "form": "road",
+      "name": "北侧库路西段",
+      "description": "中继站经北侧库路赴诊所",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c13": {
+      "id": "c13",
+      "a_id": "depot",
+      "b_id": "clinic_northdoor",
+      "form": "road",
+      "name": "储物廊南路",
+      "description": "储物廊通诊所北门前",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c14": {
+      "id": "c14",
+      "a_id": "clinic_northdoor",
+      "b_id": "clinic",
+      "form": "door",
+      "name": "诊所北门",
+      "description": "北门前至诊所室内",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c15": {
+      "id": "c15",
+      "a_id": "clinic",
+      "b_id": "garden_path",
+      "form": "door",
+      "name": "诊所院门",
+      "description": "室内与院内短廊之间的门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c16": {
+      "id": "c16",
+      "a_id": "garden_path",
+      "b_id": "courtyard_windbreak",
+      "form": "road",
+      "name": "院东步道",
+      "description": "短廊通东侧背风坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c17": {
+      "id": "c17",
+      "a_id": "clinic",
+      "b_id": "clinic_utility",
+      "form": "door",
+      "name": "诊所勤务门",
+      "description": "诊所与东侧勤务路相连",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c18": {
+      "id": "c18",
+      "a_id": "loading_lane",
+      "b_id": "workshop",
+      "form": "road",
+      "name": "检修路",
+      "description": "装卸巷通检修棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c19": {
+      "id": "c19",
+      "a_id": "ridge_pass",
+      "b_id": "ridge_descent",
+      "form": "road",
+      "name": "山口东路",
+      "description": "山口至下山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c20": {
+      "id": "c20",
+      "a_id": "ridge_descent",
+      "b_id": "relay",
+      "form": "road",
+      "name": "中继北路",
+      "description": "下山路抵达中继站",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c21": {
+      "id": "c21",
+      "a_id": "main_coldroad",
+      "b_id": "relay",
+      "form": "road",
+      "name": "冷柜主路东段",
+      "description": "主路抵达中继站",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c22": {
+      "id": "c22",
+      "a_id": "quarantine_approach",
+      "b_id": "quarantine",
+      "form": "road",
+      "name": "检疫南路",
+      "description": "检疫前路至检查点",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c23": {
+      "id": "c23",
+      "a_id": "quarantine_exit",
+      "b_id": "south_checkpoint",
+      "form": "road",
+      "name": "检疫驿道",
+      "description": "检疫东路通向东行驿道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c24": {
+      "id": "c24",
+      "a_id": "south_checkpoint",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "东行主路",
+      "description": "驿道通诊所前路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c25": {
+      "id": "c25",
+      "a_id": "clinic_approach",
+      "b_id": "gate",
+      "form": "road",
+      "name": "入口西路",
+      "description": "诊所前路至城郊入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c26": {
+      "id": "c26",
+      "a_id": "relay_exit",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "中继下坡路",
+      "description": "中继东路通诊所前路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c27": {
+      "id": "c27",
+      "a_id": "northern_storetrail",
+      "b_id": "depot",
+      "form": "road",
+      "name": "储物西路",
+      "description": "北侧库路通储物廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c28": {
+      "id": "c28",
+      "a_id": "garden_path",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "院落短廊",
+      "description": "暖灯院落通往诊所正门短廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c29": {
+      "id": "c29",
+      "a_id": "gate",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "院落西入口",
+      "description": "由城郊入口到达室外院落，尚未进入诊所室内",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c30": {
+      "id": "c30",
+      "a_id": "clinic_utility",
+      "b_id": "waste",
+      "form": "road",
+      "name": "后勤南路",
+      "description": "东侧勤务路通后勤场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c31": {
+      "id": "c31",
+      "a_id": "clinic_utility",
+      "b_id": "courtyard_windbreak",
+      "form": "road",
+      "name": "东侧环路",
+      "description": "勤务路通东侧背风坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c32": {
+      "id": "c32",
+      "a_id": "waste",
+      "b_id": "depot",
+      "form": "road",
+      "name": "后勤横路",
+      "description": "后勤场接储物廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c33": {
+      "id": "c33",
+      "a_id": "northern_storetrail",
+      "b_id": "northern_turn",
+      "form": "road",
+      "name": "北门支路西段",
+      "description": "库路分岔至北门岔路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c34": {
+      "id": "c34",
+      "a_id": "northern_turn",
+      "b_id": "clinic_northdoor",
+      "form": "road",
+      "name": "北门支路东段",
+      "description": "岔路接诊所北门前",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c35": {
+      "id": "c35",
+      "a_id": "radio",
+      "b_id": "snow_court",
+      "form": "road",
+      "name": "电台坪路",
+      "description": "电台通下方背风小坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c36": {
+      "id": "c36",
+      "a_id": "snow_court",
+      "b_id": "store",
+      "form": "road",
+      "name": "仓西坪路",
+      "description": "背风小坪回药仓",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c37": {
+      "id": "c37",
+      "a_id": "radio",
+      "b_id": "weather_mast",
+      "form": "road",
+      "name": "观测小路",
+      "description": "电台通气象杆坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c38": {
+      "id": "c38",
+      "a_id": "weather_mast",
+      "b_id": "ridge",
+      "form": "road",
+      "name": "山脊观测路",
+      "description": "观测坪接山脊入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c39": {
+      "id": "c39",
+      "a_id": "ridge",
+      "b_id": "ridge_watch",
+      "form": "road",
+      "name": "瞭望短路",
+      "description": "山脊入口通露天瞭望尽头",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c40": {
+      "id": "c40",
+      "a_id": "bypass",
+      "b_id": "ridge_shelter",
+      "form": "road",
+      "name": "避风岔口",
+      "description": "支路至露天避风凹",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c41": {
+      "id": "c41",
+      "a_id": "loading_lane",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "检修南巷",
+      "description": "装卸巷通检修外坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c42": {
+      "id": "c42",
+      "a_id": "service_court",
+      "b_id": "workshop",
+      "form": "road",
+      "name": "外坪检修门路",
+      "description": "检修外坪通检修棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c43": {
+      "id": "c43",
+      "a_id": "service_court",
+      "b_id": "power_yard",
+      "form": "road",
+      "name": "机组外场路",
+      "description": "外坪通接线维护外场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c44": {
+      "id": "c44",
+      "a_id": "power_yard",
+      "b_id": "main_coldroad",
+      "form": "road",
+      "name": "外场北路",
+      "description": "机组外场接冷柜主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c45": {
+      "id": "c45",
+      "a_id": "loading_lane",
+      "b_id": "buffer_court",
+      "form": "road",
+      "name": "检疫缓冲路",
+      "description": "装卸巷南接缓冲坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c46": {
+      "id": "c46",
+      "a_id": "buffer_court",
+      "b_id": "quarantine",
+      "form": "road",
+      "name": "缓冲检查路",
+      "description": "缓冲坪通检疫门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c47": {
+      "id": "c47",
+      "a_id": "buffer_court",
+      "b_id": "quarantine_exit",
+      "form": "road",
+      "name": "隔离外绕路",
+      "description": "绕开隔离室的室外通路，不穿过患者房间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c48": {
+      "id": "c48",
+      "a_id": "quarantine_exit",
+      "b_id": "south_lane",
+      "form": "road",
+      "name": "南侧驿道入口",
+      "description": "检疫东路接南侧绕路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c49": {
+      "id": "c49",
+      "a_id": "south_lane",
+      "b_id": "south_turn",
+      "form": "road",
+      "name": "雪墙边路",
+      "description": "沿雪墙抵达南路折角",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c50": {
+      "id": "c50",
+      "a_id": "south_turn",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "南路回接",
+      "description": "南侧绕路回接诊所前路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c51": {
+      "id": "c51",
+      "a_id": "clinic_approach",
+      "b_id": "road_snowedge",
+      "form": "road",
+      "name": "院外小径北段",
+      "description": "诊所前路分出院外小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c52": {
+      "id": "c52",
+      "a_id": "road_snowedge",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "院外小径东段",
+      "description": "由小径进入院落，不进入诊所室内",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c53": {
+      "id": "c53",
+      "a_id": "depot",
+      "b_id": "fuel_depot",
+      "form": "road",
+      "name": "燃料棚路",
+      "description": "储物廊通燃料棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c54": {
+      "id": "c54",
+      "a_id": "fuel_depot",
+      "b_id": "northern_storeyard",
+      "form": "road",
+      "name": "储物坪横路",
+      "description": "燃料棚通北侧储物外坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c55": {
+      "id": "c55",
+      "a_id": "northern_storeyard",
+      "b_id": "northern_storetrail",
+      "form": "road",
+      "name": "库路外坪支路",
+      "description": "储物外坪接库路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c56": {
+      "id": "c56",
+      "a_id": "snow_court",
+      "b_id": "ruined_lodge",
+      "form": "door",
+      "name": "封闭旅舍门",
+      "description": "旅舍门已封闭，不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "c57": {
+      "id": "c57",
+      "a_id": "ridge_descent",
+      "b_id": "abandoned_hut",
+      "form": "door",
+      "name": "封闭山屋门",
+      "description": "废弃山屋入口封闭，不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

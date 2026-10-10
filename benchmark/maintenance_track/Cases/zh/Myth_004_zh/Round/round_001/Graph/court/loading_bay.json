@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_bay",
+  "parent_id": "court",
+  "name": "馆内收货区",
+  "description": "展品交入后的暂放区，非样本检查终点",
+  "q": 2,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

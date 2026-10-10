@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "creek-side water point; a real cell in this bounded region",
+  "id": "creek_side",
+  "kind": "graph",
+  "name": "creek-side water point",
+  "parent_id": "base_valley",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

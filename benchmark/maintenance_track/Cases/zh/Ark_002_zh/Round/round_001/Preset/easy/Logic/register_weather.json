@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_weather",
+  "name": "登记天气报告",
+  "description": "调度员将最新收到的一份天气报告登记到电台。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收报告的电台"
+    },
+    "report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已收到的天气消息"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.weather",
+    "value": "$report"
+  }
+}

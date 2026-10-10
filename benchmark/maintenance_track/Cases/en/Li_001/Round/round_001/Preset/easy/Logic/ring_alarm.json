@@ -1,0 +1,16 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "ring_alarm",
+  "name": "Sound the gong alarm",
+  "description": "The watchman or night guard sounds the gong once at the guard post to raise an alarm; does not replace book registration",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The guard personnel who issue the alarm"
+    }
+  },
+  "write": null
+}

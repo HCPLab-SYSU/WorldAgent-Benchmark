@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "filter_trench",
+  "parent_id": "levee_line",
+  "name": "导滤沟口",
+  "description": "导滤沟通向管涌点的沟口",
+  "q": 2,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

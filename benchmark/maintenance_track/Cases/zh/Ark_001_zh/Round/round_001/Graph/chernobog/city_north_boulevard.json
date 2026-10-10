@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "北门内侧通向居民街区的环城路，提供城市道路背景。",
+  "id": "city_north_boulevard",
+  "kind": "graph",
+  "name": "北部环城大道",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

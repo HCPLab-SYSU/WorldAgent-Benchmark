@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Cleanup Squad; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "gate_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "clear_team",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Cleanup Squad",
+  "properties": {
+    "name": "Cleanup Squad"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

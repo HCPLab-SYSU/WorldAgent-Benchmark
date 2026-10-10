@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Blood bags awaiting inspection and battery transport in the hospital's alarm refrigerator",
+  "holder": {
+    "id": "hospital_blood_bank",
+    "kind": "item"
+  },
+  "id": "hospital_blood_batch",
+  "item_type_id": "ark_blood_batch",
+  "kind": "item",
+  "name": "Hospital blood bag batch",
+  "properties": {
+    "name": "Hospital blood bag batch",
+    "source": "City Hospital blood bank"
+  },
+  "state": {
+    "compatibility_checked": false,
+    "temperature_checked": false,
+    "viable": true
+  },
+  "type": "item_instance"
+}

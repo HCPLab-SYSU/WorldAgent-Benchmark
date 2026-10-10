@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Maintenance branch from the handover hall to the electric room",
+  "id": "cable_walk",
+  "kind": "graph",
+  "name": "Machine Front Walk",
+  "parent_id": "service",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

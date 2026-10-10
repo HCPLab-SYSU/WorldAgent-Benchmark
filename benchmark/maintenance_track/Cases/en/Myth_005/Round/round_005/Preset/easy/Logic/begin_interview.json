@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Begin one person's independent interview; only changes the interview state, does not affect the watch. One trigger completes only this semantic action; it does not automatically realize prerequisites, other independent actions, or later judgments.",
+  "id": "begin_interview",
+  "kind": "logic",
+  "name": "Begin one person's independent interview; only changes the interview state, does not affect the watch",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "Only states the object of this action or the explicit basis",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The single object written by this atomic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.interviewing",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

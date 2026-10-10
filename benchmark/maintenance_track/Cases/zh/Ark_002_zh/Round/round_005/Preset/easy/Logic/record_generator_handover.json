@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_generator_handover",
+  "name": "登记机组交接",
+  "description": "技师在机组进入待命后登记可供下一支队伍查阅的交接记录。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记交接记录的技师"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "留下交接记录的机组"
+    },
+    "record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "留给后续队伍的待命交接内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.handover_record",
+    "value": "$record"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "raw_silk_b",
+  "item_type_id": "material",
+  "name": "乙铺四担生丝货包",
+  "description": "乙铺四担生丝货包",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "silk_shop_b"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "乙铺四担生丝货包",
+    "category": "material",
+    "unit": "担"
+  },
+  "state": {
+    "amount": 4,
+    "purchased": false,
+    "process": "生丝",
+    "quality": "原料",
+    "finish": "生丝",
+    "covered": false
+  }
+}

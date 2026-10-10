@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "description": "Where the existing hospital medicine cabinet stands; medicine inspection and acceptance happen here",
+  "id": "pharmacy",
+  "kind": "graph",
+  "name": "Hospital Medicine Cabinet Area",
+  "parent_id": "hospital_region",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hospital",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "A ring road inside the North Gate leading to the residential block, providing urban road context.",
+  "id": "city_north_boulevard",
+  "kind": "graph",
+  "name": "Northern ring avenue",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

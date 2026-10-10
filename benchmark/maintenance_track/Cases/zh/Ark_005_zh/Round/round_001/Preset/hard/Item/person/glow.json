@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "glow",
+  "item_type_id": "person",
+  "name": "荧",
+  "description": "技师与西样检验人员",
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "properties": {},
+  "state": {
+    "observing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_bed"
+  }
+}

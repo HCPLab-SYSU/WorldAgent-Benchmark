@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_wall",
+  "parent_id": "yard",
+  "name": "北围挡",
+  "description": "堆场外侧的封闭钢板围挡",
+  "q": 1,
+  "r": -2,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

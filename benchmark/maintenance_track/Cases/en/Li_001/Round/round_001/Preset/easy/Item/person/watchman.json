@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Watchman in the Old Granary Lane story",
+  "holder": {
+    "id": "night_watch",
+    "kind": "second_level_graph"
+  },
+  "id": "watchman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Watchman",
+  "properties": {
+    "name": "Watchman",
+    "role": "Watchman"
+  },
+  "state": {
+    "status": "on duty"
+  },
+  "type": "item_instance"
+}

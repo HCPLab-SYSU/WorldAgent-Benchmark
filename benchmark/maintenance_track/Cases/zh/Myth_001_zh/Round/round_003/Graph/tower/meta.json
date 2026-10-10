@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "tower",
+  "parent_id": "thirteenth_chime",
+  "name": "钟楼",
+  "description": "按实际行走次序展开的检修梯道与平台，边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "workshop",
+    "stair_lower",
+    "stair_turn",
+    "stair_upper",
+    "platform",
+    "bell_shaft",
+    "gear_cage"
+  ]
+}

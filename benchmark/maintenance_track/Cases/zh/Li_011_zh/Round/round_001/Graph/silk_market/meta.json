@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "silk_market",
+  "parent_id": "weaving_order_graph",
+  "name": "丝行市集",
+  "description": "生丝采买的市集",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "silk_shop_a",
+    "silk_shop_b",
+    "market_street",
+    "porter_guild",
+    "sample_desk",
+    "market_gate",
+    "market_west_wall"
+  ]
+}

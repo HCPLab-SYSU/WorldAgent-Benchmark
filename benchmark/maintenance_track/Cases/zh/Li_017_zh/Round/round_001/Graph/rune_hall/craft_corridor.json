@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "craft_corridor",
+  "parent_id": "rune_hall",
+  "name": "工艺走廊",
+  "description": "刻画区前通行段",
+  "q": 3,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

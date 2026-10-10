@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lava_ditch",
+  "parent_id": "station",
+  "name": "旧熔沟",
+  "description": "凝固熔岩下的深沟，阻断西北边界",
+  "q": -2,
+  "r": -2,
+  "terrain": "ravine",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

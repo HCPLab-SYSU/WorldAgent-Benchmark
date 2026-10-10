@@ -1,0 +1,26 @@
+{
+  "description": "冲击队员实际撬开仓库后门，本操作只改变门的开放状态，不自动装走货物。",
+  "id": "break_warehouse",
+  "kind": "logic",
+  "name": "撬开物资仓库后门",
+  "trigger_inputs": {
+    "member": {
+      "description": "实际撬门的冲击队员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "warehouse": {
+      "description": "物资仓库",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$warehouse",
+    "target_kind": "item",
+    "value": "back_door_open"
+  },
+  "asset_path": null
+}

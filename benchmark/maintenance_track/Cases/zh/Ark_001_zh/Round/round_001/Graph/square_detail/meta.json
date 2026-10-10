@@ -1,0 +1,33 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化中央广场整体：集市、喷泉、广播站及台阶、警务亭、东西出口、护栏与外部主干道，辅以连续步道、廊檐和市场附属空间。",
+  "id": "square_detail",
+  "kind": "graph",
+  "name": "中央广场详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "square_edge",
+    "square_market",
+    "square_west_alley",
+    "square_east_alley",
+    "square_fountain",
+    "square_police_booth",
+    "square_radio_steps",
+    "square_rail",
+    "square_arterial",
+    "square_colonnade",
+    "square_market_storage",
+    "square_broadcast_room",
+    "square_west_walk",
+    "square_south_promenade",
+    "square_fountain_apron",
+    "square_east_market",
+    "square_east_steps",
+    "square_arterial_shoulder",
+    "square_goods_bay",
+    "square_arcade",
+    "square_south_entrance"
+  ],
+  "type": "first_level_graph_meta"
+}

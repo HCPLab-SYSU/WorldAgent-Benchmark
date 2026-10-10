@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "数量未明确的建材卡车群，抵达西门闸口封堵",
+  "holder": {
+    "id": "west_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_construction_trucks",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "建材运输卡车群",
+  "properties": {
+    "kind": "数量未明确的建材卡车群，抵达西门闸口封堵",
+    "name": "建材运输卡车群"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

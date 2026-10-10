@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_switch",
+  "item_type_id": "facility",
+  "name": "西道岔驱动",
+  "description": "固定在 switch 的西道岔驱动及锁舌设施；锁舌卡死，初始仍可供电驱动，岔向为 loading",
+  "asset_path": "Assets/objects/Ark/rail_switch.json",
+  "properties": {
+    "purpose": "公共进路为 rail_inlet__switch；direction=loading 选通 loading__switch，direction=refuge 选通 main_gate，车辆还须满足对应 Connection 的 enterable；人员轨旁安全带不受岔向限制，人工扳辙不恢复驱动或改变闸门"
+  },
+  "state": {
+    "inspection": null,
+    "power": "on",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 0,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": "loading",
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "switch"
+  }
+}

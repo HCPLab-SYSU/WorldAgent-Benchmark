@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/torch.json",
+  "description": "Main Torch; keeps the same identity, and recorded content does not replace physical change",
+  "holder": {
+    "id": "a_yan",
+    "kind": "item"
+  },
+  "id": "main_torch",
+  "item_type_id": "torch",
+  "kind": "item",
+  "name": "Main Torch",
+  "properties": {
+    "name": "Main Torch"
+  },
+  "state": {
+    "fuel": "original",
+    "lit": false
+  },
+  "type": "item_instance"
+}

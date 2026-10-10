@@ -1,0 +1,555 @@
+{
+  "connections": {
+    "mine_entry": {
+      "a_id": "spirit_mine_mouth",
+      "b_id": "mine_threshold",
+      "description": "initially blocked by the door body and the stone barrier; passable only after the barrier is broken and the door is opened",
+      "form": "path",
+      "id": "mine_entry",
+      "name": "only mine-cave gate passage",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "gated"
+      ]
+    },
+    "s01": {
+      "a_id": "sect_gate",
+      "b_id": "gate_steps",
+      "description": "adjacent-cell stone steps",
+      "form": "path",
+      "id": "s01",
+      "name": "sect-gate step path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s02": {
+      "a_id": "gate_steps",
+      "b_id": "root_stone_platform",
+      "description": "adjacent-cell stone steps",
+      "form": "path",
+      "id": "s02",
+      "name": "spirit-testing steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s03": {
+      "a_id": "gate_steps",
+      "b_id": "forecourt",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s03",
+      "name": "forecourt fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s04": {
+      "a_id": "forecourt",
+      "b_id": "inner_affairs_hall",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s04",
+      "name": "main hall entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s05": {
+      "a_id": "inner_affairs_hall",
+      "b_id": "root_stone_platform",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s05",
+      "name": "main hall north gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s06": {
+      "a_id": "root_stone_platform",
+      "b_id": "scripture_pavilion",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s06",
+      "name": "Scripture Pavilion front path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s07": {
+      "a_id": "inner_affairs_hall",
+      "b_id": "sect_store",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s07",
+      "name": "sect store gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s08": {
+      "a_id": "sect_store",
+      "b_id": "scripture_pavilion",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s08",
+      "name": "pavilion side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s09": {
+      "a_id": "sect_store",
+      "b_id": "east_court",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s09",
+      "name": "east court west segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s10": {
+      "a_id": "scripture_pavilion",
+      "b_id": "quiet_path",
+      "description": "adjacent-cell mountain path",
+      "form": "path",
+      "id": "s10",
+      "name": "quiet-room path entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s11": {
+      "a_id": "quiet_path",
+      "b_id": "quiet_porch",
+      "description": "adjacent-cell mountain path",
+      "form": "path",
+      "id": "s11",
+      "name": "quiet-room path rear segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s12": {
+      "a_id": "quiet_porch",
+      "b_id": "cave_dwelling",
+      "description": "adjacent-cell gate passage",
+      "form": "path",
+      "id": "s12",
+      "name": "quiet-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s13": {
+      "a_id": "east_court",
+      "b_id": "quiet_path",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s13",
+      "name": "east-court quiet-room fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s14": {
+      "a_id": "quiet_path",
+      "b_id": "rest_garden",
+      "description": "adjacent-cell footpath",
+      "form": "path",
+      "id": "s14",
+      "name": "pine garden branch path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s15": {
+      "a_id": "rest_garden",
+      "b_id": "well_corner",
+      "description": "adjacent-cell footpath",
+      "form": "path",
+      "id": "s15",
+      "name": "well corner branch path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s16": {
+      "a_id": "inner_affairs_hall",
+      "b_id": "south_walk",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s16",
+      "name": "south corridor entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s17": {
+      "a_id": "south_walk",
+      "b_id": "garden_entry",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s17",
+      "name": "herb-garden front path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s18": {
+      "a_id": "garden_entry",
+      "b_id": "herb_garden",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s18",
+      "name": "keeper's yard entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s19": {
+      "a_id": "herb_garden",
+      "b_id": "sun_path",
+      "description": "adjacent-cell slope path",
+      "form": "path",
+      "id": "s19",
+      "name": "sunny-slope branch front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s20": {
+      "a_id": "sun_path",
+      "b_id": "sunny_slope",
+      "description": "adjacent-cell slope path",
+      "form": "path",
+      "id": "s20",
+      "name": "sunny-slope branch rear segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s21": {
+      "a_id": "sunny_slope",
+      "b_id": "valley_bridge",
+      "description": "adjacent-cell slope path",
+      "form": "path",
+      "id": "s21",
+      "name": "sunny-slope to valley path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s22": {
+      "a_id": "herb_garden",
+      "b_id": "valley_bridge",
+      "description": "adjacent-cell footpath",
+      "form": "path",
+      "id": "s22",
+      "name": "shaded-valley bridge west end",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s23": {
+      "a_id": "valley_bridge",
+      "b_id": "shaded_valley",
+      "description": "adjacent-cell footpath",
+      "form": "path",
+      "id": "s23",
+      "name": "shaded-valley bridge east end",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s24": {
+      "a_id": "east_court",
+      "b_id": "alchemy_room",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s24",
+      "name": "alchemy-room yard gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s25": {
+      "a_id": "alchemy_room",
+      "b_id": "valley_bridge",
+      "description": "adjacent-cell footpath",
+      "form": "path",
+      "id": "s25",
+      "name": "alchemy-room herb-garden trail",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s26": {
+      "a_id": "south_walk",
+      "b_id": "manual_corridor",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s26",
+      "name": "Manual Pavilion corridor north segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s27": {
+      "a_id": "manual_corridor",
+      "b_id": "manual_vault",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s27",
+      "name": "Manual Pavilion entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s28": {
+      "a_id": "manual_vault",
+      "b_id": "martial_approach",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s28",
+      "name": "martial courtyard approach entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s29": {
+      "a_id": "martial_approach",
+      "b_id": "martial_ground",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s29",
+      "name": "Martial Ground entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s30": {
+      "a_id": "martial_ground",
+      "b_id": "rear_steps",
+      "description": "adjacent-cell stone steps",
+      "form": "path",
+      "id": "s30",
+      "name": "rear-mountain steps front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s31": {
+      "a_id": "rear_steps",
+      "b_id": "rear_mountain_gate",
+      "description": "adjacent-cell stone steps",
+      "form": "path",
+      "id": "s31",
+      "name": "rear-mountain steps rear segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s32": {
+      "a_id": "rear_mountain_gate",
+      "b_id": "pine_path",
+      "description": "adjacent-cell mountain path",
+      "form": "path",
+      "id": "s32",
+      "name": "pine-woods path entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s33": {
+      "a_id": "pine_path",
+      "b_id": "rock_turn",
+      "description": "adjacent-cell mountain path",
+      "form": "path",
+      "id": "s33",
+      "name": "pine woods to rock turn",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s34": {
+      "a_id": "rock_turn",
+      "b_id": "spirit_mine_mouth",
+      "description": "adjacent-cell mountain path",
+      "form": "path",
+      "id": "s34",
+      "name": "cave-mouth front path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s35": {
+      "a_id": "mine_threshold",
+      "b_id": "ore_passage",
+      "description": "adjacent-cell inner passage",
+      "form": "path",
+      "id": "s35",
+      "name": "mine passage front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s36": {
+      "a_id": "ore_passage",
+      "b_id": "east_ore_wall",
+      "description": "adjacent-cell inner passage",
+      "form": "path",
+      "id": "s36",
+      "name": "east-wall gathering area entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s37": {
+      "a_id": "east_ore_wall",
+      "b_id": "mine_bend",
+      "description": "adjacent-cell inner passage",
+      "form": "path",
+      "id": "s37",
+      "name": "deep bend front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s38": {
+      "a_id": "mine_bend",
+      "b_id": "mine_chamber",
+      "description": "adjacent-cell inner passage",
+      "form": "path",
+      "id": "s38",
+      "name": "deep bend rear segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s39": {
+      "a_id": "mine_threshold",
+      "b_id": "guard_niche",
+      "description": "adjacent-cell short branch path",
+      "form": "path",
+      "id": "s39",
+      "name": "avoidance niche branch path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s40": {
+      "a_id": "forecourt",
+      "b_id": "true_approach",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s40",
+      "name": "true-lineage courtyard front path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "s41": {
+      "a_id": "true_approach",
+      "b_id": "true_hall",
+      "description": "adjacent-cell courtyard path",
+      "form": "path",
+      "id": "s41",
+      "name": "True Hall entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "qingxu_graph",
+  "type": "graph_connections"
+}

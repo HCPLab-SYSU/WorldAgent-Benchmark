@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_rescue_supply",
+  "name": "Move relief supplies along route",
+  "description": "Carry a batch of relief supplies or gear across one currently available connection, actually changing holder; does not change quantity or claim delivery registration",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The person or supply moving this time"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "A destination cell adjacent via one currently available connection"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

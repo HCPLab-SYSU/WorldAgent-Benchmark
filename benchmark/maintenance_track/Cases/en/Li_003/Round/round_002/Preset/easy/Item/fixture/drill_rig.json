@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "electric wet-drill rig and rods",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "drill_rig",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Drill Rig and Rods",
+  "properties": {
+    "category": "fixture",
+    "name": "Drill Rig and Rods"
+  },
+  "state": {
+    "status": "pending drilling"
+  },
+  "type": "item_instance"
+}

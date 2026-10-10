@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "description": "records in-case judgements that may be revised with evidence and original-item custody registration; original testimony stays on independent carriers",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "inquiry_board",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "case board",
+  "properties": {
+    "source": "investigative working document"
+  },
+  "state": {
+    "conclusion": null,
+    "content": null,
+    "custody": "unregistered",
+    "sealed": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

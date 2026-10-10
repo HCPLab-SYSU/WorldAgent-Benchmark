@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "明确位于出水渠外的岸上巡查道及其巡查状态",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "channel_patrol_start"
+  },
+  "id": "channel_patrol_way",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "渠外岸上巡查道",
+  "properties": {
+    "category": "渠道",
+    "name": "出水渠与渠外巡查道"
+  },
+  "state": {
+    "content": "无",
+    "status": "未巡查"
+  },
+  "type": "item_instance"
+}

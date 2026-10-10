@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "sandbag batch reserved for rushing up the sub-crest",
+  "holder": {
+    "id": "sand_stock",
+    "kind": "second_level_graph"
+  },
+  "id": "sandbag_lot_crest",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "sub-crest sandbag batch",
+  "properties": {
+    "category": "sandbag batch",
+    "name": "sub-crest sandbag batch"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "bag"
+  },
+  "type": "item_instance"
+}

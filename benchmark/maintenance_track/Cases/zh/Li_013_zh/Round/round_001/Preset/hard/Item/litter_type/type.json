@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "litter_type",
+  "name": "担架类别",
+  "description": "担架类别；字段只表示本类别的物理状态或记录内容",
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定的对象名称"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party",
+      "person"
+    ]
+  }
+}

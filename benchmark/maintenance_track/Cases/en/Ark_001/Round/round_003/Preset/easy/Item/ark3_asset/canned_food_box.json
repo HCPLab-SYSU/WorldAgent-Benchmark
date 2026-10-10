@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "A box of canned food left behind in the temporary stronghold at the farm station",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "canned_food_box",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Unopened box of canned food",
+  "properties": {
+    "name": "Unopened box of canned food",
+    "purpose": "A box of canned food left behind in the temporary stronghold at the farm station"
+  },
+  "state": {
+    "status": "sealed"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "急诊医生",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "急诊医生",
+  "properties": {
+    "name": "急诊医生",
+    "role": "医生"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

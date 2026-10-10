@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The approach path on the north side of the dilapidated building block; it does not lead into the water tower cellar.",
+  "id": "ruin_back_lane",
+  "kind": "graph",
+  "name": "North Approach Alley of the Dilapidated Buildings",
+  "parent_id": "slum_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

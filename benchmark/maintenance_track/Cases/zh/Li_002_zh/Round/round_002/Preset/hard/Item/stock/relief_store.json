@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "安置点粮水物资库",
+  "holder": {
+    "id": "shelter_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_store",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "安置物资库",
+  "properties": {
+    "category": "粮水物资",
+    "name": "安置物资库"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "份"
+  },
+  "type": "item_instance"
+}

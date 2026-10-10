@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_guard",
+  "name": "开始原纸看护",
+  "description": "一名保管员开始持续看护涉案契据纸页，须与纸页保持同一现场；其他独立记录由各核验人保管",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "开始看护的保管员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.guarding",
+    "value": true
+  }
+}

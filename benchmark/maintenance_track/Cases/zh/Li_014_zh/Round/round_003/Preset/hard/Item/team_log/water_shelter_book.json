@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_shelter_book",
+  "item_type_id": "team_log",
+  "name": "水队避险册",
+  "description": "水队避险册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "水队避险册",
+    "team": "水队避险册"
+  },
+  "state": {
+    "content": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ration_clerk"
+  }
+}

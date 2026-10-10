@@ -1,0 +1,15 @@
+{
+  "description": "狙击手已经实际进入钟楼后建立控制；人物位置须由真实holder操作体现。",
+  "id": "occupy_clocktower",
+  "kind": "logic",
+  "name": "整合狙击手控制钟楼",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "clocktower",
+    "target_kind": "item",
+    "value": "reunion_sniper_control"
+  },
+  "asset_path": null
+}

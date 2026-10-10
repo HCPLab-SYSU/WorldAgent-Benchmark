@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "医院局部备用照明，不是城市备用机组",
+  "holder": {
+    "id": "operating_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_operating_lamp",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "手术室无影灯",
+  "properties": {
+    "name": "手术室无影灯",
+    "purpose": "医院局部备用照明，不是城市备用机组"
+  },
+  "state": {
+    "status": "off"
+  },
+  "type": "item_instance"
+}

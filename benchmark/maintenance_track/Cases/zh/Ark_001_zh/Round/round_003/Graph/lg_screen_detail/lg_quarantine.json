@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "两名发热患者隔离的旧货仓内部；与常规观察室区别。",
+  "id": "lg_quarantine",
+  "kind": "graph",
+  "name": "旧货仓隔离室",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "quarantine",
+  "type": "second_level_graph_meta"
+}

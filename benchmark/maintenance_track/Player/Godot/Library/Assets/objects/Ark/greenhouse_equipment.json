@@ -1,0 +1,35 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#A9BCBF",
+  "priority": 58,
+  "state_overlays": [
+    {
+      "field": "phase",
+      "equals": "filtering",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "heating",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "open",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "checked",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "idle",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}
+

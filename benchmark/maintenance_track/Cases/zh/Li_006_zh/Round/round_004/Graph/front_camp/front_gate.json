@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "front_gate",
+  "parent_id": "front_camp",
+  "name": "前线营门",
+  "description": "前线营门的实际空间地块",
+  "q": 8,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

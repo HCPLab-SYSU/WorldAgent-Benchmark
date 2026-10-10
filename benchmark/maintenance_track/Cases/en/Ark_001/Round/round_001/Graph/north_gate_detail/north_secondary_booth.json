@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "An approach space by the spare sentry box next to the side gate; no garrison personnel are preset.",
+  "id": "north_secondary_booth",
+  "kind": "graph",
+  "name": "In Front of the Spare Sentry Box",
+  "parent_id": "north_gate_detail",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

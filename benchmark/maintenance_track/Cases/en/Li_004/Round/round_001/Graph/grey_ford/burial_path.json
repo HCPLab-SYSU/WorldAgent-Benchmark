@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Leads to the cemetery from outside the south gate or the market",
+  "id": "burial_path",
+  "kind": "graph",
+  "name": "Outer Burial Path",
+  "parent_id": "grey_ford",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "rain_archive",
+  "connections": {
+    "west_hall_lab_entry": {
+      "id": "west_hall_lab_entry",
+      "a_id": "west_hall",
+      "b_id": "lab_entry",
+      "form": "road",
+      "name": "检验翼前段",
+      "description": "沿西廊进入前室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_vestibule_lab_entry": {
+      "id": "west_vestibule_lab_entry",
+      "a_id": "west_vestibule",
+      "b_id": "lab_entry",
+      "form": "road",
+      "name": "前室北接段",
+      "description": "从主廊经西前厅可抵达前室，不进入访谈室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lab_entry_lab": {
+      "id": "lab_entry_lab",
+      "a_id": "lab_entry",
+      "b_id": "lab",
+      "form": "door",
+      "name": "检验室内门",
+      "description": "通过前室后才能进检验室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

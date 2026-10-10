@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Register the completion of the investigation handover on the existing case board, without automatically making up sign-offs or custody acts that did not occur",
+  "id": "close_case",
+  "kind": "logic",
+  "name": "Register completion of the investigation handover",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The registering person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "board": {
+      "description": "The existing case board",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.completed",
+    "target_id": "$board",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Safety storage zone in the Old Granary Lane story",
+  "holder": {
+    "id": "safety_zone",
+    "kind": "second_level_graph"
+  },
+  "id": "safety_zone",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Lane-mouth safety storage zone",
+  "properties": {
+    "category": "site",
+    "name": "Lane-mouth safety storage zone"
+  },
+  "state": {
+    "capacity": 5,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

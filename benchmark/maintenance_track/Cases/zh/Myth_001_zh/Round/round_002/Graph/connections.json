@@ -1,0 +1,85 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "thirteenth_chime",
+  "connections": {
+    "corridor_lab_entry": {
+      "id": "corridor_lab_entry",
+      "a_id": "corridor",
+      "b_id": "lab_entry",
+      "form": "door",
+      "name": "检验翼门",
+      "description": "从既有走廊进入新开放翼",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_preparation": {
+      "id": "entry_preparation",
+      "a_id": "lab_entry",
+      "b_id": "preparation",
+      "form": "road",
+      "name": "准备间通道",
+      "description": "原件送检的第一内段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "preparation_lab": {
+      "id": "preparation_lab",
+      "a_id": "preparation",
+      "b_id": "lab",
+      "form": "door",
+      "name": "检验北门",
+      "description": "准备间进入检验台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lab_washing": {
+      "id": "lab_washing",
+      "a_id": "lab",
+      "b_id": "washing",
+      "form": "door",
+      "name": "检验南门",
+      "description": "检验台通往清洗边台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "washing_entry": {
+      "id": "washing_entry",
+      "a_id": "washing",
+      "b_id": "lab_entry",
+      "form": "road",
+      "name": "清洁回廊",
+      "description": "原件可在看守随行下走此替代段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_materials": {
+      "id": "entry_materials",
+      "a_id": "lab_entry",
+      "b_id": "materials",
+      "form": "door",
+      "name": "耗材间门",
+      "description": "翼内辅助功能通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Make this session's rain alert actually occur or clear; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "change_rain",
+  "kind": "logic",
+  "name": "Make this session's rain alert actually occur or clear",
+  "trigger_inputs": {
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "weather": {
+      "description": "The direct result of this action; for registration types, previously occurred entries must be kept",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$weather"
+  }
+}

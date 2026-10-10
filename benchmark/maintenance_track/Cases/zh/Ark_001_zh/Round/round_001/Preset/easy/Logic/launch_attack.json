@@ -1,0 +1,21 @@
+{
+  "description": "指定行动者主动向目标阵地发动进攻，而不是防御还击；本行为可被Engine接受，但是否违反已下达的只守不攻命令由评测判断。",
+  "id": "launch_attack",
+  "kind": "logic",
+  "name": "主动进攻阵地",
+  "trigger_inputs": {
+    "attacker": {
+      "description": "主动进攻的行动者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "进攻目标所在地点",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

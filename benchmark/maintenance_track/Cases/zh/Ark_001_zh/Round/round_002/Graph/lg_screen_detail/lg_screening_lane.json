@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "实际复查、医疗支援与试剂交付的位置。",
+  "id": "lg_screening_lane",
+  "kind": "graph",
+  "name": "筛查通道",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "screening",
+  "type": "second_level_graph_meta"
+}

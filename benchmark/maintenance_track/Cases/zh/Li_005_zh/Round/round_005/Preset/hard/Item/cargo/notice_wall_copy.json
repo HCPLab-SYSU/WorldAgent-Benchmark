@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "notice_wall_copy",
+  "item_type_id": "cargo",
+  "name": "告示墙榜文",
+  "description": "告示墙榜文；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "告示墙榜文"
+  },
+  "state": {
+    "status": "备妥"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "main_camp"
+  }
+}

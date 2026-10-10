@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "step",
+  "name": "沿一条可通行连接移动一个实体到相邻地块",
+  "description": "沿一条可通行连接移动一个实体到相邻地块；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "移动的角色、小组、队伍或运输载体"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "相邻目的地"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  },
+  "asset_path": null
+}

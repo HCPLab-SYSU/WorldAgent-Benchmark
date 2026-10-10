@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_hall",
+  "parent_id": "hall",
+  "name": "东阅览廊",
+  "description": "主楼与庭院回廊的连接段",
+  "q": 1,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

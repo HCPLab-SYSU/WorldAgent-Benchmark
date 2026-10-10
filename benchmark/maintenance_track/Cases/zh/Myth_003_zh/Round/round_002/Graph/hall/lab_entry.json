@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lab_entry",
+  "parent_id": "hall",
+  "name": "检验前室",
+  "description": "西阅览廊末端的防雨缓冲间",
+  "q": -2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

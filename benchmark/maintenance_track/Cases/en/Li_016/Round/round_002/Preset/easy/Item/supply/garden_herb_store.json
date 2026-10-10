@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Keeper's Herb Store; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "herb_garden",
+    "kind": "second_level_graph"
+  },
+  "id": "garden_herb_store",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Keeper's Herb Store",
+  "properties": {
+    "name": "Keeper's Herb Store"
+  },
+  "state": {
+    "amount": 0,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

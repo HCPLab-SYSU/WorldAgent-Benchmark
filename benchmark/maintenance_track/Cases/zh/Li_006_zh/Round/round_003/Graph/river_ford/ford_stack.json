@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ford_stack",
+  "parent_id": "river_ford",
+  "name": "北岸渡口堆场",
+  "description": "北岸渡口堆场的实际空间地块",
+  "q": 2,
+  "r": -6,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

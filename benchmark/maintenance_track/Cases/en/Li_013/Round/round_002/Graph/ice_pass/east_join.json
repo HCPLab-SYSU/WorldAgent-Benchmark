@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ice.json",
+  "description": "ice-pass east junction; a real cell in this bounded region",
+  "id": "east_join",
+  "kind": "graph",
+  "name": "ice-pass east junction",
+  "parent_id": "ice_pass",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ice",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "looms",
+  "item_type_id": "fixture",
+  "name": "一号织机",
+  "description": "一号织机",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "loom_bay_a"
+  },
+  "asset_path": "Assets/objects/Li/loom.json",
+  "properties": {
+    "name": "一号织机",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "未查验",
+    "note": "尚无登记"
+  }
+}

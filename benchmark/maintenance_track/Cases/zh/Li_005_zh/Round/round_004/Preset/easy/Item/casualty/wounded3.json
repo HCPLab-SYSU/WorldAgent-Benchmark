@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wounded3",
+  "item_type_id": "casualty",
+  "name": "巷战伤员子队",
+  "description": "巷战伤员子队；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "巷战伤员子队"
+  },
+  "state": {
+    "status": "健康"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "main_force"
+  }
+}

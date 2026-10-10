@@ -1,0 +1,422 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "charcoal": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A022",
+          "description": "charcoal"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A012",
+          "description": "Helper A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "Helper B"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Station General Ledger"
+        },
+        "old_hand_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A027",
+          "description": "Old Hand A who returned with the Station Master"
+        },
+        "old_hand_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Old Hand B who returned with the Station Master"
+        },
+        "old_wood": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A017",
+          "description": "reclaimable old wood"
+        },
+        "roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Helper Roster"
+        },
+        "ruined_shed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A019",
+          "description": "collapsed shed"
+        },
+        "silver": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A016",
+          "description": "silver"
+        },
+        "station_master": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A011",
+          "description": "Station Master"
+        },
+        "stone": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A018",
+          "description": "stone"
+        },
+        "tool_kit": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A021",
+          "description": "saw and chisel tools"
+        },
+        "well_rig": {
+          "asset_path": "Assets/objects/Li/winch.json",
+          "availability_id": "A020",
+          "description": "well rig"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A046",
+          "description": "brick"
+        },
+        "caravan": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A049",
+          "description": "caravan"
+        },
+        "charcoal": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A022",
+          "description": "charcoal"
+        },
+        "depot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Freight Depot Stock Book"
+        },
+        "grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A050",
+          "description": "grain"
+        },
+        "kiln_furnace": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A057",
+          "description": "a kiln that can be lit and quenched independently"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Station General Ledger"
+        },
+        "mill_works": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A047",
+          "description": "sawmill works"
+        },
+        "old_wood": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A017",
+          "description": "reclaimable old wood"
+        },
+        "silver": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A016",
+          "description": "silver"
+        },
+        "station_master": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A011",
+          "description": "Station Master"
+        },
+        "timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A045",
+          "description": "timber"
+        },
+        "wooden_goods": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A048",
+          "description": "wooden goods set"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "banquet_setting": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A078",
+          "description": "hall opening banquet setting"
+        },
+        "caravan": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A049",
+          "description": "caravan"
+        },
+        "depot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Freight Depot Stock Book"
+        },
+        "facade": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A071",
+          "description": "Hall Front"
+        },
+        "guest_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "Guest Book"
+        },
+        "iron": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A073",
+          "description": "iron nails"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Station General Ledger"
+        },
+        "signboard": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A072",
+          "description": "station signboard"
+        },
+        "silver": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A016",
+          "description": "silver"
+        },
+        "stable": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "New Stable"
+        },
+        "station_master": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A011",
+          "description": "Station Master"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A046",
+          "description": "brick"
+        },
+        "charcoal": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A022",
+          "description": "charcoal"
+        },
+        "depot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Freight Depot Stock Book"
+        },
+        "draught_horse": {
+          "asset_path": "Assets/objects/Li/horse.json",
+          "availability_id": "A082",
+          "description": "first draught horse"
+        },
+        "draught_horse_b": {
+          "asset_path": "Assets/objects/Li/horse.json",
+          "availability_id": "A091",
+          "description": "second draught horse"
+        },
+        "fresh_brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A090",
+          "description": "third-kiln batch of sixty new bricks"
+        },
+        "fresh_charcoal": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A087",
+          "description": "newly gathered charcoal transport batch"
+        },
+        "fresh_stone": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A086",
+          "description": "newly quarried stone transport batch"
+        },
+        "grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A050",
+          "description": "grain"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A012",
+          "description": "Helper A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "Helper B"
+        },
+        "iron": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A073",
+          "description": "iron nails"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Station General Ledger"
+        },
+        "roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Helper Roster"
+        },
+        "silver": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A016",
+          "description": "silver"
+        },
+        "sold_timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A088",
+          "description": "sold timber kept at ten pieces"
+        },
+        "stable": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "New Stable"
+        },
+        "stable_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A081",
+          "description": "Stable Book"
+        },
+        "station_master": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A011",
+          "description": "Station Master"
+        },
+        "stone": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A018",
+          "description": "stone"
+        },
+        "timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A045",
+          "description": "timber"
+        },
+        "well_rig": {
+          "asset_path": "Assets/objects/Li/winch.json",
+          "availability_id": "A020",
+          "description": "well rig"
+        },
+        "winter_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A085",
+          "description": "four sacks of winter grain kept separately by the kitchen"
+        },
+        "wood_merchant": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A083",
+          "description": "Wood Merchant"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A046",
+          "description": "brick"
+        },
+        "caravan": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A049",
+          "description": "caravan"
+        },
+        "depot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Freight Depot Stock Book"
+        },
+        "fodder_shed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A095",
+          "description": "Fodder Shed"
+        },
+        "grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A050",
+          "description": "grain"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A012",
+          "description": "Helper A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "Helper B"
+        },
+        "incoming_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A097",
+          "description": "eight sacks of new year-end grain held separately by the caravan"
+        },
+        "iron": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A073",
+          "description": "iron nails"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Station General Ledger"
+        },
+        "roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Helper Roster"
+        },
+        "silver": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A016",
+          "description": "silver"
+        },
+        "sold_brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A098",
+          "description": "sixty bricks delivered to the Wood Merchant"
+        },
+        "stable_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A081",
+          "description": "Stable Book"
+        },
+        "station_master": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A011",
+          "description": "Station Master"
+        },
+        "stone": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A018",
+          "description": "stone"
+        },
+        "type_shed_works": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A096",
+          "description": "neutral appearance for the shed stonework, brickwork and ironwork progress categories; the specific shed is overridden by the Item-A appearance"
+        }
+      }
+    }
+  },
+  "title": "Granite Reach / Station Reconstruction"
+}

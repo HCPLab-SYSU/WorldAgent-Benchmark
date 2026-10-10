@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "common_room",
+  "parent_id": "storm_inn",
+  "name": "通铺房",
+  "description": "通铺房；实物在本格定位",
+  "q": 0,
+  "r": 2,
+  "terrain": "hall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

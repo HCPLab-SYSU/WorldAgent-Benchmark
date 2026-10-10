@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "mount_tool_holder",
+  "name": "装夹一件主刀或刀柄",
+  "description": "装夹一件主刀或刀柄；只完成本次独立状态变化",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.mounted",
+    "value": true
+  }
+}

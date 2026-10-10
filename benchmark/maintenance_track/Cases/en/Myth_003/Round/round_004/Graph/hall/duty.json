@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "description": "A scene with two independent record tables and original-film playback; rear_seal is fixed on this room's side of inner_rear_sealed, so it can be checked while standing in this room without opening the rear door",
+  "id": "duty",
+  "kind": "graph",
+  "name": "Duty archive room",
+  "parent_id": "hall",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "archive",
+  "type": "second_level_graph_meta"
+}

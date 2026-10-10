@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "The old drop hatch, now sealed, through which the inner room cannot be entered or left",
+  "id": "loading_hatch",
+  "kind": "graph",
+  "name": "Disused outer drop hatch",
+  "parent_id": "hall",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "sealed_boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

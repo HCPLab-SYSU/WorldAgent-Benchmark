@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "red_folder",
+  "item_type_id": "record",
+  "name": "红夹",
+  "description": "十八点二十分加贴完整扣存签的红夹；签的完整性不能倒推十八点前后未被打开",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "红夹",
+    "sealed": true,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Two medics holding temporary passes and actually at the screening point begin Infected identification and medical support; record that the support is in place; it does not automatically produce test results for any patient.",
+  "id": "r2_screening_support",
+  "kind": "logic",
+  "name": "Medics begin screening support",
+  "trigger_inputs": {
+    "medics": {
+      "description": "The two medics actually at the screening point",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "passes": {
+      "description": "The two passes actually held",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "record": {
+      "description": "Screening support record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

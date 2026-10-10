@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The outer-edge maintenance platform on the upper part of the clock tower, not directly connected to the streets at ground level.",
+  "id": "clock_service_landing",
+  "kind": "graph",
+  "name": "Side maintenance platform of the clock tower",
+  "parent_id": "street_detail",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

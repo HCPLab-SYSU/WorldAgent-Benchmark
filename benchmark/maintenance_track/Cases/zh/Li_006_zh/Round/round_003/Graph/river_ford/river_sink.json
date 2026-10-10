@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "river_sink",
+  "parent_id": "river_ford",
+  "name": "中流侧沉没遗留位",
+  "description": "中流侧沉没遗留位的实际空间地块",
+  "q": 1,
+  "r": -4,
+  "terrain": "river",
+  "tags": [
+    "sunk_objects_only"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

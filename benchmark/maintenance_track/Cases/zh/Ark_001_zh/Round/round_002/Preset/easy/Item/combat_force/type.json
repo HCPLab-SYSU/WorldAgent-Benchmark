@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "可追踪位置、当前战斗姿态与实际受阻尝试次数的作战单位；位置仅由holder表示",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "combat_force",
+  "kind": "item",
+  "name": "作战单位",
+  "properties": {
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "阵营与职责",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "attempts": {
+      "description": "已实际发生的尝试次数，不是预置事件完成数",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "posture": {
+      "description": "当前战斗姿态，如待命、抵抗、被击溃、交叉火力或沉寂",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

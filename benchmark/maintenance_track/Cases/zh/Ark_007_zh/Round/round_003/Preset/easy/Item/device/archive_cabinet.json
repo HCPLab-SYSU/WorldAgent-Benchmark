@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "archive_cabinet",
+  "item_type_id": "device",
+  "name": "档案柜",
+  "description": "密存室空柜，初始未锁定",
+  "asset_path": "Assets/objects/Ark/archive_cabinet.json",
+  "properties": {
+    "purpose": "密存室空柜，初始未锁定"
+  },
+  "state": {
+    "power": "off",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vault"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "city_south_boundary",
+  "parent_id": "siege_region",
+  "name": "内城南界",
+  "description": "内城南界；有限地图中的实际地块",
+  "q": 6,
+  "r": 3,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

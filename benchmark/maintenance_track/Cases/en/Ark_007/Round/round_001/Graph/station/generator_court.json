@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance and turnaround yard outside the Machine Room",
+  "id": "generator_court",
+  "kind": "graph",
+  "name": "Equipment Rear Yard",
+  "parent_id": "station",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

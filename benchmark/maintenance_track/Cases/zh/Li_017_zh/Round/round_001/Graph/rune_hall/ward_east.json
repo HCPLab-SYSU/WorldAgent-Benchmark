@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ward_east",
+  "parent_id": "rune_hall",
+  "name": "东结界柱位",
+  "description": "封存室东侧柱基，需人亲到",
+  "q": 9,
+  "r": -1,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

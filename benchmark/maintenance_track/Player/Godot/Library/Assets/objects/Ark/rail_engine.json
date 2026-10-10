@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/rail_engine.png",
+  "tint": "#FFFFFF",
+  "priority": 32,
+  "state_overlays": [
+    {
+      "field": "brakes",
+      "equals": false,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "brake_test",
+      "equals": "loading",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "brake_test",
+      "equals": "passed",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "brakes",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    }
+  ]
+}

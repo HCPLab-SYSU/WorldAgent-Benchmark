@@ -1,0 +1,16 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clothes_recheck",
+  "item_type_id": "record",
+  "name": "衣物泥源复核册",
+  "description": "衣物泥源复核册；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "衣物泥源复核册"
+  },
+  "state": {
+    "content": "未登记"
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

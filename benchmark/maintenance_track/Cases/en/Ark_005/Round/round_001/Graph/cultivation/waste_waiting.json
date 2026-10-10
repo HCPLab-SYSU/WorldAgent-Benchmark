@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Stop-off buffer south of the waste transfer corridor",
+  "id": "waste_waiting",
+  "kind": "graph",
+  "name": "Side Path Buffer",
+  "parent_id": "cultivation",
+  "q": 1,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

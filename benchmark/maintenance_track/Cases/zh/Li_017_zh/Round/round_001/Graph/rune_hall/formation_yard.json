@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "formation_yard",
+  "parent_id": "rune_hall",
+  "name": "符阵场",
+  "description": "三槽阵台、中央控制座及回路记录",
+  "q": 5,
+  "r": -2,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

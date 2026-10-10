@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "mark_map",
+  "name": "把有实地观察依据的地块增记到地图",
+  "description": "把有实地观察依据的地块增记到地图；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "制图者"
+    },
+    "map": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "勘探地图"
+    },
+    "known": {
+      "value_type": "second_level_graph_ref_list",
+      "nullable": false,
+      "description": "保留原条目的完整已知地块集合"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$map",
+    "path": "state.known",
+    "value": "$known"
+  },
+  "asset_path": null
+}

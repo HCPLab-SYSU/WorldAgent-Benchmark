@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "join",
+  "name": "同址物品交付或成员编入运输单位",
+  "description": "同址物品交付或成员编入运输单位；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "负责此次交接的现场人员"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "交付或编入的唯一实体"
+    },
+    "holder": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同址接收实体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$holder"
+    }
+  },
+  "asset_path": null
+}

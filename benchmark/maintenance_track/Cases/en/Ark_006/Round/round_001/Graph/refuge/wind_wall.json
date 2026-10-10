@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "high wall protecting the parking rail, cannot be climbed",
+  "id": "wind_wall",
+  "kind": "graph",
+  "name": "North Windbreak Wall",
+  "parent_id": "refuge",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

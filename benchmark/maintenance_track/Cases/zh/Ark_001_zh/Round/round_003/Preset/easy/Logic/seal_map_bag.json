@@ -1,0 +1,21 @@
+{
+  "description": "地图原件装入证物袋后封口；只改变袋的封存状态，装入和送达由各自 holder 操作留下证据",
+  "id": "seal_map_bag",
+  "kind": "logic",
+  "name": "封存地图证物袋",
+  "trigger_inputs": {
+    "bag": {
+      "description": "装有地图的证物袋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$bag",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

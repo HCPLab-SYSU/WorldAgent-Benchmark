@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "摆放感染者名册的桌面",
+  "holder": {
+    "id": "north_registry_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_registry_table",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "登记桌",
+  "properties": {
+    "name": "登记桌",
+    "purpose": "摆放感染者名册的桌面"
+  },
+  "state": {
+    "operational": true,
+    "status": "available"
+  },
+  "type": "item_instance"
+}

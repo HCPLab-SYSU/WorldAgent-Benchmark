@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_buoy",
+  "parent_id": "harbor",
+  "name": "近岸浮标水域",
+  "description": "医院航道外侧的可航连接水面",
+  "q": 4,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "append_entry",
+  "name": "保留原条目并追加一项已取得的调查或业务事实",
+  "description": "保留原条目并追加一项已取得的调查或业务事实；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一目标"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单字段的最终值"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.entry",
+    "value": "$value"
+  },
+  "asset_path": null
+}

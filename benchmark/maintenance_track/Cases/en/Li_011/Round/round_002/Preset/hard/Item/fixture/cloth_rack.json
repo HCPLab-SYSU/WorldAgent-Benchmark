@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Cloth rack",
+  "holder": {
+    "id": "loom_row",
+    "kind": "second_level_graph"
+  },
+  "id": "cloth_rack",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Cloth rack",
+  "properties": {
+    "capacity": 80,
+    "capacity_unit": "bolt",
+    "category": "fixture",
+    "name": "Cloth rack"
+  },
+  "state": {
+    "note": "Not yet recorded",
+    "status": "Available"
+  },
+  "type": "item_instance"
+}

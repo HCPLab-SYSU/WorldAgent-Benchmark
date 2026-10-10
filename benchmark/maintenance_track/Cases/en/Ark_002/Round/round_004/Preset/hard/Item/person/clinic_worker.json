@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Unnamed clinic window worker responsible for clearing the acceptance table",
+  "holder": {
+    "id": "clinic",
+    "kind": "second_level_graph"
+  },
+  "id": "clinic_worker",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Clinic Worker",
+  "properties": {
+    "duty": "Prepare Clinic Acceptance Table"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "healthy",
+    "isolation": "not applicable",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

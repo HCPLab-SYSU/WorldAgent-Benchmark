@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "town_road",
+  "parent_id": "ashford_town",
+  "name": "镇口道路",
+  "description": "镇口至商街的路段",
+  "q": -1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

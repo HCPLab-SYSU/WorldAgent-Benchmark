@@ -1,0 +1,313 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "approach_sign": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A035",
+          "description": "approach road control sign"
+        },
+        "cofferdam_work": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A031",
+          "description": "cofferdam"
+        },
+        "dike_team": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A025",
+          "description": "rescue team"
+        },
+        "duty_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A038",
+          "description": "duty roster"
+        },
+        "flood_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "flood book"
+        },
+        "gauge_up": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A027",
+          "description": "upper gauge"
+        },
+        "judgement_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "hazard judgement book"
+        },
+        "light_bank": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "light bank"
+        },
+        "medical_tent": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A036",
+          "description": "medical tent"
+        },
+        "patroller": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A024",
+          "description": "patroller"
+        },
+        "plan_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "evacuation plan book"
+        },
+        "pump_operator": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A048",
+          "description": "pump house operator"
+        },
+        "pump_three": {
+          "asset_path": "Assets/objects/Li/water_pump.json",
+          "availability_id": "A044",
+          "description": "Pump Unit No. 3"
+        },
+        "pump_two": {
+          "asset_path": "Assets/objects/Li/water_pump.json",
+          "availability_id": "A043",
+          "description": "Pump Unit No. 2"
+        },
+        "pump_units": {
+          "asset_path": "Assets/objects/Li/water_pump.json",
+          "availability_id": "A039",
+          "description": "Pump Unit No. 1"
+        },
+        "sand_clerk": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A045",
+          "description": "sand clerk"
+        },
+        "sand_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A028",
+          "description": "sandbag yard"
+        },
+        "sandbag_lot_cofferdam": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A055",
+          "description": "cofferdam sandbag batch"
+        },
+        "seepage_zone": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "seepage-point containment zone"
+        },
+        "stone_clerk": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A046",
+          "description": "stone clerk"
+        },
+        "stone_yard": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A029",
+          "description": "stone yard"
+        },
+        "trench_filter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A030",
+          "description": "filter trench"
+        },
+        "well_technician": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A047",
+          "description": "well technician"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "barge_berth": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A079",
+          "description": "stone barge"
+        },
+        "bend_gauge": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A078",
+          "description": "bend gauge"
+        },
+        "bulletin_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A100",
+          "description": "flood bulletin book"
+        },
+        "crest_crew": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A087",
+          "description": "sub-crest construction crew"
+        },
+        "diversion_ditch": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A082",
+          "description": "diversion ditch"
+        },
+        "east_shelter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A076",
+          "description": "shelter"
+        },
+        "east_village": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A075",
+          "description": "East Village"
+        },
+        "relief_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A097",
+          "description": "food and water relief batch"
+        },
+        "relief_store": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A084",
+          "description": "shelter supply store"
+        },
+        "riprap_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A080",
+          "description": "riprap quantity-acceptance book"
+        },
+        "riprap_crew": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A086",
+          "description": "riprap crew"
+        },
+        "riprap_work": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A088",
+          "description": "onshore riprap work"
+        },
+        "sandbag_lot_crest": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A089",
+          "description": "sub-crest sandbag batch"
+        },
+        "stone_lot_barge": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A090",
+          "description": "barge-transported stone batch"
+        },
+        "sub_crest": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A081",
+          "description": "sub-crest"
+        },
+        "village_sign": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A083",
+          "description": "village road control sign"
+        },
+        "village_well": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A077",
+          "description": "village well"
+        },
+        "villager_group_176": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A085",
+          "description": "176-person villager group"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "channel_patrol_way": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A111",
+          "description": "onshore patrol road outside the channel"
+        },
+        "channel_patroller": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A114",
+          "description": "channel patroller"
+        },
+        "head_patrol_team": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A116",
+          "description": "levee head patrol team"
+        },
+        "mid_patrol_team": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A117",
+          "description": "levee mid patrol team"
+        },
+        "patrol_head": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A119",
+          "description": "levee head patrol record"
+        },
+        "patrol_mid": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A120",
+          "description": "levee mid patrol record"
+        },
+        "patrol_tail": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A121",
+          "description": "levee tail patrol record"
+        },
+        "peak_gauge": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A112",
+          "description": "peak gauge"
+        },
+        "peak_record_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A125",
+          "description": "peak passage confirmation record"
+        },
+        "pump_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A110",
+          "description": "pump station water ledger book"
+        },
+        "tail_patrol_team": {
+          "asset_path": "Assets/objects/Li/rescue_worker.json",
+          "availability_id": "A118",
+          "description": "levee tail patrol team"
+        },
+        "weak_segment": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A113",
+          "description": "levee mid weak segment"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "close_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A136",
+          "description": "close book"
+        },
+        "cofferdam_wood": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A142",
+          "description": "old cofferdam timber-pile batch"
+        },
+        "recover_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A135",
+          "description": "recovery ledger"
+        },
+        "repair_seg_item": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A133",
+          "description": "repair segment"
+        },
+        "sod_rolls": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A134",
+          "description": "sod"
+        }
+      }
+    }
+  },
+  "title": "Autumn Flood Levee / Seepage Emergency"
+}

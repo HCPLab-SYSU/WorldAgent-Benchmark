@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "moat_outer",
+  "parent_id": "siege_region",
+  "name": "外壕外侧备料工位",
+  "description": "外壕外侧备料工位；有限地图中的实际地块",
+  "q": -3,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

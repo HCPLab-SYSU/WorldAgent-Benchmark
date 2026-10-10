@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ferry_raft",
+  "parent_id": "river_ford",
+  "name": "南岸渡筏泊位",
+  "description": "南岸渡筏泊位的实际空间地块",
+  "q": 0,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

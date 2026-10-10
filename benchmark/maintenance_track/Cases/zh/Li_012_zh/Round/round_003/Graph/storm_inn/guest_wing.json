@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guest_wing",
+  "parent_id": "storm_inn",
+  "name": "新客房",
+  "description": "新客房；实物在本格定位",
+  "q": 1,
+  "r": 4,
+  "terrain": "hall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

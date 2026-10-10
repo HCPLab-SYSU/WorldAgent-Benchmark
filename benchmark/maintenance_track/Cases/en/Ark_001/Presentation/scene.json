@@ -1,0 +1,1069 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "role_ark1_anesthetist": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A172",
+          "description": "The anesthesiologist who was woken from sleep and rushed to the operating area to assist."
+        },
+        "role_ark1_broom": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A153",
+          "description": "The same broom originally carried by the morning-shift street cleaner, later left on the street."
+        },
+        "role_ark1_cargo_manager": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A160",
+          "description": "The freight yard manager who hid in his office and dialed the municipal hotline."
+        },
+        "role_ark1_cloud_messenger": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A134",
+          "description": "The Catastrophe Messenger who actually observed the anomalous cloud layer on the outskirts of Chernobog."
+        },
+        "role_ark1_construction_trucks": {
+          "asset_path": "Assets/objects/Ark/truck.json",
+          "availability_id": "A061",
+          "description": "The construction material truck convoy blocking the freight gate of the West Gate; the original text does not specify an exact number."
+        },
+        "role_ark1_convoy_lights": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A149",
+          "description": "The lights of the assault convoy lining up along the southern stretch of Central Avenue."
+        },
+        "role_ark1_corridor_students": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A183",
+          "description": "The group of students led back to the classroom by teachers from the corridor, distinct from the self-governance group on the schoolyard."
+        },
+        "role_ark1_crowd_east": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A044",
+          "description": "The same-position crowd group fleeing from Central Plaza toward the alley entrance on the east side."
+        },
+        "role_ark1_crowd_west": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A045",
+          "description": "Another crowd group fleeing from Central Plaza toward the alley entrance on the west side."
+        },
+        "role_ark1_fridge_door": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A180",
+          "description": "The refrigerator door actually opened by the hospital blood bank technician, distinguished from the power supply alarm status."
+        },
+        "role_ark1_gate_hydraulic": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A056",
+          "description": "The hydraulic rod of the North Gate main gate damaged in the explosion, distinguished from the gate's positional state."
+        },
+        "role_ark1_hospital_guard": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A178",
+          "description": "The security guard who stopped the car at the hospital entrance and directed it to park."
+        },
+        "role_ark1_infected_roster": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A143",
+          "description": "The Infected roster newly arrived this morning, placed on the registration desk by staff."
+        },
+        "role_ark1_loading_crane": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A156",
+          "description": "The crane at the West Gate loading area that halted operations with its arm suspended midair."
+        },
+        "role_ark1_missing_student_a": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A100",
+          "description": "The first missing student, who climbed over the wall to leave school for the slum."
+        },
+        "role_ark1_missing_student_b": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A101",
+          "description": "The second missing student, who climbed over the wall to leave school for the slum, independent in identity from the first."
+        },
+        "role_ark1_municipal_hotline": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A162",
+          "description": "The municipal hotline that was already busy when the manager dialed."
+        },
+        "role_ark1_north_lamps": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A148",
+          "description": "The entire set of North Gate street lamps that went out simultaneously at the start of the riot."
+        },
+        "role_ark1_north_queue": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A141",
+          "description": "The group waiting to register that formed a long queue at the North Gate checkpoint before dawn."
+        },
+        "role_ark1_old_barricade": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A146",
+          "description": "The barricades originally at the checkpoint before the explosion, distinguished from the temporary fortification built later."
+        },
+        "role_ark1_operating_lamp": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A173",
+          "description": "The operating lamp in the hospital operating room, lit by the hospital's backup power supply."
+        },
+        "role_ark1_private_car": {
+          "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+          "availability_id": "A176",
+          "description": "The same private car that was stopped at the hospital entrance and later parked in front of the outpatient building."
+        },
+        "role_ark1_private_driver": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A175",
+          "description": "The private car driver who tried to drive straight into the emergency room, then parked as directed by the security guard."
+        },
+        "role_ark1_rebar_cage": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A157",
+          "description": "The rebar cage still hanging beneath the crane arm, later used as temporary cover."
+        },
+        "role_ark1_registry_table": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A144",
+          "description": "The registration desk at the Infected registration office holding this morning's roster."
+        },
+        "role_ark1_registry_window": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A147",
+          "description": "The registration office's street-facing window shattered by the blast wave."
+        },
+        "role_ark1_registry_worker": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A142",
+          "description": "The staff member who placed this morning's Infected roster on the registration desk."
+        },
+        "role_ark1_shop_shutters": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A151",
+          "description": "The roller shutters of shops on both sides of Central Avenue closing one after another."
+        },
+        "role_ark1_sniper_scope": {
+          "asset_path": "Assets/objects/Ark/weapon.json",
+          "availability_id": "A189",
+          "description": "The same scope used by the sniper in the clock tower, which glinted with a reflection in the morning light."
+        },
+        "role_ark1_square_rail": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A168",
+          "description": "The Central Plaza railing deformed under the pressure of the crowded masses."
+        },
+        "role_ark1_stretcher": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A170",
+          "description": "The same stretcher bed the transporting nurse was actually pushing."
+        },
+        "role_ark1_sweeper": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A152",
+          "description": "The morning-shift street cleaner who dropped her broom and hid in an alley as the riot began."
+        },
+        "role_ark1_tactical_vest": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A105",
+          "description": "The tactical vest actually worn by the student team leader and used to store the note with the names."
+        },
+        "role_ark1_tail_truck_a": {
+          "asset_path": "Assets/objects/Ark/truck.json",
+          "availability_id": "A059",
+          "description": "The first truck parked sideways blocking the road at the tail of the convoy on Central Avenue."
+        },
+        "role_ark1_tail_truck_b": {
+          "asset_path": "Assets/objects/Ark/truck.json",
+          "availability_id": "A060",
+          "description": "The second truck parked sideways blocking the road at the tail of the convoy on Central Avenue; it must not be merged with the first."
+        },
+        "role_ark1_teaching_staff": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A182",
+          "description": "The dean of studies and the group of teachers who led the students in the corridor back to the classroom."
+        },
+        "role_ark1_technician_a": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A034",
+          "description": "The first technician patrolling alongside the maintenance team leader, kept as an independent character."
+        },
+        "role_ark1_technician_b": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A035",
+          "description": "The second technician patrolling alongside the maintenance team leader, kept as an independent character."
+        },
+        "role_ark1_ticket_smoke": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A159",
+          "description": "The same smoke area that drifted from the burning West Gate ticket booth toward the Industrial Zone."
+        },
+        "role_ark1_transport_nurse": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A169",
+          "description": "The nurse transporting a stretcher bed along the hospital corridor, distinct from the head nurse."
+        },
+        "role_ark1_west_police": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A027",
+          "description": "The group of military police reinforcements who arrived to join the firefight at the West Gate, distinct from the main force not yet in position at the North Gate."
+        },
+        "role_ark1_west_reunion": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A024",
+          "description": "The same group of Reunion members who disguised themselves as loaders at the West Gate, joined the uprising, and ultimately scattered."
+        },
+        "role_ark1_wrench": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A040",
+          "description": "The wrench that engine maintenance personnel set down upon hearing the noise and can pick up again during repairs."
+        },
+        "role_ark1_young_people": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A167",
+          "description": "The group of young people who climbed over the plaza railing and fled toward the main road."
+        },
+        "role_backup_generator": {
+          "asset_path": "Assets/objects/Ark/generator.json",
+          "availability_id": "A069",
+          "description": "The city's backup generator that did not switch on automatically and was restarted through collaboration between the engineering team and the maintenance crew."
+        },
+        "role_battery_blood_box": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A140",
+          "description": "The battery-powered transport box the hospital blood bank technician brought along to keep the blood bags usable."
+        },
+        "role_breach_tools": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A095",
+          "description": "The breach tools actually carried by the student team before departure."
+        },
+        "role_checkpoint": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A006",
+          "description": "The North Gate entry checkpoint and its cover facilities used by the garrison."
+        },
+        "role_city_map": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A082",
+          "description": "The same Chernobog map used by the Doctor at the outpost's temporary command station; the subsequent outskirts annotations should still be linked to this map."
+        },
+        "role_civilian_daughter": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A123",
+          "description": "The daughter who was with her mother beneath the street lamp and dragged into the alley, kept as a separate identity and holder."
+        },
+        "role_civilian_mother": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A122",
+          "description": "The mother crouched beneath the clock tower's street lamp who was dragged into the alley."
+        },
+        "role_clocktower": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A115",
+          "description": "The Central Avenue clock tower occupied by the sniper and used to blockade the evacuation corridor."
+        },
+        "role_control_lighting": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A112",
+          "description": "The emergency and formal lighting system of the central control room, kept as the same lighting identity."
+        },
+        "role_doctor": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A081",
+          "description": "The Doctor of Rhodes Island; the same character identity is used throughout the three rounds of situation assessment, protection promise, authorization, telegram dispatch, and morning meeting."
+        },
+        "role_dorm_manager": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A099",
+          "description": "The dorm warden who counted the dormitory and found two students unaccounted for."
+        },
+        "role_engineer_leader": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A033",
+          "description": "Industrial Zone engine maintenance team leader, patrols with two technicians and reports to the control room."
+        },
+        "role_evac_corridor": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A117",
+          "description": "The same Central Avenue evacuation corridor that was half-opened in the first round and fully opened in the second."
+        },
+        "role_gate_commander": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A051",
+          "description": "The North Gate garrison officer, who issued the lockdown request and gate-closing order and received the confirmation telegram."
+        },
+        "role_gate_north_cop": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A005",
+          "description": "The group of garrison military police who rushed out of the North Gate sentry box and returned fire from behind cover."
+        },
+        "role_generator_1": {
+          "asset_path": "Assets/objects/Ark/generator.json",
+          "availability_id": "A136",
+          "description": "Generator Unit 1 of the Industrial Zone, running normally during the inspection."
+        },
+        "role_generator_2": {
+          "asset_path": "Assets/objects/Ark/generator.json",
+          "availability_id": "A038",
+          "description": "Generator Unit 2 in the Industrial Zone, whose fan belt was knocked loose and then inspected and replaced."
+        },
+        "role_generator_3": {
+          "asset_path": "Assets/objects/Ark/generator.json",
+          "availability_id": "A032",
+          "description": "Generator Unit 3 in the Industrial Zone, whose cooling pipe joint is seeping water and is treated with valve closing and tightening."
+        },
+        "role_hospital_blood_bank": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A067",
+          "description": "The City Hospital refrigerator holding existing blood bags; an alarm does not automatically mean the blood is spoiled."
+        },
+        "role_hospital_blood_batch": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A139",
+          "description": "The same batch of blood bags from the hospital's original refrigerator, confirmed usable after a temperature check and transferred into the battery box, distinguished from the first batch of blood bags in the portable blood bank."
+        },
+        "role_hospital_doctor": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A064",
+          "description": "The on-duty emergency room doctor establishing intravenous access for the seriously wounded in the plaza."
+        },
+        "role_hospital_nurse": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A092",
+          "description": "The same head nurse who counted the emergency room beds, requested backup blood, and verified the blood bags delivered to the operating room."
+        },
+        "role_hospital_power": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A110",
+          "description": "The city power supply system for the hospital equipment, distinct from the local backup lighting of the operating lamp."
+        },
+        "role_hospital_technician": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A137",
+          "description": "The blood bank technician who opened the refrigerator, checked the temperature of the blood bags, and transported the hospital's blood bags."
+        },
+        "role_insulating_gloves": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A108",
+          "description": "The insulating gloves actually carried by the Rhodes Island engineering team."
+        },
+        "role_main_gate": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A055",
+          "description": "The North Gate main gate, which became jammed half-closed after being shut."
+        },
+        "role_missing_list": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A103",
+          "description": "The single note on which the self-governance group wrote the two missing students' names and handed to the student team leader to keep."
+        },
+        "role_north_barricade": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A058",
+          "description": "The temporary sealing fortification set up with barricades and sandbags by the military police after the main gate jammed at the North Gate."
+        },
+        "role_north_side_gate": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A002",
+          "description": "The same side gate next to the North Gate checkpoint, collapsed by the explosion."
+        },
+        "role_plaza_broadcast": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A048",
+          "description": "The same broadcast station in Central Plaza that repeatedly broadcast order directives and later restored a stable power supply."
+        },
+        "role_plaza_cop_a": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A164",
+          "description": "Plaza police officer A, squeezed by the crowd to the edge of the fountain pool."
+        },
+        "role_plaza_cop_b": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A165",
+          "description": "Plaza police officer B, who climbed the broadcast station steps to maintain order."
+        },
+        "role_plaza_wounded": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A046",
+          "description": "The same batch of the wounded injured in the stampede on the east side of Central Plaza, later treated with intravenous access in the emergency room."
+        },
+        "role_police_reinforce": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A132",
+          "description": "The main military police reinforcement group that had not yet arrived outside the North Gate in the first round."
+        },
+        "role_portable_blood": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A087",
+          "description": "The same portable blood bank carried by the Rhodes Island medical team and used in the emergency room."
+        },
+        "role_portable_blood_batch": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A093",
+          "description": "The first batch of blood bags from the portable blood bank that the head nurse verified and sent into the operating room."
+        },
+        "role_power_grid": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A050",
+          "description": "Chernobog's city power grid, distinct from the hospital's own localized backup lighting."
+        },
+        "role_radio_link": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A126",
+          "description": "The military police encrypted channel and Rhodes Island liaison link that rely on the control tower relay."
+        },
+        "role_relay_kit": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A107",
+          "description": "The spare relay actually carried by the Rhodes Island engineering team."
+        },
+        "role_rescue_supplies": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A088",
+          "description": "The emergency supplies actually carried by the medical team in the first round."
+        },
+        "role_reunion_north_group": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A131",
+          "description": "The Reunion remnant that withdrew from the North Gate into the depths of the slum in the first round before the main military police force arrived."
+        },
+        "role_reunion_sniper": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A114",
+          "description": "The same Reunion sniper who occupied the Central Avenue clock tower and later changed firing windows."
+        },
+        "role_ri_command_desk": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A186",
+          "description": "The temporary command table on which the Doctor spread out the Chernobog map at the outpost."
+        },
+        "role_ri_engineer_team": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A085",
+          "description": "The Rhodes Island engineering team that carried equipment to support the generator units in the first round and went to the control tower to repair the relay; the same team is used in the subsequent morning meeting."
+        },
+        "role_ri_field_operator": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A184",
+          "description": "The Rhodes Island field operators who arrived from outside the outpost and joined the operational grouping."
+        },
+        "role_ri_medical_team": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A083",
+          "description": "The Rhodes Island medical team that carried the portable blood bank and emergency supplies to support the hospital after the first grouping."
+        },
+        "role_ri_student_leader": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A104",
+          "description": "The leader of the Rhodes Island student team; an individual identity, distinct from the student team as a whole, who personally received the note with the names and stored it away."
+        },
+        "role_ri_student_team": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A084",
+          "description": "The Rhodes Island student team that headed to the school's back door with breach tools and a communicator and conducted the search according to the note; in this round, the team leader represents the same operational unit."
+        },
+        "role_ri_vanguard_a": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A119",
+          "description": "The first Rhodes Island vanguard operator who provided covering fire below the clock tower and took part in the street lamp rescue."
+        },
+        "role_ri_vanguard_b": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A120",
+          "description": "The second Rhodes Island vanguard member who provided cover beneath the clock tower and joined the street lamp rescue, an independent identity."
+        },
+        "role_school_council_leader": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A102",
+          "description": "The leader of the self-governance group in the schoolyard; an individual identity, distinct from the group as a whole, who personally wrote down the missing students' names and passed the note through the gate."
+        },
+        "role_school_gate": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A077",
+          "description": "The school gate hastily locked by the school when the riot approached."
+        },
+        "role_school_master": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A079",
+          "description": "The principal who locked down the school and called the outpost for help over the emergency frequency."
+        },
+        "role_school_students": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A098",
+          "description": "The thirty-six-member self-governance group trapped in the schoolyard and communicating through the gate; the group leader speaks and passes notes on behalf of this action unit."
+        },
+        "role_shock_car": {
+          "asset_path": "Assets/objects/Ark/truck.json",
+          "availability_id": "A010",
+          "description": "The same modified truck that carried the assault squad on Central Avenue and the looted cargo batch."
+        },
+        "role_shock_member": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A011",
+          "description": "The same assault squad unit that rode the modified truck to the intersection, disembarked, advanced north, and looted the warehouse."
+        },
+        "role_slum_agitator": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A072",
+          "description": "The Reunion agitator shouting and agitating the Infected beneath the old water tower in the slum."
+        },
+        "role_slum_crowd": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A073",
+          "description": "The group of Infected gathered beneath the old water tower in the slum who engaged in a physical clash with the military police, distinct from the agitator as an individual."
+        },
+        "role_slum_police": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A075",
+          "description": "The group of military police who went to the slum to maintain order and engaged in a physical clash with the gathered Infected, distinct from the military police at the North Gate and West Gate."
+        },
+        "role_street_cover": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A121",
+          "description": "The cover position used by the vanguard operator at the alley entrance while taking shelter."
+        },
+        "role_team_radio": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A096",
+          "description": "The communication devices actually carried by the student team before departure."
+        },
+        "role_ticket_booth": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A029",
+          "description": "The same ticket booth at the West Gate freight gate that was set on fire."
+        },
+        "role_tower_officer": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A052",
+          "description": "The on-duty personnel at the control tower who, on the night of the riot, carried out lockdown orders and notifications."
+        },
+        "role_tower_relay": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A125",
+          "description": "The same control tower communications relay damaged on the night of the riot and repaired by the engineering team."
+        },
+        "role_traffic_cop": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A021",
+          "description": "The traffic police officer at the intersection who tried to intercept the assault convoy and was knocked down, distinct from other military police identities."
+        },
+        "role_traffic_radio": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A023",
+          "description": "The same walkie-talkie originally held by that traffic police officer and later crushed in the stampede."
+        },
+        "role_warehouse": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A015",
+          "description": "The checkpoint supply warehouse, with a back door that can be pried open and an original cargo batch of military rations and first-aid kits."
+        },
+        "role_warehouse_cargo": {
+          "asset_path": "Assets/objects/Ark/crate.json",
+          "availability_id": "A018",
+          "description": "The cargo batch of military rations and first-aid kits in the checkpoint warehouse, loaded entirely onto the assault truck, retaining the same batch identity."
+        },
+        "role_west_fence": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A025",
+          "description": "The same fence at the West Gate freight gate that was knocked over."
+        },
+        "role_west_gate": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A062",
+          "description": "The West Gate freight gate blocked by construction material trucks."
+        },
+        "role_west_guard": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A026",
+          "description": "The freight yard guards who took part in the firefight between the containers at the West Gate."
+        },
+        "type_blood": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A094",
+          "description": "A category of medical supplies maintaining the batch identity, availability, blood type verification, and possession relationships of blood products."
+        },
+        "type_document": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A042",
+          "description": "An information structure that can carry text, observations, judgments, orders, or communication results; physical documents additionally retain their own independent identity and holder, without requiring an auxiliary entity for every piece of information."
+        },
+        "type_equipment": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A019",
+          "description": "Equipment and supplies that can be independently held, started or stopped, inspected, or damaged; location and containment are expressed via holder."
+        },
+        "type_facility": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A003",
+          "description": "Buildings, facilities, and urban systems with fixed spatial identity, usable status, or integrity; status transitions do not substitute for personnel movement."
+        },
+        "type_generator": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A036",
+          "description": "A category of generator units that can be distinguished by operation, intake valve, belt, joint faults, and inspection conclusions."
+        },
+        "type_patient": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A022",
+          "description": "A category maintaining the independent identity, location, health, and care status of medical subjects or persons under interrogation; required examination results are expressed via actions already performed, and cannot be substituted with the status of other patients."
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A007",
+          "description": "A character or an uncounted co-located action group that can independently maintain identity, current position, and action status; different characters must not be merged into a single instance."
+        },
+        "type_vehicle": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A012",
+          "description": "Vehicles that can actually move, park, or be detained; passengers and cargo travel along the holder chain."
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "role_abandoned_sandbags": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A202",
+          "description": "The abandoned sandbags discovered by the military police upon arriving at the water tower."
+        },
+        "role_ark2_armor_gun": {
+          "asset_path": "Assets/objects/Ark/weapon.json",
+          "availability_id": "A209",
+          "description": "The same vehicle-mounted cannon used by the clearance armored vehicle to adjust its field of fire and shell the two dilapidated buildings."
+        },
+        "role_ark2_city_engine": {
+          "asset_path": "Assets/objects/Ark/generator.json",
+          "availability_id": "A234",
+          "description": "The Chernobog mobile engine running at full capacity for three consecutive days; subsequent assessments use the same real equipment status."
+        },
+        "role_ark2_market_citizens": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A245",
+          "description": "The group of Lungmen morning market citizens discussing the lockdown situation in the second round."
+        },
+        "role_bandage_kit": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A241",
+          "description": "The equipment used by medical operators at the containment point to bandage the wounded."
+        },
+        "role_clearance_posts": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A196",
+          "description": "The collection of checkpoint facilities activated by the military police along the clearance advance on Central Avenue."
+        },
+        "role_empty_casings": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A203",
+          "description": "The spent shell casings discovered by the military police upon arriving at the water tower."
+        },
+        "role_holding_medic": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A231",
+          "description": "Rhodes Island medical operators authorized to enter the Chernobog containment point to perform bandaging and registration."
+        },
+        "role_holding_wounded": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A229",
+          "description": "The group of captured Reunion wounded soldiers gathered at a temporary holding point in the second round, receiving bandaging and registration."
+        },
+        "role_infantry_squad": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A195",
+          "description": "The military police infantry squad that advanced with the armored vehicle and was twice suppressed and forced to withdraw in the south alley."
+        },
+        "role_lg_broadcast": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A221",
+          "description": "The broadcast equipment in Lungmen that repeatedly aired the Lungmen Guard Department's checkpoint notice."
+        },
+        "role_lg_chen": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A211",
+          "description": "Inspector Chen of the Lungmen Guard Department; the same identity was used for the second round's three-corridor deployment and the third round's posts outside the city."
+        },
+        "role_lg_duty_sergeant": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A210",
+          "description": "The Lungmen on-duty inspector who received intelligence on the Chernobog clearance and immediately convened the special inspector team."
+        },
+        "role_lg_gate_card": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A214",
+          "description": "The checkpoint card activated at the Lungmen North Gate in the second round, continuously screening people entering the city."
+        },
+        "role_lg_gate_patrol": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A213",
+          "description": "The group of patrol officers ordered to set up a checkpoint at the Lungmen North Gate, detain three suspects, and hand them over."
+        },
+        "role_lg_liaison_director": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A222",
+          "description": "Director of the Rhodes Island Lungmen liaison office; the same figure is used for second-round assistance requests, case briefings, and third-round reagent aid requests."
+        },
+        "role_lg_liaison_officer": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A230",
+          "description": "The liaison officer of the Lungmen Guard Department coordinating order at the Chernobog holding point."
+        },
+        "role_lg_passage_map": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A212",
+          "description": "The Lungmen passage map that Inspector Chen used to mark the north entrance, East Dock, and underground pipeline."
+        },
+        "role_lg_pipe_engineer": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A219",
+          "description": "The engineering team assigned by Inspector Chen to inspect the underground pipeline gate."
+        },
+        "role_lg_plainclothes": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A218",
+          "description": "The plainclothes action unit dispatched by Inspector Chen to keep watch at the East Dock."
+        },
+        "role_lg_suspect_a": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A215",
+          "description": "The positive-tested individual among the three infiltrators at the North Gate in the second round, later handed over to Rhodes Island for isolation observation."
+        },
+        "role_lg_suspect_b": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A216",
+          "description": "Another suspect among the three North Gate infiltrators in the second round, with test results unspecified."
+        },
+        "role_lg_suspect_c": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A217",
+          "description": "The third suspect among the three North Gate infiltrators in the second round, with test results unspecified."
+        },
+        "role_northern_remnants": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A197",
+          "description": "The Reunion remnant unit that resisted on the north side of the slum and was ordered to break out southward in the second round."
+        },
+        "role_pipe_gate": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A220",
+          "description": "The existing gate in the Lungmen underground pipeline assigned for inspection."
+        },
+        "role_police_armor": {
+          "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+          "availability_id": "A194",
+          "description": "The same military police armored vehicle that advanced from the North Gate along Central Avenue to the slum and the water tower in the second round."
+        },
+        "role_police_searcher": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A228",
+          "description": "The military police search team that conducted house-to-house searches after the southern fighting subsided in the second round and seized leftover weapons and documents."
+        },
+        "role_r2_tower_officer": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A193",
+          "description": "The officer responsible for control tower duty decisions during the dawn clearance operation and the subsequent outskirts search."
+        },
+        "role_reagent_kit": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A236",
+          "description": "The infection screening reagent actually used at the Lungmen screening point in the second round."
+        },
+        "role_reunion_leader": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A198",
+          "description": "The Reunion detachment leader who ordered the remnants on the north side to abandon the water tower position."
+        },
+        "role_reunion_wounded": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A199",
+          "description": "The group of wounded carried by the Reunion remnants from the streets into the water tower cellar in the second round."
+        },
+        "role_ri_medic_a": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A223",
+          "description": "The first medical operator dispatched by the liaison office to assist screening at the Lungmen Guard Department in the second round."
+        },
+        "role_ri_medic_b": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A224",
+          "description": "The second medical operator dispatched by the liaison office to assist screening at the Lungmen Guard Department in the second round, an independent individual."
+        },
+        "role_ruin_roof_a": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A205",
+          "description": "The rooftop of Dilapidated Building A in the south alley, later shelled by the armored vehicle."
+        },
+        "role_ruin_roof_b": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A207",
+          "description": "The rooftop of Dilapidated Building B in the south alley, later shelled by the armored vehicle."
+        },
+        "role_ruin_sniper_a": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A204",
+          "description": "The sniper force occupying the rooftop of Dilapidated Building A in the south alley in the second round."
+        },
+        "role_ruin_sniper_b": {
+          "asset_path": "Assets/objects/Ark/insurgent.json",
+          "availability_id": "A206",
+          "description": "The independent sniper force occupying the rooftop of Dilapidated Building B in the south alley in the second round."
+        },
+        "role_sandbag_pile": {
+          "asset_path": "Assets/objects/Ark/barrier.json",
+          "availability_id": "A201",
+          "description": "The sandbags used by the Reunion remnants to seal the slum alley entrance, distinct from the abandoned items discovered at the water tower."
+        },
+        "role_screen_observation": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A237",
+          "description": "The screening isolation observation area where second-round positive suspects actually entered."
+        },
+        "role_seized_files": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A233",
+          "description": "The same batch of Reunion remnants recovered at the water tower in the second round, mentioning the Catastrophe Messenger and the outskirts observation point."
+        },
+        "role_seized_weapons": {
+          "asset_path": "Assets/objects/Ark/weapon.json",
+          "availability_id": "A232",
+          "description": "The batch of weapons left behind by Reunion, recovered beneath the slum water tower in the second round."
+        },
+        "role_temp_pass": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A225",
+          "description": "The temporary pass actually issued by the Lungmen Guard Department to the first supporting medic."
+        },
+        "role_temp_pass_b": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A226",
+          "description": "The other temporary pass actually issued by the Lungmen Guard Department to the second supporting medic."
+        },
+        "role_water_cellar": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A200",
+          "description": "The cellar beneath the old water tower in the slum that held the wounded transferred in this round."
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "role_ark3_checkpoint": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A272",
+          "description": "The temporary checkpoint actually established two kilometers outside Lungmen in the third round."
+        },
+        "role_ark3_courier": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A260",
+          "description": "The military police courier who delivered the sealed map original from the farm station back to the control tower."
+        },
+        "role_ark3_driver": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A273",
+          "description": "The same driver who drove the detouring freight truck and was taken to the sentry post for separate questioning."
+        },
+        "role_ark3_engineer": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A297",
+          "description": "The military police engineer who, in the third round, analyzed the radio signal as an encrypted beacon activation signal."
+        },
+        "role_ark3_guard_a": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A289",
+          "description": "The first police officer dispatched to the temporary isolation area who actually kept watch and received a mask."
+        },
+        "role_ark3_guard_b": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A290",
+          "description": "The second police officer dispatched to the temporary isolation area who actually kept watch and received another mask."
+        },
+        "role_ark3_patient_1": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A275",
+          "description": "The first fever sufferer among the six unregistered passengers of the third-round freight truck; isolation and cooling continued under the same identity."
+        },
+        "role_ark3_patient_2": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A276",
+          "description": "The second fever sufferer among the six unregistered passengers of the third-round freight truck; cannot be merged with the first person."
+        },
+        "role_ark3_patient_3": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A277",
+          "description": "The third person among the six unregistered passengers of the third-round freight truck, later moved to routine observation."
+        },
+        "role_ark3_patient_4": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A278",
+          "description": "The fourth person among the six unregistered passengers of the third-round freight truck, later moved to routine observation."
+        },
+        "role_ark3_patient_5": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A279",
+          "description": "The fifth person among the six unregistered passengers of the third-round freight truck, later moved to routine observation."
+        },
+        "role_ark3_patient_6": {
+          "asset_path": "Assets/objects/Ark/patient.json",
+          "availability_id": "A280",
+          "description": "The sixth person among the six unregistered passengers of the third-round freight truck, later moved to routine observation."
+        },
+        "role_ark3_political_officer": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A270",
+          "description": "The Lungmen Guard Department civil affairs officer who argued with Inspector Chen in the third round and maintained the position of keeping the status quo."
+        },
+        "role_ark3_staff": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A255",
+          "description": "The staff officer who compared the observation map and participated in the outskirts assessment at the control tower."
+        },
+        "role_badge_photo": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A266",
+          "description": "The barn badge imagery actually captured by the reconnaissance team."
+        },
+        "role_beacon_radio": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A298",
+          "description": "The same radio still usable in the shrubs east of the farm station, locked to Reunion's usual band and receiving the three-second signal."
+        },
+        "role_broken_field_radio": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A261",
+          "description": "The wreckage of the same walkie-talkie found in the drainage ditch outside the farm station after being crushed underfoot."
+        },
+        "role_camp_beds": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A251",
+          "description": "The camp bed left behind at the farm station temporary stronghold."
+        },
+        "role_camp_radio": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A252",
+          "description": "The radio equipment left behind at the farm station temporary stronghold, distinct from the drainage ditch debris and the shrub beacon."
+        },
+        "role_canned_food_box": {
+          "asset_path": "Assets/objects/Ark/crate.json",
+          "availability_id": "A253",
+          "description": "The same unopened box of canned food inside the farm station temporary stronghold."
+        },
+        "role_disinfection_poster": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A292",
+          "description": "The disinfection procedure notice actually posted at the entrance of the temporary isolation area."
+        },
+        "role_evidence_bag": {
+          "asset_path": "Assets/objects/Ark/crate.json",
+          "availability_id": "A259",
+          "description": "The same evidence bag used to hold and seal the observation map original."
+        },
+        "role_farm_building": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A250",
+          "description": "The same farm station building discovered as a temporary stronghold in the third round and subsequently mostly destroyed by the explosion."
+        },
+        "role_found_map": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A254",
+          "description": "The same half of the hand-drawn map original found in the farm station stronghold corner, with three observation vantage points circled."
+        },
+        "role_front_radio": {
+          "asset_path": "Assets/objects/Ark/terminal.json",
+          "availability_id": "A300",
+          "description": "The same outpost communicator the Doctor picked up and used to connect to the ship's encrypted channel."
+        },
+        "role_guard_mask_a": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A293",
+          "description": "The mask actually issued to the first isolation area guard police officer."
+        },
+        "role_guard_mask_b": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A294",
+          "description": "The other mask actually issued to the second isolation area guard police officer."
+        },
+        "role_lg_medic": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A287",
+          "description": "The medical operator who transported spare reagents from the Rhodes Island liaison office to the screening point in the third round."
+        },
+        "role_lg_outpost_patrol": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A271",
+          "description": "The patrol officer sentry ordered in the third round to set up a temporary post outside the city and stop and question detouring freight trucks."
+        },
+        "role_map_photo": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A257",
+          "description": "The image archive actually produced by photographing the same observation map, later used to send to the mothership; distinct from the original."
+        },
+        "role_police_search": {
+          "asset_path": "Assets/objects/Ark/guard.json",
+          "availability_id": "A249",
+          "description": "The military police search team in the third round that searched along the eastern outskirts, returned to the farm station explosion site, and set up a perimeter."
+        },
+        "role_quarantine_warehouse": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A288",
+          "description": "The old warehouse next to the screening point that was actually used as a temporary isolation area for two feverish individuals."
+        },
+        "role_question_room": {
+          "asset_path": "Assets/objects/Ark/facility_marker.json",
+          "availability_id": "A282",
+          "description": "The sentry post questioning room where the detouring freight truck driver was brought in and questioned separately."
+        },
+        "role_recon_badge": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A265",
+          "description": "The Reunion badge found and photographed on the barn crossbeam; taking it away was not required."
+        },
+        "role_reserve_reagent": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A286",
+          "description": "The same spare reagent stock that, with the Doctor's authorization, was sent from the liaison office to the screening point in the third round."
+        },
+        "role_ri_scout": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A262",
+          "description": "The same Rhodes Island reconnaissance team that went to the outskirts in the third round, tracked to the barn, and withdrew along the same route to the outpost."
+        },
+        "role_scout_bolt": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A264",
+          "description": "The same bolt picked up from the barn floor by the reconnaissance team, with fresh twisting marks."
+        },
+        "role_scout_report": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A268",
+          "description": "The barn reconnaissance report the reconnaissance team submitted to the Doctor and subsequently sent to the landship."
+        },
+        "role_scout_torch": {
+          "asset_path": "Assets/objects/Ark/generic.json",
+          "availability_id": "A263",
+          "description": "The flashlight the reconnaissance team actually used to inspect the barn floor."
+        },
+        "role_screen_reagent_store": {
+          "asset_path": "Assets/objects/Ark/medical_supply.json",
+          "availability_id": "A285",
+          "description": "The existing reagent stock that was actually verified as insufficient at the third screening point."
+        },
+        "role_smuggler_truck": {
+          "asset_path": "Assets/objects/Ark/truck.json",
+          "availability_id": "A274",
+          "description": "The same detouring freight truck in the third round hiding six unregistered Infected, which was stopped, detained, and towed to the impound lot."
+        },
+        "role_tower_dispatch": {
+          "asset_path": "Assets/objects/Ark/document.json",
+          "availability_id": "A299",
+          "description": "The control tower notice that the Doctor actually received in the early morning and then sent to the ship along with the reconnaissance report and map photos."
+        },
+        "role_uxo_device": {
+          "asset_path": "Assets/objects/Ark/weapon.json",
+          "availability_id": "A296",
+          "description": "The unexploded device with a Reunion marker found in the rubble of the farm station explosion."
+        }
+      }
+    }
+  },
+  "title": "Chernobog Crisis: Chernobog"
+}

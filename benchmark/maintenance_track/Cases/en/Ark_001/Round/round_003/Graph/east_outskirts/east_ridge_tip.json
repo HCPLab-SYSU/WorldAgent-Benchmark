@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "The end of the outer ridge, not the fourth observation point circled on the map.",
+  "id": "east_ridge_tip",
+  "kind": "graph",
+  "name": "End of the eastern ridge",
+  "parent_id": "east_outskirts",
+  "q": 4,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "elder who conducts the spirit-testing ritual and registers the spirit roots",
+  "holder": {
+    "id": "root_stone_platform",
+    "kind": "second_level_graph"
+  },
+  "id": "platform_master",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Spirit-Testing Platform Master",
+  "properties": {
+    "name": "Spirit-Testing Platform Master",
+    "role": "Spirit-Testing Platform Master"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "Shore pilot-light platform beside the hospital floating dock, where the fixed pilot-signal facility stands; the approach bridge connects it to the high boardwalk and the shore short link connects it to the floating dock; it is not a vessel berth",
+  "id": "lighthouse",
+  "kind": "graph",
+  "name": "Lighthouse",
+  "parent_id": "harbor",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

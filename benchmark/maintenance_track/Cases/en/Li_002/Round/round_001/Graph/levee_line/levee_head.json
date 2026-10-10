@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the levee head segment of the levee",
+  "id": "levee_head",
+  "kind": "graph",
+  "name": "levee head segment",
+  "parent_id": "levee_line",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

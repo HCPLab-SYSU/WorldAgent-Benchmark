@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "tunnel lighting and power supply equipment",
+  "holder": {
+    "id": "power_skid",
+    "kind": "second_level_graph"
+  },
+  "id": "power_skid_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Power Skid",
+  "properties": {
+    "category": "fixture",
+    "name": "tunnel lighting and power skid"
+  },
+  "state": {
+    "status": "not powered"
+  },
+  "type": "item_instance"
+}

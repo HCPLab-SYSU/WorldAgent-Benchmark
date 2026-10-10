@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Whole Unit with Independent Identity; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "gear"
+    ],
+    "mode": "required"
+  },
+  "id": "force",
+  "kind": "item",
+  "name": "Whole Unit with Independent Identity",
+  "properties": {
+    "name": {
+      "description": "Unit Name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "side": {
+      "description": "Faction identity; the original garrison and the upstream remnant are kept strictly separate",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "Unit's current actual phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

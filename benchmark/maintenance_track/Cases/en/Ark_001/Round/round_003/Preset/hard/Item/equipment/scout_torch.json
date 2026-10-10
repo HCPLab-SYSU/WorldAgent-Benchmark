@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Used for inspecting the barn floor and crossbeam",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "scout_torch",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Reconnaissance flashlight",
+  "properties": {
+    "function": "On-site lighting",
+    "name": "Reconnaissance flashlight"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

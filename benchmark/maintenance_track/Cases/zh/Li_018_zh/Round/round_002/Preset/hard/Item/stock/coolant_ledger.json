@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "冷却水累计加注量账，初始零；只累加实际注入量，泄漏不从该累计入水账扣除",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gen_set"
+  },
+  "id": "coolant_ledger",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "冷却水账",
+  "properties": {
+    "name": "冷却水账"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

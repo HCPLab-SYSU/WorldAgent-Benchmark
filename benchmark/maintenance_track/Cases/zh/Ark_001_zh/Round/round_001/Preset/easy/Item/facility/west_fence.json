@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "货运闸口发难时被掀翻的栅栏",
+  "holder": {
+    "id": "west_fence",
+    "kind": "second_level_graph"
+  },
+  "id": "west_fence",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "西门货运栅栏",
+  "properties": {
+    "name": "西门货运栅栏",
+    "purpose": "货运闸口发难时被掀翻的栅栏"
+  },
+  "state": {
+    "operational": true,
+    "status": "upright"
+  },
+  "type": "item_instance"
+}

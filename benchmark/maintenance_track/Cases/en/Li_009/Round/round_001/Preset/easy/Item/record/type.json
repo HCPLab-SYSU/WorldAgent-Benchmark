@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Independent Case Record Book",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Independent Case Record Book",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "Cumulative facts; cannot replace physical change",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Crane Ledger Original; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "crane_deck",
+    "kind": "second_level_graph"
+  },
+  "id": "crane_original",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Crane Ledger Original",
+  "properties": {
+    "name": "Crane Ledger Original",
+    "source_text": "Around the midnight hour of the tide night, the crane worker of this case was on duty, with a record of unloading a heavy cart"
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": null,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

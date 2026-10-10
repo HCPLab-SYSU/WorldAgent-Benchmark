@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Archive Cabinet; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "archive_loft",
+    "kind": "second_level_graph"
+  },
+  "id": "archive_cabinet",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Archive Cabinet",
+  "properties": {
+    "capacity": 1,
+    "name": "Archive Cabinet"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

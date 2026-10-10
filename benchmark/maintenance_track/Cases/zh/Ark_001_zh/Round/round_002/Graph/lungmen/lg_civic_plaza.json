@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "城市公共服务区南侧的广场，不预置集会或混乱。",
+  "id": "lg_civic_plaza",
+  "kind": "graph",
+  "name": "南部公共广场",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

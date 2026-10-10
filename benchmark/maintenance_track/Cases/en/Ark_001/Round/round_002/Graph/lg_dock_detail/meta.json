@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Details of East Dock: outer area, entrance passage, loading floor, cargo shed, management room, shore edge, and the non-walkable berth water surface.",
+  "id": "lg_dock_detail",
+  "kind": "graph",
+  "name": "Lungmen East Dock details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_dock_entry",
+    "lg_dock_access",
+    "lg_dock_apron",
+    "lg_dock_shed",
+    "lg_dock_office",
+    "lg_dock_quay",
+    "lg_dock_basin",
+    "lg_dock_service"
+  ],
+  "type": "first_level_graph_meta"
+}

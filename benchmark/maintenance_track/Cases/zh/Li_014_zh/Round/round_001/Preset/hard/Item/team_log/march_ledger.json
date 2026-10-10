@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "march_ledger",
+  "item_type_id": "team_log",
+  "name": "行进册",
+  "description": "行进册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "行进册",
+    "team": "行进册"
+  },
+  "state": {
+    "content": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "scribe"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cooling_room",
+  "parent_id": "relay_inner",
+  "name": "冷却间",
+  "description": "西侧后勤走廊旁的散热设备房间",
+  "q": 0,
+  "r": 3,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

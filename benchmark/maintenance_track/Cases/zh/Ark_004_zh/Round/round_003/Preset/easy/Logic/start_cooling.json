@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_cooling",
+  "name": "自动开始冷却",
+  "description": "处于自动模式的散热器自行进入冷却阶段；无需人员在场，不同时完成电文拟稿、发送或停机。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "cooling"
+  }
+}

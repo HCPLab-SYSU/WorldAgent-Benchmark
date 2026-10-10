@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Impassable wall remains at the southeast edge of the grounds",
+  "id": "south_rubble",
+  "kind": "graph",
+  "name": "Southeast Wall Ruins",
+  "parent_id": "relay_yard",
+  "q": 6,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

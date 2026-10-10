@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Lower the lock-chamber water level to this reading by draining; the drain/balance valve can be operated with the remote handwheel in the shore shared control room, no one needs to enter the water cell, and no equalization certification is recorded",
+  "id": "lower_water",
+  "kind": "logic",
+  "name": "Lower the lock-chamber water level",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "basin": {
+      "description": "Lock-chamber water body",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "level": {
+      "description": "Actual water level after this drainage, in meters",
+      "nullable": false,
+      "value_type": "number"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.water_level",
+    "target_id": "$basin",
+    "target_kind": "item",
+    "value": "$level"
+  }
+}

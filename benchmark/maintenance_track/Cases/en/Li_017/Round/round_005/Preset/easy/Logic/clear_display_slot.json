@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Clear the display slot after the object is archived; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "clear_display_slot",
+  "kind": "logic",
+  "name": "Clear the display slot after the object is archived",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.slot",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "none"
+  }
+}

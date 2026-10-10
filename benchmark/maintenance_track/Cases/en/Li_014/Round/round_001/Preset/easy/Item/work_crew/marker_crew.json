@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Advance Marker and Survey Crew; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "marker_crew",
+  "item_type_id": "work_crew",
+  "kind": "item",
+  "name": "Advance Marker and Survey Crew",
+  "properties": {
+    "name": "Advance Marker and Survey Crew",
+    "task": "Advance Marker and Survey Crew"
+  },
+  "state": {
+    "phase": "idle",
+    "ready": true
+  },
+  "type": "item_instance"
+}

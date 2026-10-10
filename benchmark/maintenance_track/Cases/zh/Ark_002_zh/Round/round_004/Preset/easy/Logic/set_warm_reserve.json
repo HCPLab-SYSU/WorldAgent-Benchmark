@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "set_warm_reserve",
+  "name": "转入保温备用",
+  "description": "技师将机组工作模式转入保温备用。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "转换工作模式的机组"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.mode",
+    "value": "保温备用"
+  }
+}

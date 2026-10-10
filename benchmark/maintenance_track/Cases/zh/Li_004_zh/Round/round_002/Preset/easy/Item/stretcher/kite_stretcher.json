@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "kite_stretcher",
+  "item_type_id": "stretcher",
+  "name": "赤鸢后送担架队",
+  "description": "赤鸢后送担架队；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "south_bank"
+  },
+  "properties": {
+    "name": "赤鸢后送担架队"
+  },
+  "state": {
+    "status": "可用"
+  }
+}

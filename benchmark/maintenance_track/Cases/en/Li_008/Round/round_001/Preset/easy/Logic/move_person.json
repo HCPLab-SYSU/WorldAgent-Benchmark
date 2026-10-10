@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A character moves along one open adjacent connection; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "move_person",
+  "kind": "logic",
+  "name": "A character moves along one open adjacent connection",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The actual destination cell directly adjacent to the current cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

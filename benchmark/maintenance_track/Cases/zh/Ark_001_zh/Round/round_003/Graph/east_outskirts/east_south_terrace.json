@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "农业站外围的荒田台地。",
+  "id": "east_south_terrace",
+  "kind": "graph",
+  "name": "东南荒田台地",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

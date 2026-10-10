@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_heater.json",
+  "description": "Equipment that supplies heat from the electric room to the interlayer; it does not accept tray baking",
+  "holder": {
+    "id": "electric_room",
+    "kind": "second_level_graph"
+  },
+  "id": "heater",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Interlayer Heater",
+  "properties": {},
+  "state": {
+    "checked": false,
+    "open": false,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

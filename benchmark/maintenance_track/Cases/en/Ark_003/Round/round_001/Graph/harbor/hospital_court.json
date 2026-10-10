@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "description": "Shore courtyard connecting the high boardwalk, floating dock and pharmacy entrance; the father and daughter can wait here",
+  "id": "hospital_court",
+  "kind": "graph",
+  "name": "Hospital Waiting Area",
+  "parent_id": "harbor",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hospital",
+  "type": "second_level_graph_meta"
+}

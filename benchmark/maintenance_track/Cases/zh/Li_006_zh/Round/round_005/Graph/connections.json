@@ -1,0 +1,124 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grain_route_graph",
+  "connections": {
+    "camp_entry__granary_lane": {
+      "id": "camp_entry__granary_lane",
+      "a_id": "camp_entry",
+      "b_id": "granary_lane",
+      "form": "path",
+      "name": "camp_entry 至 granary_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "granary_lane__front_granary": {
+      "id": "granary_lane__front_granary",
+      "a_id": "granary_lane",
+      "b_id": "front_granary",
+      "form": "path",
+      "name": "granary_lane 至 front_granary",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_entry__muster_field": {
+      "id": "camp_entry__muster_field",
+      "a_id": "camp_entry",
+      "b_id": "muster_field",
+      "form": "path",
+      "name": "camp_entry 至 muster_field",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "muster_field__attack_lane": {
+      "id": "muster_field__attack_lane",
+      "a_id": "muster_field",
+      "b_id": "attack_lane",
+      "form": "path",
+      "name": "muster_field 至 attack_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "attack_lane__forward_line": {
+      "id": "attack_lane__forward_line",
+      "a_id": "attack_lane",
+      "b_id": "forward_line",
+      "form": "path",
+      "name": "attack_lane 至 forward_line",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forward_line__breach_zhai": {
+      "id": "forward_line__breach_zhai",
+      "a_id": "forward_line",
+      "b_id": "breach_zhai",
+      "form": "path",
+      "name": "forward_line 至 breach_zhai",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_entry__camp_square": {
+      "id": "camp_entry__camp_square",
+      "a_id": "camp_entry",
+      "b_id": "camp_square",
+      "form": "path",
+      "name": "camp_entry 至 camp_square",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_square__report_yard": {
+      "id": "camp_square__report_yard",
+      "a_id": "camp_square",
+      "b_id": "report_yard",
+      "form": "path",
+      "name": "camp_square 至 report_yard",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "muster_field__watch_tower_f": {
+      "id": "muster_field__watch_tower_f",
+      "a_id": "muster_field",
+      "b_id": "watch_tower_f",
+      "form": "path",
+      "name": "muster_field 至 watch_tower_f",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

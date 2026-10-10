@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Current Camp Entry Permit; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "scribe",
+    "kind": "item"
+  },
+  "id": "gate_clearance",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Current Camp Entry Permit",
+  "properties": {
+    "name": "Current Camp Entry Permit"
+  },
+  "state": {
+    "content": "no entry yet",
+    "phase": "unchecked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "rune blank contaminated by annihilation, initially in the advanced vault",
+  "holder": {
+    "id": "advanced_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "foul_rune",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "Foul Rune Blank",
+  "properties": {
+    "element": "void",
+    "name": "Foul Rune Blank"
+  },
+  "state": {
+    "inspected": false,
+    "slot": "none",
+    "status": "tainted"
+  },
+  "type": "item_instance"
+}

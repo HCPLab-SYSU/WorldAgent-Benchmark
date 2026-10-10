@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The alley behind shops on the east side of the sidewalk.",
+  "id": "street_north_shop_lane",
+  "kind": "graph",
+  "name": "Back alley behind the shops on the northern section",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_find_victim",
+  "name": "发现并登记伤者",
+  "description": "搜救组实际发现一名或多名伤者并登记身份，不包含救出或治疗",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收本次登记的册簿"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "包含既有有效记录及本次新增事实的登记内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "remaining_key",
+  "item_type_id": "goods",
+  "name": "留账房的原钥",
+  "description": "留在账房的一把原货栈钥匙，不代替下落待查的第二把",
+  "asset_path": "Assets/objects/Li/keys.json",
+  "properties": {
+    "name": "留账房的原钥",
+    "unit": "把"
+  },
+  "state": {
+    "amount": 1,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tally_office"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_dig_one",
+  "name": "完成一号面本循环掘进",
+  "description": "本面循环浓度复测合格后结束本循环",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一状态变化的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际在场或公开控制岗的执行人"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "本循环掘进完成"
+  }
+}

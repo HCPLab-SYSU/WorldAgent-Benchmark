@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "实际参与者协商达成文档所述集合约定；只保存共识，不表示已到集合地点。",
+  "id": "agree_rendezvous",
+  "kind": "logic",
+  "name": "达成明确集合约定",
+  "trigger_inputs": {
+    "record": {
+      "description": "具有明确内容和来源的本次行为记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "实际执行本能力的行为者；接报时为接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

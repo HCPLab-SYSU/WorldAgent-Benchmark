@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "vehicle entity type in case Li_003",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "vehicle",
+  "kind": "item",
+  "name": "vehicle",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "current status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

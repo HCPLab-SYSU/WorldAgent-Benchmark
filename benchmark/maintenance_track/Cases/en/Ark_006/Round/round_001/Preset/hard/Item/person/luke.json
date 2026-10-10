@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "West Turnout engineer, responsible for genset and coupler servicing",
+  "holder": {
+    "id": "switch",
+    "kind": "second_level_graph"
+  },
+  "id": "luke",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Luke",
+  "properties": {
+    "purpose": "West Turnout engineer, responsible for genset and coupler servicing"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

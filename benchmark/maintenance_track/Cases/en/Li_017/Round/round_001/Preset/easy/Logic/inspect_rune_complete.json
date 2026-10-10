@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Complete one physical inspection; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "inspect_rune_complete",
+  "kind": "logic",
+  "name": "Complete one physical inspection",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.inspected",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Load a batch of co-present cloth into the actually present cloth cart; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "load_cloth_cart",
+  "kind": "logic",
+  "name": "Load a batch of co-present cloth into the actually present cloth cart",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cart": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$cart",
+      "kind": "item"
+    }
+  }
+}

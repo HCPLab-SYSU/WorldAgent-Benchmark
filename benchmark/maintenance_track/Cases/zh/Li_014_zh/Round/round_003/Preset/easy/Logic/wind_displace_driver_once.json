@@ -1,0 +1,24 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "wind_displace_driver_once",
+  "name": "仅指定驼夫风暴强制逐邻边位移；同格脱离允许",
+  "description": "仅指定驼夫风暴强制逐邻边位移；同格脱离允许；仅写本路径，不替代到场或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "destination 的真实状态或固定属性"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "lost_driver",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

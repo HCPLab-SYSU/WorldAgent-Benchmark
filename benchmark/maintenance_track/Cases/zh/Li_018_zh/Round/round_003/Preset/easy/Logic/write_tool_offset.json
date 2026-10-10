@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write_tool_offset",
+  "name": "写入机床刀补",
+  "description": "把对刀仪实测读数对应的刀补参数写入机床区车床本体；不是台账记录",
+  "asset_path": null,
+  "trigger_inputs": {
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "lathe",
+    "path": "state.offset",
+    "value": "$value"
+  }
+}

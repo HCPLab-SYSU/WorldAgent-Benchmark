@@ -1,0 +1,20 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_terminal.png",
+  "tint": "#A8BBC1",
+  "priority": 46,
+  "state_overlays": [
+    {
+      "field": "open",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "open",
+      "equals": false,
+      "icon": "Assets/icons/Ark/closed.svg"
+    }
+  ]
+}
+

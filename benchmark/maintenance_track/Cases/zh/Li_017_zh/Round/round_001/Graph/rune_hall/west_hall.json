@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_hall",
+  "parent_id": "rune_hall",
+  "name": "西厅廊",
+  "description": "大厅到工作区及评审台的分岔",
+  "q": 1,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_gap",
+  "name": "堵塞后关闭上筏通道格",
+  "description": "堵塞后关闭上筏通道格；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "second_level_graph",
+    "target_id": "clear_gap",
+    "path": "state.enterable",
+    "value": false
+  },
+  "asset_path": null
+}

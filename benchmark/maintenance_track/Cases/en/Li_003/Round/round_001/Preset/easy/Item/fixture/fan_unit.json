@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/ventilation_fan.json",
+  "description": "portal fan unit",
+  "holder": {
+    "id": "vent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "fan_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Fan Unit",
+  "properties": {
+    "category": "fixture",
+    "name": "Fan Unit"
+  },
+  "state": {
+    "status": "pending hoisting"
+  },
+  "type": "item_instance"
+}

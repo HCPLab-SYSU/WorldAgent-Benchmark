@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "river surface off the bank; walkers cannot enter directly",
+  "id": "river_reach",
+  "kind": "graph",
+  "name": "Ashford River Water",
+  "parent_id": "ashford_town",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "water_barrier"
+  ],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_wall",
+  "parent_id": "hall",
+  "name": "档案翼外墙",
+  "description": "北部工作翼的固定玻璃外墙",
+  "q": 3,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Observe or re-verify on site at the current location; an independent atomic behavior that does not simultaneously perform movement, verification, recording or other behaviors",
+  "id": "observe",
+  "kind": "logic",
+  "name": "Observe or re-verify on site at the current location",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the observer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "the cell where the observer actually is",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "subject": {
+      "description": "this observation's target and explicit observation scope",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

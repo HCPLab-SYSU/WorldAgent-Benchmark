@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe",
+  "name": "在现场清点或检验一项目标",
+  "description": "在现场清点或检验一项目标；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实施者"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次所在现场"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次检查的明确范围"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

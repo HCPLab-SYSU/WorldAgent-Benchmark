@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Fixed glass outer wall of the north work wing",
+  "id": "archive_wall",
+  "kind": "graph",
+  "name": "Archive wing outer wall",
+  "parent_id": "hall",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

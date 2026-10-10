@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The corridor where the dean of studies and teachers drive students back into the classrooms.",
+  "id": "school_corridor",
+  "kind": "graph",
+  "name": "School corridor",
+  "parent_id": "school_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

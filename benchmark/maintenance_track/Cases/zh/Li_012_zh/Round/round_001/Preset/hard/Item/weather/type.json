@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "weather",
+  "name": "外部天气阶段",
+  "description": "外部天气阶段",
+  "asset_path": "Assets/objects/Li/none.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际自然阶段"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

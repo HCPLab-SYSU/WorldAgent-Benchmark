@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "camp",
+  "item_type_id": "camp_type",
+  "name": "营地器材",
+  "description": "营地器材；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "营地器材"
+  },
+  "state": {
+    "phase": "packed"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/tent.json"
+}

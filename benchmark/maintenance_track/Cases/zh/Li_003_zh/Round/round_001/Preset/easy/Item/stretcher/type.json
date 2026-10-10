@@ -1,0 +1,39 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stretcher",
+  "name": "单人担架",
+  "description": "每副最多承载一名伤员，可整体载入罐笼",
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "cage"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "类别"
+    },
+    "capacity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "固定人员限载"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "担架状态"
+    }
+  }
+}

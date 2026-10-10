@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_pump.json",
+  "description": "Independent drainage equipment in the west pump room",
+  "holder": {
+    "id": "west_pump_room",
+    "kind": "second_level_graph"
+  },
+  "id": "west_pump",
+  "item_type_id": "pump",
+  "kind": "item",
+  "name": "West pump",
+  "properties": {
+    "role": "Independent drainage equipment in the west pump room"
+  },
+  "state": {
+    "clean": false,
+    "maintenance": "pending",
+    "running": false
+  },
+  "type": "item_instance"
+}

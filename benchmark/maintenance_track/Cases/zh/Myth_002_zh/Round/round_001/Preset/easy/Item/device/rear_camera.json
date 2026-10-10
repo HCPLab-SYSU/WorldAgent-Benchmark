@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rear_camera",
+  "item_type_id": "device",
+  "name": "后部摄录机",
+  "description": "面向后廊出入口的独立摄录机，可在不同实验前重新架设",
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "properties": {
+    "purpose": "后廊、下层后沿或货梯口的独立连续留片"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "rear_view",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "passage"
+  }
+}

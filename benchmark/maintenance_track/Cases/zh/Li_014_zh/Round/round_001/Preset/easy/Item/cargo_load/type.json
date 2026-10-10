@@ -1,0 +1,40 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cargo_load",
+  "name": "cargo_load",
+  "description": "沙海补水线 cargo_load 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "goods": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "goods 的真实状态或固定属性"
+    },
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "count 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "status 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "beast_gear",
+      "site_landmark"
+    ]
+  }
+}

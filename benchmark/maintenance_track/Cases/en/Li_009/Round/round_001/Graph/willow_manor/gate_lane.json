@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "The actual space cell of the gatehouse lane",
+  "id": "gate_lane",
+  "kind": "graph",
+  "name": "Gatehouse Lane",
+  "parent_id": "willow_manor",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rail_inlet",
+  "parent_id": "yard",
+  "name": "侧线咽喉",
+  "description": "诊疗侧线通往西道岔的连续钢轨段",
+  "q": 0,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

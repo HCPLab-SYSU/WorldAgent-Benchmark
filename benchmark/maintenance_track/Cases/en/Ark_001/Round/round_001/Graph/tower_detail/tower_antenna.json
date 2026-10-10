@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance space near the antenna on the platform, not an indication that the relay has been repaired.",
+  "id": "tower_antenna",
+  "kind": "graph",
+  "name": "Antenna maintenance platform",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

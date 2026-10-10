@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_coupler.json",
+  "description": "independent facility awaiting inspection and installation of the original certified pin",
+  "holder": {
+    "id": "tractor",
+    "kind": "item"
+  },
+  "id": "coupler",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "tractor coupler",
+  "properties": {
+    "purpose": "independent facility awaiting inspection and installation of the original certified pin"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

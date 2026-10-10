@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sola",
+  "item_type_id": "person",
+  "name": "索拉",
+  "description": "领取与送达备件和医用品的信使",
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "properties": {
+    "purpose": "领取与送达备件和医用品的信使"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  }
+}

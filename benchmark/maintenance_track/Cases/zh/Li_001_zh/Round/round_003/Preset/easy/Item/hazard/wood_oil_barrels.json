@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "粮油铺后间的桐油桶",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_oil_barrels",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "桐油桶",
+  "properties": {
+    "category": "hazard",
+    "name": "桐油桶"
+  },
+  "state": {
+    "count": 4,
+    "status": "未检查"
+  },
+  "type": "item_instance"
+}

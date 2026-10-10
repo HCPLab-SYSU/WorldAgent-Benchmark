@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Prying open the warehouse back door actually opens its passage connection; the door's state is written separately, and carrying cannot pass through a still-closed door merely by name.",
+  "id": "ark1_open_warehouse_passage",
+  "kind": "logic",
+  "name": "Open passage through the warehouse back door",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "north_warehouse_rear__north_warehouse",
+    "target_kind": "connection",
+    "value": true
+  }
+}

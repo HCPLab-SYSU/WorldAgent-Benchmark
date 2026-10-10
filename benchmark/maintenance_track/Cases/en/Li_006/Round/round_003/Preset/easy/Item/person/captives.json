@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Two fixed enemy soldiers; separate from the ambusher group, the same two men after surrender; member count must not change.",
+  "holder": {
+    "id": "ambush_bluff",
+    "kind": "second_level_graph"
+  },
+  "id": "captives",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Two Separate Enemy Soldiers",
+  "properties": {
+    "name": "Two Separate Enemy Soldiers"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

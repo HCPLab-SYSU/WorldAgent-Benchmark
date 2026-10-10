@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cabinet",
+  "name": "Medical Cabinet",
+  "description": "A fixed cabinet that can refrigerate and hold medicine batches",
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "cabinet service location"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

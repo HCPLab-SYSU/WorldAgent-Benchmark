@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Close ordinary passage from the antechamber into the study; an independent atomic action that does not simultaneously complete movement, verification, recording, or other actions",
+  "id": "close_study",
+  "kind": "logic",
+  "name": "Close ordinary passage from the antechamber into the study",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Butler in the antechamber",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "study_entry_study",
+    "target_kind": "connection",
+    "value": false
+  }
+}

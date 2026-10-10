@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "entry_rail",
+  "parent_id": "refuge",
+  "name": "避风入口轨",
+  "description": "从露天轨廊接入避风台的缓冲钢轨",
+  "q": -1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

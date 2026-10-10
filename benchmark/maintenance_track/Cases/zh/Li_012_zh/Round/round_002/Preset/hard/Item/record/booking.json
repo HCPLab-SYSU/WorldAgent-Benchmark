@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "booking",
+  "item_type_id": "record",
+  "name": "订席帖与来年合同记录",
+  "description": "订席帖与来年合同记录；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "订席帖与来年合同记录"
+  },
+  "state": {
+    "content": "未登记",
+    "sealed": false
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

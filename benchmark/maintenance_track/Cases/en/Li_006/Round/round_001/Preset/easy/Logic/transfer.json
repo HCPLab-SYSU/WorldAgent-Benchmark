@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Deliver or load a physical object in the same cell; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "transfer",
+  "kind": "logic",
+  "name": "Deliver or load a physical object in the same cell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the agent already in the same cell",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "the single object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "the co-located recipient or container",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

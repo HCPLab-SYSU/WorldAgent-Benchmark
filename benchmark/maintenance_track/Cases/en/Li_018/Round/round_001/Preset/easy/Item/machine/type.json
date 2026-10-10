@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/lathe.json",
+  "description": "Machine body; its power circuit is a separate control-room entity",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "machine",
+  "kind": "item",
+  "name": "Actual lathe",
+  "properties": {
+    "name": {
+      "description": "equipment name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "cooling": {
+      "description": "whether machine cooling is already engaged",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "offset": {
+      "description": "Actual tool offset parameter, initially unset",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "spin_tested": {
+      "description": "whether this idle test run completed normally; it does not mean permanent idling",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

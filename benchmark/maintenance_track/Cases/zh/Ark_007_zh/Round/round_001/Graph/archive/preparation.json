@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "preparation",
+  "parent_id": "archive",
+  "name": "文献整理室",
+  "description": "连接干燥室与修复区的日常整理空间",
+  "q": 1,
+  "r": -1,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

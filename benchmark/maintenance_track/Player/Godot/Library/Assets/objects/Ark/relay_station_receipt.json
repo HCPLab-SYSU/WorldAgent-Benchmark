@@ -1,0 +1,20 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#C1DDBF",
+  "priority": 72,
+  "state_overlays": [
+    {
+      "field": "verified",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "verified",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}
+

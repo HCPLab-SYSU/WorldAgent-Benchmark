@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ila",
+  "item_type_id": "person",
+  "name": "伊菈",
+  "description": "站在侧线诊疗车门外照看伤员的医师",
+  "asset_path": "Assets/objects/Ark/rail_medic.json",
+  "properties": {
+    "purpose": "站在侧线诊疗车门外照看伤员的医师"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "siding"
+  }
+}

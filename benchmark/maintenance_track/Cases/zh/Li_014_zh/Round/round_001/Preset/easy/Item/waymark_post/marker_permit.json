@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "marker_permit",
+  "item_type_id": "waymark_post",
+  "name": "先遣作业标",
+  "description": "先遣作业标；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "先遣作业标"
+  },
+  "state": {
+    "phase": "valid",
+    "owner": "caravan"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "marker_crew"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "market_street",
+  "parent_id": "grey_ford",
+  "name": "城内街市",
+  "description": "南北内巷会合，发生巷战",
+  "q": 4,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

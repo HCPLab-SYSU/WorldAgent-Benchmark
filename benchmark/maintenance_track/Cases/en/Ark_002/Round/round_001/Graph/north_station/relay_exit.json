@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "relay_exit",
+  "parent_id": "north_station",
+  "name": "Relay East Road",
+  "description": "Downhill road from the relay station toward the clinic",
+  "q": 1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

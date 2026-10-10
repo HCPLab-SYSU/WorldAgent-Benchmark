@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dye_east_gate",
+  "parent_id": "dye_yard",
+  "name": "染场东货门",
+  "description": "晾架外通往码头的货门",
+  "q": 3,
+  "r": 0,
+  "terrain": "town",
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

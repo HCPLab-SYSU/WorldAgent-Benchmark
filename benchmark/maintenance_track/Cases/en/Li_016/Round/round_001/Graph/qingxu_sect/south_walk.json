@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "fork from the Inner Affairs Hall to the herb garden and the Manual Pavilion",
+  "id": "south_walk",
+  "kind": "graph",
+  "name": "South Walk",
+  "parent_id": "qingxu_sect",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

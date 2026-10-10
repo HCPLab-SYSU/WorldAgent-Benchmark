@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Relief Garrison; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "new_garrison",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Relief Garrison",
+  "properties": {
+    "name": "Relief Garrison"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

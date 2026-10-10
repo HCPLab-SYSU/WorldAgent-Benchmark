@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Continuous ridge blocking the grounds' direct northward route",
+  "id": "north_ridge",
+  "kind": "graph",
+  "name": "Volcanic Ridge",
+  "parent_id": "station",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

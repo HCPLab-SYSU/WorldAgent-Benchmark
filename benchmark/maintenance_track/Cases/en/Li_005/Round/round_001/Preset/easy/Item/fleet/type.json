@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "Eight-Boat Formation with Fixed Crews; single identity, the holder is the only location fact, no duplicate headcount-position index is stored",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fleet",
+  "kind": "item",
+  "name": "Eight-Boat Formation with Fixed Crews",
+  "properties": {
+    "name": {
+      "description": "Independent entity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "This object's current actual state or physical text",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

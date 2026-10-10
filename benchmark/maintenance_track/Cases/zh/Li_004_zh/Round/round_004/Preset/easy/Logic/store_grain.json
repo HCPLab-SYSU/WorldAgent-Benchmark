@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "store_grain",
+  "name": "实际启用备荒仓",
+  "description": "库吏与六十石实粮均已在备荒仓，只改变实体仓启用状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已经实际位于现场或公开控制岗位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "已启用"
+  }
+}

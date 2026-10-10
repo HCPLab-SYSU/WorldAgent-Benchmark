@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "yeye_sample",
+  "item_type_id": "sample",
+  "name": "Yeye Sample Tube",
+  "description": "unsampled test tube held by Suke",
+  "properties": {
+    "purpose": "Yeye throat quarantine sample"
+  },
+  "state": {
+    "source": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "suke"
+  },
+  "asset_path": "Assets/objects/Ark/relay_sample.json"
+}

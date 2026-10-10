@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Pouring consumes the existing portion of pure water; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "consume_pure_water",
+  "kind": "logic",
+  "name": "Pouring consumes the existing portion of pure water",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": 0
+  }
+}

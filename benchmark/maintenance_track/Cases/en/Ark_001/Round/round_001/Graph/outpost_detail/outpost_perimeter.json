@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Approach space on the outpost's outskirts, moving to the location does not count as arriving at the command platform.",
+  "id": "outpost_perimeter",
+  "kind": "graph",
+  "name": "Outpost West Outer Edge",
+  "parent_id": "outpost_detail",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

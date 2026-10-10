@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "portal guard post and barrier position",
+  "id": "guard_post",
+  "kind": "graph",
+  "name": "Guard Post",
+  "parent_id": "portal_camp",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "mountain",
+  "type": "second_level_graph_meta"
+}

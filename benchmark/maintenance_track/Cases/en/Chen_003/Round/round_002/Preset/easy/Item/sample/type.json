@@ -1,0 +1,37 @@
+{
+  "description": "sample entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "sample",
+  "kind": "item",
+  "name": "sample",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "site": {
+      "description": "fixed description field of site ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "clean": {
+      "description": "current state of clean ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "collected": {
+      "description": "current state of collected ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type",
+  "asset_path": null
+}

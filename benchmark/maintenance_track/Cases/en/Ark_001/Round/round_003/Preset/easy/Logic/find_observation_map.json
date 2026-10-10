@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The military police find half of a hand-drawn map in the farm station stronghold corner; actually write this entry into the record.",
+  "id": "find_observation_map",
+  "kind": "logic",
+  "name": "Found half of an observation map",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Military police search",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "The map original actually found",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "farm_map_discovery",
+    "target_kind": "item",
+    "value": "Already found in the stronghold corner: half a map circling three vantage points and marking observations"
+  }
+}

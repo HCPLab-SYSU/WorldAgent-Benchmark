@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lathe_rear",
+  "parent_id": "machine_shop",
+  "name": "机床后检修侧道",
+  "description": "通往工装台的设备背面维护支路",
+  "q": 3,
+  "r": 2,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

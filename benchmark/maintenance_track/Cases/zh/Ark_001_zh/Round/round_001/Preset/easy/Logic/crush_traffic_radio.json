@@ -1,0 +1,15 @@
+{
+  "description": "冲击队员踩碎路口交警的对讲机，机身不再完好。",
+  "id": "crush_traffic_radio",
+  "kind": "logic",
+  "name": "踩碎交警对讲机",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "traffic_radio",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

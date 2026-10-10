@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "雾灯庄园案例中的人物实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "role 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "ready 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "knowledge": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本人已知消息"
+    },
+    "watching": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本人是否正在监视"
+    },
+    "restrained": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "自由、临时拦停或正式受押"
+    },
+    "summoned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已正式被传讯"
+    },
+    "ambush": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已经进入埋伏"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,226 @@
+{
+  "format_version": 1,
+  "title": "雪停列车上的共同证词",
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "people": {
+          "availability_id": "A001",
+          "description": "独立人员类别",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "evidence": {
+          "availability_id": "A002",
+          "description": "原证物载体类别",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "devices": {
+          "availability_id": "A003",
+          "description": "独立设备类别",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "investigator": {
+          "availability_id": "A004",
+          "description": "程霜",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "assistant": {
+          "availability_id": "A005",
+          "description": "乔简",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "conductor": {
+          "availability_id": "A006",
+          "description": "桑宁",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "gu": {
+          "availability_id": "A007",
+          "description": "顾岚",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "zhou": {
+          "availability_id": "A008",
+          "description": "周汀",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "wen": {
+          "availability_id": "A009",
+          "description": "闻舟",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "scene_door": {
+          "availability_id": "A010",
+          "description": "原隔间封门",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        },
+        "first_record": {
+          "availability_id": "A011",
+          "description": "先行调查记录",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "exterior_seals": {
+          "availability_id": "A012",
+          "description": "平台封车原记录",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "engineer": {
+          "availability_id": "A021",
+          "description": "杜衡",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "salon_film": {
+          "availability_id": "A022",
+          "description": "休息室原影片",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "rail_time": {
+          "availability_id": "A023",
+          "description": "铁路校时带",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "viewer": {
+          "availability_id": "A024",
+          "description": "原卷检视器",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "station_reply": {
+          "availability_id": "A025",
+          "description": "回执载体",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "alarm_rig": {
+          "availability_id": "A027",
+          "description": "报警检修触点",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "lock_rig": {
+          "availability_id": "A028",
+          "description": "门锁空载夹具",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "alarm_strip": {
+          "availability_id": "A029",
+          "description": "原报警条",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "lock_strip": {
+          "availability_id": "A030",
+          "description": "原门锁条",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "mechanism": {
+          "availability_id": "A031",
+          "description": "原车结构图",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "key_b": {
+          "availability_id": "A032",
+          "description": "原乙钥匙",
+          "asset_path": "Assets/objects/Myth/key.json"
+        },
+        "key_receipt": {
+          "availability_id": "A033",
+          "description": "原钥匙收条",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "travel_timer": {
+          "availability_id": "A036",
+          "description": "随身计程表",
+          "asset_path": "Assets/objects/Myth/clock.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "typing_ribbon": {
+          "availability_id": "A037",
+          "description": "原打字色带",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "post_register": {
+          "availability_id": "A038",
+          "description": "原寄件簿",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "gu_card": {
+          "availability_id": "A039",
+          "description": "顾岚原卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "zhou_card": {
+          "availability_id": "A040",
+          "description": "周汀原卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "wen_card": {
+          "availability_id": "A041",
+          "description": "闻舟原卡",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "plan_note": {
+          "availability_id": "A042",
+          "description": "计划原短笺",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "corridor_film": {
+          "availability_id": "A044",
+          "description": "走廊原影片",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "clasp": {
+          "availability_id": "A045",
+          "description": "原现场衣扣",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "role_board": {
+          "availability_id": "A048",
+          "description": "三人责任记录板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "glove_mark": {
+          "availability_id": "A049",
+          "description": "签领手套与断齿证物",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "timeline": {
+          "availability_id": "A052",
+          "description": "物证时间线板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "responsibility": {
+          "availability_id": "A053",
+          "description": "责任核算板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "evidence_cabinet": {
+          "availability_id": "A054",
+          "description": "交接保管柜",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        },
+        "handover": {
+          "availability_id": "A058",
+          "description": "交接簿",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    }
+  }
+}

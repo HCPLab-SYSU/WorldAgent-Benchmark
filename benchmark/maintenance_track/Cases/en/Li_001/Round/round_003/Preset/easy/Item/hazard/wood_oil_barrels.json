@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Tung oil barrel in the grain-and-oil shop back room",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_oil_barrels",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "Tung oil barrel",
+  "properties": {
+    "category": "hazard",
+    "name": "Tung oil barrel"
+  },
+  "state": {
+    "count": 4,
+    "status": "not inspected"
+  },
+  "type": "item_instance"
+}

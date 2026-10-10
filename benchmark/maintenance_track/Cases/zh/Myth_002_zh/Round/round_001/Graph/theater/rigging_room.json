@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rigging_room",
+  "parent_id": "theater",
+  "name": "吊具间",
+  "description": "舞台服务廊旁的吊具保管空间",
+  "q": 0,
+  "r": -2,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

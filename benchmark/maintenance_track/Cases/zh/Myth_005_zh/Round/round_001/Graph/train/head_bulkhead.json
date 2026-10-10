@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "head_bulkhead",
+  "parent_id": "train",
+  "name": "机车隔壁",
+  "description": "首端封闭车体边界，不开放驾驶机械区",
+  "q": -25,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

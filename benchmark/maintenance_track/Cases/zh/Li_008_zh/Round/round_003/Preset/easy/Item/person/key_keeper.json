@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_keeper",
+  "item_type_id": "person",
+  "name": "管钥人",
+  "description": "管钥人；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": "管钥人"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "key_closet"
+  }
+}

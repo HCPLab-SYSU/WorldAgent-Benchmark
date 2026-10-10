@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "build_timeline",
+  "name": "绘制统一时间线",
+  "description": "把已核验的时间材料整理到同一标准时间线，保留原读数，不改写钟表或历史记录",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "整理者"
+    },
+    "board": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "记录时间线的案卷板"
+    },
+    "timeline": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次整理的时间线"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$board",
+    "path": "state.timeline",
+    "value": "$timeline"
+  }
+}

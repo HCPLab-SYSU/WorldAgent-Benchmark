@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pump_house",
+  "parent_id": "pump_station",
+  "name": "泵房",
+  "description": "泵站的泵房",
+  "q": 1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

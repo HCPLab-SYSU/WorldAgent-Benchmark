@@ -1,0 +1,23 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "shaft_vent",
+  "parent_id": "tunnel_rescue_graph",
+  "name": "竖井通风区",
+  "description": "上部地面设施、专用升降井筒与下部地下联络道",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "shaft_collar",
+    "cage_landing",
+    "winch_house",
+    "vent_bore",
+    "shaft_bottom",
+    "stretcher_lane",
+    "relief_gallery",
+    "vent_silencer",
+    "shaft_mid",
+    "cage_lower_landing",
+    "shaft_bottom_exit"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_east",
+  "parent_id": "old_lane",
+  "name": "East open channel",
+  "description": "Water surface on the south side of the bank route",
+  "q": 3,
+  "r": 2,
+  "terrain": "river",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "disconnect_generator",
+  "name": "机组断电",
+  "description": "技师切断指定机组的供电。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被切断供电的机组"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.powered",
+    "value": false
+  }
+}

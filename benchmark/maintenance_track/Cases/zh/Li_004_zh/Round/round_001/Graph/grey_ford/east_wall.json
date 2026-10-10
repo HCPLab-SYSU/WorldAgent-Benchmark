@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_wall",
+  "parent_id": "grey_ford",
+  "name": "渡堡东侧山壁",
+  "description": "城后不可通行山壁，无地图外捷径",
+  "q": 7,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

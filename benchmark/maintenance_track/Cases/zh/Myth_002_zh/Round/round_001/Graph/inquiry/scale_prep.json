@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "scale_prep",
+  "parent_id": "inquiry",
+  "name": "送检准备台",
+  "description": "两只箱进入双秤室之前的安置处",
+  "q": 1,
+  "r": 1,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_gas_tank",
+  "name": "沿路搬运冷却煤气罐",
+  "description": "把已经冷却的煤气罐搬过一条相邻道路；人员同行另行移动，不自动完成到安全区的全部路程",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次移动的人物或物资"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "一条当前可用连接相邻的目的地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

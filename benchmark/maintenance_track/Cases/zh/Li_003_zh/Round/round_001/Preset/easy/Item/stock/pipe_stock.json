@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "管棚料场台账（进场定额 24 根）",
+  "holder": {
+    "id": "pipe_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "pipe_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "管棚料场",
+  "properties": {
+    "category": "stock",
+    "name": "管棚料场"
+  },
+  "state": {
+    "capacity": 24,
+    "note": "未登记",
+    "remaining": 24
+  },
+  "type": "item_instance"
+}

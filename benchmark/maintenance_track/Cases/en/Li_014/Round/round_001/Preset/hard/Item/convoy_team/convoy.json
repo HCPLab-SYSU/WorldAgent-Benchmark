@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Convoy; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "convoy",
+  "item_type_id": "convoy_team",
+  "kind": "item",
+  "name": "Convoy",
+  "properties": {
+    "name": "Convoy",
+    "role": "Convoy"
+  },
+  "state": {
+    "phase": "camped",
+    "ready": true
+  },
+  "type": "item_instance"
+}

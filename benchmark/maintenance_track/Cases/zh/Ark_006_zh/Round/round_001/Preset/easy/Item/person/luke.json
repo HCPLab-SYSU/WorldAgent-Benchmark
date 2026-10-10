@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "luke",
+  "item_type_id": "person",
+  "name": "露珂",
+  "description": "西道岔工程师，负责机组和联结器整备",
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "properties": {
+    "purpose": "西道岔工程师，负责机组和联结器整备"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "switch"
+  }
+}

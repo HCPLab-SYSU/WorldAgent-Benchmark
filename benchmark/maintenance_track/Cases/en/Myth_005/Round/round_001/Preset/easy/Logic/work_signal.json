@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Send one start or end light signal or verbal command to explicit recipients, leaving only this prompt log without acting for the recipients. The light signal reaches every operation point synchronously through non-verbal repeaters, and a closed door does not block it; a verbal command must be audible at the same scene. The prompt must not be used to transmit testimony, images or physical evidence, nor to control the original alarm or door lock. A shared prompt with no specified speaker may use an empty speaker.",
+  "id": "work_signal",
+  "kind": "logic",
+  "name": "Send a shared light signal or verbal command",
+  "trigger_inputs": {
+    "message": {
+      "description": "This shared prompt",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "The people who actually receive the shared prompt",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "speaker": {
+      "description": "The speaker explicitly stated by the original text; empty if unspecified",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

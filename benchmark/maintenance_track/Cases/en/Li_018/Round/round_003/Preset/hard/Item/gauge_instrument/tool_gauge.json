@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Tool setter at the tool bench in the machine bay, initially not mounted and with no reading",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "tool_gauge",
+  "item_type_id": "gauge_instrument",
+  "kind": "item",
+  "name": "Tool setter",
+  "properties": {
+    "name": "Tool setter"
+  },
+  "state": {
+    "mounted": false,
+    "reading": "no reading"
+  },
+  "type": "item_instance"
+}

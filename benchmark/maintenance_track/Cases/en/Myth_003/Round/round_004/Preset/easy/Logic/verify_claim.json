@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "For one recorded statement, use explicit materials to verify support or refutation; it stores only the verification understanding and does not rewrite the original statement",
+  "id": "verify_claim",
+  "kind": "logic",
+  "name": "Verify an existing statement with external evidence",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The verifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "Independent sources used for verification",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "subject": {
+      "description": "The person or carrier of the original statement",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "verification": {
+      "description": "Support or refutation and the evidential scope",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.verification",
+    "target_id": "$subject",
+    "target_kind": "item",
+    "value": "$verification"
+  }
+}

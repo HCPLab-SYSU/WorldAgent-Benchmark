@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "supply entity type in case Li_001",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "supply",
+  "properties": {
+    "category": {
+      "description": "Category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "Quantity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "unit": {
+      "description": "Unit",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

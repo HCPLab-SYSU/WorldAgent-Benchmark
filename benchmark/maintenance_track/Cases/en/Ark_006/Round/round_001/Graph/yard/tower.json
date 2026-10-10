@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "dispatch communications point facing the servicing yard and the West Turnout",
+  "id": "tower",
+  "kind": "graph",
+  "name": "Control Tower",
+  "parent_id": "yard",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

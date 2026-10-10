@@ -1,0 +1,15 @@
+{
+  "description": "在医院学校优先目标受到保护后，中央大道撤离走廊形成部分可用状态；不声称全部平民到院或全线贯通。",
+  "id": "open_corridor_partly",
+  "kind": "logic",
+  "name": "撤离走廊打通一半",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "evac_corridor",
+    "target_kind": "item",
+    "value": "partly_open"
+  },
+  "asset_path": null
+}

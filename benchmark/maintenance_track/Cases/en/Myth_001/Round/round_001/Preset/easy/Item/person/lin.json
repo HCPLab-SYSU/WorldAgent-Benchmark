@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "description": "Assistant Lin Qi, initially at the front desk",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "lin",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Assistant Lin Qi",
+  "properties": {
+    "source": "Assistant Lin Qi, initially at the front desk"
+  },
+  "state": {
+    "analyzing": false,
+    "conclusion": [],
+    "displaying": false,
+    "interviewing": false,
+    "observing": false,
+    "testimony": []
+  },
+  "type": "item_instance"
+}

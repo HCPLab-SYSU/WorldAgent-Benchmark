@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Real Sample Bottle and Rubbing",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "sample",
+  "kind": "item",
+  "name": "Real Sample Bottle and Rubbing",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "blank, filled or archived",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

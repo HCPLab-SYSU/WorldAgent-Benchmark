@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "disconnect_generator",
+  "name": "generator de-energized",
+  "description": "An engineer cuts power to the specified generator.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "generator having its power cut"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.powered",
+    "value": false
+  }
+}

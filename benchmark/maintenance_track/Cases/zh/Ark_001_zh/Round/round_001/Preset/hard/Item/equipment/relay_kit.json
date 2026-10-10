@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "工程组携带的备用继电器，用于重启备用发电机组",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "relay_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "备用继电器",
+  "properties": {
+    "function": "电力修复",
+    "name": "备用继电器"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

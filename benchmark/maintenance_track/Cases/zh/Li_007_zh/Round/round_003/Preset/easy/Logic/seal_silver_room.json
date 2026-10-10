@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把银器间封护状态登记；单项写入 state.sealed",
+  "id": "seal_silver_room",
+  "kind": "logic",
+  "name": "封护银器间",
+  "trigger_inputs": {
+    "room": {
+      "description": "触发时提供的 room",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "state": {
+      "description": "触发时提供的 state",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.sealed",
+    "target_id": "$room",
+    "target_kind": "item",
+    "value": "$state"
+  }
+}

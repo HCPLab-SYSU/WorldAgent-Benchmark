@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "the medical team's emergency supplies box",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "rescue_supplies",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "emergency supplies",
+  "properties": {
+    "function": "first-aid treatment",
+    "name": "emergency supplies"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "restore_device_connection",
+  "name": "解除检修隔离",
+  "description": "行动者解除一台设备的检修隔离，使该设备可以重新接电，不自动接通工作电力。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "解除隔离的设备"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.isolated",
+    "value": false
+  }
+}
+

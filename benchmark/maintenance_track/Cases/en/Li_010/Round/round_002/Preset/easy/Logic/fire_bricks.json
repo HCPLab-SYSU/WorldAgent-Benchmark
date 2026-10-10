@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "adds only the bricks actually produced by the kiln, without changing the kiln's operating state",
+  "id": "fire_bricks",
+  "kind": "logic",
+  "name": "register the actually fired brick batch",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "stock provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

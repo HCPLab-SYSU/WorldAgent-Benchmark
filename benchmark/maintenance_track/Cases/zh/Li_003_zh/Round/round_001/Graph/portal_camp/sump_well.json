@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sump_well",
+  "parent_id": "portal_camp",
+  "name": "集水井",
+  "description": "营区集水井水面，不是步行捷径",
+  "q": 4,
+  "r": -2,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

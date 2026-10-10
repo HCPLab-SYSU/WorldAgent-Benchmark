@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "备用钥匙齿痕磨损的检查记录",
+  "holder": {
+    "kind": "item",
+    "id": "detective"
+  },
+  "id": "key_wear_record",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "钥匙磨损检查记录",
+  "properties": {
+    "name": "钥匙磨损检查记录"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "尚未勘验",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

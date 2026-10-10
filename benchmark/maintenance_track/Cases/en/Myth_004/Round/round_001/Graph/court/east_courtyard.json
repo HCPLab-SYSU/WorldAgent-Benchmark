@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "The other side of the covered courtyard, connecting the reception desk and the east gallery",
+  "id": "east_courtyard",
+  "kind": "graph",
+  "name": "East Courtyard Cloister",
+  "parent_id": "court",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

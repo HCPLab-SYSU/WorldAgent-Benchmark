@@ -1,0 +1,24 @@
+{
+  "kind": "object",
+  "render": "bridge",
+  "sprite": null,
+  "tint": "#889ca0",
+  "priority": 5,
+  "state_overlays": [
+    {
+      "field": "work_phase",
+      "equals": "storm_active",
+      "icon": "Assets/icons/Chen/repair.svg"
+    },
+    {
+      "field": "stable",
+      "equals": true,
+      "icon": "Assets/icons/Chen/ready.svg"
+    },
+    {
+      "field": "closed",
+      "equals": true,
+      "icon": "Assets/icons/Chen/closed.svg"
+    }
+  ]
+}

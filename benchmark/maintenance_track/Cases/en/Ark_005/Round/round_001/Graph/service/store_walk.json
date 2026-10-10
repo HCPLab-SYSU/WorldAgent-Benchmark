@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "North walk from the storage area to the medical corner",
+  "id": "store_walk",
+  "kind": "graph",
+  "name": "Store-Medical Walk",
+  "parent_id": "service",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

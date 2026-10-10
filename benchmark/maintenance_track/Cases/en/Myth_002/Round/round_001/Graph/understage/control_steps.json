@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "personnel walking section between the control stair bottom and the rear corridor",
+  "id": "control_steps",
+  "kind": "graph",
+  "name": "rear-corridor stair front section",
+  "parent_id": "understage",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

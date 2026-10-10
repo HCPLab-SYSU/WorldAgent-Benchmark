@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/generator.json",
+  "description": "洞外备用发电机组",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_skid"
+  },
+  "id": "backup_generator",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "备用发电机组",
+  "properties": {
+    "category": "fixture",
+    "name": "备用发电机组"
+  },
+  "state": {
+    "status": "未试机"
+  },
+  "type": "item_instance"
+}

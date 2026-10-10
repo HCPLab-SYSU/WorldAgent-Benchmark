@@ -1,0 +1,18 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "merchant_ship",
+  "item_type_id": "ship",
+  "name": "商船",
+  "description": "商船",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "berth_ship"
+  },
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "properties": {
+    "name": "商船",
+    "category": "ship"
+  },
+  "state": {}
+}

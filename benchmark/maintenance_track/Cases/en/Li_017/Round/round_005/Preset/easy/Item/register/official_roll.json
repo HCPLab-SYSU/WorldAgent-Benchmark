@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "register recording official rune artisans",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "official_roll",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Official Artisan Register",
+  "properties": {
+    "category": "Official Artisan Register",
+    "name": "Official Artisan Register"
+  },
+  "state": {
+    "archived": false,
+    "content": "unopened register",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

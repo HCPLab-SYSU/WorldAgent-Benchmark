@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "carried-item category; can be held by a character and have its state recorded",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "carry",
+  "kind": "item",
+  "name": "carry",
+  "properties": {
+    "name": {
+      "description": "object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "object status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

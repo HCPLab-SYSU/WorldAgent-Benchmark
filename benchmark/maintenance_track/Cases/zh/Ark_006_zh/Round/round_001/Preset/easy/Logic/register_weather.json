@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_weather",
+  "name": "登记天气消息",
+  "description": "登记天气消息；本次只完成此项直接状态变化，不自动执行其他行为。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次作用对象"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "这一次天气消息"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.weather",
+    "value": "$message"
+  }
+}

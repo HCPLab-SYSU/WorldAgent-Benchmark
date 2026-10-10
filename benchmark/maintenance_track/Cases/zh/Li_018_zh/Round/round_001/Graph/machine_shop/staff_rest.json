@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "staff_rest",
+  "parent_id": "machine_shop",
+  "name": "休息间",
+  "description": "南廊旁的非生产空间",
+  "q": 0,
+  "r": 2,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "only place stone from the gravel platform into the outer-slope riprap zone through the dedicated adjacent placement interface; does not move the crew into the water",
+  "id": "place_riprap",
+  "kind": "logic",
+  "name": "riprap from the bank platform to the outer slope",
+  "trigger_inputs": {
+    "destination": {
+      "description": "a pre-operation valid Connection to an adjacent cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the object moved this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

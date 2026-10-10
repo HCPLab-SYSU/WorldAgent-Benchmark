@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的巷内总闸",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "main_switch",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "巷内总闸",
+  "properties": {
+    "category": "fixture",
+    "name": "巷内总闸"
+  },
+  "state": {
+    "status": "送电中"
+  },
+  "type": "item_instance"
+}

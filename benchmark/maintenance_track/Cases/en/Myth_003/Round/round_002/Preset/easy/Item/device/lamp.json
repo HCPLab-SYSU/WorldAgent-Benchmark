@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "description": "Independent transmitted-light lamp in the examination room, initially off; while powered it can adjust the illumination angle for a later oblique-light inspection of the same paper sheet",
+  "holder": {
+    "id": "lab",
+    "kind": "second_level_graph"
+  },
+  "id": "lamp",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Transmitted-light lamp",
+  "properties": {},
+  "state": {
+    "light_mode": "transmitted",
+    "locked": false,
+    "powered": false,
+    "receipt": null
+  },
+  "type": "item_instance"
+}

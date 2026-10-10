@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "grain_shed",
+  "parent_id": "siege_region",
+  "name": "城内平粜粮棚",
+  "description": "城内平粜粮棚；有限地图中的实际地块",
+  "q": 5,
+  "r": 2,
+  "terrain": "hall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

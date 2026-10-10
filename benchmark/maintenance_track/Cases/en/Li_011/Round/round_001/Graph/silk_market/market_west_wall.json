@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Solid outer wall of Shop A and the Porter Guild; cannot be crossed",
+  "id": "market_west_wall",
+  "kind": "graph",
+  "name": "West Cargo Wall",
+  "parent_id": "silk_market",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

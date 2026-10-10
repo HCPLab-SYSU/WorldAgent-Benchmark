@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wounded2",
+  "item_type_id": "casualty",
+  "name": "北门遗留重伤组",
+  "description": "北门遗留重伤组；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "北门遗留重伤组"
+  },
+  "state": {
+    "status": "重伤"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gate_yard"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Crane Worker Witness; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "crane_deck",
+    "kind": "second_level_graph"
+  },
+  "id": "crane_worker",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Crane Worker Witness",
+  "properties": {
+    "name": "Crane Worker Witness"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

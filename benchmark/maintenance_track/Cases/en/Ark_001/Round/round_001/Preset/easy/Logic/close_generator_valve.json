@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The technician closes the intake valve of Generator Unit 3; this does not replace the belt or joint repair.",
+  "id": "close_generator_valve",
+  "kind": "logic",
+  "name": "Close the intake valve of Generator Unit 3",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.valve_open",
+    "target_id": "generator_3",
+    "target_kind": "item",
+    "value": false
+  }
+}

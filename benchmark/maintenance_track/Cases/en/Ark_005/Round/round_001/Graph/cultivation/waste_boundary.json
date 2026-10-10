@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Impassable retaining wall south of the waste alcove",
+  "id": "waste_boundary",
+  "kind": "graph",
+  "name": "Waste Line Outer Wall",
+  "parent_id": "cultivation",
+  "q": 0,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

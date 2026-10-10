@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A briefing room where the map can be unfolded and discussions held; no new decision events are added.",
+  "id": "lg_hq_briefing",
+  "kind": "graph",
+  "name": "Inspector Team Briefing Room",
+  "parent_id": "lg_hq_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

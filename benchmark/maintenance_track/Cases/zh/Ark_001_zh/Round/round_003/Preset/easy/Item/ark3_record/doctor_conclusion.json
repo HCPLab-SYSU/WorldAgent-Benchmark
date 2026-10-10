@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "供实际观察、判断或收发写入的记录载体；初值尚未记录不代表事件已发生",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor_conclusion",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "博士四线索研判",
+  "properties": {
+    "name": "博士四线索研判",
+    "purpose": "四条证据支持等待引擎停转时机的判断"
+  },
+  "state": {
+    "text": "尚未记录"
+  },
+  "type": "item_instance"
+}

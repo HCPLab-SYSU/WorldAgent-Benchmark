@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The hospital's backup power lights up the operating lamp, changing only that object's state.status; it does not automatically complete other movement, observation, or subsequent outcomes.",
+  "id": "ark1_backup_operating_light",
+  "kind": "logic",
+  "name": "Hospital backup power lights up the operating lamp",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_operating_lamp",
+    "target_kind": "item",
+    "value": "lit_on_local_backup"
+  }
+}

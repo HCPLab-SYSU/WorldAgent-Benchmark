@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "At the morning meeting, the Doctor actually conveyed to the medical, student, and engineering teams the control tower's judgment based on the radio beacon: the next day's main focus is the engine maintenance area; this trigger does not issue a reconnaissance order.",
+  "id": "ark3_convey_morning_judgment",
+  "kind": "logic",
+  "name": "convey the search direction judgment at the morning meeting",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engineer": {
+      "description": "engineer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medical": {
+      "description": "medical",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "student": {
+      "description": "student",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_morning_briefing",
+    "target_kind": "item",
+    "value": "The morning meeting has conveyed the judgment to all teams: tomorrow's main effort will target the engine maintenance area, not the outskirts"
+  }
+}

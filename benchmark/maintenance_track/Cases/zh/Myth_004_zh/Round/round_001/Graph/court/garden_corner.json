@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_corner",
+  "parent_id": "court",
+  "name": "排水维护台",
+  "description": "维护步道末端，不能由此跨沟进入实验室",
+  "q": -3,
+  "r": 3,
+  "terrain": "courtyard",
+  "tags": [],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

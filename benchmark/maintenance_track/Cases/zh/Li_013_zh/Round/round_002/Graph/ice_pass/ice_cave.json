@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ice_cave",
+  "parent_id": "ice_pass",
+  "name": "避风冰洞",
+  "description": "避风冰洞；本有限区域中的真实地块",
+  "q": 7,
+  "r": 0,
+  "terrain": "cave",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/cave.json"
+}

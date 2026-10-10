@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the lighting setup state into the light bank; a single write to state.status",
+  "id": "set_up_lighting",
+  "kind": "logic",
+  "name": "register lighting setup",
+  "trigger_inputs": {
+    "lamp": {
+      "description": "the lamp provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$lamp",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

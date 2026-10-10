@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "villager_group_176",
+  "item_type_id": "person",
+  "name": "176 人村民群体",
+  "description": "176 人村民群体，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "village_houses"
+  },
+  "properties": {
+    "name": "176 人村民群体",
+    "role": "176 人村民群体"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

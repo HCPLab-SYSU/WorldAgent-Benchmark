@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "到旧水塔维持秩序并与聚集者发生肢体冲突的军警群体，不是整合运动鼓动者。",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "water_tower"
+  },
+  "id": "slum_police",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "贫民区维持秩序军警",
+  "properties": {
+    "name": "贫民区维持秩序军警",
+    "role": "维持秩序军警"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

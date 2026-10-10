@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "塔内中继支持的双方加密联络状态",
+  "holder": {
+    "id": "tower_relay",
+    "kind": "second_level_graph"
+  },
+  "id": "radio_link",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "军警与罗德岛联络",
+  "properties": {
+    "name": "军警与罗德岛联络",
+    "purpose": "塔内中继支持的双方加密联络状态"
+  },
+  "state": {
+    "operational": true,
+    "status": "connected"
+  },
+  "type": "item_instance"
+}

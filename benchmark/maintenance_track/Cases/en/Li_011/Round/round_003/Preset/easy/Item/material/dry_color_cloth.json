@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "On-rack dyed cloth merge batch",
+  "holder": {
+    "id": "dry_rack_row",
+    "kind": "second_level_graph"
+  },
+  "id": "dry_color_cloth",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "On-rack dyed cloth merge batch",
+  "properties": {
+    "category": "material",
+    "name": "On-rack dyed cloth merge batch",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Newly dyed wet cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Conforming"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Question a specific character face to face in the same cell and actually obtain an answer; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "interview",
+  "kind": "logic",
+  "name": "Question a specific character face to face in the same cell and actually obtain an answer",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "interlocutor": {
+      "description": "The character actually questioned in the same cell",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "question": {
+      "description": "The question actually asked in this action",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "response": {
+      "description": "The answer actually obtained, not automatically registered",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

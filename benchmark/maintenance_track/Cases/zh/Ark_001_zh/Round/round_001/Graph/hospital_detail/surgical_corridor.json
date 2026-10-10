@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "由医疗走廊进入手术室之前的辅助通道。",
+  "id": "surgical_corridor",
+  "kind": "graph",
+  "name": "手术区前通道",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

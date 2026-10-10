@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "proscenium",
+  "parent_id": "theater",
+  "name": "台口前沿",
+  "description": "上层台与正面观察处之间的台阶路段",
+  "q": 1,
+  "r": 0,
+  "terrain": "stage",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/stage.json"
+}

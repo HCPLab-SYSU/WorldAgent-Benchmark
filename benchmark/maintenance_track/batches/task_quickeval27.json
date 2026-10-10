@@ -1,0 +1,142 @@
+{
+  "cases_root": "../Cases/en",
+  "output_root": "../../../run/maintenance/quickeval27",
+  "api_config": "../../common/config/api_request.json",
+  "paos": {
+    "image": "worldagent-paos:c74eb53",
+    "version": "0.1.7.20260724",
+    "commit": "3e7cf7f"
+  },
+  "dsh": {
+    "image": "worldagent-dsh:local",
+    "version": "0.1.1-rc.2"
+  },
+  "runner": {
+    "host": "0.0.0.0",
+    "container_host": "host.docker.internal",
+    "port_start": 8100,
+    "startup_timeout_seconds": 120
+  },
+  "concurrency": {
+    "max_active": 8,
+    "max_agents": 2,
+    "max_evaluators": 5,
+    "evaluator_round_workers": 3
+  },
+  "timeouts": {
+    "prepare_seconds": 600,
+    "agent_seconds": 43200,
+    "verify_seconds": 1800,
+    "evaluator_overhead_seconds": 900
+  },
+  "tasks": [
+    {
+      "case": "Ark_001",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_001",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_001",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "extreme"
+    }
+  ]
+}

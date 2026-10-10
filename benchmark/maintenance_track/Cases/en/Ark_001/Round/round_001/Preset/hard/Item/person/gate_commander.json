@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "North Gate garrison officer",
+  "holder": {
+    "id": "north_cover",
+    "kind": "second_level_graph"
+  },
+  "id": "gate_commander",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "North Gate garrison officer",
+  "properties": {
+    "name": "garrison officer",
+    "role": "military police"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

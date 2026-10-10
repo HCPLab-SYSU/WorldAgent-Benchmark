@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "The Doctor forms a preliminary association pending verification based on the reconnaissance reports already received, the observation point comparisons, and the engine's actual state of running at full load for three consecutive days; only save the assessment, without modifying the map, without altering the engine, and without announcing a final conclusion.",
+  "id": "infer_engine_observation",
+  "kind": "logic",
+  "name": "Make a preliminary association between the outskirts reconnaissance and mobile engine information",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The Doctor making a preliminary assessment based on the reports",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engine": {
+      "description": "The same mobile engine continuously operating, actually running at full load for three consecutive days",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation_analysis": {
+      "description": "The comparison results of the three vantage point observations of the heat exhaust tower already formed by the staff officer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "The reconnaissance reports already received by the Doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "intel_map",
+    "target_kind": "item",
+    "value": "The clues from observing the engine in the outskirts have a preliminary, unverified association with the mobile engine running at full load for three consecutive days"
+  }
+}

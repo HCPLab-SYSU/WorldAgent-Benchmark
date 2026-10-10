@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "North Gate main gate",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "main_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "North Gate main gate",
+  "properties": {
+    "name": "North Gate main gate",
+    "purpose": "City gate closure"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

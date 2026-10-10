@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cargo_out",
+  "item_type_id": "stock",
+  "name": "待提的十件商队货",
+  "description": "待提的十件商队货；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "待提的十件商队货"
+  },
+  "state": {
+    "quantity": 10,
+    "phase": "packed"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "cargo_cart"
+  },
+  "asset_path": "Assets/objects/Li/crate.json"
+}

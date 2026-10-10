@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "separates the wind-shelter platform from the outer slope",
+  "id": "north_fence",
+  "kind": "graph",
+  "name": "Northeast Fence",
+  "parent_id": "refuge",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

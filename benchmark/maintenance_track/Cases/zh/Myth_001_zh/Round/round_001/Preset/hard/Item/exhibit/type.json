@@ -1,0 +1,60 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "exhibit",
+  "name": "独立证物载体类别，原件正文与观察、比对、结论分开，允许人员或设备持有",
+  "description": "独立证物载体类别，原件正文与观察、比对、结论分开，允许人员或设备持有",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "公开背景身份与原始物理事实，不表示调查已经发生"
+    }
+  },
+  "state": {
+    "finding": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "直接观察历史，保留原件读数"
+    },
+    "comparison": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "独立比对历史"
+    },
+    "conclusion": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "推断历史，保留不同对象结论"
+    },
+    "entry": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "清点及接收登记历史"
+    },
+    "image": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际采集的斜光图像记录"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "检验外套是否已封好"
+    },
+    "published": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "有限结论是否已公开"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ]
+  }
+}

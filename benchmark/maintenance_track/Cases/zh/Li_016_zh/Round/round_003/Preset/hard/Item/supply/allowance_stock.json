@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "allowance_stock",
+  "item_type_id": "supply",
+  "name": "月例钱箱",
+  "description": "月例钱箱；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "月例钱箱"
+  },
+  "state": {
+    "amount": 2,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inner_affairs_hall"
+  }
+}

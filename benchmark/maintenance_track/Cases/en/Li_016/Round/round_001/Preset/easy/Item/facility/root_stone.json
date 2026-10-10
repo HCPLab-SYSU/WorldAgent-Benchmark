@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "Spirit-Testing Stone; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "root_stone_platform",
+    "kind": "second_level_graph"
+  },
+  "id": "root_stone",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Spirit-Testing Stone",
+  "properties": {
+    "name": "Spirit-Testing Stone"
+  },
+  "state": {
+    "phase": "idle",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

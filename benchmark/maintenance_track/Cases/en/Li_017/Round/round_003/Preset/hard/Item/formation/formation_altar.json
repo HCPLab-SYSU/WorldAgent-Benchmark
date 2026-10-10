@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "formation altar in the formation yard awaiting pattern carving",
+  "holder": {
+    "id": "formation_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "formation_altar",
+  "item_type_id": "formation",
+  "kind": "item",
+  "name": "Formation Altar",
+  "properties": {
+    "name": "Formation Altar"
+  },
+  "state": {
+    "calibrated": false,
+    "center_pattern": false,
+    "closed": false,
+    "east_arm": "untuned",
+    "east_pattern": false,
+    "running": false,
+    "west_arm": "untuned",
+    "west_pattern": false
+  },
+  "type": "item_instance"
+}

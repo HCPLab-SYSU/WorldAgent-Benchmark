@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete the single-car static brake check; this action only completes this direct state change and does not automatically perform any other action.",
+  "id": "check_car_brake",
+  "kind": "logic",
+  "name": "Complete the single-car static brake check",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.brake_checked",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

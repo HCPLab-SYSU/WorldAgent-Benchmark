@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "Two Heavy Wagons; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_convoy",
+    "kind": "item"
+  },
+  "id": "heavy_wagons",
+  "item_type_id": "convoy",
+  "kind": "item",
+  "name": "Two Heavy Wagons",
+  "properties": {
+    "name": "Two Heavy Wagons"
+  },
+  "state": {
+    "count": 2,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "type": "item_instance"
+}

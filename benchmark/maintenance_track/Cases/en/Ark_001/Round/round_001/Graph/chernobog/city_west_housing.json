@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A workers' residential block near the freight yard.",
+  "id": "city_west_housing",
+  "kind": "graph",
+  "name": "Western workers' housing",
+  "parent_id": "chernobog",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

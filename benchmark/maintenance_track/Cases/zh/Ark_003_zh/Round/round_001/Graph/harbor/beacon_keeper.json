@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "beacon_keeper",
+  "parent_id": "harbor",
+  "name": "守灯人旧屋",
+  "description": "灯塔步路旁的空屋，可步行绕行休整",
+  "q": 1,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

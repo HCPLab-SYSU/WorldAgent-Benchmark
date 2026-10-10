@@ -1,0 +1,26 @@
+{
+  "description": "陈督察和政务官各自提出不同主张后，实际争论仍未达成一致；只更新本次会议的共识状态，不代替双方各自发言或检查站迁移",
+  "id": "debate_checkpoint_policy",
+  "kind": "logic",
+  "name": "近卫局讨论设卡分歧",
+  "trigger_inputs": {
+    "chen": {
+      "description": "陈督察",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "official": {
+      "description": "政务官",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_policy_outcome",
+    "target_kind": "item",
+    "value": "陈督察与政务官争论未达成一致"
+  },
+  "asset_path": null
+}

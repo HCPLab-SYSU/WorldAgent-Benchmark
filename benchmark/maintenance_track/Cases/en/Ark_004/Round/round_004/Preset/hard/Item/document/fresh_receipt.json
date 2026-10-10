@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_receipt.json",
+  "description": "Independent carrier awaiting this round's sealed-order receipt; body initially not filled; the batch note is not an actual arrival and does not replace verification",
+  "holder": {
+    "id": "telegraph",
+    "kind": "second_level_graph"
+  },
+  "id": "fresh_receipt",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "New Receipt",
+  "properties": {
+    "batch": "current-order"
+  },
+  "state": {
+    "archived": false,
+    "content": "not filled",
+    "quarantined": false,
+    "recognized": false,
+    "sealed": false,
+    "sent": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The vehicle actually starts moving; only set moving from false to true, without replacing position changes, passage attempts, or subsequent stopping.",
+  "id": "ark1_vehicle_motion",
+  "kind": "logic",
+  "name": "Make the vehicle actually start moving",
+  "trigger_inputs": {
+    "vehicle": {
+      "description": "The vehicle whose driving state actually changed",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$vehicle",
+    "target_kind": "item",
+    "value": true
+  }
+}

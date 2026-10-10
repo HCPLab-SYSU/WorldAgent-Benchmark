@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "collapsed_shaft",
+  "parent_id": "qingxu_sect",
+  "name": "塌井",
+  "description": "东壁侧坍塌不可进入区",
+  "q": 13,
+  "r": 4,
+  "terrain": "ruins",
+  "tags": [
+    "blocked"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/rubble.json"
+}

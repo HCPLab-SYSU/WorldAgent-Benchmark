@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Merchant receipt",
+  "holder": {
+    "id": "merchant_steward",
+    "kind": "item"
+  },
+  "id": "receipt_letter",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Merchant receipt",
+  "properties": {
+    "category": "record",
+    "name": "Merchant receipt",
+    "source_text": "None"
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

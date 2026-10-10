@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete the current fill, actually increasing the tank volume; does not update the cumulative ledger",
+  "id": "fill_water_volume",
+  "kind": "logic",
+  "name": "Complete the actual fill increase of the water tank volume",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

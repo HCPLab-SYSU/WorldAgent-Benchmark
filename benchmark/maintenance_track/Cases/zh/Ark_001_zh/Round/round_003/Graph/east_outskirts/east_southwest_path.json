@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "外围农田之间的步行通路，不指定唯一搜索顺序。",
+  "id": "east_southwest_path",
+  "kind": "graph",
+  "name": "西南田边步道",
+  "parent_id": "east_outskirts",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

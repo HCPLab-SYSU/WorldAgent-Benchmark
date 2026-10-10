@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "innkeeper",
+  "item_type_id": "person",
+  "name": "掌柜",
+  "description": "掌柜；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "掌柜"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "counter"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json"
+}

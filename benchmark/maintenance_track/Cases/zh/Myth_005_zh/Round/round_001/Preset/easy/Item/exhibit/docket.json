@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "docket",
+  "item_type_id": "exhibit",
+  "name": "门前先行调查记录",
+  "description": "门前先行调查记录，按分钟记时，21:12活着、21:16门锁解除后医护进门发现死亡，各动作并非同一瞬间，未写本轮判断",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "门前先行调查记录，按分钟记时，21:12活着、21:16门锁解除后医护进门发现死亡，各动作并非同一瞬间，未写本轮判断"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "compartment"
+  }
+}

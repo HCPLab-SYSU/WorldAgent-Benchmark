@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lookout_walk",
+  "parent_id": "relay_yard",
+  "name": "瞭望步道",
+  "description": "调度棚后方的露天观察步道",
+  "q": 3,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

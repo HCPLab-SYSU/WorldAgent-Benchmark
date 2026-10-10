@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "谷仓和农业站周边道路之间的荒地。",
+  "id": "east_lowland",
+  "kind": "graph",
+  "name": "谷仓南侧荒地",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

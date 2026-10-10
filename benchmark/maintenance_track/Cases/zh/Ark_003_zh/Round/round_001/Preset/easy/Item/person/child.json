@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "child",
+  "item_type_id": "person",
+  "name": "阿眠",
+  "description": "陆舟的女儿，拥有自己的腕带和病历，是独立乘客",
+  "asset_path": "Assets/objects/Ark/harbor_civilian.json",
+  "properties": {
+    "role": "陆舟的女儿，独立乘客",
+    "wristband": "阿眠腕带",
+    "medical_record": "阿眠病历"
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shelter"
+  }
+}

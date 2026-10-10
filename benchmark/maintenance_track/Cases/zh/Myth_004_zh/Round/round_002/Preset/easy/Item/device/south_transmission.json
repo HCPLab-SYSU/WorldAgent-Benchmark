@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "south_transmission",
+  "item_type_id": "device",
+  "name": "南透射架",
+  "description": "西桌南侧独立透射架，可容纳两盒，初始关闭照明",
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "properties": {},
+  "state": {
+    "powered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west"
+  }
+}

@@ -1,0 +1,1294 @@
+{
+  "connections": {
+    "cell_m1_m1__cell_m1_m2": {
+      "a_id": "cell_m1_m1",
+      "b_id": "cell_m1_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m1__cell_m1_m2",
+      "name": "荒地(-1,-1)至荒地(-1,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m1__town_hall": {
+      "a_id": "cell_m1_m1",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m1__town_hall",
+      "name": "荒地(-1,-1)至镇公所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__cell_m1_m3": {
+      "a_id": "cell_m1_m2",
+      "b_id": "cell_m1_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m2__cell_m1_m3",
+      "name": "荒地(-1,-2)至荒地(-1,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__cell_m2_m2": {
+      "a_id": "cell_m1_m2",
+      "b_id": "cell_m2_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m2__cell_m2_m2",
+      "name": "荒地(-1,-2)至荒地(-2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__town_hall": {
+      "a_id": "cell_m1_m2",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m2__town_hall",
+      "name": "荒地(-1,-2)至镇公所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m3__cell_m2_m2": {
+      "a_id": "cell_m1_m3",
+      "b_id": "cell_m2_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m3__cell_m2_m2",
+      "name": "荒地(-1,-3)至荒地(-2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__cell_m1_p2": {
+      "a_id": "cell_m1_p1",
+      "b_id": "cell_m1_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p1__cell_m1_p2",
+      "name": "堤路(-1,1)至堤路(-1,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__cell_m2_p2": {
+      "a_id": "cell_m1_p1",
+      "b_id": "cell_m2_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p1__cell_m2_p2",
+      "name": "堤路(-1,1)至堤路(-2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__clinic": {
+      "a_id": "cell_m1_p1",
+      "b_id": "clinic",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p1__clinic",
+      "name": "堤路(-1,1)至诊所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__north_bridge": {
+      "a_id": "cell_m1_p1",
+      "b_id": "north_bridge",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p1__north_bridge",
+      "name": "堤路(-1,1)至北桥",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m1_p3": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m1_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m1_p3",
+      "name": "堤路(-1,2)至荒地(-1,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m2_p2": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m2_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m2_p2",
+      "name": "堤路(-1,2)至堤路(-2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m2_p3": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m2_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m2_p3",
+      "name": "堤路(-1,2)至荒地(-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__south_ford": {
+      "a_id": "cell_m1_p2",
+      "b_id": "south_ford",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p2__south_ford",
+      "name": "堤路(-1,2)至旧堤浅滩",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m1_p4": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m1_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m1_p4",
+      "name": "荒地(-1,3)至荒地(-1,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m2_p3": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m2_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m2_p3",
+      "name": "荒地(-1,3)至荒地(-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m2_p4": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m2_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m2_p4",
+      "name": "荒地(-1,3)至荒地(-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__south_ford": {
+      "a_id": "cell_m1_p3",
+      "b_id": "south_ford",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p3__south_ford",
+      "name": "荒地(-1,3)至旧堤浅滩",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p4__cell_m2_p4": {
+      "a_id": "cell_m1_p4",
+      "b_id": "cell_m2_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p4__cell_m2_p4",
+      "name": "荒地(-1,4)至荒地(-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_m2__cell_m3_m1": {
+      "a_id": "cell_m2_m2",
+      "b_id": "cell_m3_m1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_m2__cell_m3_m1",
+      "name": "荒地(-2,-2)至荒地(-3,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_m2__town_hall": {
+      "a_id": "cell_m2_m2",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_m2__town_hall",
+      "name": "荒地(-2,-2)至镇公所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m2_p3": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m2_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m2_p3",
+      "name": "堤路(-2,2)至荒地(-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m3_p2": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m3_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m3_p2",
+      "name": "堤路(-2,2)至堤路(-3,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m3_p3": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m3_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m3_p3",
+      "name": "堤路(-2,2)至荒地(-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__clinic": {
+      "a_id": "cell_m2_p2",
+      "b_id": "clinic",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p2__clinic",
+      "name": "堤路(-2,2)至诊所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m2_p4": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m2_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m2_p4",
+      "name": "荒地(-2,3)至荒地(-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m3_p3": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m3_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m3_p3",
+      "name": "荒地(-2,3)至荒地(-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m3_p4": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m3_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m3_p4",
+      "name": "荒地(-2,3)至荒地(-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p4__cell_m3_p4": {
+      "a_id": "cell_m2_p4",
+      "b_id": "cell_m3_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m2_p4__cell_m3_p4",
+      "name": "荒地(-2,4)至荒地(-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__cell_m3_p0": {
+      "a_id": "cell_m3_m1",
+      "b_id": "cell_m3_p0",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_m1__cell_m3_p0",
+      "name": "荒地(-3,-1)至荒地(-3,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__cell_m4_p0": {
+      "a_id": "cell_m3_m1",
+      "b_id": "cell_m4_p0",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_m1__cell_m4_p0",
+      "name": "荒地(-3,-1)至荒地(-4,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__town_hall": {
+      "a_id": "cell_m3_m1",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_m1__town_hall",
+      "name": "荒地(-3,-1)至镇公所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m3_p1": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m3_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m3_p1",
+      "name": "荒地(-3,0)至荒地(-3,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m4_p0": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m4_p0",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m4_p0",
+      "name": "荒地(-3,0)至荒地(-4,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m4_p1": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m4_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m4_p1",
+      "name": "荒地(-3,0)至荒地(-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__town_hall": {
+      "a_id": "cell_m3_p0",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p0__town_hall",
+      "name": "荒地(-3,0)至镇公所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m3_p2": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m3_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m3_p2",
+      "name": "荒地(-3,1)至堤路(-3,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m4_p1": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m4_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m4_p1",
+      "name": "荒地(-3,1)至荒地(-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m4_p2": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m4_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m4_p2",
+      "name": "荒地(-3,1)至堤路(-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__clinic": {
+      "a_id": "cell_m3_p1",
+      "b_id": "clinic",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p1__clinic",
+      "name": "荒地(-3,1)至诊所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m3_p3": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m3_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m3_p3",
+      "name": "堤路(-3,2)至荒地(-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m4_p2": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m4_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m4_p2",
+      "name": "堤路(-3,2)至堤路(-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m4_p3": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m4_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m4_p3",
+      "name": "堤路(-3,2)至荒地(-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__clinic": {
+      "a_id": "cell_m3_p2",
+      "b_id": "clinic",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p2__clinic",
+      "name": "堤路(-3,2)至诊所",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m3_p4": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m3_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m3_p4",
+      "name": "荒地(-3,3)至荒地(-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m4_p3": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m4_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m4_p3",
+      "name": "荒地(-3,3)至荒地(-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m4_p4": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m4_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m4_p4",
+      "name": "荒地(-3,3)至荒地(-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p4__cell_m4_p4": {
+      "a_id": "cell_m3_p4",
+      "b_id": "cell_m4_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p4__cell_m4_p4",
+      "name": "荒地(-3,4)至荒地(-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p0__cell_m4_p1": {
+      "a_id": "cell_m4_p0",
+      "b_id": "cell_m4_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m4_p0__cell_m4_p1",
+      "name": "荒地(-4,0)至荒地(-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p1__cell_m4_p2": {
+      "a_id": "cell_m4_p1",
+      "b_id": "cell_m4_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m4_p1__cell_m4_p2",
+      "name": "荒地(-4,1)至堤路(-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p2__cell_m4_p3": {
+      "a_id": "cell_m4_p2",
+      "b_id": "cell_m4_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m4_p2__cell_m4_p3",
+      "name": "堤路(-4,2)至荒地(-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p3__cell_m4_p4": {
+      "a_id": "cell_m4_p3",
+      "b_id": "cell_m4_p4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m4_p3__cell_m4_p4",
+      "name": "荒地(-4,3)至荒地(-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__cell_p1_m3": {
+      "a_id": "cell_p1_m2",
+      "b_id": "cell_p1_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m2__cell_p1_m3",
+      "name": "荒地(1,-2)至荒地(1,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__cell_p2_m2": {
+      "a_id": "cell_p1_m2",
+      "b_id": "cell_p2_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m2__cell_p2_m2",
+      "name": "荒地(1,-2)至荒地(2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__watchtower": {
+      "a_id": "cell_p1_m2",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m2__watchtower",
+      "name": "荒地(1,-2)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__cell_p1_m4": {
+      "a_id": "cell_p1_m3",
+      "b_id": "cell_p1_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m3__cell_p1_m4",
+      "name": "荒地(1,-3)至荒地(1,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__cell_p2_m4": {
+      "a_id": "cell_p1_m3",
+      "b_id": "cell_p2_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m3__cell_p2_m4",
+      "name": "荒地(1,-3)至荒地(2,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__watchtower": {
+      "a_id": "cell_p1_m3",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m3__watchtower",
+      "name": "荒地(1,-3)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m4__cell_p2_m4": {
+      "a_id": "cell_p1_m4",
+      "b_id": "cell_p2_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m4__cell_p2_m4",
+      "name": "荒地(1,-4)至荒地(2,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p1_p2": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p1_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p1_p2",
+      "name": "荒地(1,1)至堤路(1,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p2_p0": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p2_p0",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p2_p0",
+      "name": "荒地(1,1)至堤路(2,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p2_p1": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p2_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p2_p1",
+      "name": "荒地(1,1)至堤路(2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__north_bank": {
+      "a_id": "cell_p1_p1",
+      "b_id": "north_bank",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p1__north_bank",
+      "name": "荒地(1,1)至北岸",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__south_ford": {
+      "a_id": "cell_p1_p1",
+      "b_id": "south_ford",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p1__south_ford",
+      "name": "荒地(1,1)至旧堤浅滩",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p1_p3": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p1_p3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p1_p3",
+      "name": "堤路(1,2)至荒地(1,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p2_p1": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p2_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p2_p1",
+      "name": "堤路(1,2)至堤路(2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p2_p2": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p2_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p2_p2",
+      "name": "堤路(1,2)至荒地(2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__south_ford": {
+      "a_id": "cell_p1_p2",
+      "b_id": "south_ford",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p2__south_ford",
+      "name": "堤路(1,2)至旧堤浅滩",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p3__cell_p2_p2": {
+      "a_id": "cell_p1_p3",
+      "b_id": "cell_p2_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_p3__cell_p2_p2",
+      "name": "荒地(1,3)至荒地(2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__cell_p3_m2": {
+      "a_id": "cell_p2_m2",
+      "b_id": "cell_p3_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m2__cell_p3_m2",
+      "name": "荒地(2,-2)至荒地(3,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__cell_p3_m3": {
+      "a_id": "cell_p2_m2",
+      "b_id": "cell_p3_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m2__cell_p3_m3",
+      "name": "荒地(2,-2)至荒地(3,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__warehouse": {
+      "a_id": "cell_p2_m2",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m2__warehouse",
+      "name": "荒地(2,-2)至药品仓库",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__watchtower": {
+      "a_id": "cell_p2_m2",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m2__watchtower",
+      "name": "荒地(2,-2)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m4__cell_p3_m4": {
+      "a_id": "cell_p2_m4",
+      "b_id": "cell_p3_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m4__cell_p3_m4",
+      "name": "荒地(2,-4)至荒地(3,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m4__watchtower": {
+      "a_id": "cell_p2_m4",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m4__watchtower",
+      "name": "荒地(2,-4)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__cell_p2_p1": {
+      "a_id": "cell_p2_p0",
+      "b_id": "cell_p2_p1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p0__cell_p2_p1",
+      "name": "堤路(2,0)至堤路(2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__cell_p3_m1": {
+      "a_id": "cell_p2_p0",
+      "b_id": "cell_p3_m1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p0__cell_p3_m1",
+      "name": "堤路(2,0)至堤路(3,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__north_bank": {
+      "a_id": "cell_p2_p0",
+      "b_id": "north_bank",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p0__north_bank",
+      "name": "堤路(2,0)至北岸",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__warehouse": {
+      "a_id": "cell_p2_p0",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p0__warehouse",
+      "name": "堤路(2,0)至药品仓库",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p1__cell_p2_p2": {
+      "a_id": "cell_p2_p1",
+      "b_id": "cell_p2_p2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p1__cell_p2_p2",
+      "name": "堤路(2,1)至荒地(2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p3_m2": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p3_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p3_m2",
+      "name": "堤路(3,-1)至荒地(3,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p4_m1": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p4_m1",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p4_m1",
+      "name": "堤路(3,-1)至荒地(4,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p4_m2": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p4_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p4_m2",
+      "name": "堤路(3,-1)至堤路(4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__warehouse": {
+      "a_id": "cell_p3_m1",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m1__warehouse",
+      "name": "堤路(3,-1)至药品仓库",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p3_m3": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p3_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p3_m3",
+      "name": "荒地(3,-2)至荒地(3,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p4_m2": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p4_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p4_m2",
+      "name": "荒地(3,-2)至堤路(4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p4_m3": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p4_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p4_m3",
+      "name": "荒地(3,-2)至荒地(4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__warehouse": {
+      "a_id": "cell_p3_m2",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m2__warehouse",
+      "name": "荒地(3,-2)至药品仓库",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p3_m4": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p3_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p3_m4",
+      "name": "荒地(3,-3)至荒地(3,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p4_m3": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p4_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p4_m3",
+      "name": "荒地(3,-3)至荒地(4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p4_m4": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p4_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p4_m4",
+      "name": "荒地(3,-3)至荒地(4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__watchtower": {
+      "a_id": "cell_p3_m3",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m3__watchtower",
+      "name": "荒地(3,-3)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m4__cell_p4_m4": {
+      "a_id": "cell_p3_m4",
+      "b_id": "cell_p4_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m4__cell_p4_m4",
+      "name": "荒地(3,-4)至荒地(4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m4__watchtower": {
+      "a_id": "cell_p3_m4",
+      "b_id": "watchtower",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m4__watchtower",
+      "name": "荒地(3,-4)至瞭望塔",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m1__cell_p4_m2": {
+      "a_id": "cell_p4_m1",
+      "b_id": "cell_p4_m2",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p4_m1__cell_p4_m2",
+      "name": "荒地(4,-1)至堤路(4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m2__cell_p4_m3": {
+      "a_id": "cell_p4_m2",
+      "b_id": "cell_p4_m3",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p4_m2__cell_p4_m3",
+      "name": "堤路(4,-2)至荒地(4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m3__cell_p4_m4": {
+      "a_id": "cell_p4_m3",
+      "b_id": "cell_p4_m4",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p4_m3__cell_p4_m4",
+      "name": "荒地(4,-3)至荒地(4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_bridge": {
+      "a_id": "north_bank",
+      "b_id": "north_bridge",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "north_bank__north_bridge",
+      "name": "北岸至北桥",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__warehouse": {
+      "a_id": "north_bank",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "north_bank__warehouse",
+      "name": "北岸至药品仓库",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

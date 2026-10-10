@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete shoring the already-shoring dangerous wall and write its stable status",
+  "id": "finish_wall_support",
+  "kind": "logic",
+  "name": "Complete dangerous wall shoring",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "wall": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$wall",
+    "target_kind": "item",
+    "value": "stable"
+  }
+}

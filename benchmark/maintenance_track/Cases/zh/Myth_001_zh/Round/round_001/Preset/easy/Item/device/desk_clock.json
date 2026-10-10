@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "desk_clock",
+  "item_type_id": "device",
+  "name": "柜台表",
+  "description": "柜台表，背景匀速慢两分钟，未校准",
+  "asset_path": "Assets/objects/Myth/clock.json",
+  "properties": {
+    "source": "柜台表，背景匀速慢两分钟，未校准"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

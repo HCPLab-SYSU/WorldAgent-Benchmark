@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "generator",
+  "name": "冷链机组",
+  "description": "为沿线冷柜供电并可检修的机组",
+  "asset_path": "Assets/objects/Ark/relay_generator.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "供电服务范围"
+    },
+    "spare": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "检修槽内已有备用部件"
+    }
+  },
+  "state": {
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "当前是否供电"
+    },
+    "fuse_installed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "备用保险芯是否装妥"
+    },
+    "certification": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "负载测试后的供电认证"
+    },
+    "mode": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "当前工作模式"
+    },
+    "handover_record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "供后续队伍查阅的机组交接记录"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "measure_face_advance",
+  "name": "实测工作面循环进尺",
+  "description": "对应救援班在已完成本循环的工作面测量实际进尺，只写该面的数值字段，不写总收方册",
+  "asset_path": null,
+  "trigger_inputs": {
+    "face": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被测工作面"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "对应面现场救援班"
+    },
+    "advance": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "实际测得的本循环进尺米数"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$face",
+    "path": "state.cycle_advance",
+    "value": "$advance"
+  }
+}

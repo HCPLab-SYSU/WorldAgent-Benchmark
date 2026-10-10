@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "sub-crest construction crew with an independent position and state",
+  "holder": {
+    "id": "levee_head",
+    "kind": "second_level_graph"
+  },
+  "id": "crest_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "sub-crest construction crew",
+  "properties": {
+    "name": "sub-crest construction crew",
+    "role": "sub-crest construction crew"
+  },
+  "state": {
+    "status": "standing by"
+  },
+  "type": "item_instance"
+}

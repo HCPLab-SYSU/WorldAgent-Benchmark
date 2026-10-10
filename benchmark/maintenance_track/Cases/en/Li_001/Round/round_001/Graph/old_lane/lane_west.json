@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lane_west",
+  "parent_id": "old_lane",
+  "name": "West lane",
+  "description": "Street between the grain depot and the residences",
+  "q": -2,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

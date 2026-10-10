@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wind_wall",
+  "parent_id": "refuge",
+  "name": "北防风墙",
+  "description": "保护停靠轨的高墙，不可翻越",
+  "q": 0,
+  "r": -1,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

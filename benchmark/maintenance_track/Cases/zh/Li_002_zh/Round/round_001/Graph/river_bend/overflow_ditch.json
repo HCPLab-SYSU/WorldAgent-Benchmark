@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "overflow_ditch",
+  "parent_id": "river_bend",
+  "name": "导流沟口",
+  "description": "岸侧导流沟施工口，人员在岸上作业，不站进河水",
+  "q": 1,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

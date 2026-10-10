@@ -1,0 +1,44 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "独立调查和舞台器材",
+  "description": "摄录机、秤、灯和控制选择器保持各自身份；摄录阶段与灯运行分别记录，不自动驱动其他对象",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "器材用途与固定机械特性"
+    }
+  },
+  "state": {
+    "recording": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "摄录阶段idle/recording/preserved，已结束的连续过程可从Log追溯"
+    },
+    "running": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "照明或器材是否运行，不代替其他器材状态"
+    },
+    "setting": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "器材当前档位或归零状态"
+    },
+    "test_record": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "对本器材实际试验的观察，不以档位值替代试验过程"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

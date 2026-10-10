@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Actually read a box on a designated scale, writing only that box's measured kilograms this round; re-weighing an identical value still requires an independent trigger, and the earlier reading stays in the Log.",
+  "id": "weigh_box",
+  "kind": "logic",
+  "name": "Weigh a box independently",
+  "trigger_inputs": {
+    "actor": {
+      "description": "reader",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "the box being weighed",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "kilograms": {
+      "description": "this round's measured kilograms",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "scale": {
+      "description": "the independent scale actually used",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.mass",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "$kilograms"
+  }
+}

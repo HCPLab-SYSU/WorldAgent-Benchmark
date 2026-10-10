@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "description": "the pond cannot be waded and is not a standing position for people",
+  "id": "pond",
+  "kind": "graph",
+  "name": "north pond surface",
+  "parent_id": "garden",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

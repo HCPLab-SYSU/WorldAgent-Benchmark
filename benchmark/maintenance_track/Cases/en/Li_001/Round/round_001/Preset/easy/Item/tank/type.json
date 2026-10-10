@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "tank entity type in case Li_001",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "tank",
+  "kind": "item",
+  "name": "tank",
+  "properties": {
+    "category": {
+      "description": "Category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "Capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "remaining": {
+      "description": "Recorded remaining amount",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

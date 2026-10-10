@@ -1,0 +1,52 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "record-ledger category; can record text and integer levels",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "record",
+  "properties": {
+    "category": {
+      "description": "ledger category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "ledger name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "balance": {
+      "description": "the actual state of balance",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "content": {
+      "description": "recorded content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "level": {
+      "description": "recorded level",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "verified_amount": {
+      "description": "the actual state of verified_amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "verified_level": {
+      "description": "the actual state of verified_level",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

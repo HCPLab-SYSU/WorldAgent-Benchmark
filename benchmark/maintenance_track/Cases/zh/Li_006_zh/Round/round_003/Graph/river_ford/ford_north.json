@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ford_north",
+  "parent_id": "river_ford",
+  "name": "北岸泊位",
+  "description": "北岸泊位的实际空间地块",
+  "q": 0,
+  "r": -6,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

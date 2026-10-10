@@ -1,0 +1,287 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "master_tech": {
+          "availability_id": "A009",
+          "description": "老师傅",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "drum_one": {
+          "availability_id": "A010",
+          "description": "第一桶柴油",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "fuel_ledger": {
+          "availability_id": "A011",
+          "description": "燃料账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "drum_two": {
+          "availability_id": "A012",
+          "description": "第二桶柴油",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "generator": {
+          "availability_id": "A013",
+          "description": "柴油发电机组",
+          "asset_path": "Assets/objects/Li/generator.json"
+        },
+        "lighting": {
+          "availability_id": "A014",
+          "description": "照明回路",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "machine_feed": {
+          "availability_id": "A015",
+          "description": "机床回路",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "machine": {
+          "availability_id": "A034",
+          "description": "机床实体类别",
+          "asset_path": "Assets/objects/Li/lathe.json"
+        },
+        "lathe": {
+          "availability_id": "A035",
+          "description": "机床区车床本体",
+          "asset_path": "Assets/objects/Li/lathe.json"
+        },
+        "crane_feed": {
+          "availability_id": "A016",
+          "description": "天车回路",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "blank_stock": {
+          "availability_id": "A017",
+          "description": "坯料库存",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "trial_sheet": {
+          "availability_id": "A018",
+          "description": "试切单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "resume_order": {
+          "availability_id": "A019",
+          "description": "复产单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "work_order": {
+          "availability_id": "A026",
+          "description": "检修单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "fuel_tank": {
+          "availability_id": "A028",
+          "description": "发电机油箱",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "main_panel": {
+          "availability_id": "A032",
+          "description": "主配电柜",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "first_piece": {
+          "availability_id": "A033",
+          "description": "首件试切工件",
+          "asset_path": "Assets/objects/Li/workpiece.json"
+        },
+        "fuel": {
+          "availability_id": "A021",
+          "description": "柴油容器类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "stock": {
+          "availability_id": "A022",
+          "description": "库存与数值库账类别",
+          "asset_path": "Assets/objects/Li/crate.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "water_tank": {
+          "availability_id": "A047",
+          "description": "冷却水箱",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "coolant_pump": {
+          "availability_id": "A048",
+          "description": "冷却水泵",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "coolant_pipe": {
+          "availability_id": "A049",
+          "description": "冷却管路与阀门",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "coolant_meter": {
+          "availability_id": "A050",
+          "description": "水温表",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "coolant_ledger": {
+          "availability_id": "A051",
+          "description": "冷却水账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "coolant_log": {
+          "availability_id": "A052",
+          "description": "冷却回路登记单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "operator_zhou": {
+          "availability_id": "A053",
+          "description": "操作工小周",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_fluid_loop": {
+          "availability_id": "A054",
+          "description": "可注液、计量与流通的冷却回路设备类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_meter": {
+          "availability_id": "A055",
+          "description": "可对温度与压力留存读数的仪表类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "pressure_meter": {
+          "availability_id": "A062",
+          "description": "冷却通廊的压力表",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "tool_set": {
+          "availability_id": "A073",
+          "description": "刀具组",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tool_holder": {
+          "availability_id": "A074",
+          "description": "刀柄",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tool_gauge": {
+          "availability_id": "A075",
+          "description": "对刀仪",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tool_ledger": {
+          "availability_id": "A076",
+          "description": "刀具寿命台账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "spare_tool": {
+          "availability_id": "A077",
+          "description": "备用刀具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_tooling": {
+          "availability_id": "A078",
+          "description": "可装夹、对刀并计寿命的刀具工装类别",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_gauge_instrument": {
+          "availability_id": "A079",
+          "description": "可给出刀尖位置读数的量仪类别",
+          "asset_path": "Assets/objects/Li/caliper.json"
+        },
+        "second_piece": {
+          "availability_id": "A082",
+          "description": "第二件试切工件",
+          "asset_path": "Assets/objects/Li/workpiece.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "caliper": {
+          "availability_id": "A091",
+          "description": "卡尺",
+          "asset_path": "Assets/objects/Li/caliper.json"
+        },
+        "gauge_block": {
+          "availability_id": "A092",
+          "description": "量块",
+          "asset_path": "Assets/objects/Li/workpiece.json"
+        },
+        "calib_ledger": {
+          "availability_id": "A093",
+          "description": "量具校准记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inspection_sheet": {
+          "availability_id": "A094",
+          "description": "工件检验单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inspector": {
+          "availability_id": "A095",
+          "description": "质检员",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "spare_caliper": {
+          "availability_id": "A096",
+          "description": "第二把备用卡尺",
+          "asset_path": "Assets/objects/Li/caliper.json"
+        },
+        "rework_order": {
+          "availability_id": "A099",
+          "description": "返修工单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_gauge": {
+          "availability_id": "A097",
+          "description": "可校准、有量程与检定有效期的量具类别",
+          "asset_path": "Assets/objects/Li/caliper.json"
+        },
+        "type_inspection": {
+          "availability_id": "A098",
+          "description": "可承载尺寸与公差结论的检验单据类别",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "batch_card": {
+          "availability_id": "A114",
+          "description": "生产批次流转卡",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "finished_ledger": {
+          "availability_id": "A115",
+          "description": "成品库账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "shipment_order": {
+          "availability_id": "A116",
+          "description": "出厂单",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "finished_part": {
+          "availability_id": "A117",
+          "description": "成品工件",
+          "asset_path": "Assets/objects/Li/workpiece.json"
+        },
+        "type_batch": {
+          "availability_id": "A118",
+          "description": "可承载批次、工序与放行结论的流转单据类别",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "batch_blanks": {
+          "availability_id": "A119",
+          "description": "本批在制原料",
+          "asset_path": "Assets/objects/Li/crate.json"
+        }
+      }
+    }
+  },
+  "title": "车间 / 点亮"
+}

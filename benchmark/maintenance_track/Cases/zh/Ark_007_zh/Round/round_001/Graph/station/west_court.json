@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_court",
+  "parent_id": "station",
+  "name": "西门外庭",
+  "description": "独立西入口之前的人员等候空间",
+  "q": -1,
+  "r": -2,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

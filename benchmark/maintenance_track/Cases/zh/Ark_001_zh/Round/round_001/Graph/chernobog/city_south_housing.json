@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "校园和医院以南的居民街坊。",
+  "id": "city_south_housing",
+  "kind": "graph",
+  "name": "南部住宅街坊",
+  "parent_id": "chernobog",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

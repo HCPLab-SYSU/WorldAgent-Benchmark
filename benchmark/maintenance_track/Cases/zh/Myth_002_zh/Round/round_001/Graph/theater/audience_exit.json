@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "audience_exit",
+  "parent_id": "theater",
+  "name": "观众区门厅",
+  "description": "观众席边进入前厅的缓冲位置",
+  "q": 1,
+  "r": 1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

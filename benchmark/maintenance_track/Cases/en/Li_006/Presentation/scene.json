@@ -1,0 +1,522 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "army_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A026",
+          "description": "Main Grain Batch, 220 dan"
+        },
+        "commander": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A016",
+          "description": "Commander"
+        },
+        "convoy": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A006",
+          "description": "Transport organization and independent wagon groups"
+        },
+        "decoy_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A048",
+          "description": "Official-Road Decoy Team"
+        },
+        "depart_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A047",
+          "description": "Departure Order"
+        },
+        "depot_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A022",
+          "description": "Depot Clerk"
+        },
+        "depot_seal": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A036",
+          "description": "Surplus Grain Sealing Slip"
+        },
+        "depot_store": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A023",
+          "description": "Departure Depot Holding 100 dan"
+        },
+        "dispatcher": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A013",
+          "description": "Dispatch Clerk"
+        },
+        "escort_teams": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A024",
+          "description": "Three Escort Teams"
+        },
+        "feint_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A049",
+          "description": "Official-Road Feint Register"
+        },
+        "fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A010",
+          "description": "Fixed facilities and portable medic tent kits"
+        },
+        "fodder_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A041",
+          "description": "Fodder Register"
+        },
+        "fodder_pack": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A039",
+          "description": "Fodder Team's Fodder Pack"
+        },
+        "fodder_source": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A038",
+          "description": "Fodder Source in the Stable"
+        },
+        "fodder_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A040",
+          "description": "Fodder Barn Stock"
+        },
+        "fodder_team": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A037",
+          "description": "Fodder Team"
+        },
+        "grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A007",
+          "description": "Independent grain batch"
+        },
+        "grain_convoy": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A018",
+          "description": "Main Transport Organization"
+        },
+        "heavy_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A028",
+          "description": "Heavy-Wagon Grain Batch, 40 dan"
+        },
+        "heavy_wagons": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A021",
+          "description": "Two Heavy Wagons"
+        },
+        "loading_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A029",
+          "description": "Wagon-by-Wagon Loading Register"
+        },
+        "main_wagons": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A019",
+          "description": "Main Section, 24 Wagons"
+        },
+        "march_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A046",
+          "description": "March Register"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A042",
+          "description": "Convoy Medic"
+        },
+        "medic_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A044",
+          "description": "Medical Transfer Register"
+        },
+        "medic_tent_kit": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A043",
+          "description": "Portable Medic Tent Kit"
+        },
+        "messenger": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A012",
+          "description": "Urgent Messenger"
+        },
+        "person": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A005",
+          "description": "Personnel and fixed-member teams"
+        },
+        "plan_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A017",
+          "description": "Ridge Route-Change Order"
+        },
+        "raft": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A011",
+          "description": "Actual ferry raft group"
+        },
+        "record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A009",
+          "description": "Document or archive cabinet with a real holder"
+        },
+        "relay_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A035",
+          "description": "Relay Post Register"
+        },
+        "relay_post": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A034",
+          "description": "Ridge-Mouth Relay Post"
+        },
+        "reserve_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A027",
+          "description": "Rear Grain Batch, 40 dan"
+        },
+        "reserve_wagons": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A020",
+          "description": "Rear Section, 4 Wagons"
+        },
+        "scout_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Advance Arrival Register"
+        },
+        "scout_post": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A032",
+          "description": "Advance Scout Post"
+        },
+        "scribe": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A045",
+          "description": "Army Scribe"
+        },
+        "seal_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Seal Inspection Register"
+        },
+        "seal_clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A030",
+          "description": "Seal Inspector"
+        },
+        "store": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A008",
+          "description": "Real supply container or stock"
+        },
+        "team_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A025",
+          "description": "Escort Team Roster"
+        },
+        "urgent_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Urgent Dispatch Register"
+        },
+        "urgent_dispatch": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Urgent Dispatch"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "enemy_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A068",
+          "description": "Official-Road Enemy Report"
+        },
+        "engineer_team": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A072",
+          "description": "Independent Engineer Team"
+        },
+        "guard_post_a": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A066",
+          "description": "Wind Gap Guard Post"
+        },
+        "guard_post_b": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A067",
+          "description": "Flank Guard Post"
+        },
+        "marker_row_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A075",
+          "description": "Forward Road Markers"
+        },
+        "marker_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A074",
+          "description": "Road Marker Team"
+        },
+        "ridge_stack": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A070",
+          "description": "Ridge-Top Transfer Stack"
+        },
+        "slide_obstacle": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A073",
+          "description": "Landslide Obstacle"
+        },
+        "spring_water": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A078",
+          "description": "Spring's Limited Water This Time"
+        },
+        "stack_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A071",
+          "description": "Ridge-Top Transfer Register"
+        },
+        "stack_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A069",
+          "description": "Ridge-Top Stack Clerk"
+        },
+        "water_skin": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A077",
+          "description": "Water Skin"
+        },
+        "water_team": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A076",
+          "description": "Independent Water Team"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "ambush_enemy": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A092",
+          "description": "Cliff-Mouth Ambushers"
+        },
+        "captives": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A096",
+          "description": "Two Separate Enemy Soldiers"
+        },
+        "clear_gap_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A097",
+          "description": "South-Bank Passage Obstacle"
+        },
+        "ford_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A101",
+          "description": "Ford Grain Register"
+        },
+        "ford_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A099",
+          "description": "North-Bank Depot Clerk"
+        },
+        "ford_stack_stock": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A100",
+          "description": "North-Bank Grain Depot Stock"
+        },
+        "loss_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "Loss Register"
+        },
+        "raft_kit": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A093",
+          "description": "Actual ferry raft group"
+        },
+        "raft_master": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A094",
+          "description": "Raft Master"
+        },
+        "wounded_guard": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A095",
+          "description": "Same Wounded Guard"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "camp_medic": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A126",
+          "description": "Camp Intake Medic"
+        },
+        "captive_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A121",
+          "description": "Surrenderer Count Register"
+        },
+        "feint_action_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A119",
+          "description": "Side-Camp Feint Register"
+        },
+        "feint_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A118",
+          "description": "Side-Camp Feint Team"
+        },
+        "fire_ban_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A122",
+          "description": "Fire-Ban Command Flag"
+        },
+        "medical_pass": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A125",
+          "description": "Medical Patient Special Transfer Permit"
+        },
+        "outpost_sentry": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A124",
+          "description": "Front-Line Outpost"
+        },
+        "side_zhai_target": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A120",
+          "description": "Side Camp Defense Target"
+        },
+        "signal": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A117",
+          "description": "Command flags and lamps carried along"
+        },
+        "travel_permit": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A123",
+          "description": "Original Transport Pass"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "archive_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A154",
+          "description": "Battle-Report Archive Cabinet"
+        },
+        "breach_field": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A147",
+          "description": "Front-Line Enemy Camp"
+        },
+        "captive_guard": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A155",
+          "description": "Camp Captive Guard"
+        },
+        "front_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A138",
+          "description": "Camp Granary Clerk"
+        },
+        "front_granary_stock": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A137",
+          "description": "Front-Line Camp Granary"
+        },
+        "garrison_team": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A152",
+          "description": "Original Camp Garrison Team"
+        },
+        "gate_clearance": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A136",
+          "description": "Current Camp Entry Permit"
+        },
+        "gate_sentry": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A135",
+          "description": "Camp Outer Check Gate"
+        },
+        "guard_plan": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A153",
+          "description": "Garrison Deployment Register"
+        },
+        "handover_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A139",
+          "description": "Camp Granary Handover Register"
+        },
+        "ration_a": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A141",
+          "description": "First Camp Issued Ration Pack"
+        },
+        "ration_b": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A143",
+          "description": "Second Camp Issued Ration Pack"
+        },
+        "ration_c": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A145",
+          "description": "Third Camp Issued Ration Pack"
+        },
+        "ration_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A146",
+          "description": "Three-Camp Ration Issue Ledger"
+        },
+        "receiver_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A140",
+          "description": "First Camp Ration Clerk"
+        },
+        "receiver_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A142",
+          "description": "Second Camp Ration Clerk"
+        },
+        "receiver_c": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A144",
+          "description": "Third Camp Ration Clerk"
+        },
+        "spoils_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A150",
+          "description": "Spoils Count Register"
+        },
+        "spoils_stock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A149",
+          "description": "Limited Source of Five Enemy Weapons"
+        },
+        "victory_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A148",
+          "description": "Camp-Breach Victory Report"
+        },
+        "war_draft": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A151",
+          "description": "Same Original Battle-Report Draft"
+        }
+      }
+    }
+  },
+  "title": "Grain Route / Three-Hundred-Li Escort"
+}

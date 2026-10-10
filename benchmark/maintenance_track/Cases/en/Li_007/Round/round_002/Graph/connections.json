@@ -1,0 +1,76 @@
+{
+  "connections": {
+    "back_side": {
+      "a_id": "back_lane",
+      "b_id": "side_gate",
+      "description": "along the wall to the gate",
+      "form": "road",
+      "id": "back_side",
+      "name": "Side-Gate Muddy Bend",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lodge_side": {
+      "a_id": "lodge_gate",
+      "b_id": "side_gate",
+      "description": "the latch controls this opening; free entry and exit at night goes through here",
+      "form": "door",
+      "id": "lodge_side",
+      "name": "Gatehouse Side-Gate Opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "night_access"
+      ]
+    },
+    "row_back": {
+      "a_id": "servant_row",
+      "b_id": "back_lane",
+      "description": "continuous footprints pass through",
+      "form": "road",
+      "id": "row_back",
+      "name": "Servant Row Back Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "row_side": {
+      "a_id": "servant_row",
+      "b_id": "side_gate",
+      "description": "another branch road in the service yard",
+      "form": "road",
+      "id": "row_side",
+      "name": "Servant Row Side Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_wall": {
+      "a_id": "side_gate",
+      "b_id": "west_wall",
+      "description": "the wall is impassable",
+      "form": "border",
+      "id": "side_wall",
+      "name": "Side-Gate Wall Edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "solid_wall"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "moor_graph",
+  "type": "graph_connections"
+}

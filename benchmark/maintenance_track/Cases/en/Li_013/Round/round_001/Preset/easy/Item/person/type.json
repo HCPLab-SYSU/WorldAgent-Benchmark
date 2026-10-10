@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/winter_explorer.json",
+  "description": "persons and specialist crews that either work detached or travel with the main rescue party; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party"
+    ],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "persons and specialist crews that either work detached or travel with the main rescue party",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

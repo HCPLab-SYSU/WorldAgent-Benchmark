@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person actually walks and changes their own direct position; it does not imply independent position writes for pickups, deliveries or carried items.",
+  "id": "walk",
+  "kind": "logic",
+  "name": "Character Walk",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the cell actually reached",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

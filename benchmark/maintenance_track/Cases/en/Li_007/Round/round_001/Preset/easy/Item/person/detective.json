@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "the detective invited by the earl to investigate the theft",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "detective",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Detective",
+  "properties": {
+    "name": "Detective",
+    "role": "Detective"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

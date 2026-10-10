@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "description": "each stretcher carries at most one patient and can be loaded into the cage as a whole",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "cage"
+    ],
+    "mode": "required"
+  },
+  "id": "stretcher",
+  "kind": "item",
+  "name": "single-person stretcher",
+  "properties": {
+    "capacity": {
+      "description": "fixed personnel capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "stretcher status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

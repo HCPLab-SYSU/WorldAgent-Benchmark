@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "register_shed",
+  "parent_id": "portal_camp",
+  "name": "登记棚",
+  "description": "进出洞登记册所在的棚屋",
+  "q": 2,
+  "r": -1,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

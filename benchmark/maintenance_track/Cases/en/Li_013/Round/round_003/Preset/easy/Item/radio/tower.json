@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "abandoned signal tower; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "signal_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "tower",
+  "item_type_id": "radio",
+  "kind": "item",
+  "name": "abandoned signal tower",
+  "properties": {
+    "name": "abandoned signal tower"
+  },
+  "state": {
+    "cleared": false,
+    "powered": false,
+    "ready": false,
+    "repaired": false,
+    "sent": false
+  },
+  "type": "item_instance"
+}

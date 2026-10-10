@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "reeling_bench_kit",
+  "item_type_id": "fixture",
+  "name": "络丝位",
+  "description": "络丝位",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reeling_bench"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "络丝位",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "待整备",
+    "note": "尚无登记"
+  }
+}

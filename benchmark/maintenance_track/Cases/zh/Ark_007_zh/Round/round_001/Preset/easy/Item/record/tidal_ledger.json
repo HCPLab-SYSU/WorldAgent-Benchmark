@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tidal_ledger",
+  "item_type_id": "record",
+  "name": "潮汐原始账册",
+  "description": "仅存潮汐观测原始账册，年代标记连续，账页未换写",
+  "asset_path": "Assets/objects/Ark/archive_ledger.json",
+  "properties": {
+    "purpose": "仅存潮汐观测原始账册，年代标记连续，账页未换写"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": true,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reception"
+  }
+}

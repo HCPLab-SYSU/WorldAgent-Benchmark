@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_wall",
+  "parent_id": "court",
+  "name": "北编目翼外墙",
+  "description": "固定玻璃与遮光层形成的建筑边界",
+  "q": 1,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

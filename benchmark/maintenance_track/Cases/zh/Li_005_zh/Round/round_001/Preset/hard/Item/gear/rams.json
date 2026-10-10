@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rams",
+  "item_type_id": "gear",
+  "name": "冲车组（两乘）",
+  "description": "冲车组（两乘）；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "冲车组（两乘）"
+  },
+  "state": {
+    "status": "未制成"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ram_shop"
+  }
+}

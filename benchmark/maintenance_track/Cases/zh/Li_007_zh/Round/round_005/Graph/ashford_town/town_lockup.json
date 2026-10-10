@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "town_lockup",
+  "parent_id": "ashford_town",
+  "name": "镇拘留室",
+  "description": "衙署收押两名涉案者的位置",
+  "q": 0,
+  "r": -2,
+  "terrain": "lockup",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

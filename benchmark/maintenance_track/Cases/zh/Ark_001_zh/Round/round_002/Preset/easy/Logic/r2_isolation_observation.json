@@ -1,0 +1,26 @@
+{
+  "description": "对已确认阳性的指定人员开始隔离观察，写入隔离护理状态；其实际隔离位置还须由holder写入支持。",
+  "id": "r2_isolation_observation",
+  "kind": "logic",
+  "name": "对阳性者实施隔离观察",
+  "trigger_inputs": {
+    "medic": {
+      "description": "实施隔离的医护",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "确认为阳性的人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "isolated_observation"
+  },
+  "asset_path": null
+}

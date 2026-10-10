@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Turning space on the road in front of the gate.",
+  "id": "north_queue_turn",
+  "kind": "graph",
+  "name": "Turning area south of the queue area",
+  "parent_id": "north_gate_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

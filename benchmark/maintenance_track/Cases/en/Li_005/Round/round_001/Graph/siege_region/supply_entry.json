@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Grain and Forage Supply Entrance; an actual plot in the limited map",
+  "id": "supply_entry",
+  "kind": "graph",
+  "name": "Grain and Forage Supply Entrance",
+  "parent_id": "siege_region",
+  "q": -10,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

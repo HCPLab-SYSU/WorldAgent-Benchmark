@@ -1,0 +1,30 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "A bounded pass section made up of the west camp, two parallel crevasses, and the east sheltered cave and snow slope",
+  "id": "ice_pass",
+  "kind": "graph",
+  "name": "ice pass",
+  "parent_id": "frostbelt_graph",
+  "second_level_graph_ids": [
+    "snow_entry",
+    "pass_gate",
+    "pass_camp",
+    "west_join",
+    "near_one",
+    "crevasse_one",
+    "far_one",
+    "near_two",
+    "crevasse_two",
+    "far_two",
+    "rift_wall",
+    "east_join",
+    "cave_path",
+    "ice_cave",
+    "wreck_path",
+    "wreck_slope",
+    "ice_shelf",
+    "north_ice"
+  ],
+  "type": "first_level_graph_meta"
+}

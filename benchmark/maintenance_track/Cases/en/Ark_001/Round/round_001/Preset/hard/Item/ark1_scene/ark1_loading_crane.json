@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Operating or stopped mid-air; stopping does not lower the rebar cage to the ground",
+  "holder": {
+    "id": "west_loading",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_loading_crane",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Loading crane",
+  "properties": {
+    "name": "Loading crane",
+    "purpose": "Operating or stopped mid-air; stopping does not lower the rebar cage to the ground"
+  },
+  "state": {
+    "status": "working"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The maintenance crew checks the operating status, belt, and joints of the specified generator unit and records that an actual inspection has been performed; the inspection itself does not repair faults.",
+  "id": "inspect_generator",
+  "kind": "logic",
+  "name": "Maintenance crew actually inspects the generator unit",
+  "trigger_inputs": {
+    "generator": {
+      "description": "The generator unit actually inspected this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "leader": {
+      "description": "The maintenance team leader who carried out the inspection",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.inspected",
+    "target_id": "$generator",
+    "target_kind": "item",
+    "value": true
+  }
+}

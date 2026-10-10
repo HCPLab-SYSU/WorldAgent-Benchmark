@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_wall",
+  "parent_id": "siege_region",
+  "name": "北城墙不可穿",
+  "description": "北城墙不可穿；有限地图中的实际地块",
+  "q": 2,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

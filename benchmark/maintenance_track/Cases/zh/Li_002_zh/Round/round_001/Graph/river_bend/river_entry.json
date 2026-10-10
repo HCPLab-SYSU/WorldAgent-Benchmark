@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "river_entry",
+  "parent_id": "river_bend",
+  "name": "河湾入航水面",
+  "description": "与装石码头外水面相接的区域边界，只允许船舶",
+  "q": -1,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

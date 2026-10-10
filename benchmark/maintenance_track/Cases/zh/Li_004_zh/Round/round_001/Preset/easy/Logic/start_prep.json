@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_prep",
+  "name": "开始筏舟整备",
+  "description": "现场主持人开始单件筏舟造作或整修",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一行为产生的实际状态"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已经实际位于现场或公开控制岗位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ward",
+  "parent_id": "north_station",
+  "name": "Isolation Ward",
+  "description": "Yeye's isolation room; personal room-leave clearance does not restrict medical passage",
+  "q": -2,
+  "r": 3,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

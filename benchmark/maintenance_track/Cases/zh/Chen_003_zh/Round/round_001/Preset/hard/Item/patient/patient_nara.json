@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Chen/patient.json",
+  "description": "铜谷故事中的娜拉",
+  "holder": {
+    "id": "clinic",
+    "kind": "second_level_graph"
+  },
+  "id": "patient_nara",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "娜拉",
+  "properties": {
+    "condition": "蛇毒",
+    "name": "娜拉"
+  },
+  "state": {
+    "treated": false
+  },
+  "type": "item_instance"
+}

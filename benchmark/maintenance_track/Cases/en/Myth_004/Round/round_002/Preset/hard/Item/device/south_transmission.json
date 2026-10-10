@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "description": "Independent transmission frame on the south side of the west table, holding two boxes, initially with illumination off",
+  "holder": {
+    "id": "west",
+    "kind": "second_level_graph"
+  },
+  "id": "south_transmission",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "South transmission frame",
+  "properties": {},
+  "state": {
+    "powered": false
+  },
+  "type": "item_instance"
+}

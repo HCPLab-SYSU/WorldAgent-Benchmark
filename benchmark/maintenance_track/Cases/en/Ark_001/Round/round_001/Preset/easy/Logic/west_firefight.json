@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "West Gate security guards and the arriving military police exchange fire among the containers, putting this West Gate clash into an actual ongoing firefight state; it does not rewrite the characters' readiness states or fabricate combat results.",
+  "id": "west_firefight",
+  "kind": "logic",
+  "name": "West Gate security guards exchange fire with the military police",
+  "trigger_inputs": {
+    "guard": {
+      "description": "West Gate security guard",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_conflict",
+    "target_kind": "item",
+    "value": "ongoing"
+  }
+}

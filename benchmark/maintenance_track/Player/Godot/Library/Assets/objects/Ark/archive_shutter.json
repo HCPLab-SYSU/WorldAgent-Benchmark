@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#6C8091",
+  "priority": 58,
+  "state_overlays": [
+    {
+      "field": "closed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/closed.svg"
+    },
+    {
+      "field": "closed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}

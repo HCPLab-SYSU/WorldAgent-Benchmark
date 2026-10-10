@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "An on-campus walkway between the schoolyard and the dormitory's outer wall.",
+  "id": "school_garden",
+  "kind": "graph",
+  "name": "Flower bed walkway on the south side of the schoolyard",
+  "parent_id": "school_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

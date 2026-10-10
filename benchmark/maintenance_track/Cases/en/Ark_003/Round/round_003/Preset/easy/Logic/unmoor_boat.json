@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Untie the boat's mooring rope; the boat's position does not change because of this",
+  "id": "unmoor_boat",
+  "kind": "logic",
+  "name": "Unmoor",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "boat": {
+      "description": "The boat being unmoor",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moored",
+    "target_id": "$boat",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "一名卷扬机手在封桥后锁定其负责的一台桥索卷扬机；单项写入 state.secured",
+  "id": "secure_winch",
+  "kind": "logic",
+  "name": "卷扬机手锁定其负责的一台桥索卷扬机",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "operator": {
+      "description": "触发时提供的 operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "winch": {
+      "description": "触发时提供的 winch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$winch",
+    "target_kind": "item",
+    "value": true
+  }
+}

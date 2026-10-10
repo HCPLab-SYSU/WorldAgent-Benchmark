@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Interior of the old warehouse where two fever patients are isolated; distinguished from the routine observation room.",
+  "id": "lg_quarantine",
+  "kind": "graph",
+  "name": "Old warehouse isolation room",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "quarantine",
+  "type": "second_level_graph_meta"
+}

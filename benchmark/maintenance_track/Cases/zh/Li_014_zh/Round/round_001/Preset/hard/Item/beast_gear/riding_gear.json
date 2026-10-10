@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "riding_gear",
+  "item_type_id": "beast_gear",
+  "name": "随行驮具",
+  "description": "随行驮具；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "随行驮具",
+    "role": "随行驮具"
+  },
+  "state": {
+    "ready": true,
+    "phase": "fitted",
+    "secured": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "camel_train"
+  }
+}

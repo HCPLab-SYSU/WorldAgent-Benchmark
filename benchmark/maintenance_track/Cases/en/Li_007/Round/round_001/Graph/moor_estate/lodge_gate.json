@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "gatekeeper's quarters and where the duty log is kept",
+  "id": "lodge_gate",
+  "kind": "graph",
+  "name": "Gatekeeper",
+  "parent_id": "moor_estate",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gatehouse",
+  "type": "second_level_graph_meta"
+}

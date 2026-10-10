@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Upstream Remnant Weapons; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "crow_remnant",
+    "kind": "item"
+  },
+  "id": "remnant_weapons",
+  "item_type_id": "stores",
+  "kind": "item",
+  "name": "Upstream Remnant Weapons",
+  "properties": {
+    "name": "Upstream Remnant Weapons"
+  },
+  "state": {
+    "content": "usable_weapons"
+  },
+  "type": "item_instance"
+}

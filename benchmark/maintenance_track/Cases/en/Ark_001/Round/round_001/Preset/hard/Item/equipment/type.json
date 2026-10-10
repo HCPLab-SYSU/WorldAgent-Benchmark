@@ -1,0 +1,43 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "device entity type in the Chernobog case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "ark_patient_group",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "equipment",
+  "kind": "item",
+  "name": "equipment",
+  "properties": {
+    "function": {
+      "description": "Fixed description field of function",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "active": {
+      "description": "Current status of active",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "Current status of secured",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

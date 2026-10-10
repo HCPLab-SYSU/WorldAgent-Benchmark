@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Cleaning space near the routine observation area.",
+  "id": "lg_screen_wash",
+  "kind": "graph",
+  "name": "Screening cleaning room",
+  "parent_id": "lg_screen_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

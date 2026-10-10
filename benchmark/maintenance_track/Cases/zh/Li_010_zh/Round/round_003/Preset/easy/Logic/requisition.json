@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "只核减已实际运到工地的一项原料数量",
+  "id": "requisition",
+  "kind": "logic",
+  "name": "消耗工地一项建材",
+  "trigger_inputs": {
+    "amount": {
+      "description": "触发时提供的 amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "触发时提供的 stock",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_edge",
+  "parent_id": "yard",
+  "name": "南场缘围挡",
+  "description": "移动城外缘护挡，不是可出入地点",
+  "q": 2,
+  "r": 2,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "A kind of gauge instrument that can give a tool-tip position reading",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "gauge_instrument",
+  "kind": "item",
+  "name": "Tool-setting gauge",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "mounted": {
+      "description": "the actual world state of mounted",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "reading": {
+      "description": "most recent retained reading",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

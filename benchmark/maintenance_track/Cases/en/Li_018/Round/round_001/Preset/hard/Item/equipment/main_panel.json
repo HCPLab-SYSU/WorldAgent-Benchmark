@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Control-room main panel, initially unpowered; all three branch switches are operated here",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "main_panel",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Main distribution panel",
+  "properties": {
+    "name": "Main distribution panel"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "type": "item_instance"
+}

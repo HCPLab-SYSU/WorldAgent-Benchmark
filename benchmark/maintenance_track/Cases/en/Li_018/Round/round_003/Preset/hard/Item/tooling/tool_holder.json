@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Tool holder at the tool bench in the machine bay, initially not clamped or aligned",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "tool_holder",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "Tool holder",
+  "properties": {
+    "name": "Tool holder"
+  },
+  "state": {
+    "aligned": false,
+    "life": 0,
+    "mounted": false
+  },
+  "type": "item_instance"
+}

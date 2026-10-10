@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "教学楼东侧的图书室，未新增故事文件或线索。",
+  "id": "school_library",
+  "kind": "graph",
+  "name": "校内图书室",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

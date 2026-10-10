@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Register the corresponding brass-clasp pocket for an original card already stored in the evidence folder; it does not replace detaching the card or placing it into the evidence folder",
+  "id": "record_compartment",
+  "kind": "logic",
+  "name": "Register the original card's storage pocket",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The registering person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "compartment": {
+      "description": "The actual original-card pocket",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "record": {
+      "description": "The original card itself",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.compartment",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": "$compartment"
+  }
+}

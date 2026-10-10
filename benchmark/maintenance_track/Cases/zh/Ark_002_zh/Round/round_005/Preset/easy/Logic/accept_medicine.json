@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "accept_medicine",
+  "name": "验收药品批次",
+  "description": "接收员验收指定药品批次，使该批成为诊所可用库存；不包含治疗。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次验收的批次"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已接收该批药品的诊所柜"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.acceptance",
+    "value": "已验收可用"
+  }
+}

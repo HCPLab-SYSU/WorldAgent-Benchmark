@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "南口两段路面间的街角。",
+  "id": "street_south_sidewalk",
+  "kind": "graph",
+  "name": "南口街角",
+  "parent_id": "street_detail",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

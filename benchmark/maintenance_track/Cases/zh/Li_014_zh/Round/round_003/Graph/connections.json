@@ -1,0 +1,254 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "dune_caravan_graph",
+  "connections": {
+    "canyon_mouth_shelter_fork": {
+      "id": "canyon_mouth_shelter_fork",
+      "a_id": "canyon_mouth",
+      "b_id": "shelter_fork",
+      "form": "road",
+      "name": "canyon_mouth 至 shelter_fork",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shelter_fork_rock_path": {
+      "id": "shelter_fork_rock_path",
+      "a_id": "shelter_fork",
+      "b_id": "rock_path",
+      "form": "road",
+      "name": "shelter_fork 至 rock_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rock_path_rock_niche": {
+      "id": "rock_path_rock_niche",
+      "a_id": "rock_path",
+      "b_id": "rock_niche",
+      "form": "road",
+      "name": "rock_path 至 rock_niche",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shelter_fork_culvert_path": {
+      "id": "shelter_fork_culvert_path",
+      "a_id": "shelter_fork",
+      "b_id": "culvert_path",
+      "form": "road",
+      "name": "shelter_fork 至 culvert_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "culvert_path_culvert_hole": {
+      "id": "culvert_path_culvert_hole",
+      "a_id": "culvert_path",
+      "b_id": "culvert_hole",
+      "form": "road",
+      "name": "culvert_path 至 culvert_hole",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "culvert_hole_vein_path": {
+      "id": "culvert_hole_vein_path",
+      "a_id": "culvert_hole",
+      "b_id": "vein_path",
+      "form": "road",
+      "name": "culvert_hole 至 vein_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vein_path_vein_bend": {
+      "id": "vein_path_vein_bend",
+      "a_id": "vein_path",
+      "b_id": "vein_bend",
+      "form": "road",
+      "name": "vein_path 至 vein_bend",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vein_bend_tank_bing": {
+      "id": "vein_bend_tank_bing",
+      "a_id": "vein_bend",
+      "b_id": "tank_bing",
+      "form": "road",
+      "name": "vein_bend 至 tank_bing",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rock_path_trace_path": {
+      "id": "rock_path_trace_path",
+      "a_id": "rock_path",
+      "b_id": "trace_path",
+      "form": "road",
+      "name": "rock_path 至 trace_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "trace_path_lost_track": {
+      "id": "trace_path_lost_track",
+      "a_id": "trace_path",
+      "b_id": "lost_track",
+      "form": "road",
+      "name": "trace_path 至 lost_track",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lost_track_canyon_exit": {
+      "id": "lost_track_canyon_exit",
+      "a_id": "lost_track",
+      "b_id": "canyon_exit",
+      "form": "road",
+      "name": "lost_track 至 canyon_exit",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "canyon_mouth_buried_path": {
+      "id": "canyon_mouth_buried_path",
+      "a_id": "canyon_mouth",
+      "b_id": "buried_path",
+      "form": "road",
+      "name": "canyon_mouth 至 buried_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buried_path_buried_row": {
+      "id": "buried_path_buried_row",
+      "a_id": "buried_path",
+      "b_id": "buried_row",
+      "form": "road",
+      "name": "buried_path 至 buried_row",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "canyon_mouth_wind_record": {
+      "id": "canyon_mouth_wind_record",
+      "a_id": "canyon_mouth",
+      "b_id": "wind_record",
+      "form": "road",
+      "name": "canyon_mouth 至 wind_record",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shelter_fork_canyon_gather": {
+      "id": "shelter_fork_canyon_gather",
+      "a_id": "shelter_fork",
+      "b_id": "canyon_gather",
+      "form": "road",
+      "name": "shelter_fork 至 canyon_gather",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "canyon_gather_med_path": {
+      "id": "canyon_gather_med_path",
+      "a_id": "canyon_gather",
+      "b_id": "med_path",
+      "form": "road",
+      "name": "canyon_gather 至 med_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "med_path_med_camp": {
+      "id": "med_path_med_camp",
+      "a_id": "med_path",
+      "b_id": "med_camp",
+      "form": "road",
+      "name": "med_path 至 med_camp",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "med_camp_canyon_exit": {
+      "id": "med_camp_canyon_exit",
+      "a_id": "med_camp",
+      "b_id": "canyon_exit",
+      "form": "road",
+      "name": "med_camp 至 canyon_exit",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_lane_b_canyon_mouth": {
+      "id": "night_lane_b_canyon_mouth",
+      "a_id": "night_lane_b",
+      "b_id": "canyon_mouth",
+      "form": "road",
+      "name": "night_lane_b 至 canyon_mouth",
+      "description": "夜行道末端与干谷入口的跨区边界接合，进入谷口后仍须沿分岔走到岩窝或涵洞",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

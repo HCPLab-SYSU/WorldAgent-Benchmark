@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Witness, scanning and broadcast work area, with a partition door to the Reception Room",
+  "id": "reading",
+  "kind": "graph",
+  "name": "Reading Room",
+  "parent_id": "station",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

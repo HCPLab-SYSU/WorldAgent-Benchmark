@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_entry",
+  "name": "向一个独立记录或文书写入一项事实",
+  "description": "向一个独立记录或文书写入一项事实；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "书写人"
+    },
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一文书对象"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保留旧事实的新累计内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  },
+  "asset_path": null
+}

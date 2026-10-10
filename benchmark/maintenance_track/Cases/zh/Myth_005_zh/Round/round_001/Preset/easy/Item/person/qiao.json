@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "qiao",
+  "item_type_id": "person",
+  "name": "助手乔简",
+  "description": "助手乔简，初在走廊",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {
+    "source": "助手乔简，初在走廊"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "analyzing": false,
+    "testimony": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "corridor"
+  }
+}

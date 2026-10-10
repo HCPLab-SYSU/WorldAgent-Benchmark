@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "广场西边建筑廊檐下的步行带。",
+  "id": "square_colonnade",
+  "kind": "graph",
+  "name": "广场西侧廊檐",
+  "parent_id": "square_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

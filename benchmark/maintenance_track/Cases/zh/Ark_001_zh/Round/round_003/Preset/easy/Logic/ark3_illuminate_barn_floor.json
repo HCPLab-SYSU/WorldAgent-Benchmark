@@ -1,0 +1,26 @@
+{
+  "description": "侦察干员在谷仓用所携手电照过地面，开启实际照明；本次写入只改变手电发光状态，不代替发现油渍车辙。",
+  "id": "ark3_illuminate_barn_floor",
+  "kind": "logic",
+  "name": "手电照亮谷仓地面",
+  "trigger_inputs": {
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "torch": {
+      "description": "torch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$torch",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

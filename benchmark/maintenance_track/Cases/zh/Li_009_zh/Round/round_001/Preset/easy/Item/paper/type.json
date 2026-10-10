@@ -1,0 +1,40 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "paper",
+  "name": "可携带正式文书",
+  "description": "可携带正式文书",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "文书内容"
+    },
+    "filed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已正式登记成件"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "封存状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ]
+  }
+}

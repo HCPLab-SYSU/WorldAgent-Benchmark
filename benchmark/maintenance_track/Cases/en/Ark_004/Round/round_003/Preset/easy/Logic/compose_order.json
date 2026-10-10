@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The actor drafts the body of an order, without automatically sealing or sending it.",
+  "id": "compose_order",
+  "kind": "logic",
+  "name": "Draft Dispatch Order",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "Drafted order body",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "consume_raw_material",
+  "name": "消耗加工原料",
+  "description": "消耗加工原料；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "stock": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次加工消耗后的剩余量"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$stock",
+    "path": "state.amount",
+    "value": "$amount"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Fodder Shed in the Granite Reach Station story",
+  "holder": {
+    "id": "fodder_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "fodder_shed",
+  "item_type_id": "shed_works",
+  "kind": "item",
+  "name": "Fodder Shed",
+  "properties": {
+    "name": "Fodder Shed"
+  },
+  "state": {
+    "iron_status": "not yet started",
+    "stone_status": "not yet started",
+    "wall_status": "not yet started"
+  },
+  "type": "item_instance"
+}

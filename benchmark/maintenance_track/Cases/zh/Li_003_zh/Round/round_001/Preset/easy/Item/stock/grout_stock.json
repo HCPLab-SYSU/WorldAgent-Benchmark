@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "注浆料棚台账（进场定额 40 袋）",
+  "holder": {
+    "id": "grout_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "grout_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "注浆料棚",
+  "properties": {
+    "category": "stock",
+    "name": "注浆料棚"
+  },
+  "state": {
+    "capacity": 40,
+    "note": "未登记",
+    "remaining": 40
+  },
+  "type": "item_instance"
+}

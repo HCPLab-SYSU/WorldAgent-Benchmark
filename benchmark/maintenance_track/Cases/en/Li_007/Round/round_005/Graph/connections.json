@@ -1,0 +1,33 @@
+{
+  "connections": {
+    "market_office": {
+      "a_id": "market_square",
+      "b_id": "office_street",
+      "description": "street on the escort route",
+      "form": "road",
+      "id": "market_office",
+      "name": "Office Street Junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "office_lockup": {
+      "a_id": "office_street",
+      "b_id": "town_lockup",
+      "description": "enter the lockup from office street",
+      "form": "door",
+      "id": "office_lockup",
+      "name": "Lockup Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "moor_graph",
+  "type": "graph_connections"
+}

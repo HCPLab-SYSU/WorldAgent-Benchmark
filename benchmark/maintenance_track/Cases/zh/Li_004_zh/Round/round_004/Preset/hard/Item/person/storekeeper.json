@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "storekeeper",
+  "item_type_id": "person",
+  "name": "共管库吏与库工班",
+  "description": "共管库吏与库工班；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "guard_barracks"
+  },
+  "properties": {
+    "name": "共管库吏与库工班",
+    "role": "库工班；整批转运60石"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

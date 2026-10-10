@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+  "description": "Original clean seed lot with no later resupply",
+  "holder": {
+    "id": "seed_store",
+    "kind": "second_level_graph"
+  },
+  "id": "clean_seed",
+  "item_type_id": "seed_lot",
+  "kind": "item",
+  "name": "Original Clean Seed Lot",
+  "properties": {
+    "origin": "Reliable clean seed kept by the refugee camp"
+  },
+  "state": {
+    "provenance_confirmed": false,
+    "released": false,
+    "remaining": 2
+  },
+  "type": "item_instance"
+}

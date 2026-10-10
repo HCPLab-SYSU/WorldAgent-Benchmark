@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lan",
+  "item_type_id": "person",
+  "name": "检验员兰汀",
+  "description": "检验员兰汀，初在检验室",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {
+    "source": "检验员兰汀，初在检验室"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "displaying": false,
+    "analyzing": false,
+    "testimony": [],
+    "conclusion": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

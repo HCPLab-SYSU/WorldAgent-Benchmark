@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Begin continuously pressing one test contact or lock handle; only changes that device's pressed state. One trigger completes only this semantic action; it does not automatically realize prerequisites, other independent actions, or later judgments.",
+  "id": "press_rig",
+  "kind": "logic",
+  "name": "Begin continuously pressing one test contact or lock handle; only changes that device's pressed state",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "Only states the object of this action or the explicit basis",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The single object written by this atomic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.pressed",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_slide",
+  "name": "清障后开放塌方格",
+  "description": "清障后开放塌方格；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "触发前已在真实操作点的实施者"
+    }
+  },
+  "write": {
+    "target_kind": "second_level_graph",
+    "target_id": "slide_wash",
+    "path": "state.enterable",
+    "value": true
+  },
+  "asset_path": null
+}

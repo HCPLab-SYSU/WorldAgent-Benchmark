@@ -1,0 +1,7 @@
+# Round 3: Expansion and Reopening
+
+With the stage accounts balanced, expansion began. The New Stable broke ground and laid its foundation, drawing materials against the ledger: five pieces of timber, eighty bricks and ten cubic measures of stone, with the draw deducted in the books. The carpentry raised posts and set beams while the tiling raised walls and thatched the roof, the two lines running in parallel, with the beam-setting and the thatching completed at the same moment; the hall facade was refurbished over the same period. The New Stable passed completion acceptance, the facade was ready, and the Granite Reach Station signboard was hung back up.
+
+The autumn-market caravan arrived again as agreed, carrying twelve crates of iron nails. The station inspected the quality of the iron nails, and once they passed bought them for fifteen taels; the nails were unloaded into the Freight Depot and received, not exceeding the thirty-item limit, and the caravan then left along the post road. All inflows and outflows were merged and the general ledger was balanced.
+
+With the accounts balanced and the signboard hung, the station reopened. The opening banquet began, guests filled the house on the first day, and the Guest Book recorded eight fully occupied tables. With the autumn-market promise kept and the first day full, the Station Master registered the station's revival; the reconstruction came to a close and business continued thereafter.

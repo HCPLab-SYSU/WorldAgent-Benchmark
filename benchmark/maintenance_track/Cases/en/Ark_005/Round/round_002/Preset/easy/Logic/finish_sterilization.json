@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor ends the started sterilization and confirms the bed body has no active spores.",
+  "id": "finish_sterilization",
+  "kind": "logic",
+  "name": "Finish Sterilization",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "sterile"
+  }
+}

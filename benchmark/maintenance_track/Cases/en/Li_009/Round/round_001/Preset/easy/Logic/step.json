@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Move along one passable adjacent connection; an independent atomic action that does not simultaneously complete movement, verification, recording, or other actions",
+  "id": "step",
+  "kind": "logic",
+  "name": "Move along one passable adjacent connection",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Moving person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "Adjacent destination cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

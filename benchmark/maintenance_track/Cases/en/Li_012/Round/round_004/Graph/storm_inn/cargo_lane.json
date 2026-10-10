@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "rear-yard cargo lane; the physical object is located in this cell",
+  "id": "cargo_lane",
+  "kind": "graph",
+  "name": "rear-yard cargo lane",
+  "parent_id": "storm_inn",
+  "q": 4,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

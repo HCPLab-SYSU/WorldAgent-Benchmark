@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Cooling maintenance corridor on the outer side of Generator Unit 3 and the backup unit.",
+  "id": "industry_cooling_loop",
+  "kind": "graph",
+  "name": "Outer edge of the cooling facility",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

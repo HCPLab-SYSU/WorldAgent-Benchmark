@@ -1,0 +1,45 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "medicine",
+  "name": "medical medicine batch",
+  "description": "An independent medicine batch that can be sealed, refrigerated, transferred and accepted",
+  "asset_path": "Assets/objects/Ark/relay_medical.json",
+  "properties": {
+    "medicine": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "medicine purpose and batch identity"
+    }
+  },
+  "state": {
+    "counted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "counted"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether the seal is intact"
+    },
+    "temperature": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "actual storage temperature, degrees Celsius"
+    },
+    "acceptance": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "suburban clinic acceptance state"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "cabinet"
+    ]
+  }
+}

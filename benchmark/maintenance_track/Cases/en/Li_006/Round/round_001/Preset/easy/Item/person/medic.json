@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Convoy Medic; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "medic_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Convoy Medic",
+  "properties": {
+    "name": "Convoy Medic"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

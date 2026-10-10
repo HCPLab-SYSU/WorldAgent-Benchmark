@@ -1,0 +1,16 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "storm",
+  "item_type_id": "weather",
+  "name": "外部风势",
+  "description": "外部风势；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "外部风势"
+  },
+  "state": {
+    "phase": "storm"
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/none.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "description": "The entire screening facility at the north entrance where subjects are handed over.",
+  "id": "lg_screen",
+  "kind": "graph",
+  "name": "Lungmen Screening Point",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "screening",
+  "type": "second_level_graph_meta"
+}

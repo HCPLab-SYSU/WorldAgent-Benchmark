@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "common_bed",
+  "item_type_id": "fixture",
+  "name": "通铺床位",
+  "description": "通铺床位；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "通铺床位"
+  },
+  "state": {
+    "phase": "ready",
+    "capacity": 8
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "common_room"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

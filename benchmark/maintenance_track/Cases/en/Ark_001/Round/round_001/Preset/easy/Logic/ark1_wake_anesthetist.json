@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The anesthesiologist is woken up, changing only that object's state.status; other movement, observation, or subsequent outcomes are not automatically completed.",
+  "id": "ark1_wake_anesthetist",
+  "kind": "logic",
+  "name": "The anesthesiologist is woken up",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_anesthetist",
+    "target_kind": "item",
+    "value": "awake"
+  }
+}

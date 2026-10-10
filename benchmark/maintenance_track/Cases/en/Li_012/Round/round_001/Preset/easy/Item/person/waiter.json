@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "waiter; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "waiter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "waiter",
+  "properties": {
+    "name": "waiter"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

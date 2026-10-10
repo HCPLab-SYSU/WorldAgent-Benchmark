@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wounded_guard",
+  "item_type_id": "person",
+  "name": "同一待伤护卫",
+  "description": "同一待伤护卫；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "同一待伤护卫"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "escort_teams"
+  }
+}

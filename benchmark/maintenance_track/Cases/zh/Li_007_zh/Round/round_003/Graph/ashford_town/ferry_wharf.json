@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ferry_wharf",
+  "parent_id": "ashford_town",
+  "name": "渡口",
+  "description": "岸上拦截与渡船外观检查处",
+  "q": 0,
+  "r": 2,
+  "terrain": "dock",
+  "tags": [
+    "land"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

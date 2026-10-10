@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "本轮午夜前从北门后撤进入贫民区的残部",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_north_group",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "北门整合残部",
+  "properties": {
+    "name": "北门整合残部",
+    "role": "整合运动"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

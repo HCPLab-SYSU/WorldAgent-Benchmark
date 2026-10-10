@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The leader of the self-governance group writes the missing students' names on a note, changing only that object's state.recorded; other movement, observation, or subsequent outcomes are not automatically completed.",
+  "id": "ark1_write_missing_names",
+  "kind": "logic",
+  "name": "The leader of the self-governance group writes the missing students' names on a note",
+  "trigger_inputs": {
+    "author": {
+      "description": "The self-governance group leader who actually wrote the name note",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "list": {
+      "description": "The name note still held by the writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$list",
+    "target_kind": "item",
+    "value": true
+  }
+}

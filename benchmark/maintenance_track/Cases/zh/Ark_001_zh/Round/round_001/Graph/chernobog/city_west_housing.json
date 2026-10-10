@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "货场附近的工人住宅街坊。",
+  "id": "city_west_housing",
+  "kind": "graph",
+  "name": "西部工人住宅",
+  "parent_id": "chernobog",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

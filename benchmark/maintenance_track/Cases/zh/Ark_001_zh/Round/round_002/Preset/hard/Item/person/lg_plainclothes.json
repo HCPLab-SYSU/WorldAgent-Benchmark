@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "等待码头盯守任务的便衣",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_plainclothes",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "东码头便衣",
+  "properties": {
+    "name": "东码头便衣",
+    "role": "便衣"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Portable physical evidence and sampling carriers",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ],
+    "mode": "required"
+  },
+  "id": "evidence",
+  "kind": "item",
+  "name": "Portable physical evidence and sampling carriers",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "Actual stages such as unsampled or sampled",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "The object's independent sleeve sealed state",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

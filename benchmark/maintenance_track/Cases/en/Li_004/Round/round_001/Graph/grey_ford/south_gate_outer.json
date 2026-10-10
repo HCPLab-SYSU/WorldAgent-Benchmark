@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Attack the south gate and own-side wounded aid position",
+  "id": "south_gate_outer",
+  "kind": "graph",
+  "name": "South Gate Outside Position",
+  "parent_id": "grey_ford",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

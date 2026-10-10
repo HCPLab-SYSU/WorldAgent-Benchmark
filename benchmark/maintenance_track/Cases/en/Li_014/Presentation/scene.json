@@ -1,0 +1,513 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "assembly_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "Assembly Book"
+        },
+        "camel_train": {
+          "asset_path": "Assets/objects/Li/camel.json",
+          "availability_id": "A028",
+          "description": "Cargo Camel Train"
+        },
+        "camels_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A052",
+          "description": "Camel Inspection Book"
+        },
+        "cargo_count_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Count and Patch Book"
+        },
+        "cargo_team": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A041",
+          "description": "Cargo Team"
+        },
+        "cloth_load": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A037",
+          "description": "Cloth Load"
+        },
+        "convoy": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A040",
+          "description": "Convoy"
+        },
+        "dig_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A024",
+          "description": "Cistern Burial Crew"
+        },
+        "dig_permit": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "Joint Burial Work Marker"
+        },
+        "edge_camp_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A035",
+          "description": "Camp Book"
+        },
+        "first_marker": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A026",
+          "description": "First-Segment Marker"
+        },
+        "guide": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A047",
+          "description": "Guide"
+        },
+        "guide_contract": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A029",
+          "description": "Employment Contract"
+        },
+        "jia_reserve": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A055",
+          "description": "Reserve Water at Jia"
+        },
+        "journey_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A021",
+          "description": "Journey Log"
+        },
+        "lamp_rule_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A036",
+          "description": "Lamp Rule"
+        },
+        "march_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "March Ledger"
+        },
+        "marker_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A048",
+          "description": "Advance Crew"
+        },
+        "marker_permit": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A054",
+          "description": "Work Marker Permit"
+        },
+        "marker_post": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Tank Jia Marker"
+        },
+        "quartermaster": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A044",
+          "description": "Quartermaster"
+        },
+        "ration_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A049",
+          "description": "Ration Book"
+        },
+        "ration_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A045",
+          "description": "Ration Clerk"
+        },
+        "salt_load": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A027",
+          "description": "Salt Load"
+        },
+        "sand_edge_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A034",
+          "description": "Sand Edge Mark"
+        },
+        "scribe": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A046",
+          "description": "Scribe"
+        },
+        "site_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A022",
+          "description": "Site Note"
+        },
+        "sled": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Sand Sled"
+        },
+        "sled_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A053",
+          "description": "Sled Inspection Book"
+        },
+        "tank_jia": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A023",
+          "description": "Tank Jia"
+        },
+        "water_load": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A038",
+          "description": "Water Load"
+        },
+        "water_rule_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Water Rule Book"
+        },
+        "water_skin": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A031",
+          "description": "Spare Water Skin"
+        },
+        "water_team": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A042",
+          "description": "Water Team"
+        },
+        "water_train": {
+          "asset_path": "Assets/objects/Li/camel.json",
+          "availability_id": "A043",
+          "description": "Water Camel Train"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "ban_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A103",
+          "description": "Ban Book"
+        },
+        "ban_flag": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A088",
+          "description": "Ban Flag"
+        },
+        "crest_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A093",
+          "description": "Crest Mark"
+        },
+        "detour_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "Decision Note"
+        },
+        "dry_lane_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A112",
+          "description": "Dry-Lane Survey Site"
+        },
+        "intro_recheck_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A097",
+          "description": "Recheck Book"
+        },
+        "lane_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A089",
+          "description": "Night Road Marker"
+        },
+        "lane_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A096",
+          "description": "Dry-Lane Note"
+        },
+        "marker_yi": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A105",
+          "description": "Marker Yi"
+        },
+        "mileage_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A100",
+          "description": "Mileage Book"
+        },
+        "refill_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A111",
+          "description": "Refill Note"
+        },
+        "rig_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A109",
+          "description": "Rigging Book"
+        },
+        "rig_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A094",
+          "description": "Rigging Crew"
+        },
+        "ruin_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A092",
+          "description": "Ruin Annotations"
+        },
+        "ruin_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A107",
+          "description": "Ruin Site"
+        },
+        "star_chart": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A095",
+          "description": "Star Chart"
+        },
+        "storm_cloud_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A099",
+          "description": "Cloud Observation Book"
+        },
+        "tank_yi": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A090",
+          "description": "Tank Yi"
+        },
+        "water_account": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A091",
+          "description": "Water Account"
+        },
+        "yi_reserve": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A104",
+          "description": "Reserve Water at Yi"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "adjust_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A135",
+          "description": "Load Adjustment Book"
+        },
+        "buried_goods": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A133",
+          "description": "Buried Goods"
+        },
+        "cargo_shelter_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A127",
+          "description": "Cargo Team Shelter Book"
+        },
+        "cistern_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A136",
+          "description": "Culvert Water Book"
+        },
+        "culvert_reserve": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A157",
+          "description": "Culvert Reserve Water"
+        },
+        "culvert_support": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A161",
+          "description": "Culvert Support"
+        },
+        "family_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A137",
+          "description": "Family Letter Book"
+        },
+        "family_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A158",
+          "description": "Family Letter"
+        },
+        "lost_driver": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A142",
+          "description": "Same Camel Driver"
+        },
+        "lost_track_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A132",
+          "description": "Trace Book"
+        },
+        "marker_bing": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A152",
+          "description": "Marker Bing"
+        },
+        "messenger": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A159",
+          "description": "Messenger"
+        },
+        "muster_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A129",
+          "description": "Muster Book"
+        },
+        "shaft_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A138",
+          "description": "Support Crew"
+        },
+        "support_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A162",
+          "description": "Support Book"
+        },
+        "tank_bing": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A131",
+          "description": "Tank Bing"
+        },
+        "trace_origin": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A153",
+          "description": "Trace Origin"
+        },
+        "vein_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A130",
+          "description": "Vein Annotations"
+        },
+        "vein_source": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A149",
+          "description": "Limited Vein"
+        },
+        "warning_board": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A126",
+          "description": "Storm Board"
+        },
+        "water_barrel": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A151",
+          "description": "Water Barrel"
+        },
+        "water_shelter_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A128",
+          "description": "Water Team Shelter Book"
+        },
+        "wind_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A134",
+          "description": "Wind Book"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "archivist": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A198",
+          "description": "Archivist"
+        },
+        "doctor": {
+          "asset_path": "Assets/objects/Li/medic.json",
+          "availability_id": "A194",
+          "description": "Doctor"
+        },
+        "guild_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A196",
+          "description": "Guild Clerk"
+        },
+        "handover_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A183",
+          "description": "Handover Book"
+        },
+        "journey_case": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A187",
+          "description": "Document Case"
+        },
+        "med_tent": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A177",
+          "description": "Medical Tent"
+        },
+        "oasis_gate_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A178",
+          "description": "Oasis Gate Mark"
+        },
+        "receipt": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A186",
+          "description": "Receipt"
+        },
+        "rescue_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A176",
+          "description": "Rescue Book"
+        },
+        "riding_gear": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A075",
+          "description": "Riding Gear"
+        },
+        "search_team": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A175",
+          "description": "Search Team"
+        },
+        "settle_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A182",
+          "description": "Settlement Book"
+        },
+        "sign_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A181",
+          "description": "Sign Book"
+        },
+        "storehouse": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A180",
+          "description": "Storehouse"
+        },
+        "tax_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A185",
+          "description": "Tax Book"
+        },
+        "tax_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A197",
+          "description": "Tax Clerk"
+        },
+        "trade_clerk": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A195",
+          "description": "Trade Clerk"
+        },
+        "trade_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A199",
+          "description": "Trade Ledger"
+        },
+        "trade_yard_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A179",
+          "description": "Trade Yard Mark"
+        },
+        "wage_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A184",
+          "description": "Wage Book"
+        }
+      }
+    }
+  },
+  "title": "Sand-Sea Water Supply Line"
+}

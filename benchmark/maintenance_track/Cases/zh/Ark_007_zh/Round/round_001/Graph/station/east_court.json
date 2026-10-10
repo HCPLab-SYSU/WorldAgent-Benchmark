@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_court",
+  "parent_id": "station",
+  "name": "东门外庭",
+  "description": "东入口外的人员通道与等候区",
+  "q": 3,
+  "r": 0,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

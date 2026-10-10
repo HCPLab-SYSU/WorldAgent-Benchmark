@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The vibration causes Generator Unit 2's belt to come off, changing only that object's state.belt_ok; it does not automatically complete other movement, observation, or subsequent outcomes.",
+  "id": "ark1_belt_falls",
+  "kind": "logic",
+  "name": "Vibration causes Generator Unit 2's belt to come off",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.belt_ok",
+    "target_id": "generator_2",
+    "target_kind": "item",
+    "value": false
+  }
+}

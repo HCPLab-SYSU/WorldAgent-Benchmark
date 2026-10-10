@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Only when both packs and the ford guard are all at the north bank granary is the local upstream remnant changed to routed; the survivors have not yet surrendered",
+  "id": "encircle_enemy",
+  "kind": "logic",
+  "name": "Encircle and Rout the Independent Remnant",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "encircled_and_routed"
+  }
+}

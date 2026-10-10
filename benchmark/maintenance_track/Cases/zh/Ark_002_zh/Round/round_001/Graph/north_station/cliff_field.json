@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cliff_field",
+  "parent_id": "north_station",
+  "name": "北壁",
+  "description": "阻隔北方补给方向的岩壁",
+  "q": 1,
+  "r": -4,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

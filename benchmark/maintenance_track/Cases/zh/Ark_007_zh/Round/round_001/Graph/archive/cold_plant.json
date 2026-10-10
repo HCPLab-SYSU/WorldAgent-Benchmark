@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cold_plant",
+  "parent_id": "archive",
+  "name": "冷藏设备旁间",
+  "description": "冷藏主室侧面的设备维护空间",
+  "q": -1,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

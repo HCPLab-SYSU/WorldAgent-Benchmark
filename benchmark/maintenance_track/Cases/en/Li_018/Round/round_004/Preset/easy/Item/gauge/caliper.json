@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "First caliper in the control room, not calibrated",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "caliper",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "Caliper",
+  "properties": {
+    "name": "Caliper"
+  },
+  "state": {
+    "calibrated": false,
+    "comparison": "pending",
+    "correction": "no reading",
+    "thermal": "unsettled",
+    "valid_until": "not verified"
+  },
+  "type": "item_instance"
+}

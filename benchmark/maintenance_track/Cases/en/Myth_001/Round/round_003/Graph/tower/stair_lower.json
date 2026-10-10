@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the first flight climbing from the entrance room to the turn",
+  "id": "stair_lower",
+  "kind": "graph",
+  "name": "lower stairway",
+  "parent_id": "tower",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "stairs"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "oasis_gate_mark",
+  "item_type_id": "site_landmark",
+  "name": "绿洲门标",
+  "description": "绿洲门标；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "绿洲门标",
+    "kind": "绿洲门标"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "oasis_gate"
+  }
+}

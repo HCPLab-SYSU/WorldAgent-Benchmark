@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "real road section linking the camp and the hospital beyond the mountain",
+  "id": "outroad_near",
+  "kind": "graph",
+  "name": "Outbound Road Near Section",
+  "parent_id": "portal_camp",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

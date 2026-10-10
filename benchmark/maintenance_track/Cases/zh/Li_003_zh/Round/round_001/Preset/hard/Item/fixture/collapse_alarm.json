@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "隧线掘进面的塌方报警器",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "collapse_alarm",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "塌方报警器",
+  "properties": {
+    "category": "fixture",
+    "name": "塌方报警器"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

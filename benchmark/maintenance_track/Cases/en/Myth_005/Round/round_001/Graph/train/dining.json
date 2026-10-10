@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Central waiting area where the last-round handover cabinet and register are kept",
+  "id": "dining",
+  "kind": "graph",
+  "name": "Dining car",
+  "parent_id": "train",
+  "q": 8,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

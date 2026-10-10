@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Keep the original entry and append one obtained investigation or business fact; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "append_entry",
+  "kind": "logic",
+  "name": "Keep the original entry and append one obtained investigation or business fact",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The final value of this single field",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.entry",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,1015 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "cinder_archive",
+  "connections": {
+    "generator_court__perimeter": {
+      "id": "generator_court__perimeter",
+      "a_id": "perimeter",
+      "b_id": "generator_court",
+      "form": "road",
+      "name": "西侧巡检路—设备后院",
+      "description": "园区外围可步行的接收与维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "generator_court__west_court": {
+      "id": "generator_court__west_court",
+      "a_id": "generator_court",
+      "b_id": "west_court",
+      "form": "road",
+      "name": "设备后院—西门外庭",
+      "description": "园区外围可步行的接收与维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_court__west_entry": {
+      "id": "west_court__west_entry",
+      "a_id": "west_court",
+      "b_id": "west_entry",
+      "form": "road",
+      "name": "西门外庭—西入口",
+      "description": "园区外围可步行的接收与维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "observation_path__tower_stair": {
+      "id": "observation_path__tower_stair",
+      "a_id": "tower_stair",
+      "b_id": "observation_path",
+      "form": "road",
+      "name": "塔台梯坪—塔外观察步道",
+      "description": "塔台周围的梯坪与观察步道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "observation_path__tower": {
+      "id": "observation_path__tower",
+      "a_id": "observation_path",
+      "b_id": "tower",
+      "form": "road",
+      "name": "塔外观察步道—塔台",
+      "description": "塔台周围的梯坪与观察步道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sea_watch__tower": {
+      "id": "sea_watch__tower",
+      "a_id": "tower",
+      "b_id": "sea_watch",
+      "form": "road",
+      "name": "塔台—海湾观察坪",
+      "description": "塔台周围的梯坪与观察步道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sea_watch__tower_stair": {
+      "id": "sea_watch__tower_stair",
+      "a_id": "sea_watch",
+      "b_id": "tower_stair",
+      "form": "road",
+      "name": "海湾观察坪—塔台梯坪",
+      "description": "塔台周围的梯坪与观察步道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ash_garden__east_entry": {
+      "id": "ash_garden__east_entry",
+      "a_id": "east_entry",
+      "b_id": "ash_garden",
+      "form": "road",
+      "name": "东入口—东侧岩园",
+      "description": "东入口之外的人员活动空间",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ash_garden__east_court": {
+      "id": "ash_garden__east_court",
+      "a_id": "ash_garden",
+      "b_id": "east_court",
+      "form": "road",
+      "name": "东侧岩园—东门外庭",
+      "description": "东入口之外的人员活动空间",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_exit__service_yard": {
+      "id": "service_exit__service_yard",
+      "a_id": "service_exit",
+      "b_id": "service_yard",
+      "form": "road",
+      "name": "园区后勤门—保管区后院",
+      "description": "后勤门外的维护通路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_entry__west_vestibule": {
+      "id": "west_entry__west_vestibule",
+      "a_id": "west_entry",
+      "b_id": "west_vestibule",
+      "form": "door",
+      "name": "西入口—西门内廊",
+      "description": "西入口进入站内后连接检修廊",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor__west_vestibule": {
+      "id": "corridor__west_vestibule",
+      "a_id": "west_vestibule",
+      "b_id": "corridor",
+      "form": "door",
+      "name": "西门内廊—中央检修廊",
+      "description": "西入口进入站内后连接检修廊",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tower_stair__west_vestibule": {
+      "id": "tower_stair__west_vestibule",
+      "a_id": "west_vestibule",
+      "b_id": "tower_stair",
+      "form": "door",
+      "name": "西门内廊—塔台梯坪",
+      "description": "塔台梯坪与阅览前廊的出入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reading_foyer__tower_stair": {
+      "id": "reading_foyer__tower_stair",
+      "a_id": "tower_stair",
+      "b_id": "reading_foyer",
+      "form": "door",
+      "name": "塔台梯坪—阅览前廊",
+      "description": "塔台梯坪与阅览前廊的出入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_entry__reading_foyer": {
+      "id": "east_entry__reading_foyer",
+      "a_id": "reading_foyer",
+      "b_id": "east_entry",
+      "form": "door",
+      "name": "阅览前廊—东入口",
+      "description": "塔台梯坪与阅览前廊的出入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception__workshop": {
+      "id": "reception__workshop",
+      "a_id": "reception",
+      "b_id": "workshop",
+      "form": "door",
+      "name": "接收室—机房",
+      "description": "接收区经机房绕到阅览室的检修通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor__workshop": {
+      "id": "corridor__workshop",
+      "a_id": "workshop",
+      "b_id": "corridor",
+      "form": "door",
+      "name": "机房—中央检修廊",
+      "description": "接收区经机房绕到阅览室的检修通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor__reading": {
+      "id": "corridor__reading",
+      "a_id": "corridor",
+      "b_id": "reading",
+      "form": "door",
+      "name": "中央检修廊—阅览室",
+      "description": "接收区经机房绕到阅览室的检修通道",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quarantine": {
+      "id": "quarantine",
+      "a_id": "reception",
+      "b_id": "reading",
+      "form": "door",
+      "name": "接收室—阅览室",
+      "description": "接收室到阅览室的独立隔离门，其关闭不影响检修绕行",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "generator_court__workshop": {
+      "id": "generator_court__workshop",
+      "a_id": "generator_court",
+      "b_id": "workshop",
+      "form": "door",
+      "name": "设备后院—机房维护门",
+      "description": "仅供本站工作人员维护通行；访客须经西入口或东入口，不得由此外庭门绕入机房",
+      "tags": [
+        "foot",
+        "staff_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception__reception_court": {
+      "id": "reception__reception_court",
+      "a_id": "reception",
+      "b_id": "reception_court",
+      "form": "door",
+      "name": "接收室—接收外院维护门",
+      "description": "仅供本站工作人员接运通行；访客须经西入口或东入口，不得由此外庭门绕入接收室",
+      "tags": [
+        "foot",
+        "staff_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "generator_court__reception_court": {
+      "id": "generator_court__reception_court",
+      "a_id": "reception_court",
+      "b_id": "generator_court",
+      "form": "door",
+      "name": "接收外院—设备后院",
+      "description": "接收前院和设备后院的人员门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor__reading_foyer": {
+      "id": "corridor__reading_foyer",
+      "a_id": "corridor",
+      "b_id": "reading_foyer",
+      "form": "door",
+      "name": "中央检修廊—阅览前廊",
+      "description": "阅览区与文书整理间的内部门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reading__reading_foyer": {
+      "id": "reading__reading_foyer",
+      "a_id": "reading_foyer",
+      "b_id": "reading",
+      "form": "door",
+      "name": "阅览前廊—阅览室",
+      "description": "阅览区与文书整理间的内部门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "publication__reading": {
+      "id": "publication__reading",
+      "a_id": "reading",
+      "b_id": "publication",
+      "form": "door",
+      "name": "阅览室—文书整理间",
+      "description": "阅览区与文书整理间的内部门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_court__publication": {
+      "id": "east_court__publication",
+      "a_id": "publication",
+      "b_id": "east_court",
+      "form": "door",
+      "name": "文书整理间—东门外庭维护门",
+      "description": "仅供本站工作人员维护通行；访客须经东入口或西入口，不得由此外庭门绕入文书整理间",
+      "tags": [
+        "foot",
+        "staff_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_court__east_entry": {
+      "id": "east_court__east_entry",
+      "a_id": "east_court",
+      "b_id": "east_entry",
+      "form": "door",
+      "name": "东门外庭—东入口",
+      "description": "阅览区与文书整理间的内部门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception__service_vestibule": {
+      "id": "reception__service_vestibule",
+      "a_id": "reception",
+      "b_id": "service_vestibule",
+      "form": "door",
+      "name": "接收室—接收后廊",
+      "description": "从接收和文书区进入后勤廊道的人员门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_vestibule__service_vestibule": {
+      "id": "repair_vestibule__service_vestibule",
+      "a_id": "service_vestibule",
+      "b_id": "repair_vestibule",
+      "form": "door",
+      "name": "接收后廊—后勤工作廊",
+      "description": "从接收和文书区进入后勤廊道的人员门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "publication__repair_vestibule": {
+      "id": "publication__repair_vestibule",
+      "a_id": "repair_vestibule",
+      "b_id": "publication",
+      "form": "door",
+      "name": "后勤工作廊—文书整理间",
+      "description": "从接收和文书区进入后勤廊道的人员门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reading__repair_vestibule": {
+      "id": "reading__repair_vestibule",
+      "a_id": "reading",
+      "b_id": "repair_vestibule",
+      "form": "door",
+      "name": "阅览室—后勤工作廊",
+      "description": "后勤廊道接入园区后门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_vestibule__service_exit": {
+      "id": "repair_vestibule__service_exit",
+      "a_id": "repair_vestibule",
+      "b_id": "service_exit",
+      "form": "door",
+      "name": "后勤工作廊—园区后勤门",
+      "description": "后勤廊道接入园区后门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_entry__reading": {
+      "id": "archive_entry__reading",
+      "a_id": "reading",
+      "b_id": "archive_entry",
+      "form": "detail",
+      "name": "阅览室—档案楼前厅",
+      "description": "阅览室进入档案楼前厅的建筑入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_service_entry__corridor": {
+      "id": "archive_service_entry__corridor",
+      "a_id": "corridor",
+      "b_id": "archive_service_entry",
+      "form": "detail",
+      "name": "中央检修廊—档案楼检修前厅",
+      "description": "中央检修廊进入档案楼检修前厅的另一建筑入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_back_gate__service_yard": {
+      "id": "archive_back_gate__service_yard",
+      "a_id": "archive_back_gate",
+      "b_id": "service_yard",
+      "form": "detail",
+      "name": "档案楼后勤门—保管区后院",
+      "description": "档案楼后勤门与园区后院之间的建筑入口",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_entry__dry_vestibule": {
+      "id": "archive_entry__dry_vestibule",
+      "a_id": "archive_entry",
+      "b_id": "dry_vestibule",
+      "form": "door",
+      "name": "档案楼前厅—干燥缓冲间",
+      "description": "前厅经缓冲间与整理房间接近密存区的北侧路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dry_vestibule__dryroom": {
+      "id": "dry_vestibule__dryroom",
+      "a_id": "dry_vestibule",
+      "b_id": "dryroom",
+      "form": "door",
+      "name": "干燥缓冲间—干燥室",
+      "description": "前厅经缓冲间与整理房间接近密存区的北侧路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dryroom__preparation": {
+      "id": "dryroom__preparation",
+      "a_id": "dryroom",
+      "b_id": "preparation",
+      "form": "door",
+      "name": "干燥室—文献整理室",
+      "description": "前厅经缓冲间与整理房间接近密存区的北侧路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "preparation__repair_bay": {
+      "id": "preparation__repair_bay",
+      "a_id": "preparation",
+      "b_id": "repair_bay",
+      "form": "door",
+      "name": "文献整理室—文献修复间",
+      "description": "前厅经缓冲间与整理房间接近密存区的北侧路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "packing_room__repair_bay": {
+      "id": "packing_room__repair_bay",
+      "a_id": "repair_bay",
+      "b_id": "packing_room",
+      "form": "door",
+      "name": "文献修复间—归档封装间",
+      "description": "前厅经缓冲间与整理房间接近密存区的北侧路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_service_entry__cold_vestibule": {
+      "id": "archive_service_entry__cold_vestibule",
+      "a_id": "archive_service_entry",
+      "b_id": "cold_vestibule",
+      "form": "door",
+      "name": "档案楼检修前厅—冷藏缓冲间",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_vestibule__coldroom": {
+      "id": "cold_vestibule__coldroom",
+      "a_id": "cold_vestibule",
+      "b_id": "coldroom",
+      "form": "door",
+      "name": "冷藏缓冲间—冷藏室",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "coldroom__service": {
+      "id": "coldroom__service",
+      "a_id": "coldroom",
+      "b_id": "service",
+      "form": "door",
+      "name": "冷藏室—保管南检修廊",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_walk__service": {
+      "id": "inner_walk__service",
+      "a_id": "service",
+      "b_id": "inner_walk",
+      "form": "door",
+      "name": "保管南检修廊—隔墙南廊",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_walk__side_vestibule": {
+      "id": "inner_walk__side_vestibule",
+      "a_id": "inner_walk",
+      "b_id": "side_vestibule",
+      "form": "door",
+      "name": "隔墙南廊—密存南前室",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_vestibule__vault_vestibule": {
+      "id": "side_vestibule__vault_vestibule",
+      "a_id": "side_vestibule",
+      "b_id": "vault_vestibule",
+      "form": "door",
+      "name": "密存南前室—密存缓冲间",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vault__vault_vestibule": {
+      "id": "vault__vault_vestibule",
+      "a_id": "vault_vestibule",
+      "b_id": "vault",
+      "form": "door",
+      "name": "密存缓冲间—密存室",
+      "description": "检修前厅经冷藏区与南廊接近密存区的路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_entry__archive_service_entry": {
+      "id": "archive_entry__archive_service_entry",
+      "a_id": "archive_entry",
+      "b_id": "archive_service_entry",
+      "form": "door",
+      "name": "档案楼前厅—档案楼检修前厅",
+      "description": "连接干燥与冷藏缓冲空间的内门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_vestibule__dry_vestibule": {
+      "id": "cold_vestibule__dry_vestibule",
+      "a_id": "cold_vestibule",
+      "b_id": "dry_vestibule",
+      "form": "door",
+      "name": "冷藏缓冲间—干燥缓冲间",
+      "description": "连接干燥与冷藏缓冲空间的内门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "coldroom__dryroom": {
+      "id": "coldroom__dryroom",
+      "a_id": "dryroom",
+      "b_id": "coldroom",
+      "form": "door",
+      "name": "干燥室—冷藏室",
+      "description": "干燥与冷藏环境之间的独立内门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dryroom__north_walk": {
+      "id": "dryroom__north_walk",
+      "a_id": "dryroom",
+      "b_id": "north_walk",
+      "form": "door",
+      "name": "干燥室—干燥北廊",
+      "description": "干燥辅助房间的日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dry_aux__north_walk": {
+      "id": "dry_aux__north_walk",
+      "a_id": "north_walk",
+      "b_id": "dry_aux",
+      "form": "door",
+      "name": "干燥北廊—干燥辅助间",
+      "description": "干燥辅助房间的日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dry_aux__preparation": {
+      "id": "dry_aux__preparation",
+      "a_id": "dry_aux",
+      "b_id": "preparation",
+      "form": "door",
+      "name": "干燥辅助间—文献整理室",
+      "description": "干燥辅助房间的日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "repair_bay__vault_vestibule": {
+      "id": "repair_bay__vault_vestibule",
+      "a_id": "repair_bay",
+      "b_id": "vault_vestibule",
+      "form": "door",
+      "name": "文献修复间—密存缓冲间",
+      "description": "修复与封装房间进入密存区的门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "packing_room__vault_vestibule": {
+      "id": "packing_room__vault_vestibule",
+      "a_id": "vault_vestibule",
+      "b_id": "packing_room",
+      "form": "door",
+      "name": "密存缓冲间—归档封装间",
+      "description": "修复与封装房间进入密存区的门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "packing_room__seal_store": {
+      "id": "packing_room__seal_store",
+      "a_id": "packing_room",
+      "b_id": "seal_store",
+      "form": "door",
+      "name": "归档封装间—封装材料间",
+      "description": "修复与封装房间进入密存区的门路",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "packing_room__vault": {
+      "id": "packing_room__vault",
+      "a_id": "packing_room",
+      "b_id": "vault",
+      "form": "door",
+      "name": "归档封装间—密存室",
+      "description": "封装间通往密存室的独立门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_plant__cold_vestibule": {
+      "id": "cold_plant__cold_vestibule",
+      "a_id": "cold_vestibule",
+      "b_id": "cold_plant",
+      "form": "door",
+      "name": "冷藏缓冲间—冷藏设备旁间",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_plant__plant_court": {
+      "id": "cold_plant__plant_court",
+      "a_id": "cold_plant",
+      "b_id": "plant_court",
+      "form": "door",
+      "name": "冷藏设备旁间—设备后坪",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_walk__plant_court": {
+      "id": "back_walk__plant_court",
+      "a_id": "plant_court",
+      "b_id": "back_walk",
+      "form": "door",
+      "name": "设备后坪—档案后廊",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_walk__rest_alcove": {
+      "id": "back_walk__rest_alcove",
+      "a_id": "back_walk",
+      "b_id": "rest_alcove",
+      "form": "door",
+      "name": "档案后廊—值守休息间",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_back_gate__rest_alcove": {
+      "id": "archive_back_gate__rest_alcove",
+      "a_id": "rest_alcove",
+      "b_id": "archive_back_gate",
+      "form": "door",
+      "name": "值守休息间—档案楼后勤门",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_back_gate__side_vestibule": {
+      "id": "archive_back_gate__side_vestibule",
+      "a_id": "archive_back_gate",
+      "b_id": "side_vestibule",
+      "form": "door",
+      "name": "档案楼后勤门—密存南前室",
+      "description": "冷藏旁间与后廊构成日常维护路线",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_plant__coldroom": {
+      "id": "cold_plant__coldroom",
+      "a_id": "coldroom",
+      "b_id": "cold_plant",
+      "form": "door",
+      "name": "冷藏室—冷藏设备旁间",
+      "description": "冷藏室与南检修廊旁间相通的门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_plant__service": {
+      "id": "cold_plant__service",
+      "a_id": "cold_plant",
+      "b_id": "service",
+      "form": "door",
+      "name": "冷藏设备旁间—保管南检修廊",
+      "description": "冷藏室与南检修廊旁间相通的门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_walk__service": {
+      "id": "back_walk__service",
+      "a_id": "service",
+      "b_id": "back_walk",
+      "form": "door",
+      "name": "保管南检修廊—档案后廊",
+      "description": "冷藏室与南检修廊旁间相通的门",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_walk__rest_alcove": {
+      "id": "inner_walk__rest_alcove",
+      "a_id": "inner_walk",
+      "b_id": "rest_alcove",
+      "form": "door",
+      "name": "隔墙南廊—值守休息间",
+      "description": "南检修廊可进入值守休息间",
+      "tags": [
+        "foot"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

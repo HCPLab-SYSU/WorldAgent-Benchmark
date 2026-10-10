@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把便道管制状态写入管制牌；单项写入 state.status",
+  "id": "control_approach_road",
+  "kind": "logic",
+  "name": "登记便道管制",
+  "trigger_inputs": {
+    "sign": {
+      "description": "触发时提供的 sign",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$sign",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

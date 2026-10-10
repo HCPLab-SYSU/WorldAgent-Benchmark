@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clinic_cabinet",
+  "item_type_id": "cabinet",
+  "name": "clinic medicine cabinet",
+  "description": "Existing refrigerated medicine cabinet at the suburban clinic, has not yet received this round's two batches",
+  "properties": {
+    "service": "clinic acceptance and refrigeration"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clinic"
+  },
+  "asset_path": "Assets/objects/Ark/crate.json"
+}

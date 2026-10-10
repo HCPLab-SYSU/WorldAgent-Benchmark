@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "refuge_clamp",
+  "item_type_id": "facility",
+  "name": "避风台止轮夹",
+  "description": "车组停靠后检查锁定的止轮设备",
+  "asset_path": "Assets/objects/Ark/rail_clamp.json",
+  "properties": {
+    "purpose": "车组停靠后检查锁定的止轮设备"
+  },
+  "state": {
+    "inspection": null,
+    "power": "off",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 0,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": null,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "platform"
+  }
+}

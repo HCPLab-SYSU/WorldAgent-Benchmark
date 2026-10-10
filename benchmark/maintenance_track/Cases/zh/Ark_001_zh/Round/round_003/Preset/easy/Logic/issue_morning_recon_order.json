@@ -1,0 +1,36 @@
+{
+  "description": "博士在晨会已传达方向判断后，要求医疗组、学生组、工程组白天勘察引擎维护区周边地形，为可能行动作准备；不代替判断传达，不宣称勘察已经完成；实际记录命令。",
+  "id": "issue_morning_recon_order",
+  "kind": "logic",
+  "name": "晨会下达地形勘察命令",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "主持晨会的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engineer": {
+      "description": "工程组",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medical": {
+      "description": "医疗组",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "student": {
+      "description": "学生组",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "morning_order",
+    "target_kind": "item",
+    "value": "三组已获晨会命令：白天完成引擎维护区周边地形勘察，为可能行动作准备"
+  },
+  "asset_path": null
+}

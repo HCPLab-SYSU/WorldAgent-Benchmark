@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Chen/patient.json",
+  "description": "铜谷案例中的 patient 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "patient",
+  "kind": "item",
+  "name": "patient",
+  "properties": {
+    "condition": {
+      "description": "condition 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "treated": {
+      "description": "treated 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

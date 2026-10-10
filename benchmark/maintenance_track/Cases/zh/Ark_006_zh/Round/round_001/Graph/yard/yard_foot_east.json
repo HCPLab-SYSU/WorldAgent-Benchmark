@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "yard_foot_east",
+  "parent_id": "yard",
+  "name": "步道出场口",
+  "description": "人员接入外缘巡检步道的出口，与钢轨出口独立",
+  "q": 3,
+  "r": 1,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

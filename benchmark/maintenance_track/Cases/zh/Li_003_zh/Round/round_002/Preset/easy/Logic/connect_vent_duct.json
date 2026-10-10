@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把接管送风记入送风管路状态；单项写入 state.status",
+  "id": "connect_vent_duct",
+  "kind": "logic",
+  "name": "登记送风管接通",
+  "trigger_inputs": {
+    "duct": {
+      "description": "触发时提供的 duct",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$duct",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

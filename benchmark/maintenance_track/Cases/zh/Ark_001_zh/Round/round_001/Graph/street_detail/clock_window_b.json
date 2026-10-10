@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "原文换窗口后的另一位置；须经塔内梯道移动。",
+  "id": "clock_window_b",
+  "kind": "graph",
+  "name": "钟楼另一射击窗口",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "window",
+  "type": "second_level_graph_meta"
+}

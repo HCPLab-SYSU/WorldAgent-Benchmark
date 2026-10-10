@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lu_room",
+  "parent_id": "guest_floor",
+  "name": "陆衡客房",
+  "description": "陆衡声称整晚停留的房间，地点本身不提供连续见证",
+  "q": 1,
+  "r": -1,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

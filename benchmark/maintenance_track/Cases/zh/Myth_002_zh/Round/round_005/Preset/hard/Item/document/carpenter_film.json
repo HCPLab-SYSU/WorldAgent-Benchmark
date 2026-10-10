@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "carpenter_film",
+  "item_type_id": "document",
+  "name": "景架原始在场片",
+  "description": "独立于台口原片的固定摄录载体",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "当晚景架固定摄录"
+  },
+  "state": {
+    "content": "完整换景窗口内乔麦持续承托景架；画面连续，无离岗空档，该位置够不到控制选择器。",
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

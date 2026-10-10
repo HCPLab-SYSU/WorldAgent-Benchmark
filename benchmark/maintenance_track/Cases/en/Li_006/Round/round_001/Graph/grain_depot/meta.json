@@ -1,0 +1,30 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited roads and functional areas of Departure Granary",
+  "id": "grain_depot",
+  "kind": "graph",
+  "name": "Departure Granary",
+  "parent_id": "grain_route_graph",
+  "second_level_graph_ids": [
+    "grain_yard",
+    "load_lane",
+    "wagon_line",
+    "seal_shed",
+    "depot_gate",
+    "mule_stable",
+    "fodder_barn",
+    "medic_tent",
+    "dispatch_lane",
+    "dispatch_yard",
+    "formation_lane",
+    "picket_gate",
+    "picket_lane",
+    "depot_outer",
+    "route_fork",
+    "ridge_path",
+    "official_road",
+    "depot_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

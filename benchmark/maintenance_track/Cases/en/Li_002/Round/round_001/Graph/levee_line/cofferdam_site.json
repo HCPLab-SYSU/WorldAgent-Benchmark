@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the pile position of the cofferdam at the seepage point",
+  "id": "cofferdam_site",
+  "kind": "graph",
+  "name": "cofferdam pile position",
+  "parent_id": "levee_line",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

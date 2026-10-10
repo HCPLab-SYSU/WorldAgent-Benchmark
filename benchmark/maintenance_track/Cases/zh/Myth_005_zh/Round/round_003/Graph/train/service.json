@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service",
+  "parent_id": "train",
+  "name": "服务间",
+  "description": "原报警座所在的门内前区、原条核验处及单程测量起点",
+  "q": -22,
+  "r": -1,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

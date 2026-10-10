@@ -1,0 +1,21 @@
+{
+  "description": "已发现的可用无线电在锁定的整合惯用波段实际传出一段三秒杂音；更新本机最近接收信号状态，不能由分析报告替代声音发生。",
+  "id": "ark3_receive_three_second_noise",
+  "kind": "logic",
+  "name": "无线电收到三秒杂音",
+  "trigger_inputs": {
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "operational_reunion_band_three_second_noise_received"
+  },
+  "asset_path": null
+}

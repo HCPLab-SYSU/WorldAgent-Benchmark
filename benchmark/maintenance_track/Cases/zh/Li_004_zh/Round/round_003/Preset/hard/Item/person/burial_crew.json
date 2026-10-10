@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "burial_crew",
+  "item_type_id": "person",
+  "name": "双方联合收殓队",
+  "description": "双方联合收殓队；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cemetery"
+  },
+  "properties": {
+    "name": "双方联合收殓队",
+    "role": "双方联合收殓队"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

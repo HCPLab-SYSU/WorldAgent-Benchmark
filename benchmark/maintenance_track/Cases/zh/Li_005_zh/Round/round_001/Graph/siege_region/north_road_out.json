@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_road_out",
+  "parent_id": "siege_region",
+  "name": "班师北路出口",
+  "description": "班师北路出口；有限地图中的实际地块",
+  "q": -6,
+  "r": -2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "Between the crew and sleeper cars; the original sealing record is at the inner platform and the outer door stays sealed; the check-light repeater at the platform edge receives the same light signal as the area before the compartment door, and does not require someone across the platform to see the other person directly",
+  "id": "vestibule",
+  "kind": "graph",
+  "name": "Vestibule",
+  "parent_id": "train",
+  "q": -7,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "check_signal_repeater"
+  ],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

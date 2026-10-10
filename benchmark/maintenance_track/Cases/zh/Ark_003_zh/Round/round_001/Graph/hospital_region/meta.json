@@ -1,0 +1,15 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "hospital_region",
+  "parent_id": "mist_harbor",
+  "name": "医院药房内部",
+  "description": "医院院落药房入口对应的室内细化，不承担室外海运距离；门厅、药柜区与备用间可步行往来",
+  "cell_size": 1.7,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "pharmacy_entry",
+    "pharmacy",
+    "pharmacy_storage"
+  ]
+}

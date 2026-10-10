@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Old Hand B who returned with the Station Master, not a newly hired helper",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "old_hand_b",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Old Hand B",
+  "properties": {
+    "name": "Old Hand B",
+    "role": "old hand"
+  },
+  "state": {
+    "activity": "idle",
+    "employment": "existing post",
+    "ready": false
+  },
+  "type": "item_instance"
+}

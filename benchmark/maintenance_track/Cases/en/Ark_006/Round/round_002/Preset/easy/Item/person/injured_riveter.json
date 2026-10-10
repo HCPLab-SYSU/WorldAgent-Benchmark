@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_patient.json",
+  "description": "casualty in the car with an arm wound, not yet treated",
+  "holder": {
+    "id": "clinic_car",
+    "kind": "item"
+  },
+  "id": "injured_riveter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "injured riveter",
+  "properties": {
+    "purpose": "casualty in the car with an arm wound, not yet treated"
+  },
+  "state": {
+    "condition": "injured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

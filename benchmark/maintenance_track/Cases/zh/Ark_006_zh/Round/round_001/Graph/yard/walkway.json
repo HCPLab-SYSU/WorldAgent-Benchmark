@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "walkway",
+  "parent_id": "yard",
+  "name": "东侧检修步道",
+  "description": "轨道南侧的人员通路，不能承载车辆",
+  "q": 2,
+  "r": 1,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

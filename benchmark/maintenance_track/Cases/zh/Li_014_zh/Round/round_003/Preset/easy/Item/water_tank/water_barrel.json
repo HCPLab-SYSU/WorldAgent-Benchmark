@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_barrel",
+  "item_type_id": "water_tank",
+  "name": "汲水桶",
+  "description": "汲水桶；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "汲水桶",
+    "site": "汲水桶",
+    "capacity": 20
+  },
+  "state": {
+    "status": "portable",
+    "stock": 0,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "dig_crew"
+  }
+}

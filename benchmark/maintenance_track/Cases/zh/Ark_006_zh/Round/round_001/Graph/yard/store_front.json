@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store_front",
+  "parent_id": "yard",
+  "name": "仓库前院",
+  "description": "人员与手提物资在此分流，不供车组行驶",
+  "q": -2,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

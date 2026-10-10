@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The actor receives a communication content and writes it into the body of the independent reception record.",
+  "id": "record_reception",
+  "kind": "logic",
+  "name": "Register Reception",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The communication content actually received this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

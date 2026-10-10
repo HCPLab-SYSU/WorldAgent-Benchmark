@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lobby",
+  "parent_id": "hotel",
+  "name": "大厅",
+  "description": "广播基准与汇合处",
+  "q": 0,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

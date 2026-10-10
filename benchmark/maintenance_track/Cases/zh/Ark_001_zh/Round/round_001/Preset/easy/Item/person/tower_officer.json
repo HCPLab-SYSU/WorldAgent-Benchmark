@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "实际发送封城命令及后续通报的指挥塔当值人员；不是消息内容已经发送的证据。",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "tower_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "指挥塔当值人员",
+  "properties": {
+    "name": "指挥塔当值人员",
+    "role": "指挥通信"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

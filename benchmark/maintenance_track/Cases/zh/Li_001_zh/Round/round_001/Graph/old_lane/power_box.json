@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "power_box",
+  "parent_id": "old_lane",
+  "name": "配电箱",
+  "description": "拉闸、修线、合闸和远端设备测试处",
+  "q": 2,
+  "r": 0,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Confirm the received outer-bay code really belongs to this evacuation boat; it only leaves the verification trigger and does not move the boat",
+  "id": "verify_arrival_code",
+  "kind": "logic",
+  "name": "Verify the outer-bay code identity",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The harbor dispatcher performing the verification",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "boat": {
+      "description": "The evacuation boat matching the code",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The harbor radio storing the outer-bay code",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

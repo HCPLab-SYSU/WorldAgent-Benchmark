@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "本轮筛查点可用的检测试剂；不预先规定其他疑似者结论",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "reagent_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "筛查试剂",
+  "properties": {
+    "function": "感染筛查",
+    "name": "筛查试剂"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

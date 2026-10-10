@@ -1,0 +1,18 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+  "description": "Source of the gray powder on the west bed; not yet diagnosed or sterilized",
+  "holder": {
+    "id": "west_bed",
+    "kind": "second_level_graph"
+  },
+  "id": "polluted_bed",
+  "item_type_id": "bed",
+  "kind": "item",
+  "name": "West Old Bed Body",
+  "properties": {},
+  "state": {
+    "diagnosis": "unknown",
+    "phase": "polluted"
+  },
+  "type": "item_instance"
+}

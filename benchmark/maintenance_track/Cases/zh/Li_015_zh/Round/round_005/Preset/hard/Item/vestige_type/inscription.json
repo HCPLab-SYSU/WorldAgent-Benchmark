@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "inscription",
+  "item_type_id": "vestige_type",
+  "name": "壁龛深处刻符",
+  "description": "壁龛深处刻符；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "壁龛深处刻符"
+  },
+  "state": {
+    "phase": "present"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "carved_wall"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "burn_one_incense",
+  "name": "行毕一个周天消耗一支灵香",
+  "description": "行毕一个周天消耗一支灵香；仅实施本项单路径写入，不代替到达或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际作用对象 的实际状态"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次直接结果 的实际状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.amount",
+    "value": "$value"
+  }
+}

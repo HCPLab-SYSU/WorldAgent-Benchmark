@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_equipment",
+  "name": "检查设备",
+  "description": "技师对指定设备或指定部位做一次检查，不签发维修或试验结论。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "受检设备"
+    },
+    "part": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次检查的部位"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The Doctor spreads out an actual Chernobog map at the command desk; only changes the state of unfolded; does not automatically complete placement, annotation, or situation assessment.",
+  "id": "ark1_unfold_map",
+  "kind": "logic",
+  "name": "The Doctor spreads out the map at the command desk",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.unfolded",
+    "target_id": "city_map",
+    "target_kind": "item",
+    "value": true
+  }
+}

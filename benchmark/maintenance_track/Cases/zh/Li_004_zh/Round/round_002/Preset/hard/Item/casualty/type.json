@@ -1,0 +1,30 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "casualty",
+  "name": "随军士卒及伤员队",
+  "description": "随军士卒及伤员队；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force",
+      "stretcher"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "健康、受伤、救治中、已救治、后送抵帐、已移交"
+    }
+  }
+}

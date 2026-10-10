@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "supply_aisle",
+  "parent_id": "machine_shop",
+  "name": "南库侧道",
+  "description": "料区通往照明检修开间的人员支路",
+  "q": -1,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

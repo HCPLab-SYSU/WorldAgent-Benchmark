@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "扣车场相邻的停放地坪，不改变货车扣留状态。",
+  "id": "lg_impound_yard",
+  "kind": "graph",
+  "name": "扣车场外侧停放坪",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

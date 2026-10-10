@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "complete between-rack road on one side of the storeroom; the entrance is still after the transfer corridor",
+  "id": "rack_lane",
+  "kind": "graph",
+  "name": "scenery-rack aisle",
+  "parent_id": "scenery",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

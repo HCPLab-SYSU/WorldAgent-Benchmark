@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "观察空间旁的采样室，不自动完成任何检测。",
+  "id": "lg_screen_sampling",
+  "kind": "graph",
+  "name": "采样侧间",
+  "parent_id": "lg_screen_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The earl verifies the pocket watch's identity on site; one trigger expresses only this atomic action and does not automatically move or execute prerequisite or follow-up steps.",
+  "id": "verify_watch",
+  "kind": "logic",
+  "name": "The earl verifies the pocket watch's identity on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actor present on site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "the object this action directly applies to",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.verified",
+    "target_id": "$subject",
+    "target_kind": "item",
+    "value": true
+  }
+}

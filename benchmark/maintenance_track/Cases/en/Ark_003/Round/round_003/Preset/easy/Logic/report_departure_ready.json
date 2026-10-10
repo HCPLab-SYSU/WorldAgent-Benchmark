@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Report to the pump house that the people, medicine box and hospital reception arrangements are ready and it can move to departure preparation; it does not automatically stop the pumps",
+  "id": "report_departure_ready",
+  "kind": "logic",
+  "name": "Report readiness to move to departure preparation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The harbor dispatcher sending the report",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The harbor radio used for the report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "符阵场上待刻阵纹的符阵台",
+  "holder": {
+    "id": "formation_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "formation_altar",
+  "item_type_id": "formation",
+  "kind": "item",
+  "name": "符阵台",
+  "properties": {
+    "name": "符阵台"
+  },
+  "state": {
+    "east_arm": "untuned",
+    "west_arm": "untuned",
+    "east_pattern": false,
+    "west_pattern": false,
+    "center_pattern": false,
+    "calibrated": false,
+    "closed": false,
+    "running": false
+  },
+  "type": "item_instance"
+}

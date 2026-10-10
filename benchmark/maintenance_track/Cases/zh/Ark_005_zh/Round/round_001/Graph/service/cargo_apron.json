@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cargo_apron",
+  "parent_id": "service",
+  "name": "物资后场",
+  "description": "物资间南侧整理和通过的后场",
+  "q": 1,
+  "r": 3,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

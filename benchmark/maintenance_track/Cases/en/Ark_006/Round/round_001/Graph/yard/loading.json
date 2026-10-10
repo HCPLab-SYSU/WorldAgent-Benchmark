@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "loading rail of the West Turnout's other direction, not leading to the wind-shelter platform",
+  "id": "loading",
+  "kind": "graph",
+  "name": "Loading Track",
+  "parent_id": "yard",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

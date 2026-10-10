@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "transfer",
+  "name": "同址交付或领取一个整批对象",
+  "description": "同址交付或领取一个整批对象；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实施者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一物资批"
+    },
+    "holder": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同址接收人或容器"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$holder"
+    }
+  },
+  "asset_path": null
+}

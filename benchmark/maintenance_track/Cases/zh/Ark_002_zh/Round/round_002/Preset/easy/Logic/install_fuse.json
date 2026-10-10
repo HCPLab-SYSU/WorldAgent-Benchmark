@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "install_fuse",
+  "name": "安装保险芯",
+  "description": "技师把机组检修槽内已经存在的备用保险芯装入工作位，仅改变安装状态。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接受备用保险芯的机组"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.fuse_installed",
+    "value": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "description": "东侧巷口发生踩踏，写入本次广场伤员真实受伤状态。",
+  "id": "stampede_injury",
+  "kind": "logic",
+  "name": "广场踩踏造成伤情",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.injured",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

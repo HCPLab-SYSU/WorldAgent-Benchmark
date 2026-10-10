@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Fire brigade in the Old Granary Lane story",
+  "holder": {
+    "id": "lane_street",
+    "kind": "second_level_graph"
+  },
+  "id": "fire_brigade",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Fire brigade",
+  "properties": {
+    "name": "Fire brigade",
+    "role": "Fire brigade"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

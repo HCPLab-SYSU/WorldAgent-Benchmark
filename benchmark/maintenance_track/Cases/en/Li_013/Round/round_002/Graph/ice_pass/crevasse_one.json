@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ice.json",
+  "description": "crevasse one; a real cell in this bounded region",
+  "id": "crevasse_one",
+  "kind": "graph",
+  "name": "crevasse one",
+  "parent_id": "ice_pass",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ice",
+  "type": "second_level_graph_meta"
+}

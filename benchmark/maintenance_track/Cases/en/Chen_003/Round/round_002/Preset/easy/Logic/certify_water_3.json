@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Restore safe water supply after both water samples are complete; single-field write to state.status",
+  "id": "certify_water_3",
+  "kind": "logic",
+  "name": "Restore safe water supply after both water samples are complete",
+  "trigger_inputs": {
+    "clinic_sample": {
+      "description": "the clinic_sample provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "market_sample": {
+      "description": "the market_sample provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outcome": {
+      "description": "the outcome provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$outcome",
+    "target_kind": "item",
+    "value": "safe"
+  }
+}

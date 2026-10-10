@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_toolkit",
+  "item_type_id": "record",
+  "name": "珂恩的独立工具箱",
+  "description": "已在冷藏室西冷却机旁摊开的独立工具箱，用于修复西机散热翅片",
+  "asset_path": "Assets/objects/Ark/archive_device.json",
+  "properties": {
+    "purpose": "已在冷藏室西冷却机旁摊开的独立工具箱，用于修复西机散热翅片"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": false,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "coldroom"
+  }
+}

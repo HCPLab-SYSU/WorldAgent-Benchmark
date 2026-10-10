@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把指挥部成立记入任务分工册；单项写入 state.content",
+  "id": "register_command_post",
+  "kind": "logic",
+  "name": "登记指挥部成立",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

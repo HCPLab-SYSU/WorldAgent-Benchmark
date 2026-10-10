@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Long-unused greenhouse foundation; no explosion damage from this round is to be pre-applied.",
+  "id": "farm_greenhouse_base",
+  "kind": "graph",
+  "name": "old greenhouse foundation apron",
+  "parent_id": "farm_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "The freight car contains six unregistered Infected this round, not yet stopped or detained",
+  "holder": {
+    "id": "lg_bypass",
+    "kind": "second_level_graph"
+  },
+  "id": "smuggler_truck",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "detour freight truck",
+  "properties": {
+    "kind": "freight truck",
+    "name": "detour freight truck"
+  },
+  "state": {
+    "blocked": false,
+    "moving": false
+  },
+  "type": "item_instance"
+}

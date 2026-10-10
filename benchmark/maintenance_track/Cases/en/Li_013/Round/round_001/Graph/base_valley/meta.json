@@ -1,0 +1,30 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "A bounded valley basin enclosed by the base camp, forward camp, slopes and creek side",
+  "id": "base_valley",
+  "kind": "graph",
+  "name": "base valley",
+  "parent_id": "frostbelt_graph",
+  "second_level_graph_ids": [
+    "base_camp",
+    "camp_lane",
+    "forward_camp",
+    "valley_lane",
+    "valley_mouth",
+    "wall_site",
+    "tent_pad",
+    "weather_post",
+    "snow_pit",
+    "slope_path",
+    "south_slope",
+    "creek_path",
+    "creek_side",
+    "store_pad",
+    "north_cliff",
+    "upper_cliff",
+    "creek_water",
+    "drift_edge"
+  ],
+  "type": "first_level_graph_meta"
+}

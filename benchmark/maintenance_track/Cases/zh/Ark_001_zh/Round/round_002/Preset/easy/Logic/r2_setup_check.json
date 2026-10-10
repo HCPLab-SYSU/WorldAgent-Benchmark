@@ -1,0 +1,26 @@
+{
+  "description": "现场军警启用指定检查哨开始核查；必须使用实际所在地相符的检查哨，记录checking状态并不自动拦截或移动任何特定人员。",
+  "id": "r2_setup_check",
+  "kind": "logic",
+  "name": "设立并启用检查哨",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "实施设哨核查的军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "post": {
+      "description": "检查哨设施",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$post",
+    "target_kind": "item",
+    "value": "checking"
+  },
+  "asset_path": null
+}

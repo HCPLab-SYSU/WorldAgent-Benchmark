@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "A passable exit approach apron on the outskirts for operations, without presetting the team's completed assembly.",
+  "id": "city_east_staging",
+  "kind": "graph",
+  "name": "Eastern city exit approach apron",
+  "parent_id": "chernobog",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

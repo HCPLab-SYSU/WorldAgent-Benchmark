@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_road",
+  "parent_id": "granite_reach",
+  "name": "北驿道",
+  "description": "站前通向外界的第一段驿道",
+  "q": 0,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

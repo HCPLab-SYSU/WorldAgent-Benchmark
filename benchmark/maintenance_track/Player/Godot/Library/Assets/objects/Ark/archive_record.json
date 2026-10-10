@@ -1,0 +1,54 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#D0C4A6",
+  "priority": 75,
+  "state_overlays": [
+    {
+      "field": "public_allowed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "verified",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "scanned",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "received",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "stabilization",
+      "equals": "complete",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "stabilization",
+      "equals": "active",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "catalogued",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    }
+  ]
+}

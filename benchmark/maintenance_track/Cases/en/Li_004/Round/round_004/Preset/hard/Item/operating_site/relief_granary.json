@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Reserve Granary; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "relief_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_granary",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Reserve Granary",
+  "properties": {
+    "name": "Reserve Granary"
+  },
+  "state": {
+    "channel_open": null,
+    "status": "not_activated"
+  },
+  "type": "item_instance"
+}

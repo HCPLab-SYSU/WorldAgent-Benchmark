@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Dry-Lane Note; the same real identity as described in every Round",
+  "holder": {
+    "id": "marker_crew",
+    "kind": "item"
+  },
+  "id": "lane_note",
+  "item_type_id": "caravan_record",
+  "kind": "item",
+  "name": "Dry-Lane Note",
+  "properties": {
+    "category": "Dry-Lane Note",
+    "name": "Dry-Lane Note"
+  },
+  "state": {
+    "archived": false,
+    "content": "empty",
+    "phase": "blank",
+    "signed": false
+  },
+  "type": "item_instance"
+}

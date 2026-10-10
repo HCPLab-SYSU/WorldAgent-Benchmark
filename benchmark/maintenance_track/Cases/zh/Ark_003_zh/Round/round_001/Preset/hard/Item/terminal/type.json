@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "terminal",
+  "name": "港务电台",
+  "description": "通信消息、通航安排及归档状态",
+  "asset_path": "Assets/objects/Ark/harbor_terminal.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    }
+  },
+  "state": {
+    "tide_report": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际记录的潮情"
+    },
+    "navigation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "当前通航安排"
+    },
+    "hospital_reply": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "初为 null，表示尚无可用的医院同意接收记录；实际收到回电并存档后保存包含接收信息的非空答复"
+    },
+    "arrival_report": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "船只到达位置报码"
+    },
+    "safe_report": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "人员与物资的接收回报"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本次救援档案是否归档"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

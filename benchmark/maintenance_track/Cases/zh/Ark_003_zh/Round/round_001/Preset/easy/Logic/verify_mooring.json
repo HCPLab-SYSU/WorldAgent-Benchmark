@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_mooring",
+  "name": "复核系泊",
+  "description": "复核当前艇的缆绳并记录系泊确认",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被复核的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$boat",
+    "path": "state.mooring_verified",
+    "value": true
+  }
+}

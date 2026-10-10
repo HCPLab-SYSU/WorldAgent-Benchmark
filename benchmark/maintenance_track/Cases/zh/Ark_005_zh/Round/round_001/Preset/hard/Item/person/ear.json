@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ear",
+  "item_type_id": "person",
+  "name": "穗",
+  "description": "罗德岛农技员",
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "properties": {},
+  "state": {
+    "observing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_bed"
+  }
+}

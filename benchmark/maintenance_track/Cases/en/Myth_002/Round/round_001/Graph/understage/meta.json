@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "personnel stairs, independent carrier positions and a segmented rear-transfer track; cell size 1.6 m",
+  "id": "understage",
+  "kind": "graph",
+  "name": "understage working level",
+  "parent_id": "double_stage",
+  "second_level_graph_ids": [
+    "side_bottom",
+    "crew_landing",
+    "control_landing",
+    "lower",
+    "front_side_port",
+    "side_track",
+    "lift_fence",
+    "control_steps",
+    "rear_track",
+    "rear_turn",
+    "passage",
+    "workbench",
+    "prop_rack",
+    "rear_gate"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ambulance_bay",
+  "parent_id": "portal_camp",
+  "name": "救护车泊位",
+  "description": "救护车停靠泊位",
+  "q": 4,
+  "r": 0,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "oasis_green",
+  "parent_id": "dune_caravan_graph",
+  "name": "绿洲",
+  "description": "到埠点交、验收、入库与结案区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "marker_end",
+    "oasis_approach",
+    "oasis_gate",
+    "palm_rows",
+    "yard_lane",
+    "trade_yard",
+    "storage_lane",
+    "stash_row",
+    "weigh_dune",
+    "tax_lane",
+    "tax_desk",
+    "archive_lane",
+    "archive_box",
+    "guild_lane",
+    "guild_hall",
+    "oasis_pool",
+    "palm_thicket",
+    "warehouse_wall"
+  ]
+}

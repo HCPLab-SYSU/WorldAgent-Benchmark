@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "yard outside the clinic passable and usable for staying on foot",
+  "id": "rest_yard",
+  "kind": "graph",
+  "name": "Duty Rest Yard",
+  "parent_id": "refuge",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

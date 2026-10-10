@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "warehouse_forecourt",
+  "parent_id": "old_lane",
+  "name": "Warehouse forecourt",
+  "description": "Shared courtyard outside the two doors for gear turning and staging; does not bypass the warehouse doors into the interior",
+  "q": 1,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

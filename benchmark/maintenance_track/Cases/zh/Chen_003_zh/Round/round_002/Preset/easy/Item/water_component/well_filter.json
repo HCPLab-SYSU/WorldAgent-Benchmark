@@ -1,0 +1,23 @@
+{
+  "description": "铜谷故事中的井水滤芯",
+  "holder": {
+    "id": "waterworks",
+    "kind": "second_level_graph"
+  },
+  "id": "well_filter",
+  "item_type_id": "water_component",
+  "kind": "item",
+  "name": "井水滤芯",
+  "properties": {
+    "category": "filter",
+    "name": "井水滤芯"
+  },
+  "state": {
+    "closed": false,
+    "remediation": "not_started",
+    "safe": false,
+    "source_confirmed": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

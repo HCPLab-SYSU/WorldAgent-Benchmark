@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "entrance screening facility not yet activated",
+  "holder": {
+    "id": "lg_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_gate_card",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "north entrance checkpoint",
+  "properties": {
+    "name": "north entrance checkpoint",
+    "purpose": "city entry screening"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

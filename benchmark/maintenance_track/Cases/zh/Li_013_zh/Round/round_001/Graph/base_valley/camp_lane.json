@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "camp_lane",
+  "parent_id": "base_valley",
+  "name": "基地营道",
+  "description": "基地营道；本有限区域中的真实地块",
+  "q": 1,
+  "r": 0,
+  "terrain": "snow_road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow_road.json"
+}

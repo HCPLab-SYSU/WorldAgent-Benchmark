@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Spreading toward the Industrial Zone with the wind after burning, holder is the current main smoke zone",
+  "holder": {
+    "id": "west_ticket",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_ticket_smoke",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Ticket booth smoke zone",
+  "properties": {
+    "name": "Ticket booth smoke zone",
+    "purpose": "Spreading toward the Industrial Zone with the wind after burning, holder is the current main smoke zone"
+  },
+  "state": {
+    "status": "not_emitted"
+  },
+  "type": "item_instance"
+}

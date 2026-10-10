@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "能抄录配方、可钤印的图谱实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "manual",
+  "kind": "item",
+  "name": "manual",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "content 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "sealed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "no direct doorway between the study and the dining room",
+  "id": "quiet_wall",
+  "kind": "graph",
+  "name": "quiet-wing soundproof solid wall",
+  "parent_id": "quiet_wing",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

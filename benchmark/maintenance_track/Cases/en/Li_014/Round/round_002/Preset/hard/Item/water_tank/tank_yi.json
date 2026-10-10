@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Tank Yi; the same real identity as described in every Round",
+  "holder": {
+    "id": "tank_yi",
+    "kind": "second_level_graph"
+  },
+  "id": "tank_yi",
+  "item_type_id": "water_tank",
+  "kind": "item",
+  "name": "Tank Yi",
+  "properties": {
+    "capacity": 20,
+    "name": "Tank Yi",
+    "site": "Tank Yi"
+  },
+  "state": {
+    "checked_stock": 0,
+    "status": "unburied",
+    "stock": 0
+  },
+  "type": "item_instance"
+}

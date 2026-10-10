@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_shelf",
+  "parent_id": "court",
+  "name": "北封闭档柜区",
+  "description": "北翼固定柜墙占地，不是步行通道",
+  "q": 0,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "closed_storage"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

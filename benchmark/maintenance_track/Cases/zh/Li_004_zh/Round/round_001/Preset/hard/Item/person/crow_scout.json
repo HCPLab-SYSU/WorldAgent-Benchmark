@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "灰河渡口故事中的黑鸦帮斥候",
+  "holder": {
+    "id": "watchtower",
+    "kind": "second_level_graph"
+  },
+  "id": "crow_scout",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "黑鸦帮斥候",
+  "properties": {
+    "name": "黑鸦帮斥候",
+    "role": "斥候"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  },
+  "type": "item_instance"
+}

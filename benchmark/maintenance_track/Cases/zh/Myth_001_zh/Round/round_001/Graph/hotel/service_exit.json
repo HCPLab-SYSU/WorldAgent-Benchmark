@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_exit",
+  "parent_id": "hotel",
+  "name": "侧院门厅",
+  "description": "服务走廊通往钟庭西侧的另一出口",
+  "q": 0,
+  "r": 2,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

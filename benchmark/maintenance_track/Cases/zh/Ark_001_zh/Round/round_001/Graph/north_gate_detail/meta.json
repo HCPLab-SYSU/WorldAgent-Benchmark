@@ -1,0 +1,32 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化北门检查站整体：门前队列、检验地坪、登记与档案房、岗亭与巡道、主侧闸、掩体、仓库及其外部卸货空间。",
+  "id": "north_gate_detail",
+  "kind": "graph",
+  "name": "北门检查站详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "north_approach",
+    "north_checkpoint",
+    "north_guard_booth",
+    "north_cover",
+    "north_registry",
+    "north_registry_desk",
+    "north_main_gate",
+    "north_side_gate",
+    "north_warehouse_rear",
+    "north_warehouse",
+    "north_outer_apron",
+    "north_secondary_booth",
+    "north_wallwalk",
+    "north_west_lane",
+    "north_staff_room",
+    "north_queue_shoulder",
+    "north_east_inspection",
+    "north_queue_turn",
+    "north_registry_archive",
+    "north_warehouse_yard"
+  ],
+  "type": "first_level_graph_meta"
+}

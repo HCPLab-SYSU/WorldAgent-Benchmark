@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "北段沿街铺面的内部空间，不预置营业或关门事件。",
+  "id": "street_northeast_shop",
+  "kind": "graph",
+  "name": "北段小铺",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

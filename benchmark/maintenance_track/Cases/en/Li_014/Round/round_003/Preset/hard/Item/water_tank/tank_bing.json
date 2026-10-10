@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Tank Bing; the same real identity as described in every Round",
+  "holder": {
+    "id": "tank_bing",
+    "kind": "second_level_graph"
+  },
+  "id": "tank_bing",
+  "item_type_id": "water_tank",
+  "kind": "item",
+  "name": "Tank Bing",
+  "properties": {
+    "capacity": 20,
+    "name": "Tank Bing",
+    "site": "Tank Bing"
+  },
+  "state": {
+    "checked_stock": 0,
+    "status": "unburied",
+    "stock": 0
+  },
+  "type": "item_instance"
+}

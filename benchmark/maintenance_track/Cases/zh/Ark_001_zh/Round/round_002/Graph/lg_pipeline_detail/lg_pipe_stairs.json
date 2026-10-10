@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "从检修口进入管道走道的梯道。",
+  "id": "lg_pipe_stairs",
+  "kind": "graph",
+  "name": "检修口下行梯道",
+  "parent_id": "lg_pipeline_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_pipe.json",
+  "description": "independent pipe still under pressure with a crack",
+  "holder": {
+    "id": "shed",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_pipe",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "coolant pipe",
+  "properties": {
+    "purpose": "independent pipe still under pressure with a crack"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 1,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

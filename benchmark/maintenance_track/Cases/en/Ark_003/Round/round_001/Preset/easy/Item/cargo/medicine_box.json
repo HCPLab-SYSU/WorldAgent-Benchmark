@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+  "description": "The same medicine box in the waiting shelter, dry before sealing",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "medicine_box",
+  "item_type_id": "cargo",
+  "kind": "item",
+  "name": "Waterproof medicine box",
+  "properties": {
+    "role": "The same medicine box in the waiting shelter, dry before sealing"
+  },
+  "state": {
+    "accepted": false,
+    "inspection": null,
+    "sealed": false,
+    "wet": false
+  },
+  "type": "item_instance"
+}

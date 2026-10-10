@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outpost_pick",
+  "parent_id": "front_camp",
+  "name": "前线外围验引哨",
+  "description": "前线外围验引哨的实际空间地块",
+  "q": 5,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

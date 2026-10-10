@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Main switch in the Old Granary Lane story",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "main_switch",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Main switch",
+  "properties": {
+    "category": "fixture",
+    "name": "Main switch"
+  },
+  "state": {
+    "status": "energized"
+  },
+  "type": "item_instance"
+}

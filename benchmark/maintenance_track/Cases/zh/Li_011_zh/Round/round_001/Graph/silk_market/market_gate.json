@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "market_gate",
+  "parent_id": "silk_market",
+  "name": "东市口",
+  "description": "市街通往织坊的有界出入口",
+  "q": 2,
+  "r": 0,
+  "terrain": "town",
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

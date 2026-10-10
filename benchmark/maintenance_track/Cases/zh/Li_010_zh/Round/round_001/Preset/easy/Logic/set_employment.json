@@ -1,0 +1,31 @@
+{
+  "id": "set_employment",
+  "name": "雇定或续雇一个人物",
+  "description": "雇定或续雇一个人物；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "employment": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "新的实际雇期状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.employment",
+    "value": "$employment"
+  }
+}

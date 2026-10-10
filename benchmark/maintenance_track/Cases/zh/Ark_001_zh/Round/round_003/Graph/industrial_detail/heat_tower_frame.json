@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "排热设施周围的机架接近区域。",
+  "id": "heat_tower_frame",
+  "kind": "graph",
+  "name": "排热塔外侧机架区",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

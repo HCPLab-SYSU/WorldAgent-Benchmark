@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "supply_court",
+  "parent_id": "yard",
+  "name": "备用物资院",
+  "description": "未参与本轮任务的物资周转空地",
+  "q": -2,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

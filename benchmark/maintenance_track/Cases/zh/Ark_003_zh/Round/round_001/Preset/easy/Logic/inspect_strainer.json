@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_strainer",
+  "name": "检查滤网",
+  "description": "实际检查一台水泵滤网，本次只记录检查行为，不清污、不认证其他设备",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被检查水泵"
+    }
+  },
+  "write": null
+}

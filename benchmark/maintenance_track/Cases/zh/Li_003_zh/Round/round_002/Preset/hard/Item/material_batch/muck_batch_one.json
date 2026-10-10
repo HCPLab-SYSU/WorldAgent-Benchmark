@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "muck_batch_one",
+  "item_type_id": "material_batch",
+  "name": "一号面六车旧渣",
+  "description": "一号面六车旧渣；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "breast_one"
+  },
+  "properties": {
+    "name": "一号面六车旧渣",
+    "category": "一号面六车旧渣"
+  },
+  "state": {
+    "remaining": 6,
+    "unit": "车"
+  }
+}

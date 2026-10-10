@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_evidence",
+  "name": "领取一件现存原物",
+  "description": "在原物所在地点领取一件现存原物，只将该物holder改为领取人；领取者实际到场，携带物随后沿已有holder链随人逐段移动，不自动传送或登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次领取的独立原物"
+    },
+    "destination": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "与原物同处现场的领取人员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$destination"
+    }
+  }
+}

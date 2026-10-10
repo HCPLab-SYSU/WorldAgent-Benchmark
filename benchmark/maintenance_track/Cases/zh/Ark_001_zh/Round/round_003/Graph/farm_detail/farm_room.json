@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "临时据点设施所在主屋；爆炸后的毁坏与废墟搜查保持同一位置身份。",
+  "id": "farm_room",
+  "kind": "graph",
+  "name": "农业站主屋及残址",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "building",
+  "type": "second_level_graph_meta"
+}

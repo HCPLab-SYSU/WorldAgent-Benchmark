@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the cofferdam enclosing the seepage group (piles and bags)",
+  "holder": {
+    "id": "seepage_point",
+    "kind": "second_level_graph"
+  },
+  "id": "cofferdam_work",
+  "item_type_id": "cofferdam",
+  "kind": "item",
+  "name": "cofferdam",
+  "properties": {
+    "category": "cofferdam",
+    "name": "cofferdam"
+  },
+  "state": {
+    "outflow": "none",
+    "status": "piles not prepared"
+  },
+  "type": "item_instance"
+}

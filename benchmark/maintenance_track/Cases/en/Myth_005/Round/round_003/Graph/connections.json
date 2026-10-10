@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "dispatch_service": {
+      "a_id": "service_passage",
+      "b_id": "service",
+      "description": "Connects the workshop middle aisle to the front area of the original alarm end",
+      "form": "door",
+      "id": "dispatch_service",
+      "name": "Service room inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_bench_access": {
+      "a_id": "service",
+      "b_id": "service_bench",
+      "description": "From the service room front area to the independent no-load fixtures",
+      "form": "road",
+      "id": "service_bench_access",
+      "name": "Test bench inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_parts_access": {
+      "a_id": "service_bench",
+      "b_id": "service_parts",
+      "description": "Dead end in the room; no second entrance or exit",
+      "form": "road",
+      "id": "service_parts_access",
+      "name": "Spare parts rack inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "snowbound_testimony",
+  "type": "graph_connections"
+}

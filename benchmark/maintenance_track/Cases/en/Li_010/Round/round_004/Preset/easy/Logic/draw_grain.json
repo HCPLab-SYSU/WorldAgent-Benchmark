@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "deducts only the raw grain count at the depot and does not move the whole remaining batch to the kitchen",
+  "id": "draw_grain",
+  "kind": "logic",
+  "name": "deduct the raw grain drawn from the depot",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "stock provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

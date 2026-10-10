@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the containment state into the seepage-point containment zone; a single write to state.status",
+  "id": "ring_seepage_zone",
+  "kind": "logic",
+  "name": "register seepage group containment",
+  "trigger_inputs": {
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "zone": {
+      "description": "the zone provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$zone",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

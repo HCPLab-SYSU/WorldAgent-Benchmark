@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "receiver_b",
+  "item_type_id": "person",
+  "name": "第二营领粮吏",
+  "description": "第二营领粮吏；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "第二营领粮吏"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "front_granary"
+  }
+}

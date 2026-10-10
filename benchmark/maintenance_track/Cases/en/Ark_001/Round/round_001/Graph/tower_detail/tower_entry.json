@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Entrance to the control tower's overall details.",
+  "id": "tower_entry",
+  "kind": "graph",
+  "name": "Control tower entrance",
+  "parent_id": "tower_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clean_filter",
+  "item_type_id": "record",
+  "name": "干净滤芯",
+  "description": "机房中的一枚干净替换滤芯",
+  "asset_path": "Assets/objects/Ark/archive_filter_new.json",
+  "properties": {
+    "purpose": "机房中的一枚干净替换滤芯"
+  },
+  "state": {
+    "catalogued": false,
+    "sealed": false,
+    "inspection": null,
+    "stabilization": "pending",
+    "text": null,
+    "scanned": false,
+    "verified": false,
+    "received": false,
+    "public_allowed": false,
+    "notes": [],
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop"
+  }
+}

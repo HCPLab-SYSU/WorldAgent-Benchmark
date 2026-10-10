@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person moves along a currently open personnel passage to an adjacent cell, changing only their direct position; equipment-only lift openings are not personnel walking passages. Carried items follow the original holder chain, without automatically writing later segments. If a road is controlled by a soundproof door set, that set must already be open before the operation; opening a door within the same Step cannot make up for a road closed before the operation.",
+  "id": "walk_person",
+  "kind": "logic",
+  "name": "Move a person one segment",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the cell reached this round",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "person": {
+      "description": "walker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_shore",
+  "parent_id": "grey_ford",
+  "name": "南岸临河道",
+  "description": "下水岸通向南营的连续岸路",
+  "q": -2,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

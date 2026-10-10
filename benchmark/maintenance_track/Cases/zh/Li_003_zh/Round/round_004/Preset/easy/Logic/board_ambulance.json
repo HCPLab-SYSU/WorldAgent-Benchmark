@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "把伤员 holder 转移到救护车；单项写入 holder",
+  "id": "board_ambulance",
+  "kind": "logic",
+  "name": "移上救护车",
+  "trigger_inputs": {
+    "ambulance": {
+      "description": "触发时提供的 ambulance",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "worker": {
+      "description": "触发时提供的 worker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$worker",
+    "target_kind": "item",
+    "value": {
+      "id": "$ambulance",
+      "kind": "item"
+    }
+  }
+}

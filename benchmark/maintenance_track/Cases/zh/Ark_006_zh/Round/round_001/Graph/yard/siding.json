@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "siding",
+  "parent_id": "yard",
+  "name": "诊疗侧线",
+  "description": "诊疗车与牵引车整备、联挂和登车的起点",
+  "q": -1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

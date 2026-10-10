@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Commander; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "dispatch_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "commander",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Commander",
+  "properties": {
+    "name": "Commander"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "undecided"
+  },
+  "type": "item_instance"
+}

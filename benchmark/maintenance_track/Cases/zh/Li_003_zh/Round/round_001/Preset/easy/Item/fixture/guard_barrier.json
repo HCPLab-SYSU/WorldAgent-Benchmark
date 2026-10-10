@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "洞口警戒哨与拒马",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "portal_gate"
+  },
+  "id": "guard_barrier",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "洞口拒马",
+  "properties": {
+    "category": "fixture",
+    "name": "警戒哨与拒马"
+  },
+  "state": {
+    "status": "未设卡"
+  },
+  "type": "item_instance"
+}

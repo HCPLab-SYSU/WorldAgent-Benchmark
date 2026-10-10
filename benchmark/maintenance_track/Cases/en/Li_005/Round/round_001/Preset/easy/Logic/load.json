@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Only attaches a single object under a same-cell carrier of an allowed kind; does not move the carrier at the same time.",
+  "id": "load",
+  "kind": "logic",
+  "name": "Same-Location Loading or Wearing",
+  "trigger_inputs": {
+    "carrier": {
+      "description": "A directly holding object in the same cell with an allowed kind",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The sole object modified this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$carrier",
+      "kind": "item"
+    }
+  }
+}

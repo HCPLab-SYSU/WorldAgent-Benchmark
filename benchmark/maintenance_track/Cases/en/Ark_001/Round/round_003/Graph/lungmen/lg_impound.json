@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The location where impounded freight trucks are towed, separate from the driver questioning room.",
+  "id": "lg_impound",
+  "kind": "graph",
+  "name": "Impound Lot",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "impound",
+  "type": "second_level_graph_meta"
+}

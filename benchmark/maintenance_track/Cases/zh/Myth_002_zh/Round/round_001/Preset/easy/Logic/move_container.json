@@ -1,0 +1,39 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_container",
+  "name": "沿一段位移运送一件器具",
+  "description": "操作者在公开有效的控制点点动独立器具线路，使一只箱或台车沿一段开放器具通路移动。人员不随机关运送，台车不走人员检修路线；不代替手工领取、携行或放置，也不同时运送另一器具。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "公开控制点的点动操作者"
+    },
+    "container": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次独立器具"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本段终点"
+    },
+    "method": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次搬放或机械点动方式"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$container",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

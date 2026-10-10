@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "repair_power_line",
+  "name": "修复受损线路",
+  "description": "抢修队在配电箱处修复已经断电的受损线路，不合总闸",
+  "asset_path": null,
+  "trigger_inputs": {
+    "line": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$line",
+    "path": "state.status",
+    "value": "已修复"
+  }
+}

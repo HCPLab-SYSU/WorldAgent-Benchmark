@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person physically releases the monitor key after the summary is fully sent; this only ends the person's continuous-listening busy state and does not stand in for broadcast completion.",
+  "id": "end_listening",
+  "kind": "logic",
+  "name": "Release the monitor key",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual person releasing the key",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "terminal": {
+      "description": "Broadcast terminal at the same location",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "ready"
+  }
+}

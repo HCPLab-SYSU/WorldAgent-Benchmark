@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "fixed boundary between the clinic and the off-site area",
+  "id": "retaining_toe",
+  "kind": "graph",
+  "name": "Clinic East Retaining Wall",
+  "parent_id": "refuge",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

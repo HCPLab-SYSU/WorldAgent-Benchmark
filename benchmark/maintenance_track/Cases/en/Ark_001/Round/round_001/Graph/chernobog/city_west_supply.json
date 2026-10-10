@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "A supply street between the freight area and living area; no supplies are pre-staged for transfer.",
+  "id": "city_west_supply",
+  "kind": "graph",
+  "name": "Western supply street",
+  "parent_id": "chernobog",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "soundproof inquiry room, examination loop corridor and original-film custody room; cell size 1.6 m",
+  "id": "inquiry",
+  "kind": "graph",
+  "name": "investigation annex",
+  "parent_id": "double_stage",
+  "second_level_graph_ids": [
+    "public_entry",
+    "waiting",
+    "records",
+    "desk",
+    "quiet_buffer",
+    "record_vest",
+    "interior_hall",
+    "scale_prep",
+    "lab",
+    "supply",
+    "wash",
+    "archive_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

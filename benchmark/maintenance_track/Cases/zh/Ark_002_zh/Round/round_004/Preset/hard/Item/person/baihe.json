@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "baihe",
+  "item_type_id": "person",
+  "name": "白禾",
+  "description": "城郊诊所本次接力的接收员",
+  "properties": {
+    "duty": "接收接力通报并验收药品"
+  },
+  "state": {
+    "health": "健康",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "不适用",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clinic"
+  },
+  "asset_path": "Assets/objects/Ark/relay_medic.json"
+}

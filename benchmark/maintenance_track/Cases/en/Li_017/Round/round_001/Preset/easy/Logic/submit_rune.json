@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Deliver one rune to the judging desk in the same cell; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "submit_rune",
+  "kind": "logic",
+  "name": "Deliver one rune to the judging desk in the same cell",
+  "trigger_inputs": {
+    "destination": {
+      "description": "actual state of destination ",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

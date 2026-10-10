@@ -1,0 +1,29 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "ferry_cross",
+  "parent_id": "tide_wharf_graph",
+  "name": "渡口与证物衙舍",
+  "description": "渡口与证物衙舍的有限邻接道路与功能房间",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "quay_justice_lane",
+    "ferry_steps",
+    "ferry_slip",
+    "return_lane",
+    "return_wharf",
+    "merchant_lane1",
+    "merchant_lane2",
+    "merchant_house",
+    "evidence_side",
+    "justice_lane",
+    "gaol_gate",
+    "gaol_inner",
+    "archive_steps",
+    "archive_hall",
+    "archive_loft",
+    "gaol_wall",
+    "ferry_water"
+  ]
+}

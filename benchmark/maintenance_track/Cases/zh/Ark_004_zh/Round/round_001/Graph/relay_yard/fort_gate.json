@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fort_gate",
+  "parent_id": "relay_yard",
+  "name": "堡门外坪",
+  "description": "外院通向堡内门厅的唯一地面入口",
+  "q": 4,
+  "r": 4,
+  "terrain": "checkpoint",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

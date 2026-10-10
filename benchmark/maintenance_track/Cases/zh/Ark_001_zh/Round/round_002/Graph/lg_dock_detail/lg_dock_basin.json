@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "临水泊位的不可步行水面，不增加运输船舶。",
+  "id": "lg_dock_basin",
+  "kind": "graph",
+  "name": "码头泊位水面",
+  "parent_id": "lg_dock_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

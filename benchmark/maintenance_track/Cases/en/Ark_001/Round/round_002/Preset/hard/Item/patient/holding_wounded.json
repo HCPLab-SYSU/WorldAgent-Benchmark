@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "wounded Reunion soldiers under interrogation after the fighting on the south side; treatment must not remove them from the containment point",
+  "holder": {
+    "id": "slum_south",
+    "kind": "second_level_graph"
+  },
+  "id": "holding_wounded",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "wounded soldiers awaiting centralized containment",
+  "properties": {
+    "name": "wounded soldiers awaiting centralized containment",
+    "role": "wounded Reunion soldiers under interrogation"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "wounded",
+    "screening": "not_applicable"
+  },
+  "type": "item_instance"
+}

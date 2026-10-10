@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the emergency summary archiving and case closure into the close book; a single write to state.content",
+  "id": "archive_case_close",
+  "kind": "logic",
+  "name": "register summary archiving",
+  "trigger_inputs": {
+    "book": {
+      "description": "the book provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

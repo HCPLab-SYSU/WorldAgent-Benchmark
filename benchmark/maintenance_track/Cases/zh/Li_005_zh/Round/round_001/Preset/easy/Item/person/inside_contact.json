@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "inside_contact",
+  "item_type_id": "person",
+  "name": "城内内应",
+  "description": "城内内应；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": "城内内应"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "city_granary"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "advance the stable carpentry work of laying the foundation, raising posts and setting beams; a single write to state.frame_status",
+  "id": "build_stable",
+  "kind": "logic",
+  "name": "stable carpentry work",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "status provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "works": {
+      "description": "works provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.frame_status",
+    "target_id": "$works",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

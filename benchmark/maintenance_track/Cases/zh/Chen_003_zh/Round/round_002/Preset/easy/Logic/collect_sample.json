@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "水源处理完成后采集一处水样；单项写入 state.collected",
+  "id": "collect_sample",
+  "kind": "logic",
+  "name": "水源处理完成后采集一处水样",
+  "trigger_inputs": {
+    "sample": {
+      "description": "触发时提供的 sample",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sampler": {
+      "description": "触发时提供的 sampler",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "触发时提供的 source",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.collected",
+    "target_id": "$sample",
+    "target_kind": "item",
+    "value": true
+  }
+}

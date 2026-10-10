@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Kite Camp Main Force in the Grey River Ford story",
+  "holder": {
+    "id": "south_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_force",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Kite Camp Main Force",
+  "properties": {
+    "name": "Kite Camp Main Force",
+    "side": "kite"
+  },
+  "state": {
+    "status": "encamped"
+  },
+  "type": "item_instance"
+}

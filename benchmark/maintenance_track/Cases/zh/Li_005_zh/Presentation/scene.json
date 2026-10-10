@@ -1,0 +1,752 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "east_builder": {
+          "availability_id": "A002",
+          "description": "东营营建班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "person": {
+          "availability_id": "A003",
+          "description": "人员与独立专职班组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "east_site": {
+          "availability_id": "A004",
+          "description": "东营",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "site": {
+          "availability_id": "A005",
+          "description": "固定营区与城防设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clerk": {
+          "availability_id": "A007",
+          "description": "中军书记",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "camp_book": {
+          "availability_id": "A008",
+          "description": "三营营建册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "record": {
+          "availability_id": "A009",
+          "description": "非实体账簿记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "west_builder": {
+          "availability_id": "A010",
+          "description": "西营营建班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "west_site": {
+          "availability_id": "A011",
+          "description": "西营",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "main_builder": {
+          "availability_id": "A012",
+          "description": "中军营建班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "main_site": {
+          "availability_id": "A013",
+          "description": "中军大营",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "muster_book": {
+          "availability_id": "A014",
+          "description": "兵员册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "curfew": {
+          "availability_id": "A017",
+          "description": "大营营门",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "staff_book": {
+          "availability_id": "A018",
+          "description": "部署军记",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "medic": {
+          "availability_id": "A019",
+          "description": "营医与救护班",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "infirmary_site": {
+          "availability_id": "A020",
+          "description": "伤兵营设施",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "medical_book": {
+          "availability_id": "A021",
+          "description": "伤员接收册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "quartermaster": {
+          "availability_id": "A023",
+          "description": "营仓库吏及搬运班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "incoming_grain": {
+          "availability_id": "A024",
+          "description": "营粮来货",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "stock": {
+          "availability_id": "A025",
+          "description": "实际粮石或箭支库存",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "camp_grain": {
+          "availability_id": "A027",
+          "description": "营仓实粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "camp_grain_book": {
+          "availability_id": "A028",
+          "description": "营仓粮册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "letter": {
+          "availability_id": "A030",
+          "description": "劝降书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "document": {
+          "availability_id": "A031",
+          "description": "实物文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cargo": {
+          "availability_id": "A032",
+          "description": "物料或实物凭证",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "force": {
+          "availability_id": "A033",
+          "description": "整支独立军队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "gear": {
+          "availability_id": "A034",
+          "description": "可搬运攻城器械",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "fleet": {
+          "availability_id": "A035",
+          "description": "含固定船员的八船编队",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "archer": {
+          "availability_id": "A036",
+          "description": "递书弓手",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "arrow": {
+          "availability_id": "A037",
+          "description": "递书箭",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "delivery_book": {
+          "availability_id": "A039",
+          "description": "递书记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "defender": {
+          "availability_id": "A040",
+          "description": "城头守御班",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "flagbearer": {
+          "availability_id": "A042",
+          "description": "停战旗手",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "truce_flag": {
+          "availability_id": "A043",
+          "description": "停战旗",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "spy": {
+          "availability_id": "A044",
+          "description": "城外细作",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "intel_book": {
+          "availability_id": "A045",
+          "description": "粮情册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inside_contact": {
+          "availability_id": "A046",
+          "description": "城内内应",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "city_grain": {
+          "availability_id": "A047",
+          "description": "城仓实粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "general": {
+          "availability_id": "A048",
+          "description": "残城守将",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "refusal_flag": {
+          "availability_id": "A049",
+          "description": "城头拒降旗",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "refusal_book": {
+          "availability_id": "A050",
+          "description": "拒降记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "commander": {
+          "availability_id": "A051",
+          "description": "平叛主帅",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "code_book": {
+          "availability_id": "A052",
+          "description": "内应暗号册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ladder_crew": {
+          "availability_id": "A053",
+          "description": "造梯班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "ladder1": {
+          "availability_id": "A054",
+          "description": "一号云梯组（两具）",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ladder2": {
+          "availability_id": "A055",
+          "description": "二号云梯组（两具）",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ladder3": {
+          "availability_id": "A056",
+          "description": "三号云梯组（两具）",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ram_crew": {
+          "availability_id": "A057",
+          "description": "造车班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "rams": {
+          "availability_id": "A058",
+          "description": "冲车组（两乘）",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gear_book": {
+          "availability_id": "A059",
+          "description": "器械成品册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "treb_crew": {
+          "availability_id": "A060",
+          "description": "投石机搬运班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "trebuchet": {
+          "availability_id": "A061",
+          "description": "投石机",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "timber_crew": {
+          "availability_id": "A063",
+          "description": "壕桥辎重队",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "bridge_timber": {
+          "availability_id": "A064",
+          "description": "壕桥木料与桥板批",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "timber_book": {
+          "availability_id": "A065",
+          "description": "桥料交割册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "envoy_tally": {
+          "availability_id": "A066",
+          "description": "军使标识",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "envoy": {
+          "availability_id": "A067",
+          "description": "持标军使",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "envoy_book": {
+          "availability_id": "A068",
+          "description": "军使标识册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "engineer": {
+          "availability_id": "A069",
+          "description": "填壕架桥队",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "moat_fill": {
+          "availability_id": "A070",
+          "description": "北门外壕填段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "moat_bridge": {
+          "availability_id": "A071",
+          "description": "壕桥",
+          "asset_path": "Assets/objects/Li/bridge.json"
+        },
+        "surveyor": {
+          "availability_id": "A072",
+          "description": "战区测绘哨",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "terrain_map": {
+          "availability_id": "A073",
+          "description": "北门地形图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "wall_arrows": {
+          "availability_id": "A074",
+          "description": "城头箭库存",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "battle_book": {
+          "availability_id": "A075",
+          "description": "攻守战记",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "shield_crew": {
+          "availability_id": "A076",
+          "description": "盾车推进队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "shields": {
+          "availability_id": "A077",
+          "description": "盾车列（四乘）",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "second_letter": {
+          "availability_id": "A078",
+          "description": "再谕文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "l1crew": {
+          "availability_id": "A079",
+          "description": "一号竖梯组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "l2crew": {
+          "availability_id": "A080",
+          "description": "二号竖梯组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "l3crew": {
+          "availability_id": "A081",
+          "description": "三号竖梯组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "north_gate_item": {
+          "availability_id": "A083",
+          "description": "北门门扇",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "vanguard": {
+          "availability_id": "A084",
+          "description": "攻城先头",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "gate_yard_site": {
+          "availability_id": "A085",
+          "description": "瓮城巷口",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wounded1": {
+          "availability_id": "A087",
+          "description": "攻城轻伤子队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "casualty": {
+          "availability_id": "A088",
+          "description": "有独立身份的随军伤员组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "rescue1": {
+          "availability_id": "A089",
+          "description": "首批后送担架班",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "ammo_crew": {
+          "availability_id": "A090",
+          "description": "守军箭库补给班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "arrow_reserve": {
+          "availability_id": "A091",
+          "description": "城内箭库实箭",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "arrow_batch": {
+          "availability_id": "A092",
+          "description": "补城头箭批",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "arrow_book": {
+          "availability_id": "A093",
+          "description": "守军箭册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "night_book": {
+          "availability_id": "A094",
+          "description": "夜轮值守册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "fleet": {
+          "availability_id": "A095",
+          "description": "含船员的八条快船编队",
+          "asset_path": "Assets/objects/Li/cargo_boat.json"
+        },
+        "fleet_torches": {
+          "availability_id": "A097",
+          "description": "船队火把束",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "water_gate_item": {
+          "availability_id": "A098",
+          "description": "水门门户",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "watcher": {
+          "availability_id": "A099",
+          "description": "观闸哨",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "sluice_book": {
+          "availability_id": "A100",
+          "description": "水门观察册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "iron_sluce": {
+          "availability_id": "A101",
+          "description": "水门铁闸",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "widen_crew": {
+          "availability_id": "A103",
+          "description": "夜扩工兵队",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "breach_site": {
+          "availability_id": "A104",
+          "description": "北门破口",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rubble": {
+          "availability_id": "A105",
+          "description": "北门残障",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "breach_book": {
+          "availability_id": "A106",
+          "description": "夜扩记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "rescue2": {
+          "availability_id": "A107",
+          "description": "重伤后送担架班",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "wounded2": {
+          "availability_id": "A108",
+          "description": "北门遗留重伤组",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "scout": {
+          "availability_id": "A109",
+          "description": "巷口侦察兵",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "scout_map": {
+          "availability_id": "A110",
+          "description": "街垒侦察图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "barricade": {
+          "availability_id": "A111",
+          "description": "街垒",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "main_force": {
+          "availability_id": "A112",
+          "description": "平叛主力",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "break_team": {
+          "availability_id": "A113",
+          "description": "独立破垒队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "street_site": {
+          "availability_id": "A114",
+          "description": "头街",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wounded3": {
+          "availability_id": "A115",
+          "description": "巷战伤员子队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "rescue3": {
+          "availability_id": "A116",
+          "description": "巷战后送担架班",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "custodian": {
+          "availability_id": "A117",
+          "description": "府库封验官",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "seal": {
+          "availability_id": "A118",
+          "description": "府库实物封条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "treasury": {
+          "availability_id": "A119",
+          "description": "府库",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "treasury_book": {
+          "availability_id": "A120",
+          "description": "府库点验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "treasury_chest": {
+          "availability_id": "A121",
+          "description": "府库官印箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "treasury_bolts": {
+          "availability_id": "A122",
+          "description": "府库封存绢箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "civic_clerk": {
+          "availability_id": "A123",
+          "description": "安民吏",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "mark_a": {
+          "availability_id": "A124",
+          "description": "甲院安民标",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "mark_b": {
+          "availability_id": "A125",
+          "description": "乙院安民标",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "home_a": {
+          "availability_id": "A126",
+          "description": "甲院落",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "home_b": {
+          "availability_id": "A127",
+          "description": "乙院落",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "civic_book": {
+          "availability_id": "A128",
+          "description": "院落安民册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "peace_envoy": {
+          "availability_id": "A129",
+          "description": "守将请降使者",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "surrender_book": {
+          "availability_id": "A130",
+          "description": "请降受降册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "guard_flag": {
+          "availability_id": "A131",
+          "description": "守军旗",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "captives_stay": {
+          "availability_id": "A132",
+          "description": "后来愿留的守军分队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "captives_home": {
+          "availability_id": "A133",
+          "description": "后来愿归的守军分队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "weapons_stay": {
+          "availability_id": "A134",
+          "description": "愿留降卒兵器",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "weapons_home": {
+          "availability_id": "A135",
+          "description": "愿归降卒兵器",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "recruiter": {
+          "availability_id": "A136",
+          "description": "编遣官",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "disarm_book": {
+          "availability_id": "A137",
+          "description": "缴械编遣册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "clear_team": {
+          "availability_id": "A138",
+          "description": "肃清小队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "remnants": {
+          "availability_id": "A139",
+          "description": "拒降残敌小部",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "city_keeper": {
+          "availability_id": "A140",
+          "description": "城仓库吏及搬运班",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "city_grain_book": {
+          "availability_id": "A141",
+          "description": "城仓粮册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "handover_book": {
+          "availability_id": "A142",
+          "description": "城防交接册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "notice_clerk": {
+          "availability_id": "A143",
+          "description": "张榜吏",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "notice_wall_copy": {
+          "availability_id": "A144",
+          "description": "告示墙榜文",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "notice_a_copy": {
+          "availability_id": "A145",
+          "description": "甲巷榜文",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "notice_b_copy": {
+          "availability_id": "A146",
+          "description": "乙巷榜文",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "notice_book": {
+          "availability_id": "A147",
+          "description": "安民张榜册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sale_site": {
+          "availability_id": "A148",
+          "description": "城内粮棚",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "release_tally": {
+          "availability_id": "A149",
+          "description": "愿归给凭",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sale_batch": {
+          "availability_id": "A150",
+          "description": "本轮平粜在途二百石批",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "grain_sold": {
+          "availability_id": "A151",
+          "description": "已粜民粮批",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "buyers": {
+          "availability_id": "A152",
+          "description": "已付价的购粮民众组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "sale_book": {
+          "availability_id": "A153",
+          "description": "平粜账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "grain_transfer": {
+          "availability_id": "A154",
+          "description": "补城粮批",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "new_garrison": {
+          "availability_id": "A155",
+          "description": "接防部队",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "defense_control": {
+          "availability_id": "A156",
+          "description": "城防接管指挥台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "damage_book": {
+          "availability_id": "A157",
+          "description": "战损册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "march_book": {
+          "availability_id": "A158",
+          "description": "班师登程册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "archive_book": {
+          "availability_id": "A159",
+          "description": "战报归档记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "残城 / 两门攻防"
+}

@@ -1,0 +1,80 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_record.json",
+  "description": "Archivable media; each instance keeps an independent identity and each semantic state applies only to the objects it fits",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Archivable Media",
+  "properties": {
+    "purpose": {
+      "description": "Fixed duty, original identity or media provenance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "catalogued": {
+      "description": "Whether it has been catalogued and the inventory recorded",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "compartment": {
+      "description": "The separate slot after actual cabinet deposit and placement; does not replace holder",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "inspection": {
+      "description": "Conclusion of the actual inspection or review",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "notes": {
+      "description": "Sleeve inventory, processing and scan records; keep old entries and append item by item",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "public_allowed": {
+      "description": "Whether the copy has been authorized for public release",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "received": {
+      "description": "Whether the original has been receipted",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "scanned": {
+      "description": "Whether the copy has been scanned into form",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Whether the document sleeve is closed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stabilization": {
+      "description": "Negatives stabilization phase: pending, active or complete",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "text": {
+      "description": "Testimony or scan content",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "verified": {
+      "description": "Whether the copy page order and checksum passed verification",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

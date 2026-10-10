@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "可由博士拿起的加密通讯器；初始尚未接通本舰，active表示当前通联状态，设备存在不代表已经收到消息",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "front_radio",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "前哨加密电台",
+  "properties": {
+    "function": "加密通讯",
+    "name": "前哨加密电台"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

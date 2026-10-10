@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_corridor",
+  "parent_id": "relay_inner",
+  "name": "北走廊",
+  "description": "从门厅通往文具库与报务区的走廊",
+  "q": 1,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

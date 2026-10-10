@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "operating_site",
+  "name": "实际经营及仓储设施",
+  "description": "实际经营及仓储设施；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该设施自身工作或开闭状态"
+    },
+    "channel_open": {
+      "value_type": "boolean",
+      "nullable": true,
+      "description": "仅渡口保存公布的实际航道开放状态，其他设施为null"
+    }
+  }
+}

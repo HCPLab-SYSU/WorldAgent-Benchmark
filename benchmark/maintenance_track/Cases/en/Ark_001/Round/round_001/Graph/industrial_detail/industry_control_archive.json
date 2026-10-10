@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Document storage space in the control area, containing no additional key evidence.",
+  "id": "industry_control_archive",
+  "kind": "graph",
+  "name": "Control area records room",
+  "parent_id": "industrial_detail",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

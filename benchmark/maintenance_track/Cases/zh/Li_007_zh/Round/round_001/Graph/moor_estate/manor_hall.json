@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "manor_hall",
+  "parent_id": "moor_estate",
+  "name": "正厅",
+  "description": "伯爵接见与家人等候处",
+  "q": 0,
+  "r": 0,
+  "terrain": "hall",
+  "tags": [
+    "indoor"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

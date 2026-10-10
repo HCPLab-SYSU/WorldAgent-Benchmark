@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic",
+  "parent_id": "north_station",
+  "name": "Suburban Clinic",
+  "description": "Clinic interior holding reception, acceptance and waiting areas; a separate cell from the outdoor yard",
+  "q": 3,
+  "r": 0,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

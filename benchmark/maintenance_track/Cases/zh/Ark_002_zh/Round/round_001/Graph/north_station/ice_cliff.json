@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ice_cliff",
+  "parent_id": "north_station",
+  "name": "冰壁",
+  "description": "山脊外缘的不可攀行冰壁",
+  "q": -3,
+  "r": -1,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_join",
+  "parent_id": "ice_pass",
+  "name": "冰峡西侧汇合点",
+  "description": "冰峡西侧汇合点；本有限区域中的真实地块",
+  "q": 3,
+  "r": 0,
+  "terrain": "ice",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ice.json"
+}

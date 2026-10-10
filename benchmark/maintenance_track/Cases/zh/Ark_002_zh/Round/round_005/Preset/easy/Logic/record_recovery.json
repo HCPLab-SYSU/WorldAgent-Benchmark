@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_recovery",
+  "name": "登记康复",
+  "description": "医师将已经观察确认的康复结论登记为患者当前健康状况；本次不替代先前的实际观察。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被复查的患者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.health",
+    "value": "康复"
+  }
+}

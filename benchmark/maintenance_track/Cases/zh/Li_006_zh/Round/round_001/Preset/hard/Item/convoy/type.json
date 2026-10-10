@@ -1,0 +1,40 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "convoy",
+  "name": "运输组织及独立车组",
+  "description": "运输组织及独立车组；按作者声明保持真实身份与holder",
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份"
+    }
+  },
+  "state": {
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "真实count；不以记录替代"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "真实phase；不以记录替代"
+    },
+    "seal": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "真实seal；不以记录替代"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy",
+      "raft"
+    ]
+  }
+}

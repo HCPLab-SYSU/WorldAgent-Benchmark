@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "After reaching the water tower, the military police actually inspect the position and find only the listed abandoned sandbags and spent casings, recording the observation results; they do not claim to have seized documents only discovered later.",
+  "id": "r2_observe_water_tower",
+  "kind": "logic",
+  "name": "Inspect the abandoned position at the water tower",
+  "trigger_inputs": {
+    "objects": {
+      "description": "Sandbags and casings actually inspected",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "observer": {
+      "description": "Military police or armored vehicle crew that has reached the water tower",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "On-site observation record at the water tower",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

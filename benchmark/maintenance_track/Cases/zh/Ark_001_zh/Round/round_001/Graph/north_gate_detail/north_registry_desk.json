@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "名册被摆上桌面的工作位。",
+  "id": "north_registry_desk",
+  "kind": "graph",
+  "name": "登记桌位",
+  "parent_id": "north_gate_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "office",
+  "type": "second_level_graph_meta"
+}

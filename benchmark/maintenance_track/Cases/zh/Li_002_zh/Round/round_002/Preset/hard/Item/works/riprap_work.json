@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "riprap_work",
+  "item_type_id": "works",
+  "name": "岸侧抛石工程",
+  "description": "岸侧抛石工程，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gravel_yard"
+  },
+  "properties": {
+    "name": "岸侧抛石工程",
+    "category": "岸侧抛石工程"
+  },
+  "state": {
+    "status": "未准备",
+    "content": "无"
+  }
+}

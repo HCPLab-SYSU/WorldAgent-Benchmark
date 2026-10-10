@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wreck_slope",
+  "parent_id": "ice_pass",
+  "name": "残骸雪坡",
+  "description": "残骸雪坡；本有限区域中的真实地块",
+  "q": 7,
+  "r": 1,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow.json"
+}

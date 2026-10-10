@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "encircle_enemy",
+  "name": "合围击溃独立残部",
+  "description": "两团及守渡兵全部在北岸粮库才把当地上游残部改为击溃，幸存者尚未投降",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已经实际位于现场或公开控制岗位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "被合围击溃"
+  }
+}

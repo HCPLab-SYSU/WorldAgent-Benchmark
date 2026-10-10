@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "show_document",
+  "name": "出示原文书供阅读",
+  "description": "持有者向同地读者出示实际可接触的原文书，保留实际出示与阅读过程，不写入来源内容或接收者推断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "出示者"
+    },
+    "reader": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际阅读者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原文书"
+    }
+  },
+  "write": null
+}

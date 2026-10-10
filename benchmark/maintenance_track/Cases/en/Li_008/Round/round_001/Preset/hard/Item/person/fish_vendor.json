@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Fish Vendor; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "fish_stalls",
+    "kind": "second_level_graph"
+  },
+  "id": "fish_vendor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Fish Vendor",
+  "properties": {
+    "name": "Fish Vendor"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The actual effective scope of the military police search deployment; the expansion toward the eastern outskirts has not yet been executed. The existence of the structure does not mean the scope has changed, nor is it a record of issuing the order again.",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_search_deployment",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Military police search deployment",
+  "properties": {
+    "name": "Military police search deployment",
+    "purpose": "Maintain the actual effective scope of this round of military police search"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_expanded_to_eastern_suburbs"
+  },
+  "type": "item_instance"
+}

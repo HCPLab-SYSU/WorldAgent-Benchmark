@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "board",
+  "item_type_id": "record",
+  "name": "案卷板",
+  "description": "阅览台记录调查推断、标准时间线与交班事实的案卷板，初始未记判断",
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "案卷板",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

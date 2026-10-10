@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "将货物或车马的位置改变到本次指定的目标地块；一次触发只记录一次 holder 状态转移",
+  "id": "move_goods",
+  "kind": "logic",
+  "name": "将货物或车马移动一次",
+  "trigger_inputs": {
+    "destination": {
+      "description": "触发时提供的 destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "触发时提供的 mover",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

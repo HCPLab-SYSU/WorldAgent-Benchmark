@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the water gauge upstream of the levee segment",
+  "holder": {
+    "id": "gauge_up",
+    "kind": "second_level_graph"
+  },
+  "id": "gauge_up",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "upper gauge",
+  "properties": {
+    "category": "water gauge",
+    "name": "upper gauge"
+  },
+  "state": {
+    "note": "none",
+    "reading": "not observed"
+  },
+  "type": "item_instance"
+}

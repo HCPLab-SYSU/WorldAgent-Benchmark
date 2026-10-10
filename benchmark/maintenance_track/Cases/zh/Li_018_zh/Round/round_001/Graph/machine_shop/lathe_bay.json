@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lathe_bay",
+  "parent_id": "machine_shop",
+  "name": "机床区",
+  "description": "切削返修装刀测件工位，含工件台与近机料架",
+  "q": 3,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

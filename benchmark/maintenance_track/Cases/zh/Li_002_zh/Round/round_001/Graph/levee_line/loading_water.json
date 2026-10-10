@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_water",
+  "parent_id": "levee_line",
+  "name": "装石码头外水面",
+  "description": "仅船舶可通行的装船水域",
+  "q": 0,
+  "r": 4,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

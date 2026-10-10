@@ -1,0 +1,26 @@
+{
+  "description": "军警实际读取已起获的文件，识别其中天灾信使和城郊观测点两个词，记录该文件已被阅读；不假定已发布搜索命令。",
+  "id": "r2_read_seized_files",
+  "kind": "logic",
+  "name": "读取起获文件关键词",
+  "trigger_inputs": {
+    "files": {
+      "description": "实际起获的遗留文件",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reader": {
+      "description": "阅读者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$files",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

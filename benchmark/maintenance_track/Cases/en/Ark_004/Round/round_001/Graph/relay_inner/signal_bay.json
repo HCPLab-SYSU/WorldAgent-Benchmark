@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Line-joint repair space beside the telegraph room",
+  "id": "signal_bay",
+  "kind": "graph",
+  "name": "Line Repair Bay",
+  "parent_id": "relay_inner",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

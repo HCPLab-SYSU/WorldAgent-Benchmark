@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "由登记桌所在房间进入的档案间，不新增可被获取的故事文件。",
+  "id": "north_registry_archive",
+  "kind": "graph",
+  "name": "登记处档案间",
+  "parent_id": "north_gate_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "The actual space cell of the flower house boundary wall",
+  "id": "garden_wall",
+  "kind": "graph",
+  "name": "Flower House Boundary Wall",
+  "parent_id": "willow_manor",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

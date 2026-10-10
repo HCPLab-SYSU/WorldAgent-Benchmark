@@ -1,0 +1,16 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "weaving_hall",
+  "parent_id": "weaving_order_graph",
+  "name": "织坊",
+  "description": "织坊作业区",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "ledger_room",
+    "idle_rack",
+    "receipt_desk",
+    "east_passage"
+  ]
+}

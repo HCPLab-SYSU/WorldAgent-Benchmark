@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Make a bundle of grey cloth that has finished dyeing in an actually running vat become wet dyed cloth; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "finish_dye",
+  "kind": "logic",
+  "name": "Make a bundle of grey cloth that has finished dyeing in an actually running vat become wet dyed cloth",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.finish",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "Newly dyed wet cloth"
+  }
+}

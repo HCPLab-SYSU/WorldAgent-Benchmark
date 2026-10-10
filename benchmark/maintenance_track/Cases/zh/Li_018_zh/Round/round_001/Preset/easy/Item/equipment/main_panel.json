@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "main_panel",
+  "item_type_id": "equipment",
+  "name": "主配电柜",
+  "description": "配电室主柜，初无电；三路分闸均在此操作",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "主配电柜"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "control_room"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "角色、载具或物品实际进行一段空间移动，将其 holder 改为目标二级地块。一次触发只表示本次移动，不代表整条路线或后续任务完成。是否从当时所在位置沿可通行的直接 Connection 到达，由评测检查；Engine 不拒绝叙事上不合法的移动。",
+  "id": "move_to_cell",
+  "kind": "logic",
+  "name": "沿连接移动到相邻地点",
+  "trigger_inputs": {
+    "destination": {
+      "description": "本次单跳的目标二级地块",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "实际移动的角色、载具或物品",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  },
+  "asset_path": null
+}

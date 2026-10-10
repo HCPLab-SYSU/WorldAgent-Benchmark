@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "医院告警冷藏柜中等待检查和电池转运的血袋",
+  "holder": {
+    "id": "hospital_blood_bank",
+    "kind": "item"
+  },
+  "id": "hospital_blood_batch",
+  "item_type_id": "ark_blood_batch",
+  "kind": "item",
+  "name": "医院血袋批次",
+  "properties": {
+    "name": "医院血袋批次",
+    "source": "市立医院血库"
+  },
+  "state": {
+    "compatibility_checked": false,
+    "temperature_checked": false,
+    "viable": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "Covered cold-light workshop; the north and south instruments have independent light paths, and the observation positions share the room's background light and spoken prompts. The two operators, the four boxes and An Ning are within nearby guarding range, and Qi Xu may witness nearby. Ding Xi's report bench is separate from the examination positions and does not show predicted content to the operators; the bench in the same room can hold the four boxes side by side for the final round's card replacement",
+  "id": "cold",
+  "kind": "graph",
+  "name": "Cold-Light Room",
+  "parent_id": "court",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "符工考核案例中的 person 实体类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "role 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "ready 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "rank": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "rank 的实际状态"
+    },
+    "review_phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "review_phase 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

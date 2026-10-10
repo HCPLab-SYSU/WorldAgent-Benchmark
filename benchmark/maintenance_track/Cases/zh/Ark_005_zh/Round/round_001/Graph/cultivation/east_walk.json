@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_walk",
+  "parent_id": "cultivation",
+  "name": "东侧检修廊",
+  "description": "东床和育苗储物间之间的检修走廊",
+  "q": 5,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

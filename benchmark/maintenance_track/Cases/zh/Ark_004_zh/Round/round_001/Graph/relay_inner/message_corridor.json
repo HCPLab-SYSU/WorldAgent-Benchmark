@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "message_corridor",
+  "parent_id": "relay_inner",
+  "name": "报务走廊",
+  "description": "连接电报室和密写间的室内通道",
+  "q": 2,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ling",
+  "item_type_id": "person",
+  "name": "翎",
+  "description": "塔台侦察员",
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "properties": {
+    "purpose": "塔台侦察员"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tower"
+  }
+}

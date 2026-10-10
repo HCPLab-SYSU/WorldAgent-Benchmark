@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Stop one specified pump via its independent circuit on the shore shared control console; no subsequent maintenance",
+  "id": "stop_pump",
+  "kind": "logic",
+  "name": "Stop the pump",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The pump being stopped",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.running",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": false
+  }
+}

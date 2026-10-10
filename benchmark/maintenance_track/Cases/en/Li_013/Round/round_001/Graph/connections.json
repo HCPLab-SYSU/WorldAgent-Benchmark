@@ -1,0 +1,215 @@
+{
+  "connections": {
+    "base_camp_camp_lane": {
+      "a_id": "base_camp",
+      "b_id": "camp_lane",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "base_camp_camp_lane",
+      "name": "base_camp to camp_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "base_camp_store_pad": {
+      "a_id": "base_camp",
+      "b_id": "store_pad",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "base_camp_store_pad",
+      "name": "base_camp to store_pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_lane_creek_path": {
+      "a_id": "camp_lane",
+      "b_id": "creek_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "camp_lane_creek_path",
+      "name": "camp_lane to creek_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_lane_forward_camp": {
+      "a_id": "camp_lane",
+      "b_id": "forward_camp",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "camp_lane_forward_camp",
+      "name": "camp_lane to forward_camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_lane_tent_pad": {
+      "a_id": "camp_lane",
+      "b_id": "tent_pad",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "camp_lane_tent_pad",
+      "name": "camp_lane to tent_pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "creek_path_creek_side": {
+      "a_id": "creek_path",
+      "b_id": "creek_side",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "creek_path_creek_side",
+      "name": "creek_path to creek_side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "forward_camp_snow_pit": {
+      "a_id": "forward_camp",
+      "b_id": "snow_pit",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "forward_camp_snow_pit",
+      "name": "forward_camp to snow_pit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "forward_camp_valley_lane": {
+      "a_id": "forward_camp",
+      "b_id": "valley_lane",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "forward_camp_valley_lane",
+      "name": "forward_camp to valley_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "forward_camp_wall_site": {
+      "a_id": "forward_camp",
+      "b_id": "wall_site",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "forward_camp_wall_site",
+      "name": "forward_camp to wall_site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slope_path_south_slope": {
+      "a_id": "slope_path",
+      "b_id": "south_slope",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "slope_path_south_slope",
+      "name": "slope_path to south_slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "snow_pit_slope_path": {
+      "a_id": "snow_pit",
+      "b_id": "slope_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "snow_pit_slope_path",
+      "name": "snow_pit to slope_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_slope_valley_mouth": {
+      "a_id": "south_slope",
+      "b_id": "valley_mouth",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "south_slope_valley_mouth",
+      "name": "south_slope to valley_mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tent_pad_snow_pit": {
+      "a_id": "tent_pad",
+      "b_id": "snow_pit",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "tent_pad_snow_pit",
+      "name": "tent_pad to snow_pit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tent_pad_weather_post": {
+      "a_id": "tent_pad",
+      "b_id": "weather_post",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "tent_pad_weather_post",
+      "name": "tent_pad to weather_post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "valley_lane_valley_mouth": {
+      "a_id": "valley_lane",
+      "b_id": "valley_mouth",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "valley_lane_valley_mouth",
+      "name": "valley_lane to valley_mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "weather_post_base_camp": {
+      "a_id": "weather_post",
+      "b_id": "base_camp",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "weather_post_base_camp",
+      "name": "weather_post to base_camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "frostbelt_graph",
+  "type": "graph_connections"
+}

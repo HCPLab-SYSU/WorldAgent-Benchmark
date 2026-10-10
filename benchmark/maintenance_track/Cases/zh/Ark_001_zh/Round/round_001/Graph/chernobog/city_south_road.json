@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "医院南侧的环城道路，未规定角色必须取此路线。",
+  "id": "city_south_road",
+  "kind": "graph",
+  "name": "南部环城路",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

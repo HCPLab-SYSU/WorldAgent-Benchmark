@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/keys.json",
+  "description": "One original warehouse key left at the tally office; does not stand in for the second key whose whereabouts are pending",
+  "holder": {
+    "id": "tally_office",
+    "kind": "second_level_graph"
+  },
+  "id": "remaining_key",
+  "item_type_id": "goods",
+  "kind": "item",
+  "name": "Original Key Left at the Tally Office",
+  "properties": {
+    "name": "Original Key Left at the Tally Office",
+    "unit": "key"
+  },
+  "state": {
+    "amount": 1,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "type": "item_instance"
+}

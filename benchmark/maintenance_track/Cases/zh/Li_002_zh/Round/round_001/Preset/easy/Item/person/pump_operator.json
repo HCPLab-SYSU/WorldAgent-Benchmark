@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "pump_operator",
+  "item_type_id": "person",
+  "name": "驻泵房操作员",
+  "description": "驻泵房操作员，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pump_house"
+  },
+  "properties": {
+    "name": "驻泵房操作员",
+    "role": "驻泵房操作员"
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

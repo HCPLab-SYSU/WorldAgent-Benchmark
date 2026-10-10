@@ -1,0 +1,30 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#C7D3CF",
+  "priority": 74,
+  "state_overlays": [
+    {
+      "field": "certified",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "stable",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "alarm",
+      "equals": true,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "alarm",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}
+

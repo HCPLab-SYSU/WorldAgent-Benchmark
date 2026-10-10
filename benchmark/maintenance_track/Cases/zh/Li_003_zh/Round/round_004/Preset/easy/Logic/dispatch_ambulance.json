@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "dispatch_ambulance",
+  "name": "救护车实际发车",
+  "description": "已载入两名伤员后发车，不代替沿路送抵医院",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一状态变化的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "送医行驶中"
+  }
+}

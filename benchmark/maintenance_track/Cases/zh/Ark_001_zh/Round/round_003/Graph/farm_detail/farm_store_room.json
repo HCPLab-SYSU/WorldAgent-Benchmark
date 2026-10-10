@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "入口旁的储物空间，物品仍以 Item 为准。",
+  "id": "farm_store_room",
+  "kind": "graph",
+  "name": "农业站储物室",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

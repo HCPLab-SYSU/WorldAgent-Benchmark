@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gauge_room",
+  "parent_id": "machine_shop",
+  "name": "计量室",
+  "description": "恒温和量块比对的封闭房间",
+  "q": 1,
+  "r": 2,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

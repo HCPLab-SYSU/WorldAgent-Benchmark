@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Confirm the sunken-wagon remains; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "mark_sunk",
+  "kind": "logic",
+  "name": "Confirm the sunken-wagon remains",
+  "trigger_inputs": {
+    "target": {
+      "description": "the single real object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "sunk"
+  }
+}

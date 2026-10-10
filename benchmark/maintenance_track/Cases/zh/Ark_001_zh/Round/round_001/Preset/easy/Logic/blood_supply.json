@@ -1,0 +1,26 @@
+{
+  "description": "医疗组将已经位于急诊的便携血库投入供血；这里只启用供血，运输须有其他实际holder写入。",
+  "id": "blood_supply",
+  "kind": "logic",
+  "name": "便携血库投入供血",
+  "trigger_inputs": {
+    "blood": {
+      "description": "实际启用的便携血库",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "执行供血支援的医疗组",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

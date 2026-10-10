@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Solid perimeter wall of the compound",
+  "id": "wall_d",
+  "kind": "graph",
+  "name": "West wall IV",
+  "parent_id": "hall",
+  "q": -4,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The road shoulder outside the temporary post; no new city-entry passage is to be built.",
+  "id": "lg_outer_west_shoulder",
+  "kind": "graph",
+  "name": "Road shoulder west of the city, outside the city",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

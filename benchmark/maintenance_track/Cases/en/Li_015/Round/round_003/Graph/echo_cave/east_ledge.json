@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the crevasse east bank",
+  "id": "east_ledge",
+  "kind": "graph",
+  "name": "Crevasse East Bank",
+  "parent_id": "echo_cave",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

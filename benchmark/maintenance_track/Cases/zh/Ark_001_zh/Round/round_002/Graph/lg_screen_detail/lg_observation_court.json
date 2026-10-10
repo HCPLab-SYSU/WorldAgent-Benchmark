@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "常规观察区外侧院地，不新增病人转移要求。",
+  "id": "lg_observation_court",
+  "kind": "graph",
+  "name": "观察区外院",
+  "parent_id": "lg_screen_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

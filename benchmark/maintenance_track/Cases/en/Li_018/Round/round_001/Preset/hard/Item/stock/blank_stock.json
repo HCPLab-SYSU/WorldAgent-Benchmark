@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Material-yard stock initially holds ten pieces; the first and second pieces consume one each, and this batch draws two then returns one",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "blank_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Blank stock",
+  "properties": {
+    "name": "Blank stock"
+  },
+  "state": {
+    "amount": 10
+  },
+  "type": "item_instance"
+}

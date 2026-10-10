@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cash_box",
+  "item_type_id": "money",
+  "name": "银钱柜",
+  "description": "银钱柜；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "银钱柜"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "counter"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

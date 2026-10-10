@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Passage from the purification room to the east pillar",
+  "id": "east_approach",
+  "kind": "graph",
+  "name": "East Pillar Approach",
+  "parent_id": "rune_hall",
+  "q": 8,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

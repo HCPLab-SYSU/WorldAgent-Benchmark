@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "cell_size": 3.0,
+  "description": "a loop of walkways inside the wall, open ground beside the clock, and impassable pond and flowerbeds; cell size 3 m",
+  "id": "garden",
+  "kind": "graph",
+  "name": "Clock Court",
+  "parent_id": "thirteenth_chime",
+  "second_level_graph_ids": [
+    "north_entry",
+    "north_path",
+    "courtyard",
+    "tower_approach",
+    "east_path",
+    "east_turn",
+    "pond",
+    "pond_reed",
+    "garden_east_wall",
+    "south_path",
+    "south_gate",
+    "west_path",
+    "west_turn",
+    "west_gate",
+    "northwest_path",
+    "flowerbed",
+    "drain",
+    "southwest_bench",
+    "south_bed"
+  ],
+  "type": "first_level_graph_meta"
+}

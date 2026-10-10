@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "qiaomai",
+  "item_type_id": "person",
+  "name": "乔麦",
+  "description": "剧院木工与机关检修操作员",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "role": "木工"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lower"
+  }
+}

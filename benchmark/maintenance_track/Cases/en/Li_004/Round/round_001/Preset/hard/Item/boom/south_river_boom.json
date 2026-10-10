@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "South Line River Boom; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "south_boom",
+    "kind": "second_level_graph"
+  },
+  "id": "south_river_boom",
+  "item_type_id": "boom",
+  "kind": "item",
+  "name": "South Line River Boom",
+  "properties": {
+    "name": "South Line River Boom"
+  },
+  "state": {
+    "status": "not_set"
+  },
+  "type": "item_instance"
+}

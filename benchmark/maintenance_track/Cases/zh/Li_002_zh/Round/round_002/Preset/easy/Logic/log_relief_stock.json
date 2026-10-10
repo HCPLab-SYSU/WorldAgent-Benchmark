@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_relief_stock",
+  "name": "接收补给入库",
+  "description": "补给批次实到安置院后，库存增加与批次结清分别独立触发，不代替运达或配发",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "单次写入的库存或批次"
+    },
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "按本次实际收付后的余额，非任意数字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.quantity",
+    "value": "$quantity"
+  }
+}

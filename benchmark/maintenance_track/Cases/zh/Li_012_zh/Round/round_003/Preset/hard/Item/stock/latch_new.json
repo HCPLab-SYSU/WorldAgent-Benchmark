@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "latch_new",
+  "item_type_id": "stock",
+  "name": "新门闩铁件",
+  "description": "新门闩铁件；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "新门闩铁件"
+  },
+  "state": {
+    "quantity": 0,
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "forge"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

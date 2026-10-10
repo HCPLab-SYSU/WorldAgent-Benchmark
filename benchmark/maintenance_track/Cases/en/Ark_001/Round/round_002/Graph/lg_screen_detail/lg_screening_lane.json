@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Locations of the actual recheck, medical support, and reagent delivery.",
+  "id": "lg_screening_lane",
+  "kind": "graph",
+  "name": "Screening corridor",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "screening",
+  "type": "second_level_graph_meta"
+}

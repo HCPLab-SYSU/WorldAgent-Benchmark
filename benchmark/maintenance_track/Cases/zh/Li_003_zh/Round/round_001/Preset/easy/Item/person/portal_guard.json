@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "portal_guard",
+  "item_type_id": "person",
+  "name": "洞口警戒员",
+  "description": "洞口警戒员；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "portal_gate"
+  },
+  "properties": {
+    "name": "洞口警戒员",
+    "role": "洞口警戒员",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

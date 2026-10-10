@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Secure the East Abutment support while deck stabilization is in progress; single-field write to state.secured",
+  "id": "secure_east_support",
+  "kind": "logic",
+  "name": "Secure the East Abutment support while deck stabilization is in progress",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "support": {
+      "description": "the support provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "worker": {
+      "description": "the worker provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$support",
+    "target_kind": "item",
+    "value": true
+  }
+}

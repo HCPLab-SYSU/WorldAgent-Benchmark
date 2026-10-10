@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "check_seal",
+  "name": "核验样本封线",
+  "description": "对一只盒子的封线与送展识别说明进行核验，记录封线连续性；不打开盒或认定配方",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际检查者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "受检的一只盒"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.seal_checked",
+    "value": true
+  }
+}

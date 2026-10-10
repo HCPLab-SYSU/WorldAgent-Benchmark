@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "A character or an unspecified number of people in the same position; status is the queue, physiological, or action state.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark1_actor",
+  "kind": "item",
+  "name": "Scene actor",
+  "properties": {
+    "name": {
+      "description": "Object name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "Identity and state meaning",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "The object's currently inspectable state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

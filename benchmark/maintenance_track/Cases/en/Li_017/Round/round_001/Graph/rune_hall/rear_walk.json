@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Rear passage from the work area to the formation yard",
+  "id": "rear_walk",
+  "kind": "graph",
+  "name": "Rear Walk",
+  "parent_id": "rune_hall",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

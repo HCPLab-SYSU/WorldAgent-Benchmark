@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "parley_tent",
+  "parent_id": "grey_ford",
+  "name": "谈判帐空地",
+  "description": "粮仓旁空地，需实际搭帐才可使用",
+  "q": 6,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

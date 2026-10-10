@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "description": "Second blank awaiting issue at the material yard; its identity corresponds to one of the nine then-remaining unused-stock pieces, no extra quantity is created, and after issue the master technician must physically take and transport it; rework and measurement thereafter all concern this same piece",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "second_piece",
+  "item_type_id": "workpiece",
+  "kind": "item",
+  "name": "Second trial-cut workpiece",
+  "properties": {
+    "name": "Second trial-cut workpiece"
+  },
+  "state": {
+    "inspected": false,
+    "stage": "raw",
+    "temperature": "ambient"
+  },
+  "type": "item_instance"
+}

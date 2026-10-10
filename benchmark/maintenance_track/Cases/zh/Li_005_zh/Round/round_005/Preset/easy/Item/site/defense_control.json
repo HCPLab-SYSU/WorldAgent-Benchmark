@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "defense_control",
+  "item_type_id": "site",
+  "name": "城防接管指挥台",
+  "description": "城防接管指挥台；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "城防接管指挥台"
+  },
+  "state": {
+    "status": "守军管领"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mustering_court"
+  }
+}

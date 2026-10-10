@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "relocate_person",
+  "name": "Personnel Relocation",
+  "description": "A person completes a single move to an adjacent cell or across an open Connection they can currently enter; this changes only the person's position, and carried items keep their existing holder relationships.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person whose position changes"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "next location reached along a currently enterable adjacent cell or open Connection"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

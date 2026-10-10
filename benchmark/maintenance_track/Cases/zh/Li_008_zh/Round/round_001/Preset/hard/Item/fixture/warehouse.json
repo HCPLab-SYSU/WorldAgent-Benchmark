@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "warehouse",
+  "item_type_id": "fixture",
+  "name": "货栈监管设施",
+  "description": "货栈建筑固定在内区；监管手续在前门外办理，custodian改变不移动建筑",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "货栈监管设施",
+    "capacity": 12
+  },
+  "state": {
+    "custodian": "cargo_owner",
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stack_inner"
+  }
+}

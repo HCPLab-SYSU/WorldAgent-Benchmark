@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "早市北侧的城内街道，不另通城外绕行小路。",
+  "id": "lg_market_backstreet",
+  "kind": "graph",
+  "name": "早市北侧街道",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

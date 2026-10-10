@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Guide Hut's real spatial cell",
+  "id": "guide_hut",
+  "kind": "graph",
+  "name": "Guide Hut",
+  "parent_id": "caravan_camp",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The medical operator arranges isolation observation for this round's feverish Infected already moved into the isolation area; the location is based on holder",
+  "id": "assign_isolation_care",
+  "kind": "logic",
+  "name": "Arrange isolation observation",
+  "trigger_inputs": {
+    "medic": {
+      "description": "medical operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "This round's feverish individuals",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "isolation observation"
+  }
+}

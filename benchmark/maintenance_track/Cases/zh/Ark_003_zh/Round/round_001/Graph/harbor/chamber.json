@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "chamber",
+  "parent_id": "harbor",
+  "name": "闸室",
+  "description": "潮尺与泄水平衡阀本体位于水中，阀门手轮设在岸上双泵共控室；人员无需下水操作",
+  "q": 0,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

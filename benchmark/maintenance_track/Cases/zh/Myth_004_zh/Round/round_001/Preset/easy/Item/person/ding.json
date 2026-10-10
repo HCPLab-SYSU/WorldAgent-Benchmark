@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ding",
+  "item_type_id": "person",
+  "name": "丁溪",
+  "description": "记录员，初始在接收台",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reception"
+  }
+}

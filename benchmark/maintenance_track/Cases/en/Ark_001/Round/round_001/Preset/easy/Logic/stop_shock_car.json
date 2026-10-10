@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The modified truck stops moving after reaching the Central Avenue intersection.",
+  "id": "stop_shock_car",
+  "kind": "logic",
+  "name": "Assault squad truck stops at the intersection",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "shock_car",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The inner stairway provides architectural background; the scout is not required to climb.",
+  "id": "barn_loft_landing",
+  "kind": "graph",
+  "name": "Barn inner stairway",
+  "parent_id": "barn_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

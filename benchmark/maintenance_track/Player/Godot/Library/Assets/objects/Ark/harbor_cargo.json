@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#82CABF",
+  "priority": 48,
+  "state_overlays": [
+    {
+      "field": "wet",
+      "equals": true,
+      "icon": "Assets/icons/Ark/damaged.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "accepted",
+      "equals": true,
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "restore_drawer",
+  "name": "将检查后的抽屉推回原位",
+  "description": "将检查后的抽屉推回原位；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实施者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一目标对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "closed"
+  },
+  "asset_path": null
+}

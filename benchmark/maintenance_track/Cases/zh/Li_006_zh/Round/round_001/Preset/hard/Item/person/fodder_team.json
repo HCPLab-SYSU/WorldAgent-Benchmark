@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fodder_team",
+  "item_type_id": "person",
+  "name": "备料队",
+  "description": "备料队；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "备料队"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mule_stable"
+  }
+}

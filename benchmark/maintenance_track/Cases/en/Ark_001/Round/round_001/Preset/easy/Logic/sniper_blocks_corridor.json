@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The sniper in the clock tower uses firepower to blockade the middle section of the Central Avenue evacuation corridor.",
+  "id": "sniper_blocks_corridor",
+  "kind": "logic",
+  "name": "Sniper fire blockades the corridor",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "evac_corridor",
+    "target_kind": "item",
+    "value": "blocked_by_sniper"
+  }
+}

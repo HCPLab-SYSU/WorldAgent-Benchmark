@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relief_batch",
+  "item_type_id": "material_batch",
+  "name": "粮水补给批次",
+  "description": "粮水补给批次，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "patrol_post"
+  },
+  "properties": {
+    "name": "粮水补给批次",
+    "category": "粮水补给批次"
+  },
+  "state": {
+    "quantity": 176,
+    "unit": "份"
+  }
+}

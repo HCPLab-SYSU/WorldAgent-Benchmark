@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Open fire of the south lane residence",
+  "holder": {
+    "id": "residence_south",
+    "kind": "second_level_graph"
+  },
+  "id": "house_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "South lane residence open fire",
+  "properties": {
+    "category": "hazard",
+    "name": "South lane residence open fire"
+  },
+  "state": {
+    "count": 1,
+    "status": "not burning"
+  },
+  "type": "item_instance"
+}

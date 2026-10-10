@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "筛查通道旁的医疗准备空间，不预置试剂已补足。",
+  "id": "lg_screen_medical_store",
+  "kind": "graph",
+  "name": "筛查医疗准备间",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

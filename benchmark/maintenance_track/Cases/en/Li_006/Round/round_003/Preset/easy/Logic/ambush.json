@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Ambushers launch the attack; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "ambush",
+  "kind": "logic",
+  "name": "Ambushers launch the attack",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the agent already at the real operation point before the trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the single real object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "attacking"
+  }
+}

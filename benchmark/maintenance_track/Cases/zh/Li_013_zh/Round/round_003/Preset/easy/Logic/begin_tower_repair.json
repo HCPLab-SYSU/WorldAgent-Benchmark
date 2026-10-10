@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_tower_repair",
+  "name": "在已清雪塔基开始修复作业",
+  "description": "在已清雪塔基开始修复作业；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际维修者"
+    },
+    "tower": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "待维修的信号塔"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

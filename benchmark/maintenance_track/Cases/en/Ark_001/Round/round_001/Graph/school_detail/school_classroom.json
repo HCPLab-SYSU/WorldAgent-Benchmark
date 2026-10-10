@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The spot where students in the corridor are organized to return.",
+  "id": "school_classroom",
+  "kind": "graph",
+  "name": "School classroom",
+  "parent_id": "school_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "classroom",
+  "type": "second_level_graph_meta"
+}

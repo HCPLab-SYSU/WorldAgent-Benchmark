@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "A vanguard operator actually deploys alternating cover at the alley entrance, bringing the covering position into operational state; any attempt to guide civilians toward the hospital has a separate real trigger and does not automatically move civilians.",
+  "id": "start_cover",
+  "kind": "logic",
+  "name": "Vanguard operator alternating cover",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "street_cover",
+    "target_kind": "item",
+    "value": true
+  }
+}

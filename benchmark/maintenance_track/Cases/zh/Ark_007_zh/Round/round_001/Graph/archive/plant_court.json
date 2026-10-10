@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "plant_court",
+  "parent_id": "archive",
+  "name": "设备后坪",
+  "description": "冷藏设备侧的日常维护场地",
+  "q": -1,
+  "r": 2,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

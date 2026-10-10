@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "blacksmith; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "smith",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "blacksmith",
+  "properties": {
+    "name": "blacksmith"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

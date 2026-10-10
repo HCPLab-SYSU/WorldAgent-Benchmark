@@ -1,0 +1,41 @@
+{
+  "asset_path": null,
+  "description": "One observer observes the designated actual objects from an explicit viewpoint and records this sighting on an independent observation sheet; does not borrow another person's observation to fill this viewpoint's blind spot, or make a historical-responsibility inference.",
+  "id": "observe_view",
+  "kind": "logic",
+  "name": "Leave an independent viewpoint observation",
+  "trigger_inputs": {
+    "document": {
+      "description": "this round's independent observation sheet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation": {
+      "description": "the phenomena actually visible from that viewpoint",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "observer": {
+      "description": "independent observer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subjects": {
+      "description": "the actual objects involved in this observation",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "viewpoint": {
+      "description": "actual observation viewpoint",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "$observation"
+  }
+}

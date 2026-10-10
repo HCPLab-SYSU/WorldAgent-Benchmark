@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_patient",
+  "name": "观察患者",
+  "description": "医护观察指定患者当时的表现；本次不登记病历结论。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被观察的患者"
+    }
+  },
+  "write": null
+}

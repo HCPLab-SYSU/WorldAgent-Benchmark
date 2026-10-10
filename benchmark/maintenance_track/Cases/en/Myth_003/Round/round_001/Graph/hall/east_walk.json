@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Continuously covered east walking segment",
+  "id": "east_walk",
+  "kind": "graph",
+  "name": "East courtyard cloister",
+  "parent_id": "hall",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

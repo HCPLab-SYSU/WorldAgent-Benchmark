@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "The actual space cell of the archive room",
+  "id": "archive_room",
+  "kind": "graph",
+  "name": "Archive Room",
+  "parent_id": "willow_manor",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

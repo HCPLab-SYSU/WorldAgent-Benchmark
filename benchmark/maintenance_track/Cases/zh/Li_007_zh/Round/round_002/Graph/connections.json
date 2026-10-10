@@ -1,0 +1,76 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "moor_graph",
+  "connections": {
+    "row_back": {
+      "id": "row_back",
+      "a_id": "servant_row",
+      "b_id": "back_lane",
+      "form": "road",
+      "name": "仆舍后路",
+      "description": "足迹连续经过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "back_side": {
+      "id": "back_side",
+      "a_id": "back_lane",
+      "b_id": "side_gate",
+      "form": "road",
+      "name": "侧门泥地弯道",
+      "description": "沿围墙到门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "row_side": {
+      "id": "row_side",
+      "a_id": "servant_row",
+      "b_id": "side_gate",
+      "form": "road",
+      "name": "仆舍侧路",
+      "description": "服务院另一条支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lodge_side": {
+      "id": "lodge_side",
+      "a_id": "lodge_gate",
+      "b_id": "side_gate",
+      "form": "door",
+      "name": "门房侧门洞",
+      "description": "门闩控制这一门洞；夜间自由出入经此",
+      "tags": [
+        "night_access"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_wall": {
+      "id": "side_wall",
+      "a_id": "side_gate",
+      "b_id": "west_wall",
+      "form": "border",
+      "name": "侧门墙沿",
+      "description": "墙体不通行",
+      "tags": [
+        "solid_wall"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

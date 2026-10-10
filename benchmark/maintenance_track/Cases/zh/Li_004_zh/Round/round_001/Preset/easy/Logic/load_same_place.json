@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "load_same_place",
+  "name": "同地装载",
+  "description": "对象和承载人/队伍/筏舟/担架同格，且类型允许才装载一个对象，不含搬运",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "单个装载对象"
+    },
+    "carrier": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同位置且类型允许的直接承载实体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$carrier"
+    }
+  }
+}

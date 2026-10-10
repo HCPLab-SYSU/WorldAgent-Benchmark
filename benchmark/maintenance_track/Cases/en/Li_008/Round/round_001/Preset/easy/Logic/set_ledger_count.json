@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Write the ledger's current count based on the actual tally; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "set_ledger_count",
+  "kind": "logic",
+  "name": "Write the ledger's current count based on the actual tally",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The final value of this single field",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.count",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

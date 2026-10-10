@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "工程组携行的绝缘防护工具",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "insulating_gloves",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "绝缘手套",
+  "properties": {
+    "function": "工程组携行的绝缘防护工具",
+    "name": "绝缘手套"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

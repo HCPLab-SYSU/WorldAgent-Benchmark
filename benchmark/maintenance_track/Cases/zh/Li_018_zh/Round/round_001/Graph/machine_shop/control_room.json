@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "control_room",
+  "parent_id": "machine_shop",
+  "name": "配电室",
+  "description": "主柜及三路配电开关集中操作点，量具柜所在房间，泵合闸可在此远控",
+  "q": 1,
+  "r": 1,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

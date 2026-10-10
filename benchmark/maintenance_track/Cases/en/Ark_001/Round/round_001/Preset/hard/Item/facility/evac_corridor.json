@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Usability of the evacuation corridor; partly_open means only half cleared, fully_open means fully open",
+  "holder": {
+    "id": "street_mid",
+    "kind": "second_level_graph"
+  },
+  "id": "evac_corridor",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Central Avenue evacuation corridor",
+  "properties": {
+    "name": "Central Avenue evacuation corridor",
+    "purpose": "Usability of the evacuation corridor; partly_open means only half cleared, fully_open means fully open"
+  },
+  "state": {
+    "operational": true,
+    "status": "Not open"
+  },
+  "type": "item_instance"
+}

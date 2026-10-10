@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json",
+  "description": "Facility fixed in the dock cell, used to hoist items onto the boat and record whether it is occupied",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "dock_hoist",
+  "kind": "item",
+  "name": "Dock rope hoist",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the facility",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "occupied": {
+      "description": "Whether the rope hoist is still carrying an object awaiting transfer",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

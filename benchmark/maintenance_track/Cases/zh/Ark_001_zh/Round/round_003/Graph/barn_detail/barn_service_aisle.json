@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "谷仓内侧的南部过道，不新增痕迹发现。",
+  "id": "barn_service_aisle",
+  "kind": "graph",
+  "name": "谷仓南侧过道",
+  "parent_id": "barn_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

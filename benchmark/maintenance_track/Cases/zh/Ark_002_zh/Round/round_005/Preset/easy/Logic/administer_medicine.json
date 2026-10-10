@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "administer_medicine",
+  "name": "用药治疗",
+  "description": "医师使用指定批次给患者完成本次治疗，记录实际治疗药源；不同时宣告康复。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接受治疗的患者"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际用于本次治疗的批次"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.treatment_source",
+    "value": "$batch"
+  }
+}

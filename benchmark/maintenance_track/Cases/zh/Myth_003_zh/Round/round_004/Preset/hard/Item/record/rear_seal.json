@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rear_seal",
+  "item_type_id": "record",
+  "name": "后门防拆封条",
+  "description": "固定于内室后门 inner_rear_sealed 的 duty 一侧、十七点贴封且未更换的原封条，不能摘下携走仍称原封完整；在值勤档案间原位检查即可，毋须开门进入 inner_archive。内室北侧 wall_r 为不可开启的固定玻璃窗。",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "后门原封条",
+    "sealed": true,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "duty"
+  }
+}

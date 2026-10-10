@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A student team that has actually arrived in the slum uses the name notes handed over by the self-governance group and held by the team to carry out a search for missing students. This trigger records the real search operation, not a search report; it does not move personnel and does not claim that students have been found or brought back; departure for the search must be supported by an actual holder write.",
+  "id": "start_missing_search",
+  "kind": "logic",
+  "name": "Conduct a missing-student search by the names on the notes",
+  "trigger_inputs": {
+    "name_list": {
+      "description": "Name notes of two missing students actually held by this team and used for the search",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "A student team that has actually entered the slum to conduct the search",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

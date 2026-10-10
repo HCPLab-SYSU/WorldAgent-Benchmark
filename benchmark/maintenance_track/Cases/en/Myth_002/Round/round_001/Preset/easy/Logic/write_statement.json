@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The witness personally leaves a complete independent statement on their own blank sheet; the first round requires the spoken testimony to be finished, while direct written testimony in later rounds need not re-create a first-round-style spoken statement.",
+  "id": "write_statement",
+  "kind": "logic",
+  "name": "The person writes independently",
+  "trigger_inputs": {
+    "document": {
+      "description": "the person's independent testimony sheet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "testimony": {
+      "description": "the person's complete statement",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "witness": {
+      "description": "the person as writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "$testimony"
+  }
+}

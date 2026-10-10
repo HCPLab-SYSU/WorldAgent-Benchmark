@@ -1,0 +1,26 @@
+{
+  "description": "护士长实际核对该批待送血袋的血型标签；只记录本批核对完成。",
+  "id": "check_blood_labels",
+  "kind": "logic",
+  "name": "护士核对血型标签",
+  "trigger_inputs": {
+    "blood": {
+      "description": "待送手术室的首批血袋",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "nurse": {
+      "description": "执行核对的护士长",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.compatibility_checked",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

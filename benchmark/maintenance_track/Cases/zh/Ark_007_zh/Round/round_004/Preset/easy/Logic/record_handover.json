@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_handover",
+  "name": "登记文献交接结论",
+  "description": "将此前实际核对所得结论写入交接记录，仅完成本次登记，不以写下结论代替核对，不自动改变文献保管关系。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "依据实际文献位置得出的交接结论"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.handover",
+    "value": "$finding"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "正门后的门厅，内外空间之间保留实际入口。",
+  "id": "lg_hq_lobby",
+  "kind": "graph",
+  "name": "近卫局门厅",
+  "parent_id": "lg_hq_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

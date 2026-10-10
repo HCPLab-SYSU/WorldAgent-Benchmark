@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hospital_channel",
+  "parent_id": "harbor",
+  "name": "医院进港水面",
+  "description": "浮码头之前的最后一段航道",
+  "q": 4,
+  "r": -1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

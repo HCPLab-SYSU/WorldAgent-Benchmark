@@ -1,0 +1,21 @@
+{
+  "description": "将筛查点旁旧货仓布置成临时隔离设施，实际改变设施用途状态；人员移入单独由 holder 写入",
+  "id": "establish_quarantine_warehouse",
+  "kind": "logic",
+  "name": "启用旧货仓隔离区",
+  "trigger_inputs": {
+    "medic": {
+      "description": "组织隔离处置的医疗干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "quarantine_warehouse",
+    "target_kind": "item",
+    "value": "isolation_active"
+  },
+  "asset_path": null
+}

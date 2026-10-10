@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_germination",
+  "name": "结束苗盘本次萌发阶段",
+  "description": "原苗盘本次萌发完成，只将该盘当前阶段写为完成，不自动生成幼苗、不代替幼苗长出记录、苗检或收取。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次萌发完成的原苗盘"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "completed"
+  }
+}

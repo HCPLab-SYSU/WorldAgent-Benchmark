@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the well sealing state into the well; a single write to state.status",
+  "id": "seal_well",
+  "kind": "logic",
+  "name": "register well sealing",
+  "trigger_inputs": {
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "well": {
+      "description": "the well provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$well",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

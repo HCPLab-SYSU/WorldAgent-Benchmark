@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "The City Hospital blood bank refrigerator, whose alarm light lit up due to power fluctuations in the Industrial Zone",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_blood_bank",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Hospital blood bank",
+  "properties": {
+    "function": "Blood storage and supply",
+    "name": "Hospital blood bank"
+  },
+  "state": {
+    "active": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gate_original",
+  "item_type_id": "paper",
+  "name": "街栅夜闭原录",
+  "description": "街栅夜闭原录；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "街栅夜闭原录",
+    "source_text": "潮夜子时外街栅已闭，栈巷通泊位的内路仍通"
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "row_gate"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "consume processing material; one trigger writes only one target field",
+  "id": "consume_raw_material",
+  "kind": "logic",
+  "name": "consume processing material",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "remaining amount after this processing consumption",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

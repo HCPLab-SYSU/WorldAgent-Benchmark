@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "学校西南方向的居民院落，不增加搜查或救援目标。",
+  "id": "city_southwest_housing",
+  "kind": "graph",
+  "name": "西南居民院落",
+  "parent_id": "chernobog",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

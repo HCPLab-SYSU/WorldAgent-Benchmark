@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gauge_up",
+  "parent_id": "levee_line",
+  "name": "上游水尺岸台",
+  "description": "可站立读取上游水尺的岸侧平台",
+  "q": 4,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The issuer actually issues an action order or authorization to the executor specified in the command content; only the transmission of the command is recorded, without automatic execution.",
+  "id": "issue_order",
+  "kind": "logic",
+  "name": "Issue a clear order or authorization",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

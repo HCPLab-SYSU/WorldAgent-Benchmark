@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_clamp",
+  "item_type_id": "facility",
+  "name": "西轮轨夹",
+  "description": "帕恩负责的独立轮轨夹",
+  "asset_path": "Assets/objects/Ark/rail_clamp.json",
+  "properties": {
+    "purpose": "帕恩负责的独立轮轨夹"
+  },
+  "state": {
+    "inspection": null,
+    "power": "off",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 0,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": null,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "switch"
+  }
+}

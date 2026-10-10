@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "经理办公室后方的内部通道。",
+  "id": "west_office_corridor",
+  "kind": "graph",
+  "name": "办公区后走廊",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

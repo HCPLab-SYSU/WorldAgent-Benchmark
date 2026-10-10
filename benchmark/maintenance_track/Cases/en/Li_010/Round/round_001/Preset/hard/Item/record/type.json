@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "record entity type in the Granite Reach Station case",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "record",
+  "properties": {
+    "category": {
+      "description": "fixed description field of category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "current state of content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "final_balances": {
+      "description": "an independent frozen column for the general ledger year-end balance; empty for non-ledger records",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

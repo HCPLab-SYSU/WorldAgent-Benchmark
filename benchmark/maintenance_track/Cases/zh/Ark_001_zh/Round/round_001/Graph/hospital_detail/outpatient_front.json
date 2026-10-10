@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "保安引导私家车停放的位置，不占用急诊通道。",
+  "id": "outpatient_front",
+  "kind": "graph",
+  "name": "门诊楼前停车区",
+  "parent_id": "hospital_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "parking",
+  "type": "second_level_graph_meta"
+}

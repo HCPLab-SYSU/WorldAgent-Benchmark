@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "material yard entrance; the physical object is located in this cell",
+  "id": "yard_lane",
+  "kind": "graph",
+  "name": "material yard entrance",
+  "parent_id": "storm_inn",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "市场与喷泉之间的东南侧地面，不预置人群疏散方向。",
+  "id": "square_east_market",
+  "kind": "graph",
+  "name": "市场东南铺地",
+  "parent_id": "square_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

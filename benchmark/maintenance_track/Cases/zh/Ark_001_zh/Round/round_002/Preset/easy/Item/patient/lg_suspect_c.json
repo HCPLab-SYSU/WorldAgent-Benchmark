@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "本轮三名试图混入者之一，不预设其检测结论或放行结局",
+  "holder": {
+    "id": "lg_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_suspect_c",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "北入口疑似者丙",
+  "properties": {
+    "name": "北入口疑似者丙",
+    "role": "疑似入城者"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "unassessed",
+    "screening": "untested"
+  },
+  "type": "item_instance"
+}

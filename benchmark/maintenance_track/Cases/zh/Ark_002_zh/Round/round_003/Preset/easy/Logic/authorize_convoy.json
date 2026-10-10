@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "authorize_convoy",
+  "name": "启用接力通行",
+  "description": "调度员使接力通行通知生效。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存通行安排的电台"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.convoy",
+    "value": true
+  }
+}

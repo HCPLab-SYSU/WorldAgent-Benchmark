@@ -1,0 +1,553 @@
+{
+  "connections": {
+    "back_lane__back_gate": {
+      "a_id": "back_lane",
+      "b_id": "back_gate",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "back_lane__back_gate",
+      "name": "back_lane to back_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "back_lane__patrol_start": {
+      "a_id": "back_lane",
+      "b_id": "patrol_start",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "back_lane__patrol_start",
+      "name": "back_lane to patrol_start",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "back_search_entry": {
+      "a_id": "back_gate",
+      "b_id": "back_inner",
+      "description": "adjacent passage within the region",
+      "form": "gate",
+      "id": "back_search_entry",
+      "name": "back_gate to back_inner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "berth_row__crane_lane": {
+      "a_id": "berth_row",
+      "b_id": "crane_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "berth_row__crane_lane",
+      "name": "berth_row to crane_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "berth_row__gauge_lane": {
+      "a_id": "berth_row",
+      "b_id": "gauge_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "berth_row__gauge_lane",
+      "name": "berth_row to gauge_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "berth_row__plank_way": {
+      "a_id": "berth_row",
+      "b_id": "plank_way",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "berth_row__plank_way",
+      "name": "berth_row to plank_way",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crane_deck__mooring_stones": {
+      "a_id": "crane_deck",
+      "b_id": "mooring_stones",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "crane_deck__mooring_stones",
+      "name": "crane_deck to mooring_stones",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crane_lane__crane_deck": {
+      "a_id": "crane_lane",
+      "b_id": "crane_deck",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "crane_lane__crane_deck",
+      "name": "crane_lane to crane_deck",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "evidence_entry__evidence_room": {
+      "a_id": "evidence_entry",
+      "b_id": "evidence_room",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "evidence_entry__evidence_room",
+      "name": "evidence_entry to evidence_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "fish_lane__fish_stalls": {
+      "a_id": "fish_lane",
+      "b_id": "fish_stalls",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "fish_lane__fish_stalls",
+      "name": "fish_lane to fish_stalls",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "fish_stalls__gate_lane": {
+      "a_id": "fish_stalls",
+      "b_id": "gate_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "fish_stalls__gate_lane",
+      "name": "fish_stalls to gate_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_out_lane__stack_alley": {
+      "a_id": "front_out_lane",
+      "b_id": "stack_alley",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "front_out_lane__stack_alley",
+      "name": "front_out_lane to stack_alley",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_quay_lane__quay_lane": {
+      "a_id": "front_quay_lane",
+      "b_id": "quay_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "front_quay_lane__quay_lane",
+      "name": "front_quay_lane to quay_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_search_entry": {
+      "a_id": "seal_door",
+      "b_id": "inner_entry",
+      "description": "adjacent passage within the region",
+      "form": "gate",
+      "id": "front_search_entry",
+      "name": "seal_door to inner_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_house__yamen_post": {
+      "a_id": "gate_house",
+      "b_id": "yamen_post",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "gate_house__yamen_post",
+      "name": "gate_house to yamen_post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_lane__gate_house": {
+      "a_id": "gate_lane",
+      "b_id": "gate_house",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "gate_lane__gate_house",
+      "name": "gate_lane to gate_house",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gauge_lane__tide_gauge": {
+      "a_id": "gauge_lane",
+      "b_id": "tide_gauge",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "gauge_lane__tide_gauge",
+      "name": "gauge_lane to tide_gauge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_entry__stack_inner": {
+      "a_id": "inner_entry",
+      "b_id": "stack_inner",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "inner_entry__stack_inner",
+      "name": "inner_entry to stack_inner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "justice_entry__evidence_entry": {
+      "a_id": "justice_entry",
+      "b_id": "evidence_entry",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "justice_entry__evidence_entry",
+      "name": "justice_entry to evidence_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lantern_post__office_road": {
+      "a_id": "lantern_post",
+      "b_id": "office_road",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "lantern_post__office_road",
+      "name": "lantern_post to office_road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_beat__night_mid": {
+      "a_id": "night_beat",
+      "b_id": "night_mid",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "night_beat__night_mid",
+      "name": "night_beat to night_mid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_mid__watch_nook": {
+      "a_id": "night_mid",
+      "b_id": "watch_nook",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "night_mid__watch_nook",
+      "name": "night_mid to watch_nook",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "office_entry__tally_office": {
+      "a_id": "office_entry",
+      "b_id": "tally_office",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "office_entry__tally_office",
+      "name": "office_entry to tally_office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "office_road__yamen_post": {
+      "a_id": "office_road",
+      "b_id": "yamen_post",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "office_road__yamen_post",
+      "name": "office_road to yamen_post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outer_mid__back_lane": {
+      "a_id": "outer_mid",
+      "b_id": "back_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "outer_mid__back_lane",
+      "name": "outer_mid to back_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "patrol_start__night_beat": {
+      "a_id": "patrol_start",
+      "b_id": "night_beat",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "patrol_start__night_beat",
+      "name": "patrol_start to night_beat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quay_lane__berth_row": {
+      "a_id": "quay_lane",
+      "b_id": "berth_row",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "quay_lane__berth_row",
+      "name": "quay_lane to berth_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "seal_door__front_out_lane": {
+      "a_id": "seal_door",
+      "b_id": "front_out_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "seal_door__front_out_lane",
+      "name": "seal_door to front_out_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_alley__outer_mid": {
+      "a_id": "stack_alley",
+      "b_id": "outer_mid",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_alley__outer_mid",
+      "name": "stack_alley to outer_mid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__fish_lane": {
+      "a_id": "stack_front",
+      "b_id": "fish_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_front__fish_lane",
+      "name": "stack_front to fish_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__front_quay_lane": {
+      "a_id": "stack_front",
+      "b_id": "front_quay_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_front__front_quay_lane",
+      "name": "stack_front to front_quay_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__lantern_post": {
+      "a_id": "stack_front",
+      "b_id": "lantern_post",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_front__lantern_post",
+      "name": "stack_front to lantern_post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__office_entry": {
+      "a_id": "stack_front",
+      "b_id": "office_entry",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_front__office_entry",
+      "name": "stack_front to office_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__office_road": {
+      "a_id": "stack_front",
+      "b_id": "office_road",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_front__office_road",
+      "name": "stack_front to office_road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_front__seal_door": {
+      "a_id": "stack_front",
+      "b_id": "seal_door",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "stack_front__seal_door",
+      "name": "stack_front to seal_door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_inner__back_inner": {
+      "a_id": "stack_inner",
+      "b_id": "back_inner",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_inner__back_inner",
+      "name": "stack_inner to back_inner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_inner__stack_store": {
+      "a_id": "stack_inner",
+      "b_id": "stack_store",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_inner__stack_store",
+      "name": "stack_inner to stack_store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tally_office__statement_a": {
+      "a_id": "tally_office",
+      "b_id": "statement_a",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "tally_office__statement_a",
+      "name": "tally_office to statement_a",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tally_office__statement_b": {
+      "a_id": "tally_office",
+      "b_id": "statement_b",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "tally_office__statement_b",
+      "name": "tally_office to statement_b",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tally_office__statement_c": {
+      "a_id": "tally_office",
+      "b_id": "statement_c",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "tally_office__statement_c",
+      "name": "tally_office to statement_c",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watch_nook__shrine_step": {
+      "a_id": "watch_nook",
+      "b_id": "shrine_step",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "watch_nook__shrine_step",
+      "name": "watch_nook to shrine_step",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yamen_post__justice_entry": {
+      "a_id": "yamen_post",
+      "b_id": "justice_entry",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "yamen_post__justice_entry",
+      "name": "yamen_post to justice_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "tide_wharf_graph",
+  "type": "graph_connections"
+}

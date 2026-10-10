@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/industrial_pump.png",
+  "tint": "#FFFFFF",
+  "priority": 40,
+  "state_overlays": [
+    {
+      "field": "running",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "maintenance",
+      "equals": "completed_with_tag",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "clean",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "running",
+      "equals": false,
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

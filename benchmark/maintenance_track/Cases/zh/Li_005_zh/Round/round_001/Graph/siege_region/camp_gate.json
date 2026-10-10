@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "camp_gate",
+  "parent_id": "siege_region",
+  "name": "戒严营门",
+  "description": "戒严营门；有限地图中的实际地块",
+  "q": -6,
+  "r": 0,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Room storing daily packing supplies, linked to the Archival Packing Room",
+  "id": "seal_store",
+  "kind": "graph",
+  "name": "Sealing Supplies Room",
+  "parent_id": "archive",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

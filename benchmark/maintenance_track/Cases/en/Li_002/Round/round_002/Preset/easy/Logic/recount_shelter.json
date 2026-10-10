@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the shelter recheck roll-call conclusion into the village roster; a single write to state.content",
+  "id": "recount_shelter",
+  "kind": "logic",
+  "name": "register shelter recheck roll-call",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "village": {
+      "description": "the village provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$village",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

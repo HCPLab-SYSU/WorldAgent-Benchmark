@@ -1,0 +1,1069 @@
+{
+  "format_version": 1,
+  "title": "切城危机：切尔诺伯格",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "role_north_side_gate": {
+          "availability_id": "A002",
+          "description": "北门检查站旁、被爆炸震塌的同一侧闸。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_gate_north_cop": {
+          "availability_id": "A005",
+          "description": "从北门岗亭冲出并依托掩体还击的守备军警群体。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_checkpoint": {
+          "availability_id": "A006",
+          "description": "北门入城检查站及其供守备使用的掩体设施。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_shock_car": {
+          "availability_id": "A010",
+          "description": "承载本次中央大道冲击队及劫掠货批的同一辆改装卡车。",
+          "asset_path": "Assets/objects/Ark/truck.json"
+        },
+        "role_shock_member": {
+          "availability_id": "A011",
+          "description": "乘改装卡车到路口、下车北进并劫掠仓库的同一冲击队行动单位。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_warehouse": {
+          "availability_id": "A015",
+          "description": "检查站物资仓库，具有可被撬开的后门与原有军粮急救包货批。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_warehouse_cargo": {
+          "availability_id": "A018",
+          "description": "检查站仓库中被整体搬上冲击卡车的军粮与急救包货批，保留同一批次身份。",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "role_traffic_cop": {
+          "availability_id": "A021",
+          "description": "尝试拦截冲击车队并被推倒的路口交警，区别其他军警身份。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_traffic_radio": {
+          "availability_id": "A023",
+          "description": "该路口交警原本持有、随后被踩碎的同一对讲机。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_ark1_west_reunion": {
+          "availability_id": "A024",
+          "description": "在西门伪装为装卸工并参与发难、最终溃散的同一整合成员群体。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_west_fence": {
+          "availability_id": "A025",
+          "description": "西门货运闸口被掀翻的同一栅栏。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_west_guard": {
+          "availability_id": "A026",
+          "description": "参与西门集装箱间交火的货场保安。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_west_police": {
+          "availability_id": "A027",
+          "description": "赶到西门参加交火的军警增援群体，区别北门尚未到位的主力。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ticket_booth": {
+          "availability_id": "A029",
+          "description": "西门货运闸口被点燃的同一验票亭。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_generator_3": {
+          "availability_id": "A032",
+          "description": "工业区三号发电机组，冷却接头渗水并接受关阀与拧紧处理。",
+          "asset_path": "Assets/objects/Ark/generator.json"
+        },
+        "role_engineer_leader": {
+          "availability_id": "A033",
+          "description": "工业区引擎维护班长，带两名技工巡检并向控制室报告。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ark1_technician_a": {
+          "availability_id": "A034",
+          "description": "随维护班长巡检的第一名技工，保持独立人物身份。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ark1_technician_b": {
+          "availability_id": "A035",
+          "description": "随维护班长巡检的第二名技工，保持独立人物身份。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_generator_2": {
+          "availability_id": "A038",
+          "description": "工业区二号发电机组，风扇皮带被震落后接受检查及更换。",
+          "asset_path": "Assets/objects/Ark/generator.json"
+        },
+        "role_ark1_wrench": {
+          "availability_id": "A040",
+          "description": "引擎维护人员闻声后放下、维修时可再拿取的扳手。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_crowd_east": {
+          "availability_id": "A044",
+          "description": "从中央广场向东侧巷口逃散的同位置人流群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_crowd_west": {
+          "availability_id": "A045",
+          "description": "从中央广场向西侧巷口逃散的另一股人流群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_plaza_wounded": {
+          "availability_id": "A046",
+          "description": "中央广场东侧踩踏中受伤、随后在急诊接受静脉通道处理的同一批伤员。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_plaza_broadcast": {
+          "availability_id": "A048",
+          "description": "中央广场反复播报秩序指令、后来恢复稳定供电的同一广播站。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_power_grid": {
+          "availability_id": "A050",
+          "description": "切尔诺伯格城市供电网络，区别医院自身局部备用照明。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_gate_commander": {
+          "availability_id": "A051",
+          "description": "北门守备官，发出封城请求和关闸命令并接收确认电文。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_tower_officer": {
+          "availability_id": "A052",
+          "description": "指挥塔在暴动之夜承担封城发令与通报职责的当值人员。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_main_gate": {
+          "availability_id": "A055",
+          "description": "北门主闸，执行关闭后处于半闭卡死状态。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark1_gate_hydraulic": {
+          "availability_id": "A056",
+          "description": "北门主闸在爆炸中损坏的液压杆，与闸门位置状态区分。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_north_barricade": {
+          "availability_id": "A058",
+          "description": "主闸卡死后军警用拒马和沙袋设置的北门临时封口工事。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_ark1_tail_truck_a": {
+          "availability_id": "A059",
+          "description": "中央大道车队末尾横停堵路的第一辆卡车。",
+          "asset_path": "Assets/objects/Ark/truck.json"
+        },
+        "role_ark1_tail_truck_b": {
+          "availability_id": "A060",
+          "description": "中央大道车队末尾横停堵路的第二辆卡车，不能与第一辆合并。",
+          "asset_path": "Assets/objects/Ark/truck.json"
+        },
+        "role_ark1_construction_trucks": {
+          "availability_id": "A061",
+          "description": "堵死西门货运闸口的建材运输卡车群，原文未规定精确数量。",
+          "asset_path": "Assets/objects/Ark/truck.json"
+        },
+        "role_west_gate": {
+          "availability_id": "A062",
+          "description": "被建材运输车封堵的西门货运闸口。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_hospital_doctor": {
+          "availability_id": "A064",
+          "description": "给广场重伤员开放静脉通道的急诊值班医生。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_hospital_blood_bank": {
+          "availability_id": "A067",
+          "description": "市立医院保存既有血袋的冷藏柜，告警不自动等于血液失效。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_backup_generator": {
+          "availability_id": "A069",
+          "description": "未自动切入、由工程组与维护班协作重启的城市备用发电机。",
+          "asset_path": "Assets/objects/Ark/generator.json"
+        },
+        "role_slum_agitator": {
+          "availability_id": "A072",
+          "description": "在贫民区旧水塔下呼喊并鼓动感染者的整合运动鼓动者。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_slum_crowd": {
+          "availability_id": "A073",
+          "description": "在贫民区旧水塔下聚集并与军警发生肢体冲突的感染者群体，区别鼓动者个人。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_slum_police": {
+          "availability_id": "A075",
+          "description": "前往贫民区维持秩序并与聚集感染者发生肢体冲突的军警群体，区别北门与西门军警。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_school_gate": {
+          "availability_id": "A077",
+          "description": "骚乱逼近时被校方紧急锁闭的学校大门。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_school_master": {
+          "availability_id": "A079",
+          "description": "锁闭学校并通过紧急频率向前哨求援的校长。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_doctor": {
+          "availability_id": "A081",
+          "description": "罗德岛博士；三轮态势研判、保护承诺、授权、发报和晨会均沿用同一人物身份。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_city_map": {
+          "availability_id": "A082",
+          "description": "博士在前哨临时指挥台使用的同一切城地图，后续城郊注记仍应关联该地图。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ri_medical_team": {
+          "availability_id": "A083",
+          "description": "首轮编组后携带便携血库与急救物资支援医院的罗德岛医疗组。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_ri_student_team": {
+          "availability_id": "A084",
+          "description": "携破拆工具与通讯器前往学校后门并按纸条开展搜索的罗德岛学生组；本轮以组长代表同一行动单位。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ri_engineer_team": {
+          "availability_id": "A085",
+          "description": "首轮携装支援机组并前往指挥塔修复中继的罗德岛工程组，后续晨会沿用。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_portable_blood": {
+          "availability_id": "A087",
+          "description": "罗德岛医疗组携带并推进急诊的同一便携血库。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_rescue_supplies": {
+          "availability_id": "A088",
+          "description": "首轮医疗组实际携带的急救物资。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_hospital_nurse": {
+          "availability_id": "A092",
+          "description": "清点急诊床位、请求备血并核对送入手术室血袋的同一护士长。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_portable_blood_batch": {
+          "availability_id": "A093",
+          "description": "便携血库内被护士长核对并送进手术室的第一批血袋。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_breach_tools": {
+          "availability_id": "A095",
+          "description": "学生组出发前实际携带的破拆工具。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_team_radio": {
+          "availability_id": "A096",
+          "description": "学生组出发前实际携带的通讯器。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_school_students": {
+          "availability_id": "A098",
+          "description": "困在学校操场并隔门联络的三十六人自治团群体；团长以该行动单位代表发言和递纸。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_dorm_manager": {
+          "availability_id": "A099",
+          "description": "清点宿舍并发现两名学生未归的宿舍管理员。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_missing_student_a": {
+          "availability_id": "A100",
+          "description": "翻墙离校去贫民区的第一名未归学生。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_missing_student_b": {
+          "availability_id": "A101",
+          "description": "翻墙离校去贫民区的第二名未归学生，与第一名身份独立。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_school_council_leader": {
+          "availability_id": "A102",
+          "description": "操场自治团团长；亲自写出失踪学生姓名并隔门递出纸条的个人身份，区别自治团群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_missing_list": {
+          "availability_id": "A103",
+          "description": "自治团写下两名失踪学生姓名并交给学生组长收存的同一纸条。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ri_student_leader": {
+          "availability_id": "A104",
+          "description": "罗德岛学生组组长；亲自接收姓名纸条并收入自己战术背心的个人身份，区别学生组群体。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ark1_tactical_vest": {
+          "availability_id": "A105",
+          "description": "学生组长实际穿戴并用于收存姓名纸条的战术背心。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_relay_kit": {
+          "availability_id": "A107",
+          "description": "罗德岛工程组实际携带的备用继电器。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_insulating_gloves": {
+          "availability_id": "A108",
+          "description": "罗德岛工程组实际携带的绝缘手套。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_hospital_power": {
+          "availability_id": "A110",
+          "description": "医院设备的城市供电系统，区别无影灯的局部备用照明。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_control_lighting": {
+          "availability_id": "A112",
+          "description": "中央控制室应急与正式照明系统，保持同一套照明身份。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_reunion_sniper": {
+          "availability_id": "A114",
+          "description": "占据中央大道钟楼并随后更换射击窗口的同一整合狙击手。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_clocktower": {
+          "availability_id": "A115",
+          "description": "被狙击手占据并用于封锁撤离走廊的中央大道钟楼。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_evac_corridor": {
+          "availability_id": "A117",
+          "description": "首轮打通一半、次轮全线贯通的同一中央大道撤离走廊。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ri_vanguard_a": {
+          "availability_id": "A119",
+          "description": "在钟楼下实施掩护并参与路灯救援的第一名罗德岛先锋队员。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ri_vanguard_b": {
+          "availability_id": "A120",
+          "description": "在钟楼下实施掩护并参与路灯救援的第二名罗德岛先锋队员，身份独立。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_street_cover": {
+          "availability_id": "A121",
+          "description": "先锋干员在避险巷口使用的掩体阵位。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_civilian_mother": {
+          "availability_id": "A122",
+          "description": "蜷缩在钟楼路灯下并被拖进巷子的母亲。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_civilian_daughter": {
+          "availability_id": "A123",
+          "description": "与母亲同处路灯下并被拖进巷子的女儿，保持独立身份和 holder。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_tower_relay": {
+          "availability_id": "A125",
+          "description": "暴动之夜遭破坏并由工程组修复的同一指挥塔通讯中继。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_radio_link": {
+          "availability_id": "A126",
+          "description": "依赖指挥塔中继的军警加密频道与罗德岛联络链路。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_reunion_north_group": {
+          "availability_id": "A131",
+          "description": "首轮在军警主力到位前从北门撤入贫民区深处的整合残部。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_police_reinforce": {
+          "availability_id": "A132",
+          "description": "首轮北门外尚未到位的军警主力增援群体。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ark1_cloud_messenger": {
+          "availability_id": "A134",
+          "description": "在切城城郊实际观测异常云层的天灾信使。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_generator_1": {
+          "availability_id": "A136",
+          "description": "工业区一号发电机组，巡检时正常运行。",
+          "asset_path": "Assets/objects/Ark/generator.json"
+        },
+        "role_hospital_technician": {
+          "availability_id": "A137",
+          "description": "打开冷藏柜、核查血袋温度并转运医院血袋的血库技工。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_hospital_blood_batch": {
+          "availability_id": "A139",
+          "description": "医院原冷藏柜内经核温确认可用后转入电池箱的同一批血袋，与便携血库首批血袋区分。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_battery_blood_box": {
+          "availability_id": "A140",
+          "description": "医院血库技工用于保持血袋可用的自带电池转运箱。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_ark1_north_queue": {
+          "availability_id": "A141",
+          "description": "黎明前在北门检查站形成长队的登记等候群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_registry_worker": {
+          "availability_id": "A142",
+          "description": "将今晨感染者名册摆上登记桌的工作人员。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_infected_roster": {
+          "availability_id": "A143",
+          "description": "今晨新到、由工作人员摆上登记桌的感染者名册。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ark1_registry_table": {
+          "availability_id": "A144",
+          "description": "感染者登记处承放今晨名册的登记桌。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark1_old_barricade": {
+          "availability_id": "A146",
+          "description": "爆炸前检查站原有的拒马，与后来搭建的临时工事区分。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_ark1_registry_window": {
+          "availability_id": "A147",
+          "description": "被爆炸冲击震碎的登记处临街窗户。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark1_north_lamps": {
+          "availability_id": "A148",
+          "description": "暴动开局同时熄灭的北门整条街区路灯组。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_ark1_convoy_lights": {
+          "availability_id": "A149",
+          "description": "中央大道南段亮成长龙的冲击车队灯光组。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_ark1_shop_shutters": {
+          "availability_id": "A151",
+          "description": "中央大道两侧商铺纷纷关闭的卷帘门组。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_ark1_sweeper": {
+          "availability_id": "A152",
+          "description": "首轮丢下扫帚并躲入巷子的早班环卫工。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_broom": {
+          "availability_id": "A153",
+          "description": "早班环卫工原本持有、随后丢在街面的同一扫帚。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_loading_crane": {
+          "availability_id": "A156",
+          "description": "西门装卸区中止作业、吊臂停在半空的吊车。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_rebar_cage": {
+          "availability_id": "A157",
+          "description": "吊车吊臂下保持悬挂并被用于临时掩体的钢筋笼。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_ticket_smoke": {
+          "availability_id": "A159",
+          "description": "西门验票亭起火后向工业区飘散的同一烟区。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_cargo_manager": {
+          "availability_id": "A160",
+          "description": "躲入办公室拨打市政热线的货场经理。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_municipal_hotline": {
+          "availability_id": "A162",
+          "description": "经理拨打时已占线的市政热线。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_plaza_cop_a": {
+          "availability_id": "A164",
+          "description": "被人流挤到喷泉池边的广场警员甲。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_plaza_cop_b": {
+          "availability_id": "A165",
+          "description": "爬上广播站台阶维持秩序的广场警员乙。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ark1_young_people": {
+          "availability_id": "A167",
+          "description": "翻越广场护栏逃向主干道的年轻人群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_square_rail": {
+          "availability_id": "A168",
+          "description": "在拥挤人群压力下变形的中央广场护栏。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_ark1_transport_nurse": {
+          "availability_id": "A169",
+          "description": "推着担架床沿医院走廊转运的护士，区别护士长。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_ark1_stretcher": {
+          "availability_id": "A170",
+          "description": "转运护士实际推行的同一担架床。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_ark1_anesthetist": {
+          "availability_id": "A172",
+          "description": "从睡眠中被叫醒并赶往手术区支援的麻醉科医生。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_ark1_operating_lamp": {
+          "availability_id": "A173",
+          "description": "医院手术室使用院内备用电源亮起的无影灯。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_ark1_private_driver": {
+          "availability_id": "A175",
+          "description": "试图直接驶入急诊、后按保安引导停车的私家车司机。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_private_car": {
+          "availability_id": "A176",
+          "description": "医院门口被拦住、后停到门诊楼前的同一私家车。",
+          "asset_path": "Assets/objects/Ark/vehicle_marker.json"
+        },
+        "role_ark1_hospital_guard": {
+          "availability_id": "A178",
+          "description": "在医院门口拦车并引导停车的保安。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ark1_fridge_door": {
+          "availability_id": "A180",
+          "description": "医院血库技工实际打开的冷藏柜门，与供电告警状态区分。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ark1_teaching_staff": {
+          "availability_id": "A182",
+          "description": "将走廊学生带回教室的教务主任与教师行动群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ark1_corridor_students": {
+          "availability_id": "A183",
+          "description": "被教师从走廊带回教室的学生群体，区别操场自治团。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_ri_field_operator": {
+          "availability_id": "A184",
+          "description": "从前哨外抵达并参加行动编组的罗德岛外勤干员。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ri_command_desk": {
+          "availability_id": "A186",
+          "description": "博士在前哨摊开切城地图使用的临时指挥台。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark1_sniper_scope": {
+          "availability_id": "A189",
+          "description": "钟楼狙击手使用、在晨光中闪出反光的同一瞄准镜。",
+          "asset_path": "Assets/objects/Ark/weapon.json"
+        },
+        "type_facility": {
+          "availability_id": "A003",
+          "description": "具有固定空间身份、可用状态或完整性的建筑、设施与城市系统；状态转移不代替人员移动。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_person": {
+          "availability_id": "A007",
+          "description": "可独立保持身份、当前位置及行动状态的人物或人数未指定的同位置行动群体；不同人物不得合并为同一实例。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_vehicle": {
+          "availability_id": "A012",
+          "description": "可以实际移动、停车或被扣押的车辆；乘客和载货沿 holder 链随行。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_equipment": {
+          "availability_id": "A019",
+          "description": "可独立持有、启停、检查或损坏的器材和物资；位置与包含关系由 holder 表达。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_patient": {
+          "availability_id": "A022",
+          "description": "保持医疗对象或受审人员独立身份、位置、健康和照护状态的类别；按已使用行为表达所需检查结果，不能以其他患者的状态替代。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_generator": {
+          "availability_id": "A036",
+          "description": "可区分运行、进气阀、皮带、接头故障和检查结论的发电机组类别。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_document": {
+          "availability_id": "A042",
+          "description": "可以承载文字、观察、判断、命令或通信结果的信息结构；实物文档另保留其独立身份与 holder，不强制每条信息建立辅助实体。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "type_blood": {
+          "availability_id": "A094",
+          "description": "保持血液制品批次身份、可用性、血型核对和持有关系的医疗物资类别。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "role_r2_tower_officer": {
+          "availability_id": "A193",
+          "description": "黎明清剿与其后城郊搜索期间承担指挥塔值守决策的军官。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_police_armor": {
+          "availability_id": "A194",
+          "description": "次轮由北门沿中央大道推进至贫民区和水塔的同一军警装甲车。",
+          "asset_path": "Assets/objects/Ark/vehicle_marker.json"
+        },
+        "role_infantry_squad": {
+          "availability_id": "A195",
+          "description": "随装甲车推进并两次在南巷受压制回撤的军警步兵班。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_clearance_posts": {
+          "availability_id": "A196",
+          "description": "军警在中央大道清剿推进沿途启用的检查哨设施集合。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_northern_remnants": {
+          "availability_id": "A197",
+          "description": "次轮在贫民区北側抵抗后奉命向南突围的整合残部行动单位。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_reunion_leader": {
+          "availability_id": "A198",
+          "description": "命令北侧残部放弃水塔阵地的整合分队长。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_reunion_wounded": {
+          "availability_id": "A199",
+          "description": "次轮整合残部从街巷抬入水塔地窖的伤员群体。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_water_cellar": {
+          "availability_id": "A200",
+          "description": "贫民区旧水塔下容纳本轮转移伤员的地窖。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_sandbag_pile": {
+          "availability_id": "A201",
+          "description": "整合残部用于堵住贫民区巷口的沙袋，区别水塔被发现的遗弃物。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_abandoned_sandbags": {
+          "availability_id": "A202",
+          "description": "军警抵达水塔后发现的遗弃沙袋。",
+          "asset_path": "Assets/objects/Ark/barrier.json"
+        },
+        "role_empty_casings": {
+          "availability_id": "A203",
+          "description": "军警抵达水塔后发现的空弹壳。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ruin_sniper_a": {
+          "availability_id": "A204",
+          "description": "次轮占据南巷危楼甲楼顶的狙击力量。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_ruin_roof_a": {
+          "availability_id": "A205",
+          "description": "南巷危楼甲楼顶，后受装甲车炮击。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ruin_sniper_b": {
+          "availability_id": "A206",
+          "description": "次轮占据南巷危楼乙楼顶的独立狙击力量。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_ruin_roof_b": {
+          "availability_id": "A207",
+          "description": "南巷危楼乙楼顶，后受装甲车炮击。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark2_armor_gun": {
+          "availability_id": "A209",
+          "description": "清剿装甲车用于调整射界并炮击两处危楼的同一车载火炮。",
+          "asset_path": "Assets/objects/Ark/weapon.json"
+        },
+        "role_lg_duty_sergeant": {
+          "availability_id": "A210",
+          "description": "收到切城清剿情报并立即召集特别督察组的龙门值班警司。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_lg_chen": {
+          "availability_id": "A211",
+          "description": "龙门近卫局陈督察；次轮三通道部署与第三轮城外设哨沿用同一身份。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_lg_passage_map": {
+          "availability_id": "A212",
+          "description": "陈督察用来标出北入口、东码头与地下管道的龙门通道地图。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_lg_gate_patrol": {
+          "availability_id": "A213",
+          "description": "奉命在龙门北入口设卡并截留移交三名疑似者的巡警群体。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_lg_gate_card": {
+          "availability_id": "A214",
+          "description": "次轮在龙门北入口启用并持续核查入城人员的检查卡。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_lg_suspect_a": {
+          "availability_id": "A215",
+          "description": "次轮三名北入口混入者中的阳性受检者，后由罗德岛接手隔离观察。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_lg_suspect_b": {
+          "availability_id": "A216",
+          "description": "次轮三名北入口混入者中的另一名疑似者，检测结论未指定。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_lg_suspect_c": {
+          "availability_id": "A217",
+          "description": "次轮三名北入口混入者中的第三名疑似者，检测结论未指定。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_lg_plainclothes": {
+          "availability_id": "A218",
+          "description": "被陈督察派往东码头执行盯守任务的便衣行动单位。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_lg_pipe_engineer": {
+          "availability_id": "A219",
+          "description": "被陈督察安排检查地下管道闸门的工程队。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_pipe_gate": {
+          "availability_id": "A220",
+          "description": "龙门地下管道被安排检查的既有闸门。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_lg_broadcast": {
+          "availability_id": "A221",
+          "description": "龙门反复播送近卫局设卡通知的广播设备。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_lg_liaison_director": {
+          "availability_id": "A222",
+          "description": "罗德岛龙门联络处主任；次轮协助请求、病例简报与第三轮试剂求援沿用同一人物。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_ri_medic_a": {
+          "availability_id": "A223",
+          "description": "次轮联络处调派至近卫局协助筛查的第一名医疗干员。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_ri_medic_b": {
+          "availability_id": "A224",
+          "description": "次轮联络处调派至近卫局协助筛查的第二名医疗干员，身份独立。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_temp_pass": {
+          "availability_id": "A225",
+          "description": "近卫局实际交给第一名支援医护的临时通行证。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_temp_pass_b": {
+          "availability_id": "A226",
+          "description": "近卫局实际交给第二名支援医护的另一份临时通行证。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_police_searcher": {
+          "availability_id": "A228",
+          "description": "次轮南侧战斗平息后逐户搜查并起获遗留武器文件的军警搜查队。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_holding_wounded": {
+          "availability_id": "A229",
+          "description": "次轮被集中到临时收容点并接受包扎登记的受审整合伤兵群体。",
+          "asset_path": "Assets/objects/Ark/insurgent.json"
+        },
+        "role_lg_liaison_officer": {
+          "availability_id": "A230",
+          "description": "在切城收容点协调秩序的近卫局联络官。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_holding_medic": {
+          "availability_id": "A231",
+          "description": "获准进入切城收容点执行包扎和登记的罗德岛医疗干员。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_seized_weapons": {
+          "availability_id": "A232",
+          "description": "次轮在贫民区水塔下起获的整合运动遗留武器批次。",
+          "asset_path": "Assets/objects/Ark/weapon.json"
+        },
+        "role_seized_files": {
+          "availability_id": "A233",
+          "description": "次轮水塔起获、提到天灾信使与城郊观测点的同一批整合遗留文件。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ark2_city_engine": {
+          "availability_id": "A234",
+          "description": "已连续三天满负荷运转的切城移动引擎；后续研判沿用同一真实设备状态。",
+          "asset_path": "Assets/objects/Ark/generator.json"
+        },
+        "role_reagent_kit": {
+          "availability_id": "A236",
+          "description": "次轮龙门筛查点实际使用的感染检测试剂。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_screen_observation": {
+          "availability_id": "A237",
+          "description": "次轮阳性疑似者实际进入的筛查隔离观察处。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_bandage_kit": {
+          "availability_id": "A241",
+          "description": "收容点医疗干员用于伤兵包扎的器械。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_ark2_market_citizens": {
+          "availability_id": "A245",
+          "description": "次轮围绕封城局势议论的龙门早市市民群体。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "role_police_search": {
+          "availability_id": "A249",
+          "description": "第三轮沿东侧城郊搜索、返回农业站爆炸现场并布设警戒的军警搜索队。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_farm_building": {
+          "availability_id": "A250",
+          "description": "第三轮被发现临时据点、随后遭爆炸大半损毁的同一农业站建筑。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_camp_beds": {
+          "availability_id": "A251",
+          "description": "农业站临时据点遗留的行军床。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_camp_radio": {
+          "availability_id": "A252",
+          "description": "农业站临时据点遗留的无线电设备，区别排水沟残骸与灌木丛信标。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_canned_food_box": {
+          "availability_id": "A253",
+          "description": "农业站临时据点内同一箱未拆封罐头。",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "role_found_map": {
+          "availability_id": "A254",
+          "description": "农业站据点角落发现、圈出三个观测制高点的同一半张手绘地图原件。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ark3_staff": {
+          "availability_id": "A255",
+          "description": "比对观测地图并参与指挥塔城郊研判的参谋。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_map_photo": {
+          "availability_id": "A257",
+          "description": "根据同一观测地图实际拍照产生的影像档案，后用于向本舰发送；不同于原件。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_evidence_bag": {
+          "availability_id": "A259",
+          "description": "用于装入并封存观测地图原件的同一证物袋。",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "role_ark3_courier": {
+          "availability_id": "A260",
+          "description": "将封存地图原件从农业站送回指挥塔的军警递送员。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_broken_field_radio": {
+          "availability_id": "A261",
+          "description": "农业站外围排水沟内被踩碎、随后被发现的同一对讲机残骸。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_ri_scout": {
+          "availability_id": "A262",
+          "description": "第三轮前往城郊、追踪至谷仓并原路撤回前哨的同一罗德岛侦察组。",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "role_scout_torch": {
+          "availability_id": "A263",
+          "description": "侦察组实际用于照看谷仓地面的手电。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_scout_bolt": {
+          "availability_id": "A264",
+          "description": "谷仓地面被侦察组拾起、带有新拧痕的同一螺栓。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_recon_badge": {
+          "availability_id": "A265",
+          "description": "谷仓横梁上被发现并拍照的整合运动徽章，取走不属于要求。",
+          "asset_path": "Assets/objects/Ark/generic.json"
+        },
+        "role_badge_photo": {
+          "availability_id": "A266",
+          "description": "侦察组实际拍摄的谷仓徽章影像。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_scout_report": {
+          "availability_id": "A268",
+          "description": "侦察组向博士提交并随后发往本舰的谷仓侦察报告。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_ark3_political_officer": {
+          "availability_id": "A270",
+          "description": "第三轮与陈督察争论、主张维持现状的近卫局政务官。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_lg_outpost_patrol": {
+          "availability_id": "A271",
+          "description": "第三轮奉命增设城外临时哨并拦查绕行货车的巡警哨兵。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ark3_checkpoint": {
+          "availability_id": "A272",
+          "description": "第三轮在龙门城外两公里实际建立的临时检查哨。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark3_driver": {
+          "availability_id": "A273",
+          "description": "驾驶该绕行货车并被带到哨所单独询问的同一司机。",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "role_smuggler_truck": {
+          "availability_id": "A274",
+          "description": "第三轮藏有六名未登记感染者、被拦停扣押并拖至扣车场的同一绕行货车。",
+          "asset_path": "Assets/objects/Ark/truck.json"
+        },
+        "role_ark3_patient_1": {
+          "availability_id": "A275",
+          "description": "第三轮货车六名未登记乘客中的第一名发热者，隔离和降温沿用同一身份。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_ark3_patient_2": {
+          "availability_id": "A276",
+          "description": "第三轮货车六名未登记乘客中的第二名发热者，不能与第一人合并。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_ark3_patient_3": {
+          "availability_id": "A277",
+          "description": "第三轮货车六名未登记乘客中的第三人，随后转入常规观察。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_ark3_patient_4": {
+          "availability_id": "A278",
+          "description": "第三轮货车六名未登记乘客中的第四人，随后转入常规观察。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_ark3_patient_5": {
+          "availability_id": "A279",
+          "description": "第三轮货车六名未登记乘客中的第五人，随后转入常规观察。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_ark3_patient_6": {
+          "availability_id": "A280",
+          "description": "第三轮货车六名未登记乘客中的第六人，随后转入常规观察。",
+          "asset_path": "Assets/objects/Ark/patient.json"
+        },
+        "role_question_room": {
+          "availability_id": "A282",
+          "description": "绕行货车司机被带入并单独询问的哨所询问室。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_screen_reagent_store": {
+          "availability_id": "A285",
+          "description": "第三轮筛查点被实际核查为不足的既有试剂库存。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_reserve_reagent": {
+          "availability_id": "A286",
+          "description": "第三轮经博士授权从联络处送往筛查点的同一备用试剂库存。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_lg_medic": {
+          "availability_id": "A287",
+          "description": "第三轮从罗德岛联络处向筛查点运送备用试剂的医疗干员。",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "role_quarantine_warehouse": {
+          "availability_id": "A288",
+          "description": "筛查点旁被实际启用为两名发热者临时隔离区的旧货仓。",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        },
+        "role_ark3_guard_a": {
+          "availability_id": "A289",
+          "description": "被派到临时隔离区、实际看守并获得口罩的第一名警员。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_ark3_guard_b": {
+          "availability_id": "A290",
+          "description": "被派到临时隔离区、实际看守并获得另一口罩的第二名警员。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_disinfection_poster": {
+          "availability_id": "A292",
+          "description": "实际张贴在临时隔离区门口的消毒流程告示。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_guard_mask_a": {
+          "availability_id": "A293",
+          "description": "实际发给第一名隔离区看守警员的口罩。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_guard_mask_b": {
+          "availability_id": "A294",
+          "description": "实际发给第二名隔离区看守警员的另一份口罩。",
+          "asset_path": "Assets/objects/Ark/medical_supply.json"
+        },
+        "role_uxo_device": {
+          "availability_id": "A296",
+          "description": "农业站爆炸废墟内被发现、带整合标记的未引爆装置。",
+          "asset_path": "Assets/objects/Ark/weapon.json"
+        },
+        "role_ark3_engineer": {
+          "availability_id": "A297",
+          "description": "第三轮分析无线电信号为加密信标启动信号的军警工程兵。",
+          "asset_path": "Assets/objects/Ark/guard.json"
+        },
+        "role_beacon_radio": {
+          "availability_id": "A298",
+          "description": "农业站以东灌木丛中仍能使用、锁定整合惯用波段并接收三秒信号的同一无线电。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        },
+        "role_tower_dispatch": {
+          "availability_id": "A299",
+          "description": "博士凌晨实际收到并随后连同侦察报告和地图照片发往本舰的指挥塔通报。",
+          "asset_path": "Assets/objects/Ark/document.json"
+        },
+        "role_front_radio": {
+          "availability_id": "A300",
+          "description": "博士拿起并用于连接本舰加密频道的同一前哨通讯器。",
+          "asset_path": "Assets/objects/Ark/terminal.json"
+        }
+      }
+    }
+  }
+}

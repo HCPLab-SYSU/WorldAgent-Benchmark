@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The control tower decides to send engineers early the next morning to clear the rubble and recover the unexploded device and leftover documents; this trigger is an order, not the actual clearing or recovery; actually write this content into the record.",
+  "id": "order_next_day_recovery",
+  "kind": "logic",
+  "name": "Issue the order for next-day clearing and recovery",
+  "trigger_inputs": {
+    "staff": {
+      "description": "The staff officer issuing the order on behalf of the control tower",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "recovery_order",
+    "target_kind": "item",
+    "value": "Send engineers early the next morning to clear the rubble and recover the unexploded device and leftover documents"
+  }
+}

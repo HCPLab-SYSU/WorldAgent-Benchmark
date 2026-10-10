@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quarantine_exit",
+  "parent_id": "north_station",
+  "name": "检疫东路",
+  "description": "隔离室和缓冲坪通往诊所的汇合路",
+  "q": -1,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "common-room beds; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "common_room",
+    "kind": "second_level_graph"
+  },
+  "id": "common_bed",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "common-room beds",
+  "properties": {
+    "name": "common-room beds"
+  },
+  "state": {
+    "capacity": 8,
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

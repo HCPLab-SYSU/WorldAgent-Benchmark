@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A residential block near the city boundary, separate from the cloud-watching position in the outskirts.",
+  "id": "city_northeast_housing",
+  "kind": "graph",
+  "name": "Northeast residential block",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

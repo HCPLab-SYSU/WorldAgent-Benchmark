@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "cart parked in the rear yard; the physical object is located in this cell",
+  "id": "rear_yard",
+  "kind": "graph",
+  "name": "cart parked in the rear yard",
+  "parent_id": "storm_inn",
+  "q": 5,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

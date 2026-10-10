@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Indoor corridor connecting the cooling rear corridor and the archive ante-room",
+  "id": "service_corridor",
+  "kind": "graph",
+  "name": "Service Corridor",
+  "parent_id": "relay_inner",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

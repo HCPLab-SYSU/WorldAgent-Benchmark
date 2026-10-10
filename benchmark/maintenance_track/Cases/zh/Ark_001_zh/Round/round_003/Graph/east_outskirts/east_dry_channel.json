@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "沿废弃农田经过的干涸沟沿，与站内排水沟区分。",
+  "id": "east_dry_channel",
+  "kind": "graph",
+  "name": "西南干涸沟沿",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "works entity type in the Granite Reach Station case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "works",
+  "kind": "item",
+  "name": "works",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "frame_status": {
+      "description": "current state of frame_status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "roof_status": {
+      "description": "current state of roof_status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

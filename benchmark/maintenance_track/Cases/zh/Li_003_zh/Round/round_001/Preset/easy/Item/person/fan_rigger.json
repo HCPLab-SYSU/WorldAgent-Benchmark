@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fan_rigger",
+  "item_type_id": "person",
+  "name": "吊装接风技师",
+  "description": "吊装接风技师；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vent_pad"
+  },
+  "properties": {
+    "name": "吊装接风技师",
+    "role": "吊装接风技师",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

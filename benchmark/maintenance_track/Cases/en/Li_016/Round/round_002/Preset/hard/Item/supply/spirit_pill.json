@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "qi-gathering pills refined in the alchemy room, counted by piece",
+  "holder": {
+    "id": "alchemy_room",
+    "kind": "second_level_graph"
+  },
+  "id": "spirit_pill",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Qi-Gathering Pill",
+  "properties": {
+    "name": "Qi-Gathering Pill"
+  },
+  "state": {
+    "amount": 1,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

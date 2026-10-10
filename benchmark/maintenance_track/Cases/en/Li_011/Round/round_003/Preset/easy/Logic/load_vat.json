@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Put a bundle of cloth actually carried to this vat's edge into this vat; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "load_vat",
+  "kind": "logic",
+  "name": "Put a bundle of cloth actually carried to this vat's edge into this vat",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "vat": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$vat",
+      "kind": "item"
+    }
+  }
+}

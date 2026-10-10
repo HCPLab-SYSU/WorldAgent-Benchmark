@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "Inner table for Zhou Ting and Qiao Jian; the independent corridor film and the button are inspected here; after the door closes, this table's shared-signal repeater still shows only the start and end prompts",
+  "id": "east_desk",
+  "kind": "graph",
+  "name": "East room interview table",
+  "parent_id": "train",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "work_signal_repeater"
+  ],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

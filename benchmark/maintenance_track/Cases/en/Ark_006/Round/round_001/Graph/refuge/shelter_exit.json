@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "exit from the rest yard to this area's inspection endpoint",
+  "id": "shelter_exit",
+  "kind": "graph",
+  "name": "Back-Yard Inspection Gate",
+  "parent_id": "refuge",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

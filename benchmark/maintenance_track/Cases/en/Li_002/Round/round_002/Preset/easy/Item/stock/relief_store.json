@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "shelter food-and-water supply store",
+  "holder": {
+    "id": "shelter_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_store",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "shelter supply store",
+  "properties": {
+    "category": "food and water supplies",
+    "name": "shelter supply store"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "portion(s)"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "continuous onshore road separated from the channel water",
+  "id": "channel_patrol_mid",
+  "kind": "graph",
+  "name": "onshore road mid-segment",
+  "parent_id": "pump_station",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

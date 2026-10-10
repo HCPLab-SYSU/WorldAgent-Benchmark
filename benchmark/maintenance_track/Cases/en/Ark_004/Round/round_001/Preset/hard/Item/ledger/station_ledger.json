@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+  "description": "Original ledger recording different station facts",
+  "holder": {
+    "id": "telegraph",
+    "kind": "second_level_graph"
+  },
+  "id": "station_ledger",
+  "item_type_id": "ledger",
+  "kind": "item",
+  "name": "Station Ledger",
+  "properties": {},
+  "state": {
+    "convoy_ack": false,
+    "handed_over": false,
+    "recovered": false,
+    "repair_authorized": false,
+    "weather_warning": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "The snow-hollow interior has a safe capacity of 4 people; it is separate from the hollow mouth and the rescue party may not enter as a whole",
+  "id": "snow_hollow",
+  "kind": "graph",
+  "name": "snow-hollow interior",
+  "parent_id": "signal_ridge",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The designated medical, student, or engineering team actually completes its grouping; ready changes from never-grouped to ready to depart, but does not automatically carry equipment.",
+  "id": "ark1_form_team",
+  "kind": "logic",
+  "name": "The deployed operators complete one grouping",
+  "trigger_inputs": {
+    "team": {
+      "description": "The support team whose grouping was completed this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$team",
+    "target_kind": "item",
+    "value": true
+  }
+}

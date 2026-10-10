@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "adjust_book",
+  "item_type_id": "caravan_record",
+  "name": "调驮册",
+  "description": "调驮册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "调驮册",
+    "category": "调驮册"
+  },
+  "state": {
+    "content": "empty",
+    "phase": "blank",
+    "signed": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "quartermaster"
+  }
+}

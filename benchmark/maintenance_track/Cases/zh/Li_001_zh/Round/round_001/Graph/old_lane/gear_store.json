@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gear_store",
+  "parent_id": "old_lane",
+  "name": "消防站器材库",
+  "description": "接收归还器材的库房",
+  "q": 6,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

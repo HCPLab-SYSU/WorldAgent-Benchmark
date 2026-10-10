@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evac_boat",
+  "item_type_id": "boat",
+  "name": "避难艇",
+  "description": "位于西闸内侧泊位的同一艘避难艇，艇上两根控制杆分别连接东西闸",
+  "asset_path": "Assets/objects/Ark/harbor_boat.json",
+  "properties": {
+    "role": "位于西闸内侧泊位的同一艘避难艇",
+    "gate_controls": [
+      "west_gate",
+      "east_gate"
+    ]
+  },
+  "state": {
+    "moored": false,
+    "mooring_verified": false,
+    "gangway": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wharf"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wood_receipts",
+  "item_type_id": "money",
+  "name": "柴商收款袋",
+  "description": "柴商收款袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "柴商收款袋"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "woodseller"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

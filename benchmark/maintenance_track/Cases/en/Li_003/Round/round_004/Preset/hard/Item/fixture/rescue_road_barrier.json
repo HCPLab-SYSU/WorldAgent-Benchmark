@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Ambulance Road Barrier; independent identity and actual state",
+  "holder": {
+    "id": "decon_mat",
+    "kind": "second_level_graph"
+  },
+  "id": "rescue_road_barrier",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Ambulance Road Barrier",
+  "properties": {
+    "category": "Ambulance Road Barrier",
+    "name": "Ambulance Road Barrier"
+  },
+  "state": {
+    "status": "blocked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "booking_post",
+  "item_type_id": "stock",
+  "name": "信使带来的实体订席帖",
+  "description": "信使带来的实体订席帖；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "信使带来的实体订席帖"
+  },
+  "state": {
+    "quantity": 1,
+    "phase": "written"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "messenger"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

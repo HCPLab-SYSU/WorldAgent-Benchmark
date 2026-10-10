@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "begin the Wind-Riding form; implements only this single-path write and does not replace arrival or other stages",
+  "id": "practice_wind_art",
+  "kind": "logic",
+  "name": "begin the Wind-Riding form",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.practice_phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "wind_start"
+  }
+}

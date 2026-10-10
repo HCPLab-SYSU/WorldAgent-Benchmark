@@ -1,0 +1,21 @@
+{
+  "description": "博士实际收到农业站爆炸、未爆装置及紧急会议判断和命令的通报；实际把本次内容写入记录。",
+  "id": "receive_tower_dispatch",
+  "kind": "logic",
+  "name": "博士收到指挥塔凌晨通报",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "通报接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_dispatch",
+    "target_kind": "item",
+    "value": "博士收到农业站爆炸、整合标记未爆装置、销证判断和清理警戒命令通报"
+  },
+  "asset_path": null
+}

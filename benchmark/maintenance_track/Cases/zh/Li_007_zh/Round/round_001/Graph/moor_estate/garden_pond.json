@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_pond",
+  "parent_id": "moor_estate",
+  "name": "花园池塘",
+  "description": "园径东侧水面，步行者不能入水抄近路",
+  "q": 2,
+  "r": 1,
+  "terrain": "river",
+  "tags": [
+    "water_barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

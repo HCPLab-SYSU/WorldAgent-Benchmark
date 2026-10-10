@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Drum Original Time Register; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "drum_bench",
+    "kind": "second_level_graph"
+  },
+  "id": "drum_original",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Drum Original Time Register",
+  "properties": {
+    "name": "Drum Original Time Register",
+    "source_text": "Around midnight, the two drum beats pointed to by the patrol were five short time-marks apart"
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": null,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

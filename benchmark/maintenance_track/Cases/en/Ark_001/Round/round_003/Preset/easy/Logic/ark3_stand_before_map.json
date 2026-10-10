@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "After receiving the notice, the Doctor stands alone before the map thinking for a long time; this no-write action records the actual pause and does not require a number of minutes that was never given, nor does it replace forming an assessment.",
+  "id": "ark3_stand_before_map",
+  "kind": "logic",
+  "name": "Doctor pauses alone before the map",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

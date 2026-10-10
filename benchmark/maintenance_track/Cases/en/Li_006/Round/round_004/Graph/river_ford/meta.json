@@ -1,0 +1,17 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited roads and functional areas of Ford District",
+  "id": "river_ford",
+  "kind": "graph",
+  "name": "Ford District",
+  "parent_id": "grain_route_graph",
+  "second_level_graph_ids": [
+    "side_path",
+    "side_approach",
+    "side_gate",
+    "side_zhai",
+    "main_zhai"
+  ],
+  "type": "first_level_graph_meta"
+}

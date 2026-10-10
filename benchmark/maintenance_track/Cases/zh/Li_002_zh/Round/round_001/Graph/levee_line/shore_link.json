@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shore_link",
+  "parent_id": "levee_line",
+  "name": "料场滨河连接段",
+  "description": "普通连续通行地块",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

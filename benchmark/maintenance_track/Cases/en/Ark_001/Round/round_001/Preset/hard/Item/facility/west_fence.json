@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "The fence knocked over when the freight gate incident broke out",
+  "holder": {
+    "id": "west_fence",
+    "kind": "second_level_graph"
+  },
+  "id": "west_fence",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "West Gate freight fence",
+  "properties": {
+    "name": "West Gate freight fence",
+    "purpose": "The fence knocked over when the freight gate incident broke out"
+  },
+  "state": {
+    "operational": true,
+    "status": "upright"
+  },
+  "type": "item_instance"
+}

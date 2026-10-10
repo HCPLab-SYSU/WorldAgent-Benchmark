@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "贫民区骚乱是否已经逼近学校的周边状态",
+  "holder": {
+    "id": "school_front",
+    "kind": "second_level_graph"
+  },
+  "id": "school_perimeter",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "学校周边",
+  "properties": {
+    "name": "学校周边",
+    "purpose": "贫民区骚乱是否已经逼近学校的周边状态"
+  },
+  "state": {
+    "operational": true,
+    "status": "quiet"
+  },
+  "type": "item_instance"
+}

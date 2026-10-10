@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "检查员确认余震损伤集中在东桥台；单项写入 state.assessment",
+  "id": "assess_aftershock",
+  "kind": "logic",
+  "name": "检查员确认余震损伤集中在东桥台",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "inspector": {
+      "description": "触发时提供的 inspector",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.assessment",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": "aftershock_checked"
+  }
+}

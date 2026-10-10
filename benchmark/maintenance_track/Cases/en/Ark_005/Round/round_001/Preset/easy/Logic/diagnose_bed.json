@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor inspects contamination on site at a bed and identifies what is seen, leaving only the inspection trigger; it does not persistently write a diagnosis, and does not at the same time register or treat the contamination.",
+  "id": "diagnose_bed",
+  "kind": "logic",
+  "name": "Inspect Contaminated Bed",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the diagnosis obtained from inspection",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

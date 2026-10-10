@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "pickup helicopter; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "heli_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "helicopter",
+  "item_type_id": "aircraft_type",
+  "kind": "item",
+  "name": "pickup helicopter",
+  "properties": {
+    "name": "pickup helicopter"
+  },
+  "state": {},
+  "type": "item_instance"
+}

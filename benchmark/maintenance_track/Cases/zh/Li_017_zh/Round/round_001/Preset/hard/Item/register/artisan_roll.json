@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "符文工会录入匠师姓名的匠籍",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  },
+  "id": "artisan_roll",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "匠籍",
+  "properties": {
+    "category": "匠籍",
+    "name": "匠籍"
+  },
+  "state": {
+    "content": "empty",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

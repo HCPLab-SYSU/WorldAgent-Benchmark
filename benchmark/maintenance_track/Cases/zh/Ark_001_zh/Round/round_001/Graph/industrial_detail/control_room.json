@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "应急灯、正常照明与无应答状态对应的实际控制空间。",
+  "id": "control_room",
+  "kind": "graph",
+  "name": "中央控制室",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "control",
+  "type": "second_level_graph_meta"
+}

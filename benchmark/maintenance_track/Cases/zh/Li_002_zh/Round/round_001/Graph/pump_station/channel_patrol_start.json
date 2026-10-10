@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_patrol_start",
+  "parent_id": "pump_station",
+  "name": "渠外岸道起点",
+  "description": "位于渠外，机组运行期间可正常巡查",
+  "q": -1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

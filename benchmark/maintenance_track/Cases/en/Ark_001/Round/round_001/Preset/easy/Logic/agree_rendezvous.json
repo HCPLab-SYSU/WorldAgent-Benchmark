@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actual participants negotiate and reach the rendezvous agreement described in the document; only the consensus is stored, it does not mean arrival at the rendezvous point.",
+  "id": "agree_rendezvous",
+  "kind": "logic",
+  "name": "Reach an explicit rendezvous agreement",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

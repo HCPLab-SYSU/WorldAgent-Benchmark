@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把山墙受损状态写入器物；单项写入 state.status",
+  "id": "log_wall_check",
+  "kind": "logic",
+  "name": "登记危墙判定",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "wall": {
+      "description": "触发时提供的 wall",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$wall",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

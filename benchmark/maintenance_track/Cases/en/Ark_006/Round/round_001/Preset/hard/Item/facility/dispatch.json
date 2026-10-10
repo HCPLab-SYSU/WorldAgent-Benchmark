@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_dispatch.json",
+  "description": "weather and dispatch record facility of the control tower",
+  "holder": {
+    "id": "tower",
+    "kind": "second_level_graph"
+  },
+  "id": "dispatch",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "dispatch desk",
+  "properties": {
+    "purpose": "weather and dispatch record facility of the control tower"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

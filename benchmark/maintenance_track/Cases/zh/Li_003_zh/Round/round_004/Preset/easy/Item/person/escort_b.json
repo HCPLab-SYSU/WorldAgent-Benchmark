@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "escort_b",
+  "item_type_id": "person",
+  "name": "乙担架两人护送组",
+  "description": "乙担架两人护送组；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_tent"
+  },
+  "properties": {
+    "name": "乙担架两人护送组",
+    "role": "乙担架两人护送组",
+    "count": 2
+  },
+  "state": {
+    "status": "待命"
+  }
+}

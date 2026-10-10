@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "Covered west workshop; the north and south transmission frames each have two box observation positions, with independent light paths that block rain shadows outside the window. The two operators, An Ning and the four boxes are on site together; Qi Xu and Ding Xi may witness nearby; the report writing surface is separate from the examination positions, and moving within the same room is not treated as a cross-cell move",
+  "id": "west",
+  "kind": "graph",
+  "name": "West Examination Table",
+  "parent_id": "court",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

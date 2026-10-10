@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The holder shows a touchable original document to a reader at the same location, preserving the actual showing and reading process, without writing in source content or the recipient's inference.",
+  "id": "show_document",
+  "kind": "logic",
+  "name": "Show an original document for reading",
+  "trigger_inputs": {
+    "actor": {
+      "description": "shower",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "original document",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reader": {
+      "description": "actual reader",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

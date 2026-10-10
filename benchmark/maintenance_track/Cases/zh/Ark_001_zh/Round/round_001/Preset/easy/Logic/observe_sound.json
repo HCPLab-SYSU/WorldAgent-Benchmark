@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "在场观察者实际听见文档所述声音或本次呼叫未得到回应，形成听觉观察记录。不以调用Data查询代替世界内听闻，也不自动产生该声音。",
+  "id": "observe_sound",
+  "kind": "logic",
+  "name": "听见声音或确认未响应",
+  "trigger_inputs": {
+    "record": {
+      "description": "具有明确内容和来源的本次行为记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "实际执行本能力的行为者；接报时为接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

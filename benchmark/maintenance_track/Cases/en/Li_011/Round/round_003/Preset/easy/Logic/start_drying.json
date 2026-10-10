@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Start drying a batch of racked wet dyed cloth; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "start_drying",
+  "kind": "logic",
+  "name": "Start drying a batch of racked wet dyed cloth",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.finish",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "Wet dyed cloth being dried"
+  }
+}

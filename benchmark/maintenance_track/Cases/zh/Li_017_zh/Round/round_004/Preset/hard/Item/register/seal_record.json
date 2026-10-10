@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "登记隔离规程与封存经过的记录册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seal_room"
+  },
+  "id": "seal_record",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "封存记录",
+  "properties": {
+    "category": "封存记录",
+    "name": "封存记录"
+  },
+  "state": {
+    "content": "未开记",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

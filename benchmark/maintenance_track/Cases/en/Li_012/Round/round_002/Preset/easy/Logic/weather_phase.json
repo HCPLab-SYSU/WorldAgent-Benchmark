@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "natural weather phase changes by itself; independent atomic action; does not complete movement, verification, registration, or other actions at the same time",
+  "id": "weather_phase",
+  "kind": "logic",
+  "name": "natural weather phase changes by itself",
+  "trigger_inputs": {
+    "target": {
+      "description": "wind force or season",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "actual natural phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A character starts an actual on-site task; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "begin_activity",
+  "kind": "logic",
+  "name": "A character starts an actual on-site task",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "The final value of this single field",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.activity",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

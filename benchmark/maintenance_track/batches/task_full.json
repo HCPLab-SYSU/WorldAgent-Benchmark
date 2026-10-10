@@ -1,0 +1,406 @@
+{
+  "cases_root": "../Cases/en",
+  "output_root": "../../../run/maintenance/full",
+  "api_config": "../../common/config/api_request.json",
+  "paos": {
+    "image": "worldagent-paos:c74eb53",
+    "version": "0.1.7.20260724",
+    "commit": "3e7cf7f"
+  },
+  "dsh": {
+    "image": "worldagent-dsh:local",
+    "version": "0.1.1-rc.2"
+  },
+  "runner": {
+    "host": "0.0.0.0",
+    "container_host": "host.docker.internal",
+    "port_start": 8100,
+    "startup_timeout_seconds": 120
+  },
+  "concurrency": {
+    "max_active": 8,
+    "max_agents": 3,
+    "max_evaluators": 5,
+    "evaluator_round_workers": 1
+  },
+  "timeouts": {
+    "prepare_seconds": 600,
+    "agent_seconds": 43200,
+    "verify_seconds": 1800,
+    "evaluator_overhead_seconds": 900
+  },
+  "tasks": [
+    {
+      "case": "Ark_001",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_001",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_001",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_003",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_003",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_003",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_004",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_004",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_004",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_005",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_005",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_005",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_006",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Ark_007",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Ark_007",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Ark_007",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_001",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_001",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_001",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_003",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_003",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_003",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_004",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Myth_005",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Myth_005",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Myth_005",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Chen_003",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Chen_003",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Chen_003",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_001",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_001",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_001",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_002",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_003",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_004",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_004",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_004",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_005",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_006",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_006",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_006",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_007",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_007",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_007",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_008",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_008",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_008",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_009",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_010",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_010",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_010",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_011",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_011",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_011",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_012",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_012",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_012",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_013",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_013",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_013",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_014",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_014",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_014",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_015",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_015",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_015",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_016",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_016",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_016",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_017",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_017",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_017",
+      "difficulty": "extreme"
+    },
+    {
+      "case": "Li_018",
+      "difficulty": "easy"
+    },
+    {
+      "case": "Li_018",
+      "difficulty": "hard"
+    },
+    {
+      "case": "Li_018",
+      "difficulty": "extreme"
+    }
+  ]
+}

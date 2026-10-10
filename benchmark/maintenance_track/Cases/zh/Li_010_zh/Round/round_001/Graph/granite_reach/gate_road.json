@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate_road",
+  "parent_id": "granite_reach",
+  "name": "站前道路",
+  "description": "商队停靠及招牌所在的站前空地",
+  "q": 0,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

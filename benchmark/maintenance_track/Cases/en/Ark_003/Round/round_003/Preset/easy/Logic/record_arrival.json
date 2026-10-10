@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Record the position actually reported by the boat crew into the harbor radio",
+  "id": "record_arrival",
+  "kind": "logic",
+  "name": "Record the arrival code",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Communication radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "report": {
+      "description": "The actual position code",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.arrival_report",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "$report"
+  }
+}

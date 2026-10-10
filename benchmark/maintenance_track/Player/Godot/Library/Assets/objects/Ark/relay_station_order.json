@@ -1,0 +1,34 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#DDD1B9",
+  "priority": 73,
+  "state_overlays": [
+    {
+      "field": "archived",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "sent",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "content",
+      "equals": "未填写",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "content",
+      "equals": "not filled",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

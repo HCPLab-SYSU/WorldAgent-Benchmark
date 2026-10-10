@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "archive_cabinet",
+  "item_type_id": "container",
+  "name": "档案室物证柜",
+  "description": "档案室物证柜；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "档案室物证柜"
+  },
+  "state": {
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "archive_room"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

@@ -1,0 +1,44 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "消耗品类别，可记录整数数量并允许人物随身",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "supply",
+  "properties": {
+    "name": {
+      "description": "物料名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "在册数量",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "burning": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "burning 的实际状态"
+    },
+    "bundled": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "bundled 的实际状态"
+    },
+    "weighed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "weighed 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

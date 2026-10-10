@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "second_letter",
+  "item_type_id": "document",
+  "name": "再谕文书",
+  "description": "再谕文书；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "再谕文书"
+  },
+  "state": {
+    "content": "再谕文辞已写"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "staff_desk"
+  }
+}

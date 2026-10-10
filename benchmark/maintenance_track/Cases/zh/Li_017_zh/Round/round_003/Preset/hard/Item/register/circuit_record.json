@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "登记回路布设与合成的记录册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "formation_yard"
+  },
+  "id": "circuit_record",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "回路记录",
+  "properties": {
+    "category": "回路记录",
+    "name": "回路记录"
+  },
+  "state": {
+    "content": "未开记",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

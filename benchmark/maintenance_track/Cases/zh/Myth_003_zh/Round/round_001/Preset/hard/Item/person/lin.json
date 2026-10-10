@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lin",
+  "item_type_id": "person",
+  "name": "林澄",
+  "description": "侦探，初始在阅览台，联合证据推理而不预设犯人",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

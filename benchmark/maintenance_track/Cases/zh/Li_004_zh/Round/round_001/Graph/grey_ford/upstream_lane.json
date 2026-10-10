@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upstream_lane",
+  "parent_id": "grey_ford",
+  "name": "上游北岸小道",
+  "description": "使者与残部由集结处进北营区域的连续小道",
+  "q": -5,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

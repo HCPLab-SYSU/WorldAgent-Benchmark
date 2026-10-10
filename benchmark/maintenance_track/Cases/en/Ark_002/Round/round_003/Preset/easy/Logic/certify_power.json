@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "An engineer marks the generator's power certification as stable.",
+  "id": "certify_power",
+  "kind": "logic",
+  "name": "Certify Stable Power",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "equipment": {
+      "description": "generator passing the load test",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.certification",
+    "target_id": "$equipment",
+    "target_kind": "item",
+    "value": "stable"
+  }
+}

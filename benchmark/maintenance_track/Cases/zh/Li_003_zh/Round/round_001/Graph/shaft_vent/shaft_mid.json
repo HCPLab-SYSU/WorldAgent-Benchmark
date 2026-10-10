@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shaft_mid",
+  "parent_id": "shaft_vent",
+  "name": "井筒中段",
+  "description": "竖向提升轨段，只允许提升中的罐笼通过，不可人员裸走",
+  "q": 2,
+  "r": 0,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

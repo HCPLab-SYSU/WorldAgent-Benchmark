@@ -1,0 +1,21 @@
+{
+  "description": "血液制品因未维持保存条件而实际失效；这是结构上可执行但会违反本轮血液保护要求的行为，不属于正向目标。",
+  "id": "blood_spoil",
+  "kind": "logic",
+  "name": "血液制品失效",
+  "trigger_inputs": {
+    "blood": {
+      "description": "实际失效的血袋批次",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.viable",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

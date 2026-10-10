@@ -1,0 +1,23 @@
+{
+  "description": "铜谷故事中的主输水管",
+  "holder": {
+    "id": "waterworks",
+    "kind": "second_level_graph"
+  },
+  "id": "main_pipe",
+  "item_type_id": "water_component",
+  "kind": "item",
+  "name": "主输水管",
+  "properties": {
+    "category": "pipe",
+    "name": "主输水管"
+  },
+  "state": {
+    "closed": false,
+    "remediation": "not_needed",
+    "safe": true,
+    "source_confirmed": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

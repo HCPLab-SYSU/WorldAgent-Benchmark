@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Appends one inventory, processing-completion or current-scan record to the same-location document's sleeve or separate record area; keeps old entries, does not change the original's identity, and does not stand in for actual cataloguing, stabilization or scanning.",
+  "id": "annotate_record",
+  "kind": "logic",
+  "name": "Append a document processing record",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual recorder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "notes": {
+      "description": "After preserving earlier entries, append only this one actual record",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "target": {
+      "description": "The document medium actually recorded this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.notes",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$notes"
+  }
+}

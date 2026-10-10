@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Write a fact into a record; an independent atomic behavior that does not simultaneously perform movement, verification, recording or other behaviors",
+  "id": "record_entry",
+  "kind": "logic",
+  "name": "Write a fact into a record",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the recorder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "book": {
+      "description": "the single document",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the new record content that retains old facts",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

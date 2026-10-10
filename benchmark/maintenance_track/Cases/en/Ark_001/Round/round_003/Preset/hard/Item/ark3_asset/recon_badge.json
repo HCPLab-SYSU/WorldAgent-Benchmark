@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Badge left on the barn crossbeam; photographing it is required, but it need not be taken",
+  "holder": {
+    "id": "barn_beam",
+    "kind": "second_level_graph"
+  },
+  "id": "recon_badge",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Reunion badge",
+  "properties": {
+    "name": "Reunion badge",
+    "purpose": "Badge left on the barn crossbeam; photographing it is required, but it need not be taken"
+  },
+  "state": {
+    "status": "on_beam"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The Warehouse Keeper releases the emergency medicine after the bridge is closed; single-field write to state.released",
+  "id": "release_medicine",
+  "kind": "logic",
+  "name": "The Warehouse Keeper releases the emergency medicine after the bridge is closed",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "keeper": {
+      "description": "the keeper provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "the medicine provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.released",
+    "target_id": "$medicine",
+    "target_kind": "item",
+    "value": true
+  }
+}

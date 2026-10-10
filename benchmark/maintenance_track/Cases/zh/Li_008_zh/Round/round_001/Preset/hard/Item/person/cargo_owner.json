@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cargo_owner",
+  "item_type_id": "person",
+  "name": "货主",
+  "description": "货主；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": "货主"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stack_front"
+  }
+}

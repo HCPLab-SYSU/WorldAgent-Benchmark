@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "machine",
+  "name": "实际车床",
+  "description": "机床本体，供电回路另为配电室实体",
+  "asset_path": "Assets/objects/Li/lathe.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设备名称"
+    }
+  },
+  "state": {
+    "cooling": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "机床冷却是否已投入"
+    },
+    "offset": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际刀补参数，初始未设定"
+    },
+    "spin_tested": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本次空转验证是否正常完成，不表示永久空转"
+    }
+  }
+}

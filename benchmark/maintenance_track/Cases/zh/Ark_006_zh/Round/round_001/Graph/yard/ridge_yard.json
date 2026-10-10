@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ridge_yard",
+  "parent_id": "yard",
+  "name": "灰脊岩坎",
+  "description": "编组场北侧高差边界，不能翻越",
+  "q": 2,
+  "r": -2,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

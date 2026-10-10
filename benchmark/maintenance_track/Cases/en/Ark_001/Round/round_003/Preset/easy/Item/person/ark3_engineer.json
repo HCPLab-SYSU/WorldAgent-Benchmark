@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Characters whose actions can be performed in this round; the initial position is only a preset implementation starting point and does not imply subsequent actions have already occurred in Input",
+  "holder": {
+    "id": "east_exit",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_engineer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Military police engineer",
+  "properties": {
+    "name": "Military police engineer",
+    "role": "Engineer who identifies unexploded devices and radio beacons"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

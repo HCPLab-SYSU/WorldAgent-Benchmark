@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "场地西侧的泵房外沿，不是新的关键设施对象。",
+  "id": "farm_pump_edge",
+  "kind": "graph",
+  "name": "农站泵房外沿",
+  "parent_id": "farm_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

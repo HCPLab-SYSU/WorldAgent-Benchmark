@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Detach one original card from a box's outer slot so that the detacher holds it; it only removes the card and does not change its text, open the sample box, or store it in the evidence folder",
+  "id": "detach_old_card",
+  "kind": "logic",
+  "name": "Detach the old inserted card",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The card detacher",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The box the original card was inserted in",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "card": {
+      "description": "The original card being detached",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$card",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

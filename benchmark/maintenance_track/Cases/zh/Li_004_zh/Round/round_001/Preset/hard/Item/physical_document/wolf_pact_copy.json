@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wolf_pact_copy",
+  "item_type_id": "physical_document",
+  "name": "青狼盟约副本",
+  "description": "青狼盟约副本；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/document.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "river_islet"
+  },
+  "properties": {
+    "name": "青狼盟约副本"
+  },
+  "state": {
+    "content": "未抄写"
+  }
+}

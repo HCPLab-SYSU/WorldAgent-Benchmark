@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "待张贴在隔离区门口的消毒流程",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "disinfection_poster",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "消毒流程告示",
+  "properties": {
+    "name": "消毒流程告示",
+    "purpose": "待张贴在隔离区门口的消毒流程"
+  },
+  "state": {
+    "status": "not_posted"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "case_file",
+  "item_type_id": "paper",
+  "name": "原案卷正本",
+  "description": "原案卷正本；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "原案卷正本",
+    "source_text": null
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tally_office"
+  }
+}

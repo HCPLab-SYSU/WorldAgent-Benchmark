@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "An inspection walkway behind the city gate facilities, not implying the lockdown order has been lifted.",
+  "id": "city_north_wallwalk",
+  "kind": "graph",
+  "name": "Northern city wall patrol path",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

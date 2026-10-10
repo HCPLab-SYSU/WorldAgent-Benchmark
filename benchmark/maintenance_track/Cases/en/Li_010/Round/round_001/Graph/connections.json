@@ -1,0 +1,228 @@
+{
+  "connections": {
+    "court_stock": {
+      "a_id": "forecourt",
+      "b_id": "stock_yard",
+      "description": "freight courtyard road",
+      "form": "road",
+      "id": "court_stock",
+      "name": "East Forecourt to Stock Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "forestpath_forest": {
+      "a_id": "woodland_path",
+      "b_id": "woodland",
+      "description": "firewood transport road",
+      "form": "road",
+      "id": "forestpath_forest",
+      "name": "Woodland Path to Woodland",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_court": {
+      "a_id": "gate_road",
+      "b_id": "forecourt",
+      "description": "freight courtyard road",
+      "form": "road",
+      "id": "gate_court",
+      "name": "Station front to East Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_north": {
+      "a_id": "gate_road",
+      "b_id": "north_road",
+      "description": "main entry and exit road",
+      "form": "road",
+      "id": "gate_north",
+      "name": "Station front to North Post Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_stablepath": {
+      "a_id": "gate_road",
+      "b_id": "stable_path",
+      "description": "southbound road within the compound",
+      "form": "road",
+      "id": "gate_stablepath",
+      "name": "Station front to Stable Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_outer": {
+      "a_id": "north_road",
+      "b_id": "outer_road",
+      "description": "main entry and exit road",
+      "form": "road",
+      "id": "north_outer",
+      "name": "North Post Road to Outer Post Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outer_boundary": {
+      "a_id": "outer_road",
+      "b_id": "road_boundary",
+      "description": "main entry and exit road",
+      "form": "road",
+      "id": "outer_boundary",
+      "name": "Outer Post Road to Boundary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_slope": {
+      "a_id": "ruined_yard",
+      "b_id": "quarry_approach",
+      "description": "climb along the north side of the flood channel",
+      "form": "road",
+      "id": "ruin_slope",
+      "name": "Ruined Shed Yard to Approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slope_quarry": {
+      "a_id": "quarry_approach",
+      "b_id": "quarry_face",
+      "description": "quarry transport slope",
+      "form": "road",
+      "id": "slope_quarry",
+      "name": "Approach to Quarry Face",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stablepath_pasture": {
+      "a_id": "stable_path",
+      "b_id": "pasture",
+      "description": "pasture road",
+      "form": "road",
+      "id": "stablepath_pasture",
+      "name": "Stable Path to Pasture",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stablepath_wellcourt": {
+      "a_id": "stable_path",
+      "b_id": "well_court",
+      "description": "cross courtyard road",
+      "form": "road",
+      "id": "stablepath_wellcourt",
+      "name": "Stable Path to Well West Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stock_ruin": {
+      "a_id": "stock_yard",
+      "b_id": "ruined_yard",
+      "description": "demolition and clearing transport road",
+      "form": "road",
+      "id": "stock_ruin",
+      "name": "Stock Yard to Ruined Shed Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stock_tools": {
+      "a_id": "stock_yard",
+      "b_id": "tool_shed",
+      "description": "workshop front road",
+      "form": "road",
+      "id": "stock_tools",
+      "name": "Stock Yard to Tool Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stock_well": {
+      "a_id": "stock_yard",
+      "b_id": "well_point",
+      "description": "road beside the well",
+      "form": "road",
+      "id": "stock_well",
+      "name": "Stock Yard to Well Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_forestpath": {
+      "a_id": "well_point",
+      "b_id": "woodland_path",
+      "description": "detour road on the south side of the flood channel",
+      "form": "road",
+      "id": "well_forestpath",
+      "name": "Well Point to Woodland Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_to_court": {
+      "a_id": "well_point",
+      "b_id": "well_court",
+      "description": "courtyard road",
+      "form": "road",
+      "id": "well_to_court",
+      "name": "Well Point to Well West Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wellcourt_forecourt": {
+      "a_id": "well_court",
+      "b_id": "forecourt",
+      "description": "courtyard road",
+      "form": "road",
+      "id": "wellcourt_forecourt",
+      "name": "Well West Court to East Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "granite_reach_graph",
+  "type": "graph_connections"
+}

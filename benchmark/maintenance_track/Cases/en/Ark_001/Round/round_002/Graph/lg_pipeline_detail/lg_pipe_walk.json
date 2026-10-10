@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The inspection walkway laid along the pipeline; it does not automatically complete the gate check.",
+  "id": "lg_pipe_walk",
+  "kind": "graph",
+  "name": "Pipeline inspection walkway",
+  "parent_id": "lg_pipeline_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

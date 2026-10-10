@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "old cofferdam timber-pile batch with an independent position and state",
+  "holder": {
+    "id": "seepage_point",
+    "kind": "second_level_graph"
+  },
+  "id": "cofferdam_wood",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "old cofferdam timber-pile batch",
+  "properties": {
+    "category": "old cofferdam timber-pile batch",
+    "name": "old cofferdam timber-pile batch"
+  },
+  "state": {
+    "quantity": 1,
+    "unit": "batch"
+  },
+  "type": "item_instance"
+}

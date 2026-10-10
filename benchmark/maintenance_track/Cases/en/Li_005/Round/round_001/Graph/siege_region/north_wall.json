@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "North City Wall (Impassable); an actual plot in the limited map",
+  "id": "north_wall",
+  "kind": "graph",
+  "name": "North City Wall (Impassable)",
+  "parent_id": "siege_region",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

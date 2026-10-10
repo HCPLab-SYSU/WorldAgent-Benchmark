@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Links the records area, the Reception Rear Corridor and the logistics exit",
+  "id": "repair_vestibule",
+  "kind": "graph",
+  "name": "Logistics Work Corridor",
+  "parent_id": "station",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "base_valley",
+  "parent_id": "frostbelt_graph",
+  "name": "基地谷",
+  "description": "大本营、前进营地、坡地及溪岸围成的有限谷盆区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "base_camp",
+    "camp_lane",
+    "forward_camp",
+    "valley_lane",
+    "valley_mouth",
+    "wall_site",
+    "tent_pad",
+    "weather_post",
+    "snow_pit",
+    "slope_path",
+    "south_slope",
+    "creek_path",
+    "creek_side",
+    "store_pad",
+    "north_cliff",
+    "upper_cliff",
+    "creek_water",
+    "drift_edge"
+  ]
+}

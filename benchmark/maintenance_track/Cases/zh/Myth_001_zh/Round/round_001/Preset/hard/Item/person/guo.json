@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guo",
+  "item_type_id": "person",
+  "name": "巡夜人郭安",
+  "description": "巡夜人郭安，初在档案室，尚未开始此次看守",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "source": "巡夜人郭安，初在档案室，尚未开始此次看守"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "displaying": false,
+    "analyzing": false,
+    "testimony": [],
+    "conclusion": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "archive"
+  }
+}

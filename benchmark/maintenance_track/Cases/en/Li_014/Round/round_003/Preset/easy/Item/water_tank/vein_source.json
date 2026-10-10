@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Limited Drawable Vein; the same real identity as described in every Round",
+  "holder": {
+    "id": "vein_bend",
+    "kind": "second_level_graph"
+  },
+  "id": "vein_source",
+  "item_type_id": "water_tank",
+  "kind": "item",
+  "name": "Limited Drawable Vein",
+  "properties": {
+    "capacity": 20,
+    "name": "Limited Drawable Vein",
+    "site": "Limited Drawable Vein"
+  },
+  "state": {
+    "checked_stock": 0,
+    "status": "undiscovered",
+    "stock": 20
+  },
+  "type": "item_instance"
+}

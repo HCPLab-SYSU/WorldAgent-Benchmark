@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "actual space cell of the Warehouse Outer Wall",
+  "id": "stack_wall",
+  "kind": "graph",
+  "name": "Warehouse Outer Wall",
+  "parent_id": "warehouse_row",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

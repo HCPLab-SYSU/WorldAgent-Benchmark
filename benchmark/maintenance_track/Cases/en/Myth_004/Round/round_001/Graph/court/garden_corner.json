@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "End of the maintenance walk; the ditch cannot be crossed here into the laboratory",
+  "id": "garden_corner",
+  "kind": "graph",
+  "name": "Drainage Maintenance Platform",
+  "parent_id": "court",
+  "q": -3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

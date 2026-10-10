@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "the caravan moves along one post road when leaving; one trigger writes only one target field",
+  "id": "caravan_depart",
+  "kind": "logic",
+  "name": "the caravan moves along one post road when leaving",
+  "trigger_inputs": {
+    "caravan": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the currently adjacent passable post-road cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$caravan",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

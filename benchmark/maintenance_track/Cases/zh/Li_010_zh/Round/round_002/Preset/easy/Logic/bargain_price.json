@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "议定价钱并登记；单项写入 state.content",
+  "id": "bargain_price",
+  "kind": "logic",
+  "name": "议价并登记",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "触发时提供的 log",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

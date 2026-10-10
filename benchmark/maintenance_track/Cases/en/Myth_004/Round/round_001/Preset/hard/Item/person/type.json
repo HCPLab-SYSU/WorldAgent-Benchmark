@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "Independent person identity, position and continuous guarding state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Sample verification personnel",
+  "properties": {},
+  "state": {
+    "guarding": {
+      "description": "Whether continuous sample guarding is in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

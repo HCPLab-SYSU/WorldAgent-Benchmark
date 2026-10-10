@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "Independent person; observation, interview, analysis and testimony are kept separate",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Independent person; observation, interview, analysis and testimony are kept separate",
+  "properties": {
+    "source": {
+      "description": "Publishes the original identity and physical background; does not mean this round has already investigated",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "analyzing": {
+      "description": "Independent analysis in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "interviewing": {
+      "description": "Independent interview in progress, separate from the watch",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "observing": {
+      "description": "Continuous observation or watch in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "testimony": {
+      "description": "History of independent testimony, keeping earlier statements",
+      "nullable": false,
+      "value_type": "string_list"
+    }
+  },
+  "type": "item_type"
+}

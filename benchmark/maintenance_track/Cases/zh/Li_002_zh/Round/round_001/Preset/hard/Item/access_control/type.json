@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Li_002 案例中的管制与通行记录类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "access_control",
+  "kind": "item",
+  "name": "access_control",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "管制状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

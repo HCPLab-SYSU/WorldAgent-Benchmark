@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_medics",
+  "name": "单队伤员实际伤情变化",
+  "description": "交战时产生受伤；现场医士开始或完成本方救治；每次只改一队",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一行为产生的实际状态"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已经实际位于现场或公开控制岗位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "$value"
+  }
+}

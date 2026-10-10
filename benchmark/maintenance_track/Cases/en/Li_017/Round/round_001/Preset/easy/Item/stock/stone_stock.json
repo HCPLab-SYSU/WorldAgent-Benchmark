@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "quota stock of rune stones kept in the elemental vault",
+  "holder": {
+    "id": "elemental_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Rune Stone Stock",
+  "properties": {
+    "name": "Rune Stone Stock"
+  },
+  "state": {
+    "amount": 4
+  },
+  "type": "item_instance"
+}

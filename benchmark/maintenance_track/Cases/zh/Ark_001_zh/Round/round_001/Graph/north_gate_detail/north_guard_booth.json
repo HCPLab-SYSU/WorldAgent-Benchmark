@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "守备军警冲出前所在的岗亭。",
+  "id": "north_guard_booth",
+  "kind": "graph",
+  "name": "北门岗亭",
+  "parent_id": "north_gate_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "booth",
+  "type": "second_level_graph_meta"
+}

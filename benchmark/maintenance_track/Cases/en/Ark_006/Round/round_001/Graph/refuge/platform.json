@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "where the train parks and the wheel chock is, with a detraining platform beside the rail",
+  "id": "platform",
+  "kind": "graph",
+  "name": "Wind-Shelter Platform",
+  "parent_id": "refuge",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "waste_transfer",
+  "parent_id": "cultivation",
+  "name": "废物转运廊",
+  "description": "废物凹间至隔离柜间的连续侧道",
+  "q": 1,
+  "r": 3,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

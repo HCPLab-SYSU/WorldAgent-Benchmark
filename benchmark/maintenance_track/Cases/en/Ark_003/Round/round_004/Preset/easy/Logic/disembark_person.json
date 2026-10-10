@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "One person carried by the evacuation boat reaches shore via the lowered gangway, changing only that person's holder to the actual landing cell",
+  "id": "disembark_person",
+  "kind": "logic",
+  "name": "Disembark",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The actual landing place",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "person": {
+      "description": "The person disembarking",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "stretcher_two",
+  "item_type_id": "stretcher",
+  "name": "乙单人担架",
+  "description": "乙单人担架；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_tent"
+  },
+  "properties": {
+    "name": "乙单人担架",
+    "category": "乙单人担架",
+    "capacity": 1
+  },
+  "state": {
+    "status": "可用"
+  }
+}

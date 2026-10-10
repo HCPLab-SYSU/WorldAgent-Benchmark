@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "The approach platform of the building's side stairway; real movement to the rooftop is still required.",
+  "id": "ruin_a_landing",
+  "kind": "graph",
+  "name": "Dilapidated Building A Side Stairway Platform",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

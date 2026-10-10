@@ -1,0 +1,59 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "glass_court",
+  "connections": {
+    "east_cold_lobby": {
+      "id": "east_cold_lobby",
+      "a_id": "east",
+      "b_id": "cold_lobby",
+      "form": "door",
+      "name": "冷光翼外门",
+      "description": "从东桌进入缓冲间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cold_lobby_cold": {
+      "id": "cold_lobby_cold",
+      "a_id": "cold_lobby",
+      "b_id": "cold",
+      "form": "door",
+      "name": "冷光室内门",
+      "description": "四盒须经缓冲间后进工作间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_gallery_technicians_corridor": {
+      "id": "east_gallery_technicians_corridor",
+      "a_id": "east_gallery",
+      "b_id": "technicians_corridor",
+      "form": "road",
+      "name": "技术侧廊入口",
+      "description": "有顶备选路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "technicians_corridor_cold_lobby": {
+      "id": "technicians_corridor_cold_lobby",
+      "a_id": "technicians_corridor",
+      "b_id": "cold_lobby",
+      "form": "road",
+      "name": "冷光缓冲间侧接段",
+      "description": "仍须经同一缓冲间进入冷光室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

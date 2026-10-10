@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "status only indicates whether this West Gate conflict has ended.",
+  "holder": {
+    "id": "west_containers",
+    "kind": "second_level_graph"
+  },
+  "id": "west_conflict",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "West Gate firefight situation",
+  "properties": {
+    "name": "West Gate firefight situation",
+    "purpose": "status only indicates whether this West Gate conflict has ended."
+  },
+  "state": {
+    "operational": true,
+    "status": "not_started"
+  },
+  "type": "item_instance"
+}

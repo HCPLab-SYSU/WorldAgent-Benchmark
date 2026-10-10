@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "market_warden",
+  "item_type_id": "person",
+  "name": "渡口守市吏",
+  "description": "渡口守市吏；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "co_manage_office"
+  },
+  "properties": {
+    "name": "渡口守市吏",
+    "role": "渡口守市吏"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

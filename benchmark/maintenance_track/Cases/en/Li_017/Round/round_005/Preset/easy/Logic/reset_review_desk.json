@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Reset the table body after the objects are removed and the display slots are cleared; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "reset_review_desk",
+  "kind": "logic",
+  "name": "Reset the table body after the objects are removed and the display slots are cleared",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "ready"
+  }
+}

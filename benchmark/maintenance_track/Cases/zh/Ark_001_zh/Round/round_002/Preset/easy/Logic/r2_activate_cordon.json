@@ -1,0 +1,26 @@
+{
+  "description": "校门与医院后门警戒干员实际就位后，启用指定端点的警戒标识；两端分别写入，共同表示一条保护线，不声称拦下未叙述的平民。",
+  "id": "r2_activate_cordon",
+  "kind": "logic",
+  "name": "启用保护警戒线端点",
+  "trigger_inputs": {
+    "sentinel": {
+      "description": "该端实际就位的干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sign": {
+      "description": "警戒端点标识",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$sign",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "letter sent to the inn to verify the nephew's whereabouts",
+  "holder": {
+    "id": "detective",
+    "kind": "item"
+  },
+  "id": "inquiry_letter",
+  "item_type_id": "inquiry_letter",
+  "kind": "item",
+  "name": "Letter of Inquiry into the Nephew's Whereabouts",
+  "properties": {
+    "name": "Letter of Inquiry into the Nephew's Whereabouts"
+  },
+  "state": {
+    "content": "not sent",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

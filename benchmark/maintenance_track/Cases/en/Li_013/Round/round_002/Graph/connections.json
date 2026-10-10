@@ -1,0 +1,228 @@
+{
+  "connections": {
+    "cave_path_ice_cave": {
+      "a_id": "cave_path",
+      "b_id": "ice_cave",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "cave_path_ice_cave",
+      "name": "cave_path to ice_cave",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cave_path_wreck_path": {
+      "a_id": "cave_path",
+      "b_id": "wreck_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "cave_path_wreck_path",
+      "name": "cave_path to wreck_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crevasse_one_far_one": {
+      "a_id": "crevasse_one",
+      "b_id": "far_one",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "crevasse_one_far_one",
+      "name": "crevasse_one to far_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crevasse_two_far_two": {
+      "a_id": "crevasse_two",
+      "b_id": "far_two",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "crevasse_two_far_two",
+      "name": "crevasse_two to far_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_join_cave_path": {
+      "a_id": "east_join",
+      "b_id": "cave_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "east_join_cave_path",
+      "name": "east_join to cave_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "far_one_east_join": {
+      "a_id": "far_one",
+      "b_id": "east_join",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "far_one_east_join",
+      "name": "far_one to east_join",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "far_two_east_join": {
+      "a_id": "far_two",
+      "b_id": "east_join",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "far_two_east_join",
+      "name": "far_two to east_join",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ice_cave_wreck_slope": {
+      "a_id": "ice_cave",
+      "b_id": "wreck_slope",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "ice_cave_wreck_slope",
+      "name": "ice_cave to wreck_slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "near_one_crevasse_one": {
+      "a_id": "near_one",
+      "b_id": "crevasse_one",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "near_one_crevasse_one",
+      "name": "near_one to crevasse_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "near_two_crevasse_two": {
+      "a_id": "near_two",
+      "b_id": "crevasse_two",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "near_two_crevasse_two",
+      "name": "near_two to crevasse_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pass_camp_west_join": {
+      "a_id": "pass_camp",
+      "b_id": "west_join",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "pass_camp_west_join",
+      "name": "pass_camp to west_join",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pass_gate_pass_camp": {
+      "a_id": "pass_gate",
+      "b_id": "pass_camp",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "pass_gate_pass_camp",
+      "name": "pass_gate to pass_camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "snow_entry_pass_gate": {
+      "a_id": "snow_entry",
+      "b_id": "pass_gate",
+      "description": "A snow trail initially blocked by snow; passable only after rope crew one clears it at the entrance",
+      "form": "road",
+      "id": "snow_entry_pass_gate",
+      "name": "snow_entry to pass_gate",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "valley_mouth_snow_entry": {
+      "a_id": "valley_mouth",
+      "b_id": "snow_entry",
+      "description": "Adjacent valley-mouth/snow-trail entrance across the first-level block boundary",
+      "form": "trail",
+      "id": "valley_mouth_snow_entry",
+      "name": "valley_mouth to snow_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_join_near_one": {
+      "a_id": "west_join",
+      "b_id": "near_one",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "west_join_near_one",
+      "name": "west_join to near_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_join_near_two": {
+      "a_id": "west_join",
+      "b_id": "near_two",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "west_join_near_two",
+      "name": "west_join to near_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wreck_path_wreck_slope": {
+      "a_id": "wreck_path",
+      "b_id": "wreck_slope",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "wreck_path_wreck_slope",
+      "name": "wreck_path to wreck_slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "frostbelt_graph",
+  "type": "graph_connections"
+}

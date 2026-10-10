@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the case-closure archiving in the report cabinet; single-item write to state.content",
+  "id": "archive_final_report",
+  "kind": "logic",
+  "name": "register report archiving",
+  "trigger_inputs": {
+    "cabinet": {
+      "description": "the cabinet provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$cabinet",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

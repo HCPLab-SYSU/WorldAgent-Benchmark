@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Opening lockers not authorized; does not connect to the investigation baggage room",
+  "id": "baggage_locker",
+  "kind": "graph",
+  "name": "Private baggage locker area",
+  "parent_id": "train",
+  "q": 13,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

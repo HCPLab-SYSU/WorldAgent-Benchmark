@@ -1,0 +1,175 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "double_stage",
+  "connections": {
+    "rear_gate_freight_entry": {
+      "id": "rear_gate_freight_entry",
+      "a_id": "rear_gate",
+      "b_id": "freight_entry",
+      "form": "detail",
+      "name": "后廊货梯门",
+      "description": "本轮开放的后送门槛，只接入货梯入口段",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "freight_entry_center": {
+      "id": "freight_entry_center",
+      "a_id": "freight_entry",
+      "b_id": "freight",
+      "form": "road",
+      "name": "货梯入场段",
+      "description": "后送线进入受监看汇合口",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "freight_store_entry": {
+      "id": "freight_store_entry",
+      "a_id": "freight",
+      "b_id": "store_entry",
+      "form": "road",
+      "name": "景片转运首段",
+      "description": "直线通廊的第一路段",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_entry_room": {
+      "id": "store_entry_room",
+      "a_id": "store_entry",
+      "b_id": "store",
+      "form": "road",
+      "name": "景片转运末段",
+      "description": "经库门抵达取证台，不能跳过廊道",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "workbench_maintenance": {
+      "id": "workbench_maintenance",
+      "a_id": "workbench",
+      "b_id": "maintenance_landing",
+      "form": "detail",
+      "name": "人员检修通道",
+      "description": "仅人员及手提器材可以经过，台车不得通行",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "maintenance_freight": {
+      "id": "maintenance_freight",
+      "a_id": "maintenance_landing",
+      "b_id": "freight",
+      "form": "stairs",
+      "name": "货梯检修梯",
+      "description": "检修人员抵达同一摄录汇合口",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "maintenance_packing": {
+      "id": "maintenance_packing",
+      "a_id": "maintenance_landing",
+      "b_id": "packing",
+      "form": "door",
+      "name": "检修休息位门",
+      "description": "死端辅助空间，无进入库区的暗门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_rack_lane": {
+      "id": "entry_rack_lane",
+      "a_id": "store_entry",
+      "b_id": "rack_lane",
+      "form": "door",
+      "name": "架间侧门",
+      "description": "通过货梯汇合口后才可使用的库内支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_east_stack": {
+      "id": "store_east_stack",
+      "a_id": "store",
+      "b_id": "east_stack",
+      "form": "door",
+      "name": "库内东门",
+      "description": "取证台通往东景片位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rack_east": {
+      "id": "rack_east",
+      "a_id": "rack_lane",
+      "b_id": "east_stack",
+      "form": "road",
+      "name": "景架横道",
+      "description": "库内替代路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rack_south_lane": {
+      "id": "rack_south_lane",
+      "a_id": "rack_lane",
+      "b_id": "rack_south",
+      "form": "road",
+      "name": "景架末段",
+      "description": "库内南侧作业路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_south_stack": {
+      "id": "east_south_stack",
+      "a_id": "east_stack",
+      "b_id": "rack_south",
+      "form": "road",
+      "name": "景架南转角",
+      "description": "不通外墙的库内环路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

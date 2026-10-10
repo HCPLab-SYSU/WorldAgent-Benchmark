@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Eastern aisle inside the barn; the crossbeam inspection position remains a separate location.",
+  "id": "barn_side_aisle",
+  "kind": "graph",
+  "name": "Eastern aisle of the barn",
+  "parent_id": "barn_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

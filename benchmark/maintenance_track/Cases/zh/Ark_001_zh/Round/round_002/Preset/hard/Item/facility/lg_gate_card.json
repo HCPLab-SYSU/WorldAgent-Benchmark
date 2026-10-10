@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "尚未启用的入口核查设施",
+  "holder": {
+    "id": "lg_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_gate_card",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北入口检查卡",
+  "properties": {
+    "name": "北入口检查卡",
+    "purpose": "入城核查"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

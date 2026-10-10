@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "灰河渡口故事中的粮仓存粮",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "granary_grain",
+  "item_type_id": "grain",
+  "kind": "item",
+  "name": "粮仓存粮",
+  "properties": {
+    "name": "粮仓存粮"
+  },
+  "state": {
+    "amount": 350
+  },
+  "type": "item_instance"
+}

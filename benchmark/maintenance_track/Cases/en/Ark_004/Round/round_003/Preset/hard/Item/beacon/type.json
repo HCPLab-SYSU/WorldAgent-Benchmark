@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+  "description": "Beacon with its own tuning and check states",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "beacon",
+  "kind": "item",
+  "name": "Beacon",
+  "properties": {},
+  "state": {
+    "checked": {
+      "description": "Final check passed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "tuned": {
+      "description": "Tuning complete",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

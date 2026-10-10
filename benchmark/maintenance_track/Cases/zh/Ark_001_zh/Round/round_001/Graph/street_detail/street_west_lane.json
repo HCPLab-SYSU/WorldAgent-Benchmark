@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "中央大道西侧的后巷，连接商铺与南段街面。",
+  "id": "street_west_lane",
+  "kind": "graph",
+  "name": "西侧商铺后巷",
+  "parent_id": "street_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited adjacent roads and functional rooms of the Clock Tower Quarter",
+  "id": "clock_quarter",
+  "kind": "graph",
+  "name": "Clock Tower Quarter",
+  "parent_id": "tide_wharf_graph",
+  "second_level_graph_ids": [
+    "drum_entry",
+    "drum_bench",
+    "tower_lane",
+    "clock_tower",
+    "yamen_lane",
+    "river_lane",
+    "riverside_step",
+    "mud_near",
+    "mud_flat",
+    "river_water"
+  ],
+  "type": "first_level_graph_meta"
+}

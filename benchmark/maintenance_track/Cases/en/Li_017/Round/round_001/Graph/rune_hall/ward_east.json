@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Pillar base on the east side of the seal room; requires a person to be present",
+  "id": "ward_east",
+  "kind": "graph",
+  "name": "East Ward Pillar Position",
+  "parent_id": "rune_hall",
+  "q": 9,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sect_gate",
+  "parent_id": "qingxu_sect",
+  "name": "山门",
+  "description": "守门验帖处，林寒初在此",
+  "q": 0,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [
+    "entrance"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

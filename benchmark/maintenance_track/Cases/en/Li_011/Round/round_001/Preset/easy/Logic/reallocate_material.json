@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Write one end's quantity for splitting or merging same-kind same-state material; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "reallocate_material",
+  "kind": "logic",
+  "name": "Write one end's quantity for splitting or merging same-kind same-state material",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "The direct result of this batch's quantity, which must obey the actual consumption or split/merge source",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "counterpart": {
+      "description": "The other actual batches of this split/merge; every end's quantity must conserve within this submission",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

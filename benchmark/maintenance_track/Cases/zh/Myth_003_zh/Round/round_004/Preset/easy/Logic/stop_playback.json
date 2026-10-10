@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "stop_playback",
+  "name": "结束原影像本次播放",
+  "description": "结束同一原影像的本次连续播放，保留原片及此前播放过程，不停止其他人的查阅。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同地播放操作者"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际播放的原影像"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.playing",
+    "value": false
+  }
+}

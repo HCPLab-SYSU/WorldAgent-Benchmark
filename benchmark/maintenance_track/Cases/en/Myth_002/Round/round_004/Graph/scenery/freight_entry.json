@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the first track section outside the rear-transfer door",
+  "id": "freight_entry",
+  "kind": "graph",
+  "name": "freight-lift entry section",
+  "parent_id": "scenery",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The entrance hall behind the main gate, with the actual entrance preserved between interior and exterior spaces.",
+  "id": "lg_hq_lobby",
+  "kind": "graph",
+  "name": "Lungmen Guard Department Entrance Hall",
+  "parent_id": "lg_hq_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

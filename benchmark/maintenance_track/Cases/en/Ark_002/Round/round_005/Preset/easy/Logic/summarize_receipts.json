@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "summarize_receipts",
+  "name": "Summarize Relay Receipts",
+  "description": "The dispatcher summarizes the confirmed medicine acceptance, patient recovery and generator handover results into a formal receipt.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio storing the summary"
+    },
+    "summary": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "summary text of the confirmed results"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.summary",
+    "value": "$summary"
+  }
+}

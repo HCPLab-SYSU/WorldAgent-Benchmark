@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vent_pad",
+  "parent_id": "portal_camp",
+  "name": "通风机位",
+  "description": "通风机组吊装就位的机位",
+  "q": 1,
+  "r": -1,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

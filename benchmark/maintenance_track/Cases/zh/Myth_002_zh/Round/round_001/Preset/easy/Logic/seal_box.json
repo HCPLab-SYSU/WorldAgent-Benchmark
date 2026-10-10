@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seal_box",
+  "name": "封好一只箱体",
+  "description": "把一只箱体封闭保管，使封口阶段变为sealed；不改动身份标记、内容物或检查记录。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "封存者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "该只箱体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.closure",
+    "value": "sealed"
+  }
+}

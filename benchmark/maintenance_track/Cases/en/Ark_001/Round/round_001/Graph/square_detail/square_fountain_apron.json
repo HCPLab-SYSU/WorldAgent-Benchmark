@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "Paved ground around the fountain where one can stay.",
+  "id": "square_fountain_apron",
+  "kind": "graph",
+  "name": "Fountain south paving",
+  "parent_id": "square_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

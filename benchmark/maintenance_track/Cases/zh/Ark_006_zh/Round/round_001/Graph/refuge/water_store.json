@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "water_store",
+  "parent_id": "refuge",
+  "name": "后勤水料坪",
+  "description": "存放日常水料的诊所后勤周转空地",
+  "q": -1,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

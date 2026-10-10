@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "seal_notice",
+  "item_type_id": "paper",
+  "name": "本案原封告",
+  "description": "本案原封告；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "本案原封告",
+    "source_text": "本案货栈查封公告。"
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "officer"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_court",
+  "parent_id": "north_station",
+  "name": "检修外坪",
+  "description": "可步行接近检修棚的工作小坪",
+  "q": -1,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

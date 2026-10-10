@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "the manor's silverware",
+  "holder": {
+    "id": "silver_chamber",
+    "kind": "second_level_graph"
+  },
+  "id": "silver_set",
+  "item_type_id": "valuable",
+  "kind": "item",
+  "name": "Silverware",
+  "properties": {
+    "name": "Silverware"
+  },
+  "state": {
+    "sealed": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

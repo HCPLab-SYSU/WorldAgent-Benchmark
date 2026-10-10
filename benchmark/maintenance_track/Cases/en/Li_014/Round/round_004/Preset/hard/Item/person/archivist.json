@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Archivist; the same real identity as described in every Round",
+  "holder": {
+    "id": "archive_box",
+    "kind": "second_level_graph"
+  },
+  "id": "archivist",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Archivist",
+  "properties": {
+    "name": "Archivist",
+    "role": "Archivist"
+  },
+  "state": {
+    "health": "walking",
+    "hired": false,
+    "phase": "idle",
+    "ready": false
+  },
+  "type": "item_instance"
+}

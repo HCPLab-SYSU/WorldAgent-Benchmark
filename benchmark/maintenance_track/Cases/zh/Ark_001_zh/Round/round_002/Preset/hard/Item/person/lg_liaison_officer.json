@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "已派驻切城临时收容点，负责协调当地秩序",
+  "holder": {
+    "id": "holding_point",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_liaison_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "近卫局联络官",
+  "properties": {
+    "name": "近卫局联络官",
+    "role": "联络官"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

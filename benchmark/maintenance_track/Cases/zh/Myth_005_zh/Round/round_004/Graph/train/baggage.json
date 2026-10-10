@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "baggage",
+  "parent_id": "train",
+  "name": "行李室",
+  "description": "中廊旁的独立房门内区，过车不穿此室",
+  "q": 14,
+  "r": -1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

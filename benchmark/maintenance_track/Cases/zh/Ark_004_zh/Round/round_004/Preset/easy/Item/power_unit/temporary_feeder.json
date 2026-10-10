@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "temporary_feeder",
+  "item_type_id": "power_unit",
+  "name": "临时馈线",
+  "description": "仍在带电工作的临时馈线",
+  "asset_path": "Assets/objects/Ark/relay_station_feeder.json",
+  "properties": {},
+  "state": {
+    "phase": "none",
+    "isolated": false,
+    "main_supply": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  }
+}

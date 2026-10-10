@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_wall",
+  "parent_id": "relay_yard",
+  "name": "东围墙基",
+  "description": "测量区东南外缘不可穿行的墙基",
+  "q": 6,
+  "r": 3,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

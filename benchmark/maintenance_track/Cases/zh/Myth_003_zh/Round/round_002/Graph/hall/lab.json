@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lab",
+  "parent_id": "hall",
+  "name": "纸张检验室",
+  "description": "两光学设备同处室内，保管员可近旁看护争议页",
+  "q": -3,
+  "r": 0,
+  "terrain": "laboratory",
+  "tags": [],
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把值班排定记入值班表；单项写入 state.content",
+  "id": "schedule_duty",
+  "kind": "logic",
+  "name": "登记值班排定",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "内门执事堂主管报到与派工的执事",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "inner_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "内门执事",
+  "properties": {
+    "name": "内门执事",
+    "role": "内门执事"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

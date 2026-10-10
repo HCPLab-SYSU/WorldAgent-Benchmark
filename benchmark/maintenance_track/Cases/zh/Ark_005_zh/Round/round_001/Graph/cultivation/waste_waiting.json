@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "waste_waiting",
+  "parent_id": "cultivation",
+  "name": "侧道缓冲处",
+  "description": "废物转运廊南侧可停留的缓冲处",
+  "q": 1,
+  "r": 4,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

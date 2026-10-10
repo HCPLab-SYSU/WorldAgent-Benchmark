@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The spent shell casings left at the water tower position; whether they have been discovered requires actual observation",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "empty_casings",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "spent shell casings at the water tower",
+  "properties": {
+    "function": "abandoned items",
+    "name": "spent shell casings at the water tower"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

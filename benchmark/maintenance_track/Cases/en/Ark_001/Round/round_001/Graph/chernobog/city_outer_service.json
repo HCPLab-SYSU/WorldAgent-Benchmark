@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "A ground area used for city boundary equipment maintenance, introducing no new Catastrophe observation evidence.",
+  "id": "city_outer_service",
+  "kind": "graph",
+  "name": "Northern city boundary maintenance apron",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "Main Section, 24 Wagons; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_convoy",
+    "kind": "item"
+  },
+  "id": "main_wagons",
+  "item_type_id": "convoy",
+  "kind": "item",
+  "name": "Main Section, 24 Wagons",
+  "properties": {
+    "name": "Main Section, 24 Wagons"
+  },
+  "state": {
+    "count": 24,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "description": "independent camera facing the upper stage; this investigation's recording has not yet begun",
+  "holder": {
+    "id": "upper",
+    "kind": "second_level_graph"
+  },
+  "id": "upper_camera",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "upper camera",
+  "properties": {
+    "purpose": "continuous recording toward the upper stage or proscenium"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "upper_view",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

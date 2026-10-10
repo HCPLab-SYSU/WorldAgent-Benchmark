@@ -1,0 +1,18 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_door",
+  "name": "打开一扇实际在场且允许开启的门",
+  "description": "人物在门的一侧打开这一扇允许开启的门，仅恢复对应门连接的通行；不自动结束询问，也不能把墙池等固定边界变为门。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "开门的人物"},
+    "target": {"value_type": "connection_ref", "nullable": false, "description": "本扇门对应的 Connection"}
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$target",
+    "path": "state.enterable",
+    "value": true
+  }
+}

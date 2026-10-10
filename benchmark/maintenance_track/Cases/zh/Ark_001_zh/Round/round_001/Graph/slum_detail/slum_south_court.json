@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "学校方向的居民院地，不构成校园内部入口。",
+  "id": "slum_south_court",
+  "kind": "graph",
+  "name": "学校方向居民院地",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

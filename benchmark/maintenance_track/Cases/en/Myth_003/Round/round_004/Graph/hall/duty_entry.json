@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "End of the north gallery; the historical recording point faces the inner_front_sealed doorway and covers the only commonly used entrance; the current original footage is played back in the duty room, not recorded live here",
+  "id": "duty_entry",
+  "kind": "graph",
+  "name": "Archive wing porch",
+  "parent_id": "hall",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

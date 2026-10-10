@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ridge_descent",
+  "parent_id": "north_station",
+  "name": "下山路",
+  "description": "山口通往中继站的最后一段",
+  "q": 1,
+  "r": -2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "This batch initially has no material issued and quantity zero; two pieces are drawn, one is consumed by cutting, and one remaining piece is returned",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "batch_blanks",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "This batch's work-in-process material",
+  "properties": {
+    "name": "This batch's work-in-process material"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

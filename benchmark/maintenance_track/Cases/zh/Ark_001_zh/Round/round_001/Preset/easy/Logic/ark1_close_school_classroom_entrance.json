@@ -1,0 +1,15 @@
+{
+  "description": "校方锁闭大门时同步关闭由校门外进入教学走廊的通路，不关闭校内学生到教室的通路。",
+  "id": "ark1_close_school_classroom_entrance",
+  "kind": "logic",
+  "name": "锁闭学校教学入口通路",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "school_front__school_corridor",
+    "target_kind": "connection",
+    "value": false
+  },
+  "asset_path": null
+}

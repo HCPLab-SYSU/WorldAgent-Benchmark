@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "wreck signal mirror; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "wreck_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "signal_mirror",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "wreck signal mirror",
+  "properties": {
+    "name": "wreck signal mirror"
+  },
+  "state": {
+    "phase": "available",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "把货物装上承运车马并交付其持有；一次触发只记录一次 holder 交付",
+  "id": "load_onto_carrier",
+  "kind": "logic",
+  "name": "装车交付承运",
+  "trigger_inputs": {
+    "carrier": {
+      "description": "触发时提供的 carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "goods": {
+      "description": "触发时提供的 goods",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$goods",
+    "target_kind": "item",
+    "value": {
+      "id": "$carrier",
+      "kind": "item"
+    }
+  }
+}

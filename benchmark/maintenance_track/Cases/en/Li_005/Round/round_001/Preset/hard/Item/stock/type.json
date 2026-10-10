@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Actual Grain or Arrow Stock; single identity, the holder is the only location fact, no duplicate headcount-position index is stored",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "stock",
+  "kind": "item",
+  "name": "Actual Grain or Arrow Stock",
+  "properties": {
+    "name": {
+      "description": "Independent entity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "The object's actual quantity",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

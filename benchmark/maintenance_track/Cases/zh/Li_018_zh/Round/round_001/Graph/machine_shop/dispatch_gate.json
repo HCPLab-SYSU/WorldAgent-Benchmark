@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dispatch_gate",
+  "parent_id": "machine_shop",
+  "name": "出厂交接位",
+  "description": "厂门内库外交货位置，是厂内运输的边界",
+  "q": -2,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

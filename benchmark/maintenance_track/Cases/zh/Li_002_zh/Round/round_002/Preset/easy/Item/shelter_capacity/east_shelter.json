@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "村民转移安置的安置院（容量 200 人）",
+  "holder": {
+    "id": "shelter_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "east_shelter",
+  "item_type_id": "shelter_capacity",
+  "kind": "item",
+  "name": "安置院",
+  "properties": {
+    "category": "安置",
+    "name": "安置院"
+  },
+  "state": {
+    "capacity": 200,
+    "registered_count": 0
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "城界附近的居民街坊，与城郊观云位置分开。",
+  "id": "city_northeast_housing",
+  "kind": "graph",
+  "name": "东北居民街坊",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

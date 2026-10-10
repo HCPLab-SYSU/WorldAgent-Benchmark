@@ -1,0 +1,384 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "rune_hall_graph",
+  "connections": {
+    "c01": {
+      "id": "c01",
+      "a_id": "gate",
+      "b_id": "exam_lobby",
+      "form": "path",
+      "name": "门庭入口",
+      "description": "开放邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c02": {
+      "id": "c02",
+      "a_id": "exam_lobby",
+      "b_id": "west_hall",
+      "form": "path",
+      "name": "大厅出口",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c03": {
+      "id": "c03",
+      "a_id": "west_hall",
+      "b_id": "inner_hall",
+      "form": "path",
+      "name": "中西厅连廊",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c04": {
+      "id": "c04",
+      "a_id": "west_hall",
+      "b_id": "judging_desk",
+      "form": "path",
+      "name": "评审台入口",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c05": {
+      "id": "c05",
+      "a_id": "judging_desk",
+      "b_id": "archive_passage",
+      "form": "path",
+      "name": "书档廊入口",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c06": {
+      "id": "c06",
+      "a_id": "archive_passage",
+      "b_id": "inner_hall",
+      "form": "path",
+      "name": "中厅侧门",
+      "description": "书档廊回中厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c07": {
+      "id": "c07",
+      "a_id": "archive_passage",
+      "b_id": "manual_pavilion",
+      "form": "path",
+      "name": "图谱阁入口",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c08": {
+      "id": "c08",
+      "a_id": "inner_hall",
+      "b_id": "craft_corridor",
+      "form": "path",
+      "name": "工艺廊西段",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c09": {
+      "id": "c09",
+      "a_id": "craft_corridor",
+      "b_id": "inscribing_desk",
+      "form": "path",
+      "name": "刻画台入口",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c10": {
+      "id": "c10",
+      "a_id": "manual_pavilion",
+      "b_id": "rear_walk",
+      "form": "path",
+      "name": "后廊西段",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c11": {
+      "id": "c11",
+      "a_id": "rear_walk",
+      "b_id": "inscribing_desk",
+      "form": "path",
+      "name": "刻画台后门",
+      "description": "开放厅廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c12": {
+      "id": "c12",
+      "a_id": "rear_walk",
+      "b_id": "array_approach",
+      "form": "path",
+      "name": "阵场前庭入口",
+      "description": "开放步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c13": {
+      "id": "c13",
+      "a_id": "array_approach",
+      "b_id": "formation_yard",
+      "form": "path",
+      "name": "阵台入口",
+      "description": "开放步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c14": {
+      "id": "c14",
+      "a_id": "inscribing_desk",
+      "b_id": "tool_niche",
+      "form": "path",
+      "name": "刀具支路",
+      "description": "工作台侧门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c15": {
+      "id": "c15",
+      "a_id": "craft_corridor",
+      "b_id": "stone_passage",
+      "form": "path",
+      "name": "搬料通道入口",
+      "description": "开放走廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c16": {
+      "id": "c16",
+      "a_id": "stone_passage",
+      "b_id": "elemental_vault",
+      "form": "path",
+      "name": "符料柜入口",
+      "description": "开放库门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c17": {
+      "id": "c17",
+      "a_id": "inscribing_desk",
+      "b_id": "elemental_vault",
+      "form": "path",
+      "name": "近台领料口",
+      "description": "相邻库门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c18": {
+      "id": "c18",
+      "a_id": "elemental_vault",
+      "b_id": "advanced_vault",
+      "form": "path",
+      "name": "库区内部通道",
+      "description": "开放库门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c19": {
+      "id": "c19",
+      "a_id": "advanced_vault",
+      "b_id": "clean_corridor",
+      "form": "path",
+      "name": "隔离支院入口",
+      "description": "开放侧廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c20": {
+      "id": "c20",
+      "a_id": "clean_corridor",
+      "b_id": "isolation_gallery",
+      "form": "path",
+      "name": "隔离侧廊连续段",
+      "description": "开放侧廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c21": {
+      "id": "c21",
+      "a_id": "isolation_gallery",
+      "b_id": "seal_room",
+      "form": "path",
+      "name": "净化室入口",
+      "description": "开放侧廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c22": {
+      "id": "c22",
+      "a_id": "isolation_gallery",
+      "b_id": "ward_west",
+      "form": "path",
+      "name": "西柱支路",
+      "description": "开放维护路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c23": {
+      "id": "c23",
+      "a_id": "ward_west",
+      "b_id": "west_return",
+      "form": "path",
+      "name": "西柱回廊西段",
+      "description": "开放维护路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c24": {
+      "id": "c24",
+      "a_id": "west_return",
+      "b_id": "seal_room",
+      "form": "path",
+      "name": "西柱回廊东段",
+      "description": "开放维护路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c25": {
+      "id": "c25",
+      "a_id": "seal_room",
+      "b_id": "east_approach",
+      "form": "path",
+      "name": "东柱前廊入口",
+      "description": "开放维护路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c26": {
+      "id": "c26",
+      "a_id": "east_approach",
+      "b_id": "ward_east",
+      "form": "path",
+      "name": "东柱支路",
+      "description": "开放维护路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c27": {
+      "id": "c27",
+      "a_id": "inner_hall",
+      "b_id": "side_garden",
+      "form": "path",
+      "name": "休息庭院入口",
+      "description": "开放步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c28": {
+      "id": "c28",
+      "a_id": "side_garden",
+      "b_id": "wash_court",
+      "form": "path",
+      "name": "盥洗支路",
+      "description": "开放步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c29": {
+      "id": "c29",
+      "a_id": "side_garden",
+      "b_id": "stone_passage",
+      "form": "path",
+      "name": "庭院搬料门",
+      "description": "侧路回库区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

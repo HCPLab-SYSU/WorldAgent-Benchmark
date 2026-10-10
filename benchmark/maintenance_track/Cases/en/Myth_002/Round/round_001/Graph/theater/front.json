@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "front observation viewpoint; during evidence collection the linked soundproof door set closes the proscenium lower section and the audience-area side door; once closed it is soundproof against the outside, and once open the stage sightline is restored",
+  "id": "front",
+  "kind": "graph",
+  "name": "audience side",
+  "parent_id": "theater",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

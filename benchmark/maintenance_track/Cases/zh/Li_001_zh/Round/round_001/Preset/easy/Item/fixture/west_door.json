@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的西仓门",
+  "holder": {
+    "id": "warehouse_west",
+    "kind": "second_level_graph"
+  },
+  "id": "west_door",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "西仓门",
+  "properties": {
+    "category": "fixture",
+    "name": "西仓门"
+  },
+  "state": {
+    "status": "关闭"
+  },
+  "type": "item_instance"
+}

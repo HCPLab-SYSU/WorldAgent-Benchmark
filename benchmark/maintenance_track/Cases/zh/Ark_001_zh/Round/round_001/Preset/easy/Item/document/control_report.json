@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "实际发出的机组保全报告；是否得到回应另行观察",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "control_report",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "机组保全报告",
+  "properties": {
+    "content": "维护班长通过对讲机向中央控制室实际报告机组保全中",
+    "name": "机组保全报告"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A present observer actually hears the sound described in the document, or this call goes unanswered, forming an auditory observation record. Do not substitute querying Data for hearing it in-world, and do not automatically produce the sound.",
+  "id": "observe_sound",
+  "kind": "logic",
+  "name": "Hear the sound or confirm no response",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

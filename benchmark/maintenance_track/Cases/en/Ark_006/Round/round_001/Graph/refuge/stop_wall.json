@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "no-entry wall base behind the terminal stop",
+  "id": "stop_wall",
+  "kind": "graph",
+  "name": "Dead-End Crash Wall",
+  "parent_id": "refuge",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

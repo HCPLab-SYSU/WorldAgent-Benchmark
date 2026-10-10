@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "推床过走廊的护士，与护士长分开",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_transport_nurse",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "担架转运护士",
+  "properties": {
+    "name": "担架转运护士",
+    "role": "推床过走廊的护士，与护士长分开"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

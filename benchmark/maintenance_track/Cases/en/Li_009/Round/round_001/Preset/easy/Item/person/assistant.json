@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Forensic Assistant; same identity persists, recorded content does not replace physical change",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "assistant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Forensic Assistant",
+  "properties": {
+    "name": "Forensic Assistant"
+  },
+  "state": {
+    "case_status": "not_suspect",
+    "penalty": "none"
+  },
+  "type": "item_instance"
+}

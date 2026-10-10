@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Logistics walkway on the entrance level.",
+  "id": "tower_service",
+  "kind": "graph",
+  "name": "Control tower logistics corridor",
+  "parent_id": "tower_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relay",
+  "item_type_id": "radio",
+  "name": "营地无线电中继",
+  "description": "营地无线电中继；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "营地无线电中继"
+  },
+  "state": {
+    "ready": false,
+    "cleared": false,
+    "repaired": false,
+    "powered": false,
+    "sent": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "forward_camp"
+  },
+  "asset_path": "Assets/objects/Li/radio.json"
+}

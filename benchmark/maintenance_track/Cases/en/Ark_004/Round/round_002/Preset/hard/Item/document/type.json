@@ -1,0 +1,59 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_document.json",
+  "description": "Original communication body and its own custody and verification facts",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "document",
+  "kind": "item",
+  "name": "Communication Document",
+  "properties": {
+    "batch": {
+      "description": "The communication's batch or purpose",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "archived": {
+      "description": "Whether it has been archived",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "The body text or received content of that document",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "quarantined": {
+      "description": "Whether isolated",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "recognized": {
+      "description": "Historical identity recognized",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Whether the seal is intact and sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sent": {
+      "description": "Whether it has been sent",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "verified": {
+      "description": "Whether this verification passed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

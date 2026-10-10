@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "工程师在北桥完成风暴前检查；单项写入 state.assessment",
+  "id": "inspect_bridge",
+  "kind": "logic",
+  "name": "工程师在北桥完成风暴前检查",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "inspector": {
+      "description": "触发时提供的 inspector",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.assessment",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": "storm_checked"
+  }
+}

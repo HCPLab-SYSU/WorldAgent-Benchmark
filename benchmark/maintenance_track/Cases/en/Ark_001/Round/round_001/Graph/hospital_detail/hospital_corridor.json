@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The in-hospital corridor where nurses push stretcher beds, connecting the emergency room, the blood bank, and the surgical area.",
+  "id": "hospital_corridor",
+  "kind": "graph",
+  "name": "In-Hospital Medical Corridor",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "description": "Citizens at the Lungmen morning market actually discuss the lockdown memories and the current checkpoint situation with one another; the memories themselves are not counted as a new event, and no riot or panic flight is fabricated.",
+  "id": "r2_market_discussion",
+  "kind": "logic",
+  "name": "Morning market citizens discuss the lockdown",
+  "trigger_inputs": {
+    "citizens": {
+      "description": "Citizens conversing at the morning market scene",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

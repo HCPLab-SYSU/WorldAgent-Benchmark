@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Release a continuously pressed test device; only ends the pressing at that point. One trigger completes only this semantic action; it does not automatically realize prerequisites, other independent actions, or later judgments.",
+  "id": "release_rig",
+  "kind": "logic",
+  "name": "Release a continuously pressed test device; only ends the pressing at that point",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "Only states the object of this action or the explicit basis",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The single object written by this atomic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.pressed",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sled",
+  "item_type_id": "beast_gear",
+  "name": "沙橇",
+  "description": "沙橇；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "沙橇",
+    "role": "沙橇"
+  },
+  "state": {
+    "ready": false,
+    "phase": "unchecked",
+    "secured": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "cargo_team"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The open ground at the edge of the containment area where medical procedures can be performed; does not mean treatment authorization has been obtained.",
+  "id": "holding_medical_corner",
+  "kind": "graph",
+  "name": "Containment Point Medical Approach Area",
+  "parent_id": "slum_detail",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

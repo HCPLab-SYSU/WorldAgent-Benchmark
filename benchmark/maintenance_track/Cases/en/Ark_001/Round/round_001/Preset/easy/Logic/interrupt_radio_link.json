@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "A damaged relay causes the actual interruption of the encrypted channel between the military police and Rhodes Island.",
+  "id": "interrupt_radio_link",
+  "kind": "logic",
+  "name": "Communication between the military police and Rhodes Island is interrupted",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "radio_link",
+    "target_kind": "item",
+    "value": "disconnected"
+  }
+}

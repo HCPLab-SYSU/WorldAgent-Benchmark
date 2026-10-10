@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "travel_timer",
+  "item_type_id": "device",
+  "name": "程霜随身独立计程表",
+  "description": "程霜随身独立计程表，本轮尚未取得步行读数",
+  "asset_path": "Assets/objects/Myth/clock.json",
+  "properties": {
+    "source": "程霜随身独立计程表，本轮尚未取得步行读数"
+  },
+  "state": {
+    "sealed": false,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "item",
+    "id": "cheng"
+  }
+}

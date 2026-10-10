@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "fixture entity type in case Li_003",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "cage"
+    ],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "fixture",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "current status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

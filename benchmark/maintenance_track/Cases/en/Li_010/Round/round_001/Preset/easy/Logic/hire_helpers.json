@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "writes only the roster content and does not replace a character's employment state",
+  "id": "hire_helpers",
+  "kind": "logic",
+  "name": "register the recruitment and hiring fact",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "roster": {
+      "description": "roster provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$roster",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

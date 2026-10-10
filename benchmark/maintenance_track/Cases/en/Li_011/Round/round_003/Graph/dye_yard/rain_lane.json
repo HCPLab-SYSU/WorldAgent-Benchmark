@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Lane that shelters from rain",
+  "id": "rain_lane",
+  "kind": "graph",
+  "name": "Rain Shelter Lane",
+  "parent_id": "dye_yard",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The cover position used by vanguard operators at the refuge alley entrance; active indicates the actual covering action has begun, not that the civilians have moved.",
+  "holder": {
+    "id": "evac_alley",
+    "kind": "second_level_graph"
+  },
+  "id": "street_cover",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "alley entrance cover",
+  "properties": {
+    "function": "covering the transfer",
+    "name": "alley entrance cover"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

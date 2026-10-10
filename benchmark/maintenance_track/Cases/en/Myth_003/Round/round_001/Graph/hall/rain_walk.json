@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "A covered route that loops from the foyer to the east building",
+  "id": "rain_walk",
+  "kind": "graph",
+  "name": "South courtyard rain gallery",
+  "parent_id": "hall",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

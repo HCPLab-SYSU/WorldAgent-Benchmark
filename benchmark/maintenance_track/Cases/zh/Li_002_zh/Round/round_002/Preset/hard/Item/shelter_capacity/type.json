@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Li_002 案例中的安置容量类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "shelter_capacity",
+  "kind": "item",
+  "name": "shelter_capacity",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "容量",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "registered_count": {
+      "description": "在册人数",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

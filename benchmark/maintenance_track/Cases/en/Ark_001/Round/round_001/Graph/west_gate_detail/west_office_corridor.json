@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The internal passage behind the manager's office.",
+  "id": "west_office_corridor",
+  "kind": "graph",
+  "name": "corridor behind the office area",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

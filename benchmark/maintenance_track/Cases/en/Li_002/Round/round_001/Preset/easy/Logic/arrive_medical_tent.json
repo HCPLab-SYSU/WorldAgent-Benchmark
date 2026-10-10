@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "unfold the medical tent only after it has arrived at the medical point beside the shelter; transport is not included",
+  "id": "arrive_medical_tent",
+  "kind": "logic",
+  "name": "unfold the medical tent",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "set up"
+  }
+}

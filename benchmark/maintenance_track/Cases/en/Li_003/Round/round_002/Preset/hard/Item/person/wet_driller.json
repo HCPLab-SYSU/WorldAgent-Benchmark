@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Wet-Drilling Technician; independent identity and actual state",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "wet_driller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Wet-Drilling Technician",
+  "properties": {
+    "count": 1,
+    "name": "Wet-Drilling Technician",
+    "role": "Wet-Drilling Technician"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

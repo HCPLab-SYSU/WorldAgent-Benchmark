@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "The North Gate garrison officer orders the sentry to close the main gate",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "close_gate_order",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "Order to close the main gate",
+  "properties": {
+    "content": "The North Gate garrison officer orders the sentry to close the main gate",
+    "name": "Order to close the main gate"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

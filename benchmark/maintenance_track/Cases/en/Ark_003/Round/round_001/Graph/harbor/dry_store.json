@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Dry empty storehouse; the footpath spur behind the shelter passes here",
+  "id": "dry_store",
+  "kind": "graph",
+  "name": "Old Rescue Storehouse",
+  "parent_id": "harbor",
+  "q": -3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

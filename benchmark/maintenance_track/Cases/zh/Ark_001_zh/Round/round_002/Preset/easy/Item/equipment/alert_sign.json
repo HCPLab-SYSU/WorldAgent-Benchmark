@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "校门端尚未启用的警戒线标识",
+  "holder": {
+    "id": "school_front",
+    "kind": "second_level_graph"
+  },
+  "id": "alert_sign",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "校门警戒标识",
+  "properties": {
+    "function": "校门警戒",
+    "name": "校门警戒标识"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

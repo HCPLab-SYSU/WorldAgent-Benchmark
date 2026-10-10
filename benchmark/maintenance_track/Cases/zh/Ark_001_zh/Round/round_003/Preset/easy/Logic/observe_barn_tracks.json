@@ -1,0 +1,26 @@
+{
+  "description": "侦察员在已照亮的无人谷仓地面观察油渍和车辙，据此判断近期有车辆出入；实际把观察内容写入记录，不代替手电照明动作或重演过去车辆出入。",
+  "id": "observe_barn_tracks",
+  "kind": "logic",
+  "name": "观察谷仓车辆痕迹",
+  "trigger_inputs": {
+    "actor": {
+      "description": "侦察干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "torch": {
+      "description": "照明手电",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "scout_notes",
+    "target_kind": "item",
+    "value": "谷仓无人，地面有油渍与车辙，说明近期有车辆出入"
+  },
+  "asset_path": null
+}

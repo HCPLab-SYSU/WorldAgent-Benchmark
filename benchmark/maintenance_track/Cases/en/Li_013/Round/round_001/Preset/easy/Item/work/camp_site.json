@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "forward camp facility; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "forward_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "camp_site",
+  "item_type_id": "work",
+  "kind": "item",
+  "name": "forward camp facility",
+  "properties": {
+    "name": "forward camp facility"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

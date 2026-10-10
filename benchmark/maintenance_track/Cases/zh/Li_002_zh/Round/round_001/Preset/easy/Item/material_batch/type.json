@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Li_002 案例中的物料批次类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "barge"
+    ],
+    "mode": "required"
+  },
+  "id": "material_batch",
+  "kind": "item",
+  "name": "material_batch",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "数量",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "unit": {
+      "description": "单位",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

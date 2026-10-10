@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Take the same exhibit out of the actually opened container, held by the taker personally; does not pass it to another person or perform identification.",
+  "id": "extract_exhibit",
+  "kind": "logic",
+  "name": "Take an exhibit out of an opened box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the taker and holder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "opened container",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "exhibit": {
+      "description": "the exhibit taken",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$exhibit",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

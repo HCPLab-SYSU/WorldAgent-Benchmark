@@ -1,0 +1,33 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "rain_archive",
+  "connections": {
+    "vault_lobby_secure_passage": {
+      "id": "vault_lobby_secure_passage",
+      "a_id": "vault_lobby",
+      "b_id": "secure_passage",
+      "form": "door",
+      "name": "保管翼内门",
+      "description": "经门厅进入缓冲廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "secure_passage_vault": {
+      "id": "secure_passage_vault",
+      "a_id": "secure_passage",
+      "b_id": "vault",
+      "form": "door",
+      "name": "密存室门",
+      "description": "缓冲廊末端的归档入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

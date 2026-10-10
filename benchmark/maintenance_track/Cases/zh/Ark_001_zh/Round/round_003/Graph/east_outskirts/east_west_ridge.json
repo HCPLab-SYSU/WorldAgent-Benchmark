@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "城郊西側低坡，不新增排热塔视线声明。",
+  "id": "east_west_ridge",
+  "kind": "graph",
+  "name": "西侧低矮坡地",
+  "parent_id": "east_outskirts",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "the first technician inspecting along the corridor with the team leader",
+  "holder": {
+    "id": "industry_entrance",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_technician_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "maintenance technician A",
+  "properties": {
+    "name": "maintenance technician A",
+    "role": "the first technician inspecting along the corridor with the team leader"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

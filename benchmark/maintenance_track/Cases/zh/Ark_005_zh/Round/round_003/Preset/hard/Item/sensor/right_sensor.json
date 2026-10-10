@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "right_sensor",
+  "item_type_id": "sensor",
+  "name": "右温度探头",
+  "description": "育苗室独立右探头",
+  "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+  "properties": {},
+  "state": {
+    "calibrated": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "nursery"
+  }
+}

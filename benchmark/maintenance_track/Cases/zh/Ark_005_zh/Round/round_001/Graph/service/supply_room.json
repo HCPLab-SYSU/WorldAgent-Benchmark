@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "supply_room",
+  "parent_id": "service",
+  "name": "物资间",
+  "description": "净种库南侧存放呼吸防护具的房间",
+  "q": 1,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_lane",
+  "parent_id": "weaving_hall",
+  "name": "坊南货巷",
+  "description": "侧门外接染场西巷的实际路段",
+  "q": 0,
+  "r": 3,
+  "terrain": "town",
+  "tags": [
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Actual cell of the hall outer rock wall",
+  "id": "hall_wall",
+  "kind": "graph",
+  "name": "Hall Outer Rock Wall",
+  "parent_id": "echo_cave",
+  "q": 6,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

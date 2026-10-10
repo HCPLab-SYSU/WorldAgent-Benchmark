@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "description": "The historical page-swap location pending verification; during the investigation both front and rear doors are sealed, the north fixed glass window corresponds to wall_r; the front door is viewed from the porch and the rear original seal is inspected from the duty room, without entering the inner room",
+  "id": "inner_archive",
+  "kind": "graph",
+  "name": "Deed custody inner room",
+  "parent_id": "hall",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "sealed_scene"
+  ],
+  "terrain": "archive",
+  "type": "second_level_graph_meta"
+}

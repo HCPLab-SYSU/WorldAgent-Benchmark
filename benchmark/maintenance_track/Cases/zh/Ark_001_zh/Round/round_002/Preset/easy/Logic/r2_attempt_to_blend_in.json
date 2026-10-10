@@ -1,0 +1,21 @@
+{
+  "description": "指定疑似者在北入口实际尝试混入入城人群；未产生新的终点位置，不能以稍后被截留反推本动作，也不表示已成功通过检查卡。",
+  "id": "r2_attempt_to_blend_in",
+  "kind": "logic",
+  "name": "疑似者试图混入北入口",
+  "trigger_inputs": {
+    "entrance": {
+      "description": "实施混入尝试的北入口",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "patient": {
+      "description": "实际尝试混入者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

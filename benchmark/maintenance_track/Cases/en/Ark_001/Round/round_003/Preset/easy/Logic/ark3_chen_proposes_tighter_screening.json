@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Inspector Chen argued in the discussion for continuing to tighten the north entrance, moving the screening point forward to two kilometers outside the city; this only expresses a genuine policy position and does not indicate the screening point has been relocated.",
+  "id": "ark3_chen_proposes_tighter_screening",
+  "kind": "logic",
+  "name": "Inspector Chen proposes tightening the entrance",
+  "trigger_inputs": {
+    "chen": {
+      "description": "chen",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_chen_proposal",
+    "target_kind": "item",
+    "value": "advocate continuing to tighten the north entrance and moving the screening point forward to two kilometers outside the city"
+  }
+}

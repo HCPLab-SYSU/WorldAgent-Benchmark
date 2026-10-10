@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lanya",
+  "item_type_id": "person",
+  "name": "岚芽",
+  "description": "罗德岛医师兼白签运送员",
+  "properties": {
+    "duty": "负责白签解毒剂和治疗"
+  },
+  "state": {
+    "health": "健康",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "不适用",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  },
+  "asset_path": "Assets/objects/Ark/relay_medic.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "signal maintenance point for personnel to stay, not for train passage",
+  "id": "signal_hut",
+  "kind": "graph",
+  "name": "Signal Maintenance Hut",
+  "parent_id": "rail_corridor",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

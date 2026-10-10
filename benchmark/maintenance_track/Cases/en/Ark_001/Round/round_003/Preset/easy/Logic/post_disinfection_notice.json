@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Post the disinfection procedure at the entrance of the isolation area in the old warehouse; the actual position of the notice is expressed by its holder.",
+  "id": "post_disinfection_notice",
+  "kind": "logic",
+  "name": "Post the disinfection procedure",
+  "trigger_inputs": {
+    "medic": {
+      "description": "Medical operator posting the notice",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "disinfection_poster",
+    "target_kind": "item",
+    "value": "posted_at_quarantine_door"
+  }
+}

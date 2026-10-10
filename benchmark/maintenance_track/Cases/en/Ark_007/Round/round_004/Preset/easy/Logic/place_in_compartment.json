@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Places this already-deposited document at the specified slot inside the same-location cabinet and records its actual slot; does not substitute the compartment field for real cabinet deposit and does not move other documents.",
+  "id": "place_in_compartment",
+  "kind": "logic",
+  "name": "Place a document at a separate slot in the cabinet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual person placing it",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "The actual archive cabinet at the same location",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "compartment": {
+      "description": "The actual separate slot in that cabinet",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The document already inside that cabinet",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.compartment",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$compartment"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "connections": {
+    "causeway_gate": {
+      "a_id": "causeway",
+      "b_id": "town_gate",
+      "description": "regional boundary join between roads of the same scale",
+      "form": "road",
+      "id": "causeway_gate",
+      "name": "Causeway-Town-Gate Boundary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "court_den": {
+      "a_id": "shop_court",
+      "b_id": "gambling_den",
+      "description": "ordinary branch road",
+      "form": "road",
+      "id": "court_den",
+      "name": "Back Court Cross Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "farm_causeway": {
+      "a_id": "farm_lane",
+      "b_id": "causeway",
+      "description": "actual in-between stretch",
+      "form": "road",
+      "id": "farm_causeway",
+      "name": "Field-Side Causeway Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_road": {
+      "a_id": "town_gate",
+      "b_id": "town_road",
+      "description": "advance along the street into town",
+      "form": "road",
+      "id": "gate_road",
+      "name": "Street inside the Town Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inn_court": {
+      "a_id": "town_inn",
+      "b_id": "shop_court",
+      "description": "service courtyard passage",
+      "form": "door",
+      "id": "inn_court",
+      "name": "Inn Back Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_inn": {
+      "a_id": "inn_lane",
+      "b_id": "town_inn",
+      "description": "to verify inside the shop",
+      "form": "door",
+      "id": "lane_inn",
+      "name": "Inn Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lodge_road": {
+      "a_id": "lodge_gate",
+      "b_id": "moor_road",
+      "description": "leave the manor through the west gate",
+      "form": "door",
+      "id": "lodge_road",
+      "name": "Manor West Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_inn_lane": {
+      "a_id": "market_square",
+      "b_id": "inn_lane",
+      "description": "along the street to the inn",
+      "form": "road",
+      "id": "market_inn_lane",
+      "name": "Market Street East Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_pawn": {
+      "a_id": "market_square",
+      "b_id": "pawn_shop",
+      "description": "to verify inside the shop",
+      "form": "door",
+      "id": "market_pawn",
+      "name": "Pawn Shop Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_quay": {
+      "a_id": "market_square",
+      "b_id": "quay_road",
+      "description": "to the quay branch road",
+      "form": "road",
+      "id": "market_quay",
+      "name": "Square Quay Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quay_den": {
+      "a_id": "quay_road",
+      "b_id": "gambling_den",
+      "description": "from the quay road to the gambling den",
+      "form": "door",
+      "id": "quay_den",
+      "name": "Gambling Den Front Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quay_ferry": {
+      "a_id": "quay_road",
+      "b_id": "ferry_wharf",
+      "description": "reach the ferry wharf by land",
+      "form": "road",
+      "id": "quay_ferry",
+      "name": "Quay Road South Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "road_farm": {
+      "a_id": "moor_road",
+      "b_id": "farm_lane",
+      "description": "actual in-between stretch",
+      "form": "road",
+      "id": "road_farm",
+      "name": "Field-Side Drive",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "road_market": {
+      "a_id": "town_road",
+      "b_id": "market_square",
+      "description": "to the square",
+      "form": "road",
+      "id": "road_market",
+      "name": "Market Street West Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wharf_river": {
+      "a_id": "ferry_wharf",
+      "b_id": "river_reach",
+      "description": "water does not replace a walking route",
+      "form": "border",
+      "id": "wharf_river",
+      "name": "Ferry Wharf Shoreline",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "water_barrier"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "moor_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "排热塔旁的检修地坪，不预置未来勘察行动。",
+  "id": "heat_tower_service",
+  "kind": "graph",
+  "name": "排热塔检修侧坪",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_crossing",
+  "name": "绳索架设完成后开放冰缝或攀登地块",
+  "description": "绳索架设完成后开放冰缝或攀登地块；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在对应作业点的实施者"
+    },
+    "target": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "唯一开放/关闭的通行对象"
+    }
+  },
+  "write": {
+    "target_kind": "second_level_graph",
+    "target_id": "$target",
+    "path": "state.enterable",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the field on the east side of the village",
+  "id": "east_field",
+  "kind": "graph",
+  "name": "east field",
+  "parent_id": "village_east",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

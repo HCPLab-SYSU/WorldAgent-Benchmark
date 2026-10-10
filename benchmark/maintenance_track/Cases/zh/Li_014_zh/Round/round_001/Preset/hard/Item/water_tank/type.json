@@ -1,0 +1,49 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "water_tank",
+  "name": "water_tank",
+  "description": "沙海补水线 water_tank 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "site": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "site 的真实状态或固定属性"
+    },
+    "capacity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "capacity 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "status 的真实状态或固定属性"
+    },
+    "stock": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "stock 的真实状态或固定属性"
+    },
+    "checked_stock": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "checked_stock 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "work_crew"
+    ]
+  }
+}

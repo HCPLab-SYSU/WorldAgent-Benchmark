@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "the gardener of Moorlight Manor",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "gardener",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Gardener",
+  "properties": {
+    "name": "Gardener",
+    "role": "Gardener"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

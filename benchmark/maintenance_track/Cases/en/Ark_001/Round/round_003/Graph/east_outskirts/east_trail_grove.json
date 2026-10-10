@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "Woodland east of the forest trail in the original text.",
+  "id": "east_trail_grove",
+  "kind": "graph",
+  "name": "Woodland east of the trail",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the bulletin and water condition Type in case Li_002",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "bulletin",
+  "kind": "item",
+  "name": "bulletin",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "bulletin content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

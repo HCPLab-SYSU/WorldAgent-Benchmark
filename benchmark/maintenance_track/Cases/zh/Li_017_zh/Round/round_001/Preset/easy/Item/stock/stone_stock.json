@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "符料柜中按定额存放的纹石库存",
+  "holder": {
+    "id": "elemental_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "纹石库存",
+  "properties": {
+    "name": "纹石库存"
+  },
+  "state": {
+    "amount": 4
+  },
+  "type": "item_instance"
+}

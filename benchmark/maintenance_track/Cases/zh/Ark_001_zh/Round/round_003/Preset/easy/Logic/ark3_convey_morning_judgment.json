@@ -1,0 +1,36 @@
+{
+  "description": "博士在晨会向医疗、学生和工程各组实际传达指挥塔依据无线电信标形成的判断：下一日主攻引擎维护区；此触发不下达勘察命令。",
+  "id": "ark3_convey_morning_judgment",
+  "kind": "logic",
+  "name": "晨会传达搜索方向判断",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engineer": {
+      "description": "engineer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medical": {
+      "description": "medical",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "student": {
+      "description": "student",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_morning_briefing",
+    "target_kind": "item",
+    "value": "晨会已向各组传达判断：明天主攻引擎维护区，而非城郊"
+  },
+  "asset_path": null
+}

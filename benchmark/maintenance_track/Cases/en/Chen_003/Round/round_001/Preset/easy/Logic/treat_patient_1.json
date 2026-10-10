@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The doctor uses the delivered antitoxin to treat the patient; single-field write to state.treated",
+  "id": "treat_patient_1",
+  "kind": "logic",
+  "name": "The doctor uses the delivered antitoxin to treat the patient",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "the doctor provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "the medicine provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "the patient provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.treated",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": true
+  }
+}

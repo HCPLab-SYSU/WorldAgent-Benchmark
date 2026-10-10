@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "blanket_b",
+  "item_type_id": "gear",
+  "name": "伤员乙保温毯",
+  "description": "伤员乙保温毯；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "伤员乙保温毯"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

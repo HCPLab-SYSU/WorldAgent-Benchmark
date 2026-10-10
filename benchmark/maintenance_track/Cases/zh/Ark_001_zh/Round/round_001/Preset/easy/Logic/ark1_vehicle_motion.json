@@ -1,0 +1,21 @@
+{
+  "description": "车辆实际开始行驶；只将moving由false置为true，不代替位置变化、尝试通行或后续停车。",
+  "id": "ark1_vehicle_motion",
+  "kind": "logic",
+  "name": "使车辆实际开始行驶",
+  "trigger_inputs": {
+    "vehicle": {
+      "description": "行驶状态实际改变的车辆",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$vehicle",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

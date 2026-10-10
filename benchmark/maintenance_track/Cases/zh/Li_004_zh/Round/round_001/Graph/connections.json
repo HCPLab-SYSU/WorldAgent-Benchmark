@@ -1,0 +1,774 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grey_river_graph",
+  "connections": {
+    "north_bank__north_lane": {
+      "id": "north_bank__north_lane",
+      "a_id": "north_bank",
+      "b_id": "north_lane",
+      "form": "road",
+      "name": "北岸青狼大营至北营营道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_lane__north_road": {
+      "id": "north_lane__north_road",
+      "a_id": "north_lane",
+      "b_id": "north_road",
+      "form": "road",
+      "name": "北营营道至北岸号火位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_road__north_shore": {
+      "id": "north_road__north_shore",
+      "a_id": "north_road",
+      "b_id": "north_shore",
+      "form": "road",
+      "name": "北岸号火位至北岸临河道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_shore__north_launch": {
+      "id": "north_shore__north_launch",
+      "a_id": "north_shore",
+      "b_id": "north_launch",
+      "form": "road",
+      "name": "北岸临河道至北线下水岸",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_launch__north_shallow": {
+      "id": "north_launch__north_shallow",
+      "a_id": "north_launch",
+      "b_id": "north_shallow",
+      "form": "road",
+      "name": "北线下水岸至北线浅水航段",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_bank__north_granary": {
+      "id": "north_bank__north_granary",
+      "a_id": "north_bank",
+      "b_id": "north_granary",
+      "form": "road",
+      "name": "北岸青狼大营至北岸营粮库及护粮哨",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_bank__north_timber": {
+      "id": "north_bank__north_timber",
+      "a_id": "north_bank",
+      "b_id": "north_timber",
+      "form": "road",
+      "name": "北岸青狼大营至北岸料场",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_bank__north_med_tent": {
+      "id": "north_bank__north_med_tent",
+      "a_id": "north_bank",
+      "b_id": "north_med_tent",
+      "form": "road",
+      "name": "北岸青狼大营至北岸后方医帐",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_lane__north_woodlot": {
+      "id": "north_lane__north_woodlot",
+      "a_id": "north_lane",
+      "b_id": "north_woodlot",
+      "form": "road",
+      "name": "北营营道至北岸伐木地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_bank__south_lane": {
+      "id": "south_bank__south_lane",
+      "a_id": "south_bank",
+      "b_id": "south_lane",
+      "form": "road",
+      "name": "南岸赤鸢大营至南营营道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_lane__south_road": {
+      "id": "south_lane__south_road",
+      "a_id": "south_lane",
+      "b_id": "south_road",
+      "form": "road",
+      "name": "南营营道至南岸号火位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_road__south_shore": {
+      "id": "south_road__south_shore",
+      "a_id": "south_road",
+      "b_id": "south_shore",
+      "form": "road",
+      "name": "南岸号火位至南岸临河道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_shore__south_launch": {
+      "id": "south_shore__south_launch",
+      "a_id": "south_shore",
+      "b_id": "south_launch",
+      "form": "road",
+      "name": "南岸临河道至南线下水岸",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_launch__south_shallow": {
+      "id": "south_launch__south_shallow",
+      "a_id": "south_launch",
+      "b_id": "south_shallow",
+      "form": "road",
+      "name": "南线下水岸至南线浅水航段",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_bank__south_granary": {
+      "id": "south_bank__south_granary",
+      "a_id": "south_bank",
+      "b_id": "south_granary",
+      "form": "road",
+      "name": "南岸赤鸢大营至南岸营粮库",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_bank__south_timber": {
+      "id": "south_bank__south_timber",
+      "a_id": "south_bank",
+      "b_id": "south_timber",
+      "form": "road",
+      "name": "南岸赤鸢大营至南岸料场",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_bank__south_med_tent": {
+      "id": "south_bank__south_med_tent",
+      "a_id": "south_bank",
+      "b_id": "south_med_tent",
+      "form": "road",
+      "name": "南岸赤鸢大营至南岸后方医帐",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_lane__south_pasture": {
+      "id": "south_lane__south_pasture",
+      "a_id": "south_lane",
+      "b_id": "south_pasture",
+      "form": "road",
+      "name": "南营营道至南营后侧草地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_shallow__river_islet": {
+      "id": "north_shallow__river_islet",
+      "a_id": "north_shallow",
+      "b_id": "river_islet",
+      "form": "road",
+      "name": "北线浅水航段至河心浅洲",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_shallow__ford_crossing": {
+      "id": "north_shallow__ford_crossing",
+      "a_id": "north_shallow",
+      "b_id": "ford_crossing",
+      "form": "road",
+      "name": "北线浅水航段至唯一南北涉渡段",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_crossing__south_shallow": {
+      "id": "ford_crossing__south_shallow",
+      "a_id": "ford_crossing",
+      "b_id": "south_shallow",
+      "form": "road",
+      "name": "唯一南北涉渡段至南线浅水航段",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_shallow__north_boom": {
+      "id": "north_shallow__north_boom",
+      "a_id": "north_shallow",
+      "b_id": "north_boom",
+      "form": "road",
+      "name": "北线浅水航段至北线河栅作业位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_shallow__south_boom": {
+      "id": "south_shallow__south_boom",
+      "a_id": "south_shallow",
+      "b_id": "south_boom",
+      "form": "road",
+      "name": "南线浅水航段至南线河栅作业位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_crossing__central_shallow": {
+      "id": "ford_crossing__central_shallow",
+      "a_id": "ford_crossing",
+      "b_id": "central_shallow",
+      "form": "road",
+      "name": "唯一南北涉渡段至中央浅水汇流位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_boom__central_shallow": {
+      "id": "north_boom__central_shallow",
+      "a_id": "north_boom",
+      "b_id": "central_shallow",
+      "form": "road",
+      "name": "北线河栅作业位至中央浅水汇流位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "central_shallow__south_boom": {
+      "id": "central_shallow__south_boom",
+      "a_id": "central_shallow",
+      "b_id": "south_boom",
+      "form": "road",
+      "name": "中央浅水汇流位至南线河栅作业位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_landing__north_gate_outer": {
+      "id": "north_landing__north_gate_outer",
+      "a_id": "north_landing",
+      "b_id": "north_gate_outer",
+      "form": "road",
+      "name": "北线东侧登岸位至北门外阵地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gate_outer__north_gate": {
+      "id": "north_gate_outer__north_gate",
+      "a_id": "north_gate_outer",
+      "b_id": "north_gate",
+      "form": "road",
+      "name": "北门外阵地至北门门道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_inner__market_street": {
+      "id": "north_inner__market_street",
+      "a_id": "north_inner",
+      "b_id": "market_street",
+      "form": "road",
+      "name": "北门内巷至城内街市",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_street__south_inner": {
+      "id": "market_street__south_inner",
+      "a_id": "market_street",
+      "b_id": "south_inner",
+      "form": "road",
+      "name": "城内街市至南门内巷",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_landing__south_gate_outer": {
+      "id": "south_landing__south_gate_outer",
+      "a_id": "south_landing",
+      "b_id": "south_gate_outer",
+      "form": "road",
+      "name": "南线东侧登岸位至南门外阵地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_gate_outer__south_gate": {
+      "id": "south_gate_outer__south_gate",
+      "a_id": "south_gate_outer",
+      "b_id": "south_gate",
+      "form": "road",
+      "name": "南门外阵地至南门门道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_landing__ferry_dock": {
+      "id": "north_landing__ferry_dock",
+      "a_id": "north_landing",
+      "b_id": "ferry_dock",
+      "form": "road",
+      "name": "北线东侧登岸位至渡口岸头",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ferry_dock__south_landing": {
+      "id": "ferry_dock__south_landing",
+      "a_id": "ferry_dock",
+      "b_id": "south_landing",
+      "form": "road",
+      "name": "渡口岸头至南线东侧登岸位",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_inner__watchtower": {
+      "id": "north_inner__watchtower",
+      "a_id": "north_inner",
+      "b_id": "watchtower",
+      "form": "road",
+      "name": "北门内巷至望楼堂口",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "watchtower__granary": {
+      "id": "watchtower__granary",
+      "a_id": "watchtower",
+      "b_id": "granary",
+      "form": "road",
+      "name": "望楼堂口至原粮仓院",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_street__granary": {
+      "id": "market_street__granary",
+      "a_id": "market_street",
+      "b_id": "granary",
+      "form": "road",
+      "name": "城内街市至原粮仓院",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "granary__warehouse_yard": {
+      "id": "granary__warehouse_yard",
+      "a_id": "granary",
+      "b_id": "warehouse_yard",
+      "form": "road",
+      "name": "原粮仓院至仓后院道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_yard__guard_barracks": {
+      "id": "warehouse_yard__guard_barracks",
+      "a_id": "warehouse_yard",
+      "b_id": "guard_barracks",
+      "form": "road",
+      "name": "仓后院道至守卫营房",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "granary__co_manage_office": {
+      "id": "granary__co_manage_office",
+      "a_id": "granary",
+      "b_id": "co_manage_office",
+      "form": "road",
+      "name": "原粮仓院至共管衙署候选址",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "co_manage_office__parley_tent": {
+      "id": "co_manage_office__parley_tent",
+      "a_id": "co_manage_office",
+      "b_id": "parley_tent",
+      "form": "road",
+      "name": "共管衙署候选址至谈判帐空地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "parley_tent__relief_granary": {
+      "id": "parley_tent__relief_granary",
+      "a_id": "parley_tent",
+      "b_id": "relief_granary",
+      "form": "road",
+      "name": "谈判帐空地至备荒仓",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "granary__parley_tent": {
+      "id": "granary__parley_tent",
+      "a_id": "granary",
+      "b_id": "parley_tent",
+      "form": "road",
+      "name": "原粮仓院至谈判帐空地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "warehouse_yard__relief_granary": {
+      "id": "warehouse_yard__relief_granary",
+      "a_id": "warehouse_yard",
+      "b_id": "relief_granary",
+      "form": "road",
+      "name": "仓后院道至备荒仓",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_inner__warehouse_yard": {
+      "id": "south_inner__warehouse_yard",
+      "a_id": "south_inner",
+      "b_id": "warehouse_yard",
+      "form": "road",
+      "name": "南门内巷至仓后院道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_landing__dock_plank": {
+      "id": "south_landing__dock_plank",
+      "a_id": "south_landing",
+      "b_id": "dock_plank",
+      "form": "road",
+      "name": "南线东侧登岸位至码头栈桥",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dock_plank__riverside_market": {
+      "id": "dock_plank__riverside_market",
+      "a_id": "dock_plank",
+      "b_id": "riverside_market",
+      "form": "road",
+      "name": "码头栈桥至河畔市场",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "riverside_market__burial_path": {
+      "id": "riverside_market__burial_path",
+      "a_id": "riverside_market",
+      "b_id": "burial_path",
+      "form": "road",
+      "name": "河畔市场至城外墓道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "burial_path__cemetery": {
+      "id": "burial_path__cemetery",
+      "a_id": "burial_path",
+      "b_id": "cemetery",
+      "form": "road",
+      "name": "城外墓道至城外墓地",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_gate_outer__burial_path": {
+      "id": "south_gate_outer__burial_path",
+      "a_id": "south_gate_outer",
+      "b_id": "burial_path",
+      "form": "road",
+      "name": "南门外阵地至城外墓道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upstream_outer__upstream_reach": {
+      "id": "upstream_outer__upstream_reach",
+      "a_id": "upstream_outer",
+      "b_id": "upstream_reach",
+      "form": "road",
+      "name": "上游岸路外缘至上游集结处",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upstream_reach__upstream_lane": {
+      "id": "upstream_reach__upstream_lane",
+      "a_id": "upstream_reach",
+      "b_id": "upstream_lane",
+      "form": "road",
+      "name": "上游集结处至上游北岸小道",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upstream_lane__north_timber": {
+      "id": "upstream_lane__north_timber",
+      "a_id": "upstream_lane",
+      "b_id": "north_timber",
+      "form": "road",
+      "name": "上游北岸小道至北岸料场",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upstream_lane__north_granary": {
+      "id": "upstream_lane__north_granary",
+      "a_id": "upstream_lane",
+      "b_id": "north_granary",
+      "form": "road",
+      "name": "上游北岸小道至北岸营粮库及护粮哨",
+      "description": "普通步行或实物运输通道；一次仅跨一条邻接边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_boom__north_landing": {
+      "id": "north_boom__north_landing",
+      "a_id": "north_boom",
+      "b_id": "north_landing",
+      "form": "water",
+      "name": "北线河栅作业位至北线东侧登岸位",
+      "description": "北栅未设、已冲破、已拆除或木料已回库时可通；封锁状态禁止穿越，北栅作业位仍可抵达",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_boom__south_landing": {
+      "id": "south_boom__south_landing",
+      "a_id": "south_boom",
+      "b_id": "south_landing",
+      "form": "water",
+      "name": "南线河栅作业位至南线东侧登岸位",
+      "description": "南栅未设、已冲破、已拆除或木料已回库时可通；封锁状态禁止穿越，南栅作业位仍可抵达",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "central_shallow__ferry_dock": {
+      "id": "central_shallow__ferry_dock",
+      "a_id": "central_shallow",
+      "b_id": "ferry_dock",
+      "form": "water",
+      "name": "中央浅水汇流位至渡口岸头",
+      "description": "中央泊岸须北南两栅均不处于封锁；不得用中央泊岸绕过任一未破封栅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gate__north_inner": {
+      "id": "north_gate__north_inner",
+      "a_id": "north_gate",
+      "b_id": "north_inner",
+      "form": "gate",
+      "name": "北门门道至北门内巷",
+      "description": "原守方斥候与工匠持守门许可可通；其他队伍需北门已实际攻破；不允许穿墙旁路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_gate__south_inner": {
+      "id": "south_gate__south_inner",
+      "a_id": "south_gate",
+      "b_id": "south_inner",
+      "form": "gate",
+      "name": "南门门道至南门内巷",
+      "description": "原守方斥候与工匠持守门许可可通；其他队伍需南门已实际攻破；不允许穿墙旁路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

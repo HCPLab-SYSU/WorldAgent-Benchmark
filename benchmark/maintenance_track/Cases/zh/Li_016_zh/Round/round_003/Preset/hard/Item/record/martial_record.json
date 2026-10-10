@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "演武场登记三段习练与记功的册簿",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "martial_ground"
+  },
+  "id": "martial_record",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "演武录",
+  "properties": {
+    "category": "演武录",
+    "name": "演武录"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

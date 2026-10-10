@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wharf",
+  "parent_id": "harbor",
+  "name": "内港码头",
+  "description": "候船棚前的固定岸壁与登船平台，设系缆桩、护舷及绳吊泊位；行人从岸路到场经艇上跳板登艇，艇经内港泊道离港",
+  "q": -3,
+  "r": 1,
+  "terrain": "dock",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/harbor_quay.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

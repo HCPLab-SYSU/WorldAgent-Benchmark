@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "alchemy_room",
+  "parent_id": "qingxu_sect",
+  "name": "丹房",
+  "description": "足额付款、丹房收款和聚气丹交付",
+  "q": 5,
+  "r": 1,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

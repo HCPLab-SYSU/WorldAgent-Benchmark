@@ -1,0 +1,72 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "echo_cave_graph",
+  "connections": {
+    "mouth_alcove_hall_lane": {
+      "id": "mouth_alcove_hall_lane",
+      "a_id": "mouth_alcove",
+      "b_id": "hall_lane",
+      "form": "path",
+      "name": "mouth_alcove 至 hall_lane",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_lane_main_hall": {
+      "id": "hall_lane_main_hall",
+      "a_id": "hall_lane",
+      "b_id": "main_hall",
+      "form": "path",
+      "name": "hall_lane 至 main_hall",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_hall_east_fork": {
+      "id": "main_hall_east_fork",
+      "a_id": "main_hall",
+      "b_id": "east_fork",
+      "form": "path",
+      "name": "main_hall 至 east_fork",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_fork_east_traces": {
+      "id": "east_fork_east_traces",
+      "a_id": "east_fork",
+      "b_id": "east_traces",
+      "form": "path",
+      "name": "east_fork 至 east_traces",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_traces_east_end_pad": {
+      "id": "east_traces_east_end_pad",
+      "a_id": "east_traces",
+      "b_id": "east_end_pad",
+      "form": "path",
+      "name": "east_traces 至 east_end_pad",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After the reconnaissance team withdrew, they delivered the evidence report on the trail, the unoccupied barn, the oil-stained tire tracks, the bolt, and the badge to the Doctor; actually write this content into the record.",
+  "id": "deliver_scout_report",
+  "kind": "logic",
+  "name": "Reconnaissance report delivered to the Doctor",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "Report recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "Reconnaissance report submitter",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "scout_report",
+    "target_kind": "item",
+    "value": "The Doctor has received the reconnaissance report: the trail, the barn, the oil-stained tire tracks, the bolt with fresh twisting marks, and the badge photo"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "turning section before the cart enters the rear corridor",
+  "id": "rear_turn",
+  "kind": "graph",
+  "name": "rear-transfer track corner",
+  "parent_id": "understage",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

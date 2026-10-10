@@ -1,0 +1,228 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "granite_reach_graph",
+  "connections": {
+    "gate_court": {
+      "id": "gate_court",
+      "a_id": "gate_road",
+      "b_id": "forecourt",
+      "form": "road",
+      "name": "站前至东院",
+      "description": "货运院道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "court_stock": {
+      "id": "court_stock",
+      "a_id": "forecourt",
+      "b_id": "stock_yard",
+      "form": "road",
+      "name": "东院至料场",
+      "description": "货运院道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stock_ruin": {
+      "id": "stock_ruin",
+      "a_id": "stock_yard",
+      "b_id": "ruined_yard",
+      "form": "road",
+      "name": "料场至废场",
+      "description": "清废运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ruin_slope": {
+      "id": "ruin_slope",
+      "a_id": "ruined_yard",
+      "b_id": "quarry_approach",
+      "form": "road",
+      "name": "废场至坡道",
+      "description": "沿河沟北侧上坡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "slope_quarry": {
+      "id": "slope_quarry",
+      "a_id": "quarry_approach",
+      "b_id": "quarry_face",
+      "form": "road",
+      "name": "坡道至采石场",
+      "description": "采石运输坡道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stock_well": {
+      "id": "stock_well",
+      "a_id": "stock_yard",
+      "b_id": "well_point",
+      "form": "road",
+      "name": "料场至井台",
+      "description": "井侧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "well_to_court": {
+      "id": "well_to_court",
+      "a_id": "well_point",
+      "b_id": "well_court",
+      "form": "road",
+      "name": "井台至井西院",
+      "description": "院道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wellcourt_forecourt": {
+      "id": "wellcourt_forecourt",
+      "a_id": "well_court",
+      "b_id": "forecourt",
+      "form": "road",
+      "name": "井西院至东前院",
+      "description": "院道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stock_tools": {
+      "id": "stock_tools",
+      "a_id": "stock_yard",
+      "b_id": "tool_shed",
+      "form": "road",
+      "name": "料场至工具棚",
+      "description": "工坊前道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "well_forestpath": {
+      "id": "well_forestpath",
+      "a_id": "well_point",
+      "b_id": "woodland_path",
+      "form": "road",
+      "name": "井台至林地山路",
+      "description": "河沟南侧绕行道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forestpath_forest": {
+      "id": "forestpath_forest",
+      "a_id": "woodland_path",
+      "b_id": "woodland",
+      "form": "road",
+      "name": "山路至林地",
+      "description": "砍柴运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_north": {
+      "id": "gate_north",
+      "a_id": "gate_road",
+      "b_id": "north_road",
+      "form": "road",
+      "name": "站前至北驿道",
+      "description": "进出主道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_outer": {
+      "id": "north_outer",
+      "a_id": "north_road",
+      "b_id": "outer_road",
+      "form": "road",
+      "name": "北驿道至外驿道",
+      "description": "进出主道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_boundary": {
+      "id": "outer_boundary",
+      "a_id": "outer_road",
+      "b_id": "road_boundary",
+      "form": "road",
+      "name": "外驿道至边界",
+      "description": "进出主道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_stablepath": {
+      "id": "gate_stablepath",
+      "a_id": "gate_road",
+      "b_id": "stable_path",
+      "form": "road",
+      "name": "站前至厩前院道",
+      "description": "庄内南向道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stablepath_wellcourt": {
+      "id": "stablepath_wellcourt",
+      "a_id": "stable_path",
+      "b_id": "well_court",
+      "form": "road",
+      "name": "厩前院道至井西院",
+      "description": "院落横道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stablepath_pasture": {
+      "id": "stablepath_pasture",
+      "a_id": "stable_path",
+      "b_id": "pasture",
+      "form": "road",
+      "name": "厩前院道至放牧地",
+      "description": "放牧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hospital_dock",
+  "parent_id": "harbor",
+  "name": "医院浮码头",
+  "description": "与引航灯下相邻的浮式接船泊位和上岸平台，设浮筒、系缆桩与橡胶护舷；艇从医院进港水面靠泊，人员沿岸路通医院院落或灯下平台",
+  "q": 4,
+  "r": 0,
+  "terrain": "dock",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/floating_dock.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

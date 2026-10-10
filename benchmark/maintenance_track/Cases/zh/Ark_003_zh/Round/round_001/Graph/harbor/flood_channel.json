@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "flood_channel",
+  "parent_id": "harbor",
+  "name": "西闸来水渠",
+  "description": "来潮汇入西闸的水道，仅艇可停留，人员不能踏水通行",
+  "q": -1,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

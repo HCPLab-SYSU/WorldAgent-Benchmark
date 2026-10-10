@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The shunting space on the freight yard entrance side.",
+  "id": "west_marshalling",
+  "kind": "graph",
+  "name": "freight yard shunting apron",
+  "parent_id": "west_gate_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

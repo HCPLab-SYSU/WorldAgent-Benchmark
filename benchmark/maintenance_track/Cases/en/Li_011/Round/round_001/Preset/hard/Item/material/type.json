@@ -1,0 +1,67 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "The raw material and cloth batches declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture",
+      "cart",
+      "ship"
+    ],
+    "mode": "required"
+  },
+  "id": "material",
+  "kind": "item",
+  "name": "Raw material and cloth batches",
+  "properties": {
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "unit": {
+      "description": "Raw silk uses dan, cloth uses bolts",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "This batch's actual quantity; every split/merge end must conserve",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "covered": {
+      "description": "Whether this batch's physical items are covered",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "finish": {
+      "description": "Raw silk, grey cloth, newly dyed wet cloth or dry dyed cloth",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "process": {
+      "description": "Actual reeling, warping or rework processing stage",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purchased": {
+      "description": "Whether this supply bundle has been purchased by this workshop",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "quality": {
+      "description": "This batch's actual inspection quality judgement",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

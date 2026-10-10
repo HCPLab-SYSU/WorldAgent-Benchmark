@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Second Camp Issued Ration Pack; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "receiver_b",
+    "kind": "item"
+  },
+  "id": "ration_b",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Second Camp Issued Ration Pack",
+  "properties": {
+    "capacity": 20,
+    "name": "Second Camp Issued Ration Pack"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

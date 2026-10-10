@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The inspection post where the gate is located; passage status and check results are not substituted by the tile name.",
+  "id": "lg_pipe_gate",
+  "kind": "graph",
+  "name": "Underground gate post",
+  "parent_id": "lg_pipeline_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

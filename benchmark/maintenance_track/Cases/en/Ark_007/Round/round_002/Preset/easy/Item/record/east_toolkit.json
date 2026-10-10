@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_device.json",
+  "description": "Separate toolkit already laid out beside the East Cooler in the Cold Room, used to repair the east unit's condenser joint",
+  "holder": {
+    "id": "coldroom",
+    "kind": "second_level_graph"
+  },
+  "id": "east_toolkit",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Mian's Separate Toolkit",
+  "properties": {
+    "purpose": "Separate toolkit already laid out beside the East Cooler in the Cold Room, used to repair the east unit's condenser joint"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": false,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

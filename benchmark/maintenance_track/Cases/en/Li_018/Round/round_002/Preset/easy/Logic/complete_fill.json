@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Writes the completion phase of the current fill; does not replace the actual water-volume change",
+  "id": "complete_fill",
+  "kind": "logic",
+  "name": "Complete the tank fill phase",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.fill_phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "filled"
+  }
+}

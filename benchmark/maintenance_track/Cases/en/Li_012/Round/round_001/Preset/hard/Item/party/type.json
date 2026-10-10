@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "two-person guest group moving together",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "party",
+  "kind": "item",
+  "name": "two-person guest group moving together",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "count": {
+      "description": "fixed headcount, not a real-time occupancy cache",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "lodging": {
+      "description": "room identity of the assigned bed or none",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "active phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

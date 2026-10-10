@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_cooling",
+  "name": "登记冷却回路投用",
+  "description": "登记冷却回路投用；仅记录已发生事实，保留此前历史，不执行被记录的其他行为",
+  "asset_path": null,
+  "trigger_inputs": {
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "coolant_log",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

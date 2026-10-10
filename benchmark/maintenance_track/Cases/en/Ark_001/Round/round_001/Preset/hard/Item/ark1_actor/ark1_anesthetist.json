@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "asleep or awake indicates consciousness state",
+  "holder": {
+    "id": "anesthesia_duty_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_anesthetist",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "Anesthesiologist",
+  "properties": {
+    "name": "Anesthesiologist",
+    "purpose": "asleep or awake indicates consciousness state"
+  },
+  "state": {
+    "status": "asleep"
+  },
+  "type": "item_instance"
+}

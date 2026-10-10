@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Kite Camp-following Soldier Subunit; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "kite_force",
+    "kind": "item"
+  },
+  "id": "kite_wounded",
+  "item_type_id": "casualty",
+  "kind": "item",
+  "name": "Kite Camp-following Soldier Subunit",
+  "properties": {
+    "name": "Kite Camp-following Soldier Subunit"
+  },
+  "state": {
+    "status": "healthy"
+  },
+  "type": "item_instance"
+}

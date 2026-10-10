@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fort_wall_nw",
+  "parent_id": "relay_inner",
+  "name": "堡内西北墙",
+  "description": "门厅北方不可穿过的厚墙",
+  "q": 0,
+  "r": 0,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

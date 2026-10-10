@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "mine_threshold",
+  "parent_id": "qingxu_sect",
+  "name": "洞内门道",
+  "description": "唯一入矿边的内端，门未开不能到达",
+  "q": 10,
+  "r": 4,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

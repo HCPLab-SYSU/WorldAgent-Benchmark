@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Advance Work Marker; the same real identity as described in every Round",
+  "holder": {
+    "id": "marker_crew",
+    "kind": "item"
+  },
+  "id": "marker_permit",
+  "item_type_id": "waymark_post",
+  "kind": "item",
+  "name": "Advance Work Marker",
+  "properties": {
+    "name": "Advance Work Marker"
+  },
+  "state": {
+    "owner": "caravan",
+    "phase": "valid"
+  },
+  "type": "item_instance"
+}

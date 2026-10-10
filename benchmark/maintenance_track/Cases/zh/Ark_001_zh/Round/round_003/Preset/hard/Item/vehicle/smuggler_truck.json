@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "货厢藏有本轮六名未登记感染者，尚未被拦停或扣押",
+  "holder": {
+    "id": "lg_bypass",
+    "kind": "second_level_graph"
+  },
+  "id": "smuggler_truck",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "绕行货车",
+  "properties": {
+    "kind": "货车",
+    "name": "绕行货车"
+  },
+  "state": {
+    "blocked": false,
+    "moving": false
+  },
+  "type": "item_instance"
+}

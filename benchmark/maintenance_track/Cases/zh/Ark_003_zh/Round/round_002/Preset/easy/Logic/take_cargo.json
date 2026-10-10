@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "take_cargo",
+  "name": "领取药箱",
+  "description": "人员从当前保管处领取药箱，成为直接持有者",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被领取的药箱"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

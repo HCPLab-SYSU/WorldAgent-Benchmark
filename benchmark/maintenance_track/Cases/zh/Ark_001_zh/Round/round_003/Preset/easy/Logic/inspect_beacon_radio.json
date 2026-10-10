@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "工兵在发现地点实际检查同一无线电的工作状况及信号表现，记录本次实物检查完成；不自动判断军事含义，也不补发信号。",
+  "id": "inspect_beacon_radio",
+  "kind": "logic",
+  "name": "工兵实际检查发现的无线电",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "现场实施检查的工兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "已被搜索队找到并可供检查的同一无线电",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "beacon_inspection",
+    "target_kind": "item",
+    "value": true
+  }
+}

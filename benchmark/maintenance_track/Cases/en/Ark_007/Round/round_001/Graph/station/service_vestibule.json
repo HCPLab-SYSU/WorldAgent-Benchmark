@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Personnel buffer space from the Reception Room to the logistics area",
+  "id": "service_vestibule",
+  "kind": "graph",
+  "name": "Reception Rear Corridor",
+  "parent_id": "station",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Well Water Filter in the Copper Valley story",
+  "holder": {
+    "id": "waterworks",
+    "kind": "second_level_graph"
+  },
+  "id": "well_filter",
+  "item_type_id": "water_component",
+  "kind": "item",
+  "name": "Well Water Filter",
+  "properties": {
+    "category": "filter",
+    "name": "Well Water Filter"
+  },
+  "state": {
+    "closed": false,
+    "remediation": "not_started",
+    "safe": false,
+    "source_confirmed": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

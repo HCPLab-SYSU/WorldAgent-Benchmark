@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "garrison_team",
+  "item_type_id": "person",
+  "name": "原驻营守备队",
+  "description": "原驻营守备队；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "原驻营守备队"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "muster_field"
+  }
+}

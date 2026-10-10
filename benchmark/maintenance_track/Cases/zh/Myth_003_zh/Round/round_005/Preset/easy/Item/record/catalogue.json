@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "catalogue",
+  "item_type_id": "record",
+  "name": "旧目录夹",
+  "description": "莫岑当晚借阅、十八分归还即由馆方封存的旧目录夹；归还后无人能再放纸页，现到阅览台，衬层有原有折页",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "旧目录夹",
+    "sealed": true,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "the stretcher moves edge by edge, with the patient following as a holder descendant; escorts must travel independently alongside",
+  "id": "move_stretcher_holder",
+  "kind": "logic",
+  "name": "loaded stretcher moved section by section",
+  "trigger_inputs": {
+    "destination": {
+      "description": "an adjacent destination reachable via a Connection currently open to this kind of object",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the direct object of this move",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

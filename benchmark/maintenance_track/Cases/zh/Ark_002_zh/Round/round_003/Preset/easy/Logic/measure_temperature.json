@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "measure_temperature",
+  "name": "重新测温",
+  "description": "人员对一批药品实际测温并记录本次读数；相同读数仍代表一次重新测量。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次测量的批次"
+    },
+    "reading": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "本次测得的摄氏温度"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.temperature",
+    "value": "$reading"
+  }
+}

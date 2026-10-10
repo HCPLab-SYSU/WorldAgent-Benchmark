@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_power_back",
+  "name": "合闸恢复供电",
+  "description": "电工在配电箱处在线路修复后合闸，实际改变总闸供电状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "switch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$switch",
+    "path": "state.status",
+    "value": "送电中"
+  }
+}

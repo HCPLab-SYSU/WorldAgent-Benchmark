@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "control room, pump pad and the onshore patrol road isolated from the channel",
+  "id": "pump_station",
+  "kind": "graph",
+  "name": "pump station area",
+  "parent_id": "flood_levee_graph",
+  "second_level_graph_ids": [
+    "pump_pad",
+    "pump_house",
+    "drain_gate",
+    "outfall_channel",
+    "fuel_dump",
+    "pump_slip",
+    "channel_patrol_start",
+    "channel_patrol_mid",
+    "channel_patrol_end"
+  ],
+  "type": "first_level_graph_meta"
+}

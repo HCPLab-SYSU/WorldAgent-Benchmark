@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Decide the southern detour based on the actual dry lane; writes only this path and does not replace arrival or other phases",
+  "id": "decide_detour",
+  "kind": "logic",
+  "name": "Decide the southern detour based on the actual dry lane",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual direct result's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

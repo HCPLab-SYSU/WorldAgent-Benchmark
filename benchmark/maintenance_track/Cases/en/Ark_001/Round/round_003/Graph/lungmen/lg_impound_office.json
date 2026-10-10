@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The management space of the impound lot, distinguished from the location for separate questioning of drivers.",
+  "id": "lg_impound_office",
+  "kind": "graph",
+  "name": "Impound Lot Management Room",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

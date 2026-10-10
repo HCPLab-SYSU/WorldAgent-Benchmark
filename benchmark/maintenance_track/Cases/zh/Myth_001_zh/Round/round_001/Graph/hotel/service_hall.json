@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_hall",
+  "parent_id": "hotel",
+  "name": "服务走廊",
+  "description": "柜台后侧的通道，静区后轮由此开放",
+  "q": 1,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

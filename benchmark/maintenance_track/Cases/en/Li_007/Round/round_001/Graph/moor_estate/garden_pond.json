@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "water east of the garden lane; walkers cannot enter the water to take a shortcut",
+  "id": "garden_pond",
+  "kind": "graph",
+  "name": "Garden Pond",
+  "parent_id": "moor_estate",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "water_barrier"
+  ],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

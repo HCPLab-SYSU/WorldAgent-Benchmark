@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gao",
+  "item_type_id": "person",
+  "name": "高原",
+  "description": "校勘员，初始在东校勘室",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east"
+  }
+}

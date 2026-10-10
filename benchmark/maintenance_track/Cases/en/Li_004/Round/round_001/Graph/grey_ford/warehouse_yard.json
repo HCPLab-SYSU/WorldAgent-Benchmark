@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Continuous yard road from the original granary to the reserve granary and the guard barracks",
+  "id": "warehouse_yard",
+  "kind": "graph",
+  "name": "Granary Rear Yard Road",
+  "parent_id": "grey_ford",
+  "q": 5,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

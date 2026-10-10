@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "scrap_bank",
+  "parent_id": "north_station",
+  "name": "坍塌旧堆场",
+  "description": "坍塌围栏内的废料，不作通路",
+  "q": 4,
+  "r": -3,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

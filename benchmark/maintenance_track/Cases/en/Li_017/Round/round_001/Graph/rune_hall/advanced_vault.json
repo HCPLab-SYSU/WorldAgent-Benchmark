@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Area for rune crystals, thunder stones, stocktake records and returned empty material containers",
+  "id": "advanced_vault",
+  "kind": "graph",
+  "name": "Advanced Vault",
+  "parent_id": "rune_hall",
+  "q": 5,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

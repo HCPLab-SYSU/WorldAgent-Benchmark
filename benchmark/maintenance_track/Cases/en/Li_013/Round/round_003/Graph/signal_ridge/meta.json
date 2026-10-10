@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "A bounded ridge area from the climb anchor to the snow hollow and signal tower",
+  "id": "signal_ridge",
+  "kind": "graph",
+  "name": "horn ridge",
+  "parent_id": "frostbelt_graph",
+  "second_level_graph_ids": [
+    "ridge_foot",
+    "rope_anchor",
+    "ridge_climb",
+    "ridge_base",
+    "hollow_mouth",
+    "snow_hollow",
+    "ridge_lane",
+    "tower_path",
+    "signal_tower",
+    "ridge_cliff"
+  ],
+  "type": "first_level_graph_meta"
+}

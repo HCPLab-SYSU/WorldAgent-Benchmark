@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cart_tracks",
+  "item_type_id": "fixture",
+  "name": "泥滩重车辙现场",
+  "description": "泥滩真实重车辙，痕迹待官差现场查验",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "泥滩重车辙现场",
+    "capacity": null
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mud_flat"
+  }
+}

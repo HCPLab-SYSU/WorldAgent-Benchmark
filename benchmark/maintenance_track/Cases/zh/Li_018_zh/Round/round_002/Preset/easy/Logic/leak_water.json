@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "leak_water",
+  "name": "接头渗漏消耗五升水",
+  "description": "已通水接头渗漏造成水箱实际水量减少五升，不核减累计入水账",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.amount",
+    "value": "$value"
+  }
+}

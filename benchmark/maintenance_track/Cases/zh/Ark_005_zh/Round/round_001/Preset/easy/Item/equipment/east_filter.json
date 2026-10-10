@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "east_filter",
+  "item_type_id": "equipment",
+  "name": "东过滤机",
+  "description": "东旧床独立过滤换气设备",
+  "asset_path": "Assets/objects/Ark/greenhouse_filter.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "open": false,
+    "checked": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_bed"
+  }
+}

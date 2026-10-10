@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/winter_explorer.json",
+  "description": "rescue party and accompanying transport unit; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "party",
+  "kind": "item",
+  "name": "rescue party and accompanying transport unit",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

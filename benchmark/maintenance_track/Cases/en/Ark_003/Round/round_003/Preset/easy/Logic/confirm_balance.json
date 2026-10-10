@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Confirm that the inner and outer tide gauges read the same and record the equalization certification; the water level itself must be supported by an actual drainage change",
+  "id": "confirm_balance",
+  "kind": "logic",
+  "name": "Record water-level equalization",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "basin": {
+      "description": "The water body being confirmed",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.equalized",
+    "target_id": "$basin",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "shaft-bottom connecting gallery; during a lift, no worker not accompanying the cage may enter or remain",
+  "id": "shaft_bottom",
+  "kind": "graph",
+  "name": "Shaft Bottom",
+  "parent_id": "shaft_vent",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

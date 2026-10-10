@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把医疗棚开诊状态写入设施；单项写入 state.status",
+  "id": "open_clinic",
+  "kind": "logic",
+  "name": "登记医疗开诊",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "tent": {
+      "description": "触发时提供的 tent",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$tent",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

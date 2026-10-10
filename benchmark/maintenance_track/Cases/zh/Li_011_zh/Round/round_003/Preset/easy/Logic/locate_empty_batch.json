@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "locate_empty_batch",
+  "name": "把已经清空的零量纯物料批次定位在当前配料点",
+  "description": "把已经清空的零量纯物料批次定位在当前配料点；一次触发只完成本动作，不自动完成前置、移动或后续登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的实际执行人物"
+    },
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的单个实际对象"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次动作实际涉及的地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

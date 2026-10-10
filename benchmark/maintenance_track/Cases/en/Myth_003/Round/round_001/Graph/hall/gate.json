@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Inside the only external visitor entrance of this case",
+  "id": "gate",
+  "kind": "graph",
+  "name": "Main gate of the compound",
+  "parent_id": "hall",
+  "q": 0,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "entrance"
+  ],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

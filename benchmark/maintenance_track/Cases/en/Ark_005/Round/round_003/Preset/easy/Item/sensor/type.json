@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+  "description": "Sensor that independently holds its calibration state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "sensor",
+  "kind": "item",
+  "name": "Temperature Sensor",
+  "properties": {},
+  "state": {
+    "calibrated": {
+      "description": "Whether it has been calibrated",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

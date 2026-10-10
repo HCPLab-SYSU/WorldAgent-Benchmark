@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "First-batch nine and a half dan of silk for use",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "first_silk_charge",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "First-batch nine and a half dan of silk for use",
+  "properties": {
+    "category": "material",
+    "name": "First-batch nine and a half dan of silk for use",
+    "unit": "dan"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Raw silk",
+    "process": "Raw silk",
+    "purchased": false,
+    "quality": "Raw material"
+  },
+  "type": "item_instance"
+}

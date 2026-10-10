@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "assign_load",
+  "name": "单项驮货同地装载",
+  "description": "单项驮货同地装载；仅写本路径，不替代到场或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际对象 的真实状态或固定属性"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "recipient 的真实状态或固定属性"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  }
+}

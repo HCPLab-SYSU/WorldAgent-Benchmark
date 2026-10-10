@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "spin_test_tool",
+  "name": "主轴空转试运转正常",
+  "description": "确认位于机床区的同一车床已实际空转试验通过；不令配电回路旋转，也不声称主轴永久空转",
+  "asset_path": null,
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "item",
+    "target_id": "lathe",
+    "path": "state.spin_tested",
+    "value": true
+  }
+}

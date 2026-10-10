@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relay_cabinet",
+  "item_type_id": "cabinet",
+  "name": "Relay Cabinet",
+  "description": "Existing cabinet at the relay station, currently empty",
+  "properties": {
+    "service": "relay station refrigeration"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "relay"
+  },
+  "asset_path": "Assets/objects/Ark/crate.json"
+}

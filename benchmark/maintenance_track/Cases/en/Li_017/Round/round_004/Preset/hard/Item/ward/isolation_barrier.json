@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "isolation barrier; the same object described in the author's per-round GT",
+  "holder": {
+    "id": "seal_room",
+    "kind": "second_level_graph"
+  },
+  "id": "isolation_barrier",
+  "item_type_id": "ward",
+  "kind": "item",
+  "name": "Isolation Barrier",
+  "properties": {
+    "name": "Isolation Barrier"
+  },
+  "state": {
+    "status": "down"
+  },
+  "type": "item_instance"
+}

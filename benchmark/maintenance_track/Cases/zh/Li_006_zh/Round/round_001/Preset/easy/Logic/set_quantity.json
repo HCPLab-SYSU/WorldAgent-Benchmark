@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "set_quantity",
+  "name": "核减或承接一个真实批次的数量",
+  "description": "核减或承接一个真实批次的数量；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "正常出入账须真实同址实施者；仅作者明确沉粮事故可为null，不能豁免人工取料或交割"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一目标"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次单字段新值"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.quantity",
+    "value": "$value"
+  },
+  "asset_path": null
+}

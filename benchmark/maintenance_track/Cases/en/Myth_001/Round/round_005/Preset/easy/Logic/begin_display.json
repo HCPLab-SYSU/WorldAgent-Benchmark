@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Begin the continuous display of a present physical item, setting only the displayer's display state to in progress. One trigger completes only this action; it does not automatically satisfy prerequisites or follow-ups, and new text must not stand in for an investigation that has not happened.",
+  "id": "begin_display",
+  "kind": "logic",
+  "name": "Begin the continuous display of a present physical item, setting only the displayer's display state to in progress",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "the actual observed object or explicit basis of this action; describes only this atomic behavior",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "the sole write target of this semantic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.displaying",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

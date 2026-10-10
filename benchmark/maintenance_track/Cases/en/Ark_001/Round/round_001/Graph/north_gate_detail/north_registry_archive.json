@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "An archive room entered through the registration desk room; no new story files can be obtained.",
+  "id": "north_registry_archive",
+  "kind": "graph",
+  "name": "Registration Office Archive Room",
+  "parent_id": "north_gate_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

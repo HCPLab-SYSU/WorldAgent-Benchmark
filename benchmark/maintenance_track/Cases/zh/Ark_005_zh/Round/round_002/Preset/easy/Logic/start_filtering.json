@@ -1,0 +1,22 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_filtering",
+  "name": "开始过滤换气",
+  "description": "一台过滤机开始独立换气。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "filtering"
+  }
+}
+

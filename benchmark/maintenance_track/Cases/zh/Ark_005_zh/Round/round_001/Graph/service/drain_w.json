@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drain_w",
+  "parent_id": "service",
+  "name": "西排水坎",
+  "description": "库区西侧无法通行的排水落差",
+  "q": 0,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

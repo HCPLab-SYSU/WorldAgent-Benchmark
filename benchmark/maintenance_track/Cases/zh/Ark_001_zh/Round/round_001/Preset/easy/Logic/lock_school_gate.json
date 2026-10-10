@@ -1,0 +1,15 @@
+{
+  "description": "校方为防止外部冲突波及校内而锁闭学校大门。",
+  "id": "lock_school_gate",
+  "kind": "logic",
+  "name": "校方锁闭学校大门",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "school_gate",
+    "target_kind": "item",
+    "value": "locked"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,21 @@
+{
+  "description": "指定卡车实际横置成为道路阻塞车辆；其实际位置与停止移动须有对应 holder 和行驶状态证据。",
+  "id": "ark1_block_vehicle",
+  "kind": "logic",
+  "name": "卡车在闸口或路口横置封堵",
+  "trigger_inputs": {
+    "vehicle": {
+      "description": "实际横置堵路的卡车",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.blocked",
+    "target_id": "$vehicle",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

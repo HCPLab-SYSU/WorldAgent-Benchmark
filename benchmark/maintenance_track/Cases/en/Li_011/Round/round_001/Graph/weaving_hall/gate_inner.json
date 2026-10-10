@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Hauling road from inside the Workshop Gate to the south storehouse",
+  "id": "gate_inner",
+  "kind": "graph",
+  "name": "Inner Unloading Lane",
+  "parent_id": "weaving_hall",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

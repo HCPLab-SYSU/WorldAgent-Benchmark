@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "灰河渡口故事中的赤鸢营密使",
+  "holder": {
+    "id": "south_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_envoy",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "赤鸢营密使",
+  "properties": {
+    "name": "赤鸢营密使",
+    "role": "密使"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  },
+  "type": "item_instance"
+}

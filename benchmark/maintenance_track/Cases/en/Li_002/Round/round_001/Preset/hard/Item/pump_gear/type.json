@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "the pump unit Type in case Li_002",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "optional"
+  },
+  "id": "pump_gear",
+  "kind": "item",
+  "name": "pump_gear",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "running state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

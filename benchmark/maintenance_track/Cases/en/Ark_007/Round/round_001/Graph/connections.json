@@ -1,0 +1,1015 @@
+{
+  "connections": {
+    "archive_back_gate__rest_alcove": {
+      "a_id": "rest_alcove",
+      "b_id": "archive_back_gate",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "archive_back_gate__rest_alcove",
+      "name": "Duty Rest Alcove—Archive Back Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_back_gate__service_yard": {
+      "a_id": "archive_back_gate",
+      "b_id": "service_yard",
+      "description": "Building entrance between the Archive Back Gate and the grounds rear yard",
+      "form": "detail",
+      "id": "archive_back_gate__service_yard",
+      "name": "Archive Back Gate—Archive Rear Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_back_gate__side_vestibule": {
+      "a_id": "archive_back_gate",
+      "b_id": "side_vestibule",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "archive_back_gate__side_vestibule",
+      "name": "Archive Back Gate—Vault South Anteroom",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_entry__archive_service_entry": {
+      "a_id": "archive_entry",
+      "b_id": "archive_service_entry",
+      "description": "Inner door linking the dry and cold buffer spaces",
+      "form": "door",
+      "id": "archive_entry__archive_service_entry",
+      "name": "Archive Lobby—Archive Service Lobby",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_entry__dry_vestibule": {
+      "a_id": "archive_entry",
+      "b_id": "dry_vestibule",
+      "description": "North route from the lobby through the vestibule and sorting rooms toward the vault area",
+      "form": "door",
+      "id": "archive_entry__dry_vestibule",
+      "name": "Archive Lobby—Dry Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_entry__reading": {
+      "a_id": "reading",
+      "b_id": "archive_entry",
+      "description": "Building entrance from the Reading Room into the Archive Lobby",
+      "form": "detail",
+      "id": "archive_entry__reading",
+      "name": "Reading Room—Archive Lobby",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_service_entry__cold_vestibule": {
+      "a_id": "archive_service_entry",
+      "b_id": "cold_vestibule",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "archive_service_entry__cold_vestibule",
+      "name": "Archive Service Lobby—Cold Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "archive_service_entry__corridor": {
+      "a_id": "corridor",
+      "b_id": "archive_service_entry",
+      "description": "A second building entrance from the Central Service Corridor into the Archive Service Lobby",
+      "form": "detail",
+      "id": "archive_service_entry__corridor",
+      "name": "Central Service Corridor—Archive Service Lobby",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "ash_garden__east_court": {
+      "a_id": "ash_garden",
+      "b_id": "east_court",
+      "description": "Personnel area beyond the East Entrance",
+      "form": "road",
+      "id": "ash_garden__east_court",
+      "name": "East Rock Garden—East Outer Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "ash_garden__east_entry": {
+      "a_id": "east_entry",
+      "b_id": "ash_garden",
+      "description": "Personnel area beyond the East Entrance",
+      "form": "road",
+      "id": "ash_garden__east_entry",
+      "name": "East Entrance—East Rock Garden",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "back_walk__plant_court": {
+      "a_id": "plant_court",
+      "b_id": "back_walk",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "back_walk__plant_court",
+      "name": "Equipment Rear Court—Archive Back Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "back_walk__rest_alcove": {
+      "a_id": "back_walk",
+      "b_id": "rest_alcove",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "back_walk__rest_alcove",
+      "name": "Archive Back Corridor—Duty Rest Alcove",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "back_walk__service": {
+      "a_id": "service",
+      "b_id": "back_walk",
+      "description": "Door linking the Cold Room with the side room of the south service corridor",
+      "form": "door",
+      "id": "back_walk__service",
+      "name": "Archive South Service Corridor—Archive Back Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_plant__cold_vestibule": {
+      "a_id": "cold_vestibule",
+      "b_id": "cold_plant",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "cold_plant__cold_vestibule",
+      "name": "Cold Vestibule—Cold Plant Side Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_plant__coldroom": {
+      "a_id": "coldroom",
+      "b_id": "cold_plant",
+      "description": "Door linking the Cold Room with the side room of the south service corridor",
+      "form": "door",
+      "id": "cold_plant__coldroom",
+      "name": "Cold Room—Cold Plant Side Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_plant__plant_court": {
+      "a_id": "cold_plant",
+      "b_id": "plant_court",
+      "description": "The cold side room and back corridor form the daily maintenance route",
+      "form": "door",
+      "id": "cold_plant__plant_court",
+      "name": "Cold Plant Side Room—Equipment Rear Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_plant__service": {
+      "a_id": "cold_plant",
+      "b_id": "service",
+      "description": "Door linking the Cold Room with the side room of the south service corridor",
+      "form": "door",
+      "id": "cold_plant__service",
+      "name": "Cold Plant Side Room—Archive South Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_vestibule__coldroom": {
+      "a_id": "cold_vestibule",
+      "b_id": "coldroom",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "cold_vestibule__coldroom",
+      "name": "Cold Vestibule—Cold Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cold_vestibule__dry_vestibule": {
+      "a_id": "cold_vestibule",
+      "b_id": "dry_vestibule",
+      "description": "Inner door linking the dry and cold buffer spaces",
+      "form": "door",
+      "id": "cold_vestibule__dry_vestibule",
+      "name": "Cold Vestibule—Dry Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "coldroom__dryroom": {
+      "a_id": "dryroom",
+      "b_id": "coldroom",
+      "description": "Separate inner door between the dry and cold environments",
+      "form": "door",
+      "id": "coldroom__dryroom",
+      "name": "Dry Room—Cold Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "coldroom__service": {
+      "a_id": "coldroom",
+      "b_id": "service",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "coldroom__service",
+      "name": "Cold Room—Archive South Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "corridor__reading": {
+      "a_id": "corridor",
+      "b_id": "reading",
+      "description": "Service passage from the reception area around through the Machine Room to the Reading Room",
+      "form": "door",
+      "id": "corridor__reading",
+      "name": "Central Service Corridor—Reading Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "corridor__reading_foyer": {
+      "a_id": "corridor",
+      "b_id": "reading_foyer",
+      "description": "Inner access between the reading area and the Records Sorting Room",
+      "form": "door",
+      "id": "corridor__reading_foyer",
+      "name": "Central Service Corridor—Reading Foyer",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "corridor__west_vestibule": {
+      "a_id": "west_vestibule",
+      "b_id": "corridor",
+      "description": "Connects to the service corridor after entering the station via the West Entrance",
+      "form": "door",
+      "id": "corridor__west_vestibule",
+      "name": "West Vestibule—Central Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "corridor__workshop": {
+      "a_id": "workshop",
+      "b_id": "corridor",
+      "description": "Service passage from the reception area around through the Machine Room to the Reading Room",
+      "form": "door",
+      "id": "corridor__workshop",
+      "name": "Machine Room—Central Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "dry_aux__north_walk": {
+      "a_id": "north_walk",
+      "b_id": "dry_aux",
+      "description": "Daily maintenance route of the dry auxiliary room",
+      "form": "door",
+      "id": "dry_aux__north_walk",
+      "name": "Dry North Corridor—Dry Auxiliary Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "dry_aux__preparation": {
+      "a_id": "dry_aux",
+      "b_id": "preparation",
+      "description": "Daily maintenance route of the dry auxiliary room",
+      "form": "door",
+      "id": "dry_aux__preparation",
+      "name": "Dry Auxiliary Room—Document Preparation Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "dry_vestibule__dryroom": {
+      "a_id": "dry_vestibule",
+      "b_id": "dryroom",
+      "description": "North route from the lobby through the vestibule and sorting rooms toward the vault area",
+      "form": "door",
+      "id": "dry_vestibule__dryroom",
+      "name": "Dry Vestibule—Dry Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "dryroom__north_walk": {
+      "a_id": "dryroom",
+      "b_id": "north_walk",
+      "description": "Daily maintenance route of the dry auxiliary room",
+      "form": "door",
+      "id": "dryroom__north_walk",
+      "name": "Dry Room—Dry North Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "dryroom__preparation": {
+      "a_id": "dryroom",
+      "b_id": "preparation",
+      "description": "North route from the lobby through the vestibule and sorting rooms toward the vault area",
+      "form": "door",
+      "id": "dryroom__preparation",
+      "name": "Dry Room—Document Preparation Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "east_court__east_entry": {
+      "a_id": "east_court",
+      "b_id": "east_entry",
+      "description": "Inner access between the reading area and the Records Sorting Room",
+      "form": "door",
+      "id": "east_court__east_entry",
+      "name": "East Outer Court—East Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "east_court__publication": {
+      "a_id": "publication",
+      "b_id": "east_court",
+      "description": "For station staff maintenance only; visitors must use the East or West Entrance and may not detour through this outer door into the Records Sorting Room",
+      "form": "door",
+      "id": "east_court__publication",
+      "name": "Records Sorting Room—East Outer Court maintenance door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot",
+        "staff_only"
+      ]
+    },
+    "east_entry__reading_foyer": {
+      "a_id": "reading_foyer",
+      "b_id": "east_entry",
+      "description": "Entrance between the Tower Stair Landing and the Reading Foyer",
+      "form": "door",
+      "id": "east_entry__reading_foyer",
+      "name": "Reading Foyer—East Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "generator_court__perimeter": {
+      "a_id": "perimeter",
+      "b_id": "generator_court",
+      "description": "Walkable reception and maintenance route around the grounds perimeter",
+      "form": "road",
+      "id": "generator_court__perimeter",
+      "name": "West Patrol Road—Equipment Rear Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "generator_court__reception_court": {
+      "a_id": "reception_court",
+      "b_id": "generator_court",
+      "description": "Personnel access between the reception front court and the equipment rear yard",
+      "form": "door",
+      "id": "generator_court__reception_court",
+      "name": "Reception Outer Court—Equipment Rear Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "generator_court__west_court": {
+      "a_id": "generator_court",
+      "b_id": "west_court",
+      "description": "Walkable reception and maintenance route around the grounds perimeter",
+      "form": "road",
+      "id": "generator_court__west_court",
+      "name": "Equipment Rear Yard—West Outer Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "generator_court__workshop": {
+      "a_id": "generator_court",
+      "b_id": "workshop",
+      "description": "For station staff maintenance only; visitors must use the West or East Entrance and may not detour through this outer door into the Machine Room",
+      "form": "door",
+      "id": "generator_court__workshop",
+      "name": "Equipment Rear Yard—Machine Room maintenance door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot",
+        "staff_only"
+      ]
+    },
+    "inner_walk__rest_alcove": {
+      "a_id": "inner_walk",
+      "b_id": "rest_alcove",
+      "description": "The south service corridor can enter the Duty Rest Alcove",
+      "form": "door",
+      "id": "inner_walk__rest_alcove",
+      "name": "South Partition Corridor—Duty Rest Alcove",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "inner_walk__service": {
+      "a_id": "service",
+      "b_id": "inner_walk",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "inner_walk__service",
+      "name": "Archive South Service Corridor—South Partition Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "inner_walk__side_vestibule": {
+      "a_id": "inner_walk",
+      "b_id": "side_vestibule",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "inner_walk__side_vestibule",
+      "name": "South Partition Corridor—Vault South Anteroom",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "observation_path__tower": {
+      "a_id": "observation_path",
+      "b_id": "tower",
+      "description": "Stair landings and observation walk around the Tower",
+      "form": "road",
+      "id": "observation_path__tower",
+      "name": "Outer Observation Walk—Tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "observation_path__tower_stair": {
+      "a_id": "tower_stair",
+      "b_id": "observation_path",
+      "description": "Stair landings and observation walk around the Tower",
+      "form": "road",
+      "id": "observation_path__tower_stair",
+      "name": "Tower Stair Landing—Outer Observation Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "packing_room__repair_bay": {
+      "a_id": "repair_bay",
+      "b_id": "packing_room",
+      "description": "North route from the lobby through the vestibule and sorting rooms toward the vault area",
+      "form": "door",
+      "id": "packing_room__repair_bay",
+      "name": "Document Repair Bay—Archival Packing Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "packing_room__seal_store": {
+      "a_id": "packing_room",
+      "b_id": "seal_store",
+      "description": "Access from the repair and packing rooms into the vault area",
+      "form": "door",
+      "id": "packing_room__seal_store",
+      "name": "Archival Packing Room—Sealing Supplies Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "packing_room__vault": {
+      "a_id": "packing_room",
+      "b_id": "vault",
+      "description": "Separate door from the packing room to the Vault",
+      "form": "door",
+      "id": "packing_room__vault",
+      "name": "Archival Packing Room—Vault",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "packing_room__vault_vestibule": {
+      "a_id": "vault_vestibule",
+      "b_id": "packing_room",
+      "description": "Access from the repair and packing rooms into the vault area",
+      "form": "door",
+      "id": "packing_room__vault_vestibule",
+      "name": "Vault Vestibule—Archival Packing Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "preparation__repair_bay": {
+      "a_id": "preparation",
+      "b_id": "repair_bay",
+      "description": "North route from the lobby through the vestibule and sorting rooms toward the vault area",
+      "form": "door",
+      "id": "preparation__repair_bay",
+      "name": "Document Preparation Room—Document Repair Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "publication__reading": {
+      "a_id": "reading",
+      "b_id": "publication",
+      "description": "Inner access between the reading area and the Records Sorting Room",
+      "form": "door",
+      "id": "publication__reading",
+      "name": "Reading Room—Records Sorting Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "publication__repair_vestibule": {
+      "a_id": "repair_vestibule",
+      "b_id": "publication",
+      "description": "Personnel door from the reception and records area into the logistics corridor",
+      "form": "door",
+      "id": "publication__repair_vestibule",
+      "name": "Logistics Work Corridor—Records Sorting Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "quarantine": {
+      "a_id": "reception",
+      "b_id": "reading",
+      "description": "Separate partition door from the Reception Room to the Reading Room; closing it does not affect the service detour",
+      "form": "door",
+      "id": "quarantine",
+      "name": "Reception Room—Reading Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "reading__reading_foyer": {
+      "a_id": "reading_foyer",
+      "b_id": "reading",
+      "description": "Inner access between the reading area and the Records Sorting Room",
+      "form": "door",
+      "id": "reading__reading_foyer",
+      "name": "Reading Foyer—Reading Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "reading__repair_vestibule": {
+      "a_id": "reading",
+      "b_id": "repair_vestibule",
+      "description": "The logistics corridor connects to the grounds back gate",
+      "form": "door",
+      "id": "reading__repair_vestibule",
+      "name": "Reading Room—Logistics Work Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "reading_foyer__tower_stair": {
+      "a_id": "tower_stair",
+      "b_id": "reading_foyer",
+      "description": "Entrance between the Tower Stair Landing and the Reading Foyer",
+      "form": "door",
+      "id": "reading_foyer__tower_stair",
+      "name": "Tower Stair Landing—Reading Foyer",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "reception__reception_court": {
+      "a_id": "reception",
+      "b_id": "reception_court",
+      "description": "For station staff receiving goods only; visitors must use the West or East Entrance and may not detour through this outer door into the Reception Room",
+      "form": "door",
+      "id": "reception__reception_court",
+      "name": "Reception Room—Reception Outer Court maintenance door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot",
+        "staff_only"
+      ]
+    },
+    "reception__service_vestibule": {
+      "a_id": "reception",
+      "b_id": "service_vestibule",
+      "description": "Personnel door from the reception and records area into the logistics corridor",
+      "form": "door",
+      "id": "reception__service_vestibule",
+      "name": "Reception Room—Reception Rear Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "reception__workshop": {
+      "a_id": "reception",
+      "b_id": "workshop",
+      "description": "Service passage from the reception area around through the Machine Room to the Reading Room",
+      "form": "door",
+      "id": "reception__workshop",
+      "name": "Reception Room—Machine Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "repair_bay__vault_vestibule": {
+      "a_id": "repair_bay",
+      "b_id": "vault_vestibule",
+      "description": "Access from the repair and packing rooms into the vault area",
+      "form": "door",
+      "id": "repair_bay__vault_vestibule",
+      "name": "Document Repair Bay—Vault Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "repair_vestibule__service_exit": {
+      "a_id": "repair_vestibule",
+      "b_id": "service_exit",
+      "description": "The logistics corridor connects to the grounds back gate",
+      "form": "door",
+      "id": "repair_vestibule__service_exit",
+      "name": "Logistics Work Corridor—Grounds Service Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "repair_vestibule__service_vestibule": {
+      "a_id": "service_vestibule",
+      "b_id": "repair_vestibule",
+      "description": "Personnel door from the reception and records area into the logistics corridor",
+      "form": "door",
+      "id": "repair_vestibule__service_vestibule",
+      "name": "Reception Rear Corridor—Logistics Work Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "sea_watch__tower": {
+      "a_id": "tower",
+      "b_id": "sea_watch",
+      "description": "Stair landings and observation walk around the Tower",
+      "form": "road",
+      "id": "sea_watch__tower",
+      "name": "Tower—Sea-Watch Deck",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "sea_watch__tower_stair": {
+      "a_id": "sea_watch",
+      "b_id": "tower_stair",
+      "description": "Stair landings and observation walk around the Tower",
+      "form": "road",
+      "id": "sea_watch__tower_stair",
+      "name": "Sea-Watch Deck—Tower Stair Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "service_exit__service_yard": {
+      "a_id": "service_exit",
+      "b_id": "service_yard",
+      "description": "Maintenance passage outside the logistics gate",
+      "form": "road",
+      "id": "service_exit__service_yard",
+      "name": "Grounds Service Gate—Archive Rear Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "side_vestibule__vault_vestibule": {
+      "a_id": "side_vestibule",
+      "b_id": "vault_vestibule",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "side_vestibule__vault_vestibule",
+      "name": "Vault South Anteroom—Vault Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "tower_stair__west_vestibule": {
+      "a_id": "west_vestibule",
+      "b_id": "tower_stair",
+      "description": "Entrance between the Tower Stair Landing and the Reading Foyer",
+      "form": "door",
+      "id": "tower_stair__west_vestibule",
+      "name": "West Vestibule—Tower Stair Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "vault__vault_vestibule": {
+      "a_id": "vault_vestibule",
+      "b_id": "vault",
+      "description": "Route from the service lobby through the cold area and south corridor toward the vault area",
+      "form": "door",
+      "id": "vault__vault_vestibule",
+      "name": "Vault Vestibule—Vault",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "west_court__west_entry": {
+      "a_id": "west_court",
+      "b_id": "west_entry",
+      "description": "Walkable reception and maintenance route around the grounds perimeter",
+      "form": "road",
+      "id": "west_court__west_entry",
+      "name": "West Outer Court—West Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "west_entry__west_vestibule": {
+      "a_id": "west_entry",
+      "b_id": "west_vestibule",
+      "description": "Connects to the service corridor after entering the station via the West Entrance",
+      "form": "door",
+      "id": "west_entry__west_vestibule",
+      "name": "West Entrance—West Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "cinder_archive",
+  "type": "graph_connections"
+}

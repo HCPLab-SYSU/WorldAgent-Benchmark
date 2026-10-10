@@ -1,0 +1,59 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "echo_cave_graph",
+  "connections": {
+    "approach_entry_slope": {
+      "id": "approach_entry_slope",
+      "a_id": "approach",
+      "b_id": "entry_slope",
+      "form": "path",
+      "name": "approach 至 entry_slope",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_slope_cave_mouth": {
+      "id": "entry_slope_cave_mouth",
+      "a_id": "entry_slope",
+      "b_id": "cave_mouth",
+      "form": "path",
+      "name": "entry_slope 至 cave_mouth",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cave_mouth_entrance_passage": {
+      "id": "cave_mouth_entrance_passage",
+      "a_id": "cave_mouth",
+      "b_id": "entrance_passage",
+      "form": "path",
+      "name": "cave_mouth 至 entrance_passage",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entrance_passage_mouth_alcove": {
+      "id": "entrance_passage_mouth_alcove",
+      "a_id": "entrance_passage",
+      "b_id": "mouth_alcove",
+      "form": "path",
+      "name": "entrance_passage 至 mouth_alcove",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

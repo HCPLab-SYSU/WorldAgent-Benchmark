@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "城区东侧道路与地下管道入口的接近空间。",
+  "id": "lg_east_road",
+  "kind": "graph",
+  "name": "东部堤岸接近路",
+  "parent_id": "lungmen",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

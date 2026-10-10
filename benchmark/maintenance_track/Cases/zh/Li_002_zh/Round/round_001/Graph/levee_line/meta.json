@@ -1,0 +1,33 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "levee_line",
+  "parent_id": "flood_levee_graph",
+  "name": "堤防线",
+  "description": "连续堤顶、背水抢险坡及料场河岸",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "patrol_post",
+    "approach_road",
+    "levee_head",
+    "levee_mid",
+    "back_slope",
+    "seepage_point",
+    "riverside_path",
+    "sand_stock",
+    "stone_yard",
+    "watch_shed",
+    "stone_dock",
+    "gauge_up",
+    "filter_trench",
+    "crest_road",
+    "cofferdam_site",
+    "repair_seg",
+    "sod_slope",
+    "shore_link",
+    "crest_mid",
+    "levee_tail",
+    "loading_water"
+  ]
+}

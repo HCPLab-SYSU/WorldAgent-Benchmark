@@ -1,0 +1,26 @@
+{
+  "description": "已在相应危楼楼顶就位的狙击力量开始交叉火力封锁军警路线；另一楼顶须由对应触发独立参与。",
+  "id": "r2_start_crossfire",
+  "kind": "logic",
+  "name": "危楼狙击火力封锁",
+  "trigger_inputs": {
+    "partner": {
+      "description": "配合的另一楼顶狙击力量",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sniper": {
+      "description": "该楼顶狙击力量",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$sniper",
+    "target_kind": "item",
+    "value": "crossfire"
+  },
+  "asset_path": null
+}

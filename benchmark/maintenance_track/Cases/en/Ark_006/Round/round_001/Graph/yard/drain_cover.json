@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "covered-drain path where personnel detour from the work apron to the east inspection walkway",
+  "id": "drain_cover",
+  "kind": "graph",
+  "name": "Covered-Drain Path",
+  "parent_id": "yard",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

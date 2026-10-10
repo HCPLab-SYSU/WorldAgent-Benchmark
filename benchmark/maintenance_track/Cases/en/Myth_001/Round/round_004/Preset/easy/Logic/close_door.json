@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person closes this door from one side, making only the corresponding door Connection temporarily impassable; it does not automatically start an interview or close other doors.",
+  "id": "close_door",
+  "kind": "logic",
+  "name": "Close a door that is actually present",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person closing the door",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the Connection corresponding to this door",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$target",
+    "target_kind": "connection",
+    "value": false
+  }
+}

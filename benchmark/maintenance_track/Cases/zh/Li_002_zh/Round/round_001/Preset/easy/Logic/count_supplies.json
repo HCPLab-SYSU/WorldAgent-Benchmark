@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把堆场物资清点数量记账；单项写入 state.quantity",
+  "id": "count_supplies",
+  "kind": "logic",
+  "name": "登记物资清点",
+  "trigger_inputs": {
+    "quantity": {
+      "description": "触发时提供的 quantity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "触发时提供的 stock",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$quantity"
+  }
+}

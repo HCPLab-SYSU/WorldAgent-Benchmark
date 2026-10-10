@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dispatcher",
+  "item_type_id": "person",
+  "name": "梢声",
+  "description": "港务调度",
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "properties": {
+    "role": "港务调度",
+    "wristband": null,
+    "medical_record": null
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "control"
+  }
+}

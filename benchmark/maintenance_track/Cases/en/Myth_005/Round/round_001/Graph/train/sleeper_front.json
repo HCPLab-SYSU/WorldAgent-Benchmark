@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "Connects to the crew – sleeper connecting platform",
+  "id": "sleeper_front",
+  "kind": "graph",
+  "name": "Sleeper front platform",
+  "parent_id": "train",
+  "q": -6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

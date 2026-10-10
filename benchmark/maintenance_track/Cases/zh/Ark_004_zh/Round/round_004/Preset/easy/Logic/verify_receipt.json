@@ -1,0 +1,32 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_receipt",
+  "name": "核验回执",
+  "description": "行动者核验一份新回执与原始密件的关联并记下核验通过。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "order": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次核验对应的原始密件"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.verified",
+    "value": true
+  }
+}
+

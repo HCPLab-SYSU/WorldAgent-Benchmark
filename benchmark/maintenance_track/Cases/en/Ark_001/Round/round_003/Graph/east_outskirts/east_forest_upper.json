@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "The space where trees extend along the ridge, introducing no new footprint clues.",
+  "id": "east_forest_upper",
+  "kind": "graph",
+  "name": "Northeastern forest ridge",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

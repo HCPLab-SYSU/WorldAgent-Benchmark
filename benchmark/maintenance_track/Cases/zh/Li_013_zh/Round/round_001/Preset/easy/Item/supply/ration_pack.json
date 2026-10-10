@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ration_pack",
+  "item_type_id": "supply",
+  "name": "八日份口粮批次",
+  "description": "八日份口粮批次；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "八日份口粮批次"
+  },
+  "state": {
+    "quantity": 8
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "base_camp"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

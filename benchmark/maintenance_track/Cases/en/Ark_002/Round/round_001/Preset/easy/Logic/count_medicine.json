@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "count_medicine",
+  "name": "Count Medicine",
+  "description": "A person physically counts a medicine batch and marks that batch's counted state as complete.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "medicine batch counted this time"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.counted",
+    "value": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The yard behind the shops, separated from the interior of the clock tower.",
+  "id": "street_east_courtyard",
+  "kind": "graph",
+  "name": "east-side enclosed yard",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

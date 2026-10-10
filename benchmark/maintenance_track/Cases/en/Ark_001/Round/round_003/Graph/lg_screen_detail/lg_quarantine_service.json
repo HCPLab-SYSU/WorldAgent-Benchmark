@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Logistics approach space outside the entrance; adds no exits or patient transfers.",
+  "id": "lg_quarantine_service",
+  "kind": "graph",
+  "name": "Old warehouse exterior logistics apron",
+  "parent_id": "lg_screen_detail",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

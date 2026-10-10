@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_record",
+  "name": "观察证据",
+  "description": "一名人员观察或阅读一份证据并留下此次直接所见，不替代比较、推断或搬运",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际观察者"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "观察的证据载体"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "此次可直接观察的事实"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.finding",
+    "value": "$finding"
+  }
+}

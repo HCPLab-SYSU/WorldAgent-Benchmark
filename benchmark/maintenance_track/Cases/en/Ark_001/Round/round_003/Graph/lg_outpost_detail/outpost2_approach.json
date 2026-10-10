@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Overall details of the temporary checkpoint's entrance and the truck stop-and-check approach position.",
+  "id": "outpost2_approach",
+  "kind": "graph",
+  "name": "Checkpoint stop-and-check approach area",
+  "parent_id": "lg_outpost_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

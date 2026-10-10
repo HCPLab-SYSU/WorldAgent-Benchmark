@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把证物移交清点登记在册；单项写入 state.content",
+  "id": "register_evidence_handover",
+  "kind": "logic",
+  "name": "登记证物移交清点",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "register": {
+      "description": "触发时提供的 register",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$register",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Actual Trade and Storage Facility; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "operating_site",
+  "kind": "item",
+  "name": "Actual Trade and Storage Facility",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "channel_open": {
+      "description": "Only the ford keeps the published actual channel-open state; other facilities are null",
+      "nullable": true,
+      "value_type": "boolean"
+    },
+    "status": {
+      "description": "The facility's own working or open/closed state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

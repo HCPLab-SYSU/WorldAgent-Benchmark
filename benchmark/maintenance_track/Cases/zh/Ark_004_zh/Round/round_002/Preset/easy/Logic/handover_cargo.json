@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "handover_cargo",
+  "name": "交付物资",
+  "description": "行动者将手中的一件物资交给另一名接收人员，只改变该物资的持有者，不同时移动人员或安装部件。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收物资的人员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  }
+}

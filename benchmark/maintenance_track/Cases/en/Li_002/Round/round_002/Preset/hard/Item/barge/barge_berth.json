@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "an independent barge that can load, unload and navigate, not the water berth itself",
+  "holder": {
+    "id": "stone_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "barge_berth",
+  "item_type_id": "barge",
+  "kind": "item",
+  "name": "stone barge",
+  "properties": {
+    "category": "barge transport",
+    "name": "stone barge and its berth"
+  },
+  "state": {
+    "status": "moored, awaiting loading"
+  },
+  "type": "item_instance"
+}

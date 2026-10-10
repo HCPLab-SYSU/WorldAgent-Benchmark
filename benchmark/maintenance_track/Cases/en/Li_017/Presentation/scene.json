@@ -1,0 +1,232 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "apprentice": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A012",
+          "description": "Apprentice"
+        },
+        "artisan_roll": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A024",
+          "description": "Artisan Register"
+        },
+        "assessment_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A023",
+          "description": "Assessment Record"
+        },
+        "exam_token": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A014",
+          "description": "Exam Token"
+        },
+        "examiner": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A013",
+          "description": "Examiner"
+        },
+        "fire_rune_1": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A016",
+          "description": "Fire Rune One"
+        },
+        "fire_rune_2": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A017",
+          "description": "Fire Rune Two"
+        },
+        "flame_wind_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A021",
+          "description": "Flame-Wind Rune"
+        },
+        "steam_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A020",
+          "description": "Steam Rune"
+        },
+        "stone_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A022",
+          "description": "Rune-Material Ledger"
+        },
+        "stone_stock": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A015",
+          "description": "Rune Stone Stock"
+        },
+        "water_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A018",
+          "description": "Water Rune"
+        },
+        "wind_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A019",
+          "description": "Wind Rune"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "blaze_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A047",
+          "description": "Blaze-Wind Rune"
+        },
+        "crystal_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A048",
+          "description": "Crystal Ledger"
+        },
+        "crystal_stock": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A045",
+          "description": "Rune Crystal Stock"
+        },
+        "mist_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A046",
+          "description": "Mist-Crystal Rune"
+        },
+        "rune_manual": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A044",
+          "description": "Synthesis Manual"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "advanced_roll": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A075",
+          "description": "Advanced Roll and Seal Box"
+        },
+        "circuit_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A068",
+          "description": "Circuit Record"
+        },
+        "formation_altar": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A064",
+          "description": "Formation Altar"
+        },
+        "formation_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A063",
+          "description": "Formation Map"
+        },
+        "thunder_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A066",
+          "description": "Thunder Rune"
+        },
+        "thunder_stone_stock": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A065",
+          "description": "Thunder Stone Stock"
+        },
+        "triple_seal": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A067",
+          "description": "Mist-Flame-Thunder Seal"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "foul_rune": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A096",
+          "description": "Contaminated source rune blank and its sealed purified stages"
+        },
+        "isolation_barrier": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A103",
+          "description": "Isolation Barrier"
+        },
+        "isolation_protocol": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A102",
+          "description": "Isolation Protocol"
+        },
+        "pure_water": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A097",
+          "description": "Purification Water"
+        },
+        "seal_cabinet": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A098",
+          "description": "Seal Cabinet"
+        },
+        "seal_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A099",
+          "description": "Seal Record"
+        },
+        "vault_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A107",
+          "description": "Vault Stocktake Record"
+        },
+        "ward_pillar_east": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A100",
+          "description": "East Ward Pillar"
+        },
+        "ward_pillar_west": {
+          "asset_path": "Assets/objects/Li/rune_stone.json",
+          "availability_id": "A101",
+          "description": "West Ward Pillar"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "course_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A121",
+          "description": "Course Roster"
+        },
+        "deputy_a": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A131",
+          "description": "Deputy Examiner A"
+        },
+        "deputy_b": {
+          "asset_path": "Assets/objects/Li/cultivator.json",
+          "availability_id": "A132",
+          "description": "Deputy Examiner B"
+        },
+        "judging_table": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A129",
+          "description": "Judging Desk Table Body"
+        },
+        "official_roll": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A123",
+          "description": "Official Artisan Register"
+        },
+        "review_badge": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A120",
+          "description": "Final-Review Badge"
+        },
+        "verdict_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A122",
+          "description": "Final Verdict Record"
+        }
+      }
+    }
+  },
+  "title": "Rune Artisan / Exam"
+}

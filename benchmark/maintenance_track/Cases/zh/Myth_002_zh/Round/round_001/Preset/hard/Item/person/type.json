@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "剧院与调查人员",
+  "description": "保留每个人的独立身份、职责与实际位置",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "固定身份与职责"
+    }
+  },
+  "state": {
+    "condition": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "人员当前状态"
+    },
+    "statement": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "本人本次实际口述，初始尚未发生"
+    },
+    "conclusion": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "本人的随身调查记录，不是原始证词"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

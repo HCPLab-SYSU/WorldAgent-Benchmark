@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The workspace of the on-duty inspector; no meetings are pre-arranged.",
+  "id": "lg_hq_duty_room",
+  "kind": "graph",
+  "name": "Lungmen Guard Department Duty Room",
+  "parent_id": "lg_hq_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

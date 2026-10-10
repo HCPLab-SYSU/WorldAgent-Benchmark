@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "first open-air rail segment after leaving the yard",
+  "id": "track_west",
+  "kind": "graph",
+  "name": "Outer West Rail Segment",
+  "parent_id": "rail_corridor",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

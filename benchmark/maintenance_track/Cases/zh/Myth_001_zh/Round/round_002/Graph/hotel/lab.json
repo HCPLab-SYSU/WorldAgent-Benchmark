@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lab",
+  "parent_id": "hotel",
+  "name": "检验室",
+  "description": "纤维与原始齿样检验台",
+  "q": 4,
+  "r": -2,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

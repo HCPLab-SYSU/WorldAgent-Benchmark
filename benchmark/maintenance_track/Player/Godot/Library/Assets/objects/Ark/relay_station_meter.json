@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_terminal.png",
+  "tint": "#B8D8D9",
+  "priority": 46,
+  "state_overlays": [
+    {
+      "field": "reading",
+      "equals": null,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "只增加站长银钱余额，不替代实际原物交付",
+  "id": "sell_goods",
+  "kind": "logic",
+  "name": "收取售货款",
+  "trigger_inputs": {
+    "amount": {
+      "description": "触发时提供的 amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "silver": {
+      "description": "触发时提供的 silver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$silver",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Water Load; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "water_load",
+  "item_type_id": "cargo_load",
+  "kind": "item",
+  "name": "Water Load",
+  "properties": {
+    "count": 10,
+    "goods": "Water Load",
+    "name": "Water Load"
+  },
+  "state": {
+    "status": "unchecked"
+  },
+  "type": "item_instance"
+}

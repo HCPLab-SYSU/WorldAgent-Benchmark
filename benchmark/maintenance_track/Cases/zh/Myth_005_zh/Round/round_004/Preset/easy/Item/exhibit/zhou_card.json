@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "zhou_card",
+  "item_type_id": "exhibit",
+  "name": "行李室周汀独立原签名卡",
+  "description": "行李室周汀独立原签名卡，预写相同说法，在透明检验套中",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "行李室周汀独立原签名卡，预写相同说法，在透明检验套中"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "baggage_table"
+  }
+}

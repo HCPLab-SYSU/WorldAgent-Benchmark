@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "life_hole",
+  "item_type_id": "fixture",
+  "name": "细生命探孔",
+  "description": "细生命探孔；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "breast_one"
+  },
+  "properties": {
+    "name": "细生命探孔",
+    "category": "细生命探孔"
+  },
+  "state": {
+    "status": "未开钻"
+  }
+}

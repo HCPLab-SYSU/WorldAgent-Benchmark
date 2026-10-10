@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Trace Path's real spatial cell",
+  "id": "trace_path",
+  "kind": "graph",
+  "name": "Trace Path",
+  "parent_id": "dry_canyon",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

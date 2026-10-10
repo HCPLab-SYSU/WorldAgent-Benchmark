@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_search",
+  "name": "开始独立档案查阅",
+  "description": "一名人员开始一段持续独立档案查阅；本次只开启查阅过程，不自动取得具体读数",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "查阅者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.searching",
+    "value": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "洞外弃渣场（容量 20 车）",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "spoil_yard"
+  },
+  "id": "spoil_area",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "洞外弃渣场",
+  "properties": {
+    "category": "site",
+    "name": "洞外弃渣场"
+  },
+  "state": {
+    "capacity": 20,
+    "status": "可用",
+    "registered_count": 0,
+    "cycle_advance": null
+  },
+  "type": "item_instance"
+}

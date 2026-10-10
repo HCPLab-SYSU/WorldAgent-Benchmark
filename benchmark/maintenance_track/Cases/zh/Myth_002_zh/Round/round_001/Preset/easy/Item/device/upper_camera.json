@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "upper_camera",
+  "item_type_id": "device",
+  "name": "上层摄录机",
+  "description": "面向上层台的独立摄录机，尚未开始本次调查留片",
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "properties": {
+    "purpose": "上层或台口方向连续留片"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "upper_view",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upper"
+  }
+}

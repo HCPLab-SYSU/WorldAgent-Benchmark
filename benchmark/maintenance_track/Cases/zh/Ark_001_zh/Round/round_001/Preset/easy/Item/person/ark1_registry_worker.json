@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "摆放名册的工作人员",
+  "holder": {
+    "id": "north_registry_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_registry_worker",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "感染者登记工作人员",
+  "properties": {
+    "name": "感染者登记工作人员",
+    "role": "摆放名册的工作人员"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

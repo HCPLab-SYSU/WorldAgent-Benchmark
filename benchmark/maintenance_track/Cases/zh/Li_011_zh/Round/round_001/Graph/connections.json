@@ -1,0 +1,293 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "weaving_order_graph",
+  "connections": {
+    "store_room__workshop_gate": {
+      "id": "store_room__workshop_gate",
+      "a_id": "store_room",
+      "b_id": "workshop_gate",
+      "form": "path",
+      "name": "store_room 至 workshop_gate",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reeling_bench__store_room": {
+      "id": "reeling_bench__store_room",
+      "a_id": "reeling_bench",
+      "b_id": "store_room",
+      "form": "path",
+      "name": "reeling_bench 至 store_room",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reeling_bench__warp_bench": {
+      "id": "reeling_bench__warp_bench",
+      "a_id": "reeling_bench",
+      "b_id": "warp_bench",
+      "form": "path",
+      "name": "reeling_bench 至 warp_bench",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loom_row__warp_bench": {
+      "id": "loom_row__warp_bench",
+      "a_id": "loom_row",
+      "b_id": "warp_bench",
+      "form": "path",
+      "name": "loom_row 至 warp_bench",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courier_alley__workshop_gate": {
+      "id": "courier_alley__workshop_gate",
+      "a_id": "courier_alley",
+      "b_id": "workshop_gate",
+      "form": "path",
+      "name": "courier_alley 至 workshop_gate",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "counting_room__store_room": {
+      "id": "counting_room__store_room",
+      "a_id": "counting_room",
+      "b_id": "store_room",
+      "form": "path",
+      "name": "counting_room 至 store_room",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loom_bay_a__loom_row": {
+      "id": "loom_bay_a__loom_row",
+      "a_id": "loom_bay_a",
+      "b_id": "loom_row",
+      "form": "path",
+      "name": "loom_bay_a 至 loom_row",
+      "description": "坊内通路（既有端点）",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loom_bay_b__loom_row": {
+      "id": "loom_bay_b__loom_row",
+      "a_id": "loom_bay_b",
+      "b_id": "loom_row",
+      "form": "path",
+      "name": "loom_bay_b 至 loom_row",
+      "description": "坊内通路（既有端点）",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "street_to_a": {
+      "id": "street_to_a",
+      "a_id": "market_street",
+      "b_id": "silk_shop_a",
+      "form": "road",
+      "name": "市街至甲铺",
+      "description": "甲铺临街支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "street_to_b": {
+      "id": "street_to_b",
+      "a_id": "market_street",
+      "b_id": "silk_shop_b",
+      "form": "road",
+      "name": "市街至乙铺",
+      "description": "乙铺临街支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "guild_to_street": {
+      "id": "guild_to_street",
+      "a_id": "porter_guild",
+      "b_id": "market_street",
+      "form": "road",
+      "name": "脚夫行至市街",
+      "description": "供货主路，货墙方向无捷径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "street_to_samples": {
+      "id": "street_to_samples",
+      "a_id": "market_street",
+      "b_id": "sample_desk",
+      "form": "road",
+      "name": "市街至样票桌",
+      "description": "市街东段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "samples_to_b": {
+      "id": "samples_to_b",
+      "a_id": "sample_desk",
+      "b_id": "silk_shop_b",
+      "form": "path",
+      "name": "样票桌至乙铺",
+      "description": "店前可选支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "samples_to_market_gate": {
+      "id": "samples_to_market_gate",
+      "a_id": "sample_desk",
+      "b_id": "market_gate",
+      "form": "road",
+      "name": "样票桌至东市口",
+      "description": "东出口前实际路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_gate_to_workshop": {
+      "id": "market_gate_to_workshop",
+      "a_id": "market_gate",
+      "b_id": "workshop_gate",
+      "form": "gate",
+      "name": "东市口至织坊门",
+      "description": "两相邻地区边界门段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_to_inner": {
+      "id": "gate_to_inner",
+      "a_id": "workshop_gate",
+      "b_id": "gate_inner",
+      "form": "path",
+      "name": "坊门至门内道",
+      "description": "门内卸货通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_to_stock_aisle": {
+      "id": "inner_to_stock_aisle",
+      "a_id": "gate_inner",
+      "b_id": "stock_aisle",
+      "form": "path",
+      "name": "门内道至库南道",
+      "description": "连续搬运通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stock_aisle_to_store": {
+      "id": "stock_aisle_to_store",
+      "a_id": "stock_aisle",
+      "b_id": "store_room",
+      "form": "door",
+      "name": "库房南门",
+      "description": "库房南向装卸门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stock_to_reel_aisle": {
+      "id": "stock_to_reel_aisle",
+      "a_id": "stock_aisle",
+      "b_id": "reel_aisle",
+      "form": "path",
+      "name": "库南道至工位南道",
+      "description": "不穿库存的连续走道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reel_aisle_to_reel": {
+      "id": "reel_aisle_to_reel",
+      "a_id": "reel_aisle",
+      "b_id": "reeling_bench",
+      "form": "path",
+      "name": "工位南道至络丝位",
+      "description": "络丝位南向工作入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courier_to_accounts": {
+      "id": "courier_to_accounts",
+      "a_id": "courier_alley",
+      "b_id": "counting_room",
+      "form": "door",
+      "name": "传信巷至账房",
+      "description": "坊内原单递送门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "accounts_to_reel": {
+      "id": "accounts_to_reel",
+      "a_id": "counting_room",
+      "b_id": "reeling_bench",
+      "form": "door",
+      "name": "账房至络丝位",
+      "description": "坊内工作联系小门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+  "description": "被拦后改在门诊楼前停车的私家车",
+  "holder": {
+    "id": "hospital_front",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_private_car",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "医院门口私家车",
+  "properties": {
+    "kind": "被拦后改在门诊楼前停车的私家车",
+    "name": "医院门口私家车"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

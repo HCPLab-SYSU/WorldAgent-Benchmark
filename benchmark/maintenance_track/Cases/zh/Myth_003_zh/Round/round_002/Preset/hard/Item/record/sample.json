@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sample",
+  "item_type_id": "record",
+  "name": "纸厂方向样页",
+  "description": "同批纸两面均可写；徽形水印倒置只说明落笔方向，不能指认写字人",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "纸厂样页",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "gao"
+  }
+}

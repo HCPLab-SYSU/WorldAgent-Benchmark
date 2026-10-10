@@ -1,0 +1,33 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化工业区引擎维护空间：维修车间、工具库、检修廊道、三台机组、备用电源、配电冷却设施、控制区和逐轮显露的排热塔外围。",
+  "id": "industrial_detail",
+  "kind": "graph",
+  "name": "工业区引擎维护空间",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "industry_entrance",
+    "maintenance_corridor",
+    "generator_bay_1",
+    "generator_bay_2",
+    "generator_bay_3",
+    "backup_power",
+    "control_corridor",
+    "control_room",
+    "industry_workshop",
+    "industry_tool_store",
+    "industry_north_gantry",
+    "industry_vent_hall",
+    "industry_fuel_apron",
+    "industry_switchyard",
+    "industry_cooling_loop",
+    "industry_east_service",
+    "industry_service_annex",
+    "industry_control_archive",
+    "industry_crew_room",
+    "industry_pipe_yard",
+    "industry_exhaust_base"
+  ],
+  "type": "first_level_graph_meta"
+}

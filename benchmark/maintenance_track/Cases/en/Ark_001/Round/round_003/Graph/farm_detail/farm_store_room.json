@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Storage space beside the entrance; items still follow Item.",
+  "id": "farm_store_room",
+  "kind": "graph",
+  "name": "Farm station storage room",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

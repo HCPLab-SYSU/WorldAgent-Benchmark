@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "actual second-level cell of Midstream-Side Sunken Wreck Spot",
+  "id": "river_sink",
+  "kind": "graph",
+  "name": "Midstream-Side Sunken Wreck Spot",
+  "parent_id": "river_ford",
+  "q": 1,
+  "r": -4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "sunk_objects_only"
+  ],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

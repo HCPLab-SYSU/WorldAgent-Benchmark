@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "台阶后方的值班房间，与露天台阶分开。",
+  "id": "square_broadcast_room",
+  "kind": "graph",
+  "name": "广播站值班室",
+  "parent_id": "square_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dark_partition",
+  "parent_id": "court",
+  "name": "遮光隔墙",
+  "description": "北侧工作翼与光学备件区之间的实体隔断",
+  "q": -1,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

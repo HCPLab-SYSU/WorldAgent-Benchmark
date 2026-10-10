@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "east_door_keeper",
+  "item_type_id": "person",
+  "name": "东门值守员",
+  "description": "东门值守员；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "warehouse_east"
+  },
+  "properties": {
+    "name": "东门值守员",
+    "role": "东门值守员"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

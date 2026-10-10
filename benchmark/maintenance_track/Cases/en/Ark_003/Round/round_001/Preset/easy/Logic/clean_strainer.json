@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Remove silt from the specified pump's strainer",
+  "id": "clean_strainer",
+  "kind": "logic",
+  "name": "Clean the strainer",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The pump being cleaned",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.clean",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": true
+  }
+}

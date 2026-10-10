@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "independent entrance for personnel from the rail corridor into the wind-shelter area",
+  "id": "path_border",
+  "kind": "graph",
+  "name": "Wind-Shelter Area Pedestrian Entrance",
+  "parent_id": "rail_corridor",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

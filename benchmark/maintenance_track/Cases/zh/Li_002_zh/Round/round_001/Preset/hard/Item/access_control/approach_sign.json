@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "进场便道的管制牌",
+  "holder": {
+    "id": "approach_road",
+    "kind": "second_level_graph"
+  },
+  "id": "approach_sign",
+  "item_type_id": "access_control",
+  "kind": "item",
+  "name": "便道管制牌",
+  "properties": {
+    "category": "管制牌",
+    "name": "便道管制牌"
+  },
+  "state": {
+    "status": "未管制"
+  },
+  "type": "item_instance"
+}

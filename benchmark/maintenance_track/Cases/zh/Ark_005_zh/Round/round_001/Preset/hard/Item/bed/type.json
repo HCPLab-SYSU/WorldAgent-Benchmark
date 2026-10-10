@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "bed",
+  "name": "旧床床体",
+  "description": "保留污染诊断和灭菌阶段的栽培床体",
+  "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+  "properties": {},
+  "state": {
+    "diagnosis": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已登记的本次检查所得污染诊断；实际检查触发本身不改变此字段"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "污染处理阶段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

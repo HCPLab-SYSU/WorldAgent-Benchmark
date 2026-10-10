@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.kilo/
+.venv-runner/
+
+# Run artifacts are not tracked; only run/README.md is.
+run/*
+!run/README.md
+
+# Batch run locks
+**/.run.lock
+
+# Local regression fixtures
+Tests/
+
+# Working notes, not part of the release
+TODO.md

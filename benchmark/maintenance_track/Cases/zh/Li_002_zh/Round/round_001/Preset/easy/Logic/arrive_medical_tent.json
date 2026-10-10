@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "arrive_medical_tent",
+  "name": "展开医疗棚",
+  "description": "医疗棚已经运抵院旁医疗点才展开，不包含运输",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一行为的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "已搭起"
+  }
+}

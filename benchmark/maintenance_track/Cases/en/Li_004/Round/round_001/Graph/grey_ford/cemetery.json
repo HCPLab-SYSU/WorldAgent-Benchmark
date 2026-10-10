@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Actual burial location for bodies, outside the town wall",
+  "id": "cemetery",
+  "kind": "graph",
+  "name": "Outside Cemetery",
+  "parent_id": "grey_ford",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

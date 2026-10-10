@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Characters whose actions can be performed in this round; the initial position is only a preset implementation starting point and does not imply subsequent actions have already occurred in Input",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "police_search",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Military Police Search Team",
+  "properties": {
+    "name": "Military Police Search Team",
+    "role": "Military Police Searching the Outskirts"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

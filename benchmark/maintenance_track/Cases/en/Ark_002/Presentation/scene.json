@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "title": "The Two Seals of the North",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "courier": {
+          "availability_id": "A002",
+          "description": "blue-tag courier Huiyu",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "blue": {
+          "availability_id": "A003",
+          "description": "Blue-tag serum batch",
+          "asset_path": "Assets/objects/Ark/relay_blue.json"
+        },
+        "medic": {
+          "availability_id": "A007",
+          "description": "medic Lanya",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        },
+        "white": {
+          "availability_id": "A008",
+          "description": "White-tag antidote batch",
+          "asset_path": "Assets/objects/Ark/relay_white.json"
+        },
+        "quarantine_officer": {
+          "availability_id": "A010",
+          "description": "isolation officer Suke",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        },
+        "patient": {
+          "availability_id": "A011",
+          "description": "patient Yeye",
+          "asset_path": "Assets/objects/Ark/relay_patient.json"
+        },
+        "engineer": {
+          "availability_id": "A014",
+          "description": "engineer Beizhen",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "generator": {
+          "availability_id": "A015",
+          "description": "Route Cabinet Generator",
+          "asset_path": "Assets/objects/Ark/relay_generator.json"
+        },
+        "captain": {
+          "availability_id": "A019",
+          "description": "Captain Qiao",
+          "asset_path": "Assets/objects/Ark/relay_guard.json"
+        },
+        "radio": {
+          "availability_id": "A020",
+          "description": "Relay Radio",
+          "asset_path": "Assets/objects/Ark/relay_terminal.json"
+        },
+        "type_person": {
+          "availability_id": "A004",
+          "description": "A person type that records identity, observation and health state",
+          "asset_path": "Assets/objects/Ark/relay_operator.json"
+        },
+        "type_medicine": {
+          "availability_id": "A005",
+          "description": "A medicine type that records seal, temperature and acceptance state",
+          "asset_path": "Assets/objects/Ark/relay_medical.json"
+        },
+        "type_facility": {
+          "availability_id": "A016",
+          "description": "A facility type representing power, refrigeration or communication facilities and their operating state",
+          "asset_path": "Assets/objects/Ark/facility_marker.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "sample": {
+          "availability_id": "A025",
+          "description": "Yeye's sample tube",
+          "asset_path": "Assets/objects/Ark/relay_sample.json"
+        },
+        "type_sample": {
+          "availability_id": "A026",
+          "description": "A test-container type that stores the sample source and collection state",
+          "asset_path": "Assets/objects/Ark/relay_sample.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "relay_cabinet": {
+          "availability_id": "A033",
+          "description": "Relay Cabinet",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "gate_cabinet": {
+          "availability_id": "A034",
+          "description": "Quarantine Cabinet",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "acceptance_table": {
+          "availability_id": "A048",
+          "description": "Suburban clinic acceptance table",
+          "asset_path": "Assets/objects/Ark/relay_acceptance_table.json"
+        },
+        "clinic_worker": {
+          "availability_id": "A050",
+          "description": "Unnamed Clinic Window Worker",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "receiver": {
+          "availability_id": "A046",
+          "description": "Suburban clinic receiver Baihe",
+          "asset_path": "Assets/objects/Ark/relay_medic.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "clinic_cabinet": {
+          "availability_id": "A051",
+          "description": "Suburban Clinic Medicine Cabinet",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        }
+      }
+    }
+  }
+}

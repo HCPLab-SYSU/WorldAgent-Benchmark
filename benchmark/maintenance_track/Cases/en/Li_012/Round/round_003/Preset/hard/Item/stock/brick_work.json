@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "claimed brick batch; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "brick_work",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "claimed brick batch",
+  "properties": {
+    "name": "claimed brick batch"
+  },
+  "state": {
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

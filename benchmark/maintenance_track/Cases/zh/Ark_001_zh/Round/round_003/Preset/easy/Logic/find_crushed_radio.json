@@ -1,0 +1,26 @@
+{
+  "description": "搜索队继续搜索农业站外围，在排水沟里找到被踩碎的对讲机；实际把本次内容写入记录。",
+  "id": "find_crushed_radio",
+  "kind": "logic",
+  "name": "发现排水沟通信残骸",
+  "trigger_inputs": {
+    "actor": {
+      "description": "搜索军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "被踩碎的对讲机",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "drain_search_notes",
+    "target_kind": "item",
+    "value": "农业站外围排水沟内发现被踩碎的对讲机"
+  },
+  "asset_path": null
+}

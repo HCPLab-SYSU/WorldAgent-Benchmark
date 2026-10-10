@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Silver Ink Box",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "ink_box_type",
+  "kind": "item",
+  "name": "Silver Ink Box",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

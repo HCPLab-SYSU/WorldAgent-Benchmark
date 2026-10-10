@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_comparison",
+  "name": "开始持续物证比对",
+  "description": "一名人员开始一段持续物证比对，不自动产生具体比较结果",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "比对者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.comparing",
+    "value": true
+  }
+}

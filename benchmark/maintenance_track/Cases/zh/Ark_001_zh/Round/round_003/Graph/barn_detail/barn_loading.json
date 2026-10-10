@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "谷仓门侧旧装卸地坪，不预置近期车辆留下新痕迹。",
+  "id": "barn_loading",
+  "kind": "graph",
+  "name": "谷仓装卸侧坪",
+  "parent_id": "barn_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

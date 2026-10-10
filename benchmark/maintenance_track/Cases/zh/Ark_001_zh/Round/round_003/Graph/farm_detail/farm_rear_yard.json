@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "主屋背后的院地，爆炸前后保持同一空间身份。",
+  "id": "farm_rear_yard",
+  "kind": "graph",
+  "name": "农站主屋后院",
+  "parent_id": "farm_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

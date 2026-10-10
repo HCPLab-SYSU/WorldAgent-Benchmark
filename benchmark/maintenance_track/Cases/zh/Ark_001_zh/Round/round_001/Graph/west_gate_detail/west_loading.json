@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "停止吊装的吊车与悬挂钢筋笼所在位置。",
+  "id": "west_loading",
+  "kind": "graph",
+  "name": "装卸区",
+  "parent_id": "west_gate_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "loading",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_ship",
+  "name": "一只商船沿当前相邻开放水路单步驶行",
+  "description": "一只商船沿当前相邻开放水路单步驶行；一次触发只完成本动作，不自动完成前置、移动或后续登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "ship": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的单个实际对象"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次动作实际涉及的地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$ship",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

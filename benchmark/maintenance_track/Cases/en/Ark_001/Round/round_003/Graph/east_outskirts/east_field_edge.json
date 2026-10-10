@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "The abandoned field edge on the east side of the farm station's outer perimeter.",
+  "id": "east_field_edge",
+  "kind": "graph",
+  "name": "Eastern abandoned field edge",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

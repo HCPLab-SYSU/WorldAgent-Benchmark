@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Main gate of the wharf",
+  "id": "wharf_gate",
+  "kind": "graph",
+  "name": "Wharf Gate",
+  "parent_id": "merchant_wharf",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

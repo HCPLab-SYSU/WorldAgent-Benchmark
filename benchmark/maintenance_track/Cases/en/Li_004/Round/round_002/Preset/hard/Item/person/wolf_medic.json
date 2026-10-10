@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Wolf Medic in the Grey River Ford story",
+  "holder": {
+    "id": "north_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "wolf_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Wolf Medic",
+  "properties": {
+    "name": "Wolf Medic",
+    "role": "medic"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

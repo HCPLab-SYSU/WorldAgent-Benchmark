@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "flourseller",
+  "item_type_id": "person",
+  "name": "粮商",
+  "description": "粮商；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "粮商"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_shop"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json"
+}

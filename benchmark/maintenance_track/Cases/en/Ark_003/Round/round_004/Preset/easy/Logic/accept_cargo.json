@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Register the actually received original medicine box as hospital inventory; does not equal using the medicine",
+  "id": "accept_cargo",
+  "kind": "logic",
+  "name": "Formally receive the medicine",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The original medicine box received",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.accepted",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": true
+  }
+}

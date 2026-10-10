@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "crossing_rope",
+  "item_type_id": "rope",
+  "name": "独立可回收渡隙绳组",
+  "description": "独立可回收渡隙绳组；仅在裂隙东岸安装于双钉和已观察到的对岸天然石环，全员西岸后可由西端回抽，不能借该专门能力移动人物或其他物资。",
+  "properties": {
+    "name": "独立可回收渡隙绳组"
+  },
+  "state": {
+    "phase": "packed",
+    "tested": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/rope.json"
+}

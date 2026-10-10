@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The person who actually received the original ticket accepts the summons; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "accept_summons",
+  "kind": "logic",
+  "name": "The person who actually received the original ticket accepts the summons",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.summoned",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": true
+  }
+}

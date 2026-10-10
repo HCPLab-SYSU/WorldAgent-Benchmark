@@ -1,0 +1,54 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_vehicle.json",
+  "description": "couplable vehicle; instances have independent identities; each state field is used according to the object's role, and inapplicable fields keep their defaults",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "vehicle",
+  "kind": "item",
+  "name": "couplable vehicle",
+  "properties": {
+    "purpose": {
+      "description": "the fixed role or origin of this object",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "brake_checked": {
+      "description": "whether the single-car static brake check passed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "brake_test": {
+      "description": "whole-consist brake test phase: pending, loading or passed",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "brakes": {
+      "description": "whether the tractor's driving brake is applied; null for a medical trailer with no independent driving control, whose coupled running brake is controlled jointly by the tractor and the properly connected hoses",
+      "nullable": true,
+      "value_type": "boolean"
+    },
+    "door_open": {
+      "description": "whether the car door is open",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "inspection": {
+      "description": "actual inspection conclusion; null means not yet inspected",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "stairs_open": {
+      "description": "whether the boarding step is lowered",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

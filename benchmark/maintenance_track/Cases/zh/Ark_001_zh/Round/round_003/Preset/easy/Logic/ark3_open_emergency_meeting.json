@@ -1,0 +1,16 @@
+{
+  "description": "指挥塔因农业站爆炸及现场情况连夜实际召开紧急会议；本触发只记录召开会议，不代替随后形成销证研判。",
+  "id": "ark3_open_emergency_meeting",
+  "kind": "logic",
+  "name": "指挥塔召开紧急会议",
+  "trigger_inputs": {
+    "staff": {
+      "description": "staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

@@ -1,0 +1,47 @@
+{
+  "output_root": "../../../run/deduction/full",
+  "api_config": "../../common/config/api_request.json",
+  "dsh": {
+    "image": "worldagent-dsh:local",
+    "version": "0.1.1-rc.2"
+  },
+  "paos": {
+    "image": "worldagent-paos:local",
+    "version": "0.1.4.post4"
+  },
+  "concurrency": {
+    "max_active": 10,
+    "port_start": 8020
+  },
+  "episode": {
+    "folds": 5,
+    "max_steps": 400,
+    "server_startup_timeout_seconds": 60
+  },
+  "tasks": [
+    {
+      "case": "maplebrook",
+      "mode": "open"
+    },
+    {
+      "case": "ashspring",
+      "mode": "open"
+    },
+    {
+      "case": "orbit",
+      "mode": "open"
+    },
+    {
+      "case": "manor",
+      "mode": "open"
+    },
+    {
+      "case": "siege",
+      "mode": "open"
+    },
+    {
+      "case": "spy",
+      "mode": "open"
+    }
+  ]
+}

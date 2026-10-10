@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "residence_back",
+  "parent_id": "old_lane",
+  "name": "民居后屋",
+  "description": "与着火前屋分隔，独立通院门",
+  "q": -2,
+  "r": 2,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

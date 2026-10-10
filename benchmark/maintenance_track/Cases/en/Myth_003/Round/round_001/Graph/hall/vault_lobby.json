@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Stops here before the secure storage wing opens",
+  "id": "vault_lobby",
+  "kind": "graph",
+  "name": "Custody wing lobby",
+  "parent_id": "hall",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

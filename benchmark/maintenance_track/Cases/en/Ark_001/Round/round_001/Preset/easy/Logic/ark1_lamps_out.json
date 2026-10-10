@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "All street lamps along the street at the North Gate go out simultaneously; only change the state.status of this object; do not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_lamps_out",
+  "kind": "logic",
+  "name": "All street lamps along the street at the North Gate go out simultaneously",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_lamps",
+    "target_kind": "item",
+    "value": "all_off"
+  }
+}

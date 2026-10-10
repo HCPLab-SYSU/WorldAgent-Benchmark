@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Wall-Top Arrow Replenishment Batch; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "arrow_store",
+    "kind": "second_level_graph"
+  },
+  "id": "arrow_batch",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Wall-Top Arrow Replenishment Batch",
+  "properties": {
+    "name": "Wall-Top Arrow Replenishment Batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

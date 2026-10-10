@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "The Doctor's temporary command desk at the outpost, with the Chernobog map spread out to assess six fires",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_command_desk",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "temporary command post",
+  "properties": {
+    "name": "temporary command post",
+    "purpose": "operation command"
+  },
+  "state": {
+    "operational": true,
+    "status": "ready"
+  },
+  "type": "item_instance"
+}

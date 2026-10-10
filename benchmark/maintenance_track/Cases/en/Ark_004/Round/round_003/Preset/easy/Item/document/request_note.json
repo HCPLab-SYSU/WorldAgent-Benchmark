@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_reception.json",
+  "description": "Independent reception record; body not yet received",
+  "holder": {
+    "id": "telegraph",
+    "kind": "second_level_graph"
+  },
+  "id": "request_note",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "Northern Convoy Request Record",
+  "properties": {
+    "batch": "north-request"
+  },
+  "state": {
+    "archived": false,
+    "content": "not filled",
+    "quarantined": false,
+    "recognized": false,
+    "sealed": false,
+    "sent": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

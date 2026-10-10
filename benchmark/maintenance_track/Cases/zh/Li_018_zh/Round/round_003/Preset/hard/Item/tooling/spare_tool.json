@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "装卸台料架上的备用刀具",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "spare_tool",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "备用刀具",
+  "properties": {
+    "name": "备用刀具"
+  },
+  "state": {
+    "life": 0,
+    "mounted": false,
+    "aligned": false
+  },
+  "type": "item_instance"
+}

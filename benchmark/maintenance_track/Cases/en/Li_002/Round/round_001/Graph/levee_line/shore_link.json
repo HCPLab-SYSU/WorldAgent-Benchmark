@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "ordinary continuously passable cell",
+  "id": "shore_link",
+  "kind": "graph",
+  "name": "material yard riverside link segment",
+  "parent_id": "levee_line",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

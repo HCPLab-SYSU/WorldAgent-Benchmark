@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "A group of seriously wounded from the stampede at the plaza who were injured and sent to the emergency room, sharing a location and treatment status",
+  "holder": {
+    "id": "square_east_alley",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_wounded",
+  "item_type_id": "ark_patient_group",
+  "kind": "item",
+  "name": "plaza stampede casualties",
+  "properties": {
+    "name": "plaza stampede casualties",
+    "origin": "alley entrance on the east side of Central Plaza"
+  },
+  "state": {
+    "admitted": false,
+    "injured": false,
+    "iv_access": false,
+    "posture": "standing"
+  },
+  "type": "item_instance"
+}

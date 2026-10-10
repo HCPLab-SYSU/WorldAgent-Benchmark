@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "consume_blank",
+  "name": "单件加工领用或下料的来源核减",
+  "description": "只核减本次实际来源对象amount；首两件在料区领出一件时扣未领用库存，批次下料时扣已领批次原料。不改变任何holder、不退料、不增加其他对象数量，也不改变工件阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.amount",
+    "value": "$value"
+  }
+}

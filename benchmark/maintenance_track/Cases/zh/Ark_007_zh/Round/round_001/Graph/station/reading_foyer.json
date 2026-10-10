@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reading_foyer",
+  "parent_id": "station",
+  "name": "阅览前廊",
+  "description": "东入口、塔台梯坪与阅览室的接驳走廊",
+  "q": 2,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

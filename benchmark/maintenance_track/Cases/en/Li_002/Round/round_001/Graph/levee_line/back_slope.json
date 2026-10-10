@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the slope toe on the landward side of the levee",
+  "id": "back_slope",
+  "kind": "graph",
+  "name": "back slope toe",
+  "parent_id": "levee_line",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "grass",
+  "type": "second_level_graph_meta"
+}

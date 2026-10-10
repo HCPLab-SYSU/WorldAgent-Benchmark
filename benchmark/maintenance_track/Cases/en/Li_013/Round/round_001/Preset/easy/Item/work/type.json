@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "construction work; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "work",
+  "kind": "item",
+  "name": "construction work",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "Facility's actual construction, damage or repair phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

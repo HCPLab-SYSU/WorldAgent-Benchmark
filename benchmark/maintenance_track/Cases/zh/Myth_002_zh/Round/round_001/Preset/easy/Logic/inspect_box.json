@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_box",
+  "name": "检查一只箱体",
+  "description": "实际检查一只箱体的内外特征，必要时对照已有文献，只登记本次观察；不自动开盖、取物或做主体推断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "检查者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被检查的独立箱体"
+    },
+    "reference": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "已有对照文献，无对照时为null"
+    },
+    "observation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际检查得到的特征"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.examination",
+    "value": "$observation"
+  }
+}

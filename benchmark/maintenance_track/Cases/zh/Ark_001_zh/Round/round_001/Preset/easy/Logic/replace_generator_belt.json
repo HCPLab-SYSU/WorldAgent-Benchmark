@@ -1,0 +1,15 @@
+{
+  "description": "技工更换二号机组脱落的风扇皮带，只解除本项故障。",
+  "id": "replace_generator_belt",
+  "kind": "logic",
+  "name": "更换二号机组皮带",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.belt_ok",
+    "target_id": "generator_2",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

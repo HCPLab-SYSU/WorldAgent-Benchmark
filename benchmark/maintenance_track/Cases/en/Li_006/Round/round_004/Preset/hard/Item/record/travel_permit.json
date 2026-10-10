@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Original Transport Pass; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "scribe",
+    "kind": "item"
+  },
+  "id": "travel_permit",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Original Transport Pass",
+  "properties": {
+    "name": "Original Transport Pass"
+  },
+  "state": {
+    "content": "transport authorization for this convoy",
+    "phase": "unchecked"
+  },
+  "type": "item_instance"
+}

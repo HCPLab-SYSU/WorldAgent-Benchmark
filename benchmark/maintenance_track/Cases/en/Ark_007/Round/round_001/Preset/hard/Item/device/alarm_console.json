@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_alarm.json",
+  "description": "Terminal that stores alarms and document-handover audit records",
+  "holder": {
+    "id": "tower",
+    "kind": "second_level_graph"
+  },
+  "id": "alarm_console",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Tower Alarm Console",
+  "properties": {
+    "purpose": "Terminal that stores alarms and document-handover audit records"
+  },
+  "state": {
+    "alarm": null,
+    "broadcast_started": false,
+    "closed": false,
+    "handover": null,
+    "inspection": null,
+    "locked": false,
+    "power": "off",
+    "published": false,
+    "repair": "pending"
+  },
+  "type": "item_instance"
+}

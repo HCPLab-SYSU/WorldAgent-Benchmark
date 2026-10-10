@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The receiver accepts the specified medicine batch, making it usable clinic stock; this does not include treatment.",
+  "id": "accept_medicine",
+  "kind": "logic",
+  "name": "Accept Medicine Batch",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "batch": {
+      "description": "batch accepted this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "clinic cabinet that received the batch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.acceptance",
+    "target_id": "$batch",
+    "target_kind": "item",
+    "value": "accepted and available"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "description": "先锋队员把指定的一名暴露平民实际拖向指定相邻巷内位置；只移动这一人，母亲与女儿必须各有一次真实移动才能同时脱险。",
+  "id": "civilian_escort",
+  "kind": "logic",
+  "name": "把暴露平民拖入巷子",
+  "trigger_inputs": {
+    "civilian": {
+      "description": "本次实际被拖入巷内的母亲或女儿",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "shelter": {
+      "description": "本次实际到达的巷内位置",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$civilian",
+    "target_kind": "item",
+    "value": {
+      "id": "$shelter",
+      "kind": "second_level_graph"
+    }
+  },
+  "asset_path": null
+}

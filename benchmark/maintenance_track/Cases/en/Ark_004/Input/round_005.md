@@ -1,0 +1,5 @@
+# Round 5: Handing the Station Back to the Night Watch
+
+In the afternoon the sand wall recedes, and official power can take over from the temporary feeder. Reed first disconnects the temporary feeder that is still working, and only then connects the main power. Gravel and Moon return to the east and west beacons respectively, perform the final check on their own beacon, and leave a pass record at the same instant. After String confirms the convoy accepts the dispatch, he archives the original sealed packet, keeping its body, seal, send record and the link to the valid receipt.
+
+An unused spare joint is still left on the repair bench; it is only counted in this round. Stack puts the joint away from the bench, returns to the storehouse, and hands it back to Haze in person. Only after main power takes over, both beacons pass the final check, the original is archived and the spare is returned does String sign the station handover. The Echo Station keeps communicating, the temporary feeder is disconnected, the old receipt is still quarantined, and the two reserve batteries each stand by.

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tarp_kit",
+  "item_type_id": "fixture",
+  "name": "苫盖苫布",
+  "description": "苫盖苫布",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dye_vat_row"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "苫盖苫布",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

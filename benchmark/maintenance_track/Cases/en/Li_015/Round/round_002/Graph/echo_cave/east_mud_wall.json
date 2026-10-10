@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Actual cell of the sealed mud wall",
+  "id": "east_mud_wall",
+  "kind": "graph",
+  "name": "Sealed Mud Wall",
+  "parent_id": "echo_cave",
+  "q": 10,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

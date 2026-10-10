@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The hospital begins preparing to receive the boat after receiving the outer-bay arrival code; it does not automatically light the pilot light or bring the evacuation boat ashore",
+  "id": "prepare_hospital_receiving",
+  "kind": "logic",
+  "name": "Begin preparing to receive the boat",
+  "trigger_inputs": {
+    "signal": {
+      "description": "Hospital floating-dock pilot-signal facility",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.receiving_prepared",
+    "target_id": "$signal",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,891 @@
+{
+  "connections": {
+    "inner_001": {
+      "a_id": "entry_hall",
+      "b_id": "north_corridor",
+      "description": "Work passage from the entry hall to the archive area",
+      "form": "door",
+      "id": "inner_001",
+      "name": "Entry Hall to North Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_002": {
+      "a_id": "north_corridor",
+      "b_id": "message_corridor",
+      "description": "Work passage from the entry hall to the archive area",
+      "form": "door",
+      "id": "inner_002",
+      "name": "North Corridor to Signal Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_003": {
+      "a_id": "message_corridor",
+      "b_id": "inner_court",
+      "description": "Work passage from the entry hall to the archive area",
+      "form": "door",
+      "id": "inner_003",
+      "name": "Signal Corridor to Inner Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_004": {
+      "a_id": "inner_court",
+      "b_id": "archive_corridor",
+      "description": "Work passage from the entry hall to the archive area",
+      "form": "door",
+      "id": "inner_004",
+      "name": "Inner Court to Archive Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_005": {
+      "a_id": "archive_corridor",
+      "b_id": "archive_room",
+      "description": "Work passage from the entry hall to the archive area",
+      "form": "door",
+      "id": "inner_005",
+      "name": "Archive Corridor to Archive Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_006": {
+      "a_id": "north_corridor",
+      "b_id": "record_store",
+      "description": "Stationery store entrance",
+      "form": "door",
+      "id": "inner_006",
+      "name": "North Corridor to Signal Stationery Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_007": {
+      "a_id": "message_corridor",
+      "b_id": "telegraph",
+      "description": "Internal passage between the signal room and the lines",
+      "form": "door",
+      "id": "inner_007",
+      "name": "Signal Corridor to Telegraph Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_008": {
+      "a_id": "telegraph",
+      "b_id": "signal_bay",
+      "description": "Internal passage between the signal room and the lines",
+      "form": "door",
+      "id": "inner_008",
+      "name": "Telegraph Room to Line Repair Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_009": {
+      "a_id": "signal_bay",
+      "b_id": "cipher_room",
+      "description": "Internal passage between the signal room and the lines",
+      "form": "door",
+      "id": "inner_009",
+      "name": "Line Repair Bay to Cipher Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_010": {
+      "a_id": "message_corridor",
+      "b_id": "cipher_room",
+      "description": "Doorway passage from the cipher area to the archive room",
+      "form": "door",
+      "id": "inner_010",
+      "name": "Signal Corridor to Cipher Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_011": {
+      "a_id": "cipher_room",
+      "b_id": "cipher_store",
+      "description": "Doorway passage from the cipher area to the archive room",
+      "form": "door",
+      "id": "inner_011",
+      "name": "Cipher Room to Cipher Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_012": {
+      "a_id": "cipher_store",
+      "b_id": "archive_room",
+      "description": "Doorway passage from the cipher area to the archive room",
+      "form": "door",
+      "id": "inner_012",
+      "name": "Cipher Store to Archive Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_013": {
+      "a_id": "entry_hall",
+      "b_id": "vestibule",
+      "description": "Loop connecting the inner court to the signal and archive areas",
+      "form": "door",
+      "id": "inner_013",
+      "name": "Entry Hall to West Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_014": {
+      "a_id": "vestibule",
+      "b_id": "crossing",
+      "description": "Loop connecting the inner court to the signal and archive areas",
+      "form": "door",
+      "id": "inner_014",
+      "name": "West Vestibule to Fort Crossing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_015": {
+      "a_id": "crossing",
+      "b_id": "inner_court",
+      "description": "Loop connecting the inner court to the signal and archive areas",
+      "form": "door",
+      "id": "inner_015",
+      "name": "Fort Crossing to Inner Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_016": {
+      "a_id": "archive_corridor",
+      "b_id": "cipher_room",
+      "description": "Loop connecting the inner court to the signal and archive areas",
+      "form": "door",
+      "id": "inner_016",
+      "name": "Archive Corridor to Cipher Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_017": {
+      "a_id": "north_corridor",
+      "b_id": "crossing",
+      "description": "Loop of the west corridor and the cooling room",
+      "form": "door",
+      "id": "inner_017",
+      "name": "North Corridor to Fort Crossing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_018": {
+      "a_id": "crossing",
+      "b_id": "cooling_access",
+      "description": "Loop of the west corridor and the cooling room",
+      "form": "door",
+      "id": "inner_018",
+      "name": "Fort Crossing to Cooling Rear Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_019": {
+      "a_id": "cooling_access",
+      "b_id": "cooling_room",
+      "description": "Loop of the west corridor and the cooling room",
+      "form": "door",
+      "id": "inner_019",
+      "name": "Cooling Rear Corridor to Cooling Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_020": {
+      "a_id": "cooling_room",
+      "b_id": "vestibule",
+      "description": "Loop of the west corridor and the cooling room",
+      "form": "door",
+      "id": "inner_020",
+      "name": "Cooling Room to West Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_021": {
+      "a_id": "inner_court",
+      "b_id": "service_corridor",
+      "description": "Passage from the inner court to the cooling rear corridor",
+      "form": "door",
+      "id": "inner_021",
+      "name": "Inner Court to Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_022": {
+      "a_id": "service_corridor",
+      "b_id": "cooling_access",
+      "description": "Passage from the inner court to the cooling rear corridor",
+      "form": "door",
+      "id": "inner_022",
+      "name": "Service Corridor to Cooling Rear Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_023": {
+      "a_id": "archive_corridor",
+      "b_id": "archive_ante",
+      "description": "Corridor of the archive ante-room and the service materials store",
+      "form": "door",
+      "id": "inner_023",
+      "name": "Archive Corridor to Archive Ante-room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_024": {
+      "a_id": "archive_ante",
+      "b_id": "service_corridor",
+      "description": "Corridor of the archive ante-room and the service materials store",
+      "form": "door",
+      "id": "inner_024",
+      "name": "Archive Ante-room to Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_025": {
+      "a_id": "service_corridor",
+      "b_id": "rear_passage",
+      "description": "Corridor of the archive ante-room and the service materials store",
+      "form": "door",
+      "id": "inner_025",
+      "name": "Service Corridor to Rear Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_026": {
+      "a_id": "rear_passage",
+      "b_id": "machine_store",
+      "description": "Corridor of the archive ante-room and the service materials store",
+      "form": "door",
+      "id": "inner_026",
+      "name": "Rear Passage to Machine Materials Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_027": {
+      "a_id": "machine_store",
+      "b_id": "cooling_access",
+      "description": "Corridor of the archive ante-room and the service materials store",
+      "form": "door",
+      "id": "inner_027",
+      "name": "Machine Materials Store to Cooling Rear Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_028": {
+      "a_id": "archive_ante",
+      "b_id": "rear_exit",
+      "description": "Rear hall reconnecting to the service passage",
+      "form": "door",
+      "id": "inner_028",
+      "name": "Archive Ante-room to Rear Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_029": {
+      "a_id": "rear_exit",
+      "b_id": "rear_passage",
+      "description": "Rear hall reconnecting to the service passage",
+      "form": "door",
+      "id": "inner_029",
+      "name": "Rear Hall to Rear Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_entry": {
+      "a_id": "fort_gate",
+      "b_id": "entry_hall",
+      "description": "Switch from the fort gate outer plaza into the entry hall",
+      "form": "detail",
+      "id": "inner_entry",
+      "name": "Fort Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_001": {
+      "a_id": "store",
+      "b_id": "loading_apron",
+      "description": "Continuous main road from the depot front to the repair area",
+      "form": "road",
+      "id": "yard_001",
+      "name": "Storehouse to Loading Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_002": {
+      "a_id": "loading_apron",
+      "b_id": "dispatch",
+      "description": "Continuous main road from the depot front to the repair area",
+      "form": "road",
+      "id": "yard_002",
+      "name": "Loading Apron to Dispatch Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_003": {
+      "a_id": "dispatch",
+      "b_id": "forecourt",
+      "description": "Continuous main road from the depot front to the repair area",
+      "form": "road",
+      "id": "yard_003",
+      "name": "Dispatch Shed to Repair Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_004": {
+      "a_id": "forecourt",
+      "b_id": "bench",
+      "description": "Continuous main road from the depot front to the repair area",
+      "form": "road",
+      "id": "yard_004",
+      "name": "Repair Forecourt to Repair Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_005": {
+      "a_id": "store",
+      "b_id": "store_lane",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_005",
+      "name": "Storehouse to Store Rear Junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_006": {
+      "a_id": "store_lane",
+      "b_id": "reserve_yard",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_006",
+      "name": "Store Rear Junction to Reserve Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_007": {
+      "a_id": "reserve_yard",
+      "b_id": "power_room",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_007",
+      "name": "Reserve Yard to Power Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_008": {
+      "a_id": "power_room",
+      "b_id": "west_pad",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_008",
+      "name": "Power Room to West Measurement Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_009": {
+      "a_id": "west_pad",
+      "b_id": "cable_walk",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_009",
+      "name": "West Measurement Pad to Cable Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_010": {
+      "a_id": "cable_walk",
+      "b_id": "bench",
+      "description": "Independent rear road back to the repair bench via the storehouse rear and the power area",
+      "form": "road",
+      "id": "yard_010",
+      "name": "Cable Walk to Repair Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_011": {
+      "a_id": "service_gate",
+      "b_id": "store_lane",
+      "description": "Service cross road linking the side gate to the repair area",
+      "form": "road",
+      "id": "yard_011",
+      "name": "Depot Side Gate to Store Rear Junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_012": {
+      "a_id": "store_lane",
+      "b_id": "repair_lane",
+      "description": "Service cross road linking the side gate to the repair area",
+      "form": "road",
+      "id": "yard_012",
+      "name": "Store Rear Junction to Supply Cross Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_013": {
+      "a_id": "repair_lane",
+      "b_id": "tool_apron",
+      "description": "Service cross road linking the side gate to the repair area",
+      "form": "road",
+      "id": "yard_013",
+      "name": "Supply Cross Road to Tool Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_014": {
+      "a_id": "tool_apron",
+      "b_id": "bench",
+      "description": "Service cross road linking the side gate to the repair area",
+      "form": "road",
+      "id": "yard_014",
+      "name": "Tool Apron to Repair Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_015": {
+      "a_id": "loading_apron",
+      "b_id": "repair_lane",
+      "description": "Branch from the loading apron to the power area",
+      "form": "road",
+      "id": "yard_015",
+      "name": "Loading Apron to Supply Cross Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_016": {
+      "a_id": "repair_lane",
+      "b_id": "power_room",
+      "description": "Branch from the loading apron to the power area",
+      "form": "road",
+      "id": "yard_016",
+      "name": "Supply Cross Road to Power Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_017": {
+      "a_id": "dispatch",
+      "b_id": "tool_apron",
+      "description": "Cross branch between the dispatch shed and the west measurement pad",
+      "form": "road",
+      "id": "yard_017",
+      "name": "Dispatch Shed to Tool Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_018": {
+      "a_id": "tool_apron",
+      "b_id": "west_pad",
+      "description": "Cross branch between the dispatch shed and the west measurement pad",
+      "form": "road",
+      "id": "yard_018",
+      "name": "Tool Apron to West Measurement Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_019": {
+      "a_id": "loading_apron",
+      "b_id": "north_lane",
+      "description": "Patrol loop north of the front apron",
+      "form": "road",
+      "id": "yard_019",
+      "name": "Loading Apron to North Patrol Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_020": {
+      "a_id": "north_lane",
+      "b_id": "lookout_walk",
+      "description": "Patrol loop north of the front apron",
+      "form": "road",
+      "id": "yard_020",
+      "name": "North Patrol Road to Lookout Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_021": {
+      "a_id": "lookout_walk",
+      "b_id": "dispatch",
+      "description": "Patrol loop north of the front apron",
+      "form": "road",
+      "id": "yard_021",
+      "name": "Lookout Walk to Dispatch Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_022": {
+      "a_id": "forecourt",
+      "b_id": "mast_approach",
+      "description": "Branch linking the forecourt and the aerial pad to the east measurement pad",
+      "form": "road",
+      "id": "yard_022",
+      "name": "Repair Forecourt to Aerial North Branch Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_023": {
+      "a_id": "mast_approach",
+      "b_id": "east_pad",
+      "description": "Branch linking the forecourt and the aerial pad to the east measurement pad",
+      "form": "road",
+      "id": "yard_023",
+      "name": "Aerial North Branch Road to East Measurement Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_024": {
+      "a_id": "east_pad",
+      "b_id": "aerial_pad",
+      "description": "Branch linking the forecourt and the aerial pad to the east measurement pad",
+      "form": "road",
+      "id": "yard_024",
+      "name": "East Measurement Pad to Aerial Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_025": {
+      "a_id": "aerial_pad",
+      "b_id": "bench",
+      "description": "Branch linking the forecourt and the aerial pad to the east measurement pad",
+      "form": "road",
+      "id": "yard_025",
+      "name": "Aerial Pad to Repair Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_026": {
+      "a_id": "east_pad",
+      "b_id": "east_perimeter",
+      "description": "East perimeter loop of the measurement area",
+      "form": "road",
+      "id": "yard_026",
+      "name": "East Measurement Pad to East Perimeter Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_027": {
+      "a_id": "east_perimeter",
+      "b_id": "mast_backroad",
+      "description": "East perimeter loop of the measurement area",
+      "form": "road",
+      "id": "yard_027",
+      "name": "East Perimeter Walk to Aerial Back Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_028": {
+      "a_id": "mast_backroad",
+      "b_id": "aerial_pad",
+      "description": "East perimeter loop of the measurement area",
+      "form": "road",
+      "id": "yard_028",
+      "name": "Aerial Back Road to Aerial Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_029": {
+      "a_id": "cable_walk",
+      "b_id": "mast_backroad",
+      "description": "Loop between the mast-yard back road and the fort gate outer plaza",
+      "form": "road",
+      "id": "yard_029",
+      "name": "Cable Walk to Aerial Back Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_030": {
+      "a_id": "mast_backroad",
+      "b_id": "south_patrol",
+      "description": "Loop between the mast-yard back road and the fort gate outer plaza",
+      "form": "road",
+      "id": "yard_030",
+      "name": "Aerial Back Road to Fort Front Patrol Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_031": {
+      "a_id": "south_patrol",
+      "b_id": "fort_gate",
+      "description": "Loop between the mast-yard back road and the fort gate outer plaza",
+      "form": "road",
+      "id": "yard_031",
+      "name": "Fort Front Patrol Road to Fort Gate Outer Plaza",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_032": {
+      "a_id": "fort_gate",
+      "b_id": "cable_walk",
+      "description": "Loop between the mast-yard back road and the fort gate outer plaza",
+      "form": "road",
+      "id": "yard_032",
+      "name": "Fort Gate Outer Plaza to Cable Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_033": {
+      "a_id": "reserve_yard",
+      "b_id": "spare_apron",
+      "description": "Service loop from the reserve yard to the machine store",
+      "form": "road",
+      "id": "yard_033",
+      "name": "Reserve Yard to Spare Parts Rear Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_034": {
+      "a_id": "spare_apron",
+      "b_id": "fuel_store",
+      "description": "Service loop from the reserve yard to the machine store",
+      "form": "road",
+      "id": "yard_034",
+      "name": "Spare Parts Rear Yard to Machine Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_035": {
+      "a_id": "fuel_store",
+      "b_id": "power_room",
+      "description": "Service loop from the reserve yard to the machine store",
+      "form": "road",
+      "id": "yard_035",
+      "name": "Machine Store to Power Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_036": {
+      "a_id": "fuel_store",
+      "b_id": "power_apron",
+      "description": "Service passage south of the power area",
+      "form": "road",
+      "id": "yard_036",
+      "name": "Machine Store to Power Rear Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_037": {
+      "a_id": "power_apron",
+      "b_id": "west_pad",
+      "description": "Service passage south of the power area",
+      "form": "road",
+      "id": "yard_037",
+      "name": "Power Rear Court to West Measurement Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_038": {
+      "a_id": "power_apron",
+      "b_id": "fort_gate",
+      "description": "Power Rear Court to Fort Gate Passage",
+      "form": "road",
+      "id": "yard_038",
+      "name": "Power Rear Court to Fort Gate Outer Plaza",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "sand_relay_graph",
+  "type": "graph_connections"
+}

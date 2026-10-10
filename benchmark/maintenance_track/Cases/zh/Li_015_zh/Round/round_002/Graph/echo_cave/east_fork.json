@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_fork",
+  "parent_id": "echo_cave",
+  "name": "东岔入口",
+  "description": "东岔入口的真实地块",
+  "q": 7,
+  "r": 0,
+  "terrain": "cave",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/cave.json"
+}

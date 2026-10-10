@@ -1,0 +1,15 @@
+{
+  "description": "爆炸冲击波震碎临街窗，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_shatter_window",
+  "kind": "logic",
+  "name": "爆炸冲击波震碎临街窗",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_registry_window",
+    "target_kind": "item",
+    "value": "shattered"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,21 @@
+{
+  "description": "近卫局政务官因担心过度设卡引起市民恐慌，实际提出维持现状的不同主张。",
+  "id": "ark3_official_proposes_status_quo",
+  "kind": "logic",
+  "name": "政务官提出维持现状主张",
+  "trigger_inputs": {
+    "official": {
+      "description": "official",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_official_proposal",
+    "target_kind": "item",
+    "value": "担心过度设卡引起市民恐慌，主张维持现状"
+  },
+  "asset_path": null
+}

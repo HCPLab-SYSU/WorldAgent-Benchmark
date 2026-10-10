@@ -1,0 +1,21 @@
+{
+  "description": "指挥塔同时命令搜索队在爆炸点周围两公里布警戒，防止整合运动趁夜回来翻找；实际把本次内容写入记录。",
+  "id": "order_night_cordon",
+  "kind": "logic",
+  "name": "下达两公里夜间警戒令",
+  "trigger_inputs": {
+    "staff": {
+      "description": "代表指挥塔下令的参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_cordon_order",
+    "target_kind": "item",
+    "value": "搜索队在爆炸点周围两公里布设警戒，防止整合运动趁夜返回翻找"
+  },
+  "asset_path": null
+}

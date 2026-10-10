@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Upstream Crow Remnant; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "upstream_outer",
+    "kind": "second_level_graph"
+  },
+  "id": "crow_remnant",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Upstream Crow Remnant",
+  "properties": {
+    "name": "Upstream Crow Remnant",
+    "side": "upstream_crow"
+  },
+  "state": {
+    "status": "scattered_pending_gathering"
+  },
+  "type": "item_instance"
+}

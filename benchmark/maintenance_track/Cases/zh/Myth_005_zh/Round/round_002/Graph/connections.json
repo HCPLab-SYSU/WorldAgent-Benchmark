@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "snowbound_testimony",
+  "connections": {
+    "vestibule_dispatch": {
+      "id": "vestibule_dispatch",
+      "a_id": "dispatch_passage",
+      "b_id": "dispatch",
+      "form": "door",
+      "name": "调度室门",
+      "description": "从中廊进入调度室，不跨车厢",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dispatch_projection_access": {
+      "id": "dispatch_projection_access",
+      "a_id": "dispatch",
+      "b_id": "dispatch_projection",
+      "form": "road",
+      "name": "投影台内道",
+      "description": "房内相邻工作位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dispatch_rack_access": {
+      "id": "dispatch_rack_access",
+      "a_id": "dispatch_projection",
+      "b_id": "dispatch_rack",
+      "form": "road",
+      "name": "保管架内道",
+      "description": "室内尽端，没有车外出口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Side room at the rear of the crew car",
+  "id": "crew_pantry",
+  "kind": "graph",
+  "name": "Crew pantry",
+  "parent_id": "train",
+  "q": -9,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

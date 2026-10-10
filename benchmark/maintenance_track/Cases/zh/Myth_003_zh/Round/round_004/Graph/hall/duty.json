@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "duty",
+  "parent_id": "hall",
+  "name": "值勤档案间",
+  "description": "独立记录两桌与原片播放现场；rear_seal 固定在 inner_rear_sealed 的本室一侧，站在本室即可检查，不需开启后门",
+  "q": 2,
+  "r": -3,
+  "terrain": "archive",
+  "tags": [],
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

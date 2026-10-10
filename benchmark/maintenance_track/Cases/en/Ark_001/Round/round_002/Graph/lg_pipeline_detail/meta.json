@@ -1,0 +1,18 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Refines the underground pipeline as a whole: ground inspection hatch, stairway, pipeline walkway, gate post, sump pit edge, and equipment annex.",
+  "id": "lg_pipeline_detail",
+  "kind": "graph",
+  "name": "Lungmen underground pipeline details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_pipe_entry",
+    "lg_pipe_stairs",
+    "lg_pipe_walk",
+    "lg_pipe_gate",
+    "lg_pipe_sump",
+    "lg_pipe_service"
+  ],
+  "type": "first_level_graph_meta"
+}

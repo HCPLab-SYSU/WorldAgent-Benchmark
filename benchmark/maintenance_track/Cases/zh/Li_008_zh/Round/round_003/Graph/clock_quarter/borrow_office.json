@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "borrow_office",
+  "parent_id": "clock_quarter",
+  "name": "出借铺",
+  "description": "出借铺的实际空间格位",
+  "q": 2,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/power_generator.png",
+  "tint": "#FFFFFF",
+  "priority": 40,
+  "state_overlays": [
+    {
+      "field": "powered",
+      "equals": false,
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "待命",
+      "icon": "Assets/icons/Ark/idle.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "standby",
+      "icon": "Assets/icons/Ark/idle.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "保温备用",
+      "icon": "Assets/icons/Ark/idle.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "warm reserve",
+      "icon": "Assets/icons/Ark/idle.svg"
+    },
+    {
+      "field": "certification",
+      "equals": "稳定",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "certification",
+      "equals": "stable",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "运行",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "mode",
+      "equals": "running",
+      "icon": "Assets/icons/Ark/active.svg"
+    }
+  ]
+}

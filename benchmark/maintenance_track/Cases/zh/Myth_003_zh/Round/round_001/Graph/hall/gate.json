@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate",
+  "parent_id": "hall",
+  "name": "园区正门",
+  "description": "本案唯一对外访客出入口内侧",
+  "q": 0,
+  "r": 4,
+  "terrain": "floor",
+  "tags": [
+    "entrance"
+  ],
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

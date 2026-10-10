@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Outer edge of the pump house on the west side of the grounds; not a new key facility object.",
+  "id": "farm_pump_edge",
+  "kind": "graph",
+  "name": "outer edge of the farm station pump house",
+  "parent_id": "farm_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

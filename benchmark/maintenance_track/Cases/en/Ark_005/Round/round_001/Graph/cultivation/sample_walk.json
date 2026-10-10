@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Front walk leading from the underground entry to the east bed",
+  "id": "sample_walk",
+  "kind": "graph",
+  "name": "East Bed Front Walk",
+  "parent_id": "cultivation",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

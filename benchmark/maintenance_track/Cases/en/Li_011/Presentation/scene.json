@@ -1,0 +1,427 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A041",
+          "description": "Clerk"
+        },
+        "deadline_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A025",
+          "description": "Delivery-date agreement slip"
+        },
+        "dye_hire": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A027",
+          "description": "Dye-yard hiring contract"
+        },
+        "loom_2": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A033",
+          "description": "Loom Two"
+        },
+        "loom_3": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A034",
+          "description": "Loom Three"
+        },
+        "loom_4": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A035",
+          "description": "Loom Four"
+        },
+        "loom_5": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A036",
+          "description": "Loom Five"
+        },
+        "loom_6": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A037",
+          "description": "Loom Six"
+        },
+        "looms": {
+          "asset_path": "Assets/objects/Li/loom.json",
+          "availability_id": "A024",
+          "description": "Loom One"
+        },
+        "merchant_steward": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A039",
+          "description": "Merchant Steward"
+        },
+        "order_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A029",
+          "description": "Order book"
+        },
+        "outage_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A019",
+          "description": "Supply-outage letter"
+        },
+        "owner": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A038",
+          "description": "Owner"
+        },
+        "owner_sample": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Owner's original held sample ticket"
+        },
+        "porter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A040",
+          "description": "Porter for this order"
+        },
+        "raw_silk": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A017",
+          "description": "Shop A eight-dan raw silk cargo bundle"
+        },
+        "raw_silk_b": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A030",
+          "description": "Shop B four-dan raw silk cargo bundle"
+        },
+        "reeling_bench_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Reeling bench"
+        },
+        "sample_tickets": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "Merchant's original held sample ticket"
+        },
+        "shipping_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Shipping-date inquiry slip"
+        },
+        "silk_inventory": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A031",
+          "description": "Storehouse merged raw silk inventory"
+        },
+        "silk_shop_a_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A016",
+          "description": "Silk Shop A"
+        },
+        "silk_shop_b_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A020",
+          "description": "Silk Shop B"
+        },
+        "silver_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A015",
+          "description": "Counting-room silver ledger"
+        },
+        "store_stock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A018",
+          "description": "Workshop storehouse"
+        },
+        "tally_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A021",
+          "description": "Storehouse tally book"
+        },
+        "warp_bench_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Warping bench"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "bad_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A083",
+          "description": "First-batch four defect grey bolts"
+        },
+        "cloth_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A073",
+          "description": "Cloth batch"
+        },
+        "cloth_rack": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A068",
+          "description": "Cloth rack"
+        },
+        "first_cloth_a": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A079",
+          "description": "First-batch Group A thirty grey bolts"
+        },
+        "first_cloth_b": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A081",
+          "description": "First-batch Group B thirty grey bolts"
+        },
+        "first_silk_charge": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A074",
+          "description": "First-batch nine and a half dan of silk for use"
+        },
+        "good_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A082",
+          "description": "First-batch fifty-six conforming grey bolts"
+        },
+        "inspect_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A069",
+          "description": "Cloth inspection bench and cloth inspection book"
+        },
+        "loom_bay_a_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "Loom Bay A"
+        },
+        "loom_bay_b_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A067",
+          "description": "Loom Bay B"
+        },
+        "preview_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A072",
+          "description": "First-inspection item book"
+        },
+        "sub_rack_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "Defect cloth rack"
+        },
+        "summary_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A071",
+          "description": "Cloth inspection summary book"
+        },
+        "warp_charge_a": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A076",
+          "description": "First-batch Group A warp beams"
+        },
+        "warp_charge_b": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A077",
+          "description": "First-batch Group B warp beams"
+        },
+        "weaver_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A075",
+          "description": "Weaver A"
+        },
+        "weaver_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A080",
+          "description": "Weaver B"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "dry_color_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A107",
+          "description": "On-rack dyed cloth merge batch"
+        },
+        "dry_rack_stock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A101",
+          "description": "Drying rack row"
+        },
+        "dye_yard_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A097",
+          "description": "Dye yard"
+        },
+        "dyer_one": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A114",
+          "description": "Dyer One"
+        },
+        "dyer_two": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A115",
+          "description": "Dyer Two"
+        },
+        "rain_alarm": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A102",
+          "description": "Rain-alert board"
+        },
+        "salvage_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A103",
+          "description": "Salvage book"
+        },
+        "second_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A113",
+          "description": "Second-batch three new grey bolts"
+        },
+        "second_silk_charge": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A112",
+          "description": "Second-batch half-dan silk for use"
+        },
+        "tarp_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A104",
+          "description": "Covering tarpaulin"
+        },
+        "vat_cloth_one": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A105",
+          "description": "Vat One's repeatedly cycled four-bolt cloth bundle"
+        },
+        "vat_cloth_two": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A106",
+          "description": "Vat Two's repeatedly cycled four-bolt cloth bundle"
+        },
+        "vat_one_stock": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A098",
+          "description": "Vat One"
+        },
+        "vat_row_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A099",
+          "description": "Vat row"
+        },
+        "vat_two_stock": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A100",
+          "description": "Vat Two"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "cloth_cart": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A129",
+          "description": "Cloth cart"
+        },
+        "contract_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A131",
+          "description": "Delivery book and signing pen"
+        },
+        "delivery_one": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A138",
+          "description": "First-batch twenty delivery bolts"
+        },
+        "dye_check_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A128",
+          "description": "Dye-yard count-inspection book"
+        },
+        "dye_settle_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A134",
+          "description": "Dye-yard counting-room settlement book"
+        },
+        "merchant_ship": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A132",
+          "description": "Merchant ship"
+        },
+        "return_case": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A133",
+          "description": "Return desk"
+        },
+        "third_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A136",
+          "description": "Third-batch three new grey bolts"
+        },
+        "third_silk_charge": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A135",
+          "description": "Third-batch half-dan silk for use"
+        },
+        "type_cart": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A146",
+          "description": "Towable cloth cart category"
+        },
+        "verify_shed_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A130",
+          "description": "Color verification shed and color verification book"
+        },
+        "wash_yard_kit": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A127",
+          "description": "Wash yard"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "archive_cabinet": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A150",
+          "description": "Archive cabinet"
+        },
+        "contract_three": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A158",
+          "description": "Third-batch delivery contract"
+        },
+        "contract_two": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A155",
+          "description": "Second-batch delivery contract"
+        },
+        "delivery_three": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A156",
+          "description": "Third-batch twenty delivery bolts"
+        },
+        "delivery_two": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A153",
+          "description": "Second-batch twenty delivery bolts"
+        },
+        "merchant_ship_three": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A157",
+          "description": "Third merchant ship"
+        },
+        "merchant_ship_two": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A154",
+          "description": "Second merchant ship"
+        },
+        "receipt_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A148",
+          "description": "Merchant receipt"
+        },
+        "supplement_cloth": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A152",
+          "description": "Four supplemental-dye new grey bolts"
+        }
+      }
+    }
+  },
+  "title": "Weaving workshop / Great Order"
+}

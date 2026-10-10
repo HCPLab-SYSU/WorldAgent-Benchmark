@@ -1,0 +1,1294 @@
+{
+  "connections": {
+    "cell_m1_m1__cell_m1_m2": {
+      "a_id": "cell_m1_m1",
+      "b_id": "cell_m1_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m1__cell_m1_m2",
+      "name": "Wasteland (-1,-1) to Wasteland (-1,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m1__town_hall": {
+      "a_id": "cell_m1_m1",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m1__town_hall",
+      "name": "Wasteland (-1,-1) to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__cell_m1_m3": {
+      "a_id": "cell_m1_m2",
+      "b_id": "cell_m1_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m2__cell_m1_m3",
+      "name": "Wasteland (-1,-2) to Wasteland (-1,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__cell_m2_m2": {
+      "a_id": "cell_m1_m2",
+      "b_id": "cell_m2_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m2__cell_m2_m2",
+      "name": "Wasteland (-1,-2) to Wasteland (-2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m2__town_hall": {
+      "a_id": "cell_m1_m2",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m2__town_hall",
+      "name": "Wasteland (-1,-2) to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m3__cell_m2_m2": {
+      "a_id": "cell_m1_m3",
+      "b_id": "cell_m2_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m3__cell_m2_m2",
+      "name": "Wasteland (-1,-3) to Wasteland (-2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__cell_m1_p2": {
+      "a_id": "cell_m1_p1",
+      "b_id": "cell_m1_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p1__cell_m1_p2",
+      "name": "Levee Road (-1,1) to Levee Road (-1,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__cell_m2_p2": {
+      "a_id": "cell_m1_p1",
+      "b_id": "cell_m2_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p1__cell_m2_p2",
+      "name": "Levee Road (-1,1) to Levee Road (-2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__clinic": {
+      "a_id": "cell_m1_p1",
+      "b_id": "clinic",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p1__clinic",
+      "name": "Levee Road (-1,1) to Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__north_bridge": {
+      "a_id": "cell_m1_p1",
+      "b_id": "north_bridge",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p1__north_bridge",
+      "name": "Levee Road (-1,1) to North Bridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m1_p3": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m1_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m1_p3",
+      "name": "Levee Road (-1,2) to Wasteland (-1,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m2_p2": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m2_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m2_p2",
+      "name": "Levee Road (-1,2) to Levee Road (-2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__cell_m2_p3": {
+      "a_id": "cell_m1_p2",
+      "b_id": "cell_m2_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p2__cell_m2_p3",
+      "name": "Levee Road (-1,2) to Wasteland (-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p2__south_ford": {
+      "a_id": "cell_m1_p2",
+      "b_id": "south_ford",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p2__south_ford",
+      "name": "Levee Road (-1,2) to Old Levee Ford",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m1_p4": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m1_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m1_p4",
+      "name": "Wasteland (-1,3) to Wasteland (-1,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m2_p3": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m2_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m2_p3",
+      "name": "Wasteland (-1,3) to Wasteland (-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__cell_m2_p4": {
+      "a_id": "cell_m1_p3",
+      "b_id": "cell_m2_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p3__cell_m2_p4",
+      "name": "Wasteland (-1,3) to Wasteland (-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p3__south_ford": {
+      "a_id": "cell_m1_p3",
+      "b_id": "south_ford",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p3__south_ford",
+      "name": "Wasteland (-1,3) to Old Levee Ford",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p4__cell_m2_p4": {
+      "a_id": "cell_m1_p4",
+      "b_id": "cell_m2_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p4__cell_m2_p4",
+      "name": "Wasteland (-1,4) to Wasteland (-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_m2__cell_m3_m1": {
+      "a_id": "cell_m2_m2",
+      "b_id": "cell_m3_m1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_m2__cell_m3_m1",
+      "name": "Wasteland (-2,-2) to Wasteland (-3,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_m2__town_hall": {
+      "a_id": "cell_m2_m2",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_m2__town_hall",
+      "name": "Wasteland (-2,-2) to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m2_p3": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m2_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m2_p3",
+      "name": "Levee Road (-2,2) to Wasteland (-2,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m3_p2": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m3_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m3_p2",
+      "name": "Levee Road (-2,2) to Levee Road (-3,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__cell_m3_p3": {
+      "a_id": "cell_m2_p2",
+      "b_id": "cell_m3_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p2__cell_m3_p3",
+      "name": "Levee Road (-2,2) to Wasteland (-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p2__clinic": {
+      "a_id": "cell_m2_p2",
+      "b_id": "clinic",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p2__clinic",
+      "name": "Levee Road (-2,2) to Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m2_p4": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m2_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m2_p4",
+      "name": "Wasteland (-2,3) to Wasteland (-2,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m3_p3": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m3_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m3_p3",
+      "name": "Wasteland (-2,3) to Wasteland (-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p3__cell_m3_p4": {
+      "a_id": "cell_m2_p3",
+      "b_id": "cell_m3_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p3__cell_m3_p4",
+      "name": "Wasteland (-2,3) to Wasteland (-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m2_p4__cell_m3_p4": {
+      "a_id": "cell_m2_p4",
+      "b_id": "cell_m3_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m2_p4__cell_m3_p4",
+      "name": "Wasteland (-2,4) to Wasteland (-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__cell_m3_p0": {
+      "a_id": "cell_m3_m1",
+      "b_id": "cell_m3_p0",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_m1__cell_m3_p0",
+      "name": "Wasteland (-3,-1) to Wasteland (-3,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__cell_m4_p0": {
+      "a_id": "cell_m3_m1",
+      "b_id": "cell_m4_p0",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_m1__cell_m4_p0",
+      "name": "Wasteland (-3,-1) to Wasteland (-4,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_m1__town_hall": {
+      "a_id": "cell_m3_m1",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_m1__town_hall",
+      "name": "Wasteland (-3,-1) to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m3_p1": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m3_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m3_p1",
+      "name": "Wasteland (-3,0) to Wasteland (-3,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m4_p0": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m4_p0",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m4_p0",
+      "name": "Wasteland (-3,0) to Wasteland (-4,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__cell_m4_p1": {
+      "a_id": "cell_m3_p0",
+      "b_id": "cell_m4_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p0__cell_m4_p1",
+      "name": "Wasteland (-3,0) to Wasteland (-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__town_hall": {
+      "a_id": "cell_m3_p0",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p0__town_hall",
+      "name": "Wasteland (-3,0) to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m3_p2": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m3_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m3_p2",
+      "name": "Wasteland (-3,1) to Levee Road (-3,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m4_p1": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m4_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m4_p1",
+      "name": "Wasteland (-3,1) to Wasteland (-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__cell_m4_p2": {
+      "a_id": "cell_m3_p1",
+      "b_id": "cell_m4_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p1__cell_m4_p2",
+      "name": "Wasteland (-3,1) to Levee Road (-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__clinic": {
+      "a_id": "cell_m3_p1",
+      "b_id": "clinic",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p1__clinic",
+      "name": "Wasteland (-3,1) to Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m3_p3": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m3_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m3_p3",
+      "name": "Levee Road (-3,2) to Wasteland (-3,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m4_p2": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m4_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m4_p2",
+      "name": "Levee Road (-3,2) to Levee Road (-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__cell_m4_p3": {
+      "a_id": "cell_m3_p2",
+      "b_id": "cell_m4_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p2__cell_m4_p3",
+      "name": "Levee Road (-3,2) to Wasteland (-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p2__clinic": {
+      "a_id": "cell_m3_p2",
+      "b_id": "clinic",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p2__clinic",
+      "name": "Levee Road (-3,2) to Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m3_p4": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m3_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m3_p4",
+      "name": "Wasteland (-3,3) to Wasteland (-3,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m4_p3": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m4_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m4_p3",
+      "name": "Wasteland (-3,3) to Wasteland (-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p3__cell_m4_p4": {
+      "a_id": "cell_m3_p3",
+      "b_id": "cell_m4_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p3__cell_m4_p4",
+      "name": "Wasteland (-3,3) to Wasteland (-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p4__cell_m4_p4": {
+      "a_id": "cell_m3_p4",
+      "b_id": "cell_m4_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p4__cell_m4_p4",
+      "name": "Wasteland (-3,4) to Wasteland (-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p0__cell_m4_p1": {
+      "a_id": "cell_m4_p0",
+      "b_id": "cell_m4_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m4_p0__cell_m4_p1",
+      "name": "Wasteland (-4,0) to Wasteland (-4,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p1__cell_m4_p2": {
+      "a_id": "cell_m4_p1",
+      "b_id": "cell_m4_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m4_p1__cell_m4_p2",
+      "name": "Wasteland (-4,1) to Levee Road (-4,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p2__cell_m4_p3": {
+      "a_id": "cell_m4_p2",
+      "b_id": "cell_m4_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m4_p2__cell_m4_p3",
+      "name": "Levee Road (-4,2) to Wasteland (-4,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m4_p3__cell_m4_p4": {
+      "a_id": "cell_m4_p3",
+      "b_id": "cell_m4_p4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m4_p3__cell_m4_p4",
+      "name": "Wasteland (-4,3) to Wasteland (-4,4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__cell_p1_m3": {
+      "a_id": "cell_p1_m2",
+      "b_id": "cell_p1_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m2__cell_p1_m3",
+      "name": "Wasteland (1,-2) to Wasteland (1,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__cell_p2_m2": {
+      "a_id": "cell_p1_m2",
+      "b_id": "cell_p2_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m2__cell_p2_m2",
+      "name": "Wasteland (1,-2) to Wasteland (2,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__watchtower": {
+      "a_id": "cell_p1_m2",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m2__watchtower",
+      "name": "Wasteland (1,-2) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__cell_p1_m4": {
+      "a_id": "cell_p1_m3",
+      "b_id": "cell_p1_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m3__cell_p1_m4",
+      "name": "Wasteland (1,-3) to Wasteland (1,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__cell_p2_m4": {
+      "a_id": "cell_p1_m3",
+      "b_id": "cell_p2_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m3__cell_p2_m4",
+      "name": "Wasteland (1,-3) to Wasteland (2,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m3__watchtower": {
+      "a_id": "cell_p1_m3",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m3__watchtower",
+      "name": "Wasteland (1,-3) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m4__cell_p2_m4": {
+      "a_id": "cell_p1_m4",
+      "b_id": "cell_p2_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m4__cell_p2_m4",
+      "name": "Wasteland (1,-4) to Wasteland (2,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p1_p2": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p1_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p1_p2",
+      "name": "Wasteland (1,1) to Levee Road (1,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p2_p0": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p2_p0",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p2_p0",
+      "name": "Wasteland (1,1) to Levee Road (2,0)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__cell_p2_p1": {
+      "a_id": "cell_p1_p1",
+      "b_id": "cell_p2_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p1__cell_p2_p1",
+      "name": "Wasteland (1,1) to Levee Road (2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__north_bank": {
+      "a_id": "cell_p1_p1",
+      "b_id": "north_bank",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p1__north_bank",
+      "name": "Wasteland (1,1) to North Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p1__south_ford": {
+      "a_id": "cell_p1_p1",
+      "b_id": "south_ford",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p1__south_ford",
+      "name": "Wasteland (1,1) to Old Levee Ford",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p1_p3": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p1_p3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p1_p3",
+      "name": "Levee Road (1,2) to Wasteland (1,3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p2_p1": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p2_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p2_p1",
+      "name": "Levee Road (1,2) to Levee Road (2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__cell_p2_p2": {
+      "a_id": "cell_p1_p2",
+      "b_id": "cell_p2_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p2__cell_p2_p2",
+      "name": "Levee Road (1,2) to Wasteland (2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p2__south_ford": {
+      "a_id": "cell_p1_p2",
+      "b_id": "south_ford",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p2__south_ford",
+      "name": "Levee Road (1,2) to Old Levee Ford",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_p3__cell_p2_p2": {
+      "a_id": "cell_p1_p3",
+      "b_id": "cell_p2_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_p3__cell_p2_p2",
+      "name": "Wasteland (1,3) to Wasteland (2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__cell_p3_m2": {
+      "a_id": "cell_p2_m2",
+      "b_id": "cell_p3_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m2__cell_p3_m2",
+      "name": "Wasteland (2,-2) to Wasteland (3,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__cell_p3_m3": {
+      "a_id": "cell_p2_m2",
+      "b_id": "cell_p3_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m2__cell_p3_m3",
+      "name": "Wasteland (2,-2) to Wasteland (3,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__warehouse": {
+      "a_id": "cell_p2_m2",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m2__warehouse",
+      "name": "Wasteland (2,-2) to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__watchtower": {
+      "a_id": "cell_p2_m2",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m2__watchtower",
+      "name": "Wasteland (2,-2) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m4__cell_p3_m4": {
+      "a_id": "cell_p2_m4",
+      "b_id": "cell_p3_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m4__cell_p3_m4",
+      "name": "Wasteland (2,-4) to Wasteland (3,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m4__watchtower": {
+      "a_id": "cell_p2_m4",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m4__watchtower",
+      "name": "Wasteland (2,-4) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__cell_p2_p1": {
+      "a_id": "cell_p2_p0",
+      "b_id": "cell_p2_p1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p0__cell_p2_p1",
+      "name": "Levee Road (2,0) to Levee Road (2,1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__cell_p3_m1": {
+      "a_id": "cell_p2_p0",
+      "b_id": "cell_p3_m1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p0__cell_p3_m1",
+      "name": "Levee Road (2,0) to Levee Road (3,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__north_bank": {
+      "a_id": "cell_p2_p0",
+      "b_id": "north_bank",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p0__north_bank",
+      "name": "Levee Road (2,0) to North Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p0__warehouse": {
+      "a_id": "cell_p2_p0",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p0__warehouse",
+      "name": "Levee Road (2,0) to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p1__cell_p2_p2": {
+      "a_id": "cell_p2_p1",
+      "b_id": "cell_p2_p2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p1__cell_p2_p2",
+      "name": "Levee Road (2,1) to Wasteland (2,2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p3_m2": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p3_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p3_m2",
+      "name": "Levee Road (3,-1) to Wasteland (3,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p4_m1": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p4_m1",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p4_m1",
+      "name": "Levee Road (3,-1) to Wasteland (4,-1)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__cell_p4_m2": {
+      "a_id": "cell_p3_m1",
+      "b_id": "cell_p4_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m1__cell_p4_m2",
+      "name": "Levee Road (3,-1) to Levee Road (4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__warehouse": {
+      "a_id": "cell_p3_m1",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m1__warehouse",
+      "name": "Levee Road (3,-1) to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p3_m3": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p3_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p3_m3",
+      "name": "Wasteland (3,-2) to Wasteland (3,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p4_m2": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p4_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p4_m2",
+      "name": "Wasteland (3,-2) to Levee Road (4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__cell_p4_m3": {
+      "a_id": "cell_p3_m2",
+      "b_id": "cell_p4_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m2__cell_p4_m3",
+      "name": "Wasteland (3,-2) to Wasteland (4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m2__warehouse": {
+      "a_id": "cell_p3_m2",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m2__warehouse",
+      "name": "Wasteland (3,-2) to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p3_m4": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p3_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p3_m4",
+      "name": "Wasteland (3,-3) to Wasteland (3,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p4_m3": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p4_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p4_m3",
+      "name": "Wasteland (3,-3) to Wasteland (4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__cell_p4_m4": {
+      "a_id": "cell_p3_m3",
+      "b_id": "cell_p4_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m3__cell_p4_m4",
+      "name": "Wasteland (3,-3) to Wasteland (4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m3__watchtower": {
+      "a_id": "cell_p3_m3",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m3__watchtower",
+      "name": "Wasteland (3,-3) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m4__cell_p4_m4": {
+      "a_id": "cell_p3_m4",
+      "b_id": "cell_p4_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m4__cell_p4_m4",
+      "name": "Wasteland (3,-4) to Wasteland (4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m4__watchtower": {
+      "a_id": "cell_p3_m4",
+      "b_id": "watchtower",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m4__watchtower",
+      "name": "Wasteland (3,-4) to Watchtower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m1__cell_p4_m2": {
+      "a_id": "cell_p4_m1",
+      "b_id": "cell_p4_m2",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p4_m1__cell_p4_m2",
+      "name": "Wasteland (4,-1) to Levee Road (4,-2)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m2__cell_p4_m3": {
+      "a_id": "cell_p4_m2",
+      "b_id": "cell_p4_m3",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p4_m2__cell_p4_m3",
+      "name": "Levee Road (4,-2) to Wasteland (4,-3)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m3__cell_p4_m4": {
+      "a_id": "cell_p4_m3",
+      "b_id": "cell_p4_m4",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p4_m3__cell_p4_m4",
+      "name": "Wasteland (4,-3) to Wasteland (4,-4)",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_bridge": {
+      "a_id": "north_bank",
+      "b_id": "north_bridge",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "north_bank__north_bridge",
+      "name": "North Bank to North Bridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__warehouse": {
+      "a_id": "north_bank",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "north_bank__warehouse",
+      "name": "North Bank to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_salvage",
+  "name": "让实际在晾架的染工开始抢收",
+  "description": "让实际在晾架的染工开始抢收；一次触发只完成本动作，不自动完成前置、移动或后续登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的实际执行人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.activity",
+    "value": "抢收中"
+  }
+}

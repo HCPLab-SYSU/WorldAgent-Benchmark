@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Actual cell of the pit below the crevasse",
+  "id": "rift_floor",
+  "kind": "graph",
+  "name": "Pit Below the Crevasse",
+  "parent_id": "echo_cave",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

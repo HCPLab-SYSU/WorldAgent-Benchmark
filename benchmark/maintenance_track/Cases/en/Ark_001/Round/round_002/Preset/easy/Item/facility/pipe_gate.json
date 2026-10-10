@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Existing pipeline gate to be inspected by the engineering team; no inspection conclusion is preset",
+  "holder": {
+    "id": "lg_pipeline",
+    "kind": "second_level_graph"
+  },
+  "id": "pipe_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "pipeline gate",
+  "properties": {
+    "name": "pipeline gate",
+    "purpose": "underground passage gate"
+  },
+  "state": {
+    "operational": true,
+    "status": "uninspected"
+  },
+  "type": "item_instance"
+}

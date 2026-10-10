@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "喷泉周围可停留的铺装地面。",
+  "id": "square_fountain_apron",
+  "kind": "graph",
+  "name": "喷泉南侧铺地",
+  "parent_id": "square_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

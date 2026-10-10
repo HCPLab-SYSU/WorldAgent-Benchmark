@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "住院病房空间，不预置更多病人。",
+  "id": "hospital_ward",
+  "kind": "graph",
+  "name": "住院病房",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

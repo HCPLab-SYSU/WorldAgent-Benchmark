@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Dispatch Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "dispatch_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "dispatcher",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Dispatch Clerk",
+  "properties": {
+    "name": "Dispatch Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

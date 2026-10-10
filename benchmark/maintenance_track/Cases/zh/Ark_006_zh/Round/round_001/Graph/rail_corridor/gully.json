@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gully",
+  "parent_id": "rail_corridor",
+  "name": "露天排水沟",
+  "description": "步道外侧的深沟，不可进入",
+  "q": 1,
+  "r": 2,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Order book",
+  "holder": {
+    "id": "merchant_steward",
+    "kind": "item"
+  },
+  "id": "order_book",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Order book",
+  "properties": {
+    "category": "record",
+    "name": "Order book",
+    "source_text": "This order is sixty bolts of silk, delivered in three batches of twenty bolts each."
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

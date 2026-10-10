@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Passable outer veranda south of the seedling receiving apron",
+  "id": "station_veranda",
+  "kind": "graph",
+  "name": "Seedling Outer Veranda",
+  "parent_id": "service",
+  "q": 5,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

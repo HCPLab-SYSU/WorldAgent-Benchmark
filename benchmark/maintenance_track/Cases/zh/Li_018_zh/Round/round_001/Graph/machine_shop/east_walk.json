@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_walk",
+  "parent_id": "machine_shop",
+  "name": "南廊东段",
+  "description": "配电室通往机床工位的步行廊",
+  "q": 2,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

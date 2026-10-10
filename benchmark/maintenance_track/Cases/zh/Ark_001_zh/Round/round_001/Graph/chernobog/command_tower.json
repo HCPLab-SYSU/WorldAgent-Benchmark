@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "城市指令与通讯核心建筑整体。",
+  "id": "command_tower",
+  "kind": "graph",
+  "name": "指挥塔",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "civic",
+  "type": "second_level_graph_meta"
+}

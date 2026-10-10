@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "timber merchant's receiving purse; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "timberseller",
+    "kind": "item"
+  },
+  "id": "timber_receipts",
+  "item_type_id": "money",
+  "kind": "item",
+  "name": "timber merchant's receiving purse",
+  "properties": {
+    "name": "timber merchant's receiving purse"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guard_post_b",
+  "item_type_id": "fixture",
+  "name": "侧方护岗",
+  "description": "侧方护岗；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "侧方护岗"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "guard_post_r"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "record book registering the circuit layout and synthesis",
+  "holder": {
+    "id": "formation_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "circuit_record",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Circuit Record",
+  "properties": {
+    "category": "Circuit Record",
+    "name": "Circuit Record"
+  },
+  "state": {
+    "archived": false,
+    "content": "unwritten record",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

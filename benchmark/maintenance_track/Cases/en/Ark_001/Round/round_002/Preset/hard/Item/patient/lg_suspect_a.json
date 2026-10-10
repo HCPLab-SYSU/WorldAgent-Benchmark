@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "one of the three attempting to slip in this round, with no screening conclusion yet; the actual test records the result",
+  "holder": {
+    "id": "lg_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_suspect_a",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "Suspect A at the north entrance",
+  "properties": {
+    "name": "Suspect A at the north entrance",
+    "role": "suspected city entrant"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "unassessed",
+    "screening": "untested"
+  },
+  "type": "item_instance"
+}

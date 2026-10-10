@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Establish inner and outer cordon layers at the discovered risk",
+  "id": "log_cordon",
+  "kind": "logic",
+  "name": "Establish isolation cordon",
+  "trigger_inputs": {
+    "cordon": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$cordon",
+    "target_kind": "item",
+    "value": "inner and outer cordon in effect"
+  }
+}

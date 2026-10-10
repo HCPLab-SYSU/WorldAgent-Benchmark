@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Actually inspect one pump strainer; this action only records the inspection, without cleaning or certifying other equipment",
+  "id": "inspect_strainer",
+  "kind": "logic",
+  "name": "Inspect the strainer",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The pump being inspected",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

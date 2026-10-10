@@ -1,0 +1,26 @@
+{
+  "description": "参谋把已经比对的地图残片拍照并保存图像；实际把本次内容写入记录。",
+  "id": "photograph_observation_map",
+  "kind": "logic",
+  "name": "地图拍照存档",
+  "trigger_inputs": {
+    "actor": {
+      "description": "参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "待拍照地图",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "map_photo",
+    "target_kind": "item",
+    "value": "地图照片已存档：三个制高点与观测标注清晰可见"
+  },
+  "asset_path": null
+}

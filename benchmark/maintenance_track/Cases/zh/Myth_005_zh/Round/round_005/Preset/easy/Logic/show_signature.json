@@ -1,0 +1,13 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "show_signature",
+  "name": "向本人出示原署名栏",
+  "description": "在同一原笺实际所在点向同场本人出示其指定原署名栏，隔透明外套可见；实际出示日志不代替本人回答、不改原物或外套，不产生持久写入。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际出示者"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "同一计划原笺"},
+    "viewer": {"value_type": "item_ref", "nullable": false, "description": "同场看本人署名栏的人"},
+    "section": {"value_type": "string", "nullable": false, "description": "本次可见的本人原署名栏"}
+  },
+  "write": null
+}

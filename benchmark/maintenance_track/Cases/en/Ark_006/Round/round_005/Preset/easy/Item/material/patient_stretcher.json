@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_supply.json",
+  "description": "Stretcher Pan has ready at hand, used to carry the injured riveter from the medical car into the clinic.",
+  "holder": {
+    "id": "pan",
+    "kind": "item"
+  },
+  "id": "patient_stretcher",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "transfer stretcher",
+  "properties": {
+    "purpose": "Stretcher Pan has ready at hand, used to carry the injured riveter from the medical car into the clinic."
+  },
+  "state": {
+    "consumed": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

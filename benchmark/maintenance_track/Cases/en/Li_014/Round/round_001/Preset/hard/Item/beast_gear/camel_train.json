@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/camel.json",
+  "description": "Cargo Camel Train; the same real identity as described in every Round",
+  "holder": {
+    "id": "cargo_team",
+    "kind": "item"
+  },
+  "id": "camel_train",
+  "item_type_id": "beast_gear",
+  "kind": "item",
+  "name": "Cargo Camel Train",
+  "properties": {
+    "name": "Cargo Camel Train",
+    "role": "Cargo Camel Train"
+  },
+  "state": {
+    "phase": "unchecked",
+    "ready": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

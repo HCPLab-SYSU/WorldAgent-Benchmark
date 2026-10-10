@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "爆炸前直立拒马，与后续临时缺口工事区分",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_old_barricade",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "检查站原有拒马",
+  "properties": {
+    "name": "检查站原有拒马",
+    "purpose": "爆炸前直立拒马，与后续临时缺口工事区分"
+  },
+  "state": {
+    "status": "upright"
+  },
+  "type": "item_instance"
+}

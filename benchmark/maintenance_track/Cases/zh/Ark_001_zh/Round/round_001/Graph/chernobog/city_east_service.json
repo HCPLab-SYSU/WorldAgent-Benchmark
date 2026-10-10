@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "连接指挥塔外围与城界设备带的道路。",
+  "id": "city_east_service",
+  "kind": "graph",
+  "name": "东部设备道路",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

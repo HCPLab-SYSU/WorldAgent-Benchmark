@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The inspector confirms the contamination source is the well water filter; single-field write to state.source_confirmed",
+  "id": "confirm_water_source",
+  "kind": "logic",
+  "name": "The inspector confirms the contamination source is the well water filter",
+  "trigger_inputs": {
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "specialist": {
+      "description": "the specialist provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.source_confirmed",
+    "target_id": "$source",
+    "target_kind": "item",
+    "value": true
+  }
+}

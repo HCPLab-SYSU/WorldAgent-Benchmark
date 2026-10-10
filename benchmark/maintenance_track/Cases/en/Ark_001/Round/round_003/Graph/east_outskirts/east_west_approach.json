@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A dirt apron beside the road in the outskirts after leaving the city, without creating another city gate.",
+  "id": "east_west_approach",
+  "kind": "graph",
+  "name": "Dirt apron beside the outbound road",
+  "parent_id": "east_outskirts",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "owner",
+  "item_type_id": "person",
+  "name": "织坊主",
+  "description": "织坊主",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop_gate"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "织坊主",
+    "category": "person"
+  },
+  "state": {
+    "activity": "空闲"
+  }
+}

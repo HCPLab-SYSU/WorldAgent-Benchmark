@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Steep slope north of the north camp, bounding the activity area",
+  "id": "north_cliff",
+  "kind": "graph",
+  "name": "North Bank Slope Boundary",
+  "parent_id": "grey_ford",
+  "q": -2,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

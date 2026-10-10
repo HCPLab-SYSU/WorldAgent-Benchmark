@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "quiet_room",
+  "item_type_id": "facility",
+  "name": "静室",
+  "description": "静室；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "静室"
+  },
+  "state": {
+    "phase": "dirty",
+    "water_light": false,
+    "wood_light": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cave_dwelling"
+  }
+}

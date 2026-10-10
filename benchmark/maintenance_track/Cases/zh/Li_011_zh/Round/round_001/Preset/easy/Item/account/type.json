@@ -1,0 +1,50 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "account",
+  "description": "织坊大单中已由GT声明的银册原物",
+  "asset_path": "Assets/objects/Li/document.json",
+  "name": "银册原物",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保留定金和尾款的累计登记"
+    },
+    "deposit_received": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "定金是否实际收妥"
+    },
+    "tail_received": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "尾款是否实际收妥"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "银册原本是否正式归档"
+    }
+  }
+}

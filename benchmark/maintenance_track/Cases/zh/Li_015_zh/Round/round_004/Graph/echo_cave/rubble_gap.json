@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rubble_gap",
+  "parent_id": "echo_cave",
+  "name": "乱石堵段",
+  "description": "乱石堵段的真实地块",
+  "q": -2,
+  "r": -1,
+  "terrain": "rubble",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/rubble.json"
+}

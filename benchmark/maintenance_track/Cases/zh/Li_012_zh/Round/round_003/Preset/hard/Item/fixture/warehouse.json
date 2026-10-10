@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "warehouse",
+  "item_type_id": "fixture",
+  "name": "货栈设施",
+  "description": "货栈设施；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "货栈设施"
+  },
+  "state": {
+    "phase": "unfinished",
+    "capacity": 30
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "storehouse"
+  },
+  "asset_path": "Assets/objects/Li/crate.json"
+}

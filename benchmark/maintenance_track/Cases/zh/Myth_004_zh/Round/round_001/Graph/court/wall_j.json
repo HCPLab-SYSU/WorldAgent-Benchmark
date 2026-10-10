@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wall_j",
+  "parent_id": "court",
+  "name": "东南围界二",
+  "description": "固定玻璃围界，不是步行地面",
+  "q": 2,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

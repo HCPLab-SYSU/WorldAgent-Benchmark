@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "warehouse_wall",
+  "parent_id": "oasis_green",
+  "name": "库房外墙",
+  "description": "库房外墙的真实空间地块",
+  "q": 6,
+  "r": 1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

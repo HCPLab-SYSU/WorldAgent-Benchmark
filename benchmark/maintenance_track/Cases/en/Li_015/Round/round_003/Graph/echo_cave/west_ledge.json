@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the crevasse west bank",
+  "id": "west_ledge",
+  "kind": "graph",
+  "name": "Crevasse West Bank",
+  "parent_id": "echo_cave",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

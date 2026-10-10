@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Fixed glass perimeter; not walking ground",
+  "id": "wall_k",
+  "kind": "graph",
+  "name": "East Boundary 1",
+  "parent_id": "court",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

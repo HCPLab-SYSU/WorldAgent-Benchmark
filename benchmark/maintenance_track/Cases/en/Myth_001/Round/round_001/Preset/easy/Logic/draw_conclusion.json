@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Draw one explicit inference from published evidence and write it into a separate conclusion field. One trigger completes only this action; it does not automatically satisfy prerequisites or follow-ups, and new text must not stand in for an investigation that has not happened.",
+  "id": "draw_conclusion",
+  "kind": "logic",
+  "name": "Draw one explicit inference from published evidence and write it into a separate conclusion field",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "result": {
+      "description": "the result of this action; the list must retain earlier entries and append only this one",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "subject": {
+      "description": "the actual observed object or explicit basis of this action; describes only this atomic behavior",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "the sole write target of this semantic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.conclusion",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$result"
+  }
+}

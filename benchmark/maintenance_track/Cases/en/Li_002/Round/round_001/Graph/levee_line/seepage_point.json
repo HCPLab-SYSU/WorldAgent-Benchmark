@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the seepage group boiling sand and water at the back slope toe",
+  "id": "seepage_point",
+  "kind": "graph",
+  "name": "seepage point",
+  "parent_id": "levee_line",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

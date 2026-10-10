@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_boat.json",
+  "description": "The same evacuation boat at its berth inside the West Gate, with two control levers aboard connected to the East and West Gates respectively",
+  "holder": {
+    "id": "wharf",
+    "kind": "second_level_graph"
+  },
+  "id": "evac_boat",
+  "item_type_id": "boat",
+  "kind": "item",
+  "name": "Evacuation boat",
+  "properties": {
+    "gate_controls": [
+      "west_gate",
+      "east_gate"
+    ],
+    "role": "The same evacuation boat at its berth inside the West Gate"
+  },
+  "state": {
+    "gangway": false,
+    "moored": false,
+    "mooring_verified": false
+  },
+  "type": "item_instance"
+}

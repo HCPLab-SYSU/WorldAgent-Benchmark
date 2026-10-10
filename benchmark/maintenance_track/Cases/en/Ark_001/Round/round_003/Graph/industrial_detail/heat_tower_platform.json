@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The outer maintenance platform of the heat exhaust tower; no new observation conclusions are added.",
+  "id": "heat_tower_platform",
+  "kind": "graph",
+  "name": "Heat exhaust tower outer platform",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

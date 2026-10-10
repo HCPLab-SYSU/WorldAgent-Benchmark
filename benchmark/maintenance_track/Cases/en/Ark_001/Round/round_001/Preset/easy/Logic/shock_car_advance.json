@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "description": "The Reunion assault squad advances segment by segment from the North Gate direction; in this instance it drives from the north sidewalk adjacency to the intersection of the checkpoint and Central Avenue; the earlier route requires a separate actual holder trigger and does not teleport across blocks.",
+  "id": "shock_car_advance",
+  "kind": "logic",
+  "name": "Assault squad truck drives toward the intersection",
+  "trigger_inputs": {
+    "car": {
+      "description": "The modified truck that actually moved",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$car",
+    "target_kind": "item",
+    "value": {
+      "id": "street_junction",
+      "kind": "second_level_graph"
+    }
+  }
+}

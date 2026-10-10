@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Storage space inside the isolation area; masks or reagents are not pre-stocked or distributed.",
+  "id": "lg_quarantine_store",
+  "kind": "graph",
+  "name": "Isolation area interior supply room",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

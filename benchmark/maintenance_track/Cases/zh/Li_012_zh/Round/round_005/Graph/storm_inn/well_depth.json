@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "well_depth",
+  "parent_id": "storm_inn",
+  "name": "井筒不可落脚",
+  "description": "井筒不可落脚；实物在本格定位",
+  "q": 7,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

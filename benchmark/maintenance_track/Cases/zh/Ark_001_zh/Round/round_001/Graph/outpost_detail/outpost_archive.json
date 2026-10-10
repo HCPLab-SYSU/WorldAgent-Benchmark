@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "前哨的常规资料空间，不新增关键情报对象。",
+  "id": "outpost_archive",
+  "kind": "graph",
+  "name": "指挥资料间",
+  "parent_id": "outpost_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

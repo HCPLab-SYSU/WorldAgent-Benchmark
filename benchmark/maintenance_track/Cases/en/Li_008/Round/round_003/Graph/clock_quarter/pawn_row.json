@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "actual space cell of the Pawnshop Row",
+  "id": "pawn_row",
+  "kind": "graph",
+  "name": "Pawnshop Row",
+  "parent_id": "clock_quarter",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fire_station",
+  "parent_id": "old_lane",
+  "name": "消防站",
+  "description": "增援出动前待命处",
+  "q": 6,
+  "r": 0,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

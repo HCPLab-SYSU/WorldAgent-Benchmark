@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "hospital-delivery receiving end at this case's geographic boundary",
+  "id": "hospital_gate",
+  "kind": "graph",
+  "name": "Hospital Gate",
+  "parent_id": "portal_camp",
+  "q": -4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

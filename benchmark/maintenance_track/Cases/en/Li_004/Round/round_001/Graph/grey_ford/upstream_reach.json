@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "North bank high ground, not to be mistaken for a fordable water cell",
+  "id": "upstream_reach",
+  "kind": "graph",
+  "name": "Upstream Assembly Point",
+  "parent_id": "grey_ford",
+  "q": -5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

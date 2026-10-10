@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Collect one water sample after water source treatment is complete; single-field write to state.collected",
+  "id": "collect_sample",
+  "kind": "logic",
+  "name": "Collect one water sample after water source treatment is complete",
+  "trigger_inputs": {
+    "sample": {
+      "description": "the sample provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sampler": {
+      "description": "the sampler provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.collected",
+    "target_id": "$sample",
+    "target_kind": "item",
+    "value": true
+  }
+}

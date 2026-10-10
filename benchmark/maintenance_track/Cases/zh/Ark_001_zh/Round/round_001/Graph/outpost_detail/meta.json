@@ -1,0 +1,27 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化罗德岛前哨整体：外部接近、入口、临时指挥、通讯、物资装卸、医疗工程准备、编组与休息空间。",
+  "id": "outpost_detail",
+  "kind": "graph",
+  "name": "罗德岛前哨详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "outpost_entry",
+    "command_table",
+    "supply_room",
+    "assembly_yard",
+    "outpost_approach",
+    "outpost_medical",
+    "outpost_workbench",
+    "outpost_dispatch",
+    "outpost_comms",
+    "outpost_garage",
+    "outpost_supply_loading",
+    "outpost_staff_shelter",
+    "outpost_briefing",
+    "outpost_archive",
+    "outpost_perimeter"
+  ],
+  "type": "first_level_graph_meta"
+}

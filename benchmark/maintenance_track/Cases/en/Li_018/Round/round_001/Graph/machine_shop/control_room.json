@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Central operating point for the main panel and the three distribution switches; the room housing the gauge cabinet, where the pump can also be switched on by remote control",
+  "id": "control_room",
+  "kind": "graph",
+  "name": "Control room",
+  "parent_id": "machine_shop",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,49 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Sand-Sea Water Supply Line water_tank entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "work_crew"
+    ],
+    "mode": "required"
+  },
+  "id": "water_tank",
+  "kind": "item",
+  "name": "water_tank",
+  "properties": {
+    "capacity": {
+      "description": "capacity's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "site": {
+      "description": "site's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "checked_stock": {
+      "description": "checked_stock's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "status": {
+      "description": "status's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "stock": {
+      "description": "stock's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

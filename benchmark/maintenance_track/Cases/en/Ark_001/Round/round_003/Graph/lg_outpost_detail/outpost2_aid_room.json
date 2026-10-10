@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "First-aid preparation space attached to the duty area, not a substitute for the screening point or the isolation area in the old warehouse.",
+  "id": "outpost2_aid_room",
+  "kind": "graph",
+  "name": "Checkpoint first-aid preparation room",
+  "parent_id": "lg_outpost_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

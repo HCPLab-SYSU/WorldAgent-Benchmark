@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "护士长呼叫血库准备救治所需血液",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "blood_request",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "护士长备血请求",
+  "properties": {
+    "content": "护士长呼叫血库准备救治所需血液",
+    "name": "护士长备血请求"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

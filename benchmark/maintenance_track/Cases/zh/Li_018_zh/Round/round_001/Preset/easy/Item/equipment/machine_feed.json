@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "机床区的供电回路",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "machine_feed",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "机床回路",
+  "properties": {
+    "name": "机床回路"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Window position used by the sniper to occupy and blockade the corridor.",
+  "id": "clock_window_a",
+  "kind": "graph",
+  "name": "clock tower first firing window",
+  "parent_id": "street_detail",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "window",
+  "type": "second_level_graph_meta"
+}

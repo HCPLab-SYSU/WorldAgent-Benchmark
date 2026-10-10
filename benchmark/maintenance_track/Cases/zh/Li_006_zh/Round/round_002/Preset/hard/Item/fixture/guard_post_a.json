@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guard_post_a",
+  "item_type_id": "fixture",
+  "name": "风口护岗",
+  "description": "风口护岗；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "风口护岗"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wind_gap"
+  }
+}

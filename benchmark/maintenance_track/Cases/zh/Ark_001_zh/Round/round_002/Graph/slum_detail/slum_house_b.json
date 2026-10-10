@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "另一可进入住户；用于表达逐户行动，不把两户数目变成隐藏评分要求。",
+  "id": "slum_house_b",
+  "kind": "graph",
+  "name": "搜查住宅乙",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "representative_house"
+  ],
+  "terrain": "residence",
+  "type": "second_level_graph_meta"
+}

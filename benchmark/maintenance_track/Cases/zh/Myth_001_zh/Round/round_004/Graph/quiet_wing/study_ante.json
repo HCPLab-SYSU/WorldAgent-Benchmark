@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "study_ante",
+  "parent_id": "quiet_wing",
+  "name": "书房门厅",
+  "description": "询问时关闭两侧门的隔声缓冲间",
+  "q": 0,
+  "r": -2,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

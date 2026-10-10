@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "第一辆尾车，横置后堵塞机动车车流",
+  "holder": {
+    "id": "street_south",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_tail_truck_a",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "末尾卡车甲",
+  "properties": {
+    "kind": "第一辆尾车，横置后堵塞机动车车流",
+    "name": "末尾卡车甲"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

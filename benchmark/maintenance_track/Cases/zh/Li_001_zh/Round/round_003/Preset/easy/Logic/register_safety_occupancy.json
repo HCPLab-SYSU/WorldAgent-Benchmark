@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把安全区存放数量写入容纳账；单项写入 state.counted_snapshot",
+  "id": "register_safety_occupancy",
+  "kind": "logic",
+  "name": "清点安全区",
+  "trigger_inputs": {
+    "counted_snapshot": {
+      "description": "本次已到场后点名所得的独立快照人数；不随 holder 移动自动更新",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "site": {
+      "description": "触发时提供的 site",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.counted_snapshot",
+    "target_id": "$site",
+    "target_kind": "item",
+    "value": "$counted_snapshot"
+  }
+}

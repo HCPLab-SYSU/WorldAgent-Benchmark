@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Manually switch the turnout; this action only completes this direct state change and does not automatically perform any other action.",
+  "id": "set_turnout",
+  "kind": "logic",
+  "name": "Manually switch the turnout",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "direction": {
+      "description": "this turnout direction",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.direction",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$direction"
+  }
+}

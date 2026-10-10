@@ -1,0 +1,41 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_view",
+  "name": "留下独立视点观察",
+  "description": "由一名观察者从一个明确视点观察指定实际对象，在独立观察纸记录本次所见；不借用另一人的观察来填补本视点盲区，不作历史责任推断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "observer": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立观察者"
+    },
+    "viewpoint": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "实际观察视点"
+    },
+    "subjects": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次观察涉及的实际对象"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次独立观察纸"
+    },
+    "observation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该视点实际可见的现象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.content",
+    "value": "$observation"
+  }
+}

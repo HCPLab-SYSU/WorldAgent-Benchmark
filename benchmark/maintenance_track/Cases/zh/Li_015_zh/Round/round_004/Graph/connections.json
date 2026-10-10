@@ -1,0 +1,59 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "echo_cave_graph",
+  "connections": {
+    "west_ledge_vent_lane": {
+      "id": "west_ledge_vent_lane",
+      "a_id": "west_ledge",
+      "b_id": "vent_lane",
+      "form": "path",
+      "name": "west_ledge 至 vent_lane",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vent_lane_air_vent": {
+      "id": "vent_lane_air_vent",
+      "a_id": "vent_lane",
+      "b_id": "air_vent",
+      "form": "path",
+      "name": "vent_lane 至 air_vent",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "air_vent_rubble_gap": {
+      "id": "air_vent_rubble_gap",
+      "a_id": "air_vent",
+      "b_id": "rubble_gap",
+      "form": "path",
+      "name": "air_vent 至 rubble_gap",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "air_vent_alcove_entry": {
+      "id": "air_vent_alcove_entry",
+      "a_id": "air_vent",
+      "b_id": "alcove_entry",
+      "form": "path",
+      "name": "air_vent 至 alcove_entry",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

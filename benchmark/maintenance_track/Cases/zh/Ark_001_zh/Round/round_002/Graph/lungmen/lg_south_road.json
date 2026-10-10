@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "联络处以南的城区道路。",
+  "id": "lg_south_road",
+  "kind": "graph",
+  "name": "南侧公共服务路",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

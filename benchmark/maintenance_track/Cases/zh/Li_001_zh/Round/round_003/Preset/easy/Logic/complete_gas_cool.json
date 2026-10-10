@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "complete_gas_cool",
+  "name": "完成煤气罐降温",
+  "description": "救火队完成对已经降温中的煤气罐冷却，温度转为安全",
+  "asset_path": null,
+  "trigger_inputs": {
+    "gas": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$gas",
+    "path": "state.status",
+    "value": "安全温度"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shore_walk",
+  "parent_id": "river_bend",
+  "name": "西岸连续步道",
+  "description": "普通连续通行地块",
+  "q": -2,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

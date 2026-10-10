@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "山脊后方的林带，不预置追踪发现。",
+  "id": "east_north_grove",
+  "kind": "graph",
+  "name": "北部稀疏林带",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

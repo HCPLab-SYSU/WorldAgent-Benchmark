@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually warp the in-place pirn silk of this batch into beams; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "warp_silk",
+  "kind": "logic",
+  "name": "Actually warp the in-place pirn silk of this batch into beams",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.process",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "Warping complete"
+  }
+}

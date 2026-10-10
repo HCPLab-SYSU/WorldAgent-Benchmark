@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "hall opening banquet",
+  "holder": {
+    "id": "hall_front",
+    "kind": "second_level_graph"
+  },
+  "id": "banquet_setting",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "hall opening banquet",
+  "properties": {
+    "name": "hall opening banquet"
+  },
+  "state": {
+    "status": "awaiting the banquet"
+  },
+  "type": "item_instance"
+}

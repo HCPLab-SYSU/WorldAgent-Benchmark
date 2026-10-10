@@ -1,0 +1,428 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A025",
+          "description": "Assistant Officer"
+        },
+        "assistant_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A052",
+          "description": "Assistant Roster Copy"
+        },
+        "assistant_roster_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Assistant Roster Original"
+        },
+        "back_lock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A039",
+          "description": "Back Lock and Bolt"
+        },
+        "back_seal": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A037",
+          "description": "Back Door Seal"
+        },
+        "bond_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A042",
+          "description": "Bond Letter"
+        },
+        "cargo_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "Cargo Ledger"
+        },
+        "cargo_owner": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A023",
+          "description": "Cargo Owner"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A026",
+          "description": "Tally Clerk"
+        },
+        "crane_testimony": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A044",
+          "description": "Crane Worker First Testimony"
+        },
+        "crane_worker": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Crane Worker"
+        },
+        "duty_roster_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A054",
+          "description": "Crane Initial Verification Copy"
+        },
+        "duty_roster_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A053",
+          "description": "Crane Duty Roster Original"
+        },
+        "evidence_bag": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A047",
+          "description": "Original Sealed Trace Sample Bag"
+        },
+        "evidence_cabinet": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A048",
+          "description": "Evidence Cabinet"
+        },
+        "ferryman": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A029",
+          "description": "Ferryman"
+        },
+        "ferryman_testimony": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A045",
+          "description": "Ferryman First Testimony"
+        },
+        "fish_vendor": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A031",
+          "description": "Fish Vendor"
+        },
+        "front_lock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A038",
+          "description": "Front Door Lock"
+        },
+        "inspection_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A040",
+          "description": "Cumulative Inspection Register"
+        },
+        "officer": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A024",
+          "description": "Lead Officer"
+        },
+        "patrol": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A027",
+          "description": "Patrol Witness"
+        },
+        "patrol_testimony": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A043",
+          "description": "Patrol First Testimony"
+        },
+        "remaining_chests": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A033",
+          "description": "Nine Chests Originally in the Warehouse"
+        },
+        "report_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A035",
+          "description": "Report Register"
+        },
+        "seal_notice": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A041",
+          "description": "Sealing Notice Original"
+        },
+        "seal_strip": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A036",
+          "description": "Front Door Seal"
+        },
+        "tide_gauge": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "Tide Record Copy"
+        },
+        "tide_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A049",
+          "description": "Tide Gauge Original Record"
+        },
+        "verdict_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A046",
+          "description": "Assessment Register"
+        },
+        "warehouse": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Warehouse Custody Facility"
+        },
+        "watchman": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A030",
+          "description": "Watchman"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "cart_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A065",
+          "description": "Cart Copy"
+        },
+        "cart_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A064",
+          "description": "Cart Original Register"
+        },
+        "cart_tracks": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A071",
+          "description": "Cart Rut Site"
+        },
+        "crane_identification": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A067",
+          "description": "Crane Worker Identification Record"
+        },
+        "crane_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Crane Ledger Copy"
+        },
+        "crane_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A058",
+          "description": "Crane Ledger Original"
+        },
+        "drum_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A060",
+          "description": "Drum Original Register"
+        },
+        "drum_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A061",
+          "description": "Drum Copy"
+        },
+        "ferry_logbook": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A057",
+          "description": "Ferry Schedule Copy"
+        },
+        "ferry_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A056",
+          "description": "Ferry Schedule Original Book"
+        },
+        "gate_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A063",
+          "description": "Street Gate Copy"
+        },
+        "gate_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A062",
+          "description": "Street Gate Original Record"
+        },
+        "key_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A068",
+          "description": "Key Original Register"
+        },
+        "key_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A070",
+          "description": "Key Verification Copy"
+        },
+        "night_watch_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A076",
+          "description": "Night Watch Post Log"
+        },
+        "patrol_identification": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "Patrol Identification Record"
+        },
+        "remaining_key": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A069",
+          "description": "Original Key Left at the Tally Office"
+        },
+        "riverbank_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A072",
+          "description": "Riverbank Inspection Register"
+        },
+        "rope_compare": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "Rope Comparison Register"
+        },
+        "rope_sample": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A073",
+          "description": "Rope Sample"
+        },
+        "suspect_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A075",
+          "description": "Suspect Register"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "authorization_decree": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A093",
+          "description": "Authorization Approval Original"
+        },
+        "contradiction_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A090",
+          "description": "Statement Contradiction Register"
+        },
+        "hideout_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "Hiding Clue Map"
+        },
+        "hiding_trace": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A097",
+          "description": "Chest Storage Clue Site"
+        },
+        "key_closet_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A084",
+          "description": "Key Cabinet Loan Original Register"
+        },
+        "key_closet_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A085",
+          "description": "Key Cabinet Copy"
+        },
+        "key_keeper": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A088",
+          "description": "Key Keeper"
+        },
+        "magistrate": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A094",
+          "description": "Approving Magistrate"
+        },
+        "pawn_original": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A086",
+          "description": "Lending Shop Original Signed Slip"
+        },
+        "pawn_pledge": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A087",
+          "description": "Signed Slip Investigation Copy"
+        },
+        "rewalk_timer": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A089",
+          "description": "Re-walk Timing Register"
+        },
+        "search_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A095",
+          "description": "Search Inspection Register"
+        },
+        "search_request": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A092",
+          "description": "Search Request Original"
+        },
+        "summons_ticket": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A091",
+          "description": "Original Summons Ticket"
+        },
+        "water_trace": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A096",
+          "description": "Inner Water Trace Site"
+        },
+        "watermark_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A099",
+          "description": "Water Trace Comparison Register"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "aid_investigation": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A115",
+          "description": "Accomplice Investigation Register"
+        },
+        "archive_cabinet": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A119",
+          "description": "Archive Cabinet"
+        },
+        "case_file": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A118",
+          "description": "Case File Original"
+        },
+        "chest_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A109",
+          "description": "Chest Recovery Seal Verification Register"
+        },
+        "confession_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A112",
+          "description": "Formal Testimony Register"
+        },
+        "curfew_board": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A116",
+          "description": "Current Curfew Notice"
+        },
+        "curfew_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A117",
+          "description": "Current Curfew Adjustment Copy"
+        },
+        "fineness_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A113",
+          "description": "Fineness and Stamp Review Register"
+        },
+        "gaol": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A111",
+          "description": "Gaol Inner Room Facility"
+        },
+        "handover_receipt": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A114",
+          "description": "Chest Handover and Warehouse Return Record"
+        },
+        "mud_shack": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A110",
+          "description": "Mudflat Hidden Shed"
+        },
+        "silver_chest": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A108",
+          "description": "Original Missing Official Silver Chest"
+        }
+      }
+    }
+  },
+  "title": "Li_008: Tide Night Warehouse Mystery"
+}

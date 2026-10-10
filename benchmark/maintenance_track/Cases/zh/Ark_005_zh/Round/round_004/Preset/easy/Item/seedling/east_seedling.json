@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "east_seedling",
+  "item_type_id": "seedling",
+  "name": "东组幼苗",
+  "description": "原东盘对应的独立幼苗组，记录可用尚不表示已萌发",
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+  "properties": {
+    "source_tray": "east_tray"
+  },
+  "state": {
+    "emerged": false,
+    "health": "unknown",
+    "source_verified": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "east_tray"
+  }
+}

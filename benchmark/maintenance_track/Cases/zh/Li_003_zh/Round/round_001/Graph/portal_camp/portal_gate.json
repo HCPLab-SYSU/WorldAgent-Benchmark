@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "portal_gate",
+  "parent_id": "portal_camp",
+  "name": "洞口",
+  "description": "隧道洞口与进洞卡口",
+  "q": 0,
+  "r": 0,
+  "terrain": "mountain",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

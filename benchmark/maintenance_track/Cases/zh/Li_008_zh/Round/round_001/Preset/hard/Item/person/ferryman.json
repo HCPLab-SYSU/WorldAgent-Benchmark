@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ferryman",
+  "item_type_id": "person",
+  "name": "渡船家证人",
+  "description": "渡船家证人；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "渡船家证人"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "berth_row"
+  }
+}

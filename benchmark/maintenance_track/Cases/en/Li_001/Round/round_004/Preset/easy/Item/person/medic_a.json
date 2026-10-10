@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Medic A; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "aid_point",
+    "kind": "second_level_graph"
+  },
+  "id": "medic_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Medic A",
+  "properties": {
+    "name": "Medic A",
+    "role": "Medic A"
+  },
+  "state": {
+    "status": "ready to receive"
+  },
+  "type": "item_instance"
+}

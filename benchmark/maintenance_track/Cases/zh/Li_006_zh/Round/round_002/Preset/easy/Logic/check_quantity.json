@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "check_quantity",
+  "name": "现场点验一库存并记最近点数",
+  "description": "现场点验一库存并记最近点数；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一目标"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次单字段新值"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.checked",
+    "value": "$value"
+  },
+  "asset_path": null
+}

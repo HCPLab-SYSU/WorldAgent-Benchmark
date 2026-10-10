@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Physically check a stock and record the latest count; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "check_quantity",
+  "kind": "logic",
+  "name": "Physically check a stock and record the latest count",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual agent",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the single target",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the new value of this single field",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.checked",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

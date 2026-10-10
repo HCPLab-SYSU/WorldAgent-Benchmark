@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "medic_tent",
+  "parent_id": "grain_depot",
+  "name": "军医帐地",
+  "description": "军医帐地的实际空间地块",
+  "q": 2,
+  "r": 1,
+  "terrain": "clinic",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/clinic.json"
+}

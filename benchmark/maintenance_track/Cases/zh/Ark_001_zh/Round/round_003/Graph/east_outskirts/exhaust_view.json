@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "半张地图圈出的观测点之一，可直视 heat_tower；视线不是可通行 Connection。",
+  "id": "exhaust_view",
+  "kind": "graph",
+  "name": "第一城郊制高点",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sightline:heat_tower"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

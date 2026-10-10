@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "破去石障用的一次性符箓",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "ward_talisman",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "避障符",
+  "properties": {
+    "name": "避障符"
+  },
+  "state": {
+    "amount": 1,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

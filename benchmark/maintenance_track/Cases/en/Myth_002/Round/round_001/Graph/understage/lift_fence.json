@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/void.json",
+  "description": "no traversable floor; personnel cannot cross the shaft opening",
+  "id": "lift_fence",
+  "kind": "graph",
+  "name": "lift-shaft railing",
+  "parent_id": "understage",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "void",
+  "type": "second_level_graph_meta"
+}

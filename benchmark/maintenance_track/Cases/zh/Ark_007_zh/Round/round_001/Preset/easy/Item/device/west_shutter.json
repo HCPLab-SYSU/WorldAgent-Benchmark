@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_shutter",
+  "item_type_id": "device",
+  "name": "西百叶窗",
+  "description": "机房西侧独立百叶窗，初始打开",
+  "asset_path": "Assets/objects/Ark/archive_shutter.json",
+  "properties": {
+    "purpose": "机房西侧独立百叶窗，初始打开"
+  },
+  "state": {
+    "power": "off",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop"
+  }
+}

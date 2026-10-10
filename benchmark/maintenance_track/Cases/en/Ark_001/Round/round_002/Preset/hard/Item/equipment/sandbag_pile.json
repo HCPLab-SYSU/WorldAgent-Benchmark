@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "Sandbags at the alley entrance that Reunion remnants have not finished deploying; not for sealing the cellar door",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "sandbag_pile",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "alley entrance sandbags",
+  "properties": {
+    "function": "alley entrance seal",
+    "name": "alley entrance sandbags"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

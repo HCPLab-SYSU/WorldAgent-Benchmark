@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water",
+  "item_type_id": "stock",
+  "name": "两人自带饮水",
+  "description": "两人自带饮水；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "两人自带饮水"
+  },
+  "state": {
+    "quantity": 6
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

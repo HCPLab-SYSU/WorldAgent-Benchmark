@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After picking up the communicator, the Doctor connected to Rhodes Island's mothership encrypted channel, actually changing the communicator from not connected to connected; the encryption capability is indicated by the device property and secured status; this does not substitute for sending material.",
+  "id": "ark3_connect_encrypted_channel",
+  "kind": "logic",
+  "name": "connect to the mothership encrypted channel",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": true
+  }
+}

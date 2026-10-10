@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+  "description": "Fixed in the lighthouse cell beside the hospital floating dock, used to prepare boat reception and show the pilot light, serving the adjacent hospital floating dock",
+  "holder": {
+    "id": "lighthouse",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_dock_signal",
+  "item_type_id": "dock_signal",
+  "kind": "item",
+  "name": "Hospital floating-dock pilot-signal facility",
+  "properties": {
+    "role": "Hospital floating-dock boat-reception preparation and pilotage"
+  },
+  "state": {
+    "guidance_light": false,
+    "receiving_prepared": false
+  },
+  "type": "item_instance"
+}

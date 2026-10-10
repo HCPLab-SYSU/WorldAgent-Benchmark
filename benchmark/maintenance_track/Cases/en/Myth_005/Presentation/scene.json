@@ -1,0 +1,226 @@
+{
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A005",
+          "description": "Qiao Jian"
+        },
+        "conductor": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A006",
+          "description": "Sang Ning"
+        },
+        "devices": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A003",
+          "description": "Independent device category"
+        },
+        "evidence": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A002",
+          "description": "Original evidence carrier category"
+        },
+        "exterior_seals": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A012",
+          "description": "Original platform sealing record"
+        },
+        "first_record": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A011",
+          "description": "Advance investigation record"
+        },
+        "gu": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A007",
+          "description": "Gu Lan"
+        },
+        "investigator": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A004",
+          "description": "Cheng Shuang"
+        },
+        "people": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A001",
+          "description": "Independent person category"
+        },
+        "scene_door": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A010",
+          "description": "Original compartment seal door"
+        },
+        "wen": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A009",
+          "description": "Wen Zhou"
+        },
+        "zhou": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A008",
+          "description": "Zhou Ting"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "engineer": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A021",
+          "description": "Du Heng"
+        },
+        "rail_time": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A023",
+          "description": "Railway time-calibration tape"
+        },
+        "salon_film": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A022",
+          "description": "Original salon film"
+        },
+        "station_reply": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A025",
+          "description": "Receipt carrier"
+        },
+        "viewer": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A024",
+          "description": "Original reel viewer"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "alarm_rig": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A027",
+          "description": "Alarm test contact"
+        },
+        "alarm_strip": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A029",
+          "description": "Original alarm strip"
+        },
+        "key_b": {
+          "asset_path": "Assets/objects/Myth/key.json",
+          "availability_id": "A032",
+          "description": "Original key B"
+        },
+        "key_receipt": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A033",
+          "description": "Original key receipt"
+        },
+        "lock_rig": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A028",
+          "description": "Door-lock no-load fixture"
+        },
+        "lock_strip": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A030",
+          "description": "Original door-lock strip"
+        },
+        "mechanism": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A031",
+          "description": "Original car structure diagram"
+        },
+        "travel_timer": {
+          "asset_path": "Assets/objects/Myth/clock.json",
+          "availability_id": "A036",
+          "description": "Portable distance meter"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "gu_card": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A039",
+          "description": "Original Gu Lan card"
+        },
+        "plan_note": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A042",
+          "description": "Original plan note"
+        },
+        "post_register": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A038",
+          "description": "Original mailing register"
+        },
+        "typing_ribbon": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A037",
+          "description": "Original typewriter ribbon"
+        },
+        "wen_card": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A041",
+          "description": "Original Wen Zhou card"
+        },
+        "zhou_card": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A040",
+          "description": "Original Zhou Ting card"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "clasp": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A045",
+          "description": "Original scene button"
+        },
+        "corridor_film": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A044",
+          "description": "Original corridor film"
+        },
+        "glove_mark": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A049",
+          "description": "Signed-out glove and broken-tooth evidence"
+        },
+        "role_board": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A048",
+          "description": "Three-person responsibility record board"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "evidence_cabinet": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A054",
+          "description": "Handover storage cabinet"
+        },
+        "handover": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A058",
+          "description": "Handover register"
+        },
+        "responsibility": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A053",
+          "description": "Responsibility accounting board"
+        },
+        "timeline": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A052",
+          "description": "Evidence timeline board"
+        }
+      }
+    }
+  },
+  "title": "Shared Testimony on the Snowbound Train"
+}

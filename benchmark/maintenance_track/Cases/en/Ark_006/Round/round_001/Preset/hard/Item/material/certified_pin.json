@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_pin.json",
+  "description": "the only original certified pin in the warehouse that fits the coupler",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "certified_pin",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "certified coupling pin",
+  "properties": {
+    "purpose": "the only original certified pin in the warehouse that fits the coupler"
+  },
+  "state": {
+    "consumed": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

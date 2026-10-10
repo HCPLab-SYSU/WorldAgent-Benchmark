@@ -1,0 +1,852 @@
+{
+  "connections": {
+    "down_entry": {
+      "a_id": "handover_hall",
+      "b_id": "lower_entry",
+      "description": "From the surface handover hall through the down entry to the underground entry hall",
+      "form": "detail",
+      "id": "down_entry",
+      "name": "Lower Entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_001": {
+      "a_id": "lower_entry",
+      "b_id": "inspection_corridor",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_001",
+      "name": "Lower Entry Hall to North Inspection Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_002": {
+      "a_id": "inspection_corridor",
+      "b_id": "west_service_vestibule",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_002",
+      "name": "North Inspection Corridor to West Inspection Vestibule",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_003": {
+      "a_id": "west_service_vestibule",
+      "b_id": "observation_niche",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_003",
+      "name": "West Inspection Vestibule to Partition Observation Niche",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_004": {
+      "a_id": "observation_niche",
+      "b_id": "central_north",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_004",
+      "name": "Partition Observation Niche to North Section of Main Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_005": {
+      "a_id": "central_north",
+      "b_id": "sample_walk",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_005",
+      "name": "North Section of Main Corridor to East Bed Front Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_006": {
+      "a_id": "sample_walk",
+      "b_id": "lower_entry",
+      "description": "Loop between the north entry and the inspection passage",
+      "form": "door",
+      "id": "grow_006",
+      "name": "East Bed Front Walk to Lower Entry Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_007": {
+      "a_id": "inspection_corridor",
+      "b_id": "central_north",
+      "description": "Central main corridor connecting the east bed front walk",
+      "form": "door",
+      "id": "grow_007",
+      "name": "North Inspection Corridor to North Section of Main Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_008": {
+      "a_id": "central_north",
+      "b_id": "central_walk",
+      "description": "Central main corridor connecting the east bed front walk",
+      "form": "door",
+      "id": "grow_008",
+      "name": "North Section of Main Corridor to Central Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_009": {
+      "a_id": "central_walk",
+      "b_id": "clean_approach",
+      "description": "Central main corridor connecting the east bed front walk",
+      "form": "door",
+      "id": "grow_009",
+      "name": "Central Walk to Nursery Approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_010": {
+      "a_id": "clean_approach",
+      "b_id": "sample_walk",
+      "description": "Central main corridor connecting the east bed front walk",
+      "form": "door",
+      "id": "grow_010",
+      "name": "Nursery Approach to East Bed Front Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_011": {
+      "a_id": "lower_entry",
+      "b_id": "east_service_bay",
+      "description": "Equipment side path between the entry and the east bed",
+      "form": "door",
+      "id": "grow_011",
+      "name": "Lower Entry Hall to East Service Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_012": {
+      "a_id": "east_service_bay",
+      "b_id": "east_bed",
+      "description": "Equipment side path between the entry and the east bed",
+      "form": "door",
+      "id": "grow_012",
+      "name": "East Service Bay to East Old Bed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_013": {
+      "a_id": "east_bed",
+      "b_id": "sample_walk",
+      "description": "Equipment side path between the entry and the east bed",
+      "form": "door",
+      "id": "grow_013",
+      "name": "East Old Bed to East Bed Front Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_014": {
+      "a_id": "east_bed",
+      "b_id": "east_walk",
+      "description": "Doorway passage from the east bed to the nursery and its store",
+      "form": "door",
+      "id": "grow_014",
+      "name": "East Old Bed to East Inspection Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_015": {
+      "a_id": "east_walk",
+      "b_id": "nursery_store",
+      "description": "Doorway passage from the east bed to the nursery and its store",
+      "form": "door",
+      "id": "grow_015",
+      "name": "East Inspection Corridor to Nursery Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_016": {
+      "a_id": "nursery_store",
+      "b_id": "nursery",
+      "description": "Doorway passage from the east bed to the nursery and its store",
+      "form": "door",
+      "id": "grow_016",
+      "name": "Nursery Store to Nursery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_017": {
+      "a_id": "nursery",
+      "b_id": "east_bed",
+      "description": "Doorway passage from the east bed to the nursery and its store",
+      "form": "door",
+      "id": "grow_017",
+      "name": "Nursery to East Old Bed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_018": {
+      "a_id": "clean_approach",
+      "b_id": "nursery",
+      "description": "Independent loop of the nursery front and rear corridors",
+      "form": "door",
+      "id": "grow_018",
+      "name": "Nursery Approach to Nursery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_019": {
+      "a_id": "nursery",
+      "b_id": "nursery_service",
+      "description": "Independent loop of the nursery front and rear corridors",
+      "form": "door",
+      "id": "grow_019",
+      "name": "Nursery to Nursery Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_020": {
+      "a_id": "nursery_service",
+      "b_id": "clean_south",
+      "description": "Independent loop of the nursery front and rear corridors",
+      "form": "door",
+      "id": "grow_020",
+      "name": "Nursery Service Corridor to Nursery South Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_021": {
+      "a_id": "clean_south",
+      "b_id": "clean_approach",
+      "description": "Independent loop of the nursery front and rear corridors",
+      "form": "door",
+      "id": "grow_021",
+      "name": "Nursery South Corridor to Nursery Approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_022": {
+      "a_id": "central_walk",
+      "b_id": "locker_room",
+      "description": "Passage from the main corridor to the storage area and the nursery south corridor",
+      "form": "door",
+      "id": "grow_022",
+      "name": "Central Walk to Locker Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_023": {
+      "a_id": "locker_room",
+      "b_id": "clean_south",
+      "description": "Passage from the main corridor to the storage area and the nursery south corridor",
+      "form": "door",
+      "id": "grow_023",
+      "name": "Locker Room to Nursery South Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_024": {
+      "a_id": "west_bed",
+      "b_id": "waste_alcove",
+      "description": "Side path to the isolation locker after sealing contaminated waste",
+      "form": "door",
+      "id": "grow_024",
+      "name": "West Old Bed to Waste Alcove",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_025": {
+      "a_id": "waste_alcove",
+      "b_id": "waste_transfer",
+      "description": "Side path to the isolation locker after sealing contaminated waste",
+      "form": "door",
+      "id": "grow_025",
+      "name": "Waste Alcove to Waste Transfer Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_026": {
+      "a_id": "waste_transfer",
+      "b_id": "locker_room",
+      "description": "Side path to the isolation locker after sealing contaminated waste",
+      "form": "door",
+      "id": "grow_026",
+      "name": "Waste Transfer Corridor to Locker Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_027": {
+      "a_id": "waste_transfer",
+      "b_id": "waste_waiting",
+      "description": "Loop between the storage side path and the buffer zone",
+      "form": "door",
+      "id": "grow_027",
+      "name": "Waste Transfer Corridor to Side Path Buffer",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_028": {
+      "a_id": "waste_waiting",
+      "b_id": "service_return",
+      "description": "Loop between the storage side path and the buffer zone",
+      "form": "door",
+      "id": "grow_028",
+      "name": "Side Path Buffer to Storage Return Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_029": {
+      "a_id": "service_return",
+      "b_id": "locker_room",
+      "description": "Loop between the storage side path and the buffer zone",
+      "form": "door",
+      "id": "grow_029",
+      "name": "Storage Return Corridor to Locker Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_030": {
+      "a_id": "service_return",
+      "b_id": "south_corridor",
+      "description": "Underground southern logistics corridor",
+      "form": "door",
+      "id": "grow_030",
+      "name": "Storage Return Corridor to South Underground Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_031": {
+      "a_id": "south_corridor",
+      "b_id": "humidity_bay",
+      "description": "Underground southern logistics corridor",
+      "form": "door",
+      "id": "grow_031",
+      "name": "South Underground Corridor to Humidity Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_032": {
+      "a_id": "humidity_bay",
+      "b_id": "nursery_service",
+      "description": "Underground southern logistics corridor",
+      "form": "door",
+      "id": "grow_032",
+      "name": "Humidity Bay to Nursery Service Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grow_033": {
+      "a_id": "south_corridor",
+      "b_id": "clean_south",
+      "description": "South corridor connects back to the nursery south corridor",
+      "form": "door",
+      "id": "grow_033",
+      "name": "South Underground Corridor to Nursery South Corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "isolation_gate": {
+      "a_id": "central_walk",
+      "b_id": "west_bed",
+      "description": "The closable west bed front gate; once closed, only the waste side path to the isolation locker remains",
+      "form": "door",
+      "id": "isolation_gate",
+      "name": "West Bed Isolation Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_001": {
+      "a_id": "seed_store",
+      "b_id": "clean_loading",
+      "description": "North main road from storage to the medical-seedling area",
+      "form": "road",
+      "id": "service_001",
+      "name": "Clean Seed Storehouse to Seed Store Loading Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_002": {
+      "a_id": "clean_loading",
+      "b_id": "store_walk",
+      "description": "North main road from storage to the medical-seedling area",
+      "form": "road",
+      "id": "service_002",
+      "name": "Seed Store Loading Apron to Store-Medical Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_003": {
+      "a_id": "store_walk",
+      "b_id": "med_corner",
+      "description": "North main road from storage to the medical-seedling area",
+      "form": "road",
+      "id": "service_003",
+      "name": "Store-Medical Walk to Medical Corner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_004": {
+      "a_id": "med_corner",
+      "b_id": "medical_walk",
+      "description": "North main road from storage to the medical-seedling area",
+      "form": "road",
+      "id": "service_004",
+      "name": "Medical Corner to Medical-Seedling Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_005": {
+      "a_id": "medical_walk",
+      "b_id": "seedling_station",
+      "description": "North main road from storage to the medical-seedling area",
+      "form": "road",
+      "id": "service_005",
+      "name": "Medical-Seedling Walk to Seedling Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_006": {
+      "a_id": "seed_store",
+      "b_id": "supply_room",
+      "description": "Supply room connects to the medical direction via the handover forecourt",
+      "form": "road",
+      "id": "service_006",
+      "name": "Clean Seed Storehouse to Supply Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_007": {
+      "a_id": "supply_room",
+      "b_id": "handover_hall",
+      "description": "Supply room connects to the medical direction via the handover forecourt",
+      "form": "road",
+      "id": "service_007",
+      "name": "Supply Room to Handover Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_008": {
+      "a_id": "handover_hall",
+      "b_id": "service_court",
+      "description": "Supply room connects to the medical direction via the handover forecourt",
+      "form": "road",
+      "id": "service_008",
+      "name": "Handover Hall to Service Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_009": {
+      "a_id": "service_court",
+      "b_id": "medical_walk",
+      "description": "Supply room connects to the medical direction via the handover forecourt",
+      "form": "road",
+      "id": "service_009",
+      "name": "Service Court to Medical-Seedling Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_010": {
+      "a_id": "clean_loading",
+      "b_id": "handover_hall",
+      "description": "Seed store loading yard enters the handover hall",
+      "form": "road",
+      "id": "service_010",
+      "name": "Seed Store Loading Apron to Handover Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_011": {
+      "a_id": "store_walk",
+      "b_id": "service_court",
+      "description": "Branch road between the north walk and the service court",
+      "form": "road",
+      "id": "service_011",
+      "name": "Store-Medical Walk to Service Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_012": {
+      "a_id": "service_gate",
+      "b_id": "supply_lane",
+      "description": "Road from the supply side gate to the supply room",
+      "form": "road",
+      "id": "service_012",
+      "name": "Supply Side Gate Apron to Supply Back Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_013": {
+      "a_id": "supply_lane",
+      "b_id": "supply_room",
+      "description": "Road from the supply side gate to the supply room",
+      "form": "road",
+      "id": "service_013",
+      "name": "Supply Back Lane to Supply Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_014": {
+      "a_id": "supply_lane",
+      "b_id": "cable_walk",
+      "description": "Supply back lane connects to the handover hall",
+      "form": "road",
+      "id": "service_014",
+      "name": "Supply Back Lane to Machine Front Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_015": {
+      "a_id": "cable_walk",
+      "b_id": "handover_hall",
+      "description": "Supply back lane connects to the handover hall",
+      "form": "road",
+      "id": "service_015",
+      "name": "Machine Front Walk to Handover Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_016": {
+      "a_id": "supply_lane",
+      "b_id": "cargo_apron",
+      "description": "Logistics maintenance branch of the electric room",
+      "form": "road",
+      "id": "service_016",
+      "name": "Supply Back Lane to Supply Back Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_017": {
+      "a_id": "cargo_apron",
+      "b_id": "machine_entry",
+      "description": "Logistics maintenance branch of the electric room",
+      "form": "road",
+      "id": "service_017",
+      "name": "Supply Back Apron to Machine Branch Junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_018": {
+      "a_id": "machine_entry",
+      "b_id": "cable_walk",
+      "description": "Logistics maintenance branch of the electric room",
+      "form": "road",
+      "id": "service_018",
+      "name": "Machine Branch Junction to Machine Front Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_019": {
+      "a_id": "cable_walk",
+      "b_id": "electric_room",
+      "description": "Logistics maintenance branch of the electric room",
+      "form": "road",
+      "id": "service_019",
+      "name": "Machine Front Walk to Electric Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_020": {
+      "a_id": "electric_room",
+      "b_id": "service_court",
+      "description": "Logistics maintenance branch of the electric room",
+      "form": "road",
+      "id": "service_020",
+      "name": "Electric Room to Service Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_021": {
+      "a_id": "electric_room",
+      "b_id": "delivery_walk",
+      "description": "Branch connecting the machine room to the east walk",
+      "form": "road",
+      "id": "service_021",
+      "name": "Electric Room to East Delivery Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_022": {
+      "a_id": "delivery_walk",
+      "b_id": "medical_walk",
+      "description": "Branch connecting the machine room to the east walk",
+      "form": "road",
+      "id": "service_022",
+      "name": "East Delivery Walk to Medical-Seedling Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_023": {
+      "a_id": "delivery_walk",
+      "b_id": "receiving_apron",
+      "description": "Outer passage from the east walk to the seedling station",
+      "form": "road",
+      "id": "service_023",
+      "name": "East Delivery Walk to Seedling Receiving Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_024": {
+      "a_id": "receiving_apron",
+      "b_id": "seedling_station",
+      "description": "Outer passage from the east walk to the seedling station",
+      "form": "road",
+      "id": "service_024",
+      "name": "Seedling Receiving Apron to Seedling Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_025": {
+      "a_id": "delivery_walk",
+      "b_id": "delivery_court",
+      "description": "Loop through the southeast outer court of the seedling receiving area",
+      "form": "road",
+      "id": "service_025",
+      "name": "East Delivery Walk to Southeast Outer Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_026": {
+      "a_id": "delivery_court",
+      "b_id": "station_veranda",
+      "description": "Loop through the southeast outer court of the seedling receiving area",
+      "form": "road",
+      "id": "service_026",
+      "name": "Southeast Outer Court to Seedling Outer Veranda",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_027": {
+      "a_id": "station_veranda",
+      "b_id": "receiving_apron",
+      "description": "Loop through the southeast outer court of the seedling receiving area",
+      "form": "road",
+      "id": "service_027",
+      "name": "Seedling Outer Veranda to Seedling Receiving Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_028": {
+      "a_id": "delivery_court",
+      "b_id": "maintenance_passage",
+      "description": "Loop between the southeast maintenance corner and the end walk",
+      "form": "road",
+      "id": "service_028",
+      "name": "Southeast Outer Court to Southeast Maintenance Corner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_029": {
+      "a_id": "maintenance_passage",
+      "b_id": "south_walk",
+      "description": "Loop between the southeast maintenance corner and the end walk",
+      "form": "road",
+      "id": "service_029",
+      "name": "Southeast Maintenance Corner to South End Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_030": {
+      "a_id": "south_walk",
+      "b_id": "station_veranda",
+      "description": "Loop between the southeast maintenance corner and the end walk",
+      "form": "road",
+      "id": "service_030",
+      "name": "South End Walk to Seedling Outer Veranda",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "root_greenhouse_graph",
+  "type": "graph_connections"
+}

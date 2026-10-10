@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the ledger that registers duty scheduling",
+  "holder": null,
+  "id": "duty_book",
+  "item_type_id": "ledger",
+  "kind": "item",
+  "name": "duty roster",
+  "properties": {
+    "category": "duty",
+    "name": "duty roster"
+  },
+  "state": {
+    "content": "not scheduled"
+  },
+  "type": "item_instance"
+}

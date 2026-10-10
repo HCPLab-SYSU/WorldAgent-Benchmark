@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ambush_enemy",
+  "item_type_id": "person",
+  "name": "崖口伏兵",
+  "description": "崖口伏兵；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "崖口伏兵"
+  },
+  "state": {
+    "phase": "hidden",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ambush_bluff"
+  }
+}

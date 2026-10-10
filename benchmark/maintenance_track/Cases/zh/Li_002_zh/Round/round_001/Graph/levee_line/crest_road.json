@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "crest_road",
+  "parent_id": "levee_line",
+  "name": "堤顶道",
+  "description": "堤防顶部的抢险道路",
+  "q": 4,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "table_2",
+  "item_type_id": "fixture",
+  "name": "第2桌",
+  "description": "第2桌；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "第2桌"
+  },
+  "state": {
+    "phase": "idle",
+    "capacity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "table2"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

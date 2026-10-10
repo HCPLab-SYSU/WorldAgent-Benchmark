@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "gate",
+  "name": "水闸",
+  "description": "独立开闭的水闸，机械接收开关动作不推断水压",
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    }
+  },
+  "state": {
+    "open": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "闸门当前是否开放"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

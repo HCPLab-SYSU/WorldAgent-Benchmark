@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_custody",
+  "name": "登记保管开始",
+  "description": "开始一宗原物保管登记，只将指定文书的保管状态置为进行中，不自动保管或移动物品。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保管文书"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.custody",
+    "value": "进行中"
+  }
+}

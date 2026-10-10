@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The workstation where the roster is placed on the desk.",
+  "id": "north_registry_desk",
+  "kind": "graph",
+  "name": "Registration Desk Workstation",
+  "parent_id": "north_gate_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "office",
+  "type": "second_level_graph_meta"
+}

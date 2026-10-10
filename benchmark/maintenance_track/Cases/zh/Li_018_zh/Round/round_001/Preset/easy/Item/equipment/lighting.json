@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "照明区的供电回路",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "lighting",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "照明回路",
+  "properties": {
+    "name": "照明回路"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "type": "item_instance"
+}

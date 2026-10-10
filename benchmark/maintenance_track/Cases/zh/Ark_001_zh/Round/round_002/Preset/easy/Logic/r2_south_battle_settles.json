@@ -1,0 +1,17 @@
+{
+  "description": "上午结束时，贫民区南侧战斗整体基本平息；将该战场地块标记为战斗已经平息，和单个狙击阵位停止火力是不同范围的世界结果。",
+  "id": "r2_south_battle_settles",
+  "kind": "logic",
+  "name": "南侧巷口战斗基本平息",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "ruin_block",
+    "target_kind": "second_level_graph",
+    "value": [
+      "battle_subsided"
+    ]
+  },
+  "asset_path": null
+}

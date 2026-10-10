@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "wind-damaged roof ridge; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "build_site",
+    "kind": "second_level_graph"
+  },
+  "id": "old_roof",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "wind-damaged roof ridge",
+  "properties": {
+    "name": "wind-damaged roof ridge"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "damaged"
+  },
+  "type": "item_instance"
+}

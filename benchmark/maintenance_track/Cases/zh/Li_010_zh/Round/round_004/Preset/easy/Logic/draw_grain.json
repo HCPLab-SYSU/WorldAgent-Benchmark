@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "只核减货栈原粮数，不把整批余粮移往灶房",
+  "id": "draw_grain",
+  "kind": "logic",
+  "name": "核减领出的货栈原粮",
+  "trigger_inputs": {
+    "amount": {
+      "description": "触发时提供的 amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "触发时提供的 stock",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

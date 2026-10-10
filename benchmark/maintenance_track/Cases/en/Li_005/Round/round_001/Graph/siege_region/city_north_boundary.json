@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Inner-City North Wall; an actual plot in the limited map",
+  "id": "city_north_boundary",
+  "kind": "graph",
+  "name": "Inner-City North Wall",
+  "parent_id": "siege_region",
+  "q": 8,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

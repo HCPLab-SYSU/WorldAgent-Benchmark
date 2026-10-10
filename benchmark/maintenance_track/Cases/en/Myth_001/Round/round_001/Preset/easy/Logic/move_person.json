@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The executor moves one segment along a currently open personnel passage to an adjacent cell, changing only that person's holder. Walls, ponds and shafts cannot be crossed; carried objects follow the existing holder chain without being copied, and any remaining route is not walked automatically.",
+  "id": "move_person",
+  "kind": "logic",
+  "name": "One person moves to a cell connected in the current map, changing only that person's holder",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the next cell connected by a currently open path, not the endpoint of a multi-segment route",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "the person moved in this action, identical to the executor",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

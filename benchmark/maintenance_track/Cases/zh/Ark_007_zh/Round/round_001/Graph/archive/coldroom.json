@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "coldroom",
+  "parent_id": "archive",
+  "name": "冷藏室",
+  "description": "两台独立冷却机与底片低温稳定区",
+  "q": 0,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

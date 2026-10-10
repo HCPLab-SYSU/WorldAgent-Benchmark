@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "第三窑新砖批次，数量和位置独立于其他批次",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kiln"
+  },
+  "id": "fresh_brick",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "第三窑新砖批次",
+  "properties": {
+    "name": "第三窑新砖批次"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

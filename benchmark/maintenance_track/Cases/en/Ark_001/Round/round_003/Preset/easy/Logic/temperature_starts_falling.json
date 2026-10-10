@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The body temperature of this round's fever patients has begun to drop; only update that person's condition; improvement does not automatically lift isolation or grant release",
+  "id": "temperature_starts_falling",
+  "kind": "logic",
+  "name": "body temperature has begun to drop",
+  "trigger_inputs": {
+    "patient": {
+      "description": "this round's patient whose body temperature has begun to drop",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "body temperature has begun to drop"
+  }
+}

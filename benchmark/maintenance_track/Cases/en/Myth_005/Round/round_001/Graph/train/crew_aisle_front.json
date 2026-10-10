@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Passage section outside the duty room",
+  "id": "crew_aisle_front",
+  "kind": "graph",
+  "name": "Crew front aisle",
+  "parent_id": "train",
+  "q": -11,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

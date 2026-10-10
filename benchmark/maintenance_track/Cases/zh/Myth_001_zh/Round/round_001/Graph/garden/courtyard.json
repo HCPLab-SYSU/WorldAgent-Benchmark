@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "courtyard",
+  "parent_id": "garden",
+  "name": "庭院钟旁",
+  "description": "大钟、试鸣拉柄和服务铃所在的中央空地",
+  "q": 0,
+  "r": 0,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/courtyard.json"
+}

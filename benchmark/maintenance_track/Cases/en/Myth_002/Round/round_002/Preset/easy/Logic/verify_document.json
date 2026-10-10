@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Actually verify the continuity, identity and content of an existing original page or original film, and register its verification as complete this round; does not create the original content or treat this re-enactment as history.",
+  "id": "verify_document",
+  "kind": "logic",
+  "name": "Verify one original carrier",
+  "trigger_inputs": {
+    "actor": {
+      "description": "verifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "checked": {
+      "description": "the features actually verified this round",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "document": {
+      "description": "independent original carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.verified",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": true
+  }
+}

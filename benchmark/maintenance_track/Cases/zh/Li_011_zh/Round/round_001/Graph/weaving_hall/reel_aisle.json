@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reel_aisle",
+  "parent_id": "weaving_hall",
+  "name": "工位南通道",
+  "description": "络丝牵经南侧的连续搬运通道",
+  "q": 2,
+  "r": 1,
+  "terrain": "indoor",
+  "tags": [
+    "aisle"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

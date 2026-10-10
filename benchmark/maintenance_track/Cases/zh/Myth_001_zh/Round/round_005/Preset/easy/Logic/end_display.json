@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_display",
+  "name": "结束一件实物的连续展示，不自动形成证言或鉴定",
+  "description": "结束一件实物的连续展示，不自动形成证言或鉴定。一次触发仅完成本项行为，不自动满足前置或后续，不允许凭新文字冒充尚未发生的调查。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次语义行为的唯一写入对象"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际观察对象或明确依据，只描述这一原子行为"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.displaying",
+    "value": false
+  }
+}

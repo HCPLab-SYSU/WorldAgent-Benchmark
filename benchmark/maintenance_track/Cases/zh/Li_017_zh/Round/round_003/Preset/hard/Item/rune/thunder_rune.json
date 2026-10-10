@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "符工考核故事中的雷符",
+  "holder": {
+    "id": "inscribing_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "thunder_rune",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "雷符",
+  "properties": {
+    "element": "thunder",
+    "name": "雷符"
+  },
+  "state": {
+    "status": "unmade",
+    "inspected": false,
+    "slot": "none"
+  },
+  "type": "item_instance"
+}

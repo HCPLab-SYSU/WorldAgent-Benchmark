@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Return desk",
+  "holder": {
+    "id": "return_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "return_case",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Return desk",
+  "properties": {
+    "category": "record",
+    "name": "Return desk",
+    "source_text": "None"
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

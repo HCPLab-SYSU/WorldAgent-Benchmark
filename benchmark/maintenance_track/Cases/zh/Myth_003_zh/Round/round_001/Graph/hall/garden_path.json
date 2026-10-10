@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_path",
+  "parent_id": "hall",
+  "name": "西庭院石径",
+  "description": "衣物间外的有顶维护通道",
+  "q": -2,
+  "r": 3,
+  "terrain": "courtyard",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

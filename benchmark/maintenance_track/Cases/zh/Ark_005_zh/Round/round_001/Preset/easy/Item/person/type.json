@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "温室人员",
+  "description": "具有独立身份与位置的温室工作人员",
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "properties": {},
+  "state": {
+    "observing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否仍在原西床旁留守观察"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

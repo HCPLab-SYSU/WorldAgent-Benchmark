@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "front_side_port",
+  "parent_id": "understage",
+  "name": "前台侧口收货位",
+  "description": "台下前侧的水平收货位，后线前台档的终点；与上层展示台不是同一位置，人员可由侧台楼梯下口进入",
+  "q": -1,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [
+    "front_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

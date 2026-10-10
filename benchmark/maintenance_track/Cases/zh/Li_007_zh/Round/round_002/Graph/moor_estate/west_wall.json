@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_wall",
+  "parent_id": "moor_estate",
+  "name": "西侧围墙",
+  "description": "侧门旁封闭围墙",
+  "q": -3,
+  "r": 3,
+  "terrain": "wall",
+  "tags": [
+    "solid_wall"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

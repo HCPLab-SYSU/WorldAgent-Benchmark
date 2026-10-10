@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Ladder-Making Crew; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "ladder_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "ladder_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ladder-Making Crew",
+  "properties": {
+    "name": "Ladder-Making Crew"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

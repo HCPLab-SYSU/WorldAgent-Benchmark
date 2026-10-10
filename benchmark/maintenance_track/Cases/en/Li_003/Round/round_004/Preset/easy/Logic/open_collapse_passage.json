@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "the two rescue teams open the normal personnel passage at their respective adjacent collapse boundaries; this does not replace moving in",
+  "id": "open_collapse_passage",
+  "kind": "logic",
+  "name": "actually breach the personnel passage",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "breached"
+  }
+}

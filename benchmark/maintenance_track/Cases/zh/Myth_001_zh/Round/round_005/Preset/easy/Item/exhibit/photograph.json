@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "photograph",
+  "item_type_id": "exhibit",
+  "name": "检验室斜光照片空白载体",
+  "description": "检验室斜光照片空白载体，尚未采集本轮照片",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": "检验室斜光照片空白载体，尚未采集本轮照片"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "image": null,
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

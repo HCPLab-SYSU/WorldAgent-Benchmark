@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store",
+  "parent_id": "relay_yard",
+  "name": "库房",
+  "description": "保存维修备件并与装卸场和库后路相通",
+  "q": 1,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

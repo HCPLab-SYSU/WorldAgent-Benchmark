@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the final flight from the corner to the listening platform",
+  "id": "stair_upper",
+  "kind": "graph",
+  "name": "upper stairway",
+  "parent_id": "tower",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "stairs"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

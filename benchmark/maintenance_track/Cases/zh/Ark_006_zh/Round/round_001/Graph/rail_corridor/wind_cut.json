@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wind_cut",
+  "parent_id": "rail_corridor",
+  "name": "切风轨段",
+  "description": "两侧风障之间的连续钢轨段",
+  "q": 1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

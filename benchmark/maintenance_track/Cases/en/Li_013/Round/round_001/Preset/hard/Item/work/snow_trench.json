@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "south-slope snow trench; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "snow_pit",
+    "kind": "second_level_graph"
+  },
+  "id": "snow_trench",
+  "item_type_id": "work",
+  "kind": "item",
+  "name": "south-slope snow trench",
+  "properties": {
+    "name": "south-slope snow trench"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

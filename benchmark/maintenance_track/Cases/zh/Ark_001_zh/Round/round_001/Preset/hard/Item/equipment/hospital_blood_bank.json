@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "市立医院血库冷藏柜，因工业区供电波动亮起告警灯",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_blood_bank",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "医院血库",
+  "properties": {
+    "function": "储血供血",
+    "name": "医院血库"
+  },
+  "state": {
+    "active": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the walking corner between the archive north door and the luggage room; it has a fixed soundproof witness window, letting a speaker and a listener in the same group stand on opposite sides, unheard by the front-vestibule witness window, and the window is not a passage",
+  "id": "upper_hall",
+  "kind": "graph",
+  "name": "north corridor corner",
+  "parent_id": "hotel",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "soundproof_witness_window"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "assistant_roster_original",
+  "item_type_id": "paper",
+  "name": "帮办原名册",
+  "description": "帮办原名册；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "帮办原名册",
+    "source_text": "本案主办官差与帮办官差分工调查，桥吊当值人员另核原名录"
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tally_office"
+  }
+}

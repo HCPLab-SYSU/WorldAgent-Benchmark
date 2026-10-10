@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "旧仓巷故事中的水泵与水箱",
+  "holder": {
+    "id": "pump_point",
+    "kind": "second_level_graph"
+  },
+  "id": "water_tank",
+  "item_type_id": "tank",
+  "kind": "item",
+  "name": "水泵与水箱",
+  "properties": {
+    "category": "tank",
+    "name": "水泵与水箱"
+  },
+  "state": {
+    "capacity": 12,
+    "remaining": 12
+  },
+  "type": "item_instance"
+}

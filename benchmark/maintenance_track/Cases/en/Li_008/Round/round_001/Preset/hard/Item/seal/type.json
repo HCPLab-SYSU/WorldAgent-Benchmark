@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Original Entrance Seal; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "seal",
+  "kind": "item",
+  "name": "Original Entrance Seal",
+  "properties": {
+    "door": {
+      "description": "the outside-door position where this seal is located and controls; the specific entrance follows the original seal description",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "phase: not_sealed, sealed, authorized_unseal, or unsealed",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

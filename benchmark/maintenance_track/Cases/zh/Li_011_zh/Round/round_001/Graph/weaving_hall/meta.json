@@ -1,0 +1,25 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "weaving_hall",
+  "parent_id": "weaving_order_graph",
+  "name": "织坊",
+  "description": "织坊作业区",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "workshop_gate",
+    "store_room",
+    "reeling_bench",
+    "warp_bench",
+    "loom_row",
+    "courier_alley",
+    "counting_room",
+    "gate_inner",
+    "stock_aisle",
+    "reel_aisle",
+    "hall_north_wall",
+    "loom_bay_a",
+    "loom_bay_b"
+  ]
+}

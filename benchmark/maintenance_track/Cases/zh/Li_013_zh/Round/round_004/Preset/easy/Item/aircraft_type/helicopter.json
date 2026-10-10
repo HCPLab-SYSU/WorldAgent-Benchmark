@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "helicopter",
+  "item_type_id": "aircraft_type",
+  "name": "接应直升机",
+  "description": "接应直升机；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "接应直升机"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "heli_pad"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

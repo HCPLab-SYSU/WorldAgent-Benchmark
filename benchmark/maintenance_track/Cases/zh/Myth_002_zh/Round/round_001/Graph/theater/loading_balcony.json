@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_balcony",
+  "parent_id": "theater",
+  "name": "内部备景台",
+  "description": "幕布间旁的备景地板，不是通向室外的卸货口",
+  "q": -2,
+  "r": 2,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

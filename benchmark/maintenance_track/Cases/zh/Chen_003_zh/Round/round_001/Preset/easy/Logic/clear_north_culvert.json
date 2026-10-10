@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "北侧暴雨确认后疏通北侧涵洞；单项写入 state.status",
+  "id": "clear_north_culvert",
+  "kind": "logic",
+  "name": "北侧暴雨确认后疏通北侧涵洞",
+  "trigger_inputs": {
+    "culvert": {
+      "description": "触发时提供的 culvert",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "watcher": {
+      "description": "触发时提供的 watcher",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$culvert",
+    "target_kind": "item",
+    "value": "clear"
+  }
+}

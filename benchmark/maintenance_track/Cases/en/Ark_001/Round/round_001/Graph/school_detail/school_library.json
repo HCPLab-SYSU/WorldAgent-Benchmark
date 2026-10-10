@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The library on the east side of the teaching building; no new story files or clues have been added.",
+  "id": "school_library",
+  "kind": "graph",
+  "name": "On-campus library",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

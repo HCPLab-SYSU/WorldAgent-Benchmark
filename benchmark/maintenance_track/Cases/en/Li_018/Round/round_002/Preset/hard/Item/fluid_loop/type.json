@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "A kind of coolant-loop equipment that can be filled, metered and circulated",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fluid_loop",
+  "kind": "item",
+  "name": "Coolant-loop equipment",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "the actual world state of amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "fill_phase": {
+      "description": "the actual world state of fill_phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "flowing": {
+      "description": "whether liquid is already flowing in the loop",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "powered": {
+      "description": "whether it is already switched on and powered",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "running": {
+      "description": "the actual world state of running",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

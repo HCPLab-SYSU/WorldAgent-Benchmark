@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "Another enterable household; used to express house-by-house action without turning the two households into a hidden scoring requirement.",
+  "id": "slum_house_b",
+  "kind": "graph",
+  "name": "Searched residence B",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "representative_house"
+  ],
+  "terrain": "residence",
+  "type": "second_level_graph_meta"
+}

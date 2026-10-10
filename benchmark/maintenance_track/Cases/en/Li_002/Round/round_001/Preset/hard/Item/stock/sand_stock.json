@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "the yard where sandbags are stockpiled (stock 800 bags)",
+  "holder": {
+    "id": "sand_stock",
+    "kind": "second_level_graph"
+  },
+  "id": "sand_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "sandbag yard",
+  "properties": {
+    "category": "sandbag",
+    "name": "sandbag yard"
+  },
+  "state": {
+    "quantity": 800,
+    "unit": "bag"
+  },
+  "type": "item_instance"
+}

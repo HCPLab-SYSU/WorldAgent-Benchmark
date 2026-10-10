@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generator.json",
+  "description": "尚未自动切入、由工程组与维护班实际重启的备用机组",
+  "holder": {
+    "id": "backup_power",
+    "kind": "second_level_graph"
+  },
+  "id": "backup_generator",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "备用发电机",
+  "properties": {
+    "function": "尚未自动切入、由工程组与维护班实际重启的备用机组",
+    "name": "备用发电机"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

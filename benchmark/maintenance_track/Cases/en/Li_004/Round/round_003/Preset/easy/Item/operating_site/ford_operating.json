@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Grey River Ford Trade Facility; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "ferry_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "ford_operating",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Grey River Ford Trade Facility",
+  "properties": {
+    "name": "Grey River Ford Trade Facility"
+  },
+  "state": {
+    "channel_open": false,
+    "status": "trade_stopped"
+  },
+  "type": "item_instance"
+}

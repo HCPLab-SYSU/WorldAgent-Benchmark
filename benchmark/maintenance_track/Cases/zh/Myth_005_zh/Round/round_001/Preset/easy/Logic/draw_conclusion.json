@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "draw_conclusion",
+  "name": "从公开证据作一项明确推断，保留其他既有结论",
+  "description": "从公开证据作一项明确推断，保留其他既有结论。一次触发只完成这一项语义行为，不自动实现前因、其他独立行为或后续判断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次原子行为唯一写入对象"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "仅说明本次行为对象或明确依据"
+    },
+    "result": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "保留此前结果，仅追加本次一项实际结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.conclusion",
+    "value": "$result"
+  }
+}

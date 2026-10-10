@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_custody",
+  "name": "在保管载体登记一次具体清点或接收事实，不代替移交",
+  "description": "在保管载体登记一次具体清点或接收事实，不代替移交。一次触发仅完成本项行为，不自动满足前置或后续，不允许凭新文字冒充尚未发生的调查。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次语义行为的唯一写入对象"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际观察对象或明确依据，只描述这一原子行为"
+    },
+    "result": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "本次结果；列表必须保留已有条目，仅加入本次一项"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.entry",
+    "value": "$result"
+  }
+}

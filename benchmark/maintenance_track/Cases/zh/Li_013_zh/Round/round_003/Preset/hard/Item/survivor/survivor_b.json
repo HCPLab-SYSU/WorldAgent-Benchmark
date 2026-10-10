@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "survivor_b",
+  "item_type_id": "survivor",
+  "name": "伤员乙",
+  "description": "伤员乙；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "伤员乙"
+  },
+  "state": {
+    "found": false,
+    "condition": "fracture",
+    "warm": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "hollow_mouth"
+  },
+  "asset_path": "Assets/objects/Li/winter_explorer.json"
+}

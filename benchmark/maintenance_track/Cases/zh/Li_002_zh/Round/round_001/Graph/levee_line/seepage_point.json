@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "seepage_point",
+  "parent_id": "levee_line",
+  "name": "管涌点",
+  "description": "背水坡脚翻沙冒水的管涌群",
+  "q": 3,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

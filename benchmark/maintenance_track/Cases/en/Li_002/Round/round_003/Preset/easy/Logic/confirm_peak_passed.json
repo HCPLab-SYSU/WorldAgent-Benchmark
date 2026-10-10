@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the peak passage confirmation into the peak record book; a single write to state.content",
+  "id": "confirm_peak_passed",
+  "kind": "logic",
+  "name": "register peak passage confirmation",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "note": {
+      "description": "the note provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$note",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

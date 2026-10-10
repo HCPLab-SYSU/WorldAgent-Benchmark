@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inner_basin",
+  "parent_id": "harbor",
+  "name": "内侧转泊水域",
+  "description": "内港泊道与闸室之间的连续航段，仅供艇航行",
+  "q": -1,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

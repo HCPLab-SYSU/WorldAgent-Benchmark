@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete extinguishing one open fire and write that fire source as extinguished; does not close the hose or register an overall conclusion",
+  "id": "extinguish_fire",
+  "kind": "logic",
+  "name": "Extinguish one open fire",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "fire": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$fire",
+    "target_kind": "item",
+    "value": "extinguished"
+  }
+}

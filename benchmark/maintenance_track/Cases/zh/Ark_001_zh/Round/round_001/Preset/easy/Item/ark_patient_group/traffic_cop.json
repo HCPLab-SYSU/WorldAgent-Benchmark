@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "试图拦截冲击队车队、随后被推倒的独立交警",
+  "holder": {
+    "id": "street_junction",
+    "kind": "second_level_graph"
+  },
+  "id": "traffic_cop",
+  "item_type_id": "ark_patient_group",
+  "kind": "item",
+  "name": "路口交警",
+  "properties": {
+    "name": "路口交警",
+    "origin": "中央大道路口执勤"
+  },
+  "state": {
+    "admitted": false,
+    "injured": false,
+    "iv_access": false,
+    "posture": "standing"
+  },
+  "type": "item_instance"
+}

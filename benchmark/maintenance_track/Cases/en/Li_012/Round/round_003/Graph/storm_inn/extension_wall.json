@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "new building outer wall; the physical object is located in this cell",
+  "id": "extension_wall",
+  "kind": "graph",
+  "name": "new building outer wall",
+  "parent_id": "storm_inn",
+  "q": 2,
+  "r": 5,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

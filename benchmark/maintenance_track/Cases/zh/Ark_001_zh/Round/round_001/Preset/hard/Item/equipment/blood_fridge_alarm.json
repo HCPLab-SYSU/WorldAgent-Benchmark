@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "active表示冷藏柜正在发出供电告警，不等于血液失效",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "blood_fridge_alarm",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "血库冷藏柜告警灯",
+  "properties": {
+    "function": "active表示冷藏柜正在发出供电告警，不等于血液失效",
+    "name": "血库冷藏柜告警灯"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

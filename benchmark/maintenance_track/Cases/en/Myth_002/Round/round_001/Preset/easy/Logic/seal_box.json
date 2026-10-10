@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Close one box for custody, setting the closure phase to sealed; does not change identity marks, contents or inspection records.",
+  "id": "seal_box",
+  "kind": "logic",
+  "name": "Seal one box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "sealer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "that box",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.closure",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "sealed"
+  }
+}

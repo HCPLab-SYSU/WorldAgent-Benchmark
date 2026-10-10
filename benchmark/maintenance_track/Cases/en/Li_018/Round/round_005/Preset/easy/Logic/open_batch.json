@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Open a batch routing card; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "open_batch",
+  "kind": "logic",
+  "name": "Open a batch routing card",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stage",
+    "target_id": "batch_card",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

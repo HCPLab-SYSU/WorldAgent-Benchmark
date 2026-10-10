@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "West open fire; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "west_inside",
+    "kind": "second_level_graph"
+  },
+  "id": "west_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "West open fire",
+  "properties": {
+    "category": "hazard",
+    "name": "West open fire"
+  },
+  "state": {
+    "count": 1,
+    "status": "burning"
+  },
+  "type": "item_instance"
+}

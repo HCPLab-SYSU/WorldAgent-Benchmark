@@ -1,0 +1,79 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "封闭样本与独立文献载体",
+  "description": "保持盒子、卡片、报告和证据夹各自身份；鉴别仅改变认识而不更换内容",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "阅读当前证据的直接所见"
+    },
+    "comparison": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "已有材料比较结果"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "卡片或独立报告的实际文字"
+    },
+    "known_kind": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "两项交集后鉴别出的配方及理由"
+    },
+    "seal_checked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "封线是否实际核验过"
+    },
+    "pattern": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际观察的透射形态"
+    },
+    "colour": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际观察的冷光颜色"
+    },
+    "inference": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "阶段案情判断"
+    },
+    "approved": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "案卷板是否已许可安装新卡"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "样本封闭或证据夹封口状态"
+    },
+    "completed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "案卷板是否已完成更正交班"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "原卡实际收存袋位"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record"
+    ]
+  }
+}

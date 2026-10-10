@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually pay in full this session's counted twenty bolts' dye-worker wages; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "pay_dye_wage",
+  "kind": "logic",
+  "name": "Actually pay in full this session's counted twenty bolts' dye-worker wages",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.paid",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

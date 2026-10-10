@@ -1,0 +1,199 @@
+{
+  "connections": {
+    "clear_gap__ferry_raft": {
+      "a_id": "clear_gap",
+      "b_id": "ferry_raft",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "clear_gap__ferry_raft",
+      "name": "clear_gap to ferry_raft",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ferry_raft__river_near": {
+      "a_id": "ferry_raft",
+      "b_id": "river_near",
+      "description": "adjacent road segment within the same district",
+      "form": "waterway",
+      "id": "ferry_raft__river_near",
+      "name": "ferry_raft to river_near",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "raft_only"
+      ]
+    },
+    "fight_line__ambush_bluff": {
+      "a_id": "fight_line",
+      "b_id": "ambush_bluff",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "fight_line__ambush_bluff",
+      "name": "fight_line to ambush_bluff",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_north__stack_lane": {
+      "a_id": "ford_north",
+      "b_id": "stack_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_north__stack_lane",
+      "name": "ford_north to stack_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_south__clear_gap": {
+      "a_id": "ford_south",
+      "b_id": "clear_gap",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_south__clear_gap",
+      "name": "ford_south to clear_gap",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_south__fight_line": {
+      "a_id": "ford_south",
+      "b_id": "fight_line",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_south__fight_line",
+      "name": "ford_south to fight_line",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_south__wreck_row": {
+      "a_id": "ford_south",
+      "b_id": "wreck_row",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_south__wreck_row",
+      "name": "ford_south to wreck_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_stack__medic_point_f": {
+      "a_id": "ford_stack",
+      "b_id": "medic_point_f",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ford_stack__medic_point_f",
+      "name": "ford_stack to medic_point_f",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "marker_row__ford_south": {
+      "a_id": "marker_row",
+      "b_id": "ford_south",
+      "description": "district boundary junction",
+      "form": "path",
+      "id": "marker_row__ford_south",
+      "name": "marker_row to ford_south",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "river_far__ford_north": {
+      "a_id": "river_far",
+      "b_id": "ford_north",
+      "description": "adjacent road segment within the same district",
+      "form": "waterway",
+      "id": "river_far__ford_north",
+      "name": "river_far to ford_north",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "raft_only"
+      ]
+    },
+    "river_mid__river_far": {
+      "a_id": "river_mid",
+      "b_id": "river_far",
+      "description": "adjacent road segment within the same district",
+      "form": "waterway",
+      "id": "river_mid__river_far",
+      "name": "river_mid to river_far",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "raft_only"
+      ]
+    },
+    "river_mid__river_sink": {
+      "a_id": "river_mid",
+      "b_id": "river_sink",
+      "description": "adjacent road segment within the same district",
+      "form": "accident",
+      "id": "river_mid__river_sink",
+      "name": "river_mid to river_sink",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "sunk_objects_only"
+      ]
+    },
+    "river_near__river_mid": {
+      "a_id": "river_near",
+      "b_id": "river_mid",
+      "description": "adjacent road segment within the same district",
+      "form": "waterway",
+      "id": "river_near__river_mid",
+      "name": "river_near to river_mid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "raft_only"
+      ]
+    },
+    "stack_lane__ford_stack": {
+      "a_id": "stack_lane",
+      "b_id": "ford_stack",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "stack_lane__ford_stack",
+      "name": "stack_lane to ford_stack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grain_route_graph",
+  "type": "graph_connections"
+}

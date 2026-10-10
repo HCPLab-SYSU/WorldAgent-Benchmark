@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "study",
+  "parent_id": "quiet_wing",
+  "name": "书房",
+  "description": "明莜与莫芷独立询问处，询问期间各门关闭",
+  "q": 1,
+  "r": -2,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

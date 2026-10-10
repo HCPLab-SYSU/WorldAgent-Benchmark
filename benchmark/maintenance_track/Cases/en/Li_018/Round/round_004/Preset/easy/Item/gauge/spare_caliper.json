@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "Second caliper in the control room, not calibrated",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "spare_caliper",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "Second spare caliper",
+  "properties": {
+    "name": "Second spare caliper"
+  },
+  "state": {
+    "calibrated": false,
+    "comparison": "pending",
+    "correction": "no reading",
+    "thermal": "unsettled",
+    "valid_until": "not verified"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_ledger",
+  "item_type_id": "record",
+  "name": "水量总结算册",
+  "description": "水量总结算册；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/document.json",
+  "holder": null,
+  "properties": {
+    "name": "水量总结算册",
+    "category": "record"
+  },
+  "state": {
+    "content": "未登记"
+  }
+}

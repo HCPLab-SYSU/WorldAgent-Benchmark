@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Physical Pact Copy; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "physical_document",
+  "kind": "item",
+  "name": "Physical Pact Copy",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "Written text",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "description": "when lighting the gauze it blocks the front observer's view of the lower-stage rear edge; initially off and does not light automatically",
+  "holder": {
+    "id": "upper",
+    "kind": "second_level_graph"
+  },
+  "id": "gauze_lamp",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "gauze lamp",
+  "properties": {
+    "purpose": "continuously lights the front gauze"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "gauze",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

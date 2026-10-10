@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_yard",
+  "parent_id": "station",
+  "name": "保管区后院",
+  "description": "连接档案楼后侧人员门的维护空地",
+  "q": 2,
+  "r": 2,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

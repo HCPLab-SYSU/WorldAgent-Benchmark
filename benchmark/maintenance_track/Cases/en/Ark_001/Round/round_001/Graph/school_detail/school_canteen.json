@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The on-campus cafeteria beside the dormitory, with no new door leading off campus.",
+  "id": "school_canteen",
+  "kind": "graph",
+  "name": "Student cafeteria",
+  "parent_id": "school_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

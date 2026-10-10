@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "经手拓本押借与归还的守阁",
+  "holder": {
+    "id": "manual_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "vault_keeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "功法阁守阁",
+  "properties": {
+    "name": "功法阁守阁",
+    "role": "功法阁守阁"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

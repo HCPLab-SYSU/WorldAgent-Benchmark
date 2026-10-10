@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "activate_relay",
+  "name": "启动接力计划",
+  "description": "调度员正式启动医疗接力计划，只改变计划状态。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存计划的电台"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.plan",
+    "value": "进行中"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "caravan_camp",
+  "parent_id": "dune_caravan_graph",
+  "name": "商队营地",
+  "description": "编组、取水与出发的完整营地及外缘",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "camp_court",
+    "ration_shed",
+    "log_tent",
+    "well_row",
+    "camel_pen",
+    "saddle_rack",
+    "guide_hut",
+    "camp_gate_lane",
+    "gate_mound",
+    "sand_approach",
+    "sand_edge",
+    "edge_camp",
+    "marker_lane",
+    "marker_first",
+    "well_depth",
+    "camp_dune",
+    "camp_fence"
+  ]
+}

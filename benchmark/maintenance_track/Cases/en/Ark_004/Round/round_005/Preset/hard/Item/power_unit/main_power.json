@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_main_power.json",
+  "description": "Official main power not yet connected",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "main_power",
+  "item_type_id": "power_unit",
+  "kind": "item",
+  "name": "Official Main Power",
+  "properties": {},
+  "state": {
+    "isolated": false,
+    "main_supply": false,
+    "phase": "none"
+  },
+  "type": "item_instance"
+}

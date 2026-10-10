@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "备用机组外侧的维护地坪，不预置补给或发电成功。",
+  "id": "industry_fuel_apron",
+  "kind": "graph",
+  "name": "备用机燃料接近坪",
+  "parent_id": "industrial_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

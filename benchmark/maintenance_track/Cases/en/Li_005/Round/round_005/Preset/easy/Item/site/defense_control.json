@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "City-Defense Takeover Command Post; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "mustering_court",
+    "kind": "second_level_graph"
+  },
+  "id": "defense_control",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "City-Defense Takeover Command Post",
+  "properties": {
+    "name": "City-Defense Takeover Command Post"
+  },
+  "state": {
+    "status": "Defender-Held"
+  },
+  "type": "item_instance"
+}

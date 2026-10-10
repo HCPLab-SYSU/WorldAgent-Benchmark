@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inner_court",
+  "parent_id": "relay_inner",
+  "name": "室内中庭",
+  "description": "两条堡内走廊之间可会合的中庭",
+  "q": 2,
+  "r": 2,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

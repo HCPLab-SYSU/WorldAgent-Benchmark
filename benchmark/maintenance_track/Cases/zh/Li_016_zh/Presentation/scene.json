@@ -1,0 +1,282 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "lin_han": {
+          "availability_id": "A003",
+          "description": "林寒",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "outer_token": {
+          "availability_id": "A004",
+          "description": "外门腰牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "platform_master": {
+          "availability_id": "A006",
+          "description": "测灵台台主",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "root_archive": {
+          "availability_id": "A007",
+          "description": "灵根档案",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tuna_manual": {
+          "availability_id": "A011",
+          "description": "吐纳诀",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pavilion_steward": {
+          "availability_id": "A012",
+          "description": "藏经阁执事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "incense": {
+          "availability_id": "A015",
+          "description": "灵香",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cultivation_record": {
+          "availability_id": "A017",
+          "description": "修行录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "realm_book": {
+          "availability_id": "A023",
+          "description": "境界簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inner_roll": {
+          "availability_id": "A026",
+          "description": "内门名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inner_token": {
+          "availability_id": "A028",
+          "description": "内门令牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inner_steward": {
+          "availability_id": "A030",
+          "description": "内门执事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "gate_steward": {
+          "availability_id": "A033",
+          "description": "守门执事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "elder": {
+          "availability_id": "A034",
+          "description": "长老",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "realm_steward": {
+          "availability_id": "A035",
+          "description": "核功执事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "name_card": {
+          "availability_id": "A036",
+          "description": "名帖",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "quiet_room": {
+          "availability_id": "A038",
+          "description": "静室设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "root_stone": {
+          "availability_id": "A039",
+          "description": "测灵石",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "herb_slip": {
+          "availability_id": "A051",
+          "description": "采药单据",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "herb": {
+          "availability_id": "A053",
+          "description": "随身草篓",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "garden_keeper": {
+          "availability_id": "A054",
+          "description": "药圃管事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "spirit_stone": {
+          "availability_id": "A056",
+          "description": "林寒钱袋",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "stone_ledger": {
+          "availability_id": "A059",
+          "description": "灵石册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "alchemy_steward": {
+          "availability_id": "A061",
+          "description": "丹房执事",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "spirit_pill": {
+          "availability_id": "A062",
+          "description": "聚气丹",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "sun_herbs": {
+          "availability_id": "A072",
+          "description": "阳坡原生灵草",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "shade_herbs": {
+          "availability_id": "A073",
+          "description": "阴谷原生灵草",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "garden_herb_store": {
+          "availability_id": "A075",
+          "description": "管事收草库",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "garden_reward": {
+          "availability_id": "A076",
+          "description": "管事报酬钱箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "alchemy_cash": {
+          "availability_id": "A077",
+          "description": "丹房收款处",
+          "asset_path": "Assets/objects/Li/chest.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "martial_record": {
+          "availability_id": "A086",
+          "description": "演武录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "manual_yufeng": {
+          "availability_id": "A087",
+          "description": "御风诀",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "vault_keeper": {
+          "availability_id": "A088",
+          "description": "功法阁守阁",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "deposit_ledger": {
+          "availability_id": "A090",
+          "description": "押金册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "deposit_stock": {
+          "availability_id": "A097",
+          "description": "实际押金箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "allowance_stock": {
+          "availability_id": "A098",
+          "description": "月例钱箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "martial_arena": {
+          "availability_id": "A104",
+          "description": "演武场设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "martial_teacher": {
+          "availability_id": "A105",
+          "description": "教习",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "trial_token": {
+          "availability_id": "A112",
+          "description": "试炼令牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ward_talisman": {
+          "availability_id": "A114",
+          "description": "避障符",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "mine_gate": {
+          "availability_id": "A116",
+          "description": "矿洞门体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "stone_barrier": {
+          "availability_id": "A118",
+          "description": "洞口石障",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "mine_lamp": {
+          "availability_id": "A122",
+          "description": "矿灯",
+          "asset_path": "Assets/objects/Li/lantern.json"
+        },
+        "trial_record": {
+          "availability_id": "A124",
+          "description": "试炼录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_ore": {
+          "availability_id": "A132",
+          "description": "东壁矿藏",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "deep_ore": {
+          "availability_id": "A133",
+          "description": "深处矿藏",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "manual_zhuji": {
+          "availability_id": "A138",
+          "description": "筑基要诀",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "true_roll": {
+          "availability_id": "A143",
+          "description": "真传名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "true_token": {
+          "availability_id": "A145",
+          "description": "真传玉牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sect_ledger": {
+          "availability_id": "A147",
+          "description": "山门修行录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "sect_scribe": {
+          "availability_id": "A152",
+          "description": "书吏",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        }
+      }
+    }
+  },
+  "title": "引气 / 入体"
+}

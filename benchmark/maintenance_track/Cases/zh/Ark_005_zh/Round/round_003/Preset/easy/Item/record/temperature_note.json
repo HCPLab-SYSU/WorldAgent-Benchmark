@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "temperature_note",
+  "item_type_id": "record",
+  "name": "温度记录",
+  "description": "登记寒潮告警与随后环境稳定结论",
+  "asset_path": "Assets/objects/Ark/greenhouse_temperature_record.json",
+  "properties": {},
+  "state": {
+    "alarm": false,
+    "stable": false,
+    "certified": false,
+    "readings": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "med_corner"
+  }
+}

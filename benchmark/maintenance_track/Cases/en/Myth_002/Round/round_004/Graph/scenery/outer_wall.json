@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "no external route at the rear; evidence cannot be planted from here",
+  "id": "outer_wall",
+  "kind": "graph",
+  "name": "storage-area outer wall",
+  "parent_id": "scenery",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

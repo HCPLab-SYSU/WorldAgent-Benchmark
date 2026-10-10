@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "Eight-Fast-Boat Formation with Crews; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "boat_berth",
+    "kind": "second_level_graph"
+  },
+  "id": "fleet",
+  "item_type_id": "fleet",
+  "kind": "item",
+  "name": "Eight-Fast-Boat Formation with Crews",
+  "properties": {
+    "name": "Eight-Fast-Boat Formation with Crews"
+  },
+  "state": {
+    "status": "Not Night-Mustered"
+  },
+  "type": "item_instance"
+}

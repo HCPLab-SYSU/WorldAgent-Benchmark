@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "requisition_sandbags",
+  "name": "分账领取一批物资",
+  "description": "实际领用一批物资时源库存扣减、领用批次增加分别独立触发；只写一个目标 quantity，保留数量守恒",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "单次写入的库存或批次"
+    },
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "按本次实际收付后的余额，非任意数字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.quantity",
+    "value": "$quantity"
+  }
+}

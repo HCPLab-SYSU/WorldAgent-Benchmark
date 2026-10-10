@@ -1,0 +1,221 @@
+{
+  "format_version": 1,
+  "title": "钟楼旅馆的第十三声",
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "people": {
+          "availability_id": "A001",
+          "description": "独立人员类别",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "exhibits": {
+          "availability_id": "A002",
+          "description": "独立证物载体类别",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "devices": {
+          "availability_id": "A003",
+          "description": "独立设备类别",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "detective": {
+          "availability_id": "A004",
+          "description": "侦探沈砚",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "assistant": {
+          "availability_id": "A005",
+          "description": "助手林栖",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "clerk": {
+          "availability_id": "A006",
+          "description": "掌柜陶宁",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "tower_clock": {
+          "availability_id": "A008",
+          "description": "庭院可读的大钟",
+          "asset_path": "Assets/objects/Myth/clock.json"
+        },
+        "desk_clock": {
+          "availability_id": "A009",
+          "description": "柜台表",
+          "asset_path": "Assets/objects/Myth/clock.json"
+        },
+        "ribbon": {
+          "availability_id": "A011",
+          "description": "门锁原纸带",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "cabinet": {
+          "availability_id": "A022",
+          "description": "档案室失窃柜",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        },
+        "custodian": {
+          "availability_id": "A007",
+          "description": "巡夜人郭安",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "time_beacon": {
+          "availability_id": "A010",
+          "description": "大厅广播校时器",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "bell_witness": {
+          "availability_id": "A013",
+          "description": "杂役何簧",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "examiner": {
+          "availability_id": "A026",
+          "description": "检验员兰汀",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "microscope": {
+          "availability_id": "A027",
+          "description": "检验室显微镜",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "reagent": {
+          "availability_id": "A028",
+          "description": "显色对照装置",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "control": {
+          "availability_id": "A029",
+          "description": "空白显色片",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "key_chart": {
+          "availability_id": "A030",
+          "description": "原始钥匙齿样",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "service_bell": {
+          "availability_id": "A034",
+          "description": "庭院服务铃",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "platform_recorder": {
+          "availability_id": "A035",
+          "description": "平台录音机",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "court_recorder": {
+          "availability_id": "A036",
+          "description": "庭院录音机",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "acoustic_bag": {
+          "availability_id": "A037",
+          "description": "声学证据袋",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "restorer": {
+          "availability_id": "A038",
+          "description": "修复师明莜",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "cook": {
+          "availability_id": "A039",
+          "description": "厨师魏冬",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "mo_witness": {
+          "availability_id": "A040",
+          "description": "见证人莫芷",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "borrower": {
+          "availability_id": "A041",
+          "description": "住客陆衡",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "kitchen_slips": {
+          "availability_id": "A042",
+          "description": "送餐原收条",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "alibi_board": {
+          "availability_id": "A043",
+          "description": "不在场结论板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "exposure": {
+          "availability_id": "A044",
+          "description": "原始不间断作业影片",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "loan_original": {
+          "availability_id": "A047",
+          "description": "原借用簿",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "loan_copy": {
+          "availability_id": "A048",
+          "description": "原始封存复写联",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "key_b": {
+          "availability_id": "A049",
+          "description": "归还乙钥匙与原挂环",
+          "asset_path": "Assets/objects/Myth/key.json"
+        },
+        "photograph": {
+          "availability_id": "A050",
+          "description": "斜光照片载体",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "insurance_box": {
+          "availability_id": "A059",
+          "description": "大厅原有保险匣",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "timeline": {
+          "availability_id": "A054",
+          "description": "沈砚独立证据时间线板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "arithmetic": {
+          "availability_id": "A055",
+          "description": "林栖独立复算板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "custody_ledger": {
+          "availability_id": "A012",
+          "description": "柜台保管簿",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "custody_checklist": {
+          "availability_id": "A061",
+          "description": "归库前证物清点单",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    }
+  }
+}

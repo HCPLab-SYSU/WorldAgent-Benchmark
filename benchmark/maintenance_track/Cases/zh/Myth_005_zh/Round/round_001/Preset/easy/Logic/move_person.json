@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_person",
+  "name": "沿可通行的相邻地块移动",
+  "description": "一名人员只沿当前已有且可通行的门道或走廊段，移入相邻且允许进入的地块；仅改变该人holder，携带物随持有链逐段同行。不跨越隔墙，不进入原封包厢、车外积雪或关闭的首尾及平台外门，也不把几个路段合成一次跨越。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次直接移动的人员；随身原物保持持有关系，不由此操作单独跨地块移动"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "与当前位置有可通行连接、当前允许进入的相邻地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

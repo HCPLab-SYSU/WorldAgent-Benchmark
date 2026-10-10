@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "suke",
+  "item_type_id": "person",
+  "name": "苏柯",
+  "description": "检疫门隔离员",
+  "properties": {
+    "duty": "观察、采样、检疫及解除隔离"
+  },
+  "state": {
+    "health": "健康",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "不适用",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "quarantine"
+  },
+  "asset_path": "Assets/objects/Ark/relay_medic.json"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "本轮可执行行动的人物；初始位置仅是预置实现起点，未代表 Input 中后续行动已经发生",
+  "holder": {
+    "id": "smuggler_truck",
+    "kind": "item"
+  },
+  "id": "ark3_driver",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "绕行货车司机",
+  "properties": {
+    "name": "绕行货车司机",
+    "role": "驾驶藏匿六名未登记感染者的货车"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

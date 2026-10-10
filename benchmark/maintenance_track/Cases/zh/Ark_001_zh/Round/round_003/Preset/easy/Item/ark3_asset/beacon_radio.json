@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "农业站以东灌木丛内仍可使用、频率锁定整合运动惯用波段的无线电；尚未被搜索队找到",
+  "holder": {
+    "id": "farm_bush_east",
+    "kind": "second_level_graph"
+  },
+  "id": "beacon_radio",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "信标无线电",
+  "properties": {
+    "name": "信标无线电",
+    "purpose": "农业站以东灌木丛内仍可使用、频率锁定整合运动惯用波段的无线电；尚未被搜索队找到"
+  },
+  "state": {
+    "status": "operational_unlocated"
+  },
+  "type": "item_instance"
+}

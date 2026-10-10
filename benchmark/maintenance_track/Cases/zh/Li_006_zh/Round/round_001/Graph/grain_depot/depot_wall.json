@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "depot_wall",
+  "parent_id": "grain_depot",
+  "name": "粮仓不可穿越外墙",
+  "description": "粮仓不可穿越外墙的实际空间地块",
+  "q": -1,
+  "r": -1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

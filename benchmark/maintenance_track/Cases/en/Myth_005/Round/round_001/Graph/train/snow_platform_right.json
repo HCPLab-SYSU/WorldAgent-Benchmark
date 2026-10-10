@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Snow outside the vestibule right outer door; no getting off while the car is sealed",
+  "id": "snow_platform_right",
+  "kind": "graph",
+  "name": "Snow step right of the vestibule",
+  "parent_id": "train",
+  "q": -7,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

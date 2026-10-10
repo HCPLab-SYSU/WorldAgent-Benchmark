@@ -1,0 +1,55 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "Independent evidence carrier; original text, observation, comparison and registration are kept separate; may be held by a person or device",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ],
+    "mode": "required"
+  },
+  "id": "exhibit",
+  "kind": "item",
+  "name": "Independent evidence carrier; original text, observation, comparison and registration are kept separate; may be held by a person or device",
+  "properties": {
+    "source": {
+      "description": "Publishes the original identity and physical background; does not mean this round has already investigated",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "comparison": {
+      "description": "Independent comparison history",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "conclusion": {
+      "description": "History of limited conclusions, keeping conclusions for different objects",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "entry": {
+      "description": "History of actual report receipt or handover registration",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "finding": {
+      "description": "History of direct observation of the original object",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "published": {
+      "description": "Whether the finalized conclusion is published",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Whether this inspection's outer sleeve has been sealed; does not mean the original seal was opened",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

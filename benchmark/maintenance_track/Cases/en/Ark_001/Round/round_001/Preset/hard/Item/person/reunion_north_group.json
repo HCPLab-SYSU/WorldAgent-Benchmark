@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "remnants who withdrew from the North Gate into the slum before midnight this round",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_north_group",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "North Gate Reunion remnant",
+  "properties": {
+    "name": "North Gate Reunion remnant",
+    "role": "Reunion"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

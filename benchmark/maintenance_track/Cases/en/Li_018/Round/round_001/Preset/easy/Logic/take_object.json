@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "An item is handed to the designated person on the spot; only the direct holder is changed, without moving the item across distance",
+  "id": "take_object",
+  "kind": "logic",
+  "name": "Pick up or hand over an item on the spot",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

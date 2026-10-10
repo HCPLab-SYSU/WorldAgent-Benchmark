@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dry_vestibule",
+  "parent_id": "archive",
+  "name": "干燥缓冲间",
+  "description": "前厅与干燥室之间的缓冲空间",
+  "q": -1,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

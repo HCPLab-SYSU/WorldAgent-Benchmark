@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Light the hospital floating-dock pilot light after boat-reception preparation has begun; it does not automatically move or moor the evacuation boat",
+  "id": "activate_guidance_light",
+  "kind": "logic",
+  "name": "Light the floating-dock pilot light",
+  "trigger_inputs": {
+    "signal": {
+      "description": "Hospital floating-dock pilot-signal facility",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.guidance_light",
+    "target_id": "$signal",
+    "target_kind": "item",
+    "value": true
+  }
+}

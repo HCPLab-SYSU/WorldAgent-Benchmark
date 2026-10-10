@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "winch",
+  "sprite": null,
+  "tint": "#c7b58b",
+  "priority": 10,
+  "state_overlays": [
+    {
+      "field": "secured",
+      "equals": true,
+      "icon": "Assets/icons/Chen/locked.svg"
+    },
+    {
+      "field": "locked",
+      "equals": true,
+      "icon": "Assets/icons/Chen/locked.svg"
+    }
+  ]
+}

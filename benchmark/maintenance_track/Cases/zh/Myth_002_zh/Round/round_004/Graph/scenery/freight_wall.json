@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "freight_wall",
+  "parent_id": "scenery",
+  "name": "货梯侧隔墙",
+  "description": "阻止检修人员绕过摄录汇合口进入库区",
+  "q": 1,
+  "r": 1,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

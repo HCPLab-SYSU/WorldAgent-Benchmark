@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "An assault squad member knocks down a traffic police officer attempting to intercept the convoy at an intersection.",
+  "id": "push_traffic_cop",
+  "kind": "logic",
+  "name": "Knock down the convoy-blocking traffic police officer",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "traffic_cop",
+    "target_kind": "item",
+    "value": "fallen"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "echo_cave_graph",
+  "connections": {
+    "main_hall_west_fork": {
+      "id": "main_hall_west_fork",
+      "a_id": "main_hall",
+      "b_id": "west_fork",
+      "form": "path",
+      "name": "main_hall 至 west_fork",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_fork_west_lane": {
+      "id": "west_fork_west_lane",
+      "a_id": "west_fork",
+      "b_id": "west_lane",
+      "form": "path",
+      "name": "west_fork 至 west_lane",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_lane_pool_bank": {
+      "id": "west_lane_pool_bank",
+      "a_id": "west_lane",
+      "b_id": "pool_bank",
+      "form": "path",
+      "name": "west_lane 至 pool_bank",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "pool_bank_east_ledge": {
+      "id": "pool_bank_east_ledge",
+      "a_id": "pool_bank",
+      "b_id": "east_ledge",
+      "form": "path",
+      "name": "pool_bank 至 east_ledge",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_ledge_crevasse_gap": {
+      "id": "east_ledge_crevasse_gap",
+      "a_id": "east_ledge",
+      "b_id": "crevasse_gap",
+      "form": "path",
+      "name": "east_ledge 至 crevasse_gap",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crevasse_gap_west_ledge": {
+      "id": "crevasse_gap_west_ledge",
+      "a_id": "crevasse_gap",
+      "b_id": "west_ledge",
+      "form": "path",
+      "name": "crevasse_gap 至 west_ledge",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,852 @@
+{
+  "connections": {
+    "archive_north_boundary": {
+      "a_id": "archive_shelf",
+      "b_id": "north_wall",
+      "description": "Solid boundary continues",
+      "form": "border",
+      "id": "archive_north_boundary",
+      "name": "North cabinet wall continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cold_corner_boundary": {
+      "a_id": "cold_wall",
+      "b_id": "glass_corner",
+      "description": "Solid boundary continues",
+      "form": "border",
+      "id": "cold_corner_boundary",
+      "name": "Northeast corner",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corner_vent_boundary": {
+      "a_id": "glass_corner",
+      "b_id": "ventilation",
+      "description": "Fixed equipment cannot be crossed",
+      "form": "border",
+      "id": "corner_vent_boundary",
+      "name": "North side of the ventilation base",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courtyard_path_west_approach": {
+      "a_id": "courtyard_path",
+      "b_id": "west_approach",
+      "description": "Covered transport passage",
+      "form": "road",
+      "id": "courtyard_path_west_approach",
+      "name": "West courtyard return segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courtyard_path_west_courtyard": {
+      "a_id": "courtyard_path",
+      "b_id": "west_courtyard",
+      "description": "Can bypass the central foot traffic",
+      "form": "road",
+      "id": "courtyard_path_west_courtyard",
+      "name": "West courtyard cross segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "drain_waterbed_boundary": {
+      "a_id": "drain",
+      "b_id": "waterbed",
+      "description": "Adjoins the pool ditch but cannot be entered",
+      "form": "border",
+      "id": "drain_waterbed_boundary",
+      "name": "Atrium drainage edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_courtyard_east_gallery": {
+      "a_id": "east_courtyard",
+      "b_id": "east_gallery",
+      "description": "Optional east wing entrance route",
+      "form": "road",
+      "id": "east_courtyard_east_gallery",
+      "name": "East courtyard return segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_courtyard_loading_bay": {
+      "a_id": "east_courtyard",
+      "b_id": "loading_bay",
+      "description": "In-house handover route",
+      "form": "road",
+      "id": "east_courtyard_loading_bay",
+      "name": "Loading corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_gallery_east": {
+      "a_id": "east_gallery",
+      "b_id": "east",
+      "description": "Reaches the east wing preparation table",
+      "form": "door",
+      "id": "east_gallery_east",
+      "name": "East workshop door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_loading_bay": {
+      "a_id": "east",
+      "b_id": "loading_bay",
+      "description": "Another in-house entrance to the loading area",
+      "form": "door",
+      "id": "east_loading_bay",
+      "name": "East table loading side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entrance_reception": {
+      "a_id": "entrance",
+      "b_id": "reception",
+      "description": "The front lobby adjoins the reception desk",
+      "form": "door",
+      "id": "entrance_reception",
+      "name": "Reception hall door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entrance_ticket_shelter": {
+      "a_id": "entrance",
+      "b_id": "ticket_shelter",
+      "description": "Covered waiting area",
+      "form": "road",
+      "id": "entrance_ticket_shelter",
+      "name": "Waiting-area entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_walk_garden_corner": {
+      "a_id": "garden_walk",
+      "b_id": "garden_corner",
+      "description": "Stops at the drainage maintenance platform",
+      "form": "road",
+      "id": "garden_walk_garden_corner",
+      "name": "Maintenance walk final segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_entrance": {
+      "a_id": "gate",
+      "b_id": "entrance",
+      "description": "Enters the covered front lobby",
+      "form": "road",
+      "id": "gate_entrance",
+      "name": "Main gate inner segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loading_bay_store": {
+      "a_id": "loading_bay",
+      "b_id": "store",
+      "description": "Enters the packing materials store from the loading area",
+      "form": "door",
+      "id": "loading_bay_store",
+      "name": "Packing materials store entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_cold_boundary": {
+      "a_id": "north_wall",
+      "b_id": "cold_wall",
+      "description": "Solid boundary continues",
+      "form": "border",
+      "id": "north_cold_boundary",
+      "name": "Cold-light wing north boundary",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gallery_north_walk": {
+      "a_id": "north_gallery",
+      "b_id": "north_walk",
+      "description": "Covered alternative route",
+      "form": "road",
+      "id": "north_gallery_north_walk",
+      "name": "North corridor segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_walk_west_lobby": {
+      "a_id": "north_walk",
+      "b_id": "west_lobby",
+      "description": "Can bypass the west gallery to reach the same lobby",
+      "form": "road",
+      "id": "north_walk_west_lobby",
+      "name": "West lobby north connecting segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "optics_partition_boundary": {
+      "a_id": "optics_store",
+      "b_id": "dark_partition",
+      "description": "Cannot pass through the solid partition",
+      "form": "border",
+      "id": "optics_partition_boundary",
+      "name": "West side of the light-blocking wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "packing_east": {
+      "a_id": "packing",
+      "b_id": "east",
+      "description": "Clean passage between packing and sorting",
+      "form": "door",
+      "id": "packing_east",
+      "name": "East table packing side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "partition_archive_boundary": {
+      "a_id": "dark_partition",
+      "b_id": "archive_shelf",
+      "description": "Solid boundary continues",
+      "form": "border",
+      "id": "partition_archive_boundary",
+      "name": "North working wing cabinet wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "passage_east_gallery": {
+      "a_id": "passage",
+      "b_id": "east_gallery",
+      "description": "Covered transport passage",
+      "form": "road",
+      "id": "passage_east_gallery",
+      "name": "East gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "passage_north_gallery": {
+      "a_id": "passage",
+      "b_id": "north_gallery",
+      "description": "Alternative route to the central passage",
+      "form": "road",
+      "id": "passage_north_gallery",
+      "name": "North gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "passage_west_approach": {
+      "a_id": "passage",
+      "b_id": "west_approach",
+      "description": "Covered transport passage",
+      "form": "road",
+      "id": "passage_west_approach",
+      "name": "West gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_ab": {
+      "a_id": "wall_a",
+      "b_id": "wall_b",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ab",
+      "name": "West boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_bc": {
+      "a_id": "wall_b",
+      "b_id": "wall_c",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_bc",
+      "name": "West boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_cd": {
+      "a_id": "wall_c",
+      "b_id": "wall_d",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_cd",
+      "name": "West boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_de": {
+      "a_id": "wall_d",
+      "b_id": "wall_e",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_de",
+      "name": "Southwest boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_ef": {
+      "a_id": "wall_e",
+      "b_id": "wall_f",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ef",
+      "name": "South boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_fg": {
+      "a_id": "wall_f",
+      "b_id": "wall_g",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_fg",
+      "name": "South boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_gatei": {
+      "a_id": "gate",
+      "b_id": "wall_i",
+      "description": "Can only enter and leave along the main gate road",
+      "form": "border",
+      "id": "perimeter_gatei",
+      "name": "Main gate east boundary",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_gh": {
+      "a_id": "wall_g",
+      "b_id": "wall_h",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_gh",
+      "name": "South boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_hgate": {
+      "a_id": "wall_h",
+      "b_id": "gate",
+      "description": "Can only enter and leave along the main gate road",
+      "form": "border",
+      "id": "perimeter_hgate",
+      "name": "Main gate west boundary",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_ij": {
+      "a_id": "wall_i",
+      "b_id": "wall_j",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ij",
+      "name": "Southeast boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_jk": {
+      "a_id": "wall_j",
+      "b_id": "wall_k",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_jk",
+      "name": "East boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_kl": {
+      "a_id": "wall_k",
+      "b_id": "wall_l",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_kl",
+      "name": "East boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_lm": {
+      "a_id": "wall_l",
+      "b_id": "wall_m",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_lm",
+      "name": "East boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_mn": {
+      "a_id": "wall_m",
+      "b_id": "wall_n",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_mn",
+      "name": "East boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_no": {
+      "a_id": "wall_n",
+      "b_id": "wall_o",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_no",
+      "name": "East boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_op": {
+      "a_id": "wall_o",
+      "b_id": "wall_p",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_op",
+      "name": "Northeast boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_pq": {
+      "a_id": "wall_p",
+      "b_id": "wall_q",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_pq",
+      "name": "North boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_qr": {
+      "a_id": "wall_q",
+      "b_id": "wall_r",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_qr",
+      "name": "North boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_rs": {
+      "a_id": "wall_r",
+      "b_id": "wall_s",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_rs",
+      "name": "North boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_st": {
+      "a_id": "wall_s",
+      "b_id": "wall_t",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_st",
+      "name": "Northwest boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_tu": {
+      "a_id": "wall_t",
+      "b_id": "wall_u",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_tu",
+      "name": "Northwest boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_uv": {
+      "a_id": "wall_u",
+      "b_id": "wall_v",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_uv",
+      "name": "Northwest boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_vw": {
+      "a_id": "wall_v",
+      "b_id": "wall_w",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_vw",
+      "name": "Northwest boundary continues",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_wa": {
+      "a_id": "wall_w",
+      "b_id": "wall_a",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_wa",
+      "name": "West boundary closes",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reception_south_gallery": {
+      "a_id": "reception",
+      "b_id": "south_gallery",
+      "description": "Covered transport passage",
+      "form": "road",
+      "id": "reception_south_gallery",
+      "name": "South gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reception_southeast_gallery": {
+      "a_id": "reception",
+      "b_id": "southeast_gallery",
+      "description": "Covered material transport passage",
+      "form": "road",
+      "id": "reception_southeast_gallery",
+      "name": "Southeast rain gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reception_southwest_gallery": {
+      "a_id": "reception",
+      "b_id": "southwest_gallery",
+      "description": "Covered courtyard route",
+      "form": "road",
+      "id": "reception_southwest_gallery",
+      "name": "Southwest gallery entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_gallery_passage": {
+      "a_id": "south_gallery",
+      "b_id": "passage",
+      "description": "Reaches the central passage segment by segment",
+      "form": "road",
+      "id": "south_gallery_passage",
+      "name": "South gallery inner segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "southeast_gallery_east_courtyard": {
+      "a_id": "southeast_gallery",
+      "b_id": "east_courtyard",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "southeast_gallery_east_courtyard",
+      "name": "East courtyard south segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "southwest_gallery_courtyard_path": {
+      "a_id": "southwest_gallery",
+      "b_id": "courtyard_path",
+      "description": "Does not step into the water basin",
+      "form": "road",
+      "id": "southwest_gallery_courtyard_path",
+      "name": "West courtyard south segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "store_packing": {
+      "a_id": "store",
+      "b_id": "packing",
+      "description": "Actual entrance between function rooms",
+      "form": "door",
+      "id": "store_packing",
+      "name": "Packing preparation door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ticket_shelter_garden_walk": {
+      "a_id": "ticket_shelter",
+      "b_id": "garden_walk",
+      "description": "Walk along the outer side of the pool",
+      "form": "road",
+      "id": "ticket_shelter_garden_walk",
+      "name": "Maintenance walk entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ticket_shelter_southwest_gallery": {
+      "a_id": "ticket_shelter",
+      "b_id": "southwest_gallery",
+      "description": "Leads back to the reception area",
+      "form": "road",
+      "id": "ticket_shelter_southwest_gallery",
+      "name": "Waiting-area return segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vent_packing_boundary": {
+      "a_id": "ventilation",
+      "b_id": "packing",
+      "description": "The packing area cannot cross north through the base",
+      "form": "border",
+      "id": "vent_packing_boundary",
+      "name": "South side of the ventilation base",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "waterbed_courtyard_boundary": {
+      "a_id": "waterbed",
+      "b_id": "west_courtyard",
+      "description": "Must not shortcut into the pool",
+      "form": "border",
+      "id": "waterbed_courtyard_boundary",
+      "name": "West courtyard pool bank",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_approach_west_lobby": {
+      "a_id": "west_approach",
+      "b_id": "west_lobby",
+      "description": "Reaches the lobby segment by segment",
+      "form": "road",
+      "id": "west_approach_west_lobby",
+      "name": "West examination wing front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_courtyard_west_lobby": {
+      "a_id": "west_courtyard",
+      "b_id": "west_lobby",
+      "description": "Examination entrance of the courtyard route",
+      "form": "road",
+      "id": "west_courtyard_west_lobby",
+      "name": "West courtyard lobby segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_drain_boundary": {
+      "a_id": "west_wall",
+      "b_id": "drain",
+      "description": "The ditch is not a road",
+      "form": "border",
+      "id": "west_drain_boundary",
+      "name": "West-wall drain bank",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_glass_boundary": {
+      "a_id": "west",
+      "b_id": "west_wall",
+      "description": "Adjoins but cannot be crossed",
+      "form": "border",
+      "id": "west_glass_boundary",
+      "name": "West table glass boundary",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_lobby_optics_store": {
+      "a_id": "west_lobby",
+      "b_id": "optics_store",
+      "description": "Function room beside the lobby",
+      "form": "door",
+      "id": "west_lobby_optics_store",
+      "name": "Optics spare-parts door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_lobby_west": {
+      "a_id": "west_lobby",
+      "b_id": "west",
+      "description": "The four boxes pass through the lobby together into the room",
+      "form": "door",
+      "id": "west_lobby_west",
+      "name": "Transmission workshop door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "glass_court",
+  "type": "graph_connections"
+}

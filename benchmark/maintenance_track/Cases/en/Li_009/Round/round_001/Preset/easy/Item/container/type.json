@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Evidence Box and Archive Cabinet",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "container",
+  "kind": "item",
+  "name": "Evidence Box and Archive Cabinet",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "sealed": {
+      "description": "Closed storage state",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

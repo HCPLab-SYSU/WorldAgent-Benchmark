@@ -1,0 +1,26 @@
+{
+  "description": "血库技工在已经打开的冷藏柜旁实际核查指定血袋温度；记录已检查，不自动开柜、改变血液可用性或转运。",
+  "id": "hospital_blood_check",
+  "kind": "logic",
+  "name": "检查血袋温度",
+  "trigger_inputs": {
+    "blood": {
+      "description": "被核查的医院血袋批次",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "technician": {
+      "description": "实际核查的血库技工",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.temperature_checked",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

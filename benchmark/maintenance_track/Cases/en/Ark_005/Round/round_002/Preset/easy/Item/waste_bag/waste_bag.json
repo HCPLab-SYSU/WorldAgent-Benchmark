@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+  "description": "The original bag that has collected the contaminated waste soil of the west bed; not yet sealed",
+  "holder": {
+    "id": "west_bed",
+    "kind": "second_level_graph"
+  },
+  "id": "waste_bag",
+  "item_type_id": "waste_bag",
+  "kind": "item",
+  "name": "Original Contaminated Waste Bag",
+  "properties": {
+    "origin": "Contaminated waste soil of the west bed"
+  },
+  "state": {
+    "contaminated": true,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

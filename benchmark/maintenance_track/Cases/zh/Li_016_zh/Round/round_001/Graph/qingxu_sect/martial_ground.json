@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "martial_ground",
+  "parent_id": "qingxu_sect",
+  "name": "演武场",
+  "description": "教习、演武录和完整三段习练场",
+  "q": 4,
+  "r": 4,
+  "terrain": "plaza",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "油渍、车辙、照明检查与拾取螺栓的位置。",
+  "id": "barn_floor",
+  "kind": "graph",
+  "name": "谷仓地面",
+  "parent_id": "barn_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "barn_floor",
+  "type": "second_level_graph_meta"
+}

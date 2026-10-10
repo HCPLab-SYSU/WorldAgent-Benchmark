@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "spot inside the shop where the keeper verifies the original pawn ticket",
+  "id": "pawn_shop",
+  "kind": "graph",
+  "name": "Pawn Shop",
+  "parent_id": "ashford_town",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "shop",
+  "type": "second_level_graph_meta"
+}

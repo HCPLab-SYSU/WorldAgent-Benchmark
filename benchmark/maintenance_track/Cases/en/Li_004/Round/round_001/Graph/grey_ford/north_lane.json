@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Continuous camp lane from the camp gate to the riverside road",
+  "id": "north_lane",
+  "kind": "graph",
+  "name": "North Camp Lane",
+  "parent_id": "grey_ford",
+  "q": -3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

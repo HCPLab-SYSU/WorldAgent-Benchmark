@@ -1,0 +1,43 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "切城案例中的设备实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "ark_patient_group",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "equipment",
+  "kind": "item",
+  "name": "equipment",
+  "properties": {
+    "function": {
+      "description": "function 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "active": {
+      "description": "active 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "secured 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

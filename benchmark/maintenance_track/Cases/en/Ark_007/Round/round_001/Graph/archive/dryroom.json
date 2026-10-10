@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Temporary ledger storage and inspection location, with a separate inner door to the Cold Room",
+  "id": "dryroom",
+  "kind": "graph",
+  "name": "Dry Room",
+  "parent_id": "archive",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

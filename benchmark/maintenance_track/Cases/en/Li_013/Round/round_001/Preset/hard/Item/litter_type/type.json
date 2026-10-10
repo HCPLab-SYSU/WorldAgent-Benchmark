@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "description": "stretcher type; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "litter_type",
+  "kind": "item",
+  "name": "stretcher type",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

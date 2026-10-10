@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Third Camp Ration Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "front_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "receiver_c",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Third Camp Ration Clerk",
+  "properties": {
+    "name": "Third Camp Ration Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

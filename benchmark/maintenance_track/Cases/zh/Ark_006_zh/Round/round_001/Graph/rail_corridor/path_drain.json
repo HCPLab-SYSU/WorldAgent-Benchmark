@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "path_drain",
+  "parent_id": "rail_corridor",
+  "name": "涵沟巡检段",
+  "description": "沿南侧排水沟盖板设置的人员便道",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

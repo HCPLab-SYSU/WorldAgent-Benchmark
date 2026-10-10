@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "探洞者",
+  "description": "探洞者",
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "清醒活动、休息等本人实际阶段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "vault keeper who handles borrowing and returning copies on deposit",
+  "holder": {
+    "id": "manual_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "vault_keeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Manual Pavilion Vault Keeper",
+  "properties": {
+    "name": "Manual Pavilion Vault Keeper",
+    "role": "Manual Pavilion Vault Keeper"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

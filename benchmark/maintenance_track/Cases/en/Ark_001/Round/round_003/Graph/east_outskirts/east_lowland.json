@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "The wasteland between the barn and the roads around the farm station.",
+  "id": "east_lowland",
+  "kind": "graph",
+  "name": "Wasteland south of the barn",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

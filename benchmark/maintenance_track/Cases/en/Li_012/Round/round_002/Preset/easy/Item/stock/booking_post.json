@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "physical booking slip brought by the messenger; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "messenger",
+    "kind": "item"
+  },
+  "id": "booking_post",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "physical booking slip brought by the messenger",
+  "properties": {
+    "name": "physical booking slip brought by the messenger"
+  },
+  "state": {
+    "phase": "written",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

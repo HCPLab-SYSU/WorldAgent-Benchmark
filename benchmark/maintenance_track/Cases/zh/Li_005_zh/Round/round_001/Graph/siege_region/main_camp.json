@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "main_camp",
+  "parent_id": "siege_region",
+  "name": "中军大营",
+  "description": "中军大营；有限地图中的实际地块",
+  "q": -8,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

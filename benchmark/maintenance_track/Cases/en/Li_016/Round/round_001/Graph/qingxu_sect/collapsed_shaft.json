@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/rubble.json",
+  "description": "collapsed impassable area beside the east wall",
+  "id": "collapsed_shaft",
+  "kind": "graph",
+  "name": "Collapsed Shaft",
+  "parent_id": "qingxu_sect",
+  "q": 13,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "blocked"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

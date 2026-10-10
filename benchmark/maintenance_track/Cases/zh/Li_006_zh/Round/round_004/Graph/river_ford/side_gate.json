@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_gate",
+  "parent_id": "river_ford",
+  "name": "偏寨口",
+  "description": "偏寨口的实际空间地块",
+  "q": 3,
+  "r": -8,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

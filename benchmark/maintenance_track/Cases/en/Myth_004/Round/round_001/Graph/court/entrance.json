@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Rain-protected entrance buffer outside the reception desk",
+  "id": "entrance",
+  "kind": "graph",
+  "name": "Visitor Lobby",
+  "parent_id": "court",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

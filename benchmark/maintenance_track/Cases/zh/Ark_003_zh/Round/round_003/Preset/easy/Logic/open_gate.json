@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_gate",
+  "name": "开启水闸",
+  "description": "通过控制连杆开启单扇水闸，不执行任何隐含排水或行船",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "gate": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次开启的闸门"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$gate",
+    "path": "state.open",
+    "value": true
+  }
+}

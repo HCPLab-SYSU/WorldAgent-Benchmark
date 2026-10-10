@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "new_bridge",
+  "item_type_id": "record",
+  "name": "桥新卡",
+  "description": "给桥扣盒的独立空白新卡，尚未书写或安装，不能代替原桥旧卡",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "content": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "catalogue"
+  }
+}

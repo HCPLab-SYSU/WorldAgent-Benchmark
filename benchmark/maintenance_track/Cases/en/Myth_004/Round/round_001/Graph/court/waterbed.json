@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "description": "Separates the roads on both sides; must not be entered as a shortcut",
+  "id": "waterbed",
+  "kind": "graph",
+  "name": "Atrium Water Basin",
+  "parent_id": "court",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

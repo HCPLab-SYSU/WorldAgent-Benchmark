@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_medicine",
+  "name": "领取药品",
+  "description": "人员领取一批药品成为其直接持有者；本次不改变人员位置，也不包含交柜或验收。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取的药品批次"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

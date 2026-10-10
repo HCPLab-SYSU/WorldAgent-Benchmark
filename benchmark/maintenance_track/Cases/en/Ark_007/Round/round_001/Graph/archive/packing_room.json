@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Packing room north of the Vault, linking the vault anteroom and the supplies room",
+  "id": "packing_room",
+  "kind": "graph",
+  "name": "Archival Packing Room",
+  "parent_id": "archive",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

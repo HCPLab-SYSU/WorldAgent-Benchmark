@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "the watch shed for water-condition observation and duty",
+  "id": "watch_shed",
+  "kind": "graph",
+  "name": "watch shed",
+  "parent_id": "levee_line",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

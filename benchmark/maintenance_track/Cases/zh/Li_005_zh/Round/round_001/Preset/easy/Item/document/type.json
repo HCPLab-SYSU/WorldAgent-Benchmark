@@ -1,0 +1,30 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "document",
+  "name": "实物文书",
+  "description": "实物文书；单一身份，holder是唯一位置事实，不保存人数位置重复索引",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立实体名称"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本对象当前实际状态或实物文字"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "cargo"
+    ]
+  }
+}

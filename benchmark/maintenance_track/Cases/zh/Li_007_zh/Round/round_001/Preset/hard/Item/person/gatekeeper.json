@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "雾灯庄园的门房",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "gatekeeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "门房",
+  "properties": {
+    "name": "门房",
+    "role": "门房"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

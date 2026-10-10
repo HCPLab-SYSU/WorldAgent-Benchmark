@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/winch.json",
+  "description": "竖井卷扬机房",
+  "holder": {
+    "id": "winch_house",
+    "kind": "second_level_graph"
+  },
+  "id": "winch_house_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "卷扬房",
+  "properties": {
+    "category": "fixture",
+    "name": "卷扬房"
+  },
+  "state": {
+    "status": "未就位"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+  "description": "Failed relay communication aerial",
+  "holder": {
+    "id": "aerial_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "aerial",
+  "item_type_id": "antenna",
+  "kind": "item",
+  "name": "Relay Aerial",
+  "properties": {},
+  "state": {
+    "aligned": false,
+    "diagnosis": "unknown",
+    "grounded": false,
+    "isolated": false,
+    "powered": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The operator opens a hose line at the pump point, only making that line start discharging",
+  "id": "spray_and_confirm",
+  "kind": "logic",
+  "name": "Open hose discharge",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "hose": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$hose",
+    "target_kind": "item",
+    "value": "discharging"
+  }
+}

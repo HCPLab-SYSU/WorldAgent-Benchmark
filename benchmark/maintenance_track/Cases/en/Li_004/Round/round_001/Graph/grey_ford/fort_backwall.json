@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Wall between the cemetery and the guard barracks; cannot be gone around or crossed",
+  "id": "fort_backwall",
+  "kind": "graph",
+  "name": "Ford Fort South Wall",
+  "parent_id": "grey_ford",
+  "q": 4,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

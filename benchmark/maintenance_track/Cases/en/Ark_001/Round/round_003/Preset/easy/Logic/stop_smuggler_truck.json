@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The sentry stops the freight truck taking the forest trail detour at the established temporary post; actually change the truck from moving to stopped, without claiming it has been formally detained, towed, or its personnel transferred",
+  "id": "stop_smuggler_truck",
+  "kind": "logic",
+  "name": "Stop the diverted freight truck",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "The on-duty sentry",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "detour freight truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": false
+  }
+}

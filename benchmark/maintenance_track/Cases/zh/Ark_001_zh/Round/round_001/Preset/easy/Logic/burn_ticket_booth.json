@@ -1,0 +1,15 @@
+{
+  "description": "验票亭被点燃，实际进入起火状态。",
+  "id": "burn_ticket_booth",
+  "kind": "logic",
+  "name": "点燃货运验票亭",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ticket_booth",
+    "target_kind": "item",
+    "value": "burning"
+  },
+  "asset_path": null
+}

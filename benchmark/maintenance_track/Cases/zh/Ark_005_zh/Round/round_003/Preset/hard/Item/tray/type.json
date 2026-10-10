@@ -1,0 +1,31 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "tray",
+  "name": "育苗盘",
+  "description": "独立的基质和种子培养容器",
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+  "properties": {},
+  "state": {
+    "moist": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "基质是否湿润"
+    },
+    "planted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否实际播种"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次保温萌发当前阶段：idle 为未开始，germinating 为萌发中，completed 为本次萌发已结束；收走幼苗不重置该阶段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

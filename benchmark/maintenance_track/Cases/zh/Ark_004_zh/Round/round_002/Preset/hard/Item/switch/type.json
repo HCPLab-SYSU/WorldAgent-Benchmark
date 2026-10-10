@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "switch",
+  "name": "供电闸",
+  "description": "独立的供电接通装置",
+  "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+  "properties": {},
+  "state": {
+    "engaged": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "供电闸已合上"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "grain_convoy",
+  "item_type_id": "convoy",
+  "name": "主运输组织",
+  "description": "主运输组织；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "主运输组织"
+  },
+  "state": {
+    "count": 0,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wagon_line"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "pickle jar filled with vegetables awaiting sealing; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "pickles",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "pickle jar filled with vegetables awaiting sealing",
+  "properties": {
+    "name": "pickle jar filled with vegetables awaiting sealing"
+  },
+  "state": {
+    "phase": "unsealed",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

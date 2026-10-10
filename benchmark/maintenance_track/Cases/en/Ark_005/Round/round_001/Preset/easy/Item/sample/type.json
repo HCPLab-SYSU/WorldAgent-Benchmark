@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+  "description": "The original tube and its sampling and test results for this round",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "sample",
+  "kind": "item",
+  "name": "Air Sample",
+  "properties": {
+    "source": {
+      "description": "Fixed source side of the sample",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "collected": {
+      "description": "Whether this round's air sampling is complete",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "result": {
+      "description": "Test conclusion; unknown before testing",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

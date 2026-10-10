@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_return",
+  "parent_id": "cultivation",
+  "name": "收存回廊",
+  "description": "隔离柜间与南部通廊之间的后勤回路",
+  "q": 2,
+  "r": 4,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "main pedestrian passage between the parking area and the clinic front door",
+  "id": "shelter_path",
+  "kind": "graph",
+  "name": "Clinic Walkway",
+  "parent_id": "refuge",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

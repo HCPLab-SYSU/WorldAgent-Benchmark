@@ -1,0 +1,79 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "rain_archive",
+  "connections": {
+    "north_corridor_duty_entry": {
+      "id": "north_corridor_duty_entry",
+      "a_id": "north_corridor",
+      "b_id": "duty_entry",
+      "form": "road",
+      "name": "北档案翼段",
+      "description": "主廊经门廊进入工作翼",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "duty_entry_duty": {
+      "id": "duty_entry_duty",
+      "a_id": "duty_entry",
+      "b_id": "duty",
+      "form": "door",
+      "name": "值勤档案间门",
+      "description": "进入独立核验现场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_front_sealed": {
+      "id": "inner_front_sealed",
+      "a_id": "duty_entry",
+      "b_id": "inner_archive",
+      "form": "door",
+      "name": "内室正门",
+      "description": "历史进出由此且被影片覆盖；本次调查时已封闭",
+      "tags": [
+        "sealed"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "inner_rear_sealed": {
+      "id": "inner_rear_sealed",
+      "a_id": "duty",
+      "b_id": "inner_archive",
+      "form": "door",
+      "name": "内室后门",
+      "description": "十七点起保持原封，封条在值勤间一侧可检查",
+      "tags": [
+        "sealed"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "inner_fixed_window": {
+      "id": "inner_fixed_window",
+      "a_id": "inner_archive",
+      "b_id": "wall_r",
+      "form": "border",
+      "name": "内室固定玻璃窗界",
+      "description": "内室北侧固定窗与围墙接壤，无可开启通路；不是第三扇门",
+      "tags": [
+        "fixed_glass",
+        "sealed_boundary"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

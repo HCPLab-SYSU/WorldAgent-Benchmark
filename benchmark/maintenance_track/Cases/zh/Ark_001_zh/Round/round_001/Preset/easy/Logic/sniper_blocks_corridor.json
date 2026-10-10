@@ -1,0 +1,15 @@
+{
+  "description": "钟楼狙击手用火力封锁中央大道撤离走廊中段。",
+  "id": "sniper_blocks_corridor",
+  "kind": "logic",
+  "name": "狙击火力封锁走廊",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "evac_corridor",
+    "target_kind": "item",
+    "value": "blocked_by_sniper"
+  },
+  "asset_path": null
+}

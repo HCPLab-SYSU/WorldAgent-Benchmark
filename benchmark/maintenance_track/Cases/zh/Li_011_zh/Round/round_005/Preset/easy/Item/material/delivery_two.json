@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "delivery_two",
+  "item_type_id": "material",
+  "name": "第二批二十匹交割布",
+  "description": "第二批二十匹交割布",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dry_rack_row"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "第二批二十匹交割布",
+    "category": "material",
+    "unit": "匹"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "尚未加工",
+    "quality": "合格",
+    "finish": "干色布",
+    "covered": false
+  }
+}

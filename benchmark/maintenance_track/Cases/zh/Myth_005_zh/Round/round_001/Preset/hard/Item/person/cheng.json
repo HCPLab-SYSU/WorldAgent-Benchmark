@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cheng",
+  "item_type_id": "person",
+  "name": "调查者程霜",
+  "description": "调查者程霜，初在隔间门前",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {
+    "source": "调查者程霜，初在隔间门前"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "analyzing": false,
+    "testimony": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "compartment"
+  }
+}

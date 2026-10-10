@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "ready_facility",
+  "name": "实际整备或检验一台设施使其可用",
+  "description": "实际整备或检验一台设施使其可用；一次触发只完成本动作，不自动完成前置、移动或后续登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的实际执行人物"
+    },
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的单个实际对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.status",
+    "value": "可用"
+  }
+}

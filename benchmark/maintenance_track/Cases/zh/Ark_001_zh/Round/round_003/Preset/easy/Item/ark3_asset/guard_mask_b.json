@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "待发给另一名看守警员的口罩",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_mask_b",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "警员乙口罩",
+  "properties": {
+    "name": "警员乙口罩",
+    "purpose": "待发给另一名看守警员的口罩"
+  },
+  "state": {
+    "status": "unused"
+  },
+  "type": "item_instance"
+}

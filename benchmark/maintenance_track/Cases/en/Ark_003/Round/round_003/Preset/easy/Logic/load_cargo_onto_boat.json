@@ -1,0 +1,39 @@
+{
+  "asset_path": null,
+  "description": "Use the dock rope hoist to load the same medicine box into the evacuation boat's dry cargo position; it does not imply the carrier's movement or the hospital's acceptance",
+  "id": "load_cargo_onto_boat",
+  "kind": "logic",
+  "name": "Load the medicine box onto the evacuation boat",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who hands the medicine box over beside the rope hoist",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "boat": {
+      "description": "The evacuation boat carrying the medicine box",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The medicine box loaded onto the evacuation boat",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "hoist": {
+      "description": "The inner-harbor wharf rope hoist actually used this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": {
+      "id": "$boat",
+      "kind": "item"
+    }
+  }
+}

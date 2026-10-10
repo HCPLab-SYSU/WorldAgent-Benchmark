@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "持有者在已到达的指定收货地点卸下并交付实物，使其归属该地点；不自动完成此前路程，不用于普通丢弃或自行移动。",
+  "id": "deliver_item_at_cell",
+  "kind": "logic",
+  "name": "向到达的收货地点交付实物",
+  "trigger_inputs": {
+    "object": {
+      "description": "已运到收货地点的实物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "实际收货地点",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

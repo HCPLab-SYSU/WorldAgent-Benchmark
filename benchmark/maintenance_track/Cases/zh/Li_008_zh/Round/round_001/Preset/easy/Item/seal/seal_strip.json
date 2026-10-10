@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "seal_strip",
+  "item_type_id": "seal",
+  "name": "前门原封条",
+  "description": "前门原封条；对应入口连接 front_search_entry，初始尚未贴封",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "前门原封条",
+    "door": "seal_door"
+  },
+  "state": {
+    "phase": "未贴"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seal_door"
+  }
+}

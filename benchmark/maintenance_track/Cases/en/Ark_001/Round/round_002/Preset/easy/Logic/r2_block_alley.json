@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Reunion remnants deploy sandbags at the slum alley entrance as a seal, secured records that it has been deployed; this action does not seal the cellar entrance, nor does it replace moving the wounded into the cellar.",
+  "id": "r2_block_alley",
+  "kind": "logic",
+  "name": "Sandbag seal at the alley entrance",
+  "trigger_inputs": {
+    "force": {
+      "description": "Reunion remnants who deployed it",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sandbags": {
+      "description": "alley entrance sandbags",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$sandbags",
+    "target_kind": "item",
+    "value": true
+  }
+}

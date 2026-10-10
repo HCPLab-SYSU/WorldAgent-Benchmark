@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A cargo shed beside the loading floor, indicating no searches have been performed.",
+  "id": "lg_dock_shed",
+  "kind": "graph",
+  "name": "Dock cargo shed",
+  "parent_id": "lg_dock_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

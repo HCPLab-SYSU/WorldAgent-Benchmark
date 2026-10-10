@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "切城案例中的文档实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "optional"
+  },
+  "id": "document",
+  "kind": "item",
+  "name": "document",
+  "properties": {
+    "content": {
+      "description": "content 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "recorded": {
+      "description": "recorded 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

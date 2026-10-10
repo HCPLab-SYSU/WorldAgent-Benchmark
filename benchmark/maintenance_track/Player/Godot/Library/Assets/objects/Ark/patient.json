@@ -1,0 +1,64 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/civilian.png",
+  "tint": "#E5ECEF",
+  "priority": 26,
+  "state_overlays": [
+    {
+      "field": "care",
+      "equals": "bandaged",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "injured",
+      "equals": true,
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "wounded",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "发热",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "Fever",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "体温开始下降",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "condition",
+      "equals": "body temperature has begun to drop",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "care",
+      "equals": "隔离观察",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "care",
+      "equals": "isolation observation",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "care",
+      "equals": "常规观察",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "care",
+      "equals": "Routine observation",
+      "icon": "Assets/icons/Ark/medical.svg"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "description": "西门整合成员已实际溃散后，本次货运区交火结束；只写交火状态，不代替成员群体的溃散状态。",
+  "id": "west_disperse",
+  "kind": "logic",
+  "name": "西门本次交火结束",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_conflict",
+    "target_kind": "item",
+    "value": "ended"
+  },
+  "asset_path": null
+}

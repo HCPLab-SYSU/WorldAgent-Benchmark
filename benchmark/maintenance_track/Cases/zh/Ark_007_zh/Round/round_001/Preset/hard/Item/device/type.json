@@ -1,0 +1,67 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "场站设备",
+  "description": "场站设备；每个实例保留独立身份，各语义状态仅用于适用的对象",
+  "asset_path": "Assets/objects/Ark/archive_device.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "固定职责、原件身份或载体来源"
+    }
+  },
+  "state": {
+    "power": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "互斥供能状态：off停止、on运行、isolated隔离"
+    },
+    "inspection": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际检查或查阅结论"
+    },
+    "repair": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设备修复阶段：pending、working或complete"
+    },
+    "closed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "百叶窗关闭状态"
+    },
+    "locked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "柜门锁定状态"
+    },
+    "alarm": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "最新灰云警报记录"
+    },
+    "published": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "广播终端是否已经发出摘要"
+    },
+    "handover": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "交接审计的文献保管结论"
+    },
+    "broadcast_started": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本次摘要发送是否已经开始；尚未 published 时仍在发送"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

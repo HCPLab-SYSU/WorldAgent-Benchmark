@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rail_time",
+  "item_type_id": "exhibit",
+  "name": "调度室独立铁路校时带",
+  "description": "调度室独立铁路校时带，与原卷同时记录",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "调度室独立铁路校时带，与原卷同时记录"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dispatch"
+  }
+}

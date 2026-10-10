@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "certified_pin",
+  "item_type_id": "material",
+  "name": "已检定联结销",
+  "description": "仓库中唯一与联结器适配的原检定销",
+  "asset_path": "Assets/objects/Ark/rail_pin.json",
+  "properties": {
+    "purpose": "仓库中唯一与联结器适配的原检定销"
+  },
+  "state": {
+    "consumed": false,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  }
+}

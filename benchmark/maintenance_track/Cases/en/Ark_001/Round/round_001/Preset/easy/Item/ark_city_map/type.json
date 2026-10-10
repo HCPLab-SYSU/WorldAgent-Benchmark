@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "A physical map with an independent folded state and persistent textual and graphical annotations; it does not serve as a ledger of event successes.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "ark_city_map",
+  "kind": "item",
+  "name": "Annotatable physical map",
+  "properties": {
+    "name": {
+      "description": "Map name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "Actual use of the map",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "annotation": {
+      "description": "Annotation text actually written on the map",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "unfolded": {
+      "description": "Whether the map has been spread open",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

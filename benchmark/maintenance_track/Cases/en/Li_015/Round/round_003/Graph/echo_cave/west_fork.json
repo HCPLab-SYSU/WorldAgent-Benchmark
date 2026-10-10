@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the west-fork entrance",
+  "id": "west_fork",
+  "kind": "graph",
+  "name": "West-Fork Entrance",
+  "parent_id": "echo_cave",
+  "q": 6,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

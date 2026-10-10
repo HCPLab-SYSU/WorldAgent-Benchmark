@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_symptoms",
+  "name": "Record Symptoms",
+  "description": "Medical staff record the symptoms observed this time into a patient's chart.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "patient the chart belongs to"
+    },
+    "symptoms": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "symptoms observed this time"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.symptoms_record",
+    "value": "$symptoms"
+  }
+}

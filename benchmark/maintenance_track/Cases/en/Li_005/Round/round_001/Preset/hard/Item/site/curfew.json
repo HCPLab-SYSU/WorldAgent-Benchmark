@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/gate.json",
+  "description": "Main Camp Gate; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "camp_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "curfew",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Main Camp Gate",
+  "properties": {
+    "name": "Main Camp Gate"
+  },
+  "state": {
+    "status": "Not Activated"
+  },
+  "type": "item_instance"
+}

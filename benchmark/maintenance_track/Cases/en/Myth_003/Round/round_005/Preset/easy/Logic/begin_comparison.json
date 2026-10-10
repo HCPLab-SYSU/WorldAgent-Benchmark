@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person begins one sustained physical-evidence comparison, without automatically producing a specific comparison result",
+  "id": "begin_comparison",
+  "kind": "logic",
+  "name": "Begin sustained physical-evidence comparison",
+  "trigger_inputs": {
+    "person": {
+      "description": "The comparer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.comparing",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

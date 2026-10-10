@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "path_west",
+  "parent_id": "rail_corridor",
+  "name": "西巡检步道",
+  "description": "独立于钢轨的人员出场通路",
+  "q": 0,
+  "r": 1,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

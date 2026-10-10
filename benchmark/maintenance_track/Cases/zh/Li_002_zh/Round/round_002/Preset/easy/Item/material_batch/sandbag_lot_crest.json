@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "子埝抢筑备用的沙袋批次",
+  "holder": {
+    "id": "sand_stock",
+    "kind": "second_level_graph"
+  },
+  "id": "sandbag_lot_crest",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "子埝沙袋批",
+  "properties": {
+    "category": "沙袋批",
+    "name": "子埝沙袋批"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "只"
+  },
+  "type": "item_instance"
+}

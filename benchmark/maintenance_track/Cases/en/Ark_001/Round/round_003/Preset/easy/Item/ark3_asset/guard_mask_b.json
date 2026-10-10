@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Mask to be issued to another guarding police officer",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_mask_b",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Police Officer B's mask",
+  "properties": {
+    "name": "Police Officer B's mask",
+    "purpose": "Mask to be issued to another guarding police officer"
+  },
+  "state": {
+    "status": "unused"
+  },
+  "type": "item_instance"
+}

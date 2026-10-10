@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "tunnel portal and entry checkpoint",
+  "id": "portal_gate",
+  "kind": "graph",
+  "name": "Portal Gate",
+  "parent_id": "portal_camp",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "mountain",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Shed that covers and shelters from rain",
+  "id": "rain_shed",
+  "kind": "graph",
+  "name": "Rain Shed",
+  "parent_id": "dye_yard",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the working end is laid route by route to Face One; the laid duct still connects to the surface fan and is independent of the fixed duct",
+  "holder": {
+    "id": "vent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "vent_duct",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Temporary Supply Duct Working End",
+  "properties": {
+    "category": "fixture",
+    "name": "Supply Duct"
+  },
+  "state": {
+    "status": "not connected"
+  },
+  "type": "item_instance"
+}

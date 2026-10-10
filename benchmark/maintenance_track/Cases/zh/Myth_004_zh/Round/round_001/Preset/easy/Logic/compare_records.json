@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "compare_records",
+  "name": "比较证据特征",
+  "description": "比较明确来源中的一组相关特征并记录此次比较结论；不自动收集来源或形成归责推断",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "比较者"
+    },
+    "sources": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "实际比较的已有来源"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存比较认识的证据或案卷板"
+    },
+    "comparison": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "此次特征比较结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.comparison",
+    "value": "$comparison"
+  }
+}

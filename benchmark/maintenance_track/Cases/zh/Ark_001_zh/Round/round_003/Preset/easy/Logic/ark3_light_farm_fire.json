@@ -1,0 +1,15 @@
+{
+  "description": "农业站爆炸产生火光并照亮周围天空；实际更新该处火光状态，不把比喻性半片天空转为精确照度或面积要求。",
+  "id": "ark3_light_farm_fire",
+  "kind": "logic",
+  "name": "爆炸火光照亮天空",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark3_farm_fire",
+    "target_kind": "item",
+    "value": "burning_and_illuminating_sky"
+  },
+  "asset_path": null
+}

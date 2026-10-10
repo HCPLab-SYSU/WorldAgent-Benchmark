@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/lantern.json",
+  "description": "Tunnel Lighting; independent identity and actual state",
+  "holder": {
+    "id": "adit_track",
+    "kind": "second_level_graph"
+  },
+  "id": "tunnel_lighting",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Tunnel Lighting",
+  "properties": {
+    "category": "Tunnel Lighting",
+    "name": "Tunnel Lighting"
+  },
+  "state": {
+    "status": "disabled"
+  },
+  "type": "item_instance"
+}

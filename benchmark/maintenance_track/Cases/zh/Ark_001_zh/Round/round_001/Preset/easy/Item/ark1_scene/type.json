@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "独立场景物件、光照或烟区；status 为真实物理状态，不是事件账本。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "ark1_scene",
+  "kind": "item",
+  "name": "场景物件与局部状态",
+  "properties": {
+    "name": {
+      "description": "对象名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "身份与状态含义",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "对象当前可检查状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

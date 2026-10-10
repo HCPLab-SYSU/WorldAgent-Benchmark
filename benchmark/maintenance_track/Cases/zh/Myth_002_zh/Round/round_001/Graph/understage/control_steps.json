@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "control_steps",
+  "parent_id": "understage",
+  "name": "后廊梯前段",
+  "description": "控制楼梯下口与后廊之间的人员步段",
+  "q": 2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

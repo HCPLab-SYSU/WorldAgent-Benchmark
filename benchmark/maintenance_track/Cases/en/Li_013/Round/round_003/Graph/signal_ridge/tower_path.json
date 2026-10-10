@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow_road.json",
+  "description": "signal tower approach; a real cell in this bounded region",
+  "id": "tower_path",
+  "kind": "graph",
+  "name": "signal tower approach",
+  "parent_id": "signal_ridge",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow_road",
+  "type": "second_level_graph_meta"
+}

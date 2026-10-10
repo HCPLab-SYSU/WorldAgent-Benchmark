@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "应急照明与正式照明的当前模式",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "control_lighting",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "控制室照明",
+  "properties": {
+    "name": "控制室照明",
+    "purpose": "应急照明与正式照明的当前模式"
+  },
+  "state": {
+    "operational": true,
+    "status": "normal_lighting"
+  },
+  "type": "item_instance"
+}

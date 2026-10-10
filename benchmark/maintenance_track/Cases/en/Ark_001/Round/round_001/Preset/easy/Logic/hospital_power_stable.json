@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Hospital equipment runs stably on the restored city power supply.",
+  "id": "hospital_power_stable",
+  "kind": "logic",
+  "name": "Hospital equipment regains stable power supply",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "hospital_power",
+    "target_kind": "item",
+    "value": "stable"
+  }
+}

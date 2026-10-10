@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_return",
+  "parent_id": "rune_hall",
+  "name": "西柱回廊",
+  "description": "净化室到西柱的维护回路",
+  "q": 8,
+  "r": 1,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

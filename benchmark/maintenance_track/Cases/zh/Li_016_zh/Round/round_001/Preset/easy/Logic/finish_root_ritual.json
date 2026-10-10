@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_root_ritual",
+  "name": "结束测灵仪轨",
+  "description": "双灵光已亮后结束仪轨，只写测灵石实际阶段，不代替档案登记",
+  "asset_path": null,
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "item",
+    "target_id": "root_stone",
+    "path": "state.phase",
+    "value": "finished"
+  }
+}

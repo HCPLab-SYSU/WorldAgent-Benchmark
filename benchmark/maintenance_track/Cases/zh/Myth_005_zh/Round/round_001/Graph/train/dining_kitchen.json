@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dining_kitchen",
+  "parent_id": "train",
+  "name": "餐车厨房",
+  "description": "与餐厅隔墙，只有前廊房门可进出",
+  "q": 7,
+  "r": -1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

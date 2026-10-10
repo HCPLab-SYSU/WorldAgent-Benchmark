@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Camp beds left in the temporary stronghold at the farm station",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "camp_beds",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Camp bed",
+  "properties": {
+    "name": "Camp bed",
+    "purpose": "Camp beds left in the temporary stronghold at the farm station"
+  },
+  "state": {
+    "status": "present"
+  },
+  "type": "item_instance"
+}

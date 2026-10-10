@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "archive_lane_archive_room": {
+      "a_id": "archive_lane",
+      "b_id": "archive_room",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "archive_lane_archive_room",
+      "name": "archive_lane to archive_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "manor_hall_archive_lane": {
+      "a_id": "manor_hall",
+      "b_id": "archive_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "manor_hall_archive_lane",
+      "name": "manor_hall to archive_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "manor_hall_front_notice": {
+      "a_id": "manor_hall",
+      "b_id": "front_notice",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "manor_hall_front_notice",
+      "name": "manor_hall to front_notice",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "willow_manor_graph",
+  "type": "graph_connections"
+}

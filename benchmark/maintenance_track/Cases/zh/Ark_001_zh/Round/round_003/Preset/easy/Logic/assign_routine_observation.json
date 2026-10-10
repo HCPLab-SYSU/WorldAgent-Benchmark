@@ -1,0 +1,26 @@
+{
+  "description": "医疗干员将本轮其余四名货车乘客安排在筛查点常规观察，不作无依据的阴性或放行判断",
+  "id": "assign_routine_observation",
+  "kind": "logic",
+  "name": "安排常规观察",
+  "trigger_inputs": {
+    "medic": {
+      "description": "医疗干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "本轮非发热货车乘客",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "常规观察"
+  },
+  "asset_path": null
+}

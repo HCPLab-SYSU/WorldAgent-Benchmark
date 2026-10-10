@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The control tower also orders the search team to set up an alert perimeter within two kilometers around the explosion site, to prevent Reunion from returning at night to search through things; actually write this content into the record.",
+  "id": "order_night_cordon",
+  "kind": "logic",
+  "name": "Issue the two-kilometer nighttime alert order",
+  "trigger_inputs": {
+    "staff": {
+      "description": "The staff officer issuing the order on behalf of the control tower",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_cordon_order",
+    "target_kind": "item",
+    "value": "The search team sets up an alert perimeter within two kilometers around the explosion site, to prevent Reunion from returning at night to search through things"
+  }
+}

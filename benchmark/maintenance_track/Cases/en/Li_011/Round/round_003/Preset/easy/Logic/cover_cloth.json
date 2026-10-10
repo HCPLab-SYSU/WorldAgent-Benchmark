@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Cover or uncover a batch of original cloth on site; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "cover_cloth",
+  "kind": "logic",
+  "name": "Cover or uncover a batch of original cloth on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "covered": {
+      "description": "True after covering; false after uncovering when the rain stops",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.covered",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$covered"
+  }
+}

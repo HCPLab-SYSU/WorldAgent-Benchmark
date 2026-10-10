@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "waste_bag",
+  "item_type_id": "waste_bag",
+  "name": "原污染废物袋",
+  "description": "已经收拢西床污染废土的原袋，尚未封口",
+  "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+  "properties": {
+    "origin": "西旧床污染废土"
+  },
+  "state": {
+    "sealed": false,
+    "contaminated": true
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_bed"
+  }
+}

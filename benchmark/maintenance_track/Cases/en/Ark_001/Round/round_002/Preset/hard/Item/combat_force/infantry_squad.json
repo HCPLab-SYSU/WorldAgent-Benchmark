@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Military police infantry advancing with the armored vehicle; both attempts to pass through the south alley were suppressed",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "infantry_squad",
+  "item_type_id": "combat_force",
+  "kind": "item",
+  "name": "Military police infantry squad",
+  "properties": {
+    "name": "Military police infantry squad",
+    "role": "Military police infantry"
+  },
+  "state": {
+    "attempts": 0,
+    "posture": "waiting"
+  },
+  "type": "item_instance"
+}

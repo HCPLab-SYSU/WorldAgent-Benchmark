@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Sole ground entrance from the outer yard to the fort entry hall",
+  "id": "fort_gate",
+  "kind": "graph",
+  "name": "Fort Gate Outer Plaza",
+  "parent_id": "relay_yard",
+  "q": 4,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

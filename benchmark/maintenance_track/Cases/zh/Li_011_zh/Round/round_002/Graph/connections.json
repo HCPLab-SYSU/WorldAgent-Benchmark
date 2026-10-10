@@ -1,0 +1,176 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "weaving_order_graph",
+  "connections": {
+    "inspect_bench__loom_bay_b": {
+      "id": "inspect_bench__loom_bay_b",
+      "a_id": "inspect_bench",
+      "b_id": "loom_bay_b",
+      "form": "path",
+      "name": "inspect_bench 至 loom_bay_b",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inspect_bench__sub_rack": {
+      "id": "inspect_bench__sub_rack",
+      "a_id": "inspect_bench",
+      "b_id": "sub_rack",
+      "form": "path",
+      "name": "inspect_bench 至 sub_rack",
+      "description": "坊内通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loom_row__hall_yard": {
+      "id": "loom_row__hall_yard",
+      "a_id": "loom_row",
+      "b_id": "hall_yard",
+      "form": "path",
+      "name": "loom_row 至 hall_yard",
+      "description": "坊内通路（既有端点）",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reel_aisle_to_yard": {
+      "id": "reel_aisle_to_yard",
+      "a_id": "reel_aisle",
+      "b_id": "hall_yard",
+      "form": "path",
+      "name": "工位南道至坊院",
+      "description": "库房至后院逐段通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_to_warp": {
+      "id": "yard_to_warp",
+      "a_id": "hall_yard",
+      "b_id": "warp_bench",
+      "form": "door",
+      "name": "坊院至牵经位",
+      "description": "牵经间南门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_to_bay_b": {
+      "id": "yard_to_bay_b",
+      "a_id": "hall_yard",
+      "b_id": "loom_bay_b",
+      "form": "path",
+      "name": "坊院至乙机位",
+      "description": "南侧连续搬运路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "accounts_to_weigh": {
+      "id": "accounts_to_weigh",
+      "a_id": "counting_room",
+      "b_id": "weigh_post",
+      "form": "path",
+      "name": "账房至秤位",
+      "description": "北侧称量通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "weigh_to_warp": {
+      "id": "weigh_to_warp",
+      "a_id": "weigh_post",
+      "b_id": "warp_bench",
+      "form": "path",
+      "name": "秤位至牵经位",
+      "description": "北侧工位入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "weigh_to_bay_a": {
+      "id": "weigh_to_bay_a",
+      "a_id": "weigh_post",
+      "b_id": "loom_bay_a",
+      "form": "path",
+      "name": "秤位至甲机位",
+      "description": "北机房墙内侧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "bay_a_to_subrack": {
+      "id": "bay_a_to_subrack",
+      "a_id": "loom_bay_a",
+      "b_id": "sub_rack",
+      "form": "path",
+      "name": "甲机位至次布架",
+      "description": "甲机位东侧连续通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loom_row_to_inspect": {
+      "id": "loom_row_to_inspect",
+      "a_id": "loom_row",
+      "b_id": "inspect_bench",
+      "form": "path",
+      "name": "布架至验布案",
+      "description": "中央通道向东接验案",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inspect_to_service": {
+      "id": "inspect_to_service",
+      "a_id": "inspect_bench",
+      "b_id": "service_walk",
+      "form": "path",
+      "name": "验布案至南过道",
+      "description": "验案南侧搬运通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "bay_b_to_service": {
+      "id": "bay_b_to_service",
+      "a_id": "loom_bay_b",
+      "b_id": "service_walk",
+      "form": "path",
+      "name": "乙机位至南过道",
+      "description": "与验案形成实际回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

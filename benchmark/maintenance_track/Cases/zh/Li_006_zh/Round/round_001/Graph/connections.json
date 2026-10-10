@@ -1,0 +1,280 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grain_route_graph",
+  "connections": {
+    "grain_yard__load_lane": {
+      "id": "grain_yard__load_lane",
+      "a_id": "grain_yard",
+      "b_id": "load_lane",
+      "form": "path",
+      "name": "grain_yard 至 load_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "load_lane__wagon_line": {
+      "id": "load_lane__wagon_line",
+      "a_id": "load_lane",
+      "b_id": "wagon_line",
+      "form": "path",
+      "name": "load_lane 至 wagon_line",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wagon_line__seal_shed": {
+      "id": "wagon_line__seal_shed",
+      "a_id": "wagon_line",
+      "b_id": "seal_shed",
+      "form": "path",
+      "name": "wagon_line 至 seal_shed",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "seal_shed__depot_gate": {
+      "id": "seal_shed__depot_gate",
+      "a_id": "seal_shed",
+      "b_id": "depot_gate",
+      "form": "path",
+      "name": "seal_shed 至 depot_gate",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "depot_gate__depot_outer": {
+      "id": "depot_gate__depot_outer",
+      "a_id": "depot_gate",
+      "b_id": "depot_outer",
+      "form": "path",
+      "name": "depot_gate 至 depot_outer",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "depot_outer__route_fork": {
+      "id": "depot_outer__route_fork",
+      "a_id": "depot_outer",
+      "b_id": "route_fork",
+      "form": "path",
+      "name": "depot_outer 至 route_fork",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "route_fork__ridge_path": {
+      "id": "route_fork__ridge_path",
+      "a_id": "route_fork",
+      "b_id": "ridge_path",
+      "form": "path",
+      "name": "route_fork 至 ridge_path",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grain_yard__mule_stable": {
+      "id": "grain_yard__mule_stable",
+      "a_id": "grain_yard",
+      "b_id": "mule_stable",
+      "form": "path",
+      "name": "grain_yard 至 mule_stable",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "mule_stable__fodder_barn": {
+      "id": "mule_stable__fodder_barn",
+      "a_id": "mule_stable",
+      "b_id": "fodder_barn",
+      "form": "path",
+      "name": "mule_stable 至 fodder_barn",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "fodder_barn__picket_gate": {
+      "id": "fodder_barn__picket_gate",
+      "a_id": "fodder_barn",
+      "b_id": "picket_gate",
+      "form": "path",
+      "name": "fodder_barn 至 picket_gate",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "picket_gate__picket_lane": {
+      "id": "picket_gate__picket_lane",
+      "a_id": "picket_gate",
+      "b_id": "picket_lane",
+      "form": "path",
+      "name": "picket_gate 至 picket_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "picket_lane__depot_outer": {
+      "id": "picket_lane__depot_outer",
+      "a_id": "picket_lane",
+      "b_id": "depot_outer",
+      "form": "path",
+      "name": "picket_lane 至 depot_outer",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grain_yard__dispatch_lane": {
+      "id": "grain_yard__dispatch_lane",
+      "a_id": "grain_yard",
+      "b_id": "dispatch_lane",
+      "form": "path",
+      "name": "grain_yard 至 dispatch_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dispatch_lane__dispatch_yard": {
+      "id": "dispatch_lane__dispatch_yard",
+      "a_id": "dispatch_lane",
+      "b_id": "dispatch_yard",
+      "form": "path",
+      "name": "dispatch_lane 至 dispatch_yard",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dispatch_lane__formation_lane": {
+      "id": "dispatch_lane__formation_lane",
+      "a_id": "dispatch_lane",
+      "b_id": "formation_lane",
+      "form": "path",
+      "name": "dispatch_lane 至 formation_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "formation_lane__medic_tent": {
+      "id": "formation_lane__medic_tent",
+      "a_id": "formation_lane",
+      "b_id": "medic_tent",
+      "form": "path",
+      "name": "formation_lane 至 medic_tent",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "medic_tent__wagon_line": {
+      "id": "medic_tent__wagon_line",
+      "a_id": "medic_tent",
+      "b_id": "wagon_line",
+      "form": "path",
+      "name": "medic_tent 至 wagon_line",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wagon_line__picket_gate": {
+      "id": "wagon_line__picket_gate",
+      "a_id": "wagon_line",
+      "b_id": "picket_gate",
+      "form": "path",
+      "name": "wagon_line 至 picket_gate",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "route_fork__official_road": {
+      "id": "route_fork__official_road",
+      "a_id": "route_fork",
+      "b_id": "official_road",
+      "form": "path",
+      "name": "route_fork 至 official_road",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_wait__ridge_entry": {
+      "id": "entry_wait__ridge_entry",
+      "a_id": "entry_wait",
+      "b_id": "ridge_entry",
+      "form": "path",
+      "name": "entry_wait 至 ridge_entry",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_path__entry_wait": {
+      "id": "ridge_path__entry_wait",
+      "a_id": "ridge_path",
+      "b_id": "entry_wait",
+      "form": "path",
+      "name": "ridge_path 至 entry_wait",
+      "description": "区域边界接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "井台巷村内水井",
+  "holder": {
+    "id": "well_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "village_well",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "村内水井",
+  "properties": {
+    "category": "水井",
+    "name": "村内水井"
+  },
+  "state": {
+    "content": "无",
+    "status": "在用"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Start one lamp's lighting, changing only that lamp's running state, without producing observations or moving equipment.",
+  "id": "switch_lamp_on",
+  "kind": "logic",
+  "name": "Turn on one lamp",
+  "trigger_inputs": {
+    "actor": {
+      "description": "operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "lamp": {
+      "description": "this round's lamp",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.running",
+    "target_id": "$lamp",
+    "target_kind": "item",
+    "value": true
+  }
+}

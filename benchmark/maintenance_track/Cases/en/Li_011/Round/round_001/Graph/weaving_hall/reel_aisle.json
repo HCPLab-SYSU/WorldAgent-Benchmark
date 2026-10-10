@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Continuous hauling passage south of the reeling and warping stations",
+  "id": "reel_aisle",
+  "kind": "graph",
+  "name": "South Workstation Passage",
+  "parent_id": "weaving_hall",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "aisle"
+  ],
+  "terrain": "indoor",
+  "type": "second_level_graph_meta"
+}

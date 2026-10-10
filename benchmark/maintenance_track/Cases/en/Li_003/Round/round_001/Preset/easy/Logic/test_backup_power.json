@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the test-run readiness in the backup generator status; single-item write to state.status",
+  "id": "test_backup_power",
+  "kind": "logic",
+  "name": "register backup power test",
+  "trigger_inputs": {
+    "gen": {
+      "description": "the gen provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$gen",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

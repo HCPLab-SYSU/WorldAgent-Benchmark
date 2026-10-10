@@ -1,0 +1,36 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "independent measurable material batch",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "party",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "stock",
+  "kind": "item",
+  "name": "independent measurable material batch",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "stages such as raw material, made, contained, sealed",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "quantity": {
+      "description": "current balance of this material batch",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

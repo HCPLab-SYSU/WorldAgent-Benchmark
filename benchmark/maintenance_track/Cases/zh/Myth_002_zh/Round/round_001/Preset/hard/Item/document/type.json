@@ -1,0 +1,50 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "document",
+  "name": "独立文献与调查载体",
+  "description": "区分原始证词、原片、照片、现场观察和可修订调查判断，不将核验当作产生历史内容",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "固定载体来源与用途"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际文献内容；新记录纸为null"
+    },
+    "verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已在本次调查中核验原件"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "文献是否已封存"
+    },
+    "conclusion": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "写在该文书的明确推断，不是原始证据"
+    },
+    "custody": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保管登记阶段，未登记/进行中/交接完成"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ]
+  }
+}

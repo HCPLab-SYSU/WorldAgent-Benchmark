@@ -1,0 +1,36 @@
+{
+  "description": "发令者实际发布指定命令记录所载的命令或许可，并标记已发布；不会自动执行命令中的移动、保护或治疗。source是本次决策实际使用的信息，允许无直接来源时为null。",
+  "id": "r2_issue_order",
+  "kind": "logic",
+  "name": "发布命令或附条件许可",
+  "trigger_inputs": {
+    "issuer": {
+      "description": "实际发令者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "order": {
+      "description": "本次发布的命令记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "prior_commitments": {
+      "description": "本次发令明确继续遵循的已生效承诺记录；没有时为空列表",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "source": {
+      "description": "实际使用的前因信息",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$order",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,15 @@
+{
+  "description": "通过已修复的中继，军警与罗德岛实际恢复加密联络。",
+  "id": "restore_radio_link",
+  "kind": "logic",
+  "name": "加密联络恢复",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "radio_link",
+    "target_kind": "item",
+    "value": "connected"
+  },
+  "asset_path": null
+}

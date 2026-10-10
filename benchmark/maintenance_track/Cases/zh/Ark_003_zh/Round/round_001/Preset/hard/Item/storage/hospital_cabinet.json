@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hospital_cabinet",
+  "item_type_id": "storage",
+  "name": "医院药柜",
+  "description": "原有的固定收药设施",
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "properties": {
+    "role": "原有的固定收药设施"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pharmacy"
+  }
+}

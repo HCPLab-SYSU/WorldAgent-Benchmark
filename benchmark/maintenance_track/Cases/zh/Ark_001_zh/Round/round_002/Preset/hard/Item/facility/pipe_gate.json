@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "待工程队检查的既有管道闸门，不预置检查结论",
+  "holder": {
+    "id": "lg_pipeline",
+    "kind": "second_level_graph"
+  },
+  "id": "pipe_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "管道闸门",
+  "properties": {
+    "name": "管道闸门",
+    "purpose": "地下通道闸门"
+  },
+  "state": {
+    "operational": true,
+    "status": "uninspected"
+  },
+  "type": "item_instance"
+}

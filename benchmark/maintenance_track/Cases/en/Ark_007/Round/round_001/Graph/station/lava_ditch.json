@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Deep trench under solidified lava, blocking the northwest boundary",
+  "id": "lava_ditch",
+  "kind": "graph",
+  "name": "Old Lava Ditch",
+  "parent_id": "station",
+  "q": -2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ravine",
+  "type": "second_level_graph_meta"
+}

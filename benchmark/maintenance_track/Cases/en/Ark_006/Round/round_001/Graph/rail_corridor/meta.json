@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "cell_size": 1.7,
+  "description": "multiple open-air rail segments and an independent inspection walkway connecting the servicing yard with the wind-shelter area",
+  "id": "rail_corridor",
+  "kind": "graph",
+  "name": "Outer Rail Corridor",
+  "parent_id": "grey_ridge",
+  "second_level_graph_ids": [
+    "cinder_west",
+    "retaining_north",
+    "embankment_north",
+    "signal_hut",
+    "observation_toe",
+    "track_west",
+    "wind_cut",
+    "relay",
+    "track_east",
+    "refuge_approach",
+    "path_west",
+    "path_drain",
+    "path_relay",
+    "path_east",
+    "path_border",
+    "gully",
+    "ash_slope"
+  ],
+  "type": "first_level_graph_meta"
+}

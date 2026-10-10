@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "医疗组携带的便携血库，接入急诊室后为手术供血",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "portable_blood",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "便携血库",
+  "properties": {
+    "function": "应急供血",
+    "name": "便携血库"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

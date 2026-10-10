@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "unmoor_boat",
+  "name": "解开缆绳",
+  "description": "解开艇的系泊缆绳；艇的位置不因此改变",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "解除系泊的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$boat",
+    "path": "state.moored",
+    "value": false
+  }
+}

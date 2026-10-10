@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write_statement",
+  "name": "本人独立落纸",
+  "description": "由见证人本人在自己的空白纸上留下完整独立陈述；首轮须已讲完口述，后续轮的直接书面作证无需补造首轮式口述。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "witness": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本人书写者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本人独立证词纸"
+    },
+    "testimony": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本人完整陈述"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.content",
+    "value": "$testimony"
+  }
+}

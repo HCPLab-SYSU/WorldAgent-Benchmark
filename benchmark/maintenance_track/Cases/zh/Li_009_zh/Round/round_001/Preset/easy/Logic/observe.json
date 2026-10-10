@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe",
+  "name": "在现场完成一次观察或证据比对",
+  "description": "在现场完成一次观察或证据比对；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "观察或比对人"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "所在观察现场"
+    },
+    "subject": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "明确的观察、提问、核验或清点内容"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

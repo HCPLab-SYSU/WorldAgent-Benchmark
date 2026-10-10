@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Same Wounded Guard; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "escort_teams",
+    "kind": "item"
+  },
+  "id": "wounded_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Same Wounded Guard",
+  "properties": {
+    "name": "Same Wounded Guard"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

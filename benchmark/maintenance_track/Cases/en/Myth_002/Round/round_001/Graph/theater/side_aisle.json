@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "another internal personnel route from the foyer to the curtain room",
+  "id": "side_aisle",
+  "kind": "graph",
+  "name": "side aisle",
+  "parent_id": "theater",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

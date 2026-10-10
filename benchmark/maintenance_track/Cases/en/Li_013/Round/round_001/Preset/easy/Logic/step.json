@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Move one entity along a passable connection to an adjacent cell; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "step",
+  "kind": "logic",
+  "name": "Move one entity along a passable connection to an adjacent cell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Moving character, crew, party or transport carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "Adjacent destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

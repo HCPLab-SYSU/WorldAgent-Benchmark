@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The surveyor, at the ford landing head, confirms both lines' booms have been cleared and declares the channel open",
+  "id": "open_channel",
+  "kind": "logic",
+  "name": "Both Line Channels Actually Opened",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.channel_open",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

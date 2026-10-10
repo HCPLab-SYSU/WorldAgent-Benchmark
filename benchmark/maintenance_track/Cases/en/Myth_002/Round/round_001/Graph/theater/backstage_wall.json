@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "outer boundary of the wing; provides no extra outside entrance",
+  "id": "backstage_wall",
+  "kind": "graph",
+  "name": "stage west wall",
+  "parent_id": "theater",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "map",
+  "name": "勘探地图",
+  "description": "勘探地图；字段只表示本类别的物理状态或记录内容",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定的对象名称"
+    }
+  },
+  "state": {
+    "known": {
+      "value_type": "second_level_graph_ref_list",
+      "nullable": false,
+      "description": "有实地观察依据的已知地块集合"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

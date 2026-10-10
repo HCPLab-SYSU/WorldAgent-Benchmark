@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "This batch issue actually increases work-in-process material by two pieces, without cutting or machining",
+  "id": "issue_batch_in",
+  "kind": "logic",
+  "name": "Batch issue: increase work-in-process quantity",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

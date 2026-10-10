@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "机组北侧供维护使用的栈道。",
+  "id": "industry_north_gantry",
+  "kind": "graph",
+  "name": "机组北侧栈道",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

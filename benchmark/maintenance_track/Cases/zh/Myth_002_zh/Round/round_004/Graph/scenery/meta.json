@@ -1,0 +1,24 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "scenery",
+  "parent_id": "double_stage",
+  "name": "旧景片保管区",
+  "description": "货梯汇合口、直线转运廊与有实体边界的库区，格边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "freight_entry",
+    "freight",
+    "store_entry",
+    "store",
+    "maintenance_landing",
+    "freight_wall",
+    "rack_lane",
+    "east_stack",
+    "packing",
+    "fire_wall",
+    "rack_south",
+    "outer_wall"
+  ]
+}

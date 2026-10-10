@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The vanguard operator actually drags one designated exposed civilian to the designated adjacent position inside the alley; only this one person is moved. The mother and the daughter must each make one real move to both escape danger.",
+  "id": "civilian_escort",
+  "kind": "logic",
+  "name": "Drag the exposed civilian into the alley",
+  "trigger_inputs": {
+    "civilian": {
+      "description": "The mother or daughter actually dragged into the alley this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "shelter": {
+      "description": "The position inside the alley actually reached this time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$civilian",
+    "target_kind": "item",
+    "value": {
+      "id": "$shelter",
+      "kind": "second_level_graph"
+    }
+  }
+}

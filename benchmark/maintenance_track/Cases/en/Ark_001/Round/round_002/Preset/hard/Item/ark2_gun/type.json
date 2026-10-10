@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The actual target of the armored vehicle cannon's aim; adjusting the field of fire only changes aiming status and does not substitute for firing or shelling results.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "ark2_gun",
+  "kind": "item",
+  "name": "Vehicle-mounted cannon with field-of-fire status",
+  "properties": {
+    "name": {
+      "description": "Cannon name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "aimed_roofs": {
+      "description": "The rooftop object actually targeted after adjusting the field of fire; an empty list means the field of fire has not yet been adjusted for this round's dilapidated building",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "item_type"
+}

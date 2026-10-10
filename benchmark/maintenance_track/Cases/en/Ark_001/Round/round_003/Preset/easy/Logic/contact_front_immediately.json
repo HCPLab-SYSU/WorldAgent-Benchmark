@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "After the liaison office director receives the Guard Department's actual request for assistance, he immediately contacts the Chernobog outpost and relays to the Doctor the message that two of the six unregistered Infected seized from this round's detour truck have fever and the screening point is short of reagents; this actually forms communicated liaison content and does not prematurely assert an assessment conclusion.",
+  "id": "contact_front_immediately",
+  "kind": "logic",
+  "name": "The director urgently contacts the Chernobog outpost",
+  "trigger_inputs": {
+    "director": {
+      "description": "Liaison office director",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "doctor": {
+      "description": "Outpost Doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "request": {
+      "description": "The Guard Department's request-for-assistance message about this round's freight truck passengers, already received by the director",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "front_contact",
+    "target_kind": "item",
+    "value": "The director has connected to the Chernobog outpost and reported to the Doctor: this round's detouring freight truck yielded six unregistered Infected, two of whom have fevers, and the screening point is short on reagents"
+  }
+}

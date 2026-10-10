@@ -1,0 +1,33 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "equipment",
+  "name": "温室器具",
+  "description": "器具自身工作阶段、开闭和检查状态",
+  "asset_path": "Assets/objects/Ark/greenhouse_equipment.json",
+  "properties": {},
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "器具当前工作阶段"
+    },
+    "open": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "阀门等通断装置当前是否开放"
+    },
+    "checked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "可工作性检查合格的结论是否已登记；实际检查触发本身不改变此字段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "forecourt",
+  "parent_id": "relay_yard",
+  "name": "维修前庭",
+  "description": "调度棚至维修台之间的开阔前庭",
+  "q": 4,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "merchant_wharf",
+  "parent_id": "weaving_order_graph",
+  "name": "商号码头",
+  "description": "交割装船的码头",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "wharf_gate",
+    "berth_ship",
+    "verify_shed",
+    "sign_desk",
+    "return_desk",
+    "sub_wash",
+    "quay_walk",
+    "cargo_ramp",
+    "river_channel",
+    "river_exit",
+    "quay_bank"
+  ]
+}

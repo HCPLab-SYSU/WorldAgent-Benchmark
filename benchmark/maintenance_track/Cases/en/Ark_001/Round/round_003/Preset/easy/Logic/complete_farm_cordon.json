@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The search team completes the alert perimeter setup within two kilometers around the explosion site before daybreak; actually write the alert facility status",
+  "id": "complete_farm_cordon",
+  "kind": "logic",
+  "name": "Complete the perimeter alert around the explosion site",
+  "trigger_inputs": {
+    "team": {
+      "description": "The search team executing the alert setup",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "farm_cordon",
+    "target_kind": "item",
+    "value": "guarded_2km"
+  }
+}

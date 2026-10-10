@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "入口道路外侧可停留的路肩。",
+  "id": "west_road_shoulder",
+  "kind": "graph",
+  "name": "货场接近路边",
+  "parent_id": "west_gate_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

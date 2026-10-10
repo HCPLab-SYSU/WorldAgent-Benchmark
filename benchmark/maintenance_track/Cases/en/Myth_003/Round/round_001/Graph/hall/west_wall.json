@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Solid building side wall; cannot be crossed as a shortcut",
+  "id": "west_wall",
+  "kind": "graph",
+  "name": "Examination wing west wall",
+  "parent_id": "hall",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

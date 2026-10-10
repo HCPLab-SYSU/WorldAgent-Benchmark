@@ -1,0 +1,21 @@
+{
+  "description": "近卫局因六人中两人发热且筛查点试剂不足，向罗德岛联络处请求紧急支援；实际把本次内容写入记录。",
+  "id": "request_emergency_reagent",
+  "kind": "logic",
+  "name": "请求罗德岛紧急试剂支援",
+  "trigger_inputs": {
+    "actor": {
+      "description": "发出请求的近卫局人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "support_request",
+    "target_kind": "item",
+    "value": "本轮绕行货车上的六名被扣感染者中两人发热，筛查点试剂不足，请罗德岛紧急支援"
+  },
+  "asset_path": null
+}

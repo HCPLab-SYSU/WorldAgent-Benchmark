@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The farm station building is affected by an explosion that has already occurred, largely destroyed; actually updates the building's damage status, does not replace the explosion action or firelight, and does not modify the unexploded device or other objects",
+  "id": "explode_farm_station",
+  "kind": "logic",
+  "name": "The farm station buildings are largely destroyed",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "farm_building",
+    "target_kind": "item",
+    "value": "mostly_destroyed"
+  }
+}

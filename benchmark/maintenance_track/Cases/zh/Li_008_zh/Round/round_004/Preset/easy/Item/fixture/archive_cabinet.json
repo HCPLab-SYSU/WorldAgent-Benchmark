@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "archive_cabinet",
+  "item_type_id": "fixture",
+  "name": "案卷阁柜",
+  "description": "案卷阁柜；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "案卷阁柜",
+    "capacity": 1
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "archive_loft"
+  }
+}

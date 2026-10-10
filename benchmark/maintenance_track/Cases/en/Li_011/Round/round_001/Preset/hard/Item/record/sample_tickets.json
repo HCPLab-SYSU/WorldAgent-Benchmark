@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Merchant's original held sample ticket",
+  "holder": {
+    "id": "merchant_steward",
+    "kind": "item"
+  },
+  "id": "sample_tickets",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Merchant's original held sample ticket",
+  "properties": {
+    "category": "record",
+    "name": "Merchant's original held sample ticket",
+    "source_text": "The merchant's original sample ticket for this order, not yet signed or exchanged."
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

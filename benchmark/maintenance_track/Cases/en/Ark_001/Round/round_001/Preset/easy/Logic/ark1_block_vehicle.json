@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The designated truck is actually placed crosswise to become a vehicle blocking the road; its actual position and stopped movement must have corresponding holder and travel-status evidence.",
+  "id": "ark1_block_vehicle",
+  "kind": "logic",
+  "name": "Truck placed crosswise at a gate or intersection to block",
+  "trigger_inputs": {
+    "vehicle": {
+      "description": "Truck actually placed crosswise to block the road",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.blocked",
+    "target_id": "$vehicle",
+    "target_kind": "item",
+    "value": true
+  }
+}

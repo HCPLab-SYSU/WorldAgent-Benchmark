@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clinic_acceptance_table",
+  "item_type_id": "workstation",
+  "name": "诊所验收台",
+  "description": "城郊诊所用于验收接力药品的工作台，初始尚未腾出",
+  "properties": {
+    "purpose": "接力药品验收"
+  },
+  "state": {
+    "ready": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clinic"
+  },
+  "asset_path": "Assets/objects/Ark/relay_acceptance_table.json"
+}

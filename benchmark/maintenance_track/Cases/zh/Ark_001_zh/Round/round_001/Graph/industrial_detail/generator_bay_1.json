@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "一号机组运转状态检查位置。",
+  "id": "generator_bay_1",
+  "kind": "graph",
+  "name": "一号机组工位",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "machinery",
+  "type": "second_level_graph_meta"
+}

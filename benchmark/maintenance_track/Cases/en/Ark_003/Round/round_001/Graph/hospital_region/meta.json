@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "cell_size": 1.7,
+  "description": "Indoor detail corresponding to the hospital courtyard's pharmacy entrance; it does not carry outdoor sea-transport distance; the entry hall, cabinet area and spare room are connected on foot",
+  "id": "hospital_region",
+  "kind": "graph",
+  "name": "Hospital pharmacy interior",
+  "parent_id": "mist_harbor",
+  "second_level_graph_ids": [
+    "pharmacy_entry",
+    "pharmacy",
+    "pharmacy_storage"
+  ],
+  "type": "first_level_graph_meta"
+}

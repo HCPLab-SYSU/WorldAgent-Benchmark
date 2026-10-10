@@ -1,0 +1,46 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Preserve the same person's identity, symptoms, screening result, and care disposition; location is expressed only by holder. Unknown does not equal negative, and improvement does not automatically mean clearance from isolation.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "patient",
+  "kind": "item",
+  "name": "Personnel with independent medical status",
+  "properties": {
+    "name": {
+      "description": "Character designation",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "Character identity; must not substitute for current condition or location",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "care": {
+      "description": "Current care arrangement, such as pending disposition, routine observation, or isolation observation; not a copy of location",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "condition": {
+      "description": "Currently observable condition; unknown, fever, body temperature dropping, etc., change through real operations, no fabricated values",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "screening": {
+      "description": "Current screening result; not examined does not equal negative",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "工程组可进行准备的棚下空间。",
+  "id": "outpost_workbench",
+  "kind": "graph",
+  "name": "工程准备棚",
+  "parent_id": "outpost_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

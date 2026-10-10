@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The Lungmen Guard Department civil affairs officer, worried that excessive checkpoints would cause panic among citizens, actually raises a differing position in favor of maintaining the status quo.",
+  "id": "ark3_official_proposes_status_quo",
+  "kind": "logic",
+  "name": "Civil affairs officer proposes maintaining the status quo",
+  "trigger_inputs": {
+    "official": {
+      "description": "official",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_official_proposal",
+    "target_kind": "item",
+    "value": "Worried that excessive checkpoints would cause panic among citizens, proposes maintaining the status quo"
+  }
+}

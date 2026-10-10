@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "willow_manor_graph",
+  "connections": {
+    "manor_hall_archive_lane": {
+      "id": "manor_hall_archive_lane",
+      "a_id": "manor_hall",
+      "b_id": "archive_lane",
+      "form": "path",
+      "name": "manor_hall 至 archive_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_lane_archive_room": {
+      "id": "archive_lane_archive_room",
+      "a_id": "archive_lane",
+      "b_id": "archive_room",
+      "form": "path",
+      "name": "archive_lane 至 archive_room",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "manor_hall_front_notice": {
+      "id": "manor_hall_front_notice",
+      "a_id": "manor_hall",
+      "b_id": "front_notice",
+      "form": "path",
+      "name": "manor_hall 至 front_notice",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

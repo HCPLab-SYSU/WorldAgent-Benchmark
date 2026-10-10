@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "garden_herb_store",
+  "item_type_id": "supply",
+  "name": "管事收草库",
+  "description": "管事收草库；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "管事收草库"
+  },
+  "state": {
+    "amount": 0,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "herb_garden"
+  }
+}

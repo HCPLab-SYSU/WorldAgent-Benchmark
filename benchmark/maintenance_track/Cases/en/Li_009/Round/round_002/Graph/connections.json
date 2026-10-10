@@ -1,0 +1,176 @@
+{
+  "connections": {
+    "courtyard_garden_row_one": {
+      "a_id": "courtyard",
+      "b_id": "garden_row_one",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "courtyard_garden_row_one",
+      "name": "courtyard to garden_row_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courtyard_service_lane": {
+      "a_id": "courtyard",
+      "b_id": "service_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "courtyard_service_lane",
+      "name": "courtyard to service_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "flower_gate_garden_path": {
+      "a_id": "flower_gate",
+      "b_id": "garden_path",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "flower_gate_garden_path",
+      "name": "flower_gate to garden_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "flower_lane_courtyard": {
+      "a_id": "flower_lane",
+      "b_id": "courtyard",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "flower_lane_courtyard",
+      "name": "flower_lane to courtyard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_path_courtyard": {
+      "a_id": "garden_path",
+      "b_id": "courtyard",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "garden_path_courtyard",
+      "name": "garden_path to courtyard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_row_one_garden_row_two": {
+      "a_id": "garden_row_one",
+      "b_id": "garden_row_two",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "garden_row_one_garden_row_two",
+      "name": "garden_row_one to garden_row_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_row_two_garden_shed": {
+      "a_id": "garden_row_two",
+      "b_id": "garden_shed",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "garden_row_two_garden_shed",
+      "name": "garden_row_two to garden_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_lane_kitchen": {
+      "a_id": "kitchen_lane",
+      "b_id": "kitchen",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "kitchen_lane_kitchen",
+      "name": "kitchen_lane to kitchen",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "laundry_garden_shed": {
+      "a_id": "laundry",
+      "b_id": "garden_shed",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "laundry_garden_shed",
+      "name": "laundry to garden_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_lane_laundry": {
+      "a_id": "service_lane",
+      "b_id": "laundry",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "service_lane_laundry",
+      "name": "service_lane to laundry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_lane_stable_lane": {
+      "a_id": "service_lane",
+      "b_id": "stable_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "service_lane_stable_lane",
+      "name": "service_lane to stable_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_lane_kitchen_lane": {
+      "a_id": "stable_lane",
+      "b_id": "kitchen_lane",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "stable_lane_kitchen_lane",
+      "name": "stable_lane to kitchen_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_lane_stable": {
+      "a_id": "stable_lane",
+      "b_id": "stable",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "stable_lane_stable",
+      "name": "stable_lane to stable",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "willow_manor_graph",
+  "type": "graph_connections"
+}

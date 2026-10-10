@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic",
+  "parent_id": "refuge",
+  "name": "避风诊所",
+  "description": "临时接诊地点，车辆不能驶入诊所",
+  "q": 1,
+  "r": 1,
+  "terrain": "hospital",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

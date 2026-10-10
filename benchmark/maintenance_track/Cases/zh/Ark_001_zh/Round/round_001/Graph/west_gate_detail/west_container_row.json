@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "集装箱堆场向北延伸的通行间隙。",
+  "id": "west_container_row",
+  "kind": "graph",
+  "name": "北侧集装箱排",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

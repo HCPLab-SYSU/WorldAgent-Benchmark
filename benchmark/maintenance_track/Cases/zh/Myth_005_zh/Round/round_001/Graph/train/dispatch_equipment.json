@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dispatch_equipment",
+  "parent_id": "train",
+  "name": "调度设备区",
+  "description": "机柜旁的工作人员活动区",
+  "q": -17,
+  "r": -1,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

@@ -1,0 +1,720 @@
+{
+  "connections": {
+    "aisle_proscenium": {
+      "a_id": "front_aisle",
+      "b_id": "proscenium",
+      "description": "connects to the proscenium front",
+      "form": "road",
+      "id": "aisle_proscenium",
+      "name": "front aisle east branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "aisle_upper": {
+      "a_id": "front_aisle",
+      "b_id": "upper",
+      "description": "reachable from the front aisle to the upper stage",
+      "form": "stairs",
+      "id": "aisle_upper",
+      "name": "front aisle steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "buffer_desk": {
+      "a_id": "quiet_buffer",
+      "b_id": "desk",
+      "description": "inquiry room north opening, linked with the south door; controlled by the state.setting of inquiry_door, impassable when closed",
+      "form": "door",
+      "id": "buffer_desk",
+      "name": "inquiry inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "inquiry_door"
+      ]
+    },
+    "buffer_prep": {
+      "a_id": "quiet_buffer",
+      "b_id": "scale_prep",
+      "description": "inquiry vestibule leads directly to the inspection preparation area",
+      "form": "road",
+      "id": "buffer_prep",
+      "name": "annex central corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "buffer_record_vest": {
+      "a_id": "quiet_buffer",
+      "b_id": "record_vest",
+      "description": "inspection can be delivered without passing through the inquiry room",
+      "form": "road",
+      "id": "buffer_record_vest",
+      "name": "record vestibule first section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "control_floor_stairs": {
+      "a_id": "control_entry",
+      "b_id": "control_landing",
+      "description": "personnel stairs from the control vestibule to the understage",
+      "form": "detail",
+      "id": "control_floor_stairs",
+      "name": "control rear stairs",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "crew_control": {
+      "a_id": "crew_landing",
+      "b_id": "control_landing",
+      "description": "passage between the two stair bottoms",
+      "form": "road",
+      "id": "crew_control",
+      "name": "crew last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "curtain_dressing": {
+      "a_id": "curtain_store",
+      "b_id": "dressing_room",
+      "description": "leads only to the inner actor preparation room",
+      "form": "door",
+      "id": "curtain_dressing",
+      "name": "dressing-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "curtain_loading": {
+      "a_id": "curtain_store",
+      "b_id": "loading_balcony",
+      "description": "internal temporary storage route",
+      "form": "door",
+      "id": "curtain_loading",
+      "name": "scenery-prep platform door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "curtain_wing": {
+      "a_id": "curtain_store",
+      "b_id": "left_wing",
+      "description": "curtain room connects to the left wing",
+      "form": "door",
+      "id": "curtain_wing",
+      "name": "curtain-room north door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_interior_hall": {
+      "a_id": "desk",
+      "b_id": "interior_hall",
+      "description": "inquiry room south opening, linked with the inner door; controlled by the state.setting of inquiry_door, impassable when closed",
+      "form": "door",
+      "id": "desk_interior_hall",
+      "name": "inquiry south door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "inquiry_door"
+      ]
+    },
+    "entry_console": {
+      "a_id": "control_entry",
+      "b_id": "console",
+      "description": "normal entrance to the room containing the selector",
+      "form": "door",
+      "id": "entry_console",
+      "name": "control-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_waiting": {
+      "a_id": "public_entry",
+      "b_id": "waiting",
+      "description": "enters the waiting area",
+      "form": "road",
+      "id": "entry_waiting",
+      "name": "annex vestibule road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "exit_foyer": {
+      "a_id": "audience_exit",
+      "b_id": "foyer",
+      "description": "audience vestibule to foyer",
+      "form": "road",
+      "id": "exit_foyer",
+      "name": "foyer east road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_front_aisle": {
+      "a_id": "foyer",
+      "b_id": "front_aisle",
+      "description": "theater foyer connects to the front aisle",
+      "form": "road",
+      "id": "foyer_front_aisle",
+      "name": "front aisle south section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_inquiry": {
+      "a_id": "foyer",
+      "b_id": "public_entry",
+      "description": "actual threshold between the foyer and the investigation annex",
+      "form": "detail",
+      "id": "foyer_inquiry",
+      "name": "annex entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_side_aisle": {
+      "a_id": "foyer",
+      "b_id": "side_aisle",
+      "description": "connects to the inner side aisle",
+      "form": "road",
+      "id": "foyer_side_aisle",
+      "name": "foyer west road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_exit": {
+      "a_id": "front",
+      "b_id": "audience_exit",
+      "description": "soundproof doorway from the audience side to the vestibule; controlled by the state.setting of front_inquiry_door, impassable when closed",
+      "form": "door",
+      "id": "front_exit",
+      "name": "audience-area side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "front_inquiry_door"
+      ]
+    },
+    "gallery_control_entry": {
+      "a_id": "service_gallery",
+      "b_id": "control_entry",
+      "description": "reaches the control vestibule",
+      "form": "road",
+      "id": "gallery_control_entry",
+      "name": "control service gallery last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_scale_prep": {
+      "a_id": "interior_hall",
+      "b_id": "scale_prep",
+      "description": "reaches the box preparation bench",
+      "form": "road",
+      "id": "hall_scale_prep",
+      "name": "inspection inner corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_supply": {
+      "a_id": "interior_hall",
+      "b_id": "supply",
+      "description": "examination auxiliary route",
+      "form": "door",
+      "id": "hall_supply",
+      "name": "supply-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lab_vest": {
+      "a_id": "lab",
+      "b_id": "record_vest",
+      "description": "the twin-scale room's other normal entrance",
+      "form": "door",
+      "id": "lab_vest",
+      "name": "examination side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "landing_steps": {
+      "a_id": "control_landing",
+      "b_id": "control_steps",
+      "description": "descends along the stair section to before the rear corridor",
+      "form": "stairs",
+      "id": "landing_steps",
+      "name": "rear-corridor stair section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "lower_rear_track": {
+      "a_id": "lower",
+      "b_id": "rear_track",
+      "description": "independent rear-transfer track with a personnel safety strip alongside",
+      "form": "road",
+      "id": "lower_rear_track",
+      "name": "rear transfer first section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "passage_rear_gate": {
+      "a_id": "passage",
+      "b_id": "rear_gate",
+      "description": "reaches the door-side floor before the not-yet-open storage area",
+      "form": "road",
+      "id": "passage_rear_gate",
+      "name": "rear-corridor last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "prep_lab": {
+      "a_id": "scale_prep",
+      "b_id": "lab",
+      "description": "preparation bench to the two independent scales",
+      "form": "door",
+      "id": "prep_lab",
+      "name": "twin-scale room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "prep_vest": {
+      "a_id": "scale_prep",
+      "b_id": "record_vest",
+      "description": "normal walking section between the original film and the weighing area",
+      "form": "road",
+      "id": "prep_vest",
+      "name": "record-examination connecting corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "proscenium_front": {
+      "a_id": "proscenium",
+      "b_id": "front",
+      "description": "soundproof doorway at the foot of the steps, linked with the audience-area side door; controlled by the state.setting of front_inquiry_door, impassable when closed",
+      "form": "stairs",
+      "id": "proscenium_front",
+      "name": "proscenium lower section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "front_inquiry_door"
+      ]
+    },
+    "rigging_gallery": {
+      "a_id": "rigging_room",
+      "b_id": "service_gallery",
+      "description": "another access point of the service gallery",
+      "form": "door",
+      "id": "rigging_gallery",
+      "name": "rigging-room gallery door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_bottom_lower": {
+      "a_id": "side_bottom",
+      "b_id": "lower",
+      "description": "the bottom of the stairs reaches the floor beside the lift position",
+      "form": "door",
+      "id": "side_bottom_lower",
+      "name": "lower-stage side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_bottom_port": {
+      "a_id": "side_bottom",
+      "b_id": "front_side_port",
+      "description": "personnel enter the receiving position from the stair bottom; carts do not use the personnel stairs",
+      "form": "door",
+      "id": "side_bottom_port",
+      "name": "side-port personnel door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "side_crew": {
+      "a_id": "side_bottom",
+      "b_id": "crew_landing",
+      "description": "personnel route bypassing the lift shaft",
+      "form": "road",
+      "id": "side_crew",
+      "name": "crew first section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "side_curtain": {
+      "a_id": "side_aisle",
+      "b_id": "curtain_store",
+      "description": "alternative personnel route from the foyer to the wing",
+      "form": "door",
+      "id": "side_curtain",
+      "name": "curtain-room south door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_gallery": {
+      "a_id": "side",
+      "b_id": "service_gallery",
+      "description": "circulation from the side stage toward the control room",
+      "form": "road",
+      "id": "side_gallery",
+      "name": "control service gallery first section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_loading": {
+      "a_id": "side_aisle",
+      "b_id": "loading_balcony",
+      "description": "side aisle enters the inner scenery-prep platform",
+      "form": "road",
+      "id": "side_loading",
+      "name": "scenery-prep side path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_lower_entry": {
+      "a_id": "side",
+      "b_id": "side_bottom",
+      "description": "personnel route between levels; hand-carried equipment may come along",
+      "form": "detail",
+      "id": "side_lower_entry",
+      "name": "side-stage stairs",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "side_track_port": {
+      "a_id": "side_track",
+      "b_id": "front_side_port",
+      "description": "reaches the front side-port receiving position horizontally, without rising to the display stage",
+      "form": "road",
+      "id": "side_track_port",
+      "name": "front side-transfer last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "front_track"
+      ]
+    },
+    "stage_lift": {
+      "a_id": "lower",
+      "b_id": "upper",
+      "description": "vertical passage of the independent front-lift carrier; people and rear-rolling carts may not ride",
+      "form": "lift",
+      "id": "stage_lift",
+      "name": "stage-surface lift opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "stage_lift",
+        "equipment_only"
+      ]
+    },
+    "steps_passage": {
+      "a_id": "control_steps",
+      "b_id": "passage",
+      "description": "joins the equipment rear-transfer line without crossing the lift shaft",
+      "form": "road",
+      "id": "steps_passage",
+      "name": "rear-corridor personnel entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "storage_rigging": {
+      "a_id": "wing_storage",
+      "b_id": "rigging_room",
+      "description": "prop room to rigging room",
+      "form": "door",
+      "id": "storage_rigging",
+      "name": "rigging-room side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "supply_wash": {
+      "a_id": "supply",
+      "b_id": "wash",
+      "description": "supplies to the washing area",
+      "form": "door",
+      "id": "supply_wash",
+      "name": "wash-room inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "track_rear_turn": {
+      "a_id": "rear_track",
+      "b_id": "rear_turn",
+      "description": "the cart alone reaches the corner section by section",
+      "form": "road",
+      "id": "track_rear_turn",
+      "name": "rear-transfer turning section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "track_side_branch": {
+      "a_id": "rear_track",
+      "b_id": "side_track",
+      "description": "the front-of-house direction of the rear-rolling-cart line; in independent jog mode the cart may traverse this branch section by section",
+      "form": "road",
+      "id": "track_side_branch",
+      "name": "front side-transfer branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "front_track"
+      ]
+    },
+    "track_workbench": {
+      "a_id": "rear_track",
+      "b_id": "workbench",
+      "description": "for personnel and hand-carried equipment; carts do not pass",
+      "form": "door",
+      "id": "track_workbench",
+      "name": "crew side-bench entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "turn_passage": {
+      "a_id": "rear_turn",
+      "b_id": "passage",
+      "description": "the cart enters the rear corridor from the corner",
+      "form": "road",
+      "id": "turn_passage",
+      "name": "rear-transfer corridor-entering section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "upper_proscenium": {
+      "a_id": "upper",
+      "b_id": "proscenium",
+      "description": "enters the proscenium front from the box display spot",
+      "form": "stairs",
+      "id": "upper_proscenium",
+      "name": "proscenium upper section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_wing": {
+      "a_id": "upper",
+      "b_id": "left_wing",
+      "description": "upper stage connects to the wing",
+      "form": "door",
+      "id": "upper_wing",
+      "name": "wing door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vest_records": {
+      "a_id": "record_vest",
+      "b_id": "records",
+      "description": "original-film custody entrance",
+      "form": "door",
+      "id": "vest_records",
+      "name": "records-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "waiting_buffer": {
+      "a_id": "waiting",
+      "b_id": "quiet_buffer",
+      "description": "outer door from the waiting area to the soundproof buffer vestibule; does not replace closing the inquiry room's own two openings",
+      "form": "door",
+      "id": "waiting_buffer",
+      "name": "inquiry outer door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wash_lab": {
+      "a_id": "wash",
+      "b_id": "lab",
+      "description": "examination room south service entrance",
+      "form": "door",
+      "id": "wash_lab",
+      "name": "wash side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wing_side": {
+      "a_id": "left_wing",
+      "b_id": "side",
+      "description": "wing to the top of the personnel stairs",
+      "form": "road",
+      "id": "wing_side",
+      "name": "side-stage passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wing_storage_door": {
+      "a_id": "left_wing",
+      "b_id": "wing_storage",
+      "description": "auxiliary route inside the wing",
+      "form": "door",
+      "id": "wing_storage_door",
+      "name": "prop-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "double_stage",
+  "type": "graph_connections"
+}

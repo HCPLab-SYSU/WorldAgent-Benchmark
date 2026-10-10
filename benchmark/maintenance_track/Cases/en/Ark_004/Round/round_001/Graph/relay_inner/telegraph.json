@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Room at the north end of the signal corridor holding the receiver and the station ledger",
+  "id": "telegraph",
+  "kind": "graph",
+  "name": "Telegraph Room",
+  "parent_id": "relay_inner",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

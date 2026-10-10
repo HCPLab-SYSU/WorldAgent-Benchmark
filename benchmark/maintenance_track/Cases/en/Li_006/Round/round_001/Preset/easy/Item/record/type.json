@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Document or archive cabinet with a real holder; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record"
+    ],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Document or archive cabinet with a real holder",
+  "properties": {
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "real content; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

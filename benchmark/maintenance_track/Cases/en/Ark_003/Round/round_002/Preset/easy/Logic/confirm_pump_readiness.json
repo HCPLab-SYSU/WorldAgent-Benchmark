@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Verify that both gates are closed and both pump strainers are clean; it only leaves the confirmation trigger and does not replace closing gates, cleaning or starting pumps",
+  "id": "confirm_pump_readiness",
+  "kind": "logic",
+  "name": "Confirm pumping readiness",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person performing the verification",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gates": {
+      "description": "The two gates verified this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "pumps": {
+      "description": "The two pumps whose strainer state is verified this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

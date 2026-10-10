@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "随身物类别，可被人物持有并记录状态",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "carry",
+  "kind": "item",
+  "name": "carry",
+  "properties": {
+    "name": {
+      "description": "物件名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "物件状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

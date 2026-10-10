@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "treasury",
+  "item_type_id": "site",
+  "name": "府库",
+  "description": "府库；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "府库"
+  },
+  "state": {
+    "status": "待用"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "treasury_front"
+  }
+}

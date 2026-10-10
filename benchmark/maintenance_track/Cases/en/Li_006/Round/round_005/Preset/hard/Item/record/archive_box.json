@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Battle-Report Archive Cabinet; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "report_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "archive_box",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Battle-Report Archive Cabinet",
+  "properties": {
+    "name": "Battle-Report Archive Cabinet"
+  },
+  "state": {
+    "content": "no entry yet",
+    "phase": "open"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "burn_medicine",
+  "item_type_id": "material",
+  "name": "烧伤药",
+  "description": "仓库中一份未使用的烧伤药",
+  "asset_path": "Assets/objects/Ark/rail_medicine.json",
+  "properties": {
+    "purpose": "仓库中一份未使用的烧伤药"
+  },
+  "state": {
+    "consumed": false,
+    "sealed": true
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  }
+}

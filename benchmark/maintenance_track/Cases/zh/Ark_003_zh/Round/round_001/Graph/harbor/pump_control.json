@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pump_control",
+  "parent_id": "harbor",
+  "name": "双泵共控室",
+  "description": "岸上共控台分别连接两泵启停回路，另有远接闸室泄水平衡阀的手轮，两泵滤网仍须分别到场处理",
+  "q": -2,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

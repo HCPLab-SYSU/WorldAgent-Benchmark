@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The dispatcher formally starts the medical relay plan, changing only the plan state.",
+  "id": "activate_relay",
+  "kind": "logic",
+  "name": "Start Relay Plan",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "terminal": {
+      "description": "radio storing the plan",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.plan",
+    "target_id": "$terminal",
+    "target_kind": "item",
+    "value": "in progress"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "ambulance transferring patients to hospital",
+  "holder": {
+    "id": "ambulance_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "ambulance",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Ambulance",
+  "properties": {
+    "category": "vehicle",
+    "name": "Ambulance"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

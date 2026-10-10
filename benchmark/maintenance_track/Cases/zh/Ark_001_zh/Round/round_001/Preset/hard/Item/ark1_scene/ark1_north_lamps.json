@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "整条街区路灯的集体照明状态",
+  "holder": {
+    "id": "north_approach",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_north_lamps",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "北门街区路灯组",
+  "properties": {
+    "name": "北门街区路灯组",
+    "purpose": "整条街区路灯的集体照明状态"
+  },
+  "state": {
+    "status": "lit"
+  },
+  "type": "item_instance"
+}

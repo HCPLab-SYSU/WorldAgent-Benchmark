@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "Barricades standing upright before the explosion, distinct from the later temporary gap fortifications",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_old_barricade",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "The checkpoint's original barricades",
+  "properties": {
+    "name": "The checkpoint's original barricades",
+    "purpose": "Barricades standing upright before the explosion, distinct from the later temporary gap fortifications"
+  },
+  "state": {
+    "status": "upright"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "keeps each person's independent identity, duty and actual position",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "theater and investigation personnel",
+  "properties": {
+    "role": {
+      "description": "fixed identity and duty",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "conclusion": {
+      "description": "this person's carried investigation record; not original testimony",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "condition": {
+      "description": "person's current state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "statement": {
+      "description": "this person's actual spoken testimony this round; initially not yet happened",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

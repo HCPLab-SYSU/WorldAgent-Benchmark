@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Closed thick wall around the rear hall",
+  "id": "fort_wall_se",
+  "kind": "graph",
+  "name": "Fort Southeast Wall",
+  "parent_id": "relay_inner",
+  "q": 4,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "The first batch of blood bags in the medical team's portable blood bank to be verified by nurses and sent to the operating room",
+  "holder": {
+    "id": "portable_blood",
+    "kind": "item"
+  },
+  "id": "portable_blood_batch",
+  "item_type_id": "ark_blood_batch",
+  "kind": "item",
+  "name": "First batch of blood bags in the portable blood bank",
+  "properties": {
+    "name": "First batch of blood bags in the portable blood bank",
+    "source": "Rhodes Island portable blood bank"
+  },
+  "state": {
+    "compatibility_checked": false,
+    "temperature_checked": false,
+    "viable": true
+  },
+  "type": "item_instance"
+}

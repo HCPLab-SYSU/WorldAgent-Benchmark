@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_box",
+  "name": "领取一只箱体",
+  "description": "领取现场的一只箱体，使其由指定人员直接持有；箱内物仍保持原holder，不另行复制或取出。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "领取并持有箱体的人"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "所领取的箱体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "the lane where the village well is located",
+  "id": "well_lane",
+  "kind": "graph",
+  "name": "well lane",
+  "parent_id": "village_east",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

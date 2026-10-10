@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "an onshore patrol road explicitly outside the outfall channel and its patrol state",
+  "holder": {
+    "id": "channel_patrol_start",
+    "kind": "second_level_graph"
+  },
+  "id": "channel_patrol_way",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "onshore patrol road outside the channel",
+  "properties": {
+    "category": "channel",
+    "name": "the outfall channel and the onshore patrol road"
+  },
+  "state": {
+    "content": "none",
+    "status": "not patrolled"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Inspect one original evidence item; appends one direct observation without changing the original text. One trigger completes only this semantic action; it does not automatically realize prerequisites, other independent actions, or later judgments.",
+  "id": "inspect_evidence",
+  "kind": "logic",
+  "name": "Inspect one original evidence item; appends one direct observation without changing the original text",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "result": {
+      "description": "Keeps earlier results; only appends this action's single actual result",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "subject": {
+      "description": "Only states the object of this action or the explicit basis",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The single object written by this atomic action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.finding",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$result"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "A separate doorway into the station from the East Court",
+  "id": "east_entry",
+  "kind": "graph",
+  "name": "East Entrance",
+  "parent_id": "station",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

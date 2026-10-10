@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Assault Vanguard; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "vanguard",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Assault Vanguard",
+  "properties": {
+    "name": "Assault Vanguard"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

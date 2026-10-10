@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Solid wall on the north side of the archive building",
+  "id": "archive_north_wall",
+  "kind": "graph",
+  "name": "Repair Area North Wall",
+  "parent_id": "archive",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

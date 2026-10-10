@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Expression for the north side of the two-kilometer alert perimeter around the explosion site.",
+  "id": "farm_cordon_north",
+  "kind": "graph",
+  "name": "Alert zone on the north side outside the explosion site",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "scope:two_km"
+  ],
+  "terrain": "perimeter",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "deposit_medicine",
+  "name": "Deposit Medicine in Cabinet",
+  "description": "The medicine holder deposits a batch into a cabinet or clinic medicine cabinet; this changes only the batch's direct holder and does not include movement or acceptance.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "medicine batch deposited into a cabinet"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "cabinet receiving the batch"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$cabinet"
+    }
+  }
+}

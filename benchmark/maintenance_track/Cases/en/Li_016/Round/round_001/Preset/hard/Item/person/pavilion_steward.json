@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "steward who handles the lending and return of the method copy",
+  "holder": {
+    "id": "scripture_pavilion",
+    "kind": "second_level_graph"
+  },
+  "id": "pavilion_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Scripture Pavilion Steward",
+  "properties": {
+    "name": "Scripture Pavilion Steward",
+    "role": "Scripture Pavilion Steward"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

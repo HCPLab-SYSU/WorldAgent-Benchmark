@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "salt_load",
+  "item_type_id": "cargo_load",
+  "name": "盐驮",
+  "description": "盐驮；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "盐驮",
+    "goods": "盐驮",
+    "count": 40
+  },
+  "state": {
+    "status": "unchecked"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_court"
+  }
+}

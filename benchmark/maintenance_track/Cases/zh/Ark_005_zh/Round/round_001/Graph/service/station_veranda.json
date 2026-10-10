@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "station_veranda",
+  "parent_id": "service",
+  "name": "接苗外廊",
+  "description": "接苗外场南侧的可通行外廊",
+  "q": 5,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

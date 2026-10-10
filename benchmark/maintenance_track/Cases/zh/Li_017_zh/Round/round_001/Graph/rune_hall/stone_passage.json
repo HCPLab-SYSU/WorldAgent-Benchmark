@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stone_passage",
+  "parent_id": "rune_hall",
+  "name": "搬料通道",
+  "description": "不占用刻画台的库区入口",
+  "q": 3,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

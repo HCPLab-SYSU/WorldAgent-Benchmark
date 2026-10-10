@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "hire or rehire a character; one trigger writes only one target field",
+  "id": "set_employment",
+  "kind": "logic",
+  "name": "hire or rehire a character",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "employment": {
+      "description": "the new actual employment term state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "person": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.employment",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": "$employment"
+  }
+}

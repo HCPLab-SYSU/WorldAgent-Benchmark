@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cistern_book",
+  "item_type_id": "caravan_record",
+  "name": "涵洞水册",
+  "description": "涵洞水册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "涵洞水册",
+    "category": "涵洞水册"
+  },
+  "state": {
+    "content": "empty",
+    "phase": "blank",
+    "signed": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ration_clerk"
+  }
+}

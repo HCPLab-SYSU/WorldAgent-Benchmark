@@ -1,0 +1,852 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "root_greenhouse_graph",
+  "connections": {
+    "service_001": {
+      "id": "service_001",
+      "a_id": "seed_store",
+      "b_id": "clean_loading",
+      "form": "road",
+      "name": "净种库至种库装卸坪",
+      "description": "仓储至医务接苗区的北侧主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_002": {
+      "id": "service_002",
+      "a_id": "clean_loading",
+      "b_id": "store_walk",
+      "form": "road",
+      "name": "种库装卸坪至库医步道",
+      "description": "仓储至医务接苗区的北侧主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_003": {
+      "id": "service_003",
+      "a_id": "store_walk",
+      "b_id": "med_corner",
+      "form": "road",
+      "name": "库医步道至医务角",
+      "description": "仓储至医务接苗区的北侧主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_004": {
+      "id": "service_004",
+      "a_id": "med_corner",
+      "b_id": "medical_walk",
+      "form": "road",
+      "name": "医务角至医务接苗步道",
+      "description": "仓储至医务接苗区的北侧主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_005": {
+      "id": "service_005",
+      "a_id": "medical_walk",
+      "b_id": "seedling_station",
+      "form": "road",
+      "name": "医务接苗步道至接苗站",
+      "description": "仓储至医务接苗区的北侧主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_006": {
+      "id": "service_006",
+      "a_id": "seed_store",
+      "b_id": "supply_room",
+      "form": "road",
+      "name": "净种库至物资间",
+      "description": "物资房经交接前庭接入医务方向",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_007": {
+      "id": "service_007",
+      "a_id": "supply_room",
+      "b_id": "handover_hall",
+      "form": "road",
+      "name": "物资间至交接厅",
+      "description": "物资房经交接前庭接入医务方向",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_008": {
+      "id": "service_008",
+      "a_id": "handover_hall",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "交接厅至服务前庭",
+      "description": "物资房经交接前庭接入医务方向",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_009": {
+      "id": "service_009",
+      "a_id": "service_court",
+      "b_id": "medical_walk",
+      "form": "road",
+      "name": "服务前庭至医务接苗步道",
+      "description": "物资房经交接前庭接入医务方向",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_010": {
+      "id": "service_010",
+      "a_id": "clean_loading",
+      "b_id": "handover_hall",
+      "form": "road",
+      "name": "种库装卸坪至交接厅",
+      "description": "种库装卸场进入交接厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_011": {
+      "id": "service_011",
+      "a_id": "store_walk",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "库医步道至服务前庭",
+      "description": "北步道与服务前庭的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_012": {
+      "id": "service_012",
+      "a_id": "service_gate",
+      "b_id": "supply_lane",
+      "form": "road",
+      "name": "物资侧门坪至物资后路",
+      "description": "物资侧门接入物资间的道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_013": {
+      "id": "service_013",
+      "a_id": "supply_lane",
+      "b_id": "supply_room",
+      "form": "road",
+      "name": "物资后路至物资间",
+      "description": "物资侧门接入物资间的道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_014": {
+      "id": "service_014",
+      "a_id": "supply_lane",
+      "b_id": "cable_walk",
+      "form": "road",
+      "name": "物资后路至机房前路",
+      "description": "物资后路接入交接厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_015": {
+      "id": "service_015",
+      "a_id": "cable_walk",
+      "b_id": "handover_hall",
+      "form": "road",
+      "name": "机房前路至交接厅",
+      "description": "物资后路接入交接厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_016": {
+      "id": "service_016",
+      "a_id": "supply_lane",
+      "b_id": "cargo_apron",
+      "form": "road",
+      "name": "物资后路至物资后场",
+      "description": "配电间的后勤维修支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_017": {
+      "id": "service_017",
+      "a_id": "cargo_apron",
+      "b_id": "machine_entry",
+      "form": "road",
+      "name": "物资后场至机房支路口",
+      "description": "配电间的后勤维修支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_018": {
+      "id": "service_018",
+      "a_id": "machine_entry",
+      "b_id": "cable_walk",
+      "form": "road",
+      "name": "机房支路口至机房前路",
+      "description": "配电间的后勤维修支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_019": {
+      "id": "service_019",
+      "a_id": "cable_walk",
+      "b_id": "electric_room",
+      "form": "road",
+      "name": "机房前路至配电间",
+      "description": "配电间的后勤维修支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_020": {
+      "id": "service_020",
+      "a_id": "electric_room",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "配电间至服务前庭",
+      "description": "配电间的后勤维修支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_021": {
+      "id": "service_021",
+      "a_id": "electric_room",
+      "b_id": "delivery_walk",
+      "form": "road",
+      "name": "配电间至东运送步道",
+      "description": "机房接入东侧步道的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_022": {
+      "id": "service_022",
+      "a_id": "delivery_walk",
+      "b_id": "medical_walk",
+      "form": "road",
+      "name": "东运送步道至医务接苗步道",
+      "description": "机房接入东侧步道的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_023": {
+      "id": "service_023",
+      "a_id": "delivery_walk",
+      "b_id": "receiving_apron",
+      "form": "road",
+      "name": "东运送步道至接苗外场",
+      "description": "东步道至接苗站的外场通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_024": {
+      "id": "service_024",
+      "a_id": "receiving_apron",
+      "b_id": "seedling_station",
+      "form": "road",
+      "name": "接苗外场至接苗站",
+      "description": "东步道至接苗站的外场通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_025": {
+      "id": "service_025",
+      "a_id": "delivery_walk",
+      "b_id": "delivery_court",
+      "form": "road",
+      "name": "东运送步道至东南外庭",
+      "description": "接苗区域东南外庭回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_026": {
+      "id": "service_026",
+      "a_id": "delivery_court",
+      "b_id": "station_veranda",
+      "form": "road",
+      "name": "东南外庭至接苗外廊",
+      "description": "接苗区域东南外庭回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_027": {
+      "id": "service_027",
+      "a_id": "station_veranda",
+      "b_id": "receiving_apron",
+      "form": "road",
+      "name": "接苗外廊至接苗外场",
+      "description": "接苗区域东南外庭回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_028": {
+      "id": "service_028",
+      "a_id": "delivery_court",
+      "b_id": "maintenance_passage",
+      "form": "road",
+      "name": "东南外庭至东南检修角",
+      "description": "东南检修角和末端步道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_029": {
+      "id": "service_029",
+      "a_id": "maintenance_passage",
+      "b_id": "south_walk",
+      "form": "road",
+      "name": "东南检修角至南端步道",
+      "description": "东南检修角和末端步道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_030": {
+      "id": "service_030",
+      "a_id": "south_walk",
+      "b_id": "station_veranda",
+      "form": "road",
+      "name": "南端步道至接苗外廊",
+      "description": "东南检修角和末端步道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_001": {
+      "id": "grow_001",
+      "a_id": "lower_entry",
+      "b_id": "inspection_corridor",
+      "form": "door",
+      "name": "下层入口厅至北巡检廊",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_002": {
+      "id": "grow_002",
+      "a_id": "inspection_corridor",
+      "b_id": "west_service_vestibule",
+      "form": "door",
+      "name": "北巡检廊至西巡检小厅",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_003": {
+      "id": "grow_003",
+      "a_id": "west_service_vestibule",
+      "b_id": "observation_niche",
+      "form": "door",
+      "name": "西巡检小厅至隔墙观察间",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_004": {
+      "id": "grow_004",
+      "a_id": "observation_niche",
+      "b_id": "central_north",
+      "form": "door",
+      "name": "隔墙观察间至主廊北段",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_005": {
+      "id": "grow_005",
+      "a_id": "central_north",
+      "b_id": "sample_walk",
+      "form": "door",
+      "name": "主廊北段至东床前廊",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_006": {
+      "id": "grow_006",
+      "a_id": "sample_walk",
+      "b_id": "lower_entry",
+      "form": "door",
+      "name": "东床前廊至下层入口厅",
+      "description": "北侧入口和巡检通道回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_007": {
+      "id": "grow_007",
+      "a_id": "inspection_corridor",
+      "b_id": "central_north",
+      "form": "door",
+      "name": "北巡检廊至主廊北段",
+      "description": "中央主廊连接东床前廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_008": {
+      "id": "grow_008",
+      "a_id": "central_north",
+      "b_id": "central_walk",
+      "form": "door",
+      "name": "主廊北段至中央通廊",
+      "description": "中央主廊连接东床前廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_009": {
+      "id": "grow_009",
+      "a_id": "central_walk",
+      "b_id": "clean_approach",
+      "form": "door",
+      "name": "中央通廊至育苗前廊",
+      "description": "中央主廊连接东床前廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_010": {
+      "id": "grow_010",
+      "a_id": "clean_approach",
+      "b_id": "sample_walk",
+      "form": "door",
+      "name": "育苗前廊至东床前廊",
+      "description": "中央主廊连接东床前廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_011": {
+      "id": "grow_011",
+      "a_id": "lower_entry",
+      "b_id": "east_service_bay",
+      "form": "door",
+      "name": "下层入口厅至东设备凹间",
+      "description": "入口和东床之间的设备侧路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_012": {
+      "id": "grow_012",
+      "a_id": "east_service_bay",
+      "b_id": "east_bed",
+      "form": "door",
+      "name": "东设备凹间至东旧床",
+      "description": "入口和东床之间的设备侧路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_013": {
+      "id": "grow_013",
+      "a_id": "east_bed",
+      "b_id": "sample_walk",
+      "form": "door",
+      "name": "东旧床至东床前廊",
+      "description": "入口和东床之间的设备侧路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_014": {
+      "id": "grow_014",
+      "a_id": "east_bed",
+      "b_id": "east_walk",
+      "form": "door",
+      "name": "东旧床至东侧检修廊",
+      "description": "东床至育苗室及储物间的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_015": {
+      "id": "grow_015",
+      "a_id": "east_walk",
+      "b_id": "nursery_store",
+      "form": "door",
+      "name": "东侧检修廊至育苗储物间",
+      "description": "东床至育苗室及储物间的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_016": {
+      "id": "grow_016",
+      "a_id": "nursery_store",
+      "b_id": "nursery",
+      "form": "door",
+      "name": "育苗储物间至育苗室",
+      "description": "东床至育苗室及储物间的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_017": {
+      "id": "grow_017",
+      "a_id": "nursery",
+      "b_id": "east_bed",
+      "form": "door",
+      "name": "育苗室至东旧床",
+      "description": "东床至育苗室及储物间的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_018": {
+      "id": "grow_018",
+      "a_id": "clean_approach",
+      "b_id": "nursery",
+      "form": "door",
+      "name": "育苗前廊至育苗室",
+      "description": "育苗前后走廊的独立回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_019": {
+      "id": "grow_019",
+      "a_id": "nursery",
+      "b_id": "nursery_service",
+      "form": "door",
+      "name": "育苗室至育苗后廊",
+      "description": "育苗前后走廊的独立回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_020": {
+      "id": "grow_020",
+      "a_id": "nursery_service",
+      "b_id": "clean_south",
+      "form": "door",
+      "name": "育苗后廊至育苗南廊",
+      "description": "育苗前后走廊的独立回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_021": {
+      "id": "grow_021",
+      "a_id": "clean_south",
+      "b_id": "clean_approach",
+      "form": "door",
+      "name": "育苗南廊至育苗前廊",
+      "description": "育苗前后走廊的独立回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_022": {
+      "id": "grow_022",
+      "a_id": "central_walk",
+      "b_id": "locker_room",
+      "form": "door",
+      "name": "中央通廊至隔离柜间",
+      "description": "主廊至收存区及育苗南廊的通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_023": {
+      "id": "grow_023",
+      "a_id": "locker_room",
+      "b_id": "clean_south",
+      "form": "door",
+      "name": "隔离柜间至育苗南廊",
+      "description": "主廊至收存区及育苗南廊的通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_024": {
+      "id": "grow_024",
+      "a_id": "west_bed",
+      "b_id": "waste_alcove",
+      "form": "door",
+      "name": "西旧床至废物凹间",
+      "description": "封妥污染废物后通往隔离柜的侧道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_025": {
+      "id": "grow_025",
+      "a_id": "waste_alcove",
+      "b_id": "waste_transfer",
+      "form": "door",
+      "name": "废物凹间至废物转运廊",
+      "description": "封妥污染废物后通往隔离柜的侧道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_026": {
+      "id": "grow_026",
+      "a_id": "waste_transfer",
+      "b_id": "locker_room",
+      "form": "door",
+      "name": "废物转运廊至隔离柜间",
+      "description": "封妥污染废物后通往隔离柜的侧道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_027": {
+      "id": "grow_027",
+      "a_id": "waste_transfer",
+      "b_id": "waste_waiting",
+      "form": "door",
+      "name": "废物转运廊至侧道缓冲处",
+      "description": "收存侧道与缓冲区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_028": {
+      "id": "grow_028",
+      "a_id": "waste_waiting",
+      "b_id": "service_return",
+      "form": "door",
+      "name": "侧道缓冲处至收存回廊",
+      "description": "收存侧道与缓冲区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_029": {
+      "id": "grow_029",
+      "a_id": "service_return",
+      "b_id": "locker_room",
+      "form": "door",
+      "name": "收存回廊至隔离柜间",
+      "description": "收存侧道与缓冲区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_030": {
+      "id": "grow_030",
+      "a_id": "service_return",
+      "b_id": "south_corridor",
+      "form": "door",
+      "name": "收存回廊至地下南廊",
+      "description": "地下南部后勤回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_031": {
+      "id": "grow_031",
+      "a_id": "south_corridor",
+      "b_id": "humidity_bay",
+      "form": "door",
+      "name": "地下南廊至调湿设备凹间",
+      "description": "地下南部后勤回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_032": {
+      "id": "grow_032",
+      "a_id": "humidity_bay",
+      "b_id": "nursery_service",
+      "form": "door",
+      "name": "调湿设备凹间至育苗后廊",
+      "description": "地下南部后勤回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grow_033": {
+      "id": "grow_033",
+      "a_id": "south_corridor",
+      "b_id": "clean_south",
+      "form": "door",
+      "name": "地下南廊至育苗南廊",
+      "description": "南廊接回育苗南廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "down_entry": {
+      "id": "down_entry",
+      "a_id": "handover_hall",
+      "b_id": "lower_entry",
+      "form": "detail",
+      "name": "下层入口",
+      "description": "地面交接厅经下行入口到地下入口厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "isolation_gate": {
+      "id": "isolation_gate",
+      "a_id": "central_walk",
+      "b_id": "west_bed",
+      "form": "door",
+      "name": "西床隔离门",
+      "description": "可关闭的西床正门；关闭后只保留通向隔离柜的废物侧道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

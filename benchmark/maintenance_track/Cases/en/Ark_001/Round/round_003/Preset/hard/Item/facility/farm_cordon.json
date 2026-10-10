@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A usable structure does not mean establishment, destruction, activation, or alert actions have been executed",
+  "holder": {
+    "id": "farm_station",
+    "kind": "second_level_graph"
+  },
+  "id": "farm_cordon",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Alert perimeter outside the blast site",
+  "properties": {
+    "name": "Alert perimeter outside the blast site",
+    "purpose": "Two-kilometer alert deployment around the blast site"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

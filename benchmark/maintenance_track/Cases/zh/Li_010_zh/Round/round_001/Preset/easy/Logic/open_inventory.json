@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "清点开箱并登记底账；单项写入 state.content",
+  "id": "open_inventory",
+  "kind": "logic",
+  "name": "清点并登记底账",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "触发时提供的 log",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

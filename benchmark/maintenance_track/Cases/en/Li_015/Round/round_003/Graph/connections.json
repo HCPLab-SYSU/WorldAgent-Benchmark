@@ -1,0 +1,85 @@
+{
+  "connections": {
+    "crevasse_gap_west_ledge": {
+      "a_id": "crevasse_gap",
+      "b_id": "west_ledge",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "crevasse_gap_west_ledge",
+      "name": "crevasse_gap to west_ledge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_ledge_crevasse_gap": {
+      "a_id": "east_ledge",
+      "b_id": "crevasse_gap",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "east_ledge_crevasse_gap",
+      "name": "east_ledge to crevasse_gap",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_hall_west_fork": {
+      "a_id": "main_hall",
+      "b_id": "west_fork",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "main_hall_west_fork",
+      "name": "main_hall to west_fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pool_bank_east_ledge": {
+      "a_id": "pool_bank",
+      "b_id": "east_ledge",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "pool_bank_east_ledge",
+      "name": "pool_bank to east_ledge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_fork_west_lane": {
+      "a_id": "west_fork",
+      "b_id": "west_lane",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "west_fork_west_lane",
+      "name": "west_fork to west_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_lane_pool_bank": {
+      "a_id": "west_lane",
+      "b_id": "pool_bank",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "west_lane_pool_bank",
+      "name": "west_lane to pool_bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "echo_cave_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "central storage for delivered building materials",
+  "id": "stock_yard",
+  "kind": "graph",
+  "name": "Stock Yard",
+  "parent_id": "granite_reach",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "yard",
+  "type": "second_level_graph_meta"
+}

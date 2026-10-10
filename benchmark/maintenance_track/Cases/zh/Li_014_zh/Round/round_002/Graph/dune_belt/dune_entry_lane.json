@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dune_entry_lane",
+  "parent_id": "dune_belt",
+  "name": "沙丘口内道",
+  "description": "沙丘口内道的真实空间地块",
+  "q": 1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

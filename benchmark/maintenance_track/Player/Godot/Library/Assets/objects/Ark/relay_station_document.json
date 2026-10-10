@@ -1,0 +1,49 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#D1C8AD",
+  "priority": 74,
+  "state_overlays": [
+    {
+      "field": "quarantined",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "archived",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "verified",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "recognized",
+      "equals": true,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "sent",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "content",
+      "equals": "未填写",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "content",
+      "equals": "not filled",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

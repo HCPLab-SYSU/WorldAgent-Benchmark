@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "medic_front",
+  "parent_id": "front_camp",
+  "name": "营中医所",
+  "description": "营中医所的实际空间地块",
+  "q": 8,
+  "r": 2,
+  "terrain": "clinic",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/clinic.json"
+}

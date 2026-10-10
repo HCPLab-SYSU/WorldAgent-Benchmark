@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "administer_medicine",
+  "name": "Administer Medicine",
+  "description": "The medic uses the specified batch to complete this treatment for the patient, recording the actual treatment source; this does not simultaneously declare recovery.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "patient receiving treatment"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "batch actually used for this treatment"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.treatment_source",
+    "value": "$batch"
+  }
+}

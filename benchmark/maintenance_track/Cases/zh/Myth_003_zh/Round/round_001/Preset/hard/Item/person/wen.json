@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wen",
+  "item_type_id": "person",
+  "name": "温稚",
+  "description": "登记员，初始在西记录室",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west"
+  }
+}

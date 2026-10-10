@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "stop_pump",
+  "name": "停止水泵",
+  "description": "通过岸上共控台的独立回路停止指定一台水泵；不进行后续保养",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被停止水泵"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$pump",
+    "path": "state.running",
+    "value": false
+  }
+}

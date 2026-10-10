@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "宿舍西侧内部通道，不绕过前门进入学校。",
+  "id": "school_dorm_annex",
+  "kind": "graph",
+  "name": "宿舍附属走廊",
+  "parent_id": "school_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "独立人员类别，保留观察过程与证言",
+  "description": "独立人员类别，保留观察过程与证言",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "公开背景身份与原始物理事实，不表示调查已经发生"
+    }
+  },
+  "state": {
+    "observing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "正在持续观察指定对象"
+    },
+    "interviewing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "独立询问进行中，与看守分开"
+    },
+    "displaying": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原实物连续展示进行中"
+    },
+    "analyzing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "独立证据分析进行中"
+    },
+    "testimony": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "历次独立证言，保留旧条目"
+    },
+    "conclusion": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "个人推断历史，与本人证言分开；保留已有条目"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

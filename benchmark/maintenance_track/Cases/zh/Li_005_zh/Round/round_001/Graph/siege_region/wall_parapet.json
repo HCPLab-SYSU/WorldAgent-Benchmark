@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wall_parapet",
+  "parent_id": "siege_region",
+  "name": "城头接书及守御位",
+  "description": "城头接书及守御位；有限地图中的实际地块",
+  "q": 1,
+  "r": 1,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

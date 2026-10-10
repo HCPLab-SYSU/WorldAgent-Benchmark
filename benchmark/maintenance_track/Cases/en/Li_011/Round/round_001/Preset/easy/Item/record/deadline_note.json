@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Delivery-date agreement slip",
+  "holder": {
+    "id": "sample_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "deadline_note",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Delivery-date agreement slip",
+  "properties": {
+    "category": "record",
+    "name": "Delivery-date agreement slip",
+    "source_text": "None"
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

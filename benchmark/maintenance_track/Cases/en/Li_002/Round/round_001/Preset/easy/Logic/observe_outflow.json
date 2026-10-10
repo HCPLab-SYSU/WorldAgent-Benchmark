@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the filtered outflow state into the cofferdam outflow field; a single write to state.outflow",
+  "id": "observe_outflow",
+  "kind": "logic",
+  "name": "register outflow observation",
+  "trigger_inputs": {
+    "cofferdam": {
+      "description": "the cofferdam provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outflow": {
+      "description": "the outflow provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.outflow",
+    "target_id": "$cofferdam",
+    "target_kind": "item",
+    "value": "$outflow"
+  }
+}

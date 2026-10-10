@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "雾灯庄园案例中的证物类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  },
+  "id": "evidence",
+  "kind": "item",
+  "name": "evidence",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "cataloged": {
+      "description": "cataloged 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "证物的勘验与观察记录"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本份记录是否封存"
+    }
+  },
+  "type": "item_type"
+}

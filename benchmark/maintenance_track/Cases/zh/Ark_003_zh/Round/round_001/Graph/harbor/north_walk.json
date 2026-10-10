@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_walk",
+  "parent_id": "harbor",
+  "name": "医院引桥",
+  "description": "高栈道尽头的岸上引桥，分别连接医院院落与浮码头旁的引航灯平台",
+  "q": 2,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

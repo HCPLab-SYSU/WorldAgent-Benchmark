@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "call_hospital",
+  "name": "呼叫外湾医院",
+  "description": "梢声经港务电台向外湾医院发出接收请求；只表示呼叫已发出，不代替医院回电或电台存档",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "发出接收请求的港务调度人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于呼叫的港务电台"
+    }
+  },
+  "write": null
+}

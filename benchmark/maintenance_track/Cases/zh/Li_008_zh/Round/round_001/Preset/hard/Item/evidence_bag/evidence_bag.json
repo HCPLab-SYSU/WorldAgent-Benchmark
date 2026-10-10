@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_bag",
+  "item_type_id": "evidence_bag",
+  "name": "原封痕样袋",
+  "description": "原封痕样袋；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "原封痕样袋"
+  },
+  "state": {
+    "packed": false,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "assistant"
+  }
+}

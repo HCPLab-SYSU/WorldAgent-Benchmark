@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Letter Archer; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "staff_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "archer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Letter Archer",
+  "properties": {
+    "name": "Letter Archer"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

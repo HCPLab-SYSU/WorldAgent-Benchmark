@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "A residential space in the southern living block; the number of newly added residences is not written into the search requirements.",
+  "id": "slum_south_housing",
+  "kind": "graph",
+  "name": "Low-rise residence in the south",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

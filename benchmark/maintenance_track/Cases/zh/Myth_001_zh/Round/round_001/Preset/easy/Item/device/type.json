@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "独立设备类别，保存运行状态和测量读数，允许保管证物",
+  "description": "独立设备类别，保存运行状态和测量读数，允许保管证物",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "公开背景身份与原始物理事实，不表示调查已经发生"
+    }
+  },
+  "state": {
+    "running": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "试验或采集是否运行"
+    },
+    "measurement": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "历次实际读数与采集内容"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "exhibit"
+    ]
+  }
+}

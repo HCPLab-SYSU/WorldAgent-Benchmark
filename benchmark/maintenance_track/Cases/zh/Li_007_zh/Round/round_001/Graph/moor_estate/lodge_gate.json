@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lodge_gate",
+  "parent_id": "moor_estate",
+  "name": "门房",
+  "description": "门房住所及更档存放处",
+  "q": -2,
+  "r": 2,
+  "terrain": "gatehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

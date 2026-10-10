@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/gate.json",
+  "description": "Water Gate Portal; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "water_gate_outer",
+    "kind": "second_level_graph"
+  },
+  "id": "water_gate_item",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Water Gate Portal",
+  "properties": {
+    "name": "Water Gate Portal"
+  },
+  "state": {
+    "status": "Not Breached"
+  },
+  "type": "item_instance"
+}

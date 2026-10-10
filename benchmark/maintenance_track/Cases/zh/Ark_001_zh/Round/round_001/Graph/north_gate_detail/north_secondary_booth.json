@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "侧闸旁的备用岗亭接近空间，不预置驻守人员。",
+  "id": "north_secondary_booth",
+  "kind": "graph",
+  "name": "备用岗亭前",
+  "parent_id": "north_gate_detail",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

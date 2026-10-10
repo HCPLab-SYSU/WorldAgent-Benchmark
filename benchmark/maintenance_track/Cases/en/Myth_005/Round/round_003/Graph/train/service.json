@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "Front area inside the door where the original alarm seat is, the original strip verification point, and the starting point of the one-way measurement",
+  "id": "service",
+  "kind": "graph",
+  "name": "Service room",
+  "parent_id": "train",
+  "q": -22,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

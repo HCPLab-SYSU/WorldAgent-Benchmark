@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "sod used for slope planting",
+  "holder": {
+    "id": "sod_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "sod_rolls",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "sod",
+  "properties": {
+    "category": "sod",
+    "name": "sod"
+  },
+  "state": {
+    "content": "none",
+    "status": "not planted"
+  },
+  "type": "item_instance"
+}

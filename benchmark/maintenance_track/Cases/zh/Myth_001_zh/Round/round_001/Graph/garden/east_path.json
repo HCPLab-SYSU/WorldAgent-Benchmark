@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_path",
+  "parent_id": "garden",
+  "name": "池西步道",
+  "description": "塔前至钟庭东侧的通行路面",
+  "q": 1,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

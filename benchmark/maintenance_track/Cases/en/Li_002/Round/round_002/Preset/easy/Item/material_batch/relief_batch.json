@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "food and water relief batch with an independent position and state",
+  "holder": {
+    "id": "patrol_post",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_batch",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "food and water relief batch",
+  "properties": {
+    "category": "food and water relief batch",
+    "name": "food and water relief batch"
+  },
+  "state": {
+    "quantity": 176,
+    "unit": "portion(s)"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tower_clock",
+  "item_type_id": "device",
+  "name": "庭院可读的大钟",
+  "description": "庭院可读的大钟，背景匀速快八分钟，未校准",
+  "asset_path": "Assets/objects/Myth/clock.json",
+  "properties": {
+    "source": "庭院可读的大钟，背景匀速快八分钟，未校准"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "courtyard"
+  }
+}

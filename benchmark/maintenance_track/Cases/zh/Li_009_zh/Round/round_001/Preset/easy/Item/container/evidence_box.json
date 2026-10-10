@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_box",
+  "item_type_id": "container",
+  "name": "四格证物匣",
+  "description": "四格证物匣；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "四格证物匣"
+  },
+  "state": {
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "clerk"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

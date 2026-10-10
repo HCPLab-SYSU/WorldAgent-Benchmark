@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "power_coolant_loop",
+  "name": "冷却泵合闸上电",
+  "description": "冷却泵合闸上电；只完成本次独立状态变化",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.powered",
+    "value": true
+  }
+}

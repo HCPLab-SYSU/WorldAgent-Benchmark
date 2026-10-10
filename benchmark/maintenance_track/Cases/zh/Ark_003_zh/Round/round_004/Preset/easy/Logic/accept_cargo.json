@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "accept_cargo",
+  "name": "正式接收药品",
+  "description": "把实际接收的原药箱登记为医院库存，不等于使用药品",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收的原药箱"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "state.accepted",
+    "value": true
+  }
+}

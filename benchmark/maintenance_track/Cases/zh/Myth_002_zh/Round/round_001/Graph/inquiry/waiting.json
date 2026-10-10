@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "waiting",
+  "parent_id": "inquiry",
+  "name": "等候区",
+  "description": "来访人员在问询室外的停留空间",
+  "q": 1,
+  "r": -1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

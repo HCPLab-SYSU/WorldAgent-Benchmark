@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cargo_ramp",
+  "parent_id": "merchant_wharf",
+  "name": "北装卸坡",
+  "description": "画押案到岸侧的北支路，绕开验色棚",
+  "q": 2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [
+    "quay",
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tower",
+  "parent_id": "yard",
+  "name": "控制塔",
+  "description": "调度通信所在，面向整备场和西道岔",
+  "q": -1,
+  "r": -1,
+  "terrain": "tower",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

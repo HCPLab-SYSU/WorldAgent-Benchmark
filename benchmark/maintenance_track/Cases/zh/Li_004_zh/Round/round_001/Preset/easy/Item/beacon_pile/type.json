@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/torch.json",
+  "description": "灰河渡口案例中的 beacon_pile 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "beacon_pile",
+  "kind": "item",
+  "name": "beacon_pile",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

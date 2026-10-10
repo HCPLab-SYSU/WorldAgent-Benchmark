@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "grain_yard",
+  "parent_id": "grain_depot",
+  "name": "起运粮场",
+  "description": "起运粮场的实际空间地块",
+  "q": 0,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

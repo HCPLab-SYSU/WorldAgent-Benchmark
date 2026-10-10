@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_tide",
+  "name": "观察登记潮情",
+  "description": "观察潮尺，将实际来潮消息记录在电台；不宣布封航",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "记录电台"
+    },
+    "reading": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "读到的潮情"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$radio",
+    "path": "state.tide_report",
+    "value": "$reading"
+  }
+}

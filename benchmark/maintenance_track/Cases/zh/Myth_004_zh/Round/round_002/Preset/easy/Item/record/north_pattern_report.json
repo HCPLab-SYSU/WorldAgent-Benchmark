@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "north_pattern_report",
+  "item_type_id": "record",
+  "name": "北架透射报告纸",
+  "description": "白珂记录星月两盒实际透射观察的独立空白纸，初始没有结果",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "content": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west"
+  }
+}

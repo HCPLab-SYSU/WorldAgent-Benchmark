@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "贫民区水塔下可容纳伤员的地窖；位置由进入者holder指向本设施表示",
+  "holder": {
+    "id": "water_cellar_interior",
+    "kind": "second_level_graph"
+  },
+  "id": "water_cellar",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "水塔地窖",
+  "properties": {
+    "name": "水塔地窖",
+    "purpose": "伤员临时藏身处"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

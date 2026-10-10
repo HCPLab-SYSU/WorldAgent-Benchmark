@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "危楼侧梯的接近平台，仍需真实移动到楼顶。",
+  "id": "ruin_a_landing",
+  "kind": "graph",
+  "name": "甲危楼侧梯平台",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

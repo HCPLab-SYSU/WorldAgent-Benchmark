@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "snow_trench",
+  "item_type_id": "work",
+  "name": "南坡雪层探槽",
+  "description": "南坡雪层探槽；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "南坡雪层探槽"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "snow_pit"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

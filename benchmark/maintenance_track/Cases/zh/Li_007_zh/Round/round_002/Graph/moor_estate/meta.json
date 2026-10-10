@@ -1,0 +1,15 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "moor_estate",
+  "parent_id": "moor_graph",
+  "name": "雾灯庄园",
+  "description": "围墙内主楼、服务院、花园和西侧车道",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "back_lane",
+    "side_gate",
+    "west_wall"
+  ]
+}

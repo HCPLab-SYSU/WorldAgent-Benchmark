@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "the cleaning passage on the south side of the examination room, providing an alternative route within the wing",
+  "id": "washing",
+  "kind": "graph",
+  "name": "washing side bench",
+  "parent_id": "hotel",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

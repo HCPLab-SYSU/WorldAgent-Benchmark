@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gardener_statement",
+  "item_type_id": "statement",
+  "name": "园丁口供",
+  "description": "园丁口供；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "园丁口供"
+  },
+  "state": {
+    "content": "未登记",
+    "verified": false
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

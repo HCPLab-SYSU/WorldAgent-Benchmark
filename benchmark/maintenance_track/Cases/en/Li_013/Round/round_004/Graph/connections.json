@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "base_camp_heli_path": {
+      "a_id": "base_camp",
+      "b_id": "heli_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "base_camp_heli_path",
+      "name": "base_camp to heli_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "heli_pad_air_pickup": {
+      "a_id": "heli_pad",
+      "b_id": "air_pickup",
+      "description": "Adjacent helicopter departure air segment; only the helicopter and its actual carried passengers, no ground walking",
+      "form": "air",
+      "id": "heli_pad_air_pickup",
+      "name": "heli_pad to air_pickup",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "heli_path_heli_pad": {
+      "a_id": "heli_path",
+      "b_id": "heli_pad",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "heli_path_heli_pad",
+      "name": "heli_path to heli_pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "frostbelt_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Doctor; the same real identity as described in every Round",
+  "holder": {
+    "id": "med_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Doctor",
+  "properties": {
+    "name": "Doctor",
+    "role": "Doctor"
+  },
+  "state": {
+    "health": "walking",
+    "hired": false,
+    "phase": "idle",
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "north_cold",
+  "item_type_id": "device",
+  "name": "北冷光仪",
+  "description": "冷光室北台独立仪器，低强度冷光不改变树脂，初始关闭",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {},
+  "state": {
+    "powered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cold"
+  }
+}

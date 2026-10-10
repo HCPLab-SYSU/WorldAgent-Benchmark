@@ -1,0 +1,157 @@
+{
+  "connections": {
+    "cell_m1_m1__emergency_yard": {
+      "a_id": "cell_m1_m1",
+      "b_id": "emergency_yard",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m1__emergency_yard",
+      "name": "荒地(-1,-1)至应急场",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_m1_m1__west_abutment": {
+      "a_id": "cell_m1_m1",
+      "b_id": "west_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_m1__west_abutment",
+      "name": "荒地(-1,-1)至西桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_m1_p1__west_abutment": {
+      "a_id": "cell_m1_p1",
+      "b_id": "west_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m1_p1__west_abutment",
+      "name": "堤路(-1,1)至西桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_m3_p0__emergency_yard": {
+      "a_id": "cell_m3_p0",
+      "b_id": "emergency_yard",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p0__emergency_yard",
+      "name": "荒地(-3,0)至应急场",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_m3_p1__emergency_yard": {
+      "a_id": "cell_m3_p1",
+      "b_id": "emergency_yard",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_m3_p1__emergency_yard",
+      "name": "荒地(-3,1)至应急场",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p1_m2__east_abutment": {
+      "a_id": "cell_p1_m2",
+      "b_id": "east_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p1_m2__east_abutment",
+      "name": "荒地(1,-2)至东桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p2_m2__east_abutment": {
+      "a_id": "cell_p2_m2",
+      "b_id": "east_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_m2__east_abutment",
+      "name": "荒地(2,-2)至东桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "clinic__emergency_yard": {
+      "a_id": "clinic",
+      "b_id": "emergency_yard",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "clinic__emergency_yard",
+      "name": "诊所至应急场",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "clinic__west_abutment": {
+      "a_id": "clinic",
+      "b_id": "west_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "clinic__west_abutment",
+      "name": "诊所至西桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "east_abutment__north_bank": {
+      "a_id": "east_abutment",
+      "b_id": "north_bank",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "east_abutment__north_bank",
+      "name": "东桥台至北岸",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "east_abutment__north_bridge": {
+      "a_id": "east_abutment",
+      "b_id": "north_bridge",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "east_abutment__north_bridge",
+      "name": "东桥台至北桥",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "east_abutment__warehouse": {
+      "a_id": "east_abutment",
+      "b_id": "warehouse",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "east_abutment__warehouse",
+      "name": "东桥台至药品仓库",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "emergency_yard__town_hall": {
+      "a_id": "emergency_yard",
+      "b_id": "town_hall",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "emergency_yard__town_hall",
+      "name": "应急场至镇公所",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "emergency_yard__west_abutment": {
+      "a_id": "emergency_yard",
+      "b_id": "west_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "emergency_yard__west_abutment",
+      "name": "应急场至西桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "north_bridge__west_abutment": {
+      "a_id": "north_bridge",
+      "b_id": "west_abutment",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "north_bridge__west_abutment",
+      "name": "北桥至西桥台",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

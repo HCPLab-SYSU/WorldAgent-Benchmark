@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "A winding alley connecting to the western residential yard.",
+  "id": "slum_west_bend",
+  "kind": "graph",
+  "name": "Winding alley, western side",
+  "parent_id": "slum_detail",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

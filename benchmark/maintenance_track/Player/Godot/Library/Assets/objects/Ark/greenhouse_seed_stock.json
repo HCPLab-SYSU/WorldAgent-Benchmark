@@ -1,0 +1,35 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#BCBB8B",
+  "priority": 52,
+  "state_overlays": [
+    {
+      "field": "remaining",
+      "equals": 0,
+      "icon": "Assets/icons/Ark/consumed.svg"
+    },
+    {
+      "field": "remaining",
+      "equals": 1,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "released",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "provenance_confirmed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "provenance_confirmed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}
+

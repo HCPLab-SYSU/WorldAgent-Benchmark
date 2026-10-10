@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tractor",
+  "item_type_id": "vehicle",
+  "name": "牵引车",
+  "description": "初始在侧线保持制动的牵引车辆",
+  "asset_path": "Assets/objects/Ark/rail_engine.json",
+  "properties": {
+    "purpose": "初始在侧线保持制动的牵引车辆"
+  },
+  "state": {
+    "inspection": null,
+    "door_open": false,
+    "stairs_open": false,
+    "brakes": true,
+    "brake_checked": false,
+    "brake_test": "pending"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "siding"
+  }
+}

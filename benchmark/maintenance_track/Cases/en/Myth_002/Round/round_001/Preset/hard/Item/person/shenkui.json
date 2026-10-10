@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "description": "the detective responsible for exhibit examination and combined inference",
+  "holder": {
+    "id": "upper",
+    "kind": "second_level_graph"
+  },
+  "id": "shenkui",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Shen Kui",
+  "properties": {
+    "role": "detective"
+  },
+  "state": {
+    "conclusion": null,
+    "condition": "ready",
+    "statement": null
+  },
+  "type": "item_instance"
+}

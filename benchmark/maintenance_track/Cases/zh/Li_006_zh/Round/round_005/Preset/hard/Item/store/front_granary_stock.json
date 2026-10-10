@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "front_granary_stock",
+  "item_type_id": "store",
+  "name": "前线营仓",
+  "description": "前线营仓；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "properties": {
+    "name": "前线营仓",
+    "capacity": 1500
+  },
+  "state": {
+    "quantity": 0,
+    "checked": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "front_granary"
+  }
+}

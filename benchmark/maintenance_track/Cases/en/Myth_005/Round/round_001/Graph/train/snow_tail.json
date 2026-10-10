@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Impassable boundary outside the tail-end car body",
+  "id": "snow_tail",
+  "kind": "graph",
+  "name": "Snow slope at the tail",
+  "parent_id": "train",
+  "q": 18,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

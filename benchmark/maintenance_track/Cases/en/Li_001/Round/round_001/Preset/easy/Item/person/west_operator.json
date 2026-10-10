@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "West-line operator; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "pump_point",
+    "kind": "second_level_graph"
+  },
+  "id": "west_operator",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "West-line operator",
+  "properties": {
+    "name": "West-line operator",
+    "role": "West-line operator"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

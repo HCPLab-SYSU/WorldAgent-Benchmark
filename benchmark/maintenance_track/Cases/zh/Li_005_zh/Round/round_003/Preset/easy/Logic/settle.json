@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "settle",
+  "name": "单组人员实际安置阶段",
+  "description": "现场主体对一件同地对象完成本类别的一项实际阶段变化；对象位移、其他字段变化与文字登记分别触发。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一字段的实际新值"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在公开工作岗位实际到位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "$value"
+  }
+}

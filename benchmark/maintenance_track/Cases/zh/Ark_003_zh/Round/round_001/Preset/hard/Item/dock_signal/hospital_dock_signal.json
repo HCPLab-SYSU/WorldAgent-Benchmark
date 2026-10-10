@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hospital_dock_signal",
+  "item_type_id": "dock_signal",
+  "name": "医院浮码头引航信号设施",
+  "description": "固定在医院浮码头旁的引航灯下 lighthouse 地块，用于准备接船和显示引航灯，服务相邻医院浮码头",
+  "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+  "properties": {
+    "role": "医院浮码头接船准备与引航"
+  },
+  "state": {
+    "receiving_prepared": false,
+    "guidance_light": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lighthouse"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cloth_cart",
+  "item_type_id": "cart",
+  "name": "运布货车",
+  "description": "运布货车",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dye_vat_row"
+  },
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "properties": {
+    "name": "运布货车",
+    "category": "cart"
+  },
+  "state": {}
+}

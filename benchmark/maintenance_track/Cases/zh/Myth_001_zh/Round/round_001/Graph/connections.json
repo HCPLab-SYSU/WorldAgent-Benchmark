@@ -1,0 +1,501 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "thirteenth_chime",
+  "connections": {
+    "lobby_desk": {
+      "id": "lobby_desk",
+      "a_id": "lobby",
+      "b_id": "desk",
+      "form": "door",
+      "name": "柜台门口",
+      "description": "人员通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "desk_archive": {
+      "id": "desk_archive",
+      "a_id": "desk",
+      "b_id": "archive",
+      "form": "door",
+      "name": "档案室门",
+      "description": "取证通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_corridor": {
+      "id": "archive_corridor",
+      "a_id": "archive",
+      "b_id": "corridor",
+      "form": "door",
+      "name": "档案侧门",
+      "description": "检验通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "street_vestibule": {
+      "id": "street_vestibule",
+      "a_id": "street_walk",
+      "b_id": "vestibule",
+      "form": "door",
+      "name": "旅馆正门",
+      "description": "街沿进入门厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vestibule_lobby": {
+      "id": "vestibule_lobby",
+      "a_id": "vestibule",
+      "b_id": "lobby",
+      "form": "door",
+      "name": "内门",
+      "description": "门厅进入大厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lobby_north": {
+      "id": "lobby_north",
+      "a_id": "lobby",
+      "b_id": "north_hall",
+      "form": "road",
+      "name": "大厅北口",
+      "description": "接入北廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_upper": {
+      "id": "north_upper",
+      "a_id": "north_hall",
+      "b_id": "upper_hall",
+      "form": "road",
+      "name": "北廊折段",
+      "description": "一格步行路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_archive": {
+      "id": "upper_archive",
+      "a_id": "upper_hall",
+      "b_id": "archive",
+      "form": "door",
+      "name": "档案北门",
+      "description": "经北廊到档案室的替代通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_archive": {
+      "id": "north_archive",
+      "a_id": "north_hall",
+      "b_id": "archive",
+      "form": "door",
+      "name": "档案西门",
+      "description": "档案室面向大厅北廊的门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_storage": {
+      "id": "upper_storage",
+      "a_id": "upper_hall",
+      "b_id": "storage",
+      "form": "door",
+      "name": "行李间门",
+      "description": "行李保管人员通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_guest": {
+      "id": "north_guest",
+      "a_id": "north_hall",
+      "b_id": "guest_stair",
+      "form": "road",
+      "name": "梯前通路",
+      "description": "只到封闭上层楼梯前厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "street_rain": {
+      "id": "street_rain",
+      "a_id": "street_walk",
+      "b_id": "rain_shelter",
+      "form": "road",
+      "name": "雨棚街沿",
+      "description": "正门外的步行替代段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rain_south": {
+      "id": "rain_south",
+      "a_id": "rain_shelter",
+      "b_id": "south_hall",
+      "form": "door",
+      "name": "南侧入口",
+      "description": "带顶步道进入南廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lobby_south": {
+      "id": "lobby_south",
+      "a_id": "lobby",
+      "b_id": "south_hall",
+      "form": "road",
+      "name": "大厅南口",
+      "description": "大厅接入南廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_lounge": {
+      "id": "south_lounge",
+      "a_id": "south_hall",
+      "b_id": "lounge",
+      "form": "road",
+      "name": "休息区通道",
+      "description": "南廊至公共座席",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lounge_service": {
+      "id": "lounge_service",
+      "a_id": "lounge",
+      "b_id": "service_hall",
+      "form": "road",
+      "name": "服务横廊",
+      "description": "休息区至柜台后侧",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_desk": {
+      "id": "service_desk",
+      "a_id": "service_hall",
+      "b_id": "desk",
+      "form": "door",
+      "name": "柜台后门",
+      "description": "接待和服务空间之间通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lounge_garden": {
+      "id": "lounge_garden",
+      "a_id": "lounge",
+      "b_id": "garden_door",
+      "form": "door",
+      "name": "正院内门",
+      "description": "座席区至院门厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_service_exit": {
+      "id": "garden_service_exit",
+      "a_id": "garden_door",
+      "b_id": "service_exit",
+      "form": "road",
+      "name": "院门联廊",
+      "description": "两个院门厅间的带顶段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_exit_hall": {
+      "id": "service_exit_hall",
+      "a_id": "service_exit",
+      "b_id": "service_hall",
+      "form": "door",
+      "name": "侧院内门",
+      "description": "服务走廊接侧院门厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_garden_entry": {
+      "id": "main_garden_entry",
+      "a_id": "garden_door",
+      "b_id": "north_entry",
+      "form": "detail",
+      "name": "正院门",
+      "description": "室内尺度切换至庭院北入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_garden_entry": {
+      "id": "side_garden_entry",
+      "a_id": "service_exit",
+      "b_id": "west_gate",
+      "form": "detail",
+      "name": "侧院门",
+      "description": "室内尺度切换至庭院西侧入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_north_segment": {
+      "id": "garden_north_segment",
+      "a_id": "north_entry",
+      "b_id": "north_path",
+      "form": "road",
+      "name": "北院首段",
+      "description": "沿铺装路面逐格进入钟庭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_clock": {
+      "id": "north_clock",
+      "a_id": "north_path",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "钟前北路",
+      "description": "北步道抵达大钟旁",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_tower": {
+      "id": "entry_tower",
+      "a_id": "north_entry",
+      "b_id": "tower_approach",
+      "form": "road",
+      "name": "塔前外路",
+      "description": "沿池边走向钟楼入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tower_east": {
+      "id": "tower_east",
+      "a_id": "tower_approach",
+      "b_id": "east_path",
+      "form": "road",
+      "name": "池西首段",
+      "description": "绕开水池",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_curve": {
+      "id": "east_curve",
+      "a_id": "east_path",
+      "b_id": "east_turn",
+      "form": "road",
+      "name": "池西次段",
+      "description": "沿围墙内转弯",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_south": {
+      "id": "east_south",
+      "a_id": "east_turn",
+      "b_id": "south_path",
+      "form": "road",
+      "name": "南环东段",
+      "description": "东南转角接南步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_clock": {
+      "id": "south_clock",
+      "a_id": "south_path",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "钟前南路",
+      "description": "南步道抵达大钟旁",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_northwest": {
+      "id": "north_northwest",
+      "a_id": "north_path",
+      "b_id": "northwest_path",
+      "form": "road",
+      "name": "北环西段",
+      "description": "绕花坛的西向段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "northwest_west": {
+      "id": "northwest_west",
+      "a_id": "northwest_path",
+      "b_id": "west_path",
+      "form": "road",
+      "name": "西环首段",
+      "description": "沿花坛内侧行走",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_clock": {
+      "id": "west_clock",
+      "a_id": "west_path",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "钟前西路",
+      "description": "西步道抵达大钟旁",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_curve": {
+      "id": "west_curve",
+      "a_id": "west_path",
+      "b_id": "west_turn",
+      "form": "road",
+      "name": "西环次段",
+      "description": "西步道到侧门分流处",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_south": {
+      "id": "west_south",
+      "a_id": "west_turn",
+      "b_id": "south_path",
+      "form": "road",
+      "name": "南环西段",
+      "description": "西南转角接南步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_gate_path": {
+      "id": "west_gate_path",
+      "a_id": "west_gate",
+      "b_id": "west_turn",
+      "form": "road",
+      "name": "侧院首段",
+      "description": "侧入口接入庭院环路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_bench": {
+      "id": "south_bench",
+      "a_id": "south_path",
+      "b_id": "southwest_bench",
+      "form": "road",
+      "name": "长椅前路",
+      "description": "通往南院铺装地",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_bench": {
+      "id": "west_bench",
+      "a_id": "west_turn",
+      "b_id": "southwest_bench",
+      "form": "road",
+      "name": "长椅侧路",
+      "description": "南院铺装地的另一接入段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "bench_gate": {
+      "id": "bench_gate",
+      "a_id": "southwest_bench",
+      "b_id": "south_gate",
+      "form": "road",
+      "name": "南门前路",
+      "description": "仅到封闭外门前，不通街外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

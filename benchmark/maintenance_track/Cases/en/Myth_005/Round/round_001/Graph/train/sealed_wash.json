@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Attached area inside the crime compartment; no outer door or second exit; sealed together with the scene",
+  "id": "sealed_wash",
+  "kind": "graph",
+  "name": "Washroom corner inside the compartment",
+  "parent_id": "train",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

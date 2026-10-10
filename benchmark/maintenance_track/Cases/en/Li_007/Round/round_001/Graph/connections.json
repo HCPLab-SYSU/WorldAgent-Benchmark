@@ -1,0 +1,245 @@
+{
+  "connections": {
+    "court_walk": {
+      "a_id": "front_court",
+      "b_id": "lodge_walk",
+      "description": "to the lodge walk",
+      "form": "road",
+      "id": "court_walk",
+      "name": "Front Court Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gallery_garden": {
+      "a_id": "study_gallery",
+      "b_id": "garden_lane",
+      "description": "leads to the muddy garden lane",
+      "form": "door",
+      "id": "gallery_garden",
+      "name": "Gallery Garden Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gallery_study": {
+      "a_id": "study_gallery",
+      "b_id": "study",
+      "description": "The scene is sealed to keep out unrelated people; the detective's verification and the case-closing return work may still access it",
+      "form": "door",
+      "id": "gallery_study",
+      "name": "Study Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gallery_window": {
+      "a_id": "study_gallery",
+      "b_id": "nephew_window",
+      "description": "to outside the nephew's window",
+      "form": "door",
+      "id": "gallery_window",
+      "name": "Gallery Side Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_pond_border": {
+      "a_id": "garden_lane",
+      "b_id": "garden_pond",
+      "description": "the land route does not cross the water",
+      "form": "border",
+      "id": "garden_pond_border",
+      "name": "Pond Shoreline",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "water_barrier"
+      ]
+    },
+    "garden_servant": {
+      "a_id": "garden_lane",
+      "b_id": "servant_walk",
+      "description": "continuous footprints pass through",
+      "form": "road",
+      "id": "garden_servant",
+      "name": "Garden Lane South Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_court": {
+      "a_id": "manor_hall",
+      "b_id": "front_court",
+      "description": "leads to the front court",
+      "form": "door",
+      "id": "hall_court",
+      "name": "Main Building Front Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_gallery": {
+      "a_id": "manor_hall",
+      "b_id": "study_gallery",
+      "description": "passage inside the main building",
+      "form": "door",
+      "id": "hall_gallery",
+      "name": "Hall-Gallery Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_service": {
+      "a_id": "manor_hall",
+      "b_id": "service_passage",
+      "description": "leads to the back-of-house rooms",
+      "form": "door",
+      "id": "hall_service",
+      "name": "Service Corridor Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_silver": {
+      "a_id": "kitchen",
+      "b_id": "silver_chamber",
+      "description": "sealing does not mean the passage is permanently closed",
+      "form": "door",
+      "id": "kitchen_silver",
+      "name": "Silver Chamber Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "servant_row_road": {
+      "a_id": "servant_walk",
+      "b_id": "servant_row",
+      "description": "leads to the servant row",
+      "form": "road",
+      "id": "servant_row_road",
+      "name": "Servant Row Front Road South Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "servant_stable": {
+      "a_id": "servant_walk",
+      "b_id": "stable_yard",
+      "description": "ordinary branch road",
+      "form": "road",
+      "id": "servant_stable",
+      "name": "Service Yard Cross Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_cellar": {
+      "a_id": "service_passage",
+      "b_id": "cellar_room",
+      "description": "to the other lock inspection point",
+      "form": "door",
+      "id": "service_cellar",
+      "name": "Passage before the Cellar",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_kitchen": {
+      "a_id": "service_passage",
+      "b_id": "kitchen",
+      "description": "passage inside the service area",
+      "form": "door",
+      "id": "service_kitchen",
+      "name": "Kitchen Through-Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_store": {
+      "a_id": "service_passage",
+      "b_id": "store_room",
+      "description": "to the lock inspection point",
+      "form": "door",
+      "id": "service_store",
+      "name": "Passage before the Store Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_walk": {
+      "a_id": "stable_yard",
+      "b_id": "lodge_walk",
+      "description": "rejoins the lodge walk",
+      "form": "road",
+      "id": "stable_walk",
+      "name": "Stable Yard West Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "study_wall_border": {
+      "a_id": "study",
+      "b_id": "east_wall",
+      "description": "cannot pass through the wall",
+      "form": "border",
+      "id": "study_wall_border",
+      "name": "Study Outer Wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "solid_wall"
+      ]
+    },
+    "walk_lodge": {
+      "a_id": "lodge_walk",
+      "b_id": "lodge_gate",
+      "description": "inner-yard road open in daytime",
+      "form": "road",
+      "id": "walk_lodge",
+      "name": "Gatehouse Yard Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "moor_graph",
+  "type": "graph_connections"
+}

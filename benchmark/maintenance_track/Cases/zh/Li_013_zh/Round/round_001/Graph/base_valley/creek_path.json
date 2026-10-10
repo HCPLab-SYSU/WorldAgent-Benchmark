@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "creek_path",
+  "parent_id": "base_valley",
+  "name": "溪岸来路",
+  "description": "溪岸来路；本有限区域中的真实地块",
+  "q": 1,
+  "r": -1,
+  "terrain": "snow_road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow_road.json"
+}

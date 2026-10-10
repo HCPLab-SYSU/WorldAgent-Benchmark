@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_wall_support",
+  "name": "完成危墙加固",
+  "description": "对已加固中的危墙完成支撑，写入稳定状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "wall": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$wall",
+    "path": "state.status",
+    "value": "稳定"
+  }
+}

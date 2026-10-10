@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "医疗组的急救物资箱",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "rescue_supplies",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "急救物资",
+  "properties": {
+    "function": "急救处置",
+    "name": "急救物资"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

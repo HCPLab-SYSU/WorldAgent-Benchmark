@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "switch",
+  "parent_id": "yard",
+  "name": "西道岔",
+  "description": "三向转辙中心：rail_inlet__switch 为公共进路；初始 loading 选通 loading__switch，人工转为 refuge 后选通 main_gate，闸门开闭另行约束；轨旁安全带不受岔向限制",
+  "q": 1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

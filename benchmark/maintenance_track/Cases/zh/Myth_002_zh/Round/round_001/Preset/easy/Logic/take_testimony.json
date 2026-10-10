@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "take_testimony",
+  "name": "取得独立口述",
+  "description": "询问者当面听取见证人本人讲完完整陈述，只记录口述过程，不代替见证人随后在自己纸上书写。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "recorder": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "询问者"
+    },
+    "witness": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "口述者"
+    },
+    "testimony": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本人实际完整口述"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$witness",
+    "path": "state.statement",
+    "value": "$testimony"
+  }
+}

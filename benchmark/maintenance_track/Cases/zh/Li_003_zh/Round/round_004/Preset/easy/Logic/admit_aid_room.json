@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "admit_aid_room",
+  "name": "登记急救室收治快照",
+  "description": "在两个伤员已实际到室且洗消后独立登记收治人数，快照不是holder占用缓存",
+  "asset_path": null,
+  "trigger_inputs": {
+    "room": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "收治登记场所"
+    },
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次实际核对的在治人数"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$room",
+    "path": "state.registered_count",
+    "value": "$count"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The actor actually installs a repair component held in hand into the receiving device, changing only that component's direct holder to the device; without simultaneously moving personnel or powering the device.",
+  "id": "install_component",
+  "kind": "logic",
+  "name": "Install Component",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "equipment": {
+      "description": "The device that actually houses that component",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$equipment",
+      "kind": "item"
+    }
+  }
+}

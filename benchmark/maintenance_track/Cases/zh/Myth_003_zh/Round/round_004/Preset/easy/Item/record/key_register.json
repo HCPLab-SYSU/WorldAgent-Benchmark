@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_register",
+  "item_type_id": "record",
+  "name": "钥匙借还簿",
+  "description": "馆方独立保管的原始借还簿，记录莫岑十八点十分领内室钥匙、十八分归还",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "独立借还簿",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "duty"
+  }
+}

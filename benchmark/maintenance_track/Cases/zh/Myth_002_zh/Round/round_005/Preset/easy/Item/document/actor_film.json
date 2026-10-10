@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "actor_film",
+  "item_type_id": "document",
+  "name": "台口原始在场片",
+  "description": "独立固定摄录的原始载体，不是本次复演制作",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "当晚台口固定摄录"
+  },
+  "state": {
+    "content": "完整换景窗口内白翎持续扶住台口装饰；画面连续，无离岗空档，该位置够不到控制选择器。",
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

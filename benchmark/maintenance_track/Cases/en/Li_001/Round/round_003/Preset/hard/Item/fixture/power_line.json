@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Line of the Old Granary Lane main switch",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "power_line",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Main switch line",
+  "properties": {
+    "category": "fixture",
+    "name": "Main switch line"
+  },
+  "state": {
+    "status": "pending inspection"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "West Gate Freight Gate",
+  "holder": {
+    "id": "west_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "west_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "West Gate Freight Gate",
+  "properties": {
+    "name": "West Gate Freight Gate",
+    "purpose": "Freight passage"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

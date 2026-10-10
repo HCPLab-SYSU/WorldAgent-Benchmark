@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Weapon entity type in the Chernobog case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "optional"
+  },
+  "id": "weapon",
+  "kind": "item",
+  "name": "weapon",
+  "properties": {
+    "kind": {
+      "description": "Fixed description field of kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "Current status of ready",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

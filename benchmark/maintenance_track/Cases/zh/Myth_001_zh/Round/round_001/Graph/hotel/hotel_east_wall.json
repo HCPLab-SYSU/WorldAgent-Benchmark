@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hotel_east_wall",
+  "parent_id": "hotel",
+  "name": "柜台东墙",
+  "description": "柜台与外侧之间没有可穿行开口",
+  "q": 2,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

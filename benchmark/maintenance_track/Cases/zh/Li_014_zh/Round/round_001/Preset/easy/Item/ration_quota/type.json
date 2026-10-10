@@ -1,0 +1,34 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "ration_quota",
+  "name": "ration_quota",
+  "description": "沙海补水线 ration_quota 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "rule": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "rule 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "content 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "flower_key",
+  "item_type_id": "key_type",
+  "name": "花房钥匙",
+  "description": "花房钥匙；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "花房钥匙"
+  },
+  "state": {},
+  "holder": {
+    "kind": "item",
+    "id": "gardener"
+  },
+  "asset_path": "Assets/objects/Li/keys.json"
+}

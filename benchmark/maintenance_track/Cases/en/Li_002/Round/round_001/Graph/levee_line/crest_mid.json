@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "ordinary continuously passable cell",
+  "id": "crest_mid",
+  "kind": "graph",
+  "name": "continuous crest mid-section",
+  "parent_id": "levee_line",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,189 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grain_route_graph",
+  "connections": {
+    "ridge_entry__ridge_rise": {
+      "id": "ridge_entry__ridge_rise",
+      "a_id": "ridge_entry",
+      "b_id": "ridge_rise",
+      "form": "path",
+      "name": "ridge_entry 至 ridge_rise",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_rise__wind_gap": {
+      "id": "ridge_rise__wind_gap",
+      "a_id": "ridge_rise",
+      "b_id": "wind_gap",
+      "form": "path",
+      "name": "ridge_rise 至 wind_gap",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wind_gap__stack_approach": {
+      "id": "wind_gap__stack_approach",
+      "a_id": "wind_gap",
+      "b_id": "stack_approach",
+      "form": "path",
+      "name": "wind_gap 至 stack_approach",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_approach__stack_hut": {
+      "id": "stack_approach__stack_hut",
+      "a_id": "stack_approach",
+      "b_id": "stack_hut",
+      "form": "path",
+      "name": "stack_approach 至 stack_hut",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_hut__slide_work": {
+      "id": "stack_hut__slide_work",
+      "a_id": "stack_hut",
+      "b_id": "slide_work",
+      "form": "path",
+      "name": "stack_hut 至 slide_work",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "slide_work__slide_wash": {
+      "id": "slide_work__slide_wash",
+      "a_id": "slide_work",
+      "b_id": "slide_wash",
+      "form": "path",
+      "name": "slide_work 至 slide_wash",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "slide_wash__slide_far": {
+      "id": "slide_wash__slide_far",
+      "a_id": "slide_wash",
+      "b_id": "slide_far",
+      "form": "path",
+      "name": "slide_wash 至 slide_far",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "slide_far__camp_ridge": {
+      "id": "slide_far__camp_ridge",
+      "a_id": "slide_far",
+      "b_id": "camp_ridge",
+      "form": "path",
+      "name": "slide_far 至 camp_ridge",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_ridge__marker_lane": {
+      "id": "camp_ridge__marker_lane",
+      "a_id": "camp_ridge",
+      "b_id": "marker_lane",
+      "form": "path",
+      "name": "camp_ridge 至 marker_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "marker_lane__marker_row": {
+      "id": "marker_lane__marker_row",
+      "a_id": "marker_lane",
+      "b_id": "marker_row",
+      "form": "path",
+      "name": "marker_lane 至 marker_row",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wind_gap__guard_post_r": {
+      "id": "wind_gap__guard_post_r",
+      "a_id": "wind_gap",
+      "b_id": "guard_post_r",
+      "form": "path",
+      "name": "wind_gap 至 guard_post_r",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stack_hut__guard_post_two": {
+      "id": "stack_hut__guard_post_two",
+      "a_id": "stack_hut",
+      "b_id": "guard_post_two",
+      "form": "path",
+      "name": "stack_hut 至 guard_post_two",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_ridge__spring_lane": {
+      "id": "camp_ridge__spring_lane",
+      "a_id": "camp_ridge",
+      "b_id": "spring_lane",
+      "form": "path",
+      "name": "camp_ridge 至 spring_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "spring_lane__spring_catch": {
+      "id": "spring_lane__spring_catch",
+      "a_id": "spring_lane",
+      "b_id": "spring_catch",
+      "form": "path",
+      "name": "spring_lane 至 spring_catch",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

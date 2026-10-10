@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clean_corridor",
+  "parent_id": "rune_hall",
+  "name": "隔离侧廊西段",
+  "description": "从料库进入隔离支院",
+  "q": 6,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

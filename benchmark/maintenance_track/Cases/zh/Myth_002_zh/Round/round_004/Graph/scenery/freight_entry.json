@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "freight_entry",
+  "parent_id": "scenery",
+  "name": "货梯入口段",
+  "description": "后送门外的第一段轨道",
+  "q": 0,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

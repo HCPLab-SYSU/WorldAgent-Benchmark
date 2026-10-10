@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Interior space of street-front shops on the northern section, with no opening or closing events pre-placed.",
+  "id": "street_northeast_shop",
+  "kind": "graph",
+  "name": "Small shop on the northern section",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

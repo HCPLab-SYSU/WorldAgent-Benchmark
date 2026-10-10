@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sea_lane",
+  "parent_id": "harbor",
+  "name": "医院近岸航道",
+  "description": "外湾与医院进港段之间的连续航段",
+  "q": 3,
+  "r": -1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

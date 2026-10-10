@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "两处水样完成后恢复安全供水；单项写入 state.clean",
+  "id": "certify_water_1",
+  "kind": "logic",
+  "name": "两处水样完成后恢复安全供水",
+  "trigger_inputs": {
+    "clinic_sample": {
+      "description": "触发时提供的 clinic_sample",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "market_sample": {
+      "description": "触发时提供的 market_sample",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outcome": {
+      "description": "触发时提供的 outcome",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "触发时提供的 source",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.clean",
+    "target_id": "$clinic_sample",
+    "target_kind": "item",
+    "value": true
+  }
+}

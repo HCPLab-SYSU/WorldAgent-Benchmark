@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "freight",
+  "parent_id": "scenery",
+  "name": "货梯间",
+  "description": "货物与检修人员路线在此汇合，后部机覆盖汇合口及直线库门",
+  "q": 1,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

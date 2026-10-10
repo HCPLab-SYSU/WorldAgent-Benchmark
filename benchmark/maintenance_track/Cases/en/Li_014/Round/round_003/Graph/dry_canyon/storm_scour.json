@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Storm Scour's real spatial cell",
+  "id": "storm_scour",
+  "kind": "graph",
+  "name": "Storm Scour",
+  "parent_id": "dry_canyon",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

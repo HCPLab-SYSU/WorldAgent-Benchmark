@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "两侧商铺实际卷帘门开闭状态",
+  "holder": {
+    "id": "street_shopfront_west",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_shop_shutters",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "大道两侧商铺卷帘组",
+  "properties": {
+    "name": "大道两侧商铺卷帘组",
+    "purpose": "两侧商铺实际卷帘门开闭状态"
+  },
+  "state": {
+    "status": "open"
+  },
+  "type": "item_instance"
+}

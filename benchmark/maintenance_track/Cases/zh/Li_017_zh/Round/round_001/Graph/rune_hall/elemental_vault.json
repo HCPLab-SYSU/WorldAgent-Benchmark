@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "elemental_vault",
+  "parent_id": "rune_hall",
+  "name": "符料柜",
+  "description": "初考定额纹石存放区",
+  "q": 4,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

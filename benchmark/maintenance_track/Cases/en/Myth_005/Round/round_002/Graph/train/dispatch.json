@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "description": "Verification desk inside the door, holding the independent time-calibration tape and the station receipt receiver; same room as the inner projection table, so the shared projection and roll-up signals are visible",
+  "id": "dispatch",
+  "kind": "graph",
+  "name": "Dispatch room",
+  "parent_id": "train",
+  "q": -16,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "projection_signal"
+  ],
+  "terrain": "archive",
+  "type": "second_level_graph_meta"
+}

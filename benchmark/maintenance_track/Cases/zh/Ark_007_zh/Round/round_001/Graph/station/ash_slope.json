@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ash_slope",
+  "parent_id": "station",
+  "name": "塔台西灰坡",
+  "description": "塔台步道旁松散坡面，不能涉越",
+  "q": 1,
+  "r": -3,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

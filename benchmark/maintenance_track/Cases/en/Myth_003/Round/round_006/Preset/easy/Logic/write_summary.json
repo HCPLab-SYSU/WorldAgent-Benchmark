@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Write a summary based on the confirmed case facts that contains no private information from the original paper; it only drafts and does not verify or send it out",
+  "id": "write_summary",
+  "kind": "logic",
+  "name": "Write a public summary",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The summary content actually written",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source": {
+      "description": "Case board with an existing conclusion",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "summary": {
+      "description": "Independent summary carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.copy_text",
+    "target_id": "$summary",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

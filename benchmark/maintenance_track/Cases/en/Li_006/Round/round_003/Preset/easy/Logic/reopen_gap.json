@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Reopen the raft-boarding passage cell after clearing; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "reopen_gap",
+  "kind": "logic",
+  "name": "Reopen the raft-boarding passage cell after clearing",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the agent already at the real operation point before the trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "clear_gap",
+    "target_kind": "second_level_graph",
+    "value": true
+  }
+}

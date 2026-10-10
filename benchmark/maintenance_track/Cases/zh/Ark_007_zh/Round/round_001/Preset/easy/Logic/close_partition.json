@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_partition",
+  "name": "关闭一扇隔离门",
+  "description": "仅关闭指定Connection，不改变其他通路。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "door": {
+      "value_type": "connection_ref",
+      "nullable": false,
+      "description": "要关闭的隔离门"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$door",
+    "path": "state.enterable",
+    "value": false
+  }
+}

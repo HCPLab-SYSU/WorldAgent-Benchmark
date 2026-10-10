@@ -1,0 +1,15 @@
+{
+  "description": "北门枪声渐渐稀疏，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_north_sparse_fire",
+  "kind": "logic",
+  "name": "北门枪声渐渐稀疏",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_fire",
+    "target_kind": "item",
+    "value": "sparse"
+  },
+  "asset_path": null
+}

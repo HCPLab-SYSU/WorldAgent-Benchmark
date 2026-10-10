@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "site entity type in case Li_003",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "site",
+  "kind": "item",
+  "name": "site",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "capacity limit",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "cycle_advance": {
+      "description": "only a work area records the actual advance of the current cycle (metres); null where not applicable elsewhere",
+      "nullable": true,
+      "value_type": "number"
+    },
+    "registered_count": {
+      "description": "independent inventory/admission registration snapshot; does not cache holder occupancy",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "status": {
+      "description": "current status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

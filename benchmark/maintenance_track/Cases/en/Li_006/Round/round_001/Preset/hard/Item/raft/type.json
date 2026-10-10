@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "Actual ferry raft group; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "raft",
+  "kind": "item",
+  "name": "Actual ferry raft group",
+  "properties": {
+    "capacity": {
+      "description": "fixed capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

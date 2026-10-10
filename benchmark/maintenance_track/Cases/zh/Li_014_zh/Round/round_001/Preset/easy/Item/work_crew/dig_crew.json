@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dig_crew",
+  "item_type_id": "work_crew",
+  "name": "埋缸工组",
+  "description": "埋缸工组；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "埋缸工组",
+    "task": "埋缸工组"
+  },
+  "state": {
+    "ready": true,
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_court"
+  }
+}

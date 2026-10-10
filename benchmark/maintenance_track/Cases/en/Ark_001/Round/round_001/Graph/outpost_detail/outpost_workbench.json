@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Sheltered space where the engineering team can prepare.",
+  "id": "outpost_workbench",
+  "kind": "graph",
+  "name": "Engineering Preparation Shelter",
+  "parent_id": "outpost_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

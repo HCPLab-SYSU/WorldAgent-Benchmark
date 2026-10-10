@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Detail the overall temporary checkpoint outside the city: barricade approach, inspection ground, waiting and detention areas, vehicle inspection, duty room, and separate questioning room; kept separate from the impound lot and screening point.",
+  "id": "lg_outpost_detail",
+  "kind": "graph",
+  "name": "Temporary checkpoint outside the city details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "outpost2_approach",
+    "outpost2_yard",
+    "outpost2_question_room",
+    "outpost2_inspection",
+    "outpost2_waiting",
+    "outpost2_office",
+    "outpost2_barrier_approach",
+    "outpost2_aid_room",
+    "outpost2_vehicle_check",
+    "outpost2_service_yard"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "End the completed salvage operation; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "end_salvage",
+  "kind": "logic",
+  "name": "End the completed salvage operation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.activity",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "Idle"
+  }
+}

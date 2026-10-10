@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Begin gauge-block comparison; completes only this independent state change",
+  "id": "begin_compare",
+  "kind": "logic",
+  "name": "Begin gauge-block comparison",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.comparison",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "comparing"
+  }
+}

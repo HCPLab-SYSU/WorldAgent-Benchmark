@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "检验员确认污染源是井水滤芯；单项写入 state.source_confirmed",
+  "id": "confirm_water_source",
+  "kind": "logic",
+  "name": "检验员确认污染源是井水滤芯",
+  "trigger_inputs": {
+    "source": {
+      "description": "触发时提供的 source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "specialist": {
+      "description": "触发时提供的 specialist",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.source_confirmed",
+    "target_id": "$source",
+    "target_kind": "item",
+    "value": true
+  }
+}

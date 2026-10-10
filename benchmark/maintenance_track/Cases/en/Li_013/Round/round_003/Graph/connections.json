@@ -1,0 +1,124 @@
+{
+  "connections": {
+    "hollow_mouth_ridge_lane": {
+      "a_id": "hollow_mouth",
+      "b_id": "ridge_lane",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "hollow_mouth_ridge_lane",
+      "name": "hollow_mouth to ridge_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hollow_mouth_snow_hollow": {
+      "a_id": "hollow_mouth",
+      "b_id": "snow_hollow",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "hollow_mouth_snow_hollow",
+      "name": "hollow_mouth to snow_hollow",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_base_hollow_mouth": {
+      "a_id": "ridge_base",
+      "b_id": "hollow_mouth",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "ridge_base_hollow_mouth",
+      "name": "ridge_base to hollow_mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_climb_ridge_base": {
+      "a_id": "ridge_climb",
+      "b_id": "ridge_base",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "ridge_climb_ridge_base",
+      "name": "ridge_climb to ridge_base",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_foot_rope_anchor": {
+      "a_id": "ridge_foot",
+      "b_id": "rope_anchor",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "ridge_foot_rope_anchor",
+      "name": "ridge_foot to rope_anchor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_lane_tower_path": {
+      "a_id": "ridge_lane",
+      "b_id": "tower_path",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "ridge_lane_tower_path",
+      "name": "ridge_lane to tower_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rope_anchor_ridge_climb": {
+      "a_id": "rope_anchor",
+      "b_id": "ridge_climb",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "rope_anchor_ridge_climb",
+      "name": "rope_anchor to ridge_climb",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_path_signal_tower": {
+      "a_id": "tower_path",
+      "b_id": "signal_tower",
+      "description": "A physical route connecting adjacent cells; travel only step by step along this connection",
+      "form": "road",
+      "id": "tower_path_signal_tower",
+      "name": "tower_path to signal_tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wreck_slope_ridge_foot": {
+      "a_id": "wreck_slope",
+      "b_id": "ridge_foot",
+      "description": "Cross-block climb entrance between the adjacent snow slope and the ridge foot",
+      "form": "trail",
+      "id": "wreck_slope_ridge_foot",
+      "name": "wreck_slope to ridge_foot",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "frostbelt_graph",
+  "type": "graph_connections"
+}

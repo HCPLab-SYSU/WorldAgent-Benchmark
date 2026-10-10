@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_lane",
+  "parent_id": "north_station",
+  "name": "Loading Lane",
+  "description": "Main road east of the medicine store leading to the workshop",
+  "q": -2,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

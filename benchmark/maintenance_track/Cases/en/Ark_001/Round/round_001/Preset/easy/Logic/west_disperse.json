@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "After the Reunion members at the West Gate have actually dispersed, this firefight in the freight area ends; only the firefight status is written, and it does not replace the dispersal status of the member group.",
+  "id": "west_disperse",
+  "kind": "logic",
+  "name": "This firefight at the West Gate ends",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_conflict",
+    "target_kind": "item",
+    "value": "ended"
+  }
+}

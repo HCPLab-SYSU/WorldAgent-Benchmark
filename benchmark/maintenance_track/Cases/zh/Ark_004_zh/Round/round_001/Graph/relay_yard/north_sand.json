@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_sand",
+  "parent_id": "relay_yard",
+  "name": "北侧积沙",
+  "description": "覆盖墙外地面的不可通行积沙",
+  "q": 5,
+  "r": 0,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

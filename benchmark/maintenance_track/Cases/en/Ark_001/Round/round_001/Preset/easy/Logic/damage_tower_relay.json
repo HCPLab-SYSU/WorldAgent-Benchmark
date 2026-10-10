@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "After the lockdown order is issued, the relay inside the control tower is sabotaged and the line is no longer usable; it is not specified that the explosion caused the sabotage.",
+  "id": "damage_tower_relay",
+  "kind": "logic",
+  "name": "Control tower relay sabotaged",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "tower_relay",
+    "target_kind": "item",
+    "value": false
+  }
+}

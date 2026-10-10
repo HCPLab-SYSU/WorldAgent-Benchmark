@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "结构可用不代表已执行设立、损毁、启用或警戒行动",
+  "holder": {
+    "id": "lg_outpost2",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_checkpoint",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "城外检查哨",
+  "properties": {
+    "name": "城外检查哨",
+    "purpose": "临时检查哨工事与检查位置"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

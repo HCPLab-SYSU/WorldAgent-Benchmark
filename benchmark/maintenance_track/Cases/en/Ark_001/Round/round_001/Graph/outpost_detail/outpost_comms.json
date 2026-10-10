@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Communications space within the outpost, which does not imply any report has been sent.",
+  "id": "outpost_comms",
+  "kind": "graph",
+  "name": "Outpost communications room",
+  "parent_id": "outpost_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

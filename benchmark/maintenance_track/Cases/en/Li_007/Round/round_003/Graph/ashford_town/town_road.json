@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "road stretch from the town gate to the market street",
+  "id": "town_road",
+  "kind": "graph",
+  "name": "Town Road",
+  "parent_id": "ashford_town",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

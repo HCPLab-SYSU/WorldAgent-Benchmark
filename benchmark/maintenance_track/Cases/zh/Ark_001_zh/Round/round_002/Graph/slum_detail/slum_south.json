@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "南向突围和军警尝试通过的抵抗区入口。",
+  "id": "slum_south",
+  "kind": "graph",
+  "name": "贫民区南侧巷口",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

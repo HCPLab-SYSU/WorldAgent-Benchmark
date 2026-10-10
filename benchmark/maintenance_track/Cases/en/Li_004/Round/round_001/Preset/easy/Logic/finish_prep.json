@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The on-site host completes the preparation of a single raft or boat",
+  "id": "finish_prep",
+  "kind": "logic",
+  "name": "Raft or Boat Preparation Complete",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "ready"
+  }
+}

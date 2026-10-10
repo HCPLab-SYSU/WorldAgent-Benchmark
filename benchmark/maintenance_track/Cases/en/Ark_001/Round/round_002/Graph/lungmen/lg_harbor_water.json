@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Non-walkable water surface outside the dock, only completing the waterfront geographic environment.",
+  "id": "lg_harbor_water",
+  "kind": "graph",
+  "name": "Water surface outside the dock",
+  "parent_id": "lungmen",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

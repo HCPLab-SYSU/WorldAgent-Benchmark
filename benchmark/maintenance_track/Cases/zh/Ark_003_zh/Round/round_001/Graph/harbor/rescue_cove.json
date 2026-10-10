@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rescue_cove",
+  "parent_id": "harbor",
+  "name": "外湾避风汊",
+  "description": "外侧支航路尽端的小艇避风水域",
+  "q": 3,
+  "r": -3,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

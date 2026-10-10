@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "outer road used by caravans entering and leaving",
+  "id": "outer_road",
+  "kind": "graph",
+  "name": "Outer Post Road",
+  "parent_id": "granite_reach",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

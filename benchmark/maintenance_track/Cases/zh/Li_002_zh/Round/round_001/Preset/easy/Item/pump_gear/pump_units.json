@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "具有独立启停状态的一号泵，可由泵房控制台远控",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pump_pad"
+  },
+  "id": "pump_units",
+  "item_type_id": "pump_gear",
+  "kind": "item",
+  "name": "一号排水机组",
+  "properties": {
+    "category": "泵机",
+    "name": "泵站三机组"
+  },
+  "state": {
+    "status": "状态未查勘"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "拦车并引导停车的保安",
+  "holder": {
+    "id": "hospital_front",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_hospital_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "医院门口保安",
+  "properties": {
+    "name": "医院门口保安",
+    "role": "拦车并引导停车的保安"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

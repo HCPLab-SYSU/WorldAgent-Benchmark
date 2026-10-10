@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "The fixed facility declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "Fixed facility",
+  "properties": {
+    "capacity": {
+      "description": "Fixed capacity; 0 means a non-capacity facility",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "capacity_unit": {
+      "description": "Capacity unit; empty for non-capacity facilities",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "note": {
+      "description": "Facility notice or count registration; does not replace the real state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "status": {
+      "description": "The facility's real state or weather state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

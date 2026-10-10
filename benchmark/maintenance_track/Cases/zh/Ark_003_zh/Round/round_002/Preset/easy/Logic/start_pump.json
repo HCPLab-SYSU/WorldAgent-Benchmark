@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_pump",
+  "name": "启动水泵",
+  "description": "通过岸上共控台的独立回路启动指定一台排水泵；实际水位变化另行记录",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被启动水泵"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$pump",
+    "path": "state.running",
+    "value": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "deposit_stock",
+  "item_type_id": "supply",
+  "name": "押金箱",
+  "description": "押金箱；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "押金箱"
+  },
+  "state": {
+    "amount": 0,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "manual_vault"
+  }
+}

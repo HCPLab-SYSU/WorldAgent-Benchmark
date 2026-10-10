@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Impassable sand boundary south of the side gate",
+  "id": "southern_dune",
+  "kind": "graph",
+  "name": "Southwest Sand Drift",
+  "parent_id": "relay_yard",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

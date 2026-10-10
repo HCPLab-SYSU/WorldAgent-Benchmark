@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "actual entrance where the causeway reaches the town",
+  "id": "town_gate",
+  "kind": "graph",
+  "name": "Town Gate",
+  "parent_id": "ashford_town",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gatehouse",
+  "type": "second_level_graph_meta"
+}

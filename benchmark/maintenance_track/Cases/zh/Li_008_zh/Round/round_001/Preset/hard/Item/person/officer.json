@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "officer",
+  "item_type_id": "person",
+  "name": "主办官差",
+  "description": "主办官差；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": "主办官差"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "yamen_post"
+  }
+}

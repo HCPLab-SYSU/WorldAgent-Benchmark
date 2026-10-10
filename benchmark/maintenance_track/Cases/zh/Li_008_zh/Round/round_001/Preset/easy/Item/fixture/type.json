@@ -1,0 +1,42 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "fixture",
+  "name": "固定处所及现场设施",
+  "description": "固定处所及现场设施；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    },
+    "capacity": {
+      "value_type": "integer",
+      "nullable": true,
+      "description": "作者明确的固定容纳上限；不适用为null"
+    }
+  },
+  "state": {
+    "custodian": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "独立监管身份；不适用为null"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "处所是否已实际查封"
+    },
+    "curfew_hour": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "仅现行宵禁设施适用的当前时辰，不是历史册时辰；不适用为null"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

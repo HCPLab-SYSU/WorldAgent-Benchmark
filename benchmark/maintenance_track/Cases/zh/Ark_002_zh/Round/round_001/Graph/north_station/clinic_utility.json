@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic_utility",
+  "parent_id": "north_station",
+  "name": "东侧勤务路",
+  "description": "连接后勤场与诊所的勤务路",
+  "q": 4,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "雾灯庄园案例中的庄园设施类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "fixture",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "sealed": {
+      "description": "sealed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "status": {
+      "description": "status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

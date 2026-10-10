@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "interview",
+  "name": "向同场特定人物当面问询并实际取得回答",
+  "description": "向同场特定人物当面问询并实际取得回答；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    },
+    "interlocutor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际同场受询人物"
+    },
+    "question": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际提出的问题"
+    },
+    "response": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际获得的回答，不自动登记"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

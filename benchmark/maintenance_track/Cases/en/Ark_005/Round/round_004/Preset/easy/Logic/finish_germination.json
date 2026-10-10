@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "This germination of the original tray is complete; it writes only that tray's current phase as complete and does not automatically generate seedlings, nor replace the seedling-emergence record, the seedling inspection or collection.",
+  "id": "finish_germination",
+  "kind": "logic",
+  "name": "Finish Germination",
+  "trigger_inputs": {
+    "target": {
+      "description": "the original tray whose germination is complete this round",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "completed"
+  }
+}

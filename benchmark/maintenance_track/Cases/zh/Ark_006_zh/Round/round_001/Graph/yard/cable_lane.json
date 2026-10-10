@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cable_lane",
+  "parent_id": "yard",
+  "name": "电缆巡检路",
+  "description": "绕过明沟的南侧检修路线",
+  "q": 0,
+  "r": 2,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

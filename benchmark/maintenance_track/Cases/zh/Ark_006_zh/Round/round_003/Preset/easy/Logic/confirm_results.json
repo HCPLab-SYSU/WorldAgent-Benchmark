@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_results",
+  "name": "核实实际状态或验收结果",
+  "description": "核对已经发生的状态或记录，具体依据与结论留在触发中，不修改目标。调度核实可据实际日志或真实回报；现场车门确认仍须人在门旁。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次核实者"
+    },
+    "subjects": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次实际核实涉及的对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次核实的具体结果与依据"
+    }
+  },
+  "write": null
+}

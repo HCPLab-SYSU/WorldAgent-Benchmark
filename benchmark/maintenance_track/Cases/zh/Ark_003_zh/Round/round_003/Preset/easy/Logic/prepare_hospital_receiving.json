@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "prepare_hospital_receiving",
+  "name": "开始准备接船",
+  "description": "医院收到外湾到达报码后开始准备接船；不自动点亮引航灯或使避难艇靠岸",
+  "asset_path": null,
+  "trigger_inputs": {
+    "signal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "医院浮码头引航信号设施"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$signal",
+    "path": "state.receiving_prepared",
+    "value": true
+  }
+}

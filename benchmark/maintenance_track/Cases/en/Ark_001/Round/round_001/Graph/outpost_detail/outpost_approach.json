@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Field approach position outside the outpost entrance; field operators cross the entrance to arrive from here, and switching the detail view must not be treated as already having arrived at the outpost.",
+  "id": "outpost_approach",
+  "kind": "graph",
+  "name": "Outpost external approach",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "approach",
+  "type": "second_level_graph_meta"
+}

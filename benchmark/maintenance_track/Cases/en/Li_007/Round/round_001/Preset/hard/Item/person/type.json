@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "person entity type in the Moorlight Manor case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "fixed description field of role ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ambush": {
+      "description": "whether the ambush has been set",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "knowledge": {
+      "description": "information the person already knows",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "current state of ready ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "restrained": {
+      "description": "free, temporarily detained, or under formal arrest",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "summoned": {
+      "description": "whether the person has been formally summoned",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "watching": {
+      "description": "whether the person is currently watching",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

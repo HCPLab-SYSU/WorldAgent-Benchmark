@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Open the landslide cell after clearing; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "open_slide",
+  "kind": "logic",
+  "name": "Open the landslide cell after clearing",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the agent already at the real operation point before the trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "slide_wash",
+    "target_kind": "second_level_graph",
+    "value": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "only move stone from the vessel to shore through the dedicated interface from the stone barge berth to the gravel platform; this does not replace vessel navigation or outer-slope riprap",
+  "id": "unload_barge",
+  "kind": "logic",
+  "name": "unload stone from the berthed barge",
+  "trigger_inputs": {
+    "destination": {
+      "description": "a pre-operation valid Connection to an adjacent cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the object moved this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

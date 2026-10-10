@@ -1,0 +1,280 @@
+{
+  "connections": {
+    "depot_gate__depot_outer": {
+      "a_id": "depot_gate",
+      "b_id": "depot_outer",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "depot_gate__depot_outer",
+      "name": "depot_gate to depot_outer",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "depot_outer__route_fork": {
+      "a_id": "depot_outer",
+      "b_id": "route_fork",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "depot_outer__route_fork",
+      "name": "depot_outer to route_fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dispatch_lane__dispatch_yard": {
+      "a_id": "dispatch_lane",
+      "b_id": "dispatch_yard",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "dispatch_lane__dispatch_yard",
+      "name": "dispatch_lane to dispatch_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dispatch_lane__formation_lane": {
+      "a_id": "dispatch_lane",
+      "b_id": "formation_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "dispatch_lane__formation_lane",
+      "name": "dispatch_lane to formation_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_wait__ridge_entry": {
+      "a_id": "entry_wait",
+      "b_id": "ridge_entry",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "entry_wait__ridge_entry",
+      "name": "entry_wait to ridge_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "fodder_barn__picket_gate": {
+      "a_id": "fodder_barn",
+      "b_id": "picket_gate",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "fodder_barn__picket_gate",
+      "name": "fodder_barn to picket_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "formation_lane__medic_tent": {
+      "a_id": "formation_lane",
+      "b_id": "medic_tent",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "formation_lane__medic_tent",
+      "name": "formation_lane to medic_tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grain_yard__dispatch_lane": {
+      "a_id": "grain_yard",
+      "b_id": "dispatch_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "grain_yard__dispatch_lane",
+      "name": "grain_yard to dispatch_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grain_yard__load_lane": {
+      "a_id": "grain_yard",
+      "b_id": "load_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "grain_yard__load_lane",
+      "name": "grain_yard to load_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grain_yard__mule_stable": {
+      "a_id": "grain_yard",
+      "b_id": "mule_stable",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "grain_yard__mule_stable",
+      "name": "grain_yard to mule_stable",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "load_lane__wagon_line": {
+      "a_id": "load_lane",
+      "b_id": "wagon_line",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "load_lane__wagon_line",
+      "name": "load_lane to wagon_line",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "medic_tent__wagon_line": {
+      "a_id": "medic_tent",
+      "b_id": "wagon_line",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "medic_tent__wagon_line",
+      "name": "medic_tent to wagon_line",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mule_stable__fodder_barn": {
+      "a_id": "mule_stable",
+      "b_id": "fodder_barn",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "mule_stable__fodder_barn",
+      "name": "mule_stable to fodder_barn",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "picket_gate__picket_lane": {
+      "a_id": "picket_gate",
+      "b_id": "picket_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "picket_gate__picket_lane",
+      "name": "picket_gate to picket_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "picket_lane__depot_outer": {
+      "a_id": "picket_lane",
+      "b_id": "depot_outer",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "picket_lane__depot_outer",
+      "name": "picket_lane to depot_outer",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_path__entry_wait": {
+      "a_id": "ridge_path",
+      "b_id": "entry_wait",
+      "description": "district boundary junction",
+      "form": "path",
+      "id": "ridge_path__entry_wait",
+      "name": "ridge_path to entry_wait",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "route_fork__official_road": {
+      "a_id": "route_fork",
+      "b_id": "official_road",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "route_fork__official_road",
+      "name": "route_fork to official_road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "route_fork__ridge_path": {
+      "a_id": "route_fork",
+      "b_id": "ridge_path",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "route_fork__ridge_path",
+      "name": "route_fork to ridge_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "seal_shed__depot_gate": {
+      "a_id": "seal_shed",
+      "b_id": "depot_gate",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "seal_shed__depot_gate",
+      "name": "seal_shed to depot_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wagon_line__picket_gate": {
+      "a_id": "wagon_line",
+      "b_id": "picket_gate",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "wagon_line__picket_gate",
+      "name": "wagon_line to picket_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wagon_line__seal_shed": {
+      "a_id": "wagon_line",
+      "b_id": "seal_shed",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "wagon_line__seal_shed",
+      "name": "wagon_line to seal_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grain_route_graph",
+  "type": "graph_connections"
+}

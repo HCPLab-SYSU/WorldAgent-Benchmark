@@ -1,0 +1,15 @@
+{
+  "description": "先锋干员在巷口实际展开交替掩护，使掩护阵位进入行动状态；面向医院的平民引导尝试另有真实触发，不自动移动平民。",
+  "id": "start_cover",
+  "kind": "logic",
+  "name": "先锋干员交替掩护",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "street_cover",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

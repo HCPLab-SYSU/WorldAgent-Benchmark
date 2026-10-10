@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Marker Lane's real spatial cell",
+  "id": "marker_lane",
+  "kind": "graph",
+  "name": "Marker Lane",
+  "parent_id": "caravan_camp",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

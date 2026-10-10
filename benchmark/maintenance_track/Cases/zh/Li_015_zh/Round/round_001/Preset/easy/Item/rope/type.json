@@ -1,0 +1,34 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "rope",
+  "name": "引导绳与独立渡隙绳具",
+  "description": "引导绳与独立渡隙绳具",
+  "asset_path": "Assets/objects/Li/rope.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "盘好、安装中、已固定、回收中"
+    },
+    "tested": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "当前装设已试拉合格"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

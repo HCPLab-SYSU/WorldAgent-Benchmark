@@ -1,0 +1,972 @@
+{
+  "format_version": 1,
+  "title": "Li_012：风暴夜客栈",
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "night_1": {
+          "availability_id": "A002",
+          "description": "一桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "type_party": {
+          "availability_id": "A003",
+          "description": "共同移动的两人客组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "night_2": {
+          "availability_id": "A004",
+          "description": "二桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "night_3": {
+          "availability_id": "A005",
+          "description": "三桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "innkeeper": {
+          "availability_id": "A007",
+          "description": "掌柜",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "guest_book": {
+          "availability_id": "A008",
+          "description": "床位分配簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "storm": {
+          "availability_id": "A009",
+          "description": "外部风势",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "type_person": {
+          "availability_id": "A010",
+          "description": "客栈职员与工匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立历史账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_weather": {
+          "availability_id": "A012",
+          "description": "外部天气阶段",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "waiter": {
+          "availability_id": "A013",
+          "description": "伙计",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wood_pile": {
+          "availability_id": "A015",
+          "description": "首夜柴八捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A016",
+          "description": "独立可计量实物批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_fixture": {
+          "availability_id": "A017",
+          "description": "固定设施与工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "door": {
+          "availability_id": "A020",
+          "description": "客栈门扇",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "bar": {
+          "availability_id": "A021",
+          "description": "客栈旧门闩",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "kneading": {
+          "availability_id": "A023",
+          "description": "和面工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "flour_initial": {
+          "availability_id": "A025",
+          "description": "首夜面粉三十份",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "dough_basin": {
+          "availability_id": "A026",
+          "description": "面剂盆",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "stove": {
+          "availability_id": "A027",
+          "description": "灶台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "tray_1": {
+          "availability_id": "A028",
+          "description": "第1桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tray_2": {
+          "availability_id": "A029",
+          "description": "第2桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tray_3": {
+          "availability_id": "A030",
+          "description": "第3桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "table_1": {
+          "availability_id": "A031",
+          "description": "第1桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "table_2": {
+          "availability_id": "A032",
+          "description": "第2桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "table_3": {
+          "availability_id": "A033",
+          "description": "第3桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "night_pay1": {
+          "availability_id": "A034",
+          "description": "前两桌合付饭钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "cash_box": {
+          "availability_id": "A035",
+          "description": "银钱柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_money": {
+          "availability_id": "A036",
+          "description": "实际银钱柜或随身钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "night_pay3": {
+          "availability_id": "A037",
+          "description": "第三桌饭钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "common_bed": {
+          "availability_id": "A039",
+          "description": "通铺床位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "night_book": {
+          "availability_id": "A041",
+          "description": "封存夜账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "storm": {
+          "availability_id": "A009",
+          "description": "外部风势",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "type_weather": {
+          "availability_id": "A012",
+          "description": "外部天气阶段",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "waiter": {
+          "availability_id": "A013",
+          "description": "伙计",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_person": {
+          "availability_id": "A010",
+          "description": "客栈职员与工匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "bar": {
+          "availability_id": "A021",
+          "description": "客栈旧门闩",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_fixture": {
+          "availability_id": "A017",
+          "description": "固定设施与工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "door": {
+          "availability_id": "A020",
+          "description": "客栈门扇",
+          "asset_path": "Assets/objects/Li/gate.json"
+        },
+        "night_1": {
+          "availability_id": "A002",
+          "description": "一桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "type_party": {
+          "availability_id": "A003",
+          "description": "共同移动的两人客组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "night_2": {
+          "availability_id": "A004",
+          "description": "二桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "night_3": {
+          "availability_id": "A005",
+          "description": "三桌两位夜客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "innkeeper": {
+          "availability_id": "A007",
+          "description": "掌柜",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "morning_book": {
+          "availability_id": "A045",
+          "description": "晨账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立历史账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cash_box": {
+          "availability_id": "A035",
+          "description": "银钱柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "waiter_purse": {
+          "availability_id": "A046",
+          "description": "伙计采买钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_money": {
+          "availability_id": "A036",
+          "description": "实际银钱柜或随身钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "woodseller": {
+          "availability_id": "A048",
+          "description": "柴商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wood_receipts": {
+          "availability_id": "A049",
+          "description": "柴商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "wood_spring": {
+          "availability_id": "A050",
+          "description": "补货柴六捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A016",
+          "description": "独立可计量实物批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "flourseller": {
+          "availability_id": "A051",
+          "description": "粮商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "flour_receipts": {
+          "availability_id": "A052",
+          "description": "粮商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "flour_spring": {
+          "availability_id": "A053",
+          "description": "补货面粉二十份",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "kneading": {
+          "availability_id": "A023",
+          "description": "和面工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "dough_basin": {
+          "availability_id": "A026",
+          "description": "面剂盆",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "stove": {
+          "availability_id": "A027",
+          "description": "灶台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wood_pile": {
+          "availability_id": "A015",
+          "description": "首夜柴八捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "tray_1": {
+          "availability_id": "A028",
+          "description": "第1桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tray_2": {
+          "availability_id": "A029",
+          "description": "第2桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "breakfast_1": {
+          "availability_id": "A054",
+          "description": "一桌两位晨客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "table_1": {
+          "availability_id": "A031",
+          "description": "第1桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "breakfast_2": {
+          "availability_id": "A055",
+          "description": "二桌两位晨客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "table_2": {
+          "availability_id": "A032",
+          "description": "第2桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "breakfast_pay": {
+          "availability_id": "A056",
+          "description": "晨客合付钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "hall_floor": {
+          "availability_id": "A057",
+          "description": "堂面地坪",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "common_floor": {
+          "availability_id": "A058",
+          "description": "通铺房地坪",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "messenger": {
+          "availability_id": "A059",
+          "description": "商队信使",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "booking_post": {
+          "availability_id": "A060",
+          "description": "信使带来的实体订席帖",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "booking": {
+          "availability_id": "A061",
+          "description": "订席帖与来年合同记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "noon_book": {
+          "availability_id": "A062",
+          "description": "午前结账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "innkeeper": {
+          "availability_id": "A007",
+          "description": "掌柜",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_person": {
+          "availability_id": "A010",
+          "description": "客栈职员与工匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "old_roof": {
+          "availability_id": "A063",
+          "description": "风损屋脊",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "old_window": {
+          "availability_id": "A064",
+          "description": "风损窗棂",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "old_panel": {
+          "availability_id": "A065",
+          "description": "待修门扇",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_fixture": {
+          "availability_id": "A017",
+          "description": "固定设施与工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "repair_book": {
+          "availability_id": "A066",
+          "description": "修缮进度与结账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立历史账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "waiter": {
+          "availability_id": "A013",
+          "description": "伙计",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "cash_box": {
+          "availability_id": "A035",
+          "description": "银钱柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "waiter_purse": {
+          "availability_id": "A046",
+          "description": "伙计采买钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_money": {
+          "availability_id": "A036",
+          "description": "实际银钱柜或随身钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_party": {
+          "availability_id": "A003",
+          "description": "共同移动的两人客组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "timberseller": {
+          "availability_id": "A067",
+          "description": "木商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "timber_receipts": {
+          "availability_id": "A068",
+          "description": "木商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "timber": {
+          "availability_id": "A069",
+          "description": "木料十二根",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "type_stock": {
+          "availability_id": "A016",
+          "description": "独立可计量实物批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "brickseller": {
+          "availability_id": "A070",
+          "description": "砖商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "brick_receipts": {
+          "availability_id": "A071",
+          "description": "砖商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "brick": {
+          "availability_id": "A072",
+          "description": "砖料一百二十块",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "hire_notice": {
+          "availability_id": "A073",
+          "description": "招工榜纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "worker_roster": {
+          "availability_id": "A074",
+          "description": "帮工花名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "helper_a": {
+          "availability_id": "A075",
+          "description": "帮工甲",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "helper_b": {
+          "availability_id": "A076",
+          "description": "帮工乙",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "carpenter": {
+          "availability_id": "A077",
+          "description": "木匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "timber_work": {
+          "availability_id": "A078",
+          "description": "领用木料批",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "mason": {
+          "availability_id": "A079",
+          "description": "瓦匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "brick_work": {
+          "availability_id": "A080",
+          "description": "领用砖料批",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "frame": {
+          "availability_id": "A081",
+          "description": "连排客货房共用梁架",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "roof": {
+          "availability_id": "A082",
+          "description": "连排客货房共用墙顶",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "smith": {
+          "availability_id": "A083",
+          "description": "铁匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "iron_blank": {
+          "availability_id": "A084",
+          "description": "铁匠自备门闩铁坯",
+          "asset_path": "Assets/objects/Li/workpiece.json"
+        },
+        "latch_new": {
+          "availability_id": "A085",
+          "description": "新门闩铁件",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "guest_room": {
+          "availability_id": "A086",
+          "description": "新客房床位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "warehouse": {
+          "availability_id": "A087",
+          "description": "货栈设施",
+          "asset_path": "Assets/objects/Li/crate.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "caravan_1": {
+          "availability_id": "A088",
+          "description": "首领及同伴两人",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "type_party": {
+          "availability_id": "A003",
+          "description": "共同移动的两人客组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "caravan_2": {
+          "availability_id": "A089",
+          "description": "第二组商队两人",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "caravan_3": {
+          "availability_id": "A090",
+          "description": "第三组商队两人",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "casual_1": {
+          "availability_id": "A091",
+          "description": "两位散客",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "innkeeper": {
+          "availability_id": "A007",
+          "description": "掌柜",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_person": {
+          "availability_id": "A010",
+          "description": "客栈职员与工匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "caravan_pay": {
+          "availability_id": "A092",
+          "description": "首领宴宿与定银钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "cash_box": {
+          "availability_id": "A035",
+          "description": "银钱柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_money": {
+          "availability_id": "A036",
+          "description": "实际银钱柜或随身钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "booking": {
+          "availability_id": "A061",
+          "description": "订席帖与来年合同记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立历史账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "keeper_purse": {
+          "availability_id": "A093",
+          "description": "掌柜采买钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "flourseller": {
+          "availability_id": "A051",
+          "description": "粮商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "flour_receipts": {
+          "availability_id": "A052",
+          "description": "粮商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "flour_banquet": {
+          "availability_id": "A094",
+          "description": "宴席面粉三十份",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A016",
+          "description": "独立可计量实物批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_fixture": {
+          "availability_id": "A017",
+          "description": "固定设施与工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "waiter": {
+          "availability_id": "A013",
+          "description": "伙计",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wood_spring": {
+          "availability_id": "A050",
+          "description": "补货柴六捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "kneading": {
+          "availability_id": "A023",
+          "description": "和面工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "dough_basin": {
+          "availability_id": "A026",
+          "description": "面剂盆",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "stove": {
+          "availability_id": "A027",
+          "description": "灶台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wood_pile": {
+          "availability_id": "A015",
+          "description": "首夜柴八捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "cargo_keep": {
+          "availability_id": "A095",
+          "description": "留存的十件商队货",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "cargo_cart": {
+          "availability_id": "A096",
+          "description": "停在后院的商队货车",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        },
+        "cargo_out": {
+          "availability_id": "A097",
+          "description": "待提的十件商队货",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "warehouse": {
+          "availability_id": "A087",
+          "description": "货栈设施",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "opening_book": {
+          "availability_id": "A098",
+          "description": "开张结账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "guest_room": {
+          "availability_id": "A086",
+          "description": "新客房床位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "common_bed": {
+          "availability_id": "A039",
+          "description": "通铺床位",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "guest_book": {
+          "availability_id": "A008",
+          "description": "床位分配簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tray_1": {
+          "availability_id": "A028",
+          "description": "第1桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tray_2": {
+          "availability_id": "A029",
+          "description": "第2桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tray_3": {
+          "availability_id": "A030",
+          "description": "第3桌独立餐盘",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "table_1": {
+          "availability_id": "A031",
+          "description": "第1桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "table_2": {
+          "availability_id": "A032",
+          "description": "第2桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "table_3": {
+          "availability_id": "A033",
+          "description": "第3桌",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "helper_a": {
+          "availability_id": "A075",
+          "description": "帮工甲",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "helper_b": {
+          "availability_id": "A076",
+          "description": "帮工乙",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wage_purse": {
+          "availability_id": "A099",
+          "description": "两名帮工共有工资袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "worker_roster": {
+          "availability_id": "A074",
+          "description": "帮工花名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "innkeeper": {
+          "availability_id": "A007",
+          "description": "掌柜",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "type_person": {
+          "availability_id": "A010",
+          "description": "客栈职员与工匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "cargo_keep": {
+          "availability_id": "A095",
+          "description": "留存的十件商队货",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "warehouse": {
+          "availability_id": "A087",
+          "description": "货栈设施",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "type_stock": {
+          "availability_id": "A016",
+          "description": "独立可计量实物批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "cargo_cart": {
+          "availability_id": "A096",
+          "description": "停在后院的商队货车",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        },
+        "type_fixture": {
+          "availability_id": "A017",
+          "description": "固定设施与工序实体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_party": {
+          "availability_id": "A003",
+          "description": "共同移动的两人客组",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "timber": {
+          "availability_id": "A069",
+          "description": "木料十二根",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "brick": {
+          "availability_id": "A072",
+          "description": "砖料一百二十块",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "fodder_shed": {
+          "availability_id": "A100",
+          "description": "草料棚",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "brace_rope": {
+          "availability_id": "A101",
+          "description": "加固草棚绳料",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "winter_book": {
+          "availability_id": "A102",
+          "description": "冬储清点",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "season": {
+          "availability_id": "A103",
+          "description": "外部冬季天气",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "type_record": {
+          "availability_id": "A011",
+          "description": "独立历史账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_weather": {
+          "availability_id": "A012",
+          "description": "外部天气阶段",
+          "asset_path": "Assets/objects/Li/none.json"
+        },
+        "waiter": {
+          "availability_id": "A013",
+          "description": "伙计",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "cash_box": {
+          "availability_id": "A035",
+          "description": "银钱柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "waiter_purse": {
+          "availability_id": "A046",
+          "description": "伙计采买钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "type_money": {
+          "availability_id": "A036",
+          "description": "实际银钱柜或随身钱袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "woodseller": {
+          "availability_id": "A048",
+          "description": "柴商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wood_receipts": {
+          "availability_id": "A049",
+          "description": "柴商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "wood_winter": {
+          "availability_id": "A104",
+          "description": "冬柴十二捆",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "flourseller": {
+          "availability_id": "A051",
+          "description": "粮商",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "flour_receipts": {
+          "availability_id": "A052",
+          "description": "粮商收款袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "winter_rice": {
+          "availability_id": "A105",
+          "description": "二十件米粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "helper_a": {
+          "availability_id": "A075",
+          "description": "帮工甲",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "pickles": {
+          "availability_id": "A106",
+          "description": "已装菜待封腌菜坛",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "helper_b": {
+          "availability_id": "A076",
+          "description": "帮工乙",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "water_tank": {
+          "availability_id": "A107",
+          "description": "待清洗防冻水缸",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "well_water": {
+          "availability_id": "A108",
+          "description": "本次可取的井水十份",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "water_bucket": {
+          "availability_id": "A109",
+          "description": "提水桶",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "tank_water": {
+          "availability_id": "A110",
+          "description": "水缸中可用清水",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "carpenter": {
+          "availability_id": "A077",
+          "description": "木匠",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "wage_purse": {
+          "availability_id": "A099",
+          "description": "两名帮工共有工资袋",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "worker_roster": {
+          "availability_id": "A074",
+          "description": "帮工花名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "caravan_1": {
+          "availability_id": "A088",
+          "description": "首领及同伴两人",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "booking": {
+          "availability_id": "A061",
+          "description": "订席帖与来年合同记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "annual_book": {
+          "availability_id": "A111",
+          "description": "年终总账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  }
+}

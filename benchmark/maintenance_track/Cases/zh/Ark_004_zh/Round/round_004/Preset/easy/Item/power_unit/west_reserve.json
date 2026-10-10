@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_reserve",
+  "item_type_id": "power_unit",
+  "name": "西储备电池",
+  "description": "与东组不同的耗尽电池",
+  "asset_path": "Assets/objects/Ark/relay_station_reserve.json",
+  "properties": {},
+  "state": {
+    "phase": "empty",
+    "isolated": false,
+    "main_supply": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  }
+}

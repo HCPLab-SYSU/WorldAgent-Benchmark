@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "维护入口旁的常规维修车间。",
+  "id": "industry_workshop",
+  "kind": "graph",
+  "name": "维修车间",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

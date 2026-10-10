@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Chen/medicine.json",
+  "description": "supply entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "supply",
+  "properties": {
+    "category": {
+      "description": "fixed description field of category ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "consumed": {
+      "description": "current state of consumed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "released": {
+      "description": "current state of released ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

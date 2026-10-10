@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "dispatch_projection_access": {
+      "a_id": "dispatch",
+      "b_id": "dispatch_projection",
+      "description": "Adjacent work positions in the room",
+      "form": "road",
+      "id": "dispatch_projection_access",
+      "name": "Projection table inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dispatch_rack_access": {
+      "a_id": "dispatch_projection",
+      "b_id": "dispatch_rack",
+      "description": "Dead end in the room; no exit outside the car",
+      "form": "road",
+      "id": "dispatch_rack_access",
+      "name": "Storage rack inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vestibule_dispatch": {
+      "a_id": "dispatch_passage",
+      "b_id": "dispatch",
+      "description": "Enters the dispatch room from the middle aisle; does not cross cars",
+      "form": "door",
+      "id": "vestibule_dispatch",
+      "name": "Dispatch room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "snowbound_testimony",
+  "type": "graph_connections"
+}

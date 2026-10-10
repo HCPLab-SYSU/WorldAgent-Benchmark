@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "护栏受人群压力前后的真实形状",
+  "holder": {
+    "id": "square_rail",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_square_rail",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "广场护栏",
+  "properties": {
+    "name": "广场护栏",
+    "purpose": "护栏受人群压力前后的真实形状"
+  },
+  "state": {
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

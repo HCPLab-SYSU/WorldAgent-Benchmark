@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dye_yard_kit",
+  "item_type_id": "fixture",
+  "name": "染场",
+  "description": "染场",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dye_vat_row"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "染场",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

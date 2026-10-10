@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_equipment",
+  "name": "Inspect Equipment",
+  "description": "An engineer performs one check on the specified equipment or part without issuing a repair or test conclusion.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "equipment being inspected"
+    },
+    "part": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "part inspected this time"
+    }
+  },
+  "write": null
+}

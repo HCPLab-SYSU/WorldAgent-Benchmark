@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "site_landmark",
+  "name": "site_landmark",
+  "description": "沙海补水线 site_landmark 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "kind": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "kind 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "note": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "note 的真实状态或固定属性"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "phase 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

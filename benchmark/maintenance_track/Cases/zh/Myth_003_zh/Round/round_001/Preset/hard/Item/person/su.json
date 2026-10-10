@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "su",
+  "item_type_id": "person",
+  "name": "苏禾",
+  "description": "保管员，初始在阅览台，尚未开始持续原纸看护",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

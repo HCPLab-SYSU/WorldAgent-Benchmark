@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_device",
+  "name": "架设一件器材",
+  "description": "把已携带的一件器材架设在操作者当前所在的地块，只改变器材 holder；不移动操作者、不替代搬运、不启动器材，也不产生观察结论。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "架设者"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被架设器材"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "架设地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "符工考核故事中的蒸汽符",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inscribing_desk"
+  },
+  "id": "steam_rune",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "蒸汽符",
+  "properties": {
+    "element": "steam",
+    "name": "蒸汽符"
+  },
+  "state": {
+    "status": "unmade",
+    "inspected": false,
+    "slot": "none"
+  },
+  "type": "item_instance"
+}

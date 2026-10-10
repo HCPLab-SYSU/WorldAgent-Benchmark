@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The Reunion members at the West Gate lose their original combat organization and actually disperse; only the group state of the members is changed, and the firefight between both sides is not automatically ended.",
+  "id": "ark1_west_scatter",
+  "kind": "logic",
+  "name": "The Reunion members at the West Gate actually disperse",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_west_reunion",
+    "target_kind": "item",
+    "value": "dispersed"
+  }
+}

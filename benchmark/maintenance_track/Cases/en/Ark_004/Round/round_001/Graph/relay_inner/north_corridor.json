@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Corridor from the entry hall to the stationery store and the signal area",
+  "id": "north_corridor",
+  "kind": "graph",
+  "name": "North Corridor",
+  "parent_id": "relay_inner",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

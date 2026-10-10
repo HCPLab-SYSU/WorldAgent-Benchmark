@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A small unloading yard on the west side of the market.",
+  "id": "square_goods_bay",
+  "kind": "graph",
+  "name": "West unloading yard",
+  "parent_id": "square_detail",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Complete camp and outer edge for assembly, water drawing and departure",
+  "id": "caravan_camp",
+  "kind": "graph",
+  "name": "Caravan Camp",
+  "parent_id": "dune_caravan_graph",
+  "second_level_graph_ids": [
+    "camp_court",
+    "ration_shed",
+    "log_tent",
+    "well_row",
+    "camel_pen",
+    "saddle_rack",
+    "guide_hut",
+    "camp_gate_lane",
+    "gate_mound",
+    "sand_approach",
+    "sand_edge",
+    "edge_camp",
+    "marker_lane",
+    "marker_first",
+    "well_depth",
+    "camp_dune",
+    "camp_fence"
+  ],
+  "type": "first_level_graph_meta"
+}

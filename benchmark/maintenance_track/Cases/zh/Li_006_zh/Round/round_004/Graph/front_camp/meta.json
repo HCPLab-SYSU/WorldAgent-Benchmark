@@ -1,0 +1,27 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "front_camp",
+  "parent_id": "grain_route_graph",
+  "name": "前线大营",
+  "description": "前线大营的有限道路与功能区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "branch_gully",
+    "gully_lane",
+    "night_camp_g",
+    "night_road",
+    "dawn_turn",
+    "outpost_pick",
+    "gate_approach",
+    "gate_pick",
+    "false_entry",
+    "false_trail",
+    "front_gate",
+    "camp_entry",
+    "med_lane",
+    "medic_front",
+    "camp_wall"
+  ]
+}

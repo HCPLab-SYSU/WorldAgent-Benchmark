@@ -1,0 +1,59 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "snowbound_testimony",
+  "connections": {
+    "salon_west": {
+      "id": "salon_west",
+      "a_id": "salon",
+      "b_id": "west_room",
+      "form": "door",
+      "name": "西单间门",
+      "description": "独立询问通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "salon_east": {
+      "id": "salon_east",
+      "a_id": "salon",
+      "b_id": "east_room",
+      "form": "door",
+      "name": "东单间门",
+      "description": "独立询问通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_desk_access": {
+      "id": "west_desk_access",
+      "a_id": "west_room",
+      "b_id": "west_desk",
+      "form": "road",
+      "name": "西桌内道",
+      "description": "只通本室内侧桌位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_desk_access": {
+      "id": "east_desk_access",
+      "a_id": "east_room",
+      "b_id": "east_desk",
+      "form": "road",
+      "name": "东桌内道",
+      "description": "只通本室内侧桌位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

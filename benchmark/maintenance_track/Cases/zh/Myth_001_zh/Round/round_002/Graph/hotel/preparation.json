@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "preparation",
+  "parent_id": "hotel",
+  "name": "送检准备间",
+  "description": "门厅到检验台之间整理检验套的位置",
+  "q": 3,
+  "r": -2,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

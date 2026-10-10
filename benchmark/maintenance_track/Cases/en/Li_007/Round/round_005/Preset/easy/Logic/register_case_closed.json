@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Enter the case-closing record into the case file; single-field write to state.content",
+  "id": "register_case_closed",
+  "kind": "logic",
+  "name": "Record the case close",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "file": {
+      "description": "the file provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$file",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

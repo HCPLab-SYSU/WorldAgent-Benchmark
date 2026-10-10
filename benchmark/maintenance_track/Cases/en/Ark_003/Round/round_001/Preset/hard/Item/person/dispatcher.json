@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "description": "Harbor dispatcher",
+  "holder": {
+    "id": "control",
+    "kind": "second_level_graph"
+  },
+  "id": "dispatcher",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Shaosheng",
+  "properties": {
+    "medical_record": null,
+    "role": "Harbor dispatcher",
+    "wristband": null
+  },
+  "state": {
+    "registered": false
+  },
+  "type": "item_instance"
+}

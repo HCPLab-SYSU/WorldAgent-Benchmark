@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_feeder.json",
+  "description": "Temporary feeder still working under power",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "temporary_feeder",
+  "item_type_id": "power_unit",
+  "kind": "item",
+  "name": "Temporary Feeder",
+  "properties": {},
+  "state": {
+    "isolated": false,
+    "main_supply": false,
+    "phase": "none"
+  },
+  "type": "item_instance"
+}

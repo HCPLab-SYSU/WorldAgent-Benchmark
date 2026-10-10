@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "Construction material truck convoy of unspecified number, arriving at the West Gate to block it",
+  "holder": {
+    "id": "west_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_construction_trucks",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Construction material truck convoy",
+  "properties": {
+    "kind": "Construction material truck convoy of unspecified number, arriving at the West Gate to block it",
+    "name": "Construction material truck convoy"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

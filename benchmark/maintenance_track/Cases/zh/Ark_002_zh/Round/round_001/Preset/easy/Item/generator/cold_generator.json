@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cold_generator",
+  "item_type_id": "generator",
+  "name": "沿线冷柜机组",
+  "description": "转动中被怀疑故障的机组；备用保险芯在检修槽内",
+  "properties": {
+    "service": "中继冷柜与检疫冷柜",
+    "spare": "备用保险芯已存于检修槽但未装妥"
+  },
+  "state": {
+    "powered": true,
+    "fuse_installed": false,
+    "certification": "未认证",
+    "mode": "运行",
+    "handover_record": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop"
+  },
+  "asset_path": "Assets/objects/Ark/relay_generator.json"
+}

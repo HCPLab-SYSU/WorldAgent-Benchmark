@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tank_water",
+  "item_type_id": "stock",
+  "name": "水缸中可用清水",
+  "description": "水缸中可用清水；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "水缸中可用清水"
+  },
+  "state": {
+    "quantity": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "water_court"
+  },
+  "asset_path": "Assets/objects/Li/barrel.json"
+}

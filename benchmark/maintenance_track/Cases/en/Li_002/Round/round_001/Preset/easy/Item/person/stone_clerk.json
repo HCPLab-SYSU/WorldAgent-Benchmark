@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "stone clerk with an independent position and state",
+  "holder": {
+    "id": "stone_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "stone clerk",
+  "properties": {
+    "name": "stone clerk",
+    "role": "stone clerk"
+  },
+  "state": {
+    "status": "on post"
+  },
+  "type": "item_instance"
+}

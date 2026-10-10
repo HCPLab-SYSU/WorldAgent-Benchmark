@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "院地外的旧试验田畦，不引入新的搜获要求。",
+  "id": "farm_field_row",
+  "kind": "graph",
+  "name": "站内试验田畦",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

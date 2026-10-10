@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "赌坊的窝赃人",
+  "holder": {
+    "id": "gambling_den",
+    "kind": "second_level_graph"
+  },
+  "id": "fence",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "赌坊窝赃人",
+  "properties": {
+    "name": "赌坊窝赃人",
+    "role": "窝赃人"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

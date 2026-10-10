@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "三号机组与备用机外侧的冷却维护通道。",
+  "id": "industry_cooling_loop",
+  "kind": "graph",
+  "name": "冷却设施外沿",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

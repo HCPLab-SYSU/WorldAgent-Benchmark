@@ -1,0 +1,26 @@
+{
+  "description": "博士授权联络处动用其备用筛查试剂库存，不代替实际取用和运送；实际把本次内容写入记录。",
+  "id": "authorize_reserve_reagent",
+  "kind": "logic",
+  "name": "授权动用备用试剂",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "授权的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "stock": {
+      "description": "获准调拨的备用库存",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "supply_authorization",
+    "target_kind": "item",
+    "value": "博士授权联络处动用备用试剂库存支援筛查点"
+  },
+  "asset_path": null
+}

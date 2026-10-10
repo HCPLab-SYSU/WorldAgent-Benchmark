@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "actual space cell of the Ferry Deep Water",
+  "id": "ferry_water",
+  "kind": "graph",
+  "name": "Ferry Deep Water",
+  "parent_id": "ferry_cross",
+  "q": 1,
+  "r": -4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

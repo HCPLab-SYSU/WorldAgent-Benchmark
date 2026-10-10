@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate_inner",
+  "parent_id": "weaving_hall",
+  "name": "门内卸货道",
+  "description": "坊门内至库南搬运路",
+  "q": 0,
+  "r": 1,
+  "terrain": "town",
+  "tags": [
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

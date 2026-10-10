@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The edge of the sump pit alongside the inspection walkway, not a traversable water crossing.",
+  "id": "lg_pipe_sump",
+  "kind": "graph",
+  "name": "Pipeline sump pit edge",
+  "parent_id": "lg_pipeline_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

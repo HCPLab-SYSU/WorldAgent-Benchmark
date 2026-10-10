@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Moor the boat's rope to the current dock; it does not move the boat, verify the rope or lower the gangway",
+  "id": "moor_boat",
+  "kind": "logic",
+  "name": "Moor the evacuation boat",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "boat": {
+      "description": "The boat moored this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moored",
+    "target_id": "$boat",
+    "target_kind": "item",
+    "value": true
+  }
+}

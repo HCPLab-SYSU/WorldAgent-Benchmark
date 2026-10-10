@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Check the joint for leaks; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "inspect_coolant_loop",
+  "kind": "logic",
+  "name": "Check the joint for leaks",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "coolant_log",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

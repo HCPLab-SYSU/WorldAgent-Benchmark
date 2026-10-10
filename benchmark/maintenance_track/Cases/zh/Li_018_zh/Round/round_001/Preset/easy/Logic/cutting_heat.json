@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "cutting_heat",
+  "name": "切削产生工件余温",
+  "description": "本次切削完成对同一工件产生的直接热影响；不检查温度、不记录读数",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.temperature",
+    "value": "hot"
+  }
+}

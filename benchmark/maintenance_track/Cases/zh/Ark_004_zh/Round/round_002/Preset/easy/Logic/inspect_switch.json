@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_switch",
+  "name": "现场查看供电闸",
+  "description": "行动者在操作点查看指定供电闸；只记录实际检查行为，不改变接通状态，也不代替合闸。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际在供电闸旁检查的人员"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次查看的原供电闸"
+    }
+  },
+  "write": null
+}

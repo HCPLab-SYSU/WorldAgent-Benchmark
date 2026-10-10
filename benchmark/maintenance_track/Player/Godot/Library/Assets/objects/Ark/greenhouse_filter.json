@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/filter_cartridge.png",
+  "tint": "#C1D4D2",
+  "priority": 43,
+  "state_overlays": [
+    {
+      "field": "phase",
+      "equals": "filtering",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "checked",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "idle",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}
+

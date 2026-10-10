@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把照明架设状态写入灯组；单项写入 state.status",
+  "id": "set_up_lighting",
+  "kind": "logic",
+  "name": "登记照明架设",
+  "trigger_inputs": {
+    "lamp": {
+      "description": "触发时提供的 lamp",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$lamp",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The on-site actor starts one load test of the specified battery.",
+  "id": "start_load_test",
+  "kind": "logic",
+  "name": "Start Load Test",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually operates that battery in the power room",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "testing"
+  }
+}

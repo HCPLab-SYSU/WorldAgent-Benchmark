@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_old_receipt.json",
+  "description": "Independent carrier awaiting the previous shipment receipt; body initially not filled; the batch note is not an actual arrival and does not replace recognition and quarantine",
+  "holder": {
+    "id": "telegraph",
+    "kind": "second_level_graph"
+  },
+  "id": "old_receipt",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "Old Receipt",
+  "properties": {
+    "batch": "previous-convoy"
+  },
+  "state": {
+    "archived": false,
+    "content": "not filled",
+    "quarantined": false,
+    "recognized": false,
+    "sealed": false,
+    "sent": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

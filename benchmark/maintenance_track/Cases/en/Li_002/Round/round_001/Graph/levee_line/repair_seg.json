@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "an existing crest repair work segment, previously passable but not yet leveled",
+  "id": "repair_seg",
+  "kind": "graph",
+  "name": "repair segment",
+  "parent_id": "levee_line",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

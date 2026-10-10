@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_compartment",
+  "name": "登记原卡收存袋位",
+  "description": "给一张已经收存到证据夹的原卡登记对应铜扣袋位，不代替拆卡或放入证据夹",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记者"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原卡实体"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际原卡袋位"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.compartment",
+    "value": "$compartment"
+  }
+}

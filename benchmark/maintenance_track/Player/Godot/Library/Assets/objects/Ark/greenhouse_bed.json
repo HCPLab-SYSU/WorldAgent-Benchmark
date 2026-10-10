@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/seedling_tray.png",
+  "tint": "#ACABA0",
+  "priority": 46,
+  "state_overlays": [
+    {
+      "field": "phase",
+      "equals": "polluted",
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "sterilizing",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "sterile",
+      "icon": "Assets/icons/Ark/ready.svg"
+    }
+  ]
+}
+

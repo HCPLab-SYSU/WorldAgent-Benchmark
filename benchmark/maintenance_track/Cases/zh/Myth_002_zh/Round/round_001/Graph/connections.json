@@ -1,0 +1,720 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "double_stage",
+  "connections": {
+    "upper_proscenium": {
+      "id": "upper_proscenium",
+      "a_id": "upper",
+      "b_id": "proscenium",
+      "form": "stairs",
+      "name": "台口上段",
+      "description": "从箱体展示处进入台口前沿",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "proscenium_front": {
+      "id": "proscenium_front",
+      "a_id": "proscenium",
+      "b_id": "front",
+      "form": "stairs",
+      "name": "台口下段",
+      "description": "台阶脚的隔声门口，与观众区侧门联动；受 front_inquiry_door 的 state.setting 控制，closed 时不可通行",
+      "tags": [
+        "front_inquiry_door"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "front_exit": {
+      "id": "front_exit",
+      "a_id": "front",
+      "b_id": "audience_exit",
+      "form": "door",
+      "name": "观众区侧门",
+      "description": "观众席边至门厅的隔声门口；受 front_inquiry_door 的 state.setting 控制，closed 时不可通行",
+      "tags": [
+        "front_inquiry_door"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "exit_foyer": {
+      "id": "exit_foyer",
+      "a_id": "audience_exit",
+      "b_id": "foyer",
+      "form": "road",
+      "name": "前厅东路",
+      "description": "观众门厅至前厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "foyer_front_aisle": {
+      "id": "foyer_front_aisle",
+      "a_id": "foyer",
+      "b_id": "front_aisle",
+      "form": "road",
+      "name": "前过道南段",
+      "description": "剧院前厅接前过道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "aisle_proscenium": {
+      "id": "aisle_proscenium",
+      "a_id": "front_aisle",
+      "b_id": "proscenium",
+      "form": "road",
+      "name": "前过道东支",
+      "description": "接台口前沿",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "aisle_upper": {
+      "id": "aisle_upper",
+      "a_id": "front_aisle",
+      "b_id": "upper",
+      "form": "stairs",
+      "name": "前过道台阶",
+      "description": "可从前过道抵达上层台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "foyer_side_aisle": {
+      "id": "foyer_side_aisle",
+      "a_id": "foyer",
+      "b_id": "side_aisle",
+      "form": "road",
+      "name": "前厅西路",
+      "description": "接内部侧过道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_curtain": {
+      "id": "side_curtain",
+      "a_id": "side_aisle",
+      "b_id": "curtain_store",
+      "form": "door",
+      "name": "幕布间南门",
+      "description": "前厅至侧翼的替代人员路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "curtain_wing": {
+      "id": "curtain_wing",
+      "a_id": "curtain_store",
+      "b_id": "left_wing",
+      "form": "door",
+      "name": "幕布间北门",
+      "description": "幕布间接左侧翼",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_wing": {
+      "id": "upper_wing",
+      "a_id": "upper",
+      "b_id": "left_wing",
+      "form": "door",
+      "name": "侧翼门",
+      "description": "上层台接侧翼",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wing_side": {
+      "id": "wing_side",
+      "a_id": "left_wing",
+      "b_id": "side",
+      "form": "road",
+      "name": "侧台通道",
+      "description": "侧翼到人员楼梯上口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wing_storage_door": {
+      "id": "wing_storage_door",
+      "a_id": "left_wing",
+      "b_id": "wing_storage",
+      "form": "door",
+      "name": "道具间门",
+      "description": "侧翼内部辅助路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "storage_rigging": {
+      "id": "storage_rigging",
+      "a_id": "wing_storage",
+      "b_id": "rigging_room",
+      "form": "door",
+      "name": "吊具间侧门",
+      "description": "道具间到吊具间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rigging_gallery": {
+      "id": "rigging_gallery",
+      "a_id": "rigging_room",
+      "b_id": "service_gallery",
+      "form": "door",
+      "name": "吊具间廊门",
+      "description": "服务廊的另一接入处",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_gallery": {
+      "id": "side_gallery",
+      "a_id": "side",
+      "b_id": "service_gallery",
+      "form": "road",
+      "name": "控制服务廊首段",
+      "description": "侧台向控制间方向通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gallery_control_entry": {
+      "id": "gallery_control_entry",
+      "a_id": "service_gallery",
+      "b_id": "control_entry",
+      "form": "road",
+      "name": "控制服务廊末段",
+      "description": "到达控制门厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_console": {
+      "id": "entry_console",
+      "a_id": "control_entry",
+      "b_id": "console",
+      "form": "door",
+      "name": "控制间门",
+      "description": "选择器所在房间的正常入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "curtain_dressing": {
+      "id": "curtain_dressing",
+      "a_id": "curtain_store",
+      "b_id": "dressing_room",
+      "form": "door",
+      "name": "化妆间门",
+      "description": "仅通内部演员准备室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "curtain_loading": {
+      "id": "curtain_loading",
+      "a_id": "curtain_store",
+      "b_id": "loading_balcony",
+      "form": "door",
+      "name": "备景台门",
+      "description": "内部临时存放路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_loading": {
+      "id": "side_loading",
+      "a_id": "side_aisle",
+      "b_id": "loading_balcony",
+      "form": "road",
+      "name": "备景侧路",
+      "description": "侧过道进入内部备景台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_lower_entry": {
+      "id": "side_lower_entry",
+      "a_id": "side",
+      "b_id": "side_bottom",
+      "form": "detail",
+      "name": "侧台楼梯",
+      "description": "人员上下层通路，手提器材可随行",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_bottom_lower": {
+      "id": "side_bottom_lower",
+      "a_id": "side_bottom",
+      "b_id": "lower",
+      "form": "door",
+      "name": "下层台侧门",
+      "description": "楼梯下口抵达升降位旁地板",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stage_lift": {
+      "id": "stage_lift",
+      "a_id": "lower",
+      "b_id": "upper",
+      "form": "lift",
+      "name": "台面升降口",
+      "description": "独立前升降承载位的垂直通路；人员及后滚台车不得搭乘",
+      "tags": [
+        "stage_lift",
+        "equipment_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_crew": {
+      "id": "side_crew",
+      "a_id": "side_bottom",
+      "b_id": "crew_landing",
+      "form": "road",
+      "name": "工班首段",
+      "description": "绕开升降井的人员路线",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crew_control": {
+      "id": "crew_control",
+      "a_id": "crew_landing",
+      "b_id": "control_landing",
+      "form": "road",
+      "name": "工班末段",
+      "description": "两个楼梯下口之间通行",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_floor_stairs": {
+      "id": "control_floor_stairs",
+      "a_id": "control_entry",
+      "b_id": "control_landing",
+      "form": "detail",
+      "name": "控制后楼梯",
+      "description": "控制间门厅至台下的人员楼梯",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "landing_steps": {
+      "id": "landing_steps",
+      "a_id": "control_landing",
+      "b_id": "control_steps",
+      "form": "stairs",
+      "name": "后廊梯段",
+      "description": "沿梯段下到后廊前",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "steps_passage": {
+      "id": "steps_passage",
+      "a_id": "control_steps",
+      "b_id": "passage",
+      "form": "road",
+      "name": "后廊人员入口",
+      "description": "与器具后送线相接但不穿升降井",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lower_rear_track": {
+      "id": "lower_rear_track",
+      "a_id": "lower",
+      "b_id": "rear_track",
+      "form": "road",
+      "name": "后送第一段",
+      "description": "独立后送轨道，旁有人员安全带",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "track_rear_turn": {
+      "id": "track_rear_turn",
+      "a_id": "rear_track",
+      "b_id": "rear_turn",
+      "form": "road",
+      "name": "后送转向段",
+      "description": "台车单独逐段到达转角",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "turn_passage": {
+      "id": "turn_passage",
+      "a_id": "rear_turn",
+      "b_id": "passage",
+      "form": "road",
+      "name": "后送入廊段",
+      "description": "台车从转角进入后廊",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "passage_rear_gate": {
+      "id": "passage_rear_gate",
+      "a_id": "passage",
+      "b_id": "rear_gate",
+      "form": "road",
+      "name": "后廊末段",
+      "description": "到达未开放库区的门前地坪",
+      "tags": [
+        "rear_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "track_workbench": {
+      "id": "track_workbench",
+      "a_id": "rear_track",
+      "b_id": "workbench",
+      "form": "door",
+      "name": "工班边台入口",
+      "description": "供人员与手提器材，台车不走",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "foyer_inquiry": {
+      "id": "foyer_inquiry",
+      "a_id": "foyer",
+      "b_id": "public_entry",
+      "form": "detail",
+      "name": "附楼入口",
+      "description": "前厅与调查附楼之间的实际门槛",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_waiting": {
+      "id": "entry_waiting",
+      "a_id": "public_entry",
+      "b_id": "waiting",
+      "form": "road",
+      "name": "附楼门厅路",
+      "description": "进入等候区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "waiting_buffer": {
+      "id": "waiting_buffer",
+      "a_id": "waiting",
+      "b_id": "quiet_buffer",
+      "form": "door",
+      "name": "问询外门",
+      "description": "等候区到隔声缓冲门厅的外门，不替代问询室自身两口的关闭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buffer_desk": {
+      "id": "buffer_desk",
+      "a_id": "quiet_buffer",
+      "b_id": "desk",
+      "form": "door",
+      "name": "问询内门",
+      "description": "问询室北口，与南门联动；受 inquiry_door 的 state.setting 控制，closed 时不可通行",
+      "tags": [
+        "inquiry_door"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buffer_record_vest": {
+      "id": "buffer_record_vest",
+      "a_id": "quiet_buffer",
+      "b_id": "record_vest",
+      "form": "road",
+      "name": "资料前廊首段",
+      "description": "无需穿过问询室也可送检",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vest_records": {
+      "id": "vest_records",
+      "a_id": "record_vest",
+      "b_id": "records",
+      "form": "door",
+      "name": "资料间门",
+      "description": "原片保管入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "desk_interior_hall": {
+      "id": "desk_interior_hall",
+      "a_id": "desk",
+      "b_id": "interior_hall",
+      "form": "door",
+      "name": "问询南门",
+      "description": "问询室南口，与内门联动；受 inquiry_door 的 state.setting 控制，closed 时不可通行",
+      "tags": [
+        "inquiry_door"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_scale_prep": {
+      "id": "hall_scale_prep",
+      "a_id": "interior_hall",
+      "b_id": "scale_prep",
+      "form": "road",
+      "name": "送检内廊",
+      "description": "抵达箱体准备台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "prep_lab": {
+      "id": "prep_lab",
+      "a_id": "scale_prep",
+      "b_id": "lab",
+      "form": "door",
+      "name": "双秤室门",
+      "description": "准备台到两台独立秤",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "prep_vest": {
+      "id": "prep_vest",
+      "a_id": "scale_prep",
+      "b_id": "record_vest",
+      "form": "road",
+      "name": "资料检验联廊",
+      "description": "原片与称量区之间的正常步段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lab_vest": {
+      "id": "lab_vest",
+      "a_id": "lab",
+      "b_id": "record_vest",
+      "form": "door",
+      "name": "检验侧门",
+      "description": "双秤室的另一正常入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_supply": {
+      "id": "hall_supply",
+      "a_id": "interior_hall",
+      "b_id": "supply",
+      "form": "door",
+      "name": "耗材间门",
+      "description": "检验辅助路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "supply_wash": {
+      "id": "supply_wash",
+      "a_id": "supply",
+      "b_id": "wash",
+      "form": "door",
+      "name": "清洗间内门",
+      "description": "耗材到清洗区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wash_lab": {
+      "id": "wash_lab",
+      "a_id": "wash",
+      "b_id": "lab",
+      "form": "door",
+      "name": "清洗边门",
+      "description": "检验室南侧服务入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "buffer_prep": {
+      "id": "buffer_prep",
+      "a_id": "quiet_buffer",
+      "b_id": "scale_prep",
+      "form": "road",
+      "name": "附楼中廊",
+      "description": "问询门厅直通送检准备区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "track_side_branch": {
+      "id": "track_side_branch",
+      "a_id": "rear_track",
+      "b_id": "side_track",
+      "form": "road",
+      "name": "前台侧送分支",
+      "description": "后滚台线的前台方向，独立点动时可逐段走此支线",
+      "tags": [
+        "front_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_track_port": {
+      "id": "side_track_port",
+      "a_id": "side_track",
+      "b_id": "front_side_port",
+      "form": "road",
+      "name": "前台侧送末段",
+      "description": "水平到达前台侧口收货位，不升上展示台",
+      "tags": [
+        "front_track"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_bottom_port": {
+      "id": "side_bottom_port",
+      "a_id": "side_bottom",
+      "b_id": "front_side_port",
+      "form": "door",
+      "name": "侧口人员门",
+      "description": "人员由楼梯下口进入收货位，台车不走人员楼梯",
+      "tags": [
+        "person_route"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

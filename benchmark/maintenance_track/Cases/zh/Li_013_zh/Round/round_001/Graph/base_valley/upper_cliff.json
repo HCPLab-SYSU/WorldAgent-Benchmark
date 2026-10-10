@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upper_cliff",
+  "parent_id": "base_valley",
+  "name": "上游岩壁",
+  "description": "上游岩壁；本有限区域中的真实地块",
+  "q": 3,
+  "r": -2,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

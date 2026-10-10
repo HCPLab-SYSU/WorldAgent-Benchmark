@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "night_pay3",
+  "item_type_id": "money",
+  "name": "第三桌饭钱袋",
+  "description": "第三桌饭钱袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "第三桌饭钱袋"
+  },
+  "state": {
+    "quantity": 4
+  },
+  "holder": {
+    "kind": "item",
+    "id": "night_3"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

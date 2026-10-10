@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The work apron beside the loading area, with no pre-placed lifting restoration.",
+  "id": "west_loading_apron",
+  "kind": "graph",
+  "name": "loading operation apron",
+  "parent_id": "west_gate_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "formation_lane",
+  "parent_id": "grain_depot",
+  "name": "编队通道",
+  "description": "编队通道的实际空间地块",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

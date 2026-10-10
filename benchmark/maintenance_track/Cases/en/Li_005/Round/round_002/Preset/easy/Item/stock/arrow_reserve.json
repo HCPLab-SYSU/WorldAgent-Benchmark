@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Inner-City Arrow Store Stock; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "arrow_store",
+    "kind": "second_level_graph"
+  },
+  "id": "arrow_reserve",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Inner-City Arrow Store Stock",
+  "properties": {
+    "name": "Inner-City Arrow Store Stock"
+  },
+  "state": {
+    "amount": 500
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "A fixed glass window segment in the compound's solid perimeter wall, adjoining the deed inner room opened in a later round; it has no openable sash or personnel entrance",
+  "id": "wall_r",
+  "kind": "graph",
+  "name": "North-wall fixed-window segment",
+  "parent_id": "hall",
+  "q": 2,
+  "r": -4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary",
+    "fixed_glass"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

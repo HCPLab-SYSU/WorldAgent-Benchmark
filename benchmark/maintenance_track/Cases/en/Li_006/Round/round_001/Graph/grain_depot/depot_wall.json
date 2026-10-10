@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "actual second-level cell of Impassable Depot Outer Wall",
+  "id": "depot_wall",
+  "kind": "graph",
+  "name": "Impassable Depot Outer Wall",
+  "parent_id": "grain_depot",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

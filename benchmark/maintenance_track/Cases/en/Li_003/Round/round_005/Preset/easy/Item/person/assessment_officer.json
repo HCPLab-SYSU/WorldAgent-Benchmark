@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Reopening Assessor; independent identity and actual state",
+  "holder": {
+    "id": "assess_office",
+    "kind": "second_level_graph"
+  },
+  "id": "assessment_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Reopening Assessor",
+  "properties": {
+    "count": 1,
+    "name": "Reopening Assessor",
+    "role": "Reopening Assessor"
+  },
+  "state": {
+    "status": "on duty"
+  },
+  "type": "item_instance"
+}

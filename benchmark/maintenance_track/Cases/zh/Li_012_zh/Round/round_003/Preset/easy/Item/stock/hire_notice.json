@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hire_notice",
+  "item_type_id": "stock",
+  "name": "招工榜纸",
+  "description": "招工榜纸；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "招工榜纸"
+  },
+  "state": {
+    "quantity": 1,
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "innkeeper"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

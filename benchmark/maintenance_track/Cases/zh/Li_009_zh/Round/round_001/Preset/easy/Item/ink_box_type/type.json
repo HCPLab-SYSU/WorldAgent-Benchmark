@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "ink_box_type",
+  "name": "银墨水盒",
+  "description": "银墨水盒",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  }
+}

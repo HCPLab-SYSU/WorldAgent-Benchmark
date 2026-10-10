@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gaol",
+  "item_type_id": "fixture",
+  "name": "押所内室设施",
+  "description": "本案押所内室，正式收押容量一人；人数由在场人物及收押状态推导，不保存占用索引",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "押所内室设施",
+    "capacity": 1
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gaol_inner"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wall_r",
+  "parent_id": "hall",
+  "name": "北围墙固定窗段",
+  "description": "园区边界实体围墙中的固定玻璃窗段，邻接后轮开放的契据内室；无可开启窗扇或人员出入口",
+  "q": 2,
+  "r": -4,
+  "terrain": "wall",
+  "tags": [
+    "boundary",
+    "fixed_glass"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

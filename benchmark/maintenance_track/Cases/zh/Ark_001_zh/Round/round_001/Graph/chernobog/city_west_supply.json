@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "货运区与生活区之间的物资街道，不预置物资转移。",
+  "id": "city_west_supply",
+  "kind": "graph",
+  "name": "西部供应街",
+  "parent_id": "chernobog",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

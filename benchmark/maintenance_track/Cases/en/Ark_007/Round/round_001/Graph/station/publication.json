@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Daily workroom beside the Reading Room for laying out and sorting documents",
+  "id": "publication",
+  "kind": "graph",
+  "name": "Records Sorting Room",
+  "parent_id": "station",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

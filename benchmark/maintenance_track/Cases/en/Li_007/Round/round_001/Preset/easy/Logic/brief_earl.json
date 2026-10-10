@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Report one round's conclusions to the earl and record them in the briefing record; single-field write to state.content",
+  "id": "brief_earl",
+  "kind": "logic",
+  "name": "Brief the earl",
+  "trigger_inputs": {
+    "briefing": {
+      "description": "the briefing provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$briefing",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

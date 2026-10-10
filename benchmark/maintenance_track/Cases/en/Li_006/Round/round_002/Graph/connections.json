@@ -1,0 +1,189 @@
+{
+  "connections": {
+    "camp_ridge__marker_lane": {
+      "a_id": "camp_ridge",
+      "b_id": "marker_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_ridge__marker_lane",
+      "name": "camp_ridge to marker_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_ridge__spring_lane": {
+      "a_id": "camp_ridge",
+      "b_id": "spring_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_ridge__spring_lane",
+      "name": "camp_ridge to spring_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "marker_lane__marker_row": {
+      "a_id": "marker_lane",
+      "b_id": "marker_row",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "marker_lane__marker_row",
+      "name": "marker_lane to marker_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_entry__ridge_rise": {
+      "a_id": "ridge_entry",
+      "b_id": "ridge_rise",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ridge_entry__ridge_rise",
+      "name": "ridge_entry to ridge_rise",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ridge_rise__wind_gap": {
+      "a_id": "ridge_rise",
+      "b_id": "wind_gap",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "ridge_rise__wind_gap",
+      "name": "ridge_rise to wind_gap",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slide_far__camp_ridge": {
+      "a_id": "slide_far",
+      "b_id": "camp_ridge",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "slide_far__camp_ridge",
+      "name": "slide_far to camp_ridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slide_wash__slide_far": {
+      "a_id": "slide_wash",
+      "b_id": "slide_far",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "slide_wash__slide_far",
+      "name": "slide_wash to slide_far",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slide_work__slide_wash": {
+      "a_id": "slide_work",
+      "b_id": "slide_wash",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "slide_work__slide_wash",
+      "name": "slide_work to slide_wash",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "spring_lane__spring_catch": {
+      "a_id": "spring_lane",
+      "b_id": "spring_catch",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "spring_lane__spring_catch",
+      "name": "spring_lane to spring_catch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_approach__stack_hut": {
+      "a_id": "stack_approach",
+      "b_id": "stack_hut",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "stack_approach__stack_hut",
+      "name": "stack_approach to stack_hut",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_hut__guard_post_two": {
+      "a_id": "stack_hut",
+      "b_id": "guard_post_two",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "stack_hut__guard_post_two",
+      "name": "stack_hut to guard_post_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_hut__slide_work": {
+      "a_id": "stack_hut",
+      "b_id": "slide_work",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "stack_hut__slide_work",
+      "name": "stack_hut to slide_work",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wind_gap__guard_post_r": {
+      "a_id": "wind_gap",
+      "b_id": "guard_post_r",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "wind_gap__guard_post_r",
+      "name": "wind_gap to guard_post_r",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wind_gap__stack_approach": {
+      "a_id": "wind_gap",
+      "b_id": "stack_approach",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "wind_gap__stack_approach",
+      "name": "wind_gap to stack_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grain_route_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Patrol branch outside the fort gate",
+  "id": "south_patrol",
+  "kind": "graph",
+  "name": "Fort Front Patrol Road",
+  "parent_id": "relay_yard",
+  "q": 5,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

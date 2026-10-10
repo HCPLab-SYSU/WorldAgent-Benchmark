@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After finished goods have actually entered the finished-goods store, the ledger increases by this stocking quantity",
+  "id": "store_finished",
+  "kind": "logic",
+  "name": "Register the stocked finished-goods quantity",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

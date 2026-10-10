@@ -1,0 +1,39 @@
+{
+  "asset_path": null,
+  "description": "Place a carried carrier at the current location or on a scene cabinet; this changes only its direct holding relation",
+  "id": "place_record",
+  "kind": "logic",
+  "name": "Place a carried carrier",
+  "trigger_inputs": {
+    "holder_id": {
+      "description": "Stable ID of the scene location or cabinet",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "holder_kind": {
+      "description": "second_level_graph or item",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "person": {
+      "description": "The placing person",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "The carrier being placed",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": {
+      "id": "$holder_id",
+      "kind": "$holder_kind"
+    }
+  }
+}

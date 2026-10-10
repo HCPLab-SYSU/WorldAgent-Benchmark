@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upstream_shoal",
+  "parent_id": "harbor",
+  "name": "来潮浅礁",
+  "description": "碎礁与浅滩不适合艇进入",
+  "q": -1,
+  "r": -3,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "start of the drive outside the west gate",
+  "id": "moor_road",
+  "kind": "graph",
+  "name": "Manor Drive",
+  "parent_id": "moor_estate",
+  "q": -3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

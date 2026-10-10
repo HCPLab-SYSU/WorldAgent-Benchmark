@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "one requisition is submitted atomically on the source stock and on this batch separately; the decrease in the source remaining and the increase in the batch remaining conserve the total, and the same material must not be counted into stock twice",
+  "id": "consume_grout_material",
+  "kind": "logic",
+  "name": "itemized requisition of rescue material",
+  "trigger_inputs": {
+    "count": {
+      "description": "the remaining quantity after this actual requisition",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "the source stock or requisition batch written separately this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remaining",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$count"
+  }
+}

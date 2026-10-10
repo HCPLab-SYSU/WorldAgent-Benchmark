@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+  "description": "The original west sample tube handled by Glow",
+  "holder": {
+    "id": "glow",
+    "kind": "item"
+  },
+  "id": "west_sample",
+  "item_type_id": "sample",
+  "kind": "item",
+  "name": "West Air Sample Tube",
+  "properties": {
+    "source": "West Old Bed"
+  },
+  "state": {
+    "collected": false,
+    "result": "unknown"
+  },
+  "type": "item_instance"
+}

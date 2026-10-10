@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "description": "Actual machined workpiece",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "workpiece",
+  "kind": "item",
+  "name": "Actual machined workpiece",
+  "properties": {
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "inspected": {
+      "description": "the actual state of inspected",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stage": {
+      "description": "the actual state of stage",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "temperature": {
+      "description": "the actual state of temperature",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

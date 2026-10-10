@@ -1,0 +1,32 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "analyze_air",
+  "name": "检验空气样本",
+  "description": "行动者检验一份本次原空气样本，写入该样本的检验结论。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次检验结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.result",
+    "value": "$finding"
+  }
+}
+

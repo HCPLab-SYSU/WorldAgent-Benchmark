@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "moor_graph",
+  "connections": {
+    "court_den_lane": {
+      "id": "court_den_lane",
+      "a_id": "shop_court",
+      "b_id": "den_lane",
+      "form": "road",
+      "name": "后院窄巷",
+      "description": "实际到达窗外观察处",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

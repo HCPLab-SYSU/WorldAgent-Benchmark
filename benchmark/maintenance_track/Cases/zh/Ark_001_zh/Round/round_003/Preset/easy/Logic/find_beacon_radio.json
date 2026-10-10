@@ -1,0 +1,21 @@
+{
+  "description": "搜索队在爆炸点以东灌木丛中发现仍可使用的无线电；不提前宣称已经分析信号",
+  "id": "find_beacon_radio",
+  "kind": "logic",
+  "name": "发现可用无线电",
+  "trigger_inputs": {
+    "team": {
+      "description": "搜索队",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "beacon_radio",
+    "target_kind": "item",
+    "value": "operational_found"
+  },
+  "asset_path": null
+}

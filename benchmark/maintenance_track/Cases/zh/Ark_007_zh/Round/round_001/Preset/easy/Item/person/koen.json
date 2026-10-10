@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "koen",
+  "item_type_id": "person",
+  "name": "珂恩",
+  "description": "负责风机和西冷却机的技师",
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "properties": {
+    "purpose": "负责风机和西冷却机的技师"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Sand-Sea Water Supply Line signal_flag entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "signal_flag",
+  "kind": "item",
+  "name": "signal_flag",
+  "properties": {
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "phase's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

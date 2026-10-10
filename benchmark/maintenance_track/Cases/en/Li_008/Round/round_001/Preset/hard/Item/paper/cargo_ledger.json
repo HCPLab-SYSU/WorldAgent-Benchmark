@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Cargo Ledger; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "tally_office",
+    "kind": "second_level_graph"
+  },
+  "id": "cargo_ledger",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Cargo Ledger",
+  "properties": {
+    "name": "Cargo Ledger",
+    "source_text": "Old account: ten chests of official silver."
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": 10,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

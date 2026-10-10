@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person actually closes the door while at one side of the corresponding Connection endpoint; only closes that door's passage; does not automatically move to the door or begin the interview.",
+  "id": "close_door",
+  "kind": "logic",
+  "name": "Close one interview-room door",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Door-side operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The door's real Connection",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$target",
+    "target_kind": "connection",
+    "value": false
+  }
+}

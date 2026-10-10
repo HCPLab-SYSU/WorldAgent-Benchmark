@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Upper storage space adjacent to the two windows; the storage room itself is not used as a firing window.",
+  "id": "clock_upper_store",
+  "kind": "graph",
+  "name": "clock tower upper storage room",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

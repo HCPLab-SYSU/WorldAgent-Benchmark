@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "water_bay",
+  "parent_id": "old_lane",
+  "name": "Canal-bank water route",
+  "description": "Land bank route passable by the water wagon",
+  "q": 3,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

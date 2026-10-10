@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An auxiliary passage connecting the inspection area and the control room, with no new scoring events added.",
+  "id": "control_corridor",
+  "kind": "graph",
+  "name": "Control Room Outer Passage",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Joint Channel Surveyor; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "dock_plank",
+    "kind": "second_level_graph"
+  },
+  "id": "channel_surveyor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Joint Channel Surveyor",
+  "properties": {
+    "name": "Joint Channel Surveyor",
+    "role": "Joint Channel Surveyor"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

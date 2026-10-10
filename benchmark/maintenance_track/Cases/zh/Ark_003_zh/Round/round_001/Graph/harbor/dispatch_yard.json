@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dispatch_yard",
+  "parent_id": "harbor",
+  "name": "电台前坪",
+  "description": "连接电台、候船棚和后仓的干燥步行地带",
+  "q": -4,
+  "r": 2,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cage_lower_landing",
+  "parent_id": "shaft_vent",
+  "name": "井底罐笼下平台",
+  "description": "罐笼装卸平台；只在罐笼停妥时载入卸出",
+  "q": 3,
+  "r": 0,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

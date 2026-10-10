@@ -1,0 +1,172 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "certified_pin": {
+          "asset_path": "Assets/objects/Ark/rail_pin.json",
+          "availability_id": "A018",
+          "description": "the only certified coupling pin"
+        },
+        "courier_sola": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A017",
+          "description": "Courier Sola"
+        },
+        "crew": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A001",
+          "description": "yard personnel category"
+        },
+        "disaster_telegram": {
+          "asset_path": "Assets/objects/Ark/rail_supply.json",
+          "availability_id": "A062",
+          "description": "disaster courier telegram"
+        },
+        "dispatch": {
+          "asset_path": "Assets/objects/Ark/rail_dispatch.json",
+          "availability_id": "A003",
+          "description": "control-tower dispatch desk"
+        },
+        "dispatcher_kui": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A002",
+          "description": "Dispatcher Kui"
+        },
+        "east_clamp": {
+          "asset_path": "Assets/objects/Ark/rail_clamp.json",
+          "availability_id": "A013",
+          "description": "east wheel-rail clamp"
+        },
+        "east_operator_laish": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A012",
+          "description": "East Operator Laish"
+        },
+        "engineer_luke": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A006",
+          "description": "Engineer Luke"
+        },
+        "equipment": {
+          "asset_path": "Assets/objects/Ark/rail_facility.json",
+          "availability_id": "A004",
+          "description": "yard facility category"
+        },
+        "supplies": {
+          "asset_path": "Assets/objects/Ark/rail_supply.json",
+          "availability_id": "A019",
+          "description": "portable supply category"
+        },
+        "turnout": {
+          "asset_path": "Assets/objects/Ark/rail_switch.json",
+          "availability_id": "A007",
+          "description": "West Turnout drive and lock-tongue facility"
+        },
+        "west_clamp": {
+          "asset_path": "Assets/objects/Ark/rail_clamp.json",
+          "availability_id": "A011",
+          "description": "west wheel-rail clamp"
+        },
+        "west_operator_pan": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A010",
+          "description": "West Operator Pan"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "backup_power": {
+          "asset_path": "Assets/objects/Ark/rail_generator.json",
+          "availability_id": "A024",
+          "description": "backup generator"
+        },
+        "burn_medicine": {
+          "asset_path": "Assets/objects/Ark/rail_medicine.json",
+          "availability_id": "A029",
+          "description": "burn medicine"
+        },
+        "circulation_pump": {
+          "asset_path": "Assets/objects/Ark/rail_pump.json",
+          "availability_id": "A027",
+          "description": "independent circulation pump"
+        },
+        "coolant_pipe": {
+          "asset_path": "Assets/objects/Ark/rail_pipe.json",
+          "availability_id": "A025",
+          "description": "coolant pipe with a crack"
+        },
+        "medical_car": {
+          "asset_path": "Assets/objects/Ark/rail_medical_car.json",
+          "availability_id": "A031",
+          "description": "independent medical car"
+        },
+        "rail_cars": {
+          "asset_path": "Assets/objects/Ark/rail_vehicle.json",
+          "availability_id": "A030",
+          "description": "couplable vehicle category; each car's specific appearance is overridden by its own Item-A"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "coupler": {
+          "asset_path": "Assets/objects/Ark/rail_coupler.json",
+          "availability_id": "A034",
+          "description": "tractor coupler"
+        },
+        "east_hose": {
+          "asset_path": "Assets/objects/Ark/rail_hose.json",
+          "availability_id": "A039",
+          "description": "east brake hose"
+        },
+        "engine": {
+          "asset_path": "Assets/objects/Ark/rail_engine.json",
+          "availability_id": "A036",
+          "description": "independent tractor"
+        },
+        "engine_driver": {
+          "asset_path": "Assets/objects/Ark/rail_crew.json",
+          "availability_id": "A041",
+          "description": "tractor driver"
+        },
+        "west_hose": {
+          "asset_path": "Assets/objects/Ark/rail_hose.json",
+          "availability_id": "A038",
+          "description": "west brake hose"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "physician": {
+          "asset_path": "Assets/objects/Ark/rail_medic.json",
+          "availability_id": "A046",
+          "description": "Physician Ila"
+        },
+        "refuge_clamp": {
+          "asset_path": "Assets/objects/Ark/rail_clamp.json",
+          "availability_id": "A051",
+          "description": "wind-shelter platform wheel chock"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "injured_worker": {
+          "asset_path": "Assets/objects/Ark/rail_patient.json",
+          "availability_id": "A058",
+          "description": "injured riveter"
+        },
+        "patient_stretcher": {
+          "asset_path": "Assets/objects/Ark/rail_supply.json",
+          "availability_id": "A070",
+          "description": "transfer stretcher"
+        }
+      }
+    }
+  },
+  "title": "Grey Ridge Yard: The Last Train"
+}

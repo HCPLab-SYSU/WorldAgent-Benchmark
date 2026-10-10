@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "switch_lamp_off",
+  "name": "熄灭一盏灯",
+  "description": "结束一盏灯的照明，只改变这盏灯的运行状态，不停止其他器材。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "操作者"
+    },
+    "lamp": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次灯具"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$lamp",
+    "path": "state.running",
+    "value": false
+  }
+}

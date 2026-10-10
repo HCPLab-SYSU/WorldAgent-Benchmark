@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "pay the deposit or final payment according to the roster and deduct the silver account; a single write to state.amount",
+  "id": "pay_wage",
+  "kind": "logic",
+  "name": "pay wages according to the roster",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "recipient": {
+      "description": "the newly hired helpers listed on the roster, present on site and paid this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "silver": {
+      "description": "silver provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$silver",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

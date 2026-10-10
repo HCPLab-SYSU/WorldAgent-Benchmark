@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Water Team; the same real identity as described in every Round",
+  "holder": {
+    "id": "convoy",
+    "kind": "item"
+  },
+  "id": "water_team",
+  "item_type_id": "convoy_team",
+  "kind": "item",
+  "name": "Water Team",
+  "properties": {
+    "name": "Water Team",
+    "role": "Water Team"
+  },
+  "state": {
+    "phase": "camped",
+    "ready": true
+  },
+  "type": "item_instance"
+}

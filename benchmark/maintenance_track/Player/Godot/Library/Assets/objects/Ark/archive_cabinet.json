@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#6E7E8E",
+  "priority": 58,
+  "state_overlays": [
+    {
+      "field": "locked",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    },
+    {
+      "field": "locked",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}

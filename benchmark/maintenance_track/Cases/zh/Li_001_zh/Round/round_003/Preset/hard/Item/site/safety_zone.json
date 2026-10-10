@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的安全存放区",
+  "holder": {
+    "id": "safety_zone",
+    "kind": "second_level_graph"
+  },
+  "id": "safety_zone",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "巷口安全存放区",
+  "properties": {
+    "category": "site",
+    "name": "巷口安全存放区"
+  },
+  "state": {
+    "capacity": 5,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Through the repaired relay, the military police and Rhodes Island actually restore encrypted communications.",
+  "id": "restore_radio_link",
+  "kind": "logic",
+  "name": "Encrypted communications restored",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "radio_link",
+    "target_kind": "item",
+    "value": "connected"
+  }
+}

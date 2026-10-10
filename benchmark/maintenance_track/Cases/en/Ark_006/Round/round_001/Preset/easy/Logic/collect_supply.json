@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Collect a supply; this action only changes this object's direct holding or position relation, without implying any other action before or after.",
+  "id": "collect_supply",
+  "kind": "logic",
+  "name": "Collect a supply",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the person who collects this supply",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "item"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_yard",
+  "parent_id": "storm_inn",
+  "name": "货车停放后院",
+  "description": "货车停放后院；实物在本格定位",
+  "q": 5,
+  "r": 3,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

@@ -1,0 +1,35 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_terminal.png",
+  "tint": "#D4E4EA",
+  "priority": 44,
+  "state_overlays": [
+    {
+      "field": "isolated",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    },
+    {
+      "field": "grounded",
+      "equals": false,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "powered",
+      "equals": false,
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "aligned",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "powered",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    }
+  ]
+}
+

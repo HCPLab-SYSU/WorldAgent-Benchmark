@@ -1,0 +1,21 @@
+{
+  "description": "已经召开的指挥塔紧急会议根据农业站爆炸与带整合标记装置，判断整合运动在销毁观测记录；实际写入研判，不代替召开会议。",
+  "id": "infer_evidence_destruction",
+  "kind": "logic",
+  "name": "紧急会议判断销毁证据",
+  "trigger_inputs": {
+    "staff": {
+      "description": "参与研判的参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_blast_analysis",
+    "target_kind": "item",
+    "value": "紧急会议判断农业站爆炸是整合运动销毁观测点证据"
+  },
+  "asset_path": null
+}

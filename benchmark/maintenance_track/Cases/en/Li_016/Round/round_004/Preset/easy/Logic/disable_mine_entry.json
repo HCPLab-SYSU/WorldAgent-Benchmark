@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "close the cave door and make the only inner-passage edge impassable; implements only this single-path write and does not replace arrival or other stages",
+  "id": "disable_mine_entry",
+  "kind": "logic",
+  "name": "close the cave door and make the only inner-passage edge impassable",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "mine_entry",
+    "target_kind": "connection",
+    "value": false
+  }
+}

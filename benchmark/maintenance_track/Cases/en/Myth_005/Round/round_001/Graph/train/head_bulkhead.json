@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Sealed head-end car-body boundary; driving and machinery area not open",
+  "id": "head_bulkhead",
+  "kind": "graph",
+  "name": "Locomotive bulkhead",
+  "parent_id": "train",
+  "q": -25,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

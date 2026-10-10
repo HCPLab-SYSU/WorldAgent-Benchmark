@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "inn north wall; the physical object is located in this cell",
+  "id": "inn_wall",
+  "kind": "graph",
+  "name": "inn north wall",
+  "parent_id": "storm_inn",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "description": "铜谷故事中的诊所水样",
+  "holder": {
+    "id": "clinic",
+    "kind": "second_level_graph"
+  },
+  "id": "clinic_sample",
+  "item_type_id": "sample",
+  "kind": "item",
+  "name": "诊所水样",
+  "properties": {
+    "name": "诊所水样",
+    "site": "clinic"
+  },
+  "state": {
+    "clean": false,
+    "collected": false
+  },
+  "type": "item_instance",
+  "asset_path": null
+}

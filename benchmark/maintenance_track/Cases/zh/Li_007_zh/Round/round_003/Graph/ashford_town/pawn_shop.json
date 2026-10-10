@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pawn_shop",
+  "parent_id": "ashford_town",
+  "name": "当铺",
+  "description": "掌柜核验原当票的店内位置",
+  "q": 1,
+  "r": -1,
+  "terrain": "shop",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

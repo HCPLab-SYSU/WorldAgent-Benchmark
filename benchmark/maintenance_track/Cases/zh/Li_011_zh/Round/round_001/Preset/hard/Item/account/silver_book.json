@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silver_book",
+  "item_type_id": "account",
+  "name": "账房银册",
+  "description": "账房银册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "counting_room"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "账房银册",
+    "category": "account"
+  },
+  "state": {
+    "content": "尚无登记",
+    "deposit_received": false,
+    "tail_received": false,
+    "archived": false
+  }
+}

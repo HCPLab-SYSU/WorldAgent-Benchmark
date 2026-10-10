@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "撤离走廊中段及其邻接街巷。",
+  "id": "street_mid",
+  "kind": "graph",
+  "name": "中央大道中段",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

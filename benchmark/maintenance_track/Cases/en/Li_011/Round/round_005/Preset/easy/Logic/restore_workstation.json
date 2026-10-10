@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually return a reeling or warping workstation to place and shut it down; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "restore_workstation",
+  "kind": "logic",
+  "name": "Actually return a reeling or warping workstation to place and shut it down",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "Returned to place and shut down"
+  }
+}

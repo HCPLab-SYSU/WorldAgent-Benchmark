@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "straight road between the freight-lift room and the store door; the store door and evidence bench are visible along it",
+  "id": "store_entry",
+  "kind": "graph",
+  "name": "scenery transfer corridor",
+  "parent_id": "scenery",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

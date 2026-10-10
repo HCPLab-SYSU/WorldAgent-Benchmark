@@ -1,0 +1,31 @@
+{
+  "description": "北入口巡警实际拦下当前试图混入的一名疑似者，将其标记为已截留待筛查；不会自动改变其他人或移交地点。",
+  "id": "r2_stop_suspect",
+  "kind": "logic",
+  "name": "检查卡截留疑似者",
+  "trigger_inputs": {
+    "patient": {
+      "description": "本次被拦下的人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "执行核查的巡警",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "post": {
+      "description": "已工作中的检查卡",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "held_for_screening"
+  },
+  "asset_path": null
+}

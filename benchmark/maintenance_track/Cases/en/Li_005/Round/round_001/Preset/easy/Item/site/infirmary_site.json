@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Wounded Camp Facility; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "infirmary",
+    "kind": "second_level_graph"
+  },
+  "id": "infirmary_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Wounded Camp Facility",
+  "properties": {
+    "name": "Wounded Camp Facility"
+  },
+  "state": {
+    "status": "Not Activated"
+  },
+  "type": "item_instance"
+}

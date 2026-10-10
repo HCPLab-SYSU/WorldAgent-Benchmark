@@ -1,0 +1,175 @@
+{
+  "connections": {
+    "east_south_stack": {
+      "a_id": "east_stack",
+      "b_id": "rack_south",
+      "description": "in-store loop that does not reach the outer wall",
+      "form": "road",
+      "id": "east_south_stack",
+      "name": "scenery-rack south corner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_rack_lane": {
+      "a_id": "store_entry",
+      "b_id": "rack_lane",
+      "description": "in-store branch usable only after passing the freight-lift convergence point",
+      "form": "door",
+      "id": "entry_rack_lane",
+      "name": "between-rack side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "freight_entry_center": {
+      "a_id": "freight_entry",
+      "b_id": "freight",
+      "description": "the rear-transfer line enters the monitored convergence point",
+      "form": "road",
+      "id": "freight_entry_center",
+      "name": "freight-lift entry section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "freight_store_entry": {
+      "a_id": "freight",
+      "b_id": "store_entry",
+      "description": "first segment of the straight corridor",
+      "form": "road",
+      "id": "freight_store_entry",
+      "name": "scenery transfer first section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "maintenance_freight": {
+      "a_id": "maintenance_landing",
+      "b_id": "freight",
+      "description": "maintenance personnel reach the same recording convergence point",
+      "form": "stairs",
+      "id": "maintenance_freight",
+      "name": "freight-lift maintenance stairs",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    },
+    "maintenance_packing": {
+      "a_id": "maintenance_landing",
+      "b_id": "packing",
+      "description": "dead-end auxiliary space with no hidden door into the storage area",
+      "form": "door",
+      "id": "maintenance_packing",
+      "name": "maintenance rest-spot door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rack_east": {
+      "a_id": "rack_lane",
+      "b_id": "east_stack",
+      "description": "in-store alternative route",
+      "form": "road",
+      "id": "rack_east",
+      "name": "scenery-rack cross aisle",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rack_south_lane": {
+      "a_id": "rack_lane",
+      "b_id": "rack_south",
+      "description": "in-store south working section",
+      "form": "road",
+      "id": "rack_south_lane",
+      "name": "scenery-rack last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rear_gate_freight_entry": {
+      "a_id": "rear_gate",
+      "b_id": "freight_entry",
+      "description": "the rear-transfer threshold opened this round; connects only to the freight-lift entry section",
+      "form": "detail",
+      "id": "rear_gate_freight_entry",
+      "name": "rear-corridor freight-lift door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "store_east_stack": {
+      "a_id": "store",
+      "b_id": "east_stack",
+      "description": "evidence bench leads to the east scenery position",
+      "form": "door",
+      "id": "store_east_stack",
+      "name": "in-store east door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "store_entry_room": {
+      "a_id": "store_entry",
+      "b_id": "store",
+      "description": "reaches the evidence bench through the store door; the corridor cannot be skipped",
+      "form": "road",
+      "id": "store_entry_room",
+      "name": "scenery transfer last section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rear_track"
+      ]
+    },
+    "workbench_maintenance": {
+      "a_id": "workbench",
+      "b_id": "maintenance_landing",
+      "description": "only personnel and hand-carried equipment may pass; carts may not",
+      "form": "detail",
+      "id": "workbench_maintenance",
+      "name": "personnel maintenance passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "person_route"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "double_stage",
+  "type": "graph_connections"
+}

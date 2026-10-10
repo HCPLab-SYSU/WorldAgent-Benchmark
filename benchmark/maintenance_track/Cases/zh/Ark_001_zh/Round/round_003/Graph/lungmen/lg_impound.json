@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "拖走被扣货车的位置，与司机询问室分开。",
+  "id": "lg_impound",
+  "kind": "graph",
+  "name": "扣车场",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "impound",
+  "type": "second_level_graph_meta"
+}

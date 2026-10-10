@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The base apron of the outer engine facility; the heat exhaust tower itself is first revealed in a later Round.",
+  "id": "industry_exhaust_base",
+  "kind": "graph",
+  "name": "Outer base floor of the heat exhaust facility",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

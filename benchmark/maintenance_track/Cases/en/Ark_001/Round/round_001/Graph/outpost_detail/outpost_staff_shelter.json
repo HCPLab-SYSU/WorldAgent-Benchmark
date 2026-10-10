@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Temporary rest space near the grouping area.",
+  "id": "outpost_staff_shelter",
+  "kind": "graph",
+  "name": "Personnel Rest Shelter",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

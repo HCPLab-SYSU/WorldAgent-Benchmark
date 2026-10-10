@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_pump.json",
+  "description": "Independent drainage equipment in the east pump room",
+  "holder": {
+    "id": "east_pump_room",
+    "kind": "second_level_graph"
+  },
+  "id": "east_pump",
+  "item_type_id": "pump",
+  "kind": "item",
+  "name": "East pump",
+  "properties": {
+    "role": "Independent drainage equipment in the east pump room"
+  },
+  "state": {
+    "clean": false,
+    "maintenance": "pending",
+    "running": false
+  },
+  "type": "item_instance"
+}

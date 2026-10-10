@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "waiter's purchasing purse; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "waiter",
+    "kind": "item"
+  },
+  "id": "waiter_purse",
+  "item_type_id": "money",
+  "kind": "item",
+  "name": "waiter's purchasing purse",
+  "properties": {
+    "name": "waiter's purchasing purse"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "shed_works entity type in the Granite Reach Station case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "shed_works",
+  "kind": "item",
+  "name": "shed_works",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "iron_status": {
+      "description": "current state of iron_status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "stone_status": {
+      "description": "current state of stone_status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "wall_status": {
+      "description": "current state of wall_status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "generator",
+  "name": "Cold-chain Generator",
+  "description": "A generator that powers the cabinets along the route and can be serviced",
+  "asset_path": "Assets/objects/Ark/relay_generator.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "power service scope"
+    },
+    "spare": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "spare part already in the service slot"
+    }
+  },
+  "state": {
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether power is currently supplied"
+    },
+    "fuse_installed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether the spare fuse is properly installed"
+    },
+    "certification": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "power certification after the load test"
+    },
+    "mode": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "current operating mode"
+    },
+    "handover_record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "generator handover record for the next team to consult"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

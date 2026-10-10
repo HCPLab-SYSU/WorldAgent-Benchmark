@@ -1,0 +1,36 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_supply.json",
+  "description": "portable supply; instances have independent identities; each state field is used according to the object's role, and inapplicable fields keep their defaults",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "material",
+  "kind": "item",
+  "name": "portable supply",
+  "properties": {
+    "purpose": {
+      "description": "the fixed role or origin of this object",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "consumed": {
+      "description": "whether this supply has been consumed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "whether the medicine seal is intact; not applicable to unsealed supplies and kept false",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_apron",
+  "parent_id": "yard",
+  "name": "北侧压实场",
+  "description": "控制塔背后的压实空地，可供人员临时集结",
+  "q": -1,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

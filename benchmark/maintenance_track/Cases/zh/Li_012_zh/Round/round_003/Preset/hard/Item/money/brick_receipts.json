@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "brick_receipts",
+  "item_type_id": "money",
+  "name": "砖商收款袋",
+  "description": "砖商收款袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "砖商收款袋"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "brickseller"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reading_aisle",
+  "parent_id": "hall",
+  "name": "南阅览过道",
+  "description": "阅览台、入口与密存翼的集散段",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

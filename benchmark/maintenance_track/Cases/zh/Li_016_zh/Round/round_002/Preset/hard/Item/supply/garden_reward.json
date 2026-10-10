@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "garden_reward",
+  "item_type_id": "supply",
+  "name": "采药报酬钱箱",
+  "description": "采药报酬钱箱；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "采药报酬钱箱"
+  },
+  "state": {
+    "amount": 3,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "herb_garden"
+  }
+}

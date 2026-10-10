@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "assign the four-herb gathering task; implements only this single-path write and does not replace arrival or other stages",
+  "id": "assign_herb_task",
+  "kind": "logic",
+  "name": "assign the four-herb gathering task",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "collect_four"
+  }
+}

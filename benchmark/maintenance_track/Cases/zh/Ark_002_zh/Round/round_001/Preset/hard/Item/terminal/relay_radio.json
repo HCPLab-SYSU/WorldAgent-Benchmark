@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relay_radio",
+  "item_type_id": "terminal",
+  "name": "接力电台",
+  "description": "乔队长用于医疗接力的通信设施",
+  "properties": {
+    "service": "接力通信、天气与交通安排"
+  },
+  "state": {
+    "weather": "未登记",
+    "plan": "未启动",
+    "reply": "未登记",
+    "convoy": false,
+    "traffic_paused": false,
+    "summary": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "radio"
+  },
+  "asset_path": "Assets/objects/Ark/relay_terminal.json"
+}

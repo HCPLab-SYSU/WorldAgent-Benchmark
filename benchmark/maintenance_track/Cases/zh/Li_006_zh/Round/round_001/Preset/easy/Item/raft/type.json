@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "raft",
+  "name": "实际渡筏编组",
+  "description": "实际渡筏编组；按作者声明保持真实身份与holder",
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份"
+    },
+    "capacity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "固定capacity"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "真实phase；不以记录替代"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

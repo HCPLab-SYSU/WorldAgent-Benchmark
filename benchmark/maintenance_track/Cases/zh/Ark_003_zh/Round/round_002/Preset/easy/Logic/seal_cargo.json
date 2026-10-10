@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seal_cargo",
+  "name": "封装防水套",
+  "description": "为一箱药封好防水外套，不移动药箱",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被封装的药箱"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "state.sealed",
+    "value": true
+  }
+}

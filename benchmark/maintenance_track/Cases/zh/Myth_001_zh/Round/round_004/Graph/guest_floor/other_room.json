@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "other_room",
+  "parent_id": "guest_floor",
+  "name": "另一客房",
+  "description": "同层另一住宿空间，不自动成为昨夜见证来源",
+  "q": 1,
+  "r": 0,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

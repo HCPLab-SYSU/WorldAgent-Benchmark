@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "l3crew",
+  "item_type_id": "person",
+  "name": "三号竖梯组",
+  "description": "三号竖梯组；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "三号竖梯组"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ladder_shop"
+  }
+}

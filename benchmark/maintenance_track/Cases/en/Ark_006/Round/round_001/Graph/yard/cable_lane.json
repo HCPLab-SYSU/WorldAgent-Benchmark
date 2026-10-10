@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "southern inspection route around the open drain",
+  "id": "cable_lane",
+  "kind": "graph",
+  "name": "Cable Inspection Road",
+  "parent_id": "yard",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

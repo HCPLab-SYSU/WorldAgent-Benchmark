@@ -1,0 +1,62 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "formation entity type that can carve patterns and calibrate tuning",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "formation",
+  "kind": "item",
+  "name": "formation",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "calibrated": {
+      "description": "actual state of calibrated ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "center_pattern": {
+      "description": "actual state of center_pattern ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "closed": {
+      "description": "actual state of closed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "east_arm": {
+      "description": "current state of east_arm ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "east_pattern": {
+      "description": "actual state of east_pattern ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "running": {
+      "description": "actual state of running ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "west_arm": {
+      "description": "current state of west_arm ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "west_pattern": {
+      "description": "actual state of west_pattern ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

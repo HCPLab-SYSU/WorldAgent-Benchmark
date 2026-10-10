@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "continuous navigation segment between the berth and the return berth; vessels only",
+  "id": "river_run",
+  "kind": "graph",
+  "name": "river bend mid-channel water",
+  "parent_id": "river_bend",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

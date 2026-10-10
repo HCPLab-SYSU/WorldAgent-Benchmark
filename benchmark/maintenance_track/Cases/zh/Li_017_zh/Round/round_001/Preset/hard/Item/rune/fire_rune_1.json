@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "符工考核故事中的火符一",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inscribing_desk"
+  },
+  "id": "fire_rune_1",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "火符一",
+  "properties": {
+    "element": "fire",
+    "name": "火符一"
+  },
+  "state": {
+    "status": "unmade",
+    "inspected": false,
+    "slot": "none"
+  },
+  "type": "item_instance"
+}

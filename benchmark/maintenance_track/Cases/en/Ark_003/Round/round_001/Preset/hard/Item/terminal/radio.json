@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_terminal.json",
+  "description": "Keeps communication and navigation records; hospital_reply is initially null, and only after the hospital's acceptance reply is actually stored does it become a usable reception record",
+  "holder": {
+    "id": "control",
+    "kind": "second_level_graph"
+  },
+  "id": "radio",
+  "item_type_id": "terminal",
+  "kind": "item",
+  "name": "Harbor radio terminal",
+  "properties": {
+    "role": "Keeps communication and navigation records"
+  },
+  "state": {
+    "archived": false,
+    "arrival_report": null,
+    "hospital_reply": null,
+    "navigation": "normal",
+    "safe_report": null,
+    "tide_report": null
+  },
+  "type": "item_instance"
+}

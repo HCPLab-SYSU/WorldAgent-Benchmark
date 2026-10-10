@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_seawall",
+  "parent_id": "harbor",
+  "name": "北侧封水墙",
+  "description": "封闭的旧水工墙体，不可通行",
+  "q": -2,
+  "r": -2,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

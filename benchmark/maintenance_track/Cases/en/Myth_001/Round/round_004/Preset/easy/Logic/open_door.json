@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person opens this openable door from one side, only restoring passage on the corresponding door Connection; it does not automatically end an interview, and cannot turn a wall, pond or other fixed boundary into a door.",
+  "id": "open_door",
+  "kind": "logic",
+  "name": "Open a door that is actually present and permitted to open",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person opening the door",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the Connection corresponding to this door",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$target",
+    "target_kind": "connection",
+    "value": true
+  }
+}

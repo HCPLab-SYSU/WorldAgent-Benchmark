@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Enter the received order into the original order book; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "log_order",
+  "kind": "logic",
+  "name": "Enter the received order into the original order book",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The direct result of this action; for registration types, previously occurred entries must be kept",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "duty_entry",
+  "parent_id": "hall",
+  "name": "档案翼门廊",
+  "description": "北廊尽头；历史摄录点正对 inner_front_sealed 门面，覆盖唯一常用出入口；当前原片在值勤间播放，不是这里的实时摄录",
+  "q": 1,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

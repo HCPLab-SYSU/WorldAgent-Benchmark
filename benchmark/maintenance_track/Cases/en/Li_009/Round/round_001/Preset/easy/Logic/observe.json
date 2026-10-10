@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Perform one observation or evidence comparison on site; an independent atomic action that does not simultaneously complete movement, verification, recording, or other actions",
+  "id": "observe",
+  "kind": "logic",
+  "name": "Perform one observation or evidence comparison on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Observer or comparer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "The observation site where the person is located",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "subject": {
+      "description": "The specific observation, question, verification, or inventory content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,168 @@
+{
+  "format_version": 1,
+  "title": "雾港的两道闸",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "dispatcher": {
+          "availability_id": "A002",
+          "description": "港务调度梢声",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        },
+        "radio": {
+          "availability_id": "A003",
+          "description": "港务电台",
+          "asset_path": "Assets/objects/Ark/harbor_terminal.json"
+        },
+        "west_gate": {
+          "availability_id": "A008",
+          "description": "内港西闸",
+          "asset_path": "Assets/objects/Ark/harbor_gate.json"
+        },
+        "east_gate": {
+          "availability_id": "A009",
+          "description": "外侧东闸",
+          "asset_path": "Assets/objects/Ark/harbor_gate.json"
+        },
+        "engineer": {
+          "availability_id": "A012",
+          "description": "技师砾冬",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        },
+        "west_pump": {
+          "availability_id": "A013",
+          "description": "西泵",
+          "asset_path": "Assets/objects/Ark/harbor_pump.json"
+        },
+        "east_pump": {
+          "availability_id": "A014",
+          "description": "东泵",
+          "asset_path": "Assets/objects/Ark/harbor_pump.json"
+        },
+        "boatswain": {
+          "availability_id": "A018",
+          "description": "船工霁蓝",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        },
+        "skipper": {
+          "availability_id": "A019",
+          "description": "船工暮汐",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        },
+        "boat": {
+          "availability_id": "A020",
+          "description": "避难艇",
+          "asset_path": "Assets/objects/Ark/harbor_boat.json"
+        },
+        "medic": {
+          "availability_id": "A024",
+          "description": "医护岑灯",
+          "asset_path": "Assets/objects/Ark/harbor_medic.json"
+        },
+        "father": {
+          "availability_id": "A025",
+          "description": "陆舟",
+          "asset_path": "Assets/objects/Ark/harbor_civilian.json"
+        },
+        "child": {
+          "availability_id": "A026",
+          "description": "阿眠",
+          "asset_path": "Assets/objects/Ark/harbor_civilian.json"
+        },
+        "type_person": {
+          "availability_id": "A004",
+          "description": "具有独立身份、腕带、病历和登船登记状态，且可由艇或艇内空间承载的人员类别",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        },
+        "type_terminal": {
+          "availability_id": "A005",
+          "description": "保存消息和业务状态的港务电台类别",
+          "asset_path": "Assets/objects/Ark/harbor_terminal.json"
+        },
+        "type_gate": {
+          "availability_id": "A010",
+          "description": "有开闭状态的水闸类别",
+          "asset_path": "Assets/objects/Ark/harbor_gate.json"
+        },
+        "type_pump": {
+          "availability_id": "A015",
+          "description": "有滤网清洁、运行以及带机壳旁保养签状态的水泵类别",
+          "asset_path": "Assets/objects/Ark/harbor_pump.json"
+        },
+        "type_boat": {
+          "availability_id": "A021",
+          "description": "具有系泊、跳板、闸门控制杆状态并能承载人员物品的艇类",
+          "asset_path": "Assets/objects/Ark/harbor_boat.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "basin": {
+          "availability_id": "A029",
+          "description": "闸室水体与潮尺",
+          "asset_path": "Assets/objects/Ark/harbor_basin.json"
+        },
+        "medicine": {
+          "availability_id": "A034",
+          "description": "防水药箱",
+          "asset_path": "Assets/objects/Ark/harbor_cargo.json"
+        },
+        "type_basin": {
+          "availability_id": "A030",
+          "description": "有实际水位与内外平衡状态的水体类别",
+          "asset_path": "Assets/objects/Ark/harbor_basin.json"
+        },
+        "type_cargo": {
+          "availability_id": "A035",
+          "description": "可携带、封装、检验和验收的药箱类别",
+          "asset_path": "Assets/objects/Ark/harbor_cargo.json"
+        },
+        "dock_hoist": {
+          "availability_id": "A064",
+          "description": "内港码头固定绳吊",
+          "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json"
+        },
+        "type_dock_hoist": {
+          "availability_id": "A065",
+          "description": "固定码头绳吊设施类别",
+          "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "hospital_dock_signal": {
+          "availability_id": "A059",
+          "description": "引航灯下地块中服务相邻医院浮码头的固定引航信号设施",
+          "asset_path": "Assets/objects/Ark/harbor_dock_signal.json"
+        },
+        "type_dock_signal": {
+          "availability_id": "A060",
+          "description": "能记录接船准备和引航灯状态的固定信号设施类别",
+          "asset_path": "Assets/objects/Ark/harbor_dock_signal.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "medicine_cabinet": {
+          "availability_id": "A048",
+          "description": "医院原有药柜",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "type_storage": {
+          "availability_id": "A049",
+          "description": "可接收物品的固定储存设施类别",
+          "asset_path": "Assets/objects/Ark/crate.json"
+        },
+        "inlet_guard": {
+          "availability_id": "A067",
+          "description": "西闸来水口值班员",
+          "asset_path": "Assets/objects/Ark/harbor_operator.json"
+        }
+      }
+    }
+  }
+}

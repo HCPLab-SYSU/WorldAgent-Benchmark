@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Train tail-end outer door sealed; must not get off",
+  "id": "tail_bulkhead",
+  "kind": "graph",
+  "name": "Tail-end bulkhead",
+  "parent_id": "train",
+  "q": 17,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

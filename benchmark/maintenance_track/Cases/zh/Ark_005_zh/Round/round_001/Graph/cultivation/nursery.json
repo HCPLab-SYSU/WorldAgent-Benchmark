@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "nursery",
+  "parent_id": "cultivation",
+  "name": "育苗室",
+  "description": "主廊东侧放置两只育苗盘的清洁房间",
+  "q": 4,
+  "r": 2,
+  "terrain": "farmland",
+  "tags": [
+    "clean"
+  ],
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

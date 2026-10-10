@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "The sloped steps between the north-side alleys and the lower yard grounds.",
+  "id": "slum_north_stairs",
+  "kind": "graph",
+  "name": "Northside Sloped Steps",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

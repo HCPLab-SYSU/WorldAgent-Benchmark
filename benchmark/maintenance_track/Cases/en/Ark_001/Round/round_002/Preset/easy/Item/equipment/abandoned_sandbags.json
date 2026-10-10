@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "The sandbags left at the water tower position; whether they are discovered by the military police requires actual observation",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "abandoned_sandbags",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Abandoned sandbags at the water tower",
+  "properties": {
+    "function": "Abandoned fortification",
+    "name": "Abandoned sandbags at the water tower"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

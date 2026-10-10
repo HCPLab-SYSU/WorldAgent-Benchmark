@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Water Skin; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "water_team",
+    "kind": "item"
+  },
+  "id": "water_skin",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Water Skin",
+  "properties": {
+    "capacity": 20,
+    "name": "Water Skin"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

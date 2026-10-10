@@ -1,0 +1,35 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "handover_object",
+  "name": "交付实体",
+  "description": "行动者把一件携带中的实体交给另一人员或收存容器，不同时移动人员。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收人员或容器"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  }
+}
+

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Actual cell of the exit path",
+  "id": "exit_lane",
+  "kind": "graph",
+  "name": "Exit Path",
+  "parent_id": "echo_cave",
+  "q": -3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

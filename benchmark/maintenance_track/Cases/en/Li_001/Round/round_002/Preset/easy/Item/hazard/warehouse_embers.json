@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Old warehouse roof embers; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "east_inside",
+    "kind": "second_level_graph"
+  },
+  "id": "warehouse_embers",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "Old warehouse roof embers",
+  "properties": {
+    "category": "hazard",
+    "name": "Old warehouse roof embers"
+  },
+  "state": {
+    "count": 1,
+    "status": "no open flame"
+  },
+  "type": "item_instance"
+}

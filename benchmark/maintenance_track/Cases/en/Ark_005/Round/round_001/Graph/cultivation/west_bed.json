@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Spore contamination source plot; its front gate meets the main corridor and its side path meets the waste line",
+  "id": "west_bed",
+  "kind": "graph",
+  "name": "West Old Bed",
+  "parent_id": "cultivation",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "contaminated_source"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

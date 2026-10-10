@@ -1,0 +1,19 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "a complete small lodging floor opened up from the guest stair; cell size 1.6 m",
+  "id": "guest_floor",
+  "kind": "graph",
+  "name": "guest floor",
+  "parent_id": "thirteenth_chime",
+  "second_level_graph_ids": [
+    "guest_landing",
+    "guest_corridor",
+    "lu_room",
+    "other_room",
+    "linen_room",
+    "guest_window",
+    "guest_void"
+  ],
+  "type": "first_level_graph_meta"
+}

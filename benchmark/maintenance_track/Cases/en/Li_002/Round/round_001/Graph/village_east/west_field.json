@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "ordinary farmland west of the village, not a mission shortcut",
+  "id": "west_field",
+  "kind": "graph",
+  "name": "west field",
+  "parent_id": "village_east",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

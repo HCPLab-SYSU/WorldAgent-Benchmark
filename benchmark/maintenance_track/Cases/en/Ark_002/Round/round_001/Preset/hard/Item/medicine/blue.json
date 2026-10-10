@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_blue.json",
+  "description": "Batch North-Med Blue; a serum batch independent of the white tag",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "blue",
+  "item_type_id": "medicine",
+  "kind": "item",
+  "name": "Blue-tag Serum",
+  "properties": {
+    "medicine": "Rhodes Island serum used for this cold treatment"
+  },
+  "state": {
+    "acceptance": "not accepted",
+    "counted": false,
+    "sealed": false,
+    "temperature": 4
+  },
+  "type": "item_instance"
+}

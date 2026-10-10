@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tide_storage",
+  "parent_id": "harbor",
+  "name": "来潮蓄水弯",
+  "description": "连接上游回水湾与西闸来水渠的水域",
+  "q": 0,
+  "r": -1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

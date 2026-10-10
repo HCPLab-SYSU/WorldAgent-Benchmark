@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "两栋危楼交叉火力覆盖的巷道。",
+  "id": "ruin_block",
+  "kind": "graph",
+  "name": "危楼间推进路线",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

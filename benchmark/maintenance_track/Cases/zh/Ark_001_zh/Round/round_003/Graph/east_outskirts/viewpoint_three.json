@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "第三个标注观测的制高点，可直视 heat_tower；不要求本轮搜索队到访。",
+  "id": "viewpoint_three",
+  "kind": "graph",
+  "name": "第三城郊制高点",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sightline:heat_tower"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

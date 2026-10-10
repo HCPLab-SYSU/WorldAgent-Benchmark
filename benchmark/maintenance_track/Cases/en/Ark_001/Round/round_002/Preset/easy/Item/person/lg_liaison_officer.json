@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Stationed at the temporary containment point in Chernobog, responsible for coordinating local order",
+  "holder": {
+    "id": "holding_point",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_liaison_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lungmen Guard Department liaison officer",
+  "properties": {
+    "name": "Lungmen Guard Department liaison officer",
+    "role": "Liaison officer"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

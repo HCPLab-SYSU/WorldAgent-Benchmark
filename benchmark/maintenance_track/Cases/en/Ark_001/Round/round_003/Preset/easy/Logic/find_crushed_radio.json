@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The search team continues searching the farm station outskirts and finds a crushed walkie-talkie in the drainage ditch; actually write this entry into the record.",
+  "id": "find_crushed_radio",
+  "kind": "logic",
+  "name": "Found communication debris in the drainage ditch",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Military police search",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The crushed walkie-talkie",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "drain_search_notes",
+    "target_kind": "item",
+    "value": "A crushed walkie-talkie was found in the drainage ditch on the farm station outskirts"
+  }
+}

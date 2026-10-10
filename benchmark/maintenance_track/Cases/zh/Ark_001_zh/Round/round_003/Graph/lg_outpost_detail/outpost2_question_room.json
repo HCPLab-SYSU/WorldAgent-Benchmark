@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "司机单独询问所在室内，不等于扣车场。",
+  "id": "outpost2_question_room",
+  "kind": "graph",
+  "name": "哨所单独询问室",
+  "parent_id": "lg_outpost_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interview",
+  "type": "second_level_graph_meta"
+}

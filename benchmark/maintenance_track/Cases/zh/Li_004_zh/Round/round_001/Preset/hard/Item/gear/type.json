@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "gear",
+  "name": "整队筏舟",
+  "description": "整队筏舟；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "未备、造作中、整修中、备齐"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "den_lane",
+  "parent_id": "ashford_town",
+  "name": "赌坊后巷",
+  "description": "窗外监视点，可见赌坊内人和怀表",
+  "q": 2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [
+    "observation_point"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

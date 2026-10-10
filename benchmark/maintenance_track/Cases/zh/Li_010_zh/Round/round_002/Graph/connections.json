@@ -1,0 +1,111 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "granite_reach_graph",
+  "connections": {
+    "tools_mill": {
+      "id": "tools_mill",
+      "a_id": "tool_shed",
+      "b_id": "sawmill",
+      "form": "road",
+      "name": "工具棚至锯木坊",
+      "description": "工坊道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "mill_to_approach": {
+      "id": "mill_to_approach",
+      "a_id": "sawmill",
+      "b_id": "mill_approach",
+      "form": "road",
+      "name": "锯木坊至坊东道",
+      "description": "工坊道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "approach_kilnpath": {
+      "id": "approach_kilnpath",
+      "a_id": "mill_approach",
+      "b_id": "kiln_path",
+      "form": "road",
+      "name": "坊东道至窑务坡道",
+      "description": "建材运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kilnpath_quarrypath": {
+      "id": "kilnpath_quarrypath",
+      "a_id": "kiln_path",
+      "b_id": "quarry_approach",
+      "form": "road",
+      "name": "窑务坡道至采石坡道",
+      "description": "坡道连接段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kilnpath_kiln": {
+      "id": "kilnpath_kiln",
+      "a_id": "kiln_path",
+      "b_id": "kiln",
+      "form": "road",
+      "name": "窑务坡道至砖窑",
+      "description": "窑前道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "depot_court": {
+      "id": "depot_court",
+      "a_id": "freight_depot",
+      "b_id": "forecourt",
+      "form": "road",
+      "name": "货栈至东院",
+      "description": "卸货运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "depot_gate": {
+      "id": "depot_gate",
+      "a_id": "freight_depot",
+      "b_id": "gate_road",
+      "form": "road",
+      "name": "货栈至站前",
+      "description": "卸货运输道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "depot_tools": {
+      "id": "depot_tools",
+      "a_id": "freight_depot",
+      "b_id": "tool_shed",
+      "form": "road",
+      "name": "货栈至工具棚",
+      "description": "物流横道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

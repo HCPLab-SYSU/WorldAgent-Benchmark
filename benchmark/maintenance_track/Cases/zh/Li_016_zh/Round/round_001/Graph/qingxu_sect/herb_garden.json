@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "herb_garden",
+  "parent_id": "qingxu_sect",
+  "name": "药圃管事处",
+  "description": "称草、收草库与报酬钱箱所在",
+  "q": 4,
+  "r": 2,
+  "terrain": "farmland",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/grass.json"
+}

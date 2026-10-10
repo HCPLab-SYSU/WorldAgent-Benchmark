@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "市民议论与听到广播的位置；听到枪声不等于城市间有可行走连接。",
+  "id": "lg_market",
+  "kind": "graph",
+  "name": "龙门早市",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "market",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+  "description": "Origin of the original seed lot and the actual remaining number of portions",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "seed_lot",
+  "kind": "item",
+  "name": "Seed Lot",
+  "properties": {
+    "origin": {
+      "description": "Origin of the original seeds",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "provenance_confirmed": {
+      "description": "The provenance verification result has been registered; the verification act itself does not rewrite this flag, which turns true only after a separate registration",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "released": {
+      "description": "Collection has been authorized",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "remaining": {
+      "description": "Portions not yet allocated from the lot for use",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化谷仓整体：门前荒坪、装卸侧坪、室内地面、过道与储物空间、横梁检视位置和梯台；环境空间不新增痕迹或人员。",
+  "id": "barn_detail",
+  "kind": "graph",
+  "name": "废弃谷仓详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "barn_entry",
+    "barn_floor",
+    "barn_beam",
+    "barn_forecourt",
+    "barn_loading",
+    "barn_side_aisle",
+    "barn_storage",
+    "barn_rear_space",
+    "barn_loft_landing",
+    "barn_service_aisle",
+    "barn_field_margin"
+  ],
+  "type": "first_level_graph_meta"
+}

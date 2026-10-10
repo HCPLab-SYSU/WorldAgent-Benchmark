@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "diagnose_bed",
+  "name": "检查污染床",
+  "description": "行动者现场检查一处床体的污染并辨认检查所见，只留下检查触发，不持久写入诊断、不同时登记或处理污染。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "检查所得诊断"
+    }
+  },
+  "write": null
+}

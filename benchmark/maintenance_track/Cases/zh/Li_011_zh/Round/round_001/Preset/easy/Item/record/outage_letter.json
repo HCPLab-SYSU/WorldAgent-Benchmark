@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "outage_letter",
+  "item_type_id": "record",
+  "name": "断供信",
+  "description": "断供信",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "courier_alley"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "断供信",
+    "category": "record",
+    "source_text": "甲铺在本单第一笔八担供货后生丝告罄。"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

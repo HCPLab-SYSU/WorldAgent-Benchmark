@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "path_border",
+  "parent_id": "rail_corridor",
+  "name": "避风区步行入口",
+  "description": "人员从轨廊进入避风区的独立入口",
+  "q": 4,
+  "r": 1,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

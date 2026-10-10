@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_generator_handover",
+  "name": "Record Generator Handover",
+  "description": "After the generator enters standby, the engineer records a handover record for the next team to consult.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "engineer recording the handover"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "generator left with a handover record"
+    },
+    "record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "standby handover content left for the next team"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.handover_record",
+    "value": "$record"
+  }
+}

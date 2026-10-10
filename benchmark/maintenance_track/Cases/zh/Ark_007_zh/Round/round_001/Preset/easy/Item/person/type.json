@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "档案站人员",
+  "description": "档案站人员；每个实例保留独立身份，各语义状态仅用于适用的对象",
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "固定职责、原件身份或载体来源"
+    }
+  },
+  "state": {
+    "condition": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "人员状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

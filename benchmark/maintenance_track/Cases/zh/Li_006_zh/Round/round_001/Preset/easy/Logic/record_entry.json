@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_entry",
+  "name": "向一个实有原册追加已发生事实",
+  "description": "向一个实有原册追加已发生事实；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一目标"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单字段新值"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  },
+  "asset_path": null
+}

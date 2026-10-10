@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "学生组内负责接收和收存姓名纸条的组长；作为成员随学生组移动。",
+  "holder": {
+    "kind": "item",
+    "id": "ri_student_team"
+  },
+  "id": "ri_student_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "罗德岛学生组组长",
+  "properties": {
+    "name": "罗德岛学生组组长",
+    "role": "学生组组长"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

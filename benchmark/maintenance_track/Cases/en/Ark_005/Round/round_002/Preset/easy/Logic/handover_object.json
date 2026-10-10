@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "The actor hands a carried entity to another person or a storage container without moving people at the same time.",
+  "id": "handover_object",
+  "kind": "logic",
+  "name": "Hand Over Entity",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "the receiving person or container",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

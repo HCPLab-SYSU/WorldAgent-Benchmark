@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Make the currently moving same vehicle actually stop; only changes the vehicle's driving state, does not automatically move, block the road, or impound it.",
+  "id": "stop_vehicle",
+  "kind": "logic",
+  "name": "Make the vehicle actually stop moving",
+  "trigger_inputs": {
+    "vehicle": {
+      "description": "The same vehicle that has actually stopped",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$vehicle",
+    "target_kind": "item",
+    "value": false
+  }
+}

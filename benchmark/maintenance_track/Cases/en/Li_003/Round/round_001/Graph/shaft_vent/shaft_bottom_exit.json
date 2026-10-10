@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "cage-waiting space independent of the connecting gallery; the B group that has not yet had its turn waits here",
+  "id": "shaft_bottom_exit",
+  "kind": "graph",
+  "name": "Shaft Bottom Exit",
+  "parent_id": "shaft_vent",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

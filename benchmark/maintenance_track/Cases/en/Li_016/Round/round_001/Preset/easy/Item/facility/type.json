@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "facility category; can record stage states such as barrier-breaking and opening/closing",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "facility",
+  "kind": "item",
+  "name": "facility",
+  "properties": {
+    "name": {
+      "description": "facility name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "facility phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "water_light": {
+      "description": "the actual state of water_light",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "wood_light": {
+      "description": "the actual state of wood_light",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

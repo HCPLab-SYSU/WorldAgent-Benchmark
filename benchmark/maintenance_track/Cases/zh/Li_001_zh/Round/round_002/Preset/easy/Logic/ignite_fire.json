@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "ignite_fire",
+  "name": "一处火源燃起",
+  "description": "一处余烬复燃或飞火引燃对象，实际写入燃烧中，不包含发现、报警或扑灭",
+  "asset_path": null,
+  "trigger_inputs": {
+    "fire": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$fire",
+    "path": "state.status",
+    "value": "燃烧中"
+  }
+}

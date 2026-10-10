@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "one hundred twenty bricks; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "brick_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "brick",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "one hundred twenty bricks",
+  "properties": {
+    "name": "one hundred twenty bricks"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 120
+  },
+  "type": "item_instance"
+}

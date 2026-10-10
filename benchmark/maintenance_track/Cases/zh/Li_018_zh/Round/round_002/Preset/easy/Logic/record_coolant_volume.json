@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_coolant_volume",
+  "name": "登记累计冷却水加注",
+  "description": "已完成一次加注后，将累计实际注入量写入水账；不是水箱余额",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    },
+    "value": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.amount",
+    "value": "$value"
+  }
+}

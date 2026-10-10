@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The emergency vehicle approach area where private cars are stopped.",
+  "id": "hospital_emergency_lane",
+  "kind": "graph",
+  "name": "Emergency Approach Passage",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "emergency_access",
+  "type": "second_level_graph_meta"
+}

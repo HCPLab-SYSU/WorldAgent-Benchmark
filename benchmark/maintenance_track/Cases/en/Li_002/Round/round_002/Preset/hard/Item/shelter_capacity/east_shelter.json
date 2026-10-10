@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the shelter for evacuated villagers (capacity 200)",
+  "holder": {
+    "id": "shelter_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "east_shelter",
+  "item_type_id": "shelter_capacity",
+  "kind": "item",
+  "name": "shelter",
+  "properties": {
+    "category": "shelter",
+    "name": "shelter"
+  },
+  "state": {
+    "capacity": 200,
+    "registered_count": 0
+  },
+  "type": "item_instance"
+}

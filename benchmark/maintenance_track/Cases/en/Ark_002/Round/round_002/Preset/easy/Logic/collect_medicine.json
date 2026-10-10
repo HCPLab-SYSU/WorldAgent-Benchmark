@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_medicine",
+  "name": "Take Medicine",
+  "description": "A person takes a medicine batch and becomes its direct holder; this does not change the person's position and does not include cabinet transfer or acceptance.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "medicine batch taken"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

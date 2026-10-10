@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "courtyard",
+  "parent_id": "willow_manor",
+  "name": "中庭",
+  "description": "中庭的实际空间地块",
+  "q": 0,
+  "r": 2,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

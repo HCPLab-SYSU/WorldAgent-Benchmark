@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Spare screening reagents that the Rhodes Island liaison office can authorize for allocation",
+  "holder": {
+    "id": "lg_liaison",
+    "kind": "second_level_graph"
+  },
+  "id": "reserve_reagent",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Spare reagent stock",
+  "properties": {
+    "name": "Spare reagent stock",
+    "purpose": "Spare screening reagents that the Rhodes Island liaison office can authorize for allocation"
+  },
+  "state": {
+    "status": "reserve"
+  },
+  "type": "item_instance"
+}

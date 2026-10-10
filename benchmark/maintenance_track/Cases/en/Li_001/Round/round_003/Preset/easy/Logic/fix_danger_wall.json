@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The keeper begins installing shoring beside the gable wall; writes only the shoring-in-progress state",
+  "id": "fix_danger_wall",
+  "kind": "logic",
+  "name": "Begin dangerous wall shoring",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "wall": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$wall",
+    "target_kind": "item",
+    "value": "reinforcing"
+  }
+}

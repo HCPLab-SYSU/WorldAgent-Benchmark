@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the inner air vent",
+  "id": "air_vent",
+  "kind": "graph",
+  "name": "Inner Air Vent",
+  "parent_id": "echo_cave",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

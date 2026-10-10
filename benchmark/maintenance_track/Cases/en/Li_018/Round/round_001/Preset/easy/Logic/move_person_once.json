@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A character walks along one then-passable Connection, writing only the character's direct holder; there is no automatic pathfinding or multi-step completion",
+  "id": "move_person_once",
+  "kind": "logic",
+  "name": "Character walks one step",
+  "trigger_inputs": {
+    "destination": {
+      "description": "destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

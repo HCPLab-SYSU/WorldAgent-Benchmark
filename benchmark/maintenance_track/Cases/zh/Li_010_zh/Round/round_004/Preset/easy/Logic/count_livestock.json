@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "厩舍点收驮马并登记存栏数目；单项写入 state.count",
+  "id": "count_livestock",
+  "kind": "logic",
+  "name": "清点厩舍存栏",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "count": {
+      "description": "触发时提供的 count",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.count",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$count"
+  }
+}

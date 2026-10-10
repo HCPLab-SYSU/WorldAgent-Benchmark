@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Search Team; the same real identity as described in every Round",
+  "holder": {
+    "id": "canyon_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "search_team",
+  "item_type_id": "convoy_team",
+  "kind": "item",
+  "name": "Search Team",
+  "properties": {
+    "name": "Search Team",
+    "role": "Search Team"
+  },
+  "state": {
+    "phase": "camped",
+    "ready": true
+  },
+  "type": "item_instance"
+}

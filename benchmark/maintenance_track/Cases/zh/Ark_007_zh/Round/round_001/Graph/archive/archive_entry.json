@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_entry",
+  "parent_id": "archive",
+  "name": "档案楼前厅",
+  "description": "阅览室进入保管楼后的前厅，不能直接跳过内廊到达库房",
+  "q": -2,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

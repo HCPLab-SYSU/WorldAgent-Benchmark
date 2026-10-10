@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Old storage room at the side of the barn, no additional hidden evidence.",
+  "id": "barn_storage",
+  "kind": "graph",
+  "name": "Barn old storage room",
+  "parent_id": "barn_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

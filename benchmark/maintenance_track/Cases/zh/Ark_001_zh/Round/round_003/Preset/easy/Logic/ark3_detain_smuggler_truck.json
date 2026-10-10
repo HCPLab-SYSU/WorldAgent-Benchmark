@@ -1,0 +1,26 @@
+{
+  "description": "哨兵按规程正式扣留已经拦停的货车，车辆进入禁止自行离开的扣押状态；乘客扣留和拖车另行发生。",
+  "id": "ark3_detain_smuggler_truck",
+  "kind": "logic",
+  "name": "扣留绕行货车",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "patrol",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.blocked",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

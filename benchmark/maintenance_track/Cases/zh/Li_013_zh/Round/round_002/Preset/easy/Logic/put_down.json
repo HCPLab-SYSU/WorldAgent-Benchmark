@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "put_down",
+  "name": "在现场放置一个物品或安置一个人物",
+  "description": "在现场放置一个物品或安置一个人物；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实施放置/安置者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一被放置实体"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "同址地块；伸绳安装仅许可对应近岸锚点"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$place"
+    }
+  },
+  "asset_path": null
+}

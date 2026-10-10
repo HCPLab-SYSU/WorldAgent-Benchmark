@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "owner_sample",
+  "item_type_id": "record",
+  "name": "坊主原持样票",
+  "description": "坊主原持样票",
+  "holder": {
+    "kind": "item",
+    "id": "owner"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "坊主原持样票",
+    "category": "record",
+    "source_text": "织坊本单原样票，尚未署押交换。"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

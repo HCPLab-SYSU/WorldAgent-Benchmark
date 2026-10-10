@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "salon_aisle_rear",
+  "parent_id": "train",
+  "name": "休息室后区",
+  "description": "窗边凹位和后门均在原片视野",
+  "q": 3,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

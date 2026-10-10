@@ -1,0 +1,25 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "clearly separated onshore roads, observation platforms, vessel waterways and the riprap outer slope",
+  "id": "river_bend",
+  "kind": "graph",
+  "name": "river bend water area",
+  "parent_id": "flood_levee_graph",
+  "second_level_graph_ids": [
+    "bend_gauge",
+    "stone_barge",
+    "overflow_ditch",
+    "gravel_yard",
+    "peak_gauge",
+    "barge_leave",
+    "river_entry",
+    "river_run",
+    "west_entry",
+    "shore_walk",
+    "bend_observation",
+    "peak_observation",
+    "riprap_zone"
+  ],
+  "type": "first_level_graph_meta"
+}

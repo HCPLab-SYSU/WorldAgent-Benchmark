@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "depot_kitchen": {
+      "a_id": "freight_depot",
+      "b_id": "kitchen_yard",
+      "description": "back-yard road used only for winter grain",
+      "form": "road",
+      "id": "depot_kitchen",
+      "name": "Freight Depot to Kitchen Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_mill": {
+      "a_id": "kitchen_yard",
+      "b_id": "sawmill",
+      "description": "back-yard passage",
+      "form": "road",
+      "id": "kitchen_mill",
+      "name": "Kitchen Yard to Sawmill",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_outerroad": {
+      "a_id": "kitchen_yard",
+      "b_id": "outer_road",
+      "description": "outer back-yard road",
+      "form": "road",
+      "id": "kitchen_outerroad",
+      "name": "Kitchen Yard to Outer Post Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "granite_reach_graph",
+  "type": "graph_connections"
+}

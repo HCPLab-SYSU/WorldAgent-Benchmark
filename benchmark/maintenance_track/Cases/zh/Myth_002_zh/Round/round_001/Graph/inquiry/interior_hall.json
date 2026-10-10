@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "interior_hall",
+  "parent_id": "inquiry",
+  "name": "附楼内廊",
+  "description": "问询室南门到送检准备台的道路",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Survey or recheck on-site at the reached target cell; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "observe",
+  "kind": "logic",
+  "name": "Survey or recheck on-site at the reached target cell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Observing person or crew",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation": {
+      "description": "Content of this observation",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "place": {
+      "description": "On-site observed cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

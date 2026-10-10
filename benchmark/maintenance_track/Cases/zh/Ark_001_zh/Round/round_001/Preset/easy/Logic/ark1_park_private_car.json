@@ -1,0 +1,15 @@
+{
+  "description": "司机按保安引导在门诊楼前停车，只改变该对象的 state.moving；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_park_private_car",
+  "kind": "logic",
+  "name": "司机按保安引导在门诊楼前停车",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "ark1_private_car",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

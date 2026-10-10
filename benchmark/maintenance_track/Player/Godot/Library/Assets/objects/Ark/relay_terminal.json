@@ -1,0 +1,39 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_terminal.png",
+  "tint": "#FFFFFF",
+  "priority": 45,
+  "state_overlays": [
+    {
+      "field": "plan",
+      "equals": "进行中",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "plan",
+      "equals": "in progress",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "plan",
+      "equals": "已结束",
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "plan",
+      "equals": "ended",
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "plan",
+      "equals": "未启动",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "plan",
+      "equals": "not started",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

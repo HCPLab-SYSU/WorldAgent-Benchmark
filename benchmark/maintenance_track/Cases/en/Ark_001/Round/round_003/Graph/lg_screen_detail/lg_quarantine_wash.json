@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A clean space inside the isolation area, with disinfection not pre-completed.",
+  "id": "lg_quarantine_wash",
+  "kind": "graph",
+  "name": "Isolation Area Cleaning Room",
+  "parent_id": "lg_screen_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "approach_road",
+  "parent_id": "levee_line",
+  "name": "进场便道",
+  "description": "抢险队伍与料车进场的便道",
+  "q": 1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

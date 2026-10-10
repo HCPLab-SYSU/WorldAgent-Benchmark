@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "One deputy examiner begins the physical inspection; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "begin_deputy_review",
+  "kind": "logic",
+  "name": "One deputy examiner begins the physical inspection",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.review_phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "checking"
+  }
+}

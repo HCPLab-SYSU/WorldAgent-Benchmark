@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "merge all inflows and outflows and register the balance; a single write to state.content",
+  "id": "settle_final",
+  "kind": "logic",
+  "name": "the general ledger is balanced",
+  "trigger_inputs": {
+    "content": {
+      "description": "content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "log provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

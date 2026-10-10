@@ -1,0 +1,40 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "container",
+  "name": "独立箱体与保管容器",
+  "description": "箱、台车、证物柜分别保持身份；内容物通过真实holder链表示",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原有外观与身份标记"
+    }
+  },
+  "state": {
+    "examination": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "本次箱体检查的实际记载，null表示未检查"
+    },
+    "mass": {
+      "value_type": "number",
+      "nullable": true,
+      "description": "本次实测公斤数，null表示尚未测量；此前测量保留在Log"
+    },
+    "closure": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "容器封口阶段open/closed/sealed；台车无盖时为open"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ]
+  }
+}

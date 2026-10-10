@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Fan Rigger; independent identity and actual state",
+  "holder": {
+    "id": "vent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "fan_rigger",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Fan Rigger",
+  "properties": {
+    "count": 1,
+    "name": "Fan Rigger",
+    "role": "Fan Rigger"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

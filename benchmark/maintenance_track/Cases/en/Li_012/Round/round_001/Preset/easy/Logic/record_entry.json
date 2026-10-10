@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "record one fact in an unsealed ledger; independent atomic action; does not complete movement, verification, registration, or other actions at the same time",
+  "id": "record_entry",
+  "kind": "logic",
+  "name": "record one fact in an unsealed ledger",
+  "trigger_inputs": {
+    "actor": {
+      "description": "recorder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "book": {
+      "description": "unique ledger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "retains the accumulated content of past facts",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

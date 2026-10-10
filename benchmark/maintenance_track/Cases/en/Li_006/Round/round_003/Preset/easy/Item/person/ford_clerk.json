@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "North-Bank Depot Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "ford_stack",
+    "kind": "second_level_graph"
+  },
+  "id": "ford_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "North-Bank Depot Clerk",
+  "properties": {
+    "name": "North-Bank Depot Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

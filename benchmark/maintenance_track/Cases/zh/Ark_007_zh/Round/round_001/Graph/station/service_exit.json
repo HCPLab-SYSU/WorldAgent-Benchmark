@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_exit",
+  "parent_id": "station",
+  "name": "园区后勤门",
+  "description": "后勤工作廊通向后院的人员出口",
+  "q": 1,
+  "r": 2,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

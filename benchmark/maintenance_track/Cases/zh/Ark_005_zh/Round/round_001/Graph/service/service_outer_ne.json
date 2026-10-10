@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_outer_ne",
+  "parent_id": "service",
+  "name": "地面东北挡墙",
+  "description": "医务角外缘不可穿行的城体墙",
+  "q": 5,
+  "r": 0,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

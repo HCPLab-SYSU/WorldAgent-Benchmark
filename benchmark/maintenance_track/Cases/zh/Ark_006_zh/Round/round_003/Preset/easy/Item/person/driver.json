@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "driver",
+  "item_type_id": "person",
+  "name": "牵引车司机",
+  "description": "负责整组制动试验和行驶的司机",
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "properties": {
+    "purpose": "负责整组制动试验和行驶的司机"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "tractor"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_medic.json",
+  "description": "Rhodes Island medic and white-tag courier",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "lanya",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lanya",
+  "properties": {
+    "duty": "responsible for the white-tag antidote and treatment"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "healthy",
+    "isolation": "not applicable",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

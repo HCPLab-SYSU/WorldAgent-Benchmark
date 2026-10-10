@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_basin.json",
+  "description": "Lock-chamber tide-gauge reading and inner/outer water-level equalization confirmation",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "basin",
+  "kind": "item",
+  "name": "Lock-chamber water body",
+  "properties": {
+    "outer_level": {
+      "description": "Outer-bay tide-gauge datum, in meters",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "equalized": {
+      "description": "Whether inner/outer water-level equalization has been confirmed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "water_level": {
+      "description": "Actual lock-chamber water level, in meters",
+      "nullable": false,
+      "value_type": "number"
+    }
+  },
+  "type": "item_type"
+}

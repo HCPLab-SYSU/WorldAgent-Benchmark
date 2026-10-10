@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_document",
+  "name": "查阅文献并记录完整性结论",
+  "description": "查阅文献并记录完整性结论；本次只完成该对象的直接结果，不自动完成其他前因或后续行为。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "从实际原件查阅得到的结论"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.inspection",
+    "value": "$finding"
+  }
+}

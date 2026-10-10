@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Butler; same identity persists, recorded content does not replace physical change",
+  "holder": {
+    "id": "study_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "butler",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Butler",
+  "properties": {
+    "name": "Butler"
+  },
+  "state": {
+    "case_status": "not_suspect",
+    "penalty": "none"
+  },
+  "type": "item_instance"
+}

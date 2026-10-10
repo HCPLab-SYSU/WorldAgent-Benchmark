@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Vein Path's real spatial cell",
+  "id": "vein_path",
+  "kind": "graph",
+  "name": "Vein Path",
+  "parent_id": "dry_canyon",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

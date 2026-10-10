@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "party",
+  "name": "共同移动的两人客组",
+  "description": "共同移动的两人客组",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "固定人数，非实时占用缓存"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "活动阶段"
+    },
+    "lodging": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已分配床位的房间身份或none"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

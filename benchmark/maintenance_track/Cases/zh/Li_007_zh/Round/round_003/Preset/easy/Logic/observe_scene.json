@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_scene",
+  "name": "在现场观察一个对象并记入观察册",
+  "description": "在现场观察一个对象并记入观察册；一次触发仅表达本次原子行为，不自动移动、执行前置或后续步骤。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "subject": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为直接作用的对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在场执行者"
+    },
+    "observed": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被观察的真实对象"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次观察结果及已有记录"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$subject",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

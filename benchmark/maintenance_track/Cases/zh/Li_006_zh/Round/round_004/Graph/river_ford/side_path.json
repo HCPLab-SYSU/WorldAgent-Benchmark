@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_path",
+  "parent_id": "river_ford",
+  "name": "偏寨接近山径",
+  "description": "偏寨接近山径的实际空间地块",
+  "q": 3,
+  "r": -6,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

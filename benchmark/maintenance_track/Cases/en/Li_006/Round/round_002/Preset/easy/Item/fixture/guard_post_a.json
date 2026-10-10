@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Wind Gap Guard Post; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "wind_gap",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_post_a",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Wind Gap Guard Post",
+  "properties": {
+    "name": "Wind Gap Guard Post"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "type": "item_instance"
+}

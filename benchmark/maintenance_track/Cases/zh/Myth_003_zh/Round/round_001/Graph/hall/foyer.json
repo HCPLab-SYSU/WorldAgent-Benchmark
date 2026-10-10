@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "foyer",
+  "parent_id": "hall",
+  "name": "入馆前厅",
+  "description": "避雨和交接随身物品的门厅",
+  "q": 0,
+  "r": 2,
+  "terrain": "floor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

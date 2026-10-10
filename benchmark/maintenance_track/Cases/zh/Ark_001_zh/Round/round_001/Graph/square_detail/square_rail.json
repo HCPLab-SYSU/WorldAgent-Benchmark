@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "年轻人翻越且受压变形的护栏位置。",
+  "id": "square_rail",
+  "kind": "graph",
+  "name": "广场东侧护栏",
+  "parent_id": "square_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "barrier",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "北门爆炸使侧闸实际塌落，写入闸体破坏结果。",
+  "id": "blast_side_gate",
+  "kind": "logic",
+  "name": "北门爆炸震塌侧闸",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "north_side_gate",
+    "target_kind": "item",
+    "value": "collapsed"
+  },
+  "asset_path": null
+}

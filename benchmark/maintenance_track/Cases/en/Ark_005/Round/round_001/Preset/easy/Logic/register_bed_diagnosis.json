@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Write a diagnosis obtained from an earlier actual inspection into the original bed body, changing only the diagnosis record; it does not replace inspection, isolation or sterilization.",
+  "id": "register_bed_diagnosis",
+  "kind": "logic",
+  "name": "Register Contamination Diagnosis",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the on-site registrar",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the diagnosis obtained from an earlier actual inspection and registered now",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "the original bed body that stores the diagnosis",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.diagnosis",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

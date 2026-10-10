@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "moat_fill",
+  "item_type_id": "site",
+  "name": "北门外壕填段",
+  "description": "北门外壕填段；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "北门外壕填段"
+  },
+  "state": {
+    "status": "未启用"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "moat_outer"
+  }
+}

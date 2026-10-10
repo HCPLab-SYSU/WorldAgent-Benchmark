@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "end_wall",
+  "parent_id": "yard",
+  "name": "装卸端防撞墙",
+  "description": "装卸线尽端北侧的固定防撞墙",
+  "q": 3,
+  "r": -2,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

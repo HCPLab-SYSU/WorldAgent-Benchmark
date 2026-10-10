@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Service forecourt between the power room and the fort gate",
+  "id": "power_apron",
+  "kind": "graph",
+  "name": "Power Rear Court",
+  "parent_id": "relay_yard",
+  "q": 3,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

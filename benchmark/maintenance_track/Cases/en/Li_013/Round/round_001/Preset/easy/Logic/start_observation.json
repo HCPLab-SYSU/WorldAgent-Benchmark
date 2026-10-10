@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Begin continuous observation at the weather post; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "start_observation",
+  "kind": "logic",
+  "name": "Begin continuous observation at the weather post",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Weather observation crew",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "Weather post cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

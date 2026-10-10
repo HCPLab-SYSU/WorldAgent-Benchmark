@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Spare Water Skin; the same real identity as described in every Round",
+  "holder": {
+    "id": "camel_train",
+    "kind": "item"
+  },
+  "id": "water_skin",
+  "item_type_id": "water_skin",
+  "kind": "item",
+  "name": "Spare Water Skin",
+  "properties": {
+    "capacity": 4,
+    "name": "Spare Water Skin"
+  },
+  "state": {
+    "condition": "needs_patch",
+    "stock": 0
+  },
+  "type": "item_instance"
+}

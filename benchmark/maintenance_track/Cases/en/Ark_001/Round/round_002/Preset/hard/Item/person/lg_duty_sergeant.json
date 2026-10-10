@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "The inspector who convenes the Special Inspector Squad after receiving intelligence from Chernobog",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_duty_sergeant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "On-duty inspector",
+  "properties": {
+    "name": "On-duty inspector",
+    "role": "Inspector"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

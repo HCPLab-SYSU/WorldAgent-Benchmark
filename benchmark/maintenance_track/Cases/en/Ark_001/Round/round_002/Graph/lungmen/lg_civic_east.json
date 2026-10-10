@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Public service block east of headquarters and south of the dock.",
+  "id": "lg_civic_east",
+  "kind": "graph",
+  "name": "Eastern public service block",
+  "parent_id": "lungmen",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

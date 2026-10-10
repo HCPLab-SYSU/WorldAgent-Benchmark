@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "grain shop; the physical object is located in this cell",
+  "id": "grain_shop",
+  "kind": "graph",
+  "name": "grain shop",
+  "parent_id": "storm_inn",
+  "q": -7,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

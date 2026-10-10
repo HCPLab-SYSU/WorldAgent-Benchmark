@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "desk",
+  "parent_id": "hotel",
+  "name": "柜台",
+  "description": "慢表与保管簿所在",
+  "q": 1,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

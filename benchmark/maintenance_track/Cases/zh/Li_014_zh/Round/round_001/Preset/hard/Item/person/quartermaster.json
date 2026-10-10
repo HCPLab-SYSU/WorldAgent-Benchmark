@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "quartermaster",
+  "item_type_id": "person",
+  "name": "管事",
+  "description": "管事；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "管事",
+    "role": "管事"
+  },
+  "state": {
+    "ready": false,
+    "hired": false,
+    "health": "walking",
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "cargo_team"
+  }
+}

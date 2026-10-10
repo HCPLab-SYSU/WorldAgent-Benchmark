@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/patient.json",
+  "description": "本轮广场踩踏中受伤并送到急诊的一批重伤员，共同位置与救治状态",
+  "holder": {
+    "id": "square_east_alley",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_wounded",
+  "item_type_id": "ark_patient_group",
+  "kind": "item",
+  "name": "广场踩踏伤员",
+  "properties": {
+    "name": "广场踩踏伤员",
+    "origin": "中央广场东侧巷口"
+  },
+  "state": {
+    "admitted": false,
+    "injured": false,
+    "iv_access": false,
+    "posture": "standing"
+  },
+  "type": "item_instance"
+}

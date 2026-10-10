@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "east_gate",
+  "item_type_id": "gate",
+  "name": "东闸",
+  "description": "闸室通外湾的门，未平衡水压不能重新开启",
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "properties": {
+    "role": "闸室通外湾的门，未平衡水压不能重新开启"
+  },
+  "state": {
+    "open": true
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_gate_cell"
+  }
+}

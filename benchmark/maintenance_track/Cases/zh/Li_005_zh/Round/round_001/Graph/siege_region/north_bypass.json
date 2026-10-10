@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_bypass",
+  "parent_id": "siege_region",
+  "name": "城外北侧驿道",
+  "description": "城外北侧驿道；有限地图中的实际地块",
+  "q": -5,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

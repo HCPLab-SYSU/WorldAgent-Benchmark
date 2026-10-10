@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "report_departure_ready",
+  "name": "报告可以转入出港准备",
+  "description": "向泵房报告人员、药箱和医院接收安排已经齐备，可以转入出港准备；不自动停止水泵",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "发出报告的港务调度人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于报告的港务电台"
+    }
+  },
+  "write": null
+}

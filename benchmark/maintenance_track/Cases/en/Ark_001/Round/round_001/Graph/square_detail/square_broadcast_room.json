@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The duty room behind the steps, separate from the open-air steps.",
+  "id": "square_broadcast_room",
+  "kind": "graph",
+  "name": "Broadcast station duty room",
+  "parent_id": "square_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

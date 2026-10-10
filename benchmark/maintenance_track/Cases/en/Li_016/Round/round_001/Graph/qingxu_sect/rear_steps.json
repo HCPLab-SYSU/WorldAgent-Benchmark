@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "steps outside the martial courtyard up to the rear-mountain gate",
+  "id": "rear_steps",
+  "kind": "graph",
+  "name": "Rear Steps",
+  "parent_id": "qingxu_sect",
+  "q": 5,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

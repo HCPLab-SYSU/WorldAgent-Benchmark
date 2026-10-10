@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "连接居民街区与校园外围的市政支路。",
+  "id": "city_service_ring",
+  "kind": "graph",
+  "name": "西南市政支路",
+  "parent_id": "chernobog",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

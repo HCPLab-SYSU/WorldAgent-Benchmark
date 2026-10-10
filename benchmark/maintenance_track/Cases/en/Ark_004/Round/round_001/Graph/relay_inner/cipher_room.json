@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Room on the east side of the signal corridor for drafting and sealing sealed orders",
+  "id": "cipher_room",
+  "kind": "graph",
+  "name": "Cipher Room",
+  "parent_id": "relay_inner",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

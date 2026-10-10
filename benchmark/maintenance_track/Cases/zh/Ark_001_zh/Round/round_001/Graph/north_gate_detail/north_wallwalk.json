@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "沿检查站外缘行走的巡道，终点仍在站内。",
+  "id": "north_wallwalk",
+  "kind": "graph",
+  "name": "检查站西侧巡道",
+  "parent_id": "north_gate_detail",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

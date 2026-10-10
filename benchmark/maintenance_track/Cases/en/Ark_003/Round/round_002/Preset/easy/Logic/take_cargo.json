@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The person takes the medicine box from its current keeper and becomes its direct holder",
+  "id": "take_cargo",
+  "kind": "logic",
+  "name": "Take the medicine box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The medicine box being taken",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

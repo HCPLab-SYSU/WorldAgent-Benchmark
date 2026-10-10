@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "City Center Notice Wall; an actual plot in the limited map",
+  "id": "notice_wall",
+  "kind": "graph",
+  "name": "City Center Notice Wall",
+  "parent_id": "siege_region",
+  "q": 5,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

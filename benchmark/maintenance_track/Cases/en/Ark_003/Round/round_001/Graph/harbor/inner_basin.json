@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Continuous leg between the inner-harbor berth lane and the lock chamber; boats only",
+  "id": "inner_basin",
+  "kind": "graph",
+  "name": "Inner Turning Water",
+  "parent_id": "harbor",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

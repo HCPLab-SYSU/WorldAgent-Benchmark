@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "after the fixed duct takes over, the technician returns to the duct end at Face One to remove the temporary duct; does not include returning it to storage",
+  "id": "detach_temp_duct",
+  "kind": "logic",
+  "name": "remove the temporary supply duct",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "removed"
+  }
+}

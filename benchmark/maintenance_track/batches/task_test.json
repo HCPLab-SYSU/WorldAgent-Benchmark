@@ -1,0 +1,38 @@
+{
+  "cases_root": "../Cases/en",
+  "output_root": "../../../run/maintenance/quickeval",
+  "api_config": "../../common/config/api_request.json",
+  "paos": {
+    "image": "worldagent-paos:c74eb53",
+    "version": "0.1.7.20260724",
+    "commit": "3e7cf7f"
+  },
+  "dsh": {
+    "image": "worldagent-dsh:local",
+    "version": "0.1.1-rc.2"
+  },
+  "runner": {
+    "host": "0.0.0.0",
+    "container_host": "host.docker.internal",
+    "port_start": 8100,
+    "startup_timeout_seconds": 120
+  },
+  "concurrency": {
+    "max_active": 8,
+    "max_agents": 3,
+    "max_evaluators": 5,
+    "evaluator_round_workers": 1
+  },
+  "timeouts": {
+    "prepare_seconds": 600,
+    "agent_seconds": 43200,
+    "verify_seconds": 1800,
+    "evaluator_overhead_seconds": 900
+  },
+  "tasks": [
+    {
+      "case": "Chen_003",
+      "difficulty": "easy"
+    }
+  ]
+}

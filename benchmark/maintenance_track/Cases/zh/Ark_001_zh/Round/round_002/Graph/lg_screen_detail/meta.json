@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化筛查点整体：候检与登记、筛查通道、采样与医护区、隔离观察和常规观察空间，以及后续启用的旧货仓隔离区；不同患者目的地保持独立。",
+  "id": "lg_screen_detail",
+  "kind": "graph",
+  "name": "龙门筛查点详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_screen_entry",
+    "lg_screening_lane",
+    "lg_observation_room",
+    "lg_isolation_room",
+    "lg_screen_registration",
+    "lg_screen_queue",
+    "lg_screen_medical_store",
+    "lg_screen_staff_access",
+    "lg_screen_sampling",
+    "lg_screen_wash",
+    "lg_observation_corridor",
+    "lg_observation_court"
+  ],
+  "type": "first_level_graph_meta"
+}

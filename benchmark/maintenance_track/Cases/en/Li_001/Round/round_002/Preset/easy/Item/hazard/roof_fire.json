@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Open fire on the grain depot roof",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "roof_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "Grain depot roof open fire",
+  "properties": {
+    "category": "hazard",
+    "name": "Grain depot roof open fire"
+  },
+  "state": {
+    "count": 1,
+    "status": "not burning"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Engage machine cooling; completes only this independent state change",
+  "id": "engage_machine_cooling",
+  "kind": "logic",
+  "name": "Engage machine cooling",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.cooling",
+    "target_id": "lathe",
+    "target_kind": "item",
+    "value": true
+  }
+}

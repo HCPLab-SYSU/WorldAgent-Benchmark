@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Chen/scout.png",
+  "tint": "#dfbfbf",
+  "priority": 20,
+  "state_overlays": [
+    {
+      "field": "treated",
+      "equals": true,
+      "icon": "Assets/icons/Chen/healed.svg"
+    }
+  ]
+}

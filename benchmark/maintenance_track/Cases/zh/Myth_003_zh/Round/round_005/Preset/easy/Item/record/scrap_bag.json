@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "scrap_bag",
+  "item_type_id": "record",
+  "name": "废纸封袋",
+  "description": "十七点四十分收取并由清洁员一直保管的独立透明封袋，内有一角徽形水印纸屑，可隔袋比对边缘；不预置比较结论",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "废纸封袋及内含纸屑",
+    "sealed": true,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

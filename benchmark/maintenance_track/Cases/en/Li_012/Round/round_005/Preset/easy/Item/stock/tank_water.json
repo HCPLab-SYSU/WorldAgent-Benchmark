@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "usable clean water in the tank; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "water_court",
+    "kind": "second_level_graph"
+  },
+  "id": "tank_water",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "usable clean water in the tank",
+  "properties": {
+    "name": "usable clean water in the tank"
+  },
+  "state": {
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

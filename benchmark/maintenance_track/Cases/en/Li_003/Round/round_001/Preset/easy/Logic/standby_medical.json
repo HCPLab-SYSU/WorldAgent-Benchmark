@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "one medic already at the first-aid shed enters standby; A and B are submitted separately",
+  "id": "standby_medical",
+  "kind": "logic",
+  "name": "medic enters standby",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "rescue standby"
+  }
+}

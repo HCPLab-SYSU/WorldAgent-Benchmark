@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "batch_blanks",
+  "item_type_id": "stock",
+  "name": "本批在制原料",
+  "description": "本批初未领料，数量零；领两件、下料耗一件、剩一件退回",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "properties": {
+    "name": "本批在制原料"
+  },
+  "state": {
+    "amount": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "material_yard"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tank_jia",
+  "item_type_id": "water_tank",
+  "name": "甲缸",
+  "description": "甲缸；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "甲缸",
+    "site": "甲缸",
+    "capacity": 20
+  },
+  "state": {
+    "status": "unburied",
+    "stock": 0,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "marker_first"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "第二处整合狙击火力位置，与甲楼顶可分别受打击。",
+  "id": "ruin_b_roof",
+  "kind": "graph",
+  "name": "乙危楼楼顶",
+  "parent_id": "slum_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "roof",
+  "type": "second_level_graph_meta"
+}

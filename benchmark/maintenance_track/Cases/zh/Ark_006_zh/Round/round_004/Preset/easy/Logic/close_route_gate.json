@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_route_gate",
+  "name": "关闭一道通路闸门",
+  "description": "只关闭指定Connection，不改变其他道路。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "gate": {
+      "value_type": "connection_ref",
+      "nullable": false,
+      "description": "被关闭的通路闸门"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$gate",
+    "path": "state.enterable",
+    "value": false
+  }
+}

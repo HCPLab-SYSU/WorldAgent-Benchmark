@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "The persons declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Person",
+  "properties": {
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "activity": {
+      "description": "Current actual work state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

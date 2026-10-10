@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Test and power-switching room of the southern power area",
+  "id": "power_room",
+  "kind": "graph",
+  "name": "Power Room",
+  "parent_id": "relay_yard",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

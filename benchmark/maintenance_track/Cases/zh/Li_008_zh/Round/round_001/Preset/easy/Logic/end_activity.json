@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_activity",
+  "name": "结束已经完成的现场作业",
+  "description": "结束已经完成的现场作业；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.activity",
+    "value": "空闲"
+  },
+  "asset_path": null
+}

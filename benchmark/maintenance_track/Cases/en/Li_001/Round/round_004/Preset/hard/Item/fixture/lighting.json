@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Lane lighting; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "lighting",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Lane lighting",
+  "properties": {
+    "category": "fixture",
+    "name": "Lane lighting"
+  },
+  "state": {
+    "status": "out of service"
+  },
+  "type": "item_instance"
+}

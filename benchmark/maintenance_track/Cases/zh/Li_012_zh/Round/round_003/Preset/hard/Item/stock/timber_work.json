@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "timber_work",
+  "item_type_id": "stock",
+  "name": "领用木料批",
+  "description": "领用木料批；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "领用木料批"
+  },
+  "state": {
+    "quantity": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "material_yard"
+  },
+  "asset_path": "Assets/objects/Li/crate.json"
+}

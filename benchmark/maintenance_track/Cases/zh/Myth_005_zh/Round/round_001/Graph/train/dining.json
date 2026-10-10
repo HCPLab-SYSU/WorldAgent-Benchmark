@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dining",
+  "parent_id": "train",
+  "name": "餐车",
+  "description": "中央等候区与末轮交接柜、交接簿所在",
+  "q": 8,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

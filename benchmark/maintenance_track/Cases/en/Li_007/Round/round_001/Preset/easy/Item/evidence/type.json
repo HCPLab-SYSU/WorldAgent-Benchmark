@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "evidence type in the Moorlight Manor case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "evidence",
+  "kind": "item",
+  "name": "evidence",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "cataloged": {
+      "description": "current state of cataloged ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "inspection and observation record of the evidence",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "whether this record is sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

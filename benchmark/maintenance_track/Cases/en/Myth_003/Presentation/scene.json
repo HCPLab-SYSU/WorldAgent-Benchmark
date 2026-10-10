@@ -1,0 +1,191 @@
+{
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "administrator": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A008",
+          "description": "Administrator Mo Cen"
+        },
+        "board": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A014",
+          "description": "Case board"
+        },
+        "collator": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A007",
+          "description": "Collator Gao Yuan"
+        },
+        "custodian": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A005",
+          "description": "Custodian Su He"
+        },
+        "detective": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A004",
+          "description": "Detective Lin Cheng"
+        },
+        "disputed": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A009",
+          "description": "The impounded disputed page that remains one and the same entity"
+        },
+        "people": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A001",
+          "description": "Person category"
+        },
+        "receipt": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A011",
+          "description": "Independent intake receipt"
+        },
+        "records": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A002",
+          "description": "Evidence carrier category"
+        },
+        "red_folder": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A010",
+          "description": "Red folder impounded at 18:20"
+        },
+        "registrar": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A006",
+          "description": "Registrar Wen Zhi"
+        },
+        "tracing": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A012",
+          "description": "Directional working tracing carrier"
+        },
+        "transcript": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A013",
+          "description": "Textual working transcript carrier"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "devices": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A003",
+          "description": "Independent instruments and cabinets category"
+        },
+        "lamp": {
+          "asset_path": "Assets/objects/Myth/lamp.json",
+          "availability_id": "A024",
+          "description": "Transmitted-light lamp"
+        },
+        "paper_sample": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A027",
+          "description": "Paper-mill grain sample page"
+        },
+        "photograph": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A026",
+          "description": "18:00 contact photograph"
+        },
+        "viewer": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A025",
+          "description": "Independent film viewer"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "courier": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A033",
+          "description": "Courier Ye Song"
+        },
+        "furnace_stub": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A034",
+          "description": "Tang Yi's original furnace-side stub"
+        },
+        "gate_receipt": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A035",
+          "description": "Ye Song's original gatehouse receipt"
+        },
+        "restorer": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A032",
+          "description": "Restorer Tang Yi"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "calibration": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A039",
+          "description": "Time-calibration and independent gatehouse sign-off record folder"
+        },
+        "film": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A041",
+          "description": "Main-gate continuous footage carrier"
+        },
+        "furnace_log": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A040",
+          "description": "Independent furnace-side continuous monitoring log"
+        },
+        "key_register": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A038",
+          "description": "Independent key register"
+        },
+        "rear_seal": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A042",
+          "description": "Original seal fixed on the duty-room side of the inner room rear door"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "catalogue": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A047",
+          "description": "Old catalogue folder"
+        },
+        "folded_page": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A048",
+          "description": "Catalogue-folder folded sheet"
+        },
+        "scrap_bag": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A049",
+          "description": "Independent waste-paper sealing bag"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "cabinet": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A053",
+          "description": "Secure storage room compartmented filing cabinet"
+        },
+        "summary": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A054",
+          "description": "Independent public summary sheet"
+        }
+      }
+    }
+  },
+  "title": "The Inverted Watermark of the Rainy Night Archive"
+}

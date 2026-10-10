@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "curfew_board",
+  "item_type_id": "fixture",
+  "name": "现行宵禁告示设施",
+  "description": "现行码头宵禁设施；只改变本次现行时辰，不改变当夜街栅历史原录；具体新时辰不限定，但必须不同旧值",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "现行宵禁告示设施",
+    "capacity": null
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": "原定宵禁时辰"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gate_house"
+  }
+}

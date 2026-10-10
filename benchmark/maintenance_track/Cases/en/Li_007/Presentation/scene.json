@@ -1,0 +1,287 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "the butler of Moorlight Manor"
+        },
+        "case_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "the single register book in which the detective records the case conclusions"
+        },
+        "detective": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A014",
+          "description": "the detective invited by the earl to investigate the theft"
+        },
+        "duty_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "Gatekeeper Night Duty Log"
+        },
+        "earl": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A015",
+          "description": "the master of Moorlight Manor"
+        },
+        "earl_briefing": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A027",
+          "description": "record of conclusions reported to the old earl"
+        },
+        "evidence_locker": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "the evidence locker set up in the study gallery"
+        },
+        "gardener": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A018",
+          "description": "the gardener of Moorlight Manor"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A019",
+          "description": "the gatekeeper of Moorlight Manor"
+        },
+        "jewel_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A021",
+          "description": "the jewel box in the study that holds the heirloom pocket watch"
+        },
+        "key_ring": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A022",
+          "description": "the study key ring, including the spare key"
+        },
+        "mud_cast": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "the mud cast lifted from the study windowsill"
+        },
+        "nephew": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A017",
+          "description": "the earl's nephew"
+        },
+        "pawn_ticket": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A025",
+          "description": "the half pawn ticket seized outside the nephew's window"
+        },
+        "type_case_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Type case_register; a standalone kind for the original case register, with Type identity case_register; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_duty_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A036",
+          "description": "Type duty_log; a standalone kind for the gatekeeper night duty log, with Type identity duty_log; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_earl_briefing": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A035",
+          "description": "Type earl_briefing; a standalone kind for the earl's briefing record, with Type identity earl_briefing; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A029",
+          "description": "Type evidence; the evidence kind, with Type identity evidence; expresses name, content, cataloged, sealed and a required holder; figure records, lodging notes and inspection casts still count as this kind of physical evidence"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A031",
+          "description": "Type fixture; the fixture kind, with Type identity fixture; expresses name, status, sealed and a cell holder"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A028",
+          "description": "Type person; the person kind, with Type identity person; expresses identity, holder location, knowledge, watching, restrained, summoned, ambush and ready states"
+        },
+        "watchman": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A020",
+          "description": "the night watchman on the night of the crime"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "cellar_lock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A056",
+          "description": "Cellar Lock"
+        },
+        "cellar_store": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A054",
+          "description": "Store-Room Lock"
+        },
+        "estate_openings": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A050",
+          "description": "Study Door and Window Lock"
+        },
+        "footprint_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A053",
+          "description": "Footprint Tracking Register"
+        },
+        "garden_cast": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A048",
+          "description": "the second set of mud casts lifted again on the garden lane"
+        },
+        "inquiry_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Letter of Inquiry into the Nephew's Whereabouts"
+        },
+        "key_wear_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A052",
+          "description": "Key Wear Inspection Record"
+        },
+        "side_gate_latch": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A055",
+          "description": "Gatehouse Side-Gate Lock and Latch"
+        },
+        "type_inquiry_letter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A057",
+          "description": "Type inquiry_letter; a standalone kind for the inn inquiry letter, with Type identity inquiry_letter; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_watchman_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A058",
+          "description": "Type watchman_statement; a standalone kind for the night watchman's supplementary statement, with Type identity watchman_statement; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "watchman_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A049",
+          "description": "record of the night watchman's supplementary statement"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "brass_token": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A080",
+          "description": "the gatehouse brass key tag dropped by the shadowy figure as it fled"
+        },
+        "fence": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A075",
+          "description": "the fence at the gambling den"
+        },
+        "figure_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A079",
+          "description": "the figure record taken by the night watch over the silver chamber"
+        },
+        "inn_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A081",
+          "description": "the town inn lodging note submitted by the nephew, which is forged"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A076",
+          "description": "the innkeeper of the town inn"
+        },
+        "patrol": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A077",
+          "description": "the manor patrol"
+        },
+        "pawnbroker": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A074",
+          "description": "the pawnbroker of the Ashford Town pawn shop"
+        },
+        "silver_room": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A082",
+          "description": "the room in the manor where the silverware is kept"
+        },
+        "silver_set": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A078",
+          "description": "the manor's silverware"
+        },
+        "type_valuable": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A060",
+          "description": "Type valuable; the valuables kind, with Type identity valuable; expresses name, verified, sealed and holder; the pocket watch, money purse and silverware belong to this kind"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "bribe_purse": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A095",
+          "description": "the bribe purse found in the gatekeeper's quarters"
+        },
+        "gatekeeper_trail_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "Gatekeeper Trail and Travel Record"
+        },
+        "house_search_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A096",
+          "description": "Gatekeeper Quarters Search Record"
+        },
+        "pocket_watch": {
+          "asset_path": "Assets/objects/Li/watch.json",
+          "availability_id": "A087",
+          "description": "the heirloom pocket watch actually held by the fence"
+        },
+        "stakeout_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A097",
+          "description": "Gambling-Den Stakeout Record"
+        },
+        "type_gatekeeper_trail_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A103",
+          "description": "Type gatekeeper_trail_record; a standalone kind for the gatekeeper trail and travel record, with Type identity gatekeeper_trail_record; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_house_search_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A101",
+          "description": "Type house_search_record; a standalone kind for the quarters search record, with Type identity house_search_record; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        },
+        "type_stakeout_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A102",
+          "description": "Type stakeout_record; a standalone kind for the gambling-den stakeout record, with Type identity stakeout_record; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "case_file": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A114",
+          "description": "the case file recording the close of the case"
+        },
+        "type_case_file": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A118",
+          "description": "Type case_file; a standalone kind for the case-closing file, with Type identity case_file; properties.name, state.content and state.sealed, holder required, and it may be located in a cell, person or fixture; do not use a general case-record kind to cover another standalone Type"
+        }
+      }
+    }
+  },
+  "title": "Moorlight Manor"
+}

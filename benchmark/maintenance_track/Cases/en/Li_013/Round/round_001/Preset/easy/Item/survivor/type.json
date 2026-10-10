@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Li/winter_explorer.json",
+  "description": "survivor of the same identity; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party",
+      "person",
+      "litter_type",
+      "aircraft_type"
+    ],
+    "mode": "required"
+  },
+  "id": "survivor",
+  "kind": "item",
+  "name": "survivor of the same identity",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "condition": {
+      "description": "Actual injury condition and treatment state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "found": {
+      "description": "Actually found",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "warm": {
+      "description": "Warming treatment completed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

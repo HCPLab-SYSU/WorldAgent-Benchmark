@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Store the sealed manual in the local archive slot; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "archive_manual",
+  "kind": "logic",
+  "name": "Store the sealed manual in the local archive slot",
+  "trigger_inputs": {
+    "destination": {
+      "description": "actual state of destination ",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

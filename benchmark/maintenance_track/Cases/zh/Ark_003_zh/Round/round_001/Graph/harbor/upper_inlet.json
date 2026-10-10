@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upper_inlet",
+  "parent_id": "harbor",
+  "name": "上游回水湾",
+  "description": "西闸来水渠的尽端水域，不与外湾连通",
+  "q": 0,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

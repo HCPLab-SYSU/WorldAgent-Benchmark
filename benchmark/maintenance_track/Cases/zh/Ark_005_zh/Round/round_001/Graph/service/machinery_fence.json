@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "machinery_fence",
+  "parent_id": "service",
+  "name": "管井封护带",
+  "description": "机房南侧不可穿过的管井围护",
+  "q": 2,
+  "r": 4,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

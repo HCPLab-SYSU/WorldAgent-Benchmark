@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Fodder Team's Fodder Pack; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "fodder_team",
+    "kind": "item"
+  },
+  "id": "fodder_pack",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Fodder Team's Fodder Pack",
+  "properties": {
+    "capacity": 60,
+    "name": "Fodder Team's Fodder Pack"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

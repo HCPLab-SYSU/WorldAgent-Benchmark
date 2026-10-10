@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "service courtyard between the inn and the gambling den",
+  "id": "shop_court",
+  "kind": "graph",
+  "name": "Shop Court",
+  "parent_id": "ashford_town",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

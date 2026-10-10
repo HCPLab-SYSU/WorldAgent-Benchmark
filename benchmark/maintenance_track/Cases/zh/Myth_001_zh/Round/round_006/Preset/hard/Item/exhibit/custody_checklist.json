@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "custody_checklist",
+  "item_type_id": "exhibit",
+  "name": "归库前证物清点单",
+  "description": "柜台上供陶宁签署的独立证物清点单，初始尚未签署；与实际入柜时登记接收的保管簿分开，清点不表示原件已经归库。",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {"source": "本次调查收尾使用的空白清点单，不是接收保管簿或既有封存证据"},
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "image": null,
+    "sealed": false,
+    "published": false
+  },
+  "holder": {"kind": "second_level_graph", "id": "desk"}
+}

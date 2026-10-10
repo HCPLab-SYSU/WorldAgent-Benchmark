@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "basin",
+  "name": "闸室水体",
+  "description": "闸室潮尺读数和内外水位平衡确认",
+  "asset_path": "Assets/objects/Ark/harbor_basin.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    },
+    "outer_level": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "外湾潮尺基准，米"
+    }
+  },
+  "state": {
+    "water_level": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "闸室实际水位，米"
+    },
+    "equalized": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已确认内外水位平衡"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

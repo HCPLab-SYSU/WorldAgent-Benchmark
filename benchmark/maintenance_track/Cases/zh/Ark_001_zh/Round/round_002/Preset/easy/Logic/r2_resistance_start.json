@@ -1,0 +1,21 @@
+{
+  "description": "整合残部开始在当前所在街巷抵抗清剿，写入当前抵抗姿态。",
+  "id": "r2_resistance_start",
+  "kind": "logic",
+  "name": "街巷抵抗开始",
+  "trigger_inputs": {
+    "force": {
+      "description": "抵抗的整合残部",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$force",
+    "target_kind": "item",
+    "value": "resisting"
+  },
+  "asset_path": null
+}

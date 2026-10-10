@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_gate",
+  "parent_id": "moor_estate",
+  "name": "门房侧门",
+  "description": "侧墙夜间出入口，内外均可开闩",
+  "q": -2,
+  "r": 3,
+  "terrain": "gatehouse",
+  "tags": [
+    "night_access"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

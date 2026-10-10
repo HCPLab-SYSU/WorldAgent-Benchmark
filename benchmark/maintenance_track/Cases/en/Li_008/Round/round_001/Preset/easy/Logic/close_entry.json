@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually close one entrance connection outside the corresponding door; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "close_entry",
+  "kind": "logic",
+  "name": "Actually close one entrance connection outside the corresponding door",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "entry": {
+      "description": "The unique entrance connection at the door outside which this action occurs",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$entry",
+    "target_kind": "connection",
+    "value": false
+  }
+}

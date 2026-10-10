@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "参谋使用的内部办公空间，不新增判断结果。",
+  "id": "tower_staff_office",
+  "kind": "graph",
+  "name": "参谋工作间",
+  "parent_id": "tower_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

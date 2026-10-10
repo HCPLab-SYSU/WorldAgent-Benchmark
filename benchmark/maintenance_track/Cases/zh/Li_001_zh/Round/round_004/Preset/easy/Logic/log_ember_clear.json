@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把余火清剿结论写入记录；单项写入 state.content",
+  "id": "log_ember_clear",
+  "kind": "logic",
+  "name": "登记余火清剿",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dining_ante",
+  "parent_id": "quiet_wing",
+  "name": "餐厅门厅",
+  "description": "与书房前廊分开的隔声入口",
+  "q": 0,
+  "r": 1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

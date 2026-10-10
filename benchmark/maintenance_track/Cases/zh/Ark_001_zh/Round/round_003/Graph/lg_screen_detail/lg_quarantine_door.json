@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "两名警员看守、张贴消毒流程的位置，邻接筛查点。",
+  "id": "lg_quarantine_door",
+  "kind": "graph",
+  "name": "旧货仓隔离区门口",
+  "parent_id": "lg_screen_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

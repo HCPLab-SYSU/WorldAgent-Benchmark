@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "air_vent_alcove_entry": {
+      "a_id": "air_vent",
+      "b_id": "alcove_entry",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "air_vent_alcove_entry",
+      "name": "air_vent to alcove_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "air_vent_rubble_gap": {
+      "a_id": "air_vent",
+      "b_id": "rubble_gap",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "air_vent_rubble_gap",
+      "name": "air_vent to rubble_gap",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vent_lane_air_vent": {
+      "a_id": "vent_lane",
+      "b_id": "air_vent",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "vent_lane_air_vent",
+      "name": "vent_lane to air_vent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_ledge_vent_lane": {
+      "a_id": "west_ledge",
+      "b_id": "vent_lane",
+      "description": "Real adjacent cave passage; the destination cell is inaccessible while it is sealed",
+      "form": "path",
+      "id": "west_ledge_vent_lane",
+      "name": "west_ledge to vent_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "echo_cave_graph",
+  "type": "graph_connections"
+}

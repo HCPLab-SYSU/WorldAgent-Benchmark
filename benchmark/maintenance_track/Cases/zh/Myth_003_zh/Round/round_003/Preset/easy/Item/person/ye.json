@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ye",
+  "item_type_id": "person",
+  "name": "叶松",
+  "description": "递件人，在东校勘室候询，尚未完成独立供述",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east"
+  }
+}

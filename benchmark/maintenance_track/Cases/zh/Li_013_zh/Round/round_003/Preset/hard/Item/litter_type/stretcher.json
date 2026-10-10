@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "stretcher",
+  "item_type_id": "litter_type",
+  "name": "伤员甲担架",
+  "description": "伤员甲担架；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "伤员甲担架"
+  },
+  "state": {},
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/stretcher.json"
+}

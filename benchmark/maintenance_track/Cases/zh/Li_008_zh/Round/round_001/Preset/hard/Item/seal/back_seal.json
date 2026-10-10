@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "back_seal",
+  "item_type_id": "seal",
+  "name": "后门原封条",
+  "description": "后门原封条；对应入口连接 back_search_entry，初始尚未贴封",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "后门原封条",
+    "door": "back_gate"
+  },
+  "state": {
+    "phase": "未贴"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "back_gate"
+  }
+}

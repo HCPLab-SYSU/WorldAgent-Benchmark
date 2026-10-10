@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_reinforce_arrival",
+  "name": "登记增援到位",
+  "description": "记录已抵达巷口的增援队伍，不代替实际沿路移动",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收本次登记的册簿"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "包含既有有效记录及本次新增事实的登记内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

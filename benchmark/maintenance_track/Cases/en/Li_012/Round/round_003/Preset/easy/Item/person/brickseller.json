@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "brick merchant; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "brick_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "brickseller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "brick merchant",
+  "properties": {
+    "name": "brick merchant"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "carryable equipment; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party",
+      "person",
+      "survivor"
+    ],
+    "mode": "required"
+  },
+  "id": "gear",
+  "kind": "item",
+  "name": "carryable equipment",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "Current equipment assembly/storage phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "quantity": {
+      "description": "Number of pieces in this standalone equipment pack",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

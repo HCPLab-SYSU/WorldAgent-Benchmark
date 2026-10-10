@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the alcove branch entrance",
+  "id": "alcove_entry",
+  "kind": "graph",
+  "name": "Alcove Branch Entrance",
+  "parent_id": "echo_cave",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

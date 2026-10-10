@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "vein_source",
+  "item_type_id": "water_tank",
+  "name": "有限可汲水脉",
+  "description": "有限可汲水脉；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "有限可汲水脉",
+    "site": "有限可汲水脉",
+    "capacity": 20
+  },
+  "state": {
+    "status": "undiscovered",
+    "stock": 20,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vein_bend"
+  }
+}

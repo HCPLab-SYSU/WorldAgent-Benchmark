@@ -1,0 +1,26 @@
+{
+  "description": "装甲车炮手实际调整车载火炮的射界，瞄准指定两栋危楼楼顶；本次只写瞄准目标，不轰击、不使狙击火力停止。",
+  "id": "r2_aim_gun",
+  "kind": "logic",
+  "name": "炮手调整危楼射界",
+  "trigger_inputs": {
+    "gun": {
+      "description": "实际调整的车载火炮",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "roofs": {
+      "description": "本次实际瞄准的危楼楼顶",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.aimed_roofs",
+    "target_id": "$gun",
+    "target_kind": "item",
+    "value": "$roofs"
+  },
+  "asset_path": null
+}

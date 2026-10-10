@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "placement spot for the two boxes before they enter the twin-scale room",
+  "id": "scale_prep",
+  "kind": "graph",
+  "name": "inspection preparation bench",
+  "parent_id": "inquiry",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

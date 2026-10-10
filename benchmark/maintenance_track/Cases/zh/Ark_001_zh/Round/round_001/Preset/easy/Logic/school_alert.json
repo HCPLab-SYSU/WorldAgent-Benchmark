@@ -1,0 +1,21 @@
+{
+  "description": "校长启用学校紧急频率联络前哨，本操作只建立实际通信接通状态；不声称锁门已由电台写入完成。",
+  "id": "school_alert",
+  "kind": "logic",
+  "name": "学校电台紧急联络",
+  "trigger_inputs": {
+    "radio": {
+      "description": "学校联络电台",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

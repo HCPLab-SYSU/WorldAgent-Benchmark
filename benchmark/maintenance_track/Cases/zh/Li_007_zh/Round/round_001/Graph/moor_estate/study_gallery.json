@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "study_gallery",
+  "parent_id": "moor_estate",
+  "name": "书房外廊",
+  "description": "主楼内独立走廊，证物柜固定于此",
+  "q": 1,
+  "r": 0,
+  "terrain": "indoor",
+  "tags": [
+    "corridor"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

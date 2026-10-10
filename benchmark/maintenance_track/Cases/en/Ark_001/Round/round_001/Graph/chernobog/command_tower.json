@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "The core building complex for city command and communications.",
+  "id": "command_tower",
+  "kind": "graph",
+  "name": "Control Tower",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "civic",
+  "type": "second_level_graph_meta"
+}

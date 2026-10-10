@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "工业机组向城市设施提供的电力状态",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "power_grid",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "切城供电网络",
+  "properties": {
+    "name": "切城供电网络",
+    "purpose": "工业机组向城市设施提供的电力状态"
+  },
+  "state": {
+    "operational": true,
+    "status": "stable"
+  },
+  "type": "item_instance"
+}

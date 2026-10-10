@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "camp snow wall; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "wall_site",
+    "kind": "second_level_graph"
+  },
+  "id": "snow_wall",
+  "item_type_id": "work",
+  "kind": "item",
+  "name": "camp snow wall",
+  "properties": {
+    "name": "camp snow wall"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

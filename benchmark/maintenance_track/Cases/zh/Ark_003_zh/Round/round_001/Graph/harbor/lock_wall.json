@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lock_wall",
+  "parent_id": "harbor",
+  "name": "闸室南墙",
+  "description": "闸室与岸路之间的连续挡水墙，无穿墙通道",
+  "q": 0,
+  "r": 1,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

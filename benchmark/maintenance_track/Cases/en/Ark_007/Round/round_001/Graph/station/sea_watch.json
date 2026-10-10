@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Observation clearing below the Tower where people may stay; not used for archive storage",
+  "id": "sea_watch",
+  "kind": "graph",
+  "name": "Sea-Watch Deck",
+  "parent_id": "station",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

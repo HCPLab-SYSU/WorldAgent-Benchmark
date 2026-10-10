@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Front door original seal; corresponds to entrance connection front_search_entry, not yet applied initially",
+  "holder": {
+    "id": "seal_door",
+    "kind": "second_level_graph"
+  },
+  "id": "seal_strip",
+  "item_type_id": "seal",
+  "kind": "item",
+  "name": "Front Door Original Seal",
+  "properties": {
+    "door": "seal_door",
+    "name": "Front Door Original Seal"
+  },
+  "state": {
+    "phase": "not_sealed"
+  },
+  "type": "item_instance"
+}

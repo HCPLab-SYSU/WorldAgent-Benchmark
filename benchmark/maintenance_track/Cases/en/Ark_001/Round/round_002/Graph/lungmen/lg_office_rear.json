@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "The street behind the eastern public buildings.",
+  "id": "lg_office_rear",
+  "kind": "graph",
+  "name": "Public Service Back Street",
+  "parent_id": "lungmen",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

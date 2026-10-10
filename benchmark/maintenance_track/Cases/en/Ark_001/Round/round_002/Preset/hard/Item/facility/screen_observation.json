@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "a spot inside the screening point available for isolation observation of positive cases, with no one inside yet",
+  "holder": {
+    "id": "lg_isolation_room",
+    "kind": "second_level_graph"
+  },
+  "id": "screen_observation",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "screening point isolation observation area",
+  "properties": {
+    "name": "screening point isolation observation area",
+    "purpose": "isolation observation"
+  },
+  "state": {
+    "operational": true,
+    "status": "available"
+  },
+  "type": "item_instance"
+}

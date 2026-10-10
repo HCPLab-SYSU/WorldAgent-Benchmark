@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Sound the closure bell and set the harbor navigation state to closed",
+  "id": "announce_closure",
+  "kind": "logic",
+  "name": "Sound the closure bell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Harbor radio terminal",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.navigation",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "closed"
+  }
+}

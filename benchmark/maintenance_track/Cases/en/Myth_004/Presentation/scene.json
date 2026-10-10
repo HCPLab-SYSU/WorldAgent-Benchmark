@@ -1,0 +1,182 @@
+{
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "bridge": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A011",
+          "description": "Bridge-clasp sample box"
+        },
+        "case_board": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A018",
+          "description": "Case board that records the boundary, the attribution and the correction handover"
+        },
+        "certificate": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A017",
+          "description": "Manufacturer classification certificate"
+        },
+        "colour_examiner": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A007",
+          "description": "Colour examiner Chen Yan"
+        },
+        "curator": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A004",
+          "description": "Curator An Ning, who keeps guarding the four boxes"
+        },
+        "detective": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A005",
+          "description": "Detective Qi Xu"
+        },
+        "leaf": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A012",
+          "description": "Leaf-clasp sample box"
+        },
+        "moon": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A010",
+          "description": "Moon-clasp sample box"
+        },
+        "old_bridge": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A015",
+          "description": "Bridge-box original inserted card"
+        },
+        "old_leaf": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A016",
+          "description": "Leaf-box original inserted card"
+        },
+        "old_moon": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A014",
+          "description": "Moon-box original inserted card"
+        },
+        "old_star": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A013",
+          "description": "Star-box original inserted card"
+        },
+        "optical_examiner": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A006",
+          "description": "Light apprentice Bai Ke"
+        },
+        "people": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A001",
+          "description": "Independent person category"
+        },
+        "recorder": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A008",
+          "description": "Recorder Ding Xi"
+        },
+        "records": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A002",
+          "description": "Independent evidence carrier category"
+        },
+        "star": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A009",
+          "description": "Star-clasp sample box"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "devices": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A003",
+          "description": "Independent illumination examination device category"
+        },
+        "north_pattern_report": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A029",
+          "description": "Bai Ke's independent north-frame transmission report sheet"
+        },
+        "north_transmission": {
+          "asset_path": "Assets/objects/Myth/lamp.json",
+          "availability_id": "A027",
+          "description": "North transmission frame"
+        },
+        "south_pattern_report": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A030",
+          "description": "Chen Yan's independent south-frame transmission report sheet"
+        },
+        "south_transmission": {
+          "asset_path": "Assets/objects/Myth/lamp.json",
+          "availability_id": "A028",
+          "description": "South transmission frame"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "north_cold": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A035",
+          "description": "North cold-light instrument"
+        },
+        "north_colour_report": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A037",
+          "description": "Chen Yan's independent north-station cold-light report sheet"
+        },
+        "south_cold": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A036",
+          "description": "South cold-light instrument"
+        },
+        "south_colour_report": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A038",
+          "description": "Bai Ke's independent south-station cold-light report sheet"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "new_bridge": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A042",
+          "description": "Bridge new card"
+        },
+        "new_leaf": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A043",
+          "description": "Leaf new card"
+        },
+        "new_moon": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A041",
+          "description": "Moon new card"
+        },
+        "new_star": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A040",
+          "description": "Star new card"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "evidence_folder": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A047",
+          "description": "Evidence folder that stores the four original cards"
+        }
+      }
+    }
+  },
+  "title": "The Four Sample Boxes of the Glass Courtyard"
+}

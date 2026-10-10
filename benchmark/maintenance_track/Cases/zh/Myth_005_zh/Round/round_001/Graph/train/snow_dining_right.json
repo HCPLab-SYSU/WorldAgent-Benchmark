@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_dining_right",
+  "parent_id": "train",
+  "name": "餐车右侧积雪",
+  "description": "食品间外车壁不可穿越",
+  "q": 9,
+  "r": 2,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

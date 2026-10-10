@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "forecourt",
+  "parent_id": "refuge",
+  "name": "接收外院",
+  "description": "避风接收区的备用人员集散空间",
+  "q": -2,
+  "r": 2,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

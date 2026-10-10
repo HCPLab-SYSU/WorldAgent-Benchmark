@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Spoil Yard (capacity 20 carts)",
+  "holder": {
+    "id": "spoil_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "spoil_area",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Spoil Yard",
+  "properties": {
+    "category": "site",
+    "name": "Spoil Yard"
+  },
+  "state": {
+    "capacity": 20,
+    "cycle_advance": null,
+    "registered_count": 0,
+    "status": "available"
+  },
+  "type": "item_instance"
+}

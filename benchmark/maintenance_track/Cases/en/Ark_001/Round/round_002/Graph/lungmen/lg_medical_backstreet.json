@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "The east-side street between the Lungmen Guard Department and the liaison office.",
+  "id": "lg_medical_backstreet",
+  "kind": "graph",
+  "name": "Street East of the Liaison Office",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

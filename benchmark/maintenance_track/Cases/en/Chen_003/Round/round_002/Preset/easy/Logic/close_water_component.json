@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Close the main valve after the contamination source is confirmed; single-field write to state.closed",
+  "id": "close_water_component",
+  "kind": "logic",
+  "name": "Close the main valve after the contamination source is confirmed",
+  "trigger_inputs": {
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "valve": {
+      "description": "the valve provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.closed",
+    "target_id": "$valve",
+    "target_kind": "item",
+    "value": true
+  }
+}

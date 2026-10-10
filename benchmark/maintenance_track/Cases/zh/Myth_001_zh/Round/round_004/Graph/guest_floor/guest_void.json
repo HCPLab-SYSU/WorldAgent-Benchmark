@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guest_void",
+  "parent_id": "guest_floor",
+  "name": "楼梯井护栏",
+  "description": "梯顶旁空井，不是可站立地板",
+  "q": -1,
+  "r": 1,
+  "terrain": "void",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/void.json"
+}

@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "freight-lift convergence point, straight transfer corridor and a physically bounded storage area; cell size 1.6 m",
+  "id": "scenery",
+  "kind": "graph",
+  "name": "old scenery storage area",
+  "parent_id": "double_stage",
+  "second_level_graph_ids": [
+    "freight_entry",
+    "freight",
+    "store_entry",
+    "store",
+    "maintenance_landing",
+    "freight_wall",
+    "rack_lane",
+    "east_stack",
+    "packing",
+    "fire_wall",
+    "rack_south",
+    "outer_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

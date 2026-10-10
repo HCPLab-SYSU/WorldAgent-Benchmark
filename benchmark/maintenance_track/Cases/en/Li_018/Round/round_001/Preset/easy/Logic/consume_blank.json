@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Reduce only the amount of the actual source object of this action; when the first two pieces are drawn one at a time at the material yard it deducts unused stock, and batch cutting deducts issued batch material. It changes no holder, returns no material, adds no quantity to another object, and changes no workpiece stage",
+  "id": "consume_blank",
+  "kind": "logic",
+  "name": "Source reduction for issuing or cutting one piece of stock",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

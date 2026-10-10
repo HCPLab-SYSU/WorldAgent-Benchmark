@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_medicine.json",
+  "description": "an unused burn medicine in the warehouse",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "burn_medicine",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "burn medicine",
+  "properties": {
+    "purpose": "an unused burn medicine in the warehouse"
+  },
+  "state": {
+    "consumed": false,
+    "sealed": true
+  },
+  "type": "item_instance"
+}

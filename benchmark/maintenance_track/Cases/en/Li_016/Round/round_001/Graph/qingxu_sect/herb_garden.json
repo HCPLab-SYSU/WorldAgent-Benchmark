@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/grass.json",
+  "description": "place of herb weighing, the herb store, and the reward money box",
+  "id": "herb_garden",
+  "kind": "graph",
+  "name": "Herb Garden",
+  "parent_id": "qingxu_sect",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "北门守备官",
+  "holder": {
+    "id": "north_cover",
+    "kind": "second_level_graph"
+  },
+  "id": "gate_commander",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "北门守备官",
+  "properties": {
+    "name": "守备官",
+    "role": "军警"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

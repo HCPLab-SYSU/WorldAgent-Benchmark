@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medic",
+  "item_type_id": "person",
+  "name": "岑灯",
+  "description": "随队医护，从陆路到医院",
+  "asset_path": "Assets/objects/Ark/harbor_medic.json",
+  "properties": {
+    "role": "随队医护，从陆路到医院",
+    "wristband": null,
+    "medical_record": null
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shelter"
+  }
+}

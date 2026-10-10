@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "控制室周围的附属机房，不改变控制室供电状态。",
+  "id": "industry_service_annex",
+  "kind": "graph",
+  "name": "控制区附属机房",
+  "parent_id": "industrial_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

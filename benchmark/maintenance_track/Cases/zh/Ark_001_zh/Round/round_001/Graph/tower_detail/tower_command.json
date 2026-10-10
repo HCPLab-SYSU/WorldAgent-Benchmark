@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "发布命令、接收报告、比对情报与召开会议的位置。",
+  "id": "tower_command",
+  "kind": "graph",
+  "name": "指挥与会议室",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "command",
+  "type": "second_level_graph_meta"
+}

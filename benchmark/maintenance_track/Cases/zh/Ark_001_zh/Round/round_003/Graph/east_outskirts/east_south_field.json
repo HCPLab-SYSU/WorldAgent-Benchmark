@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "南侧农田环境，不新增搜查发现。",
+  "id": "east_south_field",
+  "kind": "graph",
+  "name": "南部废弃田块",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

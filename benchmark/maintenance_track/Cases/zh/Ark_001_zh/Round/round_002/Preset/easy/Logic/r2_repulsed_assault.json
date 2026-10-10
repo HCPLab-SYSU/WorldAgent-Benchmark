@@ -1,0 +1,31 @@
+{
+  "description": "记录军警步兵一次真实通过尝试受到交叉火力压制并回撤后的累计次数。实际前進与回撤还须有相应holder变化；本次计数写入不能替代移动。attempt_number必须与此前实际尝试相符，不能用一次触发冒充两次尝试。",
+  "id": "r2_repulsed_assault",
+  "kind": "logic",
+  "name": "通过尝试被压制回撤",
+  "trigger_inputs": {
+    "attempt_number": {
+      "description": "完成本次后累计真实尝试次数",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "infantry": {
+      "description": "尝试通过的步兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "snipers": {
+      "description": "造成压制的狙击力量",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.attempts",
+    "target_id": "$infantry",
+    "target_kind": "item",
+    "value": "$attempt_number"
+  },
+  "asset_path": null
+}

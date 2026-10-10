@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "仰拱浇筑作业段",
+  "holder": {
+    "id": "invert_arc",
+    "kind": "second_level_graph"
+  },
+  "id": "invert_arc_work",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "仰拱段",
+  "properties": {
+    "category": "fixture",
+    "name": "仰拱段"
+  },
+  "state": {
+    "status": "未开工"
+  },
+  "type": "item_instance"
+}

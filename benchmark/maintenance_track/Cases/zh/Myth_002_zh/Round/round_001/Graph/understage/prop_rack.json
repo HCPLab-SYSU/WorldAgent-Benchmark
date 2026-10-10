@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "prop_rack",
+  "parent_id": "understage",
+  "name": "固定景架",
+  "description": "沿后送路设置的固定阻挡，台车不能穿架抄近路",
+  "q": 1,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

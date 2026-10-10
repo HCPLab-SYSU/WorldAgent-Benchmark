@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "mount_stretcher",
+  "name": "伤员安置上对应担架",
+  "description": "伤员与空担架同地且本名伤员处置已完成才安置，一副只载一人",
+  "asset_path": null,
+  "trigger_inputs": {
+    "entity": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次载入的人员/担架/货物"
+    },
+    "container": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "与对象同地且可用的对应承载容器"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$entity",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$container"
+    }
+  }
+}

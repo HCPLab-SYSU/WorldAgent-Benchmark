@@ -1,0 +1,15 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "locker",
+  "name": "固定收存柜",
+  "description": "固定位置的独立收存柜",
+  "asset_path": "Assets/objects/Ark/greenhouse_locker.json",
+  "properties": {},
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

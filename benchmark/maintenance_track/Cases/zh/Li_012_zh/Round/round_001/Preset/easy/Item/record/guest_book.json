@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guest_book",
+  "item_type_id": "record",
+  "name": "床位分配簿",
+  "description": "床位分配簿；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "床位分配簿"
+  },
+  "state": {
+    "content": "未登记",
+    "sealed": false
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Wash the existing rune crystal; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "wash_crystal",
+  "kind": "logic",
+  "name": "Wash the existing rune crystal",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.washed",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

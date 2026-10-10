@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "capacitor",
+  "item_type_id": "cargo",
+  "name": "替换电容",
+  "description": "库房唯一合规格的替换电容",
+  "asset_path": "Assets/objects/Ark/relay_station_component.json",
+  "properties": {},
+  "state": {
+    "released": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  }
+}

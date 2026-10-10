@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "common-room corridor; the physical object is located in this cell",
+  "id": "room_lane",
+  "kind": "graph",
+  "name": "common-room corridor",
+  "parent_id": "storm_inn",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "shared_start_signal",
+  "name": "发出共同开始信号",
+  "description": "经两室共用的非语音提示线路向已准备就绪的接收者发出约定开始铃；关门不阻断电铃提示，线路不传人声或证词。保留实际信号日志，不代替各室独立开启记录。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "recipients": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "收到同一信号的接收者"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "共同开始信号，不含证词内容"
+    }
+  },
+  "write": null
+}

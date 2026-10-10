@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "communicate",
+  "name": "传达一次共同口令或指令",
+  "description": "向指定接收者实际传达同一次消息，不代替接令后的行动，不产生持久写入。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "已明确的发令者；未指明时可为空"
+    },
+    "recipients": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "实际收到本次口令的人"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际传达的内容"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person begins one sustained independent archive search; this only opens the search process and does not automatically obtain specific readings",
+  "id": "begin_search",
+  "kind": "logic",
+  "name": "Begin an independent archive search",
+  "trigger_inputs": {
+    "person": {
+      "description": "The searcher",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.searching",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "Low steps on the inner side of the railing, with no other direct over-the-railing path opened.",
+  "id": "square_east_steps",
+  "kind": "graph",
+  "name": "Plaza southeast low steps",
+  "parent_id": "square_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

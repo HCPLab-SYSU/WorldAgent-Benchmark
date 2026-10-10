@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "The tide gauge and the drain/balance valve body sit in the water, while the valve handwheel is in the shore shared control room for both pumps; no one needs to enter the water to operate it",
+  "id": "chamber",
+  "kind": "graph",
+  "name": "Lock Chamber",
+  "parent_id": "harbor",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

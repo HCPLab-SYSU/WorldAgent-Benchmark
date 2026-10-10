@@ -1,0 +1,26 @@
+{
+  "description": "推进的军警击溃贫民区北侧的抵抗，使对应残部战斗状态从抵抗转为瓦解；不自动南撤。",
+  "id": "r2_north_defeated",
+  "kind": "logic",
+  "name": "清剿击溃北侧抵抗",
+  "trigger_inputs": {
+    "attacker": {
+      "description": "已推进的清剿军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "force": {
+      "description": "北侧残部",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$force",
+    "target_kind": "item",
+    "value": "defeated"
+  },
+  "asset_path": null
+}

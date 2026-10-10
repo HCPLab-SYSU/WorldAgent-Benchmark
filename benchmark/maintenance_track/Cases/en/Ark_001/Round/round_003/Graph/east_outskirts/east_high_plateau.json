@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "The barren slope at the city outskirts' forest edge; line of sight is not automatically derived from elevation.",
+  "id": "east_high_plateau",
+  "kind": "graph",
+  "name": "Northern barren slope",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

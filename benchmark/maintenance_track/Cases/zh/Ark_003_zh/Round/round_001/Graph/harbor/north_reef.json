@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_reef",
+  "parent_id": "harbor",
+  "name": "北缘暗礁",
+  "description": "不可航行的北缘水域",
+  "q": 3,
+  "r": -4,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

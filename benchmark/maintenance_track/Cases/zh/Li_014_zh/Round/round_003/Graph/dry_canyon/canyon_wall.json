@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "canyon_wall",
+  "parent_id": "dry_canyon",
+  "name": "谷内不可入崖壁",
+  "description": "谷内不可入崖壁的真实空间地块",
+  "q": 2,
+  "r": 1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

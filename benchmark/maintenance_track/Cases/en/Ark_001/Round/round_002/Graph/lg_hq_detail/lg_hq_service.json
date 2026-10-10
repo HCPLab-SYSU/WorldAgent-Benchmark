@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An internal walkway behind the briefing room and the documents counter.",
+  "id": "lg_hq_service",
+  "kind": "graph",
+  "name": "Lungmen Guard Department Logistics Corridor",
+  "parent_id": "lg_hq_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

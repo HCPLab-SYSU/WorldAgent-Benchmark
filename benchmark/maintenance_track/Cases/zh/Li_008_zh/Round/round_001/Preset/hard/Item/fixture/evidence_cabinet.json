@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_cabinet",
+  "item_type_id": "fixture",
+  "name": "证物柜",
+  "description": "证物柜；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "证物柜",
+    "capacity": 2
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "evidence_room"
+  }
+}

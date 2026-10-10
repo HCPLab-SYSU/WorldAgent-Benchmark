@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "invite",
+  "name": "向同场特定人物当面发出邀请或通知",
+  "description": "向同场特定人物当面发出邀请或通知；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际在场接收人物"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次当面传达的内容"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

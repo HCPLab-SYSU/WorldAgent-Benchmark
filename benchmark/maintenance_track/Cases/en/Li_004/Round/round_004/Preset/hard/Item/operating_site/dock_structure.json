@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/bridge.json",
+  "description": "Ford Dock Plank Bridge; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "dock_plank",
+    "kind": "second_level_graph"
+  },
+  "id": "dock_structure",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Ford Dock Plank Bridge",
+  "properties": {
+    "name": "Ford Dock Plank Bridge"
+  },
+  "state": {
+    "channel_open": null,
+    "status": "awaiting_repair"
+  },
+  "type": "item_instance"
+}

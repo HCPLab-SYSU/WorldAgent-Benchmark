@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "供实际观察、判断或收发写入的记录载体；初值尚未记录不代表事件已发生",
+  "holder": {
+    "id": "ark3_staff",
+    "kind": "item"
+  },
+  "id": "map_photo",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "地图影像档案",
+  "properties": {
+    "name": "地图影像档案",
+    "purpose": "参谋实际拍下并存档的地图照片"
+  },
+  "state": {
+    "text": "尚未记录"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The other position after switching windows in the original text; must be reached by moving via the stairway inside the tower.",
+  "id": "clock_window_b",
+  "kind": "graph",
+  "name": "clock tower another firing window",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "window",
+  "type": "second_level_graph_meta"
+}

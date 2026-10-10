@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Seal the waterproof cover for one medicine box; does not move the box",
+  "id": "seal_cargo",
+  "kind": "logic",
+  "name": "Seal the waterproof cover",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The medicine box being sealed",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.sealed",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": true
+  }
+}

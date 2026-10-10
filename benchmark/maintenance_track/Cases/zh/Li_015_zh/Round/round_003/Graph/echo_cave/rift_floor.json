@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rift_floor",
+  "parent_id": "echo_cave",
+  "name": "裂隙下方深坑",
+  "description": "裂隙下方深坑的真实地块",
+  "q": 2,
+  "r": -2,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

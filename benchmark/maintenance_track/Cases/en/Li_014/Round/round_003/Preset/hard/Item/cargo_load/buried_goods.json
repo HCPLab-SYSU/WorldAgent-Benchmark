@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Buried Goods; the same real identity as described in every Round",
+  "holder": {
+    "id": "buried_row",
+    "kind": "second_level_graph"
+  },
+  "id": "buried_goods",
+  "item_type_id": "cargo_load",
+  "kind": "item",
+  "name": "Buried Goods",
+  "properties": {
+    "count": 2,
+    "goods": "Goods",
+    "name": "Buried Goods"
+  },
+  "state": {
+    "status": "buried"
+  },
+  "type": "item_instance"
+}

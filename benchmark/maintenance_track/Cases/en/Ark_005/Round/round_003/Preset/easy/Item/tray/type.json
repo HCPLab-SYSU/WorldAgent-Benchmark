@@ -1,0 +1,31 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+  "description": "Independent substrate and seed cultivation container",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "tray",
+  "kind": "item",
+  "name": "Seedling Tray",
+  "properties": {},
+  "state": {
+    "moist": {
+      "description": "Whether the substrate is moist",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "phase": {
+      "description": "Current phase of this warm germination: idle means not started, germinating means in progress, completed means this germination has ended; taking the seedlings away does not reset this phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "planted": {
+      "description": "Whether sowing actually happened",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

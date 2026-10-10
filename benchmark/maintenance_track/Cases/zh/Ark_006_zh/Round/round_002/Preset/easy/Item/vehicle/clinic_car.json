@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clinic_car",
+  "item_type_id": "vehicle",
+  "name": "诊疗车",
+  "description": "在侧线待联挂的独立拖车，单车制动尚未检查",
+  "asset_path": "Assets/objects/Ark/rail_medical_car.json",
+  "properties": {
+    "purpose": "在侧线待联挂的独立拖车，单车制动尚未检查"
+  },
+  "state": {
+    "inspection": null,
+    "door_open": true,
+    "stairs_open": false,
+    "brakes": null,
+    "brake_checked": false,
+    "brake_test": "pending"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "siding"
+  }
+}

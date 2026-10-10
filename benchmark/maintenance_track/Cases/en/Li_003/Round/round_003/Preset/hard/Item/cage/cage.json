@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Six-Person Cage; independent identity and actual state",
+  "holder": {
+    "id": "cage_landing",
+    "kind": "second_level_graph"
+  },
+  "id": "cage",
+  "item_type_id": "cage",
+  "kind": "item",
+  "name": "Six-Person Cage",
+  "properties": {
+    "capacity": 6,
+    "category": "Six-Person Cage",
+    "name": "Six-Person Cage"
+  },
+  "state": {
+    "status": "pending commissioning"
+  },
+  "type": "item_instance"
+}

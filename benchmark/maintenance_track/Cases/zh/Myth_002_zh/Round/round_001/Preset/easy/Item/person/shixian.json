@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "shixian",
+  "item_type_id": "person",
+  "name": "石弦",
+  "description": "后廊看门人，熟悉货梯通路",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "role": "看门人"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "passage"
+  }
+}

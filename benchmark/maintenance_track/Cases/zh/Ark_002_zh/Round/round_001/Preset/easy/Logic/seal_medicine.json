@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seal_medicine",
+  "name": "封好药品",
+  "description": "人员封好一批药品，只改变该批封签状态。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次封签的药品批次"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.sealed",
+    "value": true
+  }
+}

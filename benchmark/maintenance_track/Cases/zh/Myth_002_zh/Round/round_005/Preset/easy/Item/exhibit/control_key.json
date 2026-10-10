@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "control_key",
+  "item_type_id": "exhibit",
+  "name": "控制间工作钥匙",
+  "description": "当晚登记签领的同一工作钥匙，现已交来检验",
+  "asset_path": "Assets/objects/Myth/key.json",
+  "properties": {
+    "signature": "控制选择器工作钥匙，与封存备用钥匙分开"
+  },
+  "state": {
+    "examination": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "console"
+  }
+}

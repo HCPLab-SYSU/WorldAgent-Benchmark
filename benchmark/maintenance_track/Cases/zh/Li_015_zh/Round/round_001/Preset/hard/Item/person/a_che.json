@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "a_che",
+  "item_type_id": "person",
+  "name": "阿澈",
+  "description": "阿澈；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "阿澈"
+  },
+  "state": {
+    "phase": "active"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "approach"
+  },
+  "asset_path": "Assets/objects/Li/traveler.json"
+}

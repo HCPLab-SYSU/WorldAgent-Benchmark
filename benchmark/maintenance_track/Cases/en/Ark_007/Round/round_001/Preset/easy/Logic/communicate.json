@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Conveys a passphrase or already-obtained message to explicit recipients, keeping an actual delivery log, and does not automatically carry out the recipients' tasks; when no issuer is specified the speaker may be empty, and the message may be delivered remotely.",
+  "id": "communicate",
+  "kind": "logic",
+  "name": "Convey a shared passphrase or an actual message",
+  "trigger_inputs": {
+    "message": {
+      "description": "Content actually conveyed this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "Actual recipients this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "speaker": {
+      "description": "The issuer explicitly named in the text, otherwise empty",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

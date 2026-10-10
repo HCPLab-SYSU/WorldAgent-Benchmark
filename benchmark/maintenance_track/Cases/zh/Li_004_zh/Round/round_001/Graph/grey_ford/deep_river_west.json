@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "deep_river_west",
+  "parent_id": "grey_ford",
+  "name": "深急河槽东段",
+  "description": "浅滩以西的深水，不可涉渡或本案筏舟驶入",
+  "q": -2,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

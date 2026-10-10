@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "Transport organization and independent wagon groups; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy",
+      "raft"
+    ],
+    "mode": "required"
+  },
+  "id": "convoy",
+  "kind": "item",
+  "name": "Transport organization and independent wagon groups",
+  "properties": {
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "count": {
+      "description": "real count; not replaced by a record",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "seal": {
+      "description": "real seal; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

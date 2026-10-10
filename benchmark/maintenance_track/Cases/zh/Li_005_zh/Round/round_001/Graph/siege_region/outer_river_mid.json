@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outer_river_mid",
+  "parent_id": "siege_region",
+  "name": "外河中航段",
+  "description": "外河中航段；有限地图中的实际地块",
+  "q": -2,
+  "r": 3,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

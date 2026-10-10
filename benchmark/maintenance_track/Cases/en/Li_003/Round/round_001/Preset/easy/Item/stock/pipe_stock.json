@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "pipe yard ledger (intake quota 24 rods)",
+  "holder": {
+    "id": "pipe_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "pipe_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Pipe Yard",
+  "properties": {
+    "category": "stock",
+    "name": "Pipe Yard"
+  },
+  "state": {
+    "capacity": 24,
+    "note": "not registered",
+    "remaining": 24
+  },
+  "type": "item_instance"
+}

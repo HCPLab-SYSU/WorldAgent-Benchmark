@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_perimeter",
+  "parent_id": "relay_yard",
+  "name": "东围步道",
+  "description": "连接东测量坪与天线后路的步道",
+  "q": 6,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

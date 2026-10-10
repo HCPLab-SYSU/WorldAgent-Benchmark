@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "fixed facilities and process entities",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "fixed facilities and process entities",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "fixed capacity; 0 for facilities without capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "phase": {
+      "description": "real physical state, not replaced by the progress book",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

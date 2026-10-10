@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Main Grain Batch, 220 dan; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "army_grain",
+  "item_type_id": "grain",
+  "kind": "item",
+  "name": "Main Grain Batch, 220 dan",
+  "properties": {
+    "name": "Main Grain Batch, 220 dan"
+  },
+  "state": {
+    "phase": "unissued",
+    "quantity": 220
+  },
+  "type": "item_instance"
+}

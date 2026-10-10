@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Water trace actually remaining on the platform, with mud color identical to the riverbank, not yet observed by this case's officer",
+  "holder": {
+    "id": "stack_inner",
+    "kind": "second_level_graph"
+  },
+  "id": "water_trace",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Inner Platform Water Trace Site",
+  "properties": {
+    "capacity": null,
+    "name": "Inner Platform Water Trace Site"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

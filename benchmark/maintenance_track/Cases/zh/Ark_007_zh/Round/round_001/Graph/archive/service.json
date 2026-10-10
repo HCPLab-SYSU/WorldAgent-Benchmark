@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service",
+  "parent_id": "archive",
+  "name": "保管南检修廊",
+  "description": "冷藏室通往密存室的南侧替代通道",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

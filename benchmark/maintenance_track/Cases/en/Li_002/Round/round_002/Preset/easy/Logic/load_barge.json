@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "move the drawn stone from the stone yard through the stone dock to beside the berthed vessel, then load it aboard; at the moment of loading the cargo and the barge must both be at the dock",
+  "id": "load_barge",
+  "kind": "logic",
+  "name": "load stone onto the barge from the dock",
+  "trigger_inputs": {
+    "barge": {
+      "description": "vessel berthed at the stone dock",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "actual stone batch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": {
+      "id": "$barge",
+      "kind": "item"
+    }
+  }
+}

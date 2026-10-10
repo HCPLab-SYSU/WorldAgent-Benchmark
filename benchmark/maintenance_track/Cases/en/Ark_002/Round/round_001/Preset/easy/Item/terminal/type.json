@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "terminal",
+  "name": "Relay Communication Terminal",
+  "description": "A communication facility storing weather, communication, traffic arrangements and relay archives",
+  "asset_path": "Assets/objects/Ark/relay_terminal.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "facility duty"
+    }
+  },
+  "state": {
+    "weather": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "latest recorded weather report"
+    },
+    "plan": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "medical relay plan status"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "hospital reception receipt"
+    },
+    "convoy": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether the relay passage notice is effective"
+    },
+    "traffic_paused": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "whether loading traffic at the medicine store is paused"
+    },
+    "summary": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "formal relay receipt summary"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Electrician in the Old Granary Lane story",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "electrician",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Electrician",
+  "properties": {
+    "name": "Electrician",
+    "role": "Electrician"
+  },
+  "state": {
+    "status": "on duty"
+  },
+  "type": "item_instance"
+}

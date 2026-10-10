@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fuel_depot",
+  "parent_id": "north_station",
+  "name": "燃料棚",
+  "description": "储物廊后方的后勤支路终点之一",
+  "q": 3,
+  "r": -3,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

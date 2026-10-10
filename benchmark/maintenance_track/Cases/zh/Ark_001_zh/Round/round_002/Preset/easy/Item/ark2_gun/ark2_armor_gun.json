@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/weapon.json",
+  "description": "前锋装甲车搭载的火炮；尚未调整为针对危楼楼顶的射界。",
+  "holder": {
+    "id": "police_armor",
+    "kind": "item"
+  },
+  "id": "ark2_armor_gun",
+  "item_type_id": "ark2_gun",
+  "kind": "item",
+  "name": "清剿装甲车火炮",
+  "properties": {
+    "name": "清剿装甲车火炮"
+  },
+  "state": {
+    "aimed_roofs": []
+  },
+  "type": "item_instance"
+}

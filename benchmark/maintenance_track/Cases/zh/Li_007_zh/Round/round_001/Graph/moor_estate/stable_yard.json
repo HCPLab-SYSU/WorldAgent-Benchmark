@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stable_yard",
+  "parent_id": "moor_estate",
+  "name": "马厩院",
+  "description": "连接门房步道和服务院的普通支路",
+  "q": -1,
+  "r": 2,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

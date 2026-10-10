@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "连接集装箱和装卸区的货场内部通道。",
+  "id": "west_yard",
+  "kind": "graph",
+  "name": "货场通道",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "yard",
+  "type": "second_level_graph_meta"
+}

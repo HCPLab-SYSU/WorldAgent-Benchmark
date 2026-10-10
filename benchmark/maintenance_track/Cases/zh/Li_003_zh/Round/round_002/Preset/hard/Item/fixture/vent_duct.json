@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "工作端逐路铺到一号面，已铺管线仍接洞外通风机；独立于常设风道",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vent_pad"
+  },
+  "id": "vent_duct",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "临时送风管工作端",
+  "properties": {
+    "category": "fixture",
+    "name": "送风管路"
+  },
+  "state": {
+    "status": "未接通"
+  },
+  "type": "item_instance"
+}

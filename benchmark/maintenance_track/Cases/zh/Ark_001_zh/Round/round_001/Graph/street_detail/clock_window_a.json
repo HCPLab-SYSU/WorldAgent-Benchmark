@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "狙击手占据并封锁走廊时使用的窗口位置。",
+  "id": "clock_window_a",
+  "kind": "graph",
+  "name": "钟楼第一射击窗口",
+  "parent_id": "street_detail",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "window",
+  "type": "second_level_graph_meta"
+}

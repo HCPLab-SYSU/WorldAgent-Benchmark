@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The paved ground extending southeast from the schoolyard; it does not increase the number of people gathering.",
+  "id": "school_playing_field",
+  "kind": "graph",
+  "name": "Southeast paved ground of the schoolyard",
+  "parent_id": "school_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "school",
+  "type": "second_level_graph_meta"
+}

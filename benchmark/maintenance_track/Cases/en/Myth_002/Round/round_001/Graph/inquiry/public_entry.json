@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "enters the investigation annex from the theater foyer",
+  "id": "public_entry",
+  "kind": "graph",
+  "name": "annex vestibule",
+  "parent_id": "inquiry",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

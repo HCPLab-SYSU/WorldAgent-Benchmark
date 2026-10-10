@@ -1,0 +1,20 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/power_generator.png",
+  "tint": "#B8CAD5",
+  "priority": 42,
+  "state_overlays": [
+    {
+      "field": "main_supply",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "main_supply",
+      "equals": false,
+      "icon": "Assets/icons/Ark/power_off.svg"
+    }
+  ]
+}
+

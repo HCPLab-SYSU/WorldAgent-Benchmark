@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "description": "independent camera facing the rear-corridor entrance/exit; can be re-mounted before different experiments",
+  "holder": {
+    "id": "passage",
+    "kind": "second_level_graph"
+  },
+  "id": "rear_camera",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "rear camera",
+  "properties": {
+    "purpose": "independent continuous recording at the rear corridor, lower-stage rear edge or freight-lift entrance"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "rear_view",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

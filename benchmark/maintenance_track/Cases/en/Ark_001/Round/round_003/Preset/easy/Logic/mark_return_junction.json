@@ -1,0 +1,28 @@
+{
+  "asset_path": null,
+  "description": "The reconnaissance team leaves durably identifiable marks at the intersections passed on the original retreat route",
+  "id": "mark_return_junction",
+  "kind": "logic",
+  "name": "Mark the return intersection",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Scouts currently returning",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "junction": {
+      "description": "The intersection actually passed and marked",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "$junction",
+    "target_kind": "second_level_graph",
+    "value": [
+      "recon_return_marker"
+    ]
+  }
+}

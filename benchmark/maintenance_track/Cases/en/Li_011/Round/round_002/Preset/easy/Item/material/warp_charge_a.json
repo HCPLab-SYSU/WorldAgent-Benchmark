@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "First-batch Group A warp beams",
+  "holder": {
+    "id": "loom_row",
+    "kind": "second_level_graph"
+  },
+  "id": "warp_charge_a",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "First-batch Group A warp beams",
+  "properties": {
+    "category": "material",
+    "name": "First-batch Group A warp beams",
+    "unit": "dan"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Raw silk",
+    "process": "Warping complete",
+    "purchased": false,
+    "quality": "Raw material"
+  },
+  "type": "item_instance"
+}

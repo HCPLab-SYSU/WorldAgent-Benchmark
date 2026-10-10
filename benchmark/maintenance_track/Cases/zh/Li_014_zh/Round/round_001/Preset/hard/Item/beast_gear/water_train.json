@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_train",
+  "item_type_id": "beast_gear",
+  "name": "水驼群",
+  "description": "水驼群；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/camel.json",
+  "properties": {
+    "name": "水驼群",
+    "role": "水驼群"
+  },
+  "state": {
+    "ready": false,
+    "phase": "unchecked",
+    "secured": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "water_team"
+  }
+}

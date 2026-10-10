@@ -1,0 +1,16 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "moon",
+  "item_type_id": "person",
+  "name": "朔",
+  "description": "西侧测量和信标操作员",
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "properties": {},
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_pad"
+  }
+}
+

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wash_court",
+  "parent_id": "rune_hall",
+  "name": "盥洗院",
+  "description": "日常盥洗尽端，不提供额外净化用水",
+  "q": 2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

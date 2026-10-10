@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "医疗组经过广场边缘抵达的后门外；与后门厅分开。",
+  "id": "hospital_rear",
+  "kind": "graph",
+  "name": "医院后门外",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

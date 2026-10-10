@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Defender Arrow-Store Resupply Squad; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "arrow_store",
+    "kind": "second_level_graph"
+  },
+  "id": "ammo_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Defender Arrow-Store Resupply Squad",
+  "properties": {
+    "name": "Defender Arrow-Store Resupply Squad"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

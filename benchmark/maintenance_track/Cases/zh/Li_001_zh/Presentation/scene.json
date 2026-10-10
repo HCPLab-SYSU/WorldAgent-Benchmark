@@ -1,0 +1,347 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "watchman": {
+          "availability_id": "A015",
+          "description": "更夫",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "electrician": {
+          "availability_id": "A016",
+          "description": "电工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "fire_brigade": {
+          "availability_id": "A017",
+          "description": "救火队",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "alarm_book": {
+          "availability_id": "A018",
+          "description": "警情册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "main_switch": {
+          "availability_id": "A019",
+          "description": "巷内总闸",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "east_door": {
+          "availability_id": "A020",
+          "description": "东仓门",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_door": {
+          "availability_id": "A021",
+          "description": "西仓门",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "pump_mount": {
+          "availability_id": "A022",
+          "description": "水泵位枪座",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "water_tank": {
+          "availability_id": "A023",
+          "description": "水泵与水箱",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "east_hose": {
+          "availability_id": "A024",
+          "description": "东侧水枪线",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_hose": {
+          "availability_id": "A025",
+          "description": "西侧水枪线",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "hall_fire": {
+          "availability_id": "A026",
+          "description": "东侧明火",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "recheck_book": {
+          "availability_id": "A027",
+          "description": "复检册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_hall": {
+          "availability_id": "A028",
+          "description": "旧仓东仓",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_fire": {
+          "availability_id": "A035",
+          "description": "西侧明火",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "night_guard": {
+          "availability_id": "A036",
+          "description": "夜巡看守",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "east_operator": {
+          "availability_id": "A037",
+          "description": "东线操作员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "west_operator": {
+          "availability_id": "A038",
+          "description": "西线操作员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "east_door_keeper": {
+          "availability_id": "A039",
+          "description": "东门值守员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "west_door_keeper": {
+          "availability_id": "A040",
+          "description": "西门值守员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "reinforce_team": {
+          "availability_id": "A049",
+          "description": "消防增援队伍",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "south_residence": {
+          "availability_id": "A050",
+          "description": "巷南民居",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "shelter": {
+          "availability_id": "A051",
+          "description": "临时安置点",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "second_water": {
+          "availability_id": "A052",
+          "description": "人力泵与第二供水线",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "grain_bags": {
+          "availability_id": "A053",
+          "description": "粮栈粮袋",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "refire_book": {
+          "availability_id": "A055",
+          "description": "二次火警记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "wind_note": {
+          "availability_id": "A054",
+          "description": "风势观测记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evac_book": {
+          "availability_id": "A056",
+          "description": "疏散与安置名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "reinforce_book": {
+          "availability_id": "A059",
+          "description": "增援登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "roof_fire": {
+          "availability_id": "A057",
+          "description": "粮栈屋顶明火",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "house_fire": {
+          "availability_id": "A058",
+          "description": "巷南民居明火",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "resident_group_28": {
+          "availability_id": "A060",
+          "description": "二十八名居民群体",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "resident_group_8": {
+          "availability_id": "A063",
+          "description": "八名居民群体",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "warehouse_embers": {
+          "availability_id": "A065",
+          "description": "旧仓屋顶余烬",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "grain_porter": {
+          "availability_id": "A067",
+          "description": "粮袋搬运工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "hazard_note": {
+          "availability_id": "A077",
+          "description": "危险源登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_wall": {
+          "availability_id": "A078",
+          "description": "东仓山墙",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cordon": {
+          "availability_id": "A079",
+          "description": "隔离警戒线",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gas_tanks": {
+          "availability_id": "A080",
+          "description": "粮油铺三只煤气罐",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "safety_zone": {
+          "availability_id": "A081",
+          "description": "巷口安全存放区",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wood_oil_barrels": {
+          "availability_id": "A082",
+          "description": "桐油桶",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "power_line": {
+          "availability_id": "A083",
+          "description": "总闸线路",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "repair_material": {
+          "availability_id": "A084",
+          "description": "抢修物料",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "injured_a": {
+          "availability_id": "A100",
+          "description": "被困伤者甲",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "injured_b": {
+          "availability_id": "A101",
+          "description": "被困伤者乙",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "stretcher_kit": {
+          "availability_id": "A102",
+          "description": "担架与急救箱",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "clinic_point": {
+          "availability_id": "A103",
+          "description": "临时救治点",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "repair_team": {
+          "availability_id": "A104",
+          "description": "电力抢修队",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "water_ledger": {
+          "availability_id": "A105",
+          "description": "水量总结算册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_wagon": {
+          "availability_id": "A106",
+          "description": "水车",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        },
+        "relief_supply": {
+          "availability_id": "A107",
+          "description": "安置点饮水与食物",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "ember_note": {
+          "availability_id": "A108",
+          "description": "余火清剿记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gear_point": {
+          "availability_id": "A109",
+          "description": "消防器材暂存点",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "victim_note": {
+          "availability_id": "A099",
+          "description": "伤者与转运登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "medic_a": {
+          "availability_id": "A112",
+          "description": "甲医护人员",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "medic_b": {
+          "availability_id": "A113",
+          "description": "乙医护人员",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "lighting": {
+          "availability_id": "A115",
+          "description": "巷内照明",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "electric_pump": {
+          "availability_id": "A116",
+          "description": "电动泵",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "overhaul_book": {
+          "availability_id": "A131",
+          "description": "全巷复检册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "guard_post": {
+          "availability_id": "A132",
+          "description": "现场值守点",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cause_note": {
+          "availability_id": "A133",
+          "description": "火灾原因勘察记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "loss_note": {
+          "availability_id": "A134",
+          "description": "损失清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "debrief_book": {
+          "availability_id": "A135",
+          "description": "复盘纪要册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_note": {
+          "availability_id": "A136",
+          "description": "结案登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "旧仓巷 / 火警"
+}

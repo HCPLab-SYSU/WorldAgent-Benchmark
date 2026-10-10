@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The combatant uses the hanging rebar cage as cover, changing only that object's state.status; other movement, observation, or subsequent outcomes are not automatically completed.",
+  "id": "ark1_use_cage_cover",
+  "kind": "logic",
+  "name": "The combatant uses the hanging rebar cage as cover",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_rebar_cage",
+    "target_kind": "item",
+    "value": "used_as_cover"
+  }
+}

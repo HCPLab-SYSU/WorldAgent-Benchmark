@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "yeye_sample",
+  "item_type_id": "sample",
+  "name": "叶叶样本管",
+  "description": "苏柯持有的尚未采样的检验管",
+  "properties": {
+    "purpose": "叶叶咽部检疫样本"
+  },
+  "state": {
+    "source": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "suke"
+  },
+  "asset_path": "Assets/objects/Ark/relay_sample.json"
+}

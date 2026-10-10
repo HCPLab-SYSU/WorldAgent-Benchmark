@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_bed_diagnosis",
+  "name": "登记污染诊断",
+  "description": "将此前实际检查所得的诊断写入原床体，只改变诊断记录，不代替检查、隔离或灭菌。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场登记者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存诊断的原床体"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "此前实际检查所得、本次登记的诊断"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.diagnosis",
+    "value": "$finding"
+  }
+}

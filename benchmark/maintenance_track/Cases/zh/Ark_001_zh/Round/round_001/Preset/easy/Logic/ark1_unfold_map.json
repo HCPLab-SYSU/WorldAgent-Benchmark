@@ -1,0 +1,15 @@
+{
+  "description": "博士在指挥台摊开实际切城地图，只改变 unfolded 状态；不自动完成摆放、标注或态势判断。",
+  "id": "ark1_unfold_map",
+  "kind": "logic",
+  "name": "博士在指挥台摊开地图",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.unfolded",
+    "target_id": "city_map",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

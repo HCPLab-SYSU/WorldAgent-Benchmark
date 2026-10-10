@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "博士摊图、下令和总结所在位置。",
+  "id": "command_table",
+  "kind": "graph",
+  "name": "前哨临时指挥台",
+  "parent_id": "outpost_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "command",
+  "type": "second_level_graph_meta"
+}

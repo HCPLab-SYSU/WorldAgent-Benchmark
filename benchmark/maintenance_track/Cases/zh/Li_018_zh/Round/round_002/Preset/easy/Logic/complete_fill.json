@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "complete_fill",
+  "name": "完成水箱加注阶段",
+  "description": "当前同一次加注完成的阶段写入，不替代实际水量变化",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.fill_phase",
+    "value": "filled"
+  }
+}

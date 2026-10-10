@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "unload",
+  "parent_id": "refuge",
+  "name": "卸车前坪",
+  "description": "接收人员和手提物资的地面场地",
+  "q": -1,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "asset_path": null,
+  "description": "Declare the first-round crisis resolved after all flood-control and treatment work is complete; single-field write to state.status",
+  "id": "declare_crisis_controlled",
+  "kind": "logic",
+  "name": "Declare the first-round crisis resolved after all flood-control and treatment work is complete",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "culvert": {
+      "description": "the culvert provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "east_winch": {
+      "description": "the east_winch provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "outcome": {
+      "description": "the outcome provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "the patient provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "west_winch": {
+      "description": "the west_winch provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$outcome",
+    "target_kind": "item",
+    "value": "round1_safe"
+  }
+}

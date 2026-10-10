@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medicine_box",
+  "item_type_id": "cargo",
+  "name": "防水药箱",
+  "description": "候船棚里的同一箱药，封装前干燥",
+  "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+  "properties": {
+    "role": "候船棚里的同一箱药，封装前干燥"
+  },
+  "state": {
+    "sealed": false,
+    "wet": false,
+    "inspection": null,
+    "accepted": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shelter"
+  }
+}

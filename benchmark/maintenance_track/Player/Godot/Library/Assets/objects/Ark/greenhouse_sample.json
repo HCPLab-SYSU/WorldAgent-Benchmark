@@ -1,0 +1,59 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#9FD7D4",
+  "priority": 54,
+  "state_overlays": [
+    {
+      "field": "result",
+      "equals": "含孢子",
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "result",
+      "equals": "contains spores",
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "result",
+      "equals": "contaminated",
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "result",
+      "equals": "洁净",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "result",
+      "equals": "clean",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "result",
+      "equals": "clean",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "result",
+      "equals": "无孢子",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "result",
+      "equals": "spore-free",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "collected",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "collected",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

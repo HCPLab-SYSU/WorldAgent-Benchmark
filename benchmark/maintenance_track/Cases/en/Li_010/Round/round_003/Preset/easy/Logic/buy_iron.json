@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "deducts only the Station Master's silver balance and neither creates nor moves iron goods",
+  "id": "buy_iron",
+  "kind": "logic",
+  "name": "pay for purchased iron",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "silver": {
+      "description": "silver provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$silver",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

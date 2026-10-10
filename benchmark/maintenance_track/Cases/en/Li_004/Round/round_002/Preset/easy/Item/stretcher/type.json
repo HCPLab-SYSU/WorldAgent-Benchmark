@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "description": "Independent Own-Side Stretcher Team; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "stretcher",
+  "kind": "item",
+  "name": "Independent Own-Side Stretcher Team",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "Team equipment availability state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

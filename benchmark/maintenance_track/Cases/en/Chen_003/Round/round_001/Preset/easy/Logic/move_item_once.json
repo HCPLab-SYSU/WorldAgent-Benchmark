@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A character walks along the currently passable road to the next cell directly connected by a Connection; one trigger changes only that character's holder. Crossing several road segments requires repeated triggers in successive Steps. A carried item remains held by the character and its position follows the character through the holder chain; this action does not represent picking up, unloading or delivering an item.",
+  "id": "move_item_once",
+  "kind": "logic",
+  "name": "A character moves one step along the road",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the next second-level cell directly connected to the character's current cell for this walk; if the final destination is not directly connected, enter an intermediate cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "the character Item for this walk, not the item it carries or is to deliver",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

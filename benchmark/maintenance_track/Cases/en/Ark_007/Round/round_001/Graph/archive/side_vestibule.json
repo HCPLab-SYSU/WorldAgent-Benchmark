@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Space where the south service corridor joins the Vault Vestibule",
+  "id": "side_vestibule",
+  "kind": "graph",
+  "name": "Vault South Anteroom",
+  "parent_id": "archive",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

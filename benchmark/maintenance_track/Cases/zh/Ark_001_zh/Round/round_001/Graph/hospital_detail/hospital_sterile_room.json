@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "手术区内的器械处理空间。",
+  "id": "hospital_sterile_room",
+  "kind": "graph",
+  "name": "器械消毒间",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

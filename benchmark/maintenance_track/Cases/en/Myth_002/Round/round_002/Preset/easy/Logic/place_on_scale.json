@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Place one box on an independent scale's pan so the scale bears the box; does not reposition another box or take a reading.",
+  "id": "place_on_scale",
+  "kind": "logic",
+  "name": "Place one box on a scale pan",
+  "trigger_inputs": {
+    "actor": {
+      "description": "placer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "this round's box",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scale": {
+      "description": "target scale",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": {
+      "id": "$scale",
+      "kind": "item"
+    }
+  }
+}

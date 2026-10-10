@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "grain_yard",
+  "parent_id": "old_lane",
+  "name": "Grain depot unloading yard",
+  "description": "Drop-off position after grain sacks are carried out",
+  "q": -2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

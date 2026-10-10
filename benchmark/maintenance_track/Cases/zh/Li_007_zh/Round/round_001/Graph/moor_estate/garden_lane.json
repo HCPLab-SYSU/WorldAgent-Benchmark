@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_lane",
+  "parent_id": "moor_estate",
+  "name": "园径",
+  "description": "外廊旁向仆舍延伸的泥地园径",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [
+    "mud_path"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

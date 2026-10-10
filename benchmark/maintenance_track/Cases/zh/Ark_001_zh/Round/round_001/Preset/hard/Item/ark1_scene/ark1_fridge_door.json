@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "真实柜门开闭，区别供电告警",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_fridge_door",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "血库冷藏柜门",
+  "properties": {
+    "name": "血库冷藏柜门",
+    "purpose": "真实柜门开闭，区别供电告警"
+  },
+  "state": {
+    "status": "closed"
+  },
+  "type": "item_instance"
+}

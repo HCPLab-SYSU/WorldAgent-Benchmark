@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Rest space for the maintenance crew, with no preset personnel evacuation or return.",
+  "id": "industry_crew_room",
+  "kind": "graph",
+  "name": "Maintenance crew rest room",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

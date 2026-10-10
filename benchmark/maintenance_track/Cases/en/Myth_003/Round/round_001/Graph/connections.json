@@ -1,0 +1,793 @@
+{
+  "connections": {
+    "archive_wall_boundary": {
+      "a_id": "rear_wall",
+      "b_id": "archive_wall",
+      "description": "Fixed building boundary",
+      "form": "border",
+      "id": "archive_wall_boundary",
+      "name": "North wing wall corner",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cloakroom_garden_path": {
+      "a_id": "cloakroom",
+      "b_id": "garden_path",
+      "description": "Enter the covered stone path",
+      "form": "door",
+      "id": "cloakroom_garden_path",
+      "name": "Maintenance passage door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_east_vestibule": {
+      "a_id": "corridor",
+      "b_id": "east_vestibule",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "corridor_east_vestibule",
+      "name": "East room vestibule segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_north_corridor": {
+      "a_id": "corridor",
+      "b_id": "north_corridor",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "corridor_north_corridor",
+      "name": "North archive gallery segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_west_vestibule": {
+      "a_id": "corridor",
+      "b_id": "west_vestibule",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "corridor_west_vestibule",
+      "name": "West room vestibule segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "courtyard_east_walk": {
+      "a_id": "courtyard",
+      "b_id": "east_walk",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "courtyard_east_walk",
+      "name": "East-west courtyard segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_corridor": {
+      "a_id": "desk",
+      "b_id": "corridor",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "desk_corridor",
+      "name": "Reading main gallery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_east_hall": {
+      "a_id": "desk",
+      "b_id": "east_hall",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "desk_east_hall",
+      "name": "East reading gallery mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_reading_aisle": {
+      "a_id": "desk",
+      "b_id": "reading_aisle",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "desk_reading_aisle",
+      "name": "South reading segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_west_hall": {
+      "a_id": "desk",
+      "b_id": "west_hall",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "desk_west_hall",
+      "name": "West reading gallery mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "drain_wall_boundary": {
+      "a_id": "garden_drain",
+      "b_id": "west_wall",
+      "description": "Physically adjoining but not passable",
+      "form": "border",
+      "id": "drain_wall_boundary",
+      "name": "West-wall drain bank",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_hall_east_vestibule": {
+      "a_id": "east_hall",
+      "b_id": "east_vestibule",
+      "description": "Alternative route into the vestibule",
+      "form": "road",
+      "id": "east_hall_east_vestibule",
+      "name": "East gallery junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_vestibule_east": {
+      "a_id": "east_vestibule",
+      "b_id": "east",
+      "description": "Closed during interviews so that no sound escapes; entry and exit still pass through this door",
+      "form": "door",
+      "id": "east_vestibule_east",
+      "name": "East room sound-isolation door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "sound_isolation"
+      ]
+    },
+    "east_walk_service_turn": {
+      "a_id": "east_walk",
+      "b_id": "service_turn",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "east_walk_service_turn",
+      "name": "East cloister segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entrance_gate": {
+      "a_id": "entrance",
+      "b_id": "gate",
+      "description": "From the gatehouse to the visitor main gate",
+      "form": "road",
+      "id": "entrance_gate",
+      "name": "Main gate inner segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_cloakroom": {
+      "a_id": "foyer",
+      "b_id": "cloakroom",
+      "description": "Can be walked into the cloakroom area",
+      "form": "door",
+      "id": "foyer_cloakroom",
+      "name": "Cloakroom door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_entrance": {
+      "a_id": "foyer",
+      "b_id": "entrance",
+      "description": "Enter the main hall from the gatehouse",
+      "form": "door",
+      "id": "foyer_entrance",
+      "name": "Gatehouse inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "foyer_rain_walk": {
+      "a_id": "foyer",
+      "b_id": "rain_walk",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "foyer_rain_walk",
+      "name": "South rain gallery mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_path_garden_corner": {
+      "a_id": "garden_path",
+      "b_id": "garden_corner",
+      "description": "Does not cross the drain",
+      "form": "road",
+      "id": "garden_path_garden_corner",
+      "name": "Maintenance stone path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hatch_boundary": {
+      "a_id": "archive_wall",
+      "b_id": "loading_hatch",
+      "description": "Fixed building boundary",
+      "form": "border",
+      "id": "hatch_boundary",
+      "name": "Sealed drop-hatch wall segment",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loading_garden_boundary": {
+      "a_id": "loading_hatch",
+      "b_id": "loading_garden",
+      "description": "Fixed building boundary",
+      "form": "border",
+      "id": "loading_garden_boundary",
+      "name": "East-wall drain edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_corridor_reference_shelves": {
+      "a_id": "north_corridor",
+      "b_id": "reference_shelves",
+      "description": "Public consultation area entrance",
+      "form": "road",
+      "id": "north_corridor_reference_shelves",
+      "name": "Catalogue-shelf passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_store_boundary": {
+      "a_id": "north_corridor",
+      "b_id": "north_store",
+      "description": "Not entered during the investigation; the furnace-side work already completed is not reenacted",
+      "form": "door",
+      "id": "north_store_boundary",
+      "name": "Closed restoration-room door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "closed"
+      ]
+    },
+    "perimeter_ab": {
+      "a_id": "wall_a",
+      "b_id": "wall_b",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ab",
+      "name": "West wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_bc": {
+      "a_id": "wall_b",
+      "b_id": "wall_c",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_bc",
+      "name": "West wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_cd": {
+      "a_id": "wall_c",
+      "b_id": "wall_d",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_cd",
+      "name": "West wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_de": {
+      "a_id": "wall_d",
+      "b_id": "wall_e",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_de",
+      "name": "Southwest wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_ef": {
+      "a_id": "wall_e",
+      "b_id": "wall_f",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ef",
+      "name": "South wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_fg": {
+      "a_id": "wall_f",
+      "b_id": "wall_g",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_fg",
+      "name": "South wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_gatei": {
+      "a_id": "gate",
+      "b_id": "wall_i",
+      "description": "Entry and exit only via the main-gate road",
+      "form": "border",
+      "id": "perimeter_gatei",
+      "name": "Main gate east wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_gh": {
+      "a_id": "wall_g",
+      "b_id": "wall_h",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_gh",
+      "name": "South wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_hgate": {
+      "a_id": "wall_h",
+      "b_id": "gate",
+      "description": "Entry and exit only via the main-gate road",
+      "form": "border",
+      "id": "perimeter_hgate",
+      "name": "Main gate west wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_ij": {
+      "a_id": "wall_i",
+      "b_id": "wall_j",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_ij",
+      "name": "Southeast wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_jk": {
+      "a_id": "wall_j",
+      "b_id": "wall_k",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_jk",
+      "name": "East wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_kl": {
+      "a_id": "wall_k",
+      "b_id": "wall_l",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_kl",
+      "name": "East wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_lm": {
+      "a_id": "wall_l",
+      "b_id": "wall_m",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_lm",
+      "name": "East wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_mn": {
+      "a_id": "wall_m",
+      "b_id": "wall_n",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_mn",
+      "name": "East wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_no": {
+      "a_id": "wall_n",
+      "b_id": "wall_o",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_no",
+      "name": "East wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_op": {
+      "a_id": "wall_o",
+      "b_id": "wall_p",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_op",
+      "name": "Northeast wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_pq": {
+      "a_id": "wall_p",
+      "b_id": "wall_q",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_pq",
+      "name": "North wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_qr": {
+      "a_id": "wall_q",
+      "b_id": "wall_r",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_qr",
+      "name": "North wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_rs": {
+      "a_id": "wall_r",
+      "b_id": "wall_s",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_rs",
+      "name": "North wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_st": {
+      "a_id": "wall_s",
+      "b_id": "wall_t",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_st",
+      "name": "Northwest wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_tu": {
+      "a_id": "wall_t",
+      "b_id": "wall_u",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_tu",
+      "name": "Northwest wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_uv": {
+      "a_id": "wall_u",
+      "b_id": "wall_v",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_uv",
+      "name": "Northwest wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_vw": {
+      "a_id": "wall_v",
+      "b_id": "wall_w",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_vw",
+      "name": "Northwest wall continuation",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "perimeter_wa": {
+      "a_id": "wall_w",
+      "b_id": "wall_a",
+      "description": "Adjoining boundary, not a road",
+      "form": "border",
+      "id": "perimeter_wa",
+      "name": "West wall closure",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rain_garden_boundary": {
+      "a_id": "garden_path",
+      "b_id": "rain_garden",
+      "description": "The rain garden must not be stepped over",
+      "form": "border",
+      "id": "rain_garden_boundary",
+      "name": "Sunken rain-garden edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rain_walk_courtyard": {
+      "a_id": "rain_walk",
+      "b_id": "courtyard",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "rain_walk_courtyard",
+      "name": "North-south courtyard segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reading_aisle_courtyard": {
+      "a_id": "reading_aisle",
+      "b_id": "courtyard",
+      "description": "Covered along the entire route",
+      "form": "road",
+      "id": "reading_aisle_courtyard",
+      "name": "Courtyard cloister entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reading_aisle_foyer": {
+      "a_id": "reading_aisle",
+      "b_id": "foyer",
+      "description": "Indoor adjacent passage",
+      "form": "road",
+      "id": "reading_aisle_foyer",
+      "name": "South vestibule segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reading_aisle_vault_lobby": {
+      "a_id": "reading_aisle",
+      "b_id": "vault_lobby",
+      "description": "Covered passage in front of the open-wing door",
+      "form": "road",
+      "id": "reading_aisle_vault_lobby",
+      "name": "Custody wing front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rear_wall_boundary": {
+      "a_id": "east",
+      "b_id": "rear_wall",
+      "description": "Must not pass through the wall from the interview room",
+      "form": "border",
+      "id": "rear_wall_boundary",
+      "name": "North wing partition wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reference_shelves_west_vestibule": {
+      "a_id": "reference_shelves",
+      "b_id": "west_vestibule",
+      "description": "Another covered route of the main gallery",
+      "form": "road",
+      "id": "reference_shelves_west_vestibule",
+      "name": "Catalogue-shelf return route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_turn_east_hall": {
+      "a_id": "service_turn",
+      "b_id": "east_hall",
+      "description": "Leads back to the main hall, forming an optional loop",
+      "form": "road",
+      "id": "service_turn_east_hall",
+      "name": "East building turn segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_turn_loading_bay": {
+      "a_id": "service_turn",
+      "b_id": "loading_bay",
+      "description": "Materials are sent from here to the main hall",
+      "form": "road",
+      "id": "service_turn_loading_bay",
+      "name": "Receiving bay inner passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vault_lobby_west_hall": {
+      "a_id": "vault_lobby",
+      "b_id": "west_hall",
+      "description": "Alternative route in the reading area",
+      "form": "road",
+      "id": "vault_lobby_west_hall",
+      "name": "West side cloister",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_hall_west_vestibule": {
+      "a_id": "west_hall",
+      "b_id": "west_vestibule",
+      "description": "Alternative route into the vestibule",
+      "form": "road",
+      "id": "west_hall_west_vestibule",
+      "name": "West gallery junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_vestibule_west": {
+      "a_id": "west_vestibule",
+      "b_id": "west",
+      "description": "Closed during interviews so that no sound escapes; entry and exit still pass through this door",
+      "form": "door",
+      "id": "west_vestibule_west",
+      "name": "West room sound-isolation door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "sound_isolation"
+      ]
+    },
+    "west_wall_boundary": {
+      "a_id": "garden_corner",
+      "b_id": "garden_drain",
+      "description": "The drain must not be crossed",
+      "form": "border",
+      "id": "west_wall_boundary",
+      "name": "Maintenance-corner drain bank",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "rain_archive",
+  "type": "graph_connections"
+}

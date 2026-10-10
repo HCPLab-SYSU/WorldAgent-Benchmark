@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "console",
+  "parent_id": "theater",
+  "name": "控制间",
+  "description": "只有控制间门厅一处正常入口，选择器与双联启动由此操作，也可分别点动原有前升降线和后送线",
+  "q": 1,
+  "r": -1,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

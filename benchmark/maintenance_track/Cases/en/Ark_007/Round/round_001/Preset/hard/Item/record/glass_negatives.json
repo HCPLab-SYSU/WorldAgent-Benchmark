@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_negatives.json",
+  "description": "The only surviving original observation glass negatives, not a copy, not yet cold-stabilized",
+  "holder": {
+    "id": "reception",
+    "kind": "second_level_graph"
+  },
+  "id": "glass_negatives",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Original Glass Negatives Box",
+  "properties": {
+    "purpose": "The only surviving original observation glass negatives, not a copy, not yet cold-stabilized"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": true,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

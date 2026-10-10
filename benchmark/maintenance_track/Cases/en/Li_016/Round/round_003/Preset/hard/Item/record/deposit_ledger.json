@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "ledger itemizing copy deposit income and expenses",
+  "holder": {
+    "id": "manual_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "deposit_ledger",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Deposit Ledger",
+  "properties": {
+    "category": "Deposit Ledger",
+    "name": "Deposit Ledger"
+  },
+  "state": {
+    "balance": 0,
+    "content": "empty",
+    "level": 0,
+    "verified_amount": 0,
+    "verified_level": 0
+  },
+  "type": "item_instance"
+}

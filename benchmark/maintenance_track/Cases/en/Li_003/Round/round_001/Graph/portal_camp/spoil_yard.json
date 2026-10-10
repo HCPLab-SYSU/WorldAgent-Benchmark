@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "surface spoil yard with capacity 20 carts",
+  "id": "spoil_yard",
+  "kind": "graph",
+  "name": "Spoil Yard",
+  "parent_id": "portal_camp",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

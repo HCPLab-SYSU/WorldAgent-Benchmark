@@ -1,0 +1,26 @@
+{
+  "description": "搜索队实际抵达外围区段并布设警戒，将该区段设施变为已建立；所有所需区段完成后才能表示爆炸点周围两公里整体警戒完成。",
+  "id": "ark3_establish_cordon_sector",
+  "kind": "logic",
+  "name": "布设外围警戒区段",
+  "trigger_inputs": {
+    "sector": {
+      "description": "当前实际布设的外围警戒设施区段",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "现场布设搜索队",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$sector",
+    "target_kind": "item",
+    "value": "guarded"
+  },
+  "asset_path": null
+}

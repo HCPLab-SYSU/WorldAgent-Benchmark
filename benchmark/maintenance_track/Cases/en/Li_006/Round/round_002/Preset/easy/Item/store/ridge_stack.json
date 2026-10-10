@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Ridge-Top Transfer Stack; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "stack_hut",
+    "kind": "second_level_graph"
+  },
+  "id": "ridge_stack",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Ridge-Top Transfer Stack",
+  "properties": {
+    "capacity": 400,
+    "name": "Ridge-Top Transfer Stack"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

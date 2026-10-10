@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "负责水塔阵地残部的分队长",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "整合分队长",
+  "properties": {
+    "name": "整合分队长",
+    "role": "整合分队长"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

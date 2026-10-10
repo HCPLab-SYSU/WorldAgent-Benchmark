@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Spare tool on the loading-dock rack",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "spare_tool",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "Spare tool",
+  "properties": {
+    "name": "Spare tool"
+  },
+  "state": {
+    "aligned": false,
+    "life": 0,
+    "mounted": false
+  },
+  "type": "item_instance"
+}

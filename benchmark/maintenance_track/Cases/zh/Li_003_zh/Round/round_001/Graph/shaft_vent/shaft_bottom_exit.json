@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shaft_bottom_exit",
+  "parent_id": "shaft_vent",
+  "name": "井底候笼避让位",
+  "description": "独立于联络道的候笼空间；未轮到的乙组在此等待",
+  "q": 4,
+  "r": 1,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

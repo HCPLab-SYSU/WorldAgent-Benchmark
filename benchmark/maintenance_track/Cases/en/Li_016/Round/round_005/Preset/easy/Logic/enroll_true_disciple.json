@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "add the name after truly accepting the true disciple; implements only this single-path write and does not replace arrival or other stages",
+  "id": "enroll_true_disciple",
+  "kind": "logic",
+  "name": "add the name after truly accepting the true disciple",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

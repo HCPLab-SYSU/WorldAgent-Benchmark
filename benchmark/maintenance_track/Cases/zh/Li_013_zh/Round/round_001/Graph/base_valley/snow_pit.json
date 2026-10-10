@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_pit",
+  "parent_id": "base_valley",
+  "name": "雪层探槽",
+  "description": "雪层探槽；本有限区域中的真实地块",
+  "q": 2,
+  "r": 1,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow.json"
+}

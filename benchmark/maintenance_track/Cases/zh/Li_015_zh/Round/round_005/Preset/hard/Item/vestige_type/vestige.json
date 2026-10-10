@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "vestige",
+  "item_type_id": "vestige_type",
+  "name": "旧探洞者遗物",
+  "description": "旧探洞者遗物；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "旧探洞者遗物"
+  },
+  "state": {
+    "phase": "undisturbed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "relic_nook"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

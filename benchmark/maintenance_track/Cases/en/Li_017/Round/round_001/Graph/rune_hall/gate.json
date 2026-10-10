@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "West boundary entrance of this case, the apprentice's start",
+  "id": "gate",
+  "kind": "graph",
+  "name": "Gate Court",
+  "parent_id": "rune_hall",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "entrance"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

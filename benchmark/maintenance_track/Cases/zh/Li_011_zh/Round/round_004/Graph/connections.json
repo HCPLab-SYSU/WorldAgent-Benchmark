@@ -1,0 +1,169 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "weaving_order_graph",
+  "connections": {
+    "verify_shed__wharf_gate": {
+      "id": "verify_shed__wharf_gate",
+      "a_id": "verify_shed",
+      "b_id": "wharf_gate",
+      "form": "path",
+      "name": "verify_shed 至 wharf_gate",
+      "description": "码头通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sign_desk__verify_shed": {
+      "id": "sign_desk__verify_shed",
+      "a_id": "sign_desk",
+      "b_id": "verify_shed",
+      "form": "path",
+      "name": "sign_desk 至 verify_shed",
+      "description": "码头通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_desk__verify_shed": {
+      "id": "return_desk__verify_shed",
+      "a_id": "return_desk",
+      "b_id": "verify_shed",
+      "form": "path",
+      "name": "return_desk 至 verify_shed",
+      "description": "码头通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sub_wash__wharf_gate": {
+      "id": "sub_wash__wharf_gate",
+      "a_id": "sub_wash",
+      "b_id": "wharf_gate",
+      "form": "path",
+      "name": "sub_wash 至 wharf_gate",
+      "description": "码头通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "approach_to_wharf": {
+      "id": "approach_to_wharf",
+      "a_id": "wharf_approach",
+      "b_id": "wharf_gate",
+      "form": "gate",
+      "name": "沿河货路至码头门",
+      "description": "货路到达的地区边界",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "verify_to_quay": {
+      "id": "verify_to_quay",
+      "a_id": "verify_shed",
+      "b_id": "quay_walk",
+      "form": "path",
+      "name": "验色棚至岸道",
+      "description": "棚外连续搬运路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_to_berth": {
+      "id": "quay_to_berth",
+      "a_id": "quay_walk",
+      "b_id": "berth_ship",
+      "form": "path",
+      "name": "岸道至首船泊位",
+      "description": "人车可到同格岸侧，不能继续入航道",
+      "tags": [
+        "land"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sign_to_ramp": {
+      "id": "sign_to_ramp",
+      "a_id": "sign_desk",
+      "b_id": "cargo_ramp",
+      "form": "path",
+      "name": "画押案至北坡",
+      "description": "岸边北支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ramp_to_quay": {
+      "id": "ramp_to_quay",
+      "a_id": "cargo_ramp",
+      "b_id": "quay_walk",
+      "form": "path",
+      "name": "北坡至岸道",
+      "description": "绕过验色作业棚的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_to_quay": {
+      "id": "return_to_quay",
+      "a_id": "return_desk",
+      "b_id": "quay_walk",
+      "form": "path",
+      "name": "回单案至岸道",
+      "description": "码头南侧支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_berth_to_channel": {
+      "id": "first_berth_to_channel",
+      "a_id": "berth_ship",
+      "b_id": "river_channel",
+      "form": "waterway",
+      "name": "首船泊位至航道",
+      "description": "只供商船实际离泊",
+      "tags": [
+        "ship_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "channel_to_exit": {
+      "id": "channel_to_exit",
+      "a_id": "river_channel",
+      "b_id": "river_exit",
+      "form": "waterway",
+      "name": "航道至河段出口",
+      "description": "只供船实际驶离本地区",
+      "tags": [
+        "ship_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

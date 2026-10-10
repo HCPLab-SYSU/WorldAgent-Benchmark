@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Distribution segment for the reading desk, entrance, and secure storage wing",
+  "id": "reading_aisle",
+  "kind": "graph",
+  "name": "South reading aisle",
+  "parent_id": "hall",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

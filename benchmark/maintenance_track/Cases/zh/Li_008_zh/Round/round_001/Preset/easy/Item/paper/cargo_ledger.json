@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cargo_ledger",
+  "item_type_id": "paper",
+  "name": "货台账册",
+  "description": "货台账册；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "货台账册",
+    "source_text": "旧账：官银十箱。"
+  },
+  "state": {
+    "entry": null,
+    "count": 10,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tally_office"
+  }
+}

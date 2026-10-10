@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The alley where sanitation workers and the sheltered mother and daughter can enter; not the hospital.",
+  "id": "evac_alley",
+  "kind": "graph",
+  "name": "shelter alley",
+  "parent_id": "street_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

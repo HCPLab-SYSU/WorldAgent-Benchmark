@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_basin.json",
+  "description": "Lock-chamber water body with a tide gauge and a drain/balance valve",
+  "holder": {
+    "id": "chamber",
+    "kind": "second_level_graph"
+  },
+  "id": "lock_water",
+  "item_type_id": "basin",
+  "kind": "item",
+  "name": "Lock-chamber water body",
+  "properties": {
+    "outer_level": 0,
+    "role": "Lock-chamber water body with a tide gauge and a drain/balance valve"
+  },
+  "state": {
+    "equalized": false,
+    "water_level": 2
+  },
+  "type": "item_instance"
+}

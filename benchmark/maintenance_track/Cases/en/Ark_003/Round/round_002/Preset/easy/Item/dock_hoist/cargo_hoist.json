@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json",
+  "description": "The existing fixed rope hoist at the inner-harbor wharf, used to transfer the medicine box to the boat's dry cargo position",
+  "holder": {
+    "id": "wharf",
+    "kind": "second_level_graph"
+  },
+  "id": "cargo_hoist",
+  "item_type_id": "dock_hoist",
+  "kind": "item",
+  "name": "Inner-harbor wharf rope hoist",
+  "properties": {
+    "role": "Inner-harbor wharf item hoisting"
+  },
+  "state": {
+    "occupied": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "shared material lane; the physical object is located in this cell",
+  "id": "material_lane",
+  "kind": "graph",
+  "name": "shared material lane",
+  "parent_id": "storm_inn",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

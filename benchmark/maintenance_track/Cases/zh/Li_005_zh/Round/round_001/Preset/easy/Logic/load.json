@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "load",
+  "name": "同地装载或佩带",
+  "description": "仅将单件对象挂在同格且类别允许的承载对象下；不同时移动载体。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    },
+    "carrier": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同格且类别允许的直接承载对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$carrier"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The direct thermal effect this cut produces on the same workpiece; it does not check temperature or record a reading",
+  "id": "cutting_heat",
+  "kind": "logic",
+  "name": "Cutting generates residual heat in the workpiece",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.temperature",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "hot"
+  }
+}

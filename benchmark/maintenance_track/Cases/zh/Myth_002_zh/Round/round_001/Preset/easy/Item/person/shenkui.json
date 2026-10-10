@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "shenkui",
+  "item_type_id": "person",
+  "name": "沈葵",
+  "description": "负责物证检查和综合推断的侦探",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {
+    "role": "侦探"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upper"
+  }
+}

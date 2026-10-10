@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inn_gate",
+  "parent_id": "storm_inn",
+  "name": "大门内侧",
+  "description": "大门内侧；实物在本格定位",
+  "q": 0,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

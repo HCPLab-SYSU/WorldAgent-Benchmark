@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "On-site clue actually remaining at the chest storage, pointing toward the ferry mudflat, not yet observed by this case's officer",
+  "holder": {
+    "id": "stack_store",
+    "kind": "second_level_graph"
+  },
+  "id": "hiding_trace",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Chest-Storage Hiding-Clue Site",
+  "properties": {
+    "capacity": null,
+    "name": "Chest-Storage Hiding-Clue Site"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Chen/scout.json",
+  "description": "person entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "fixed description field of role ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "current state of ready ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outer_reef",
+  "parent_id": "harbor",
+  "name": "东海礁滩",
+  "description": "不可进入的浅礁",
+  "q": 4,
+  "r": -4,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_batch",
+  "name": "批次结案登记",
+  "description": "批次结案登记；仅记录已发生事实，保留此前历史，不执行被记录的其他行为",
+  "asset_path": null,
+  "trigger_inputs": {
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "batch_card",
+    "path": "state.stage",
+    "value": "$value"
+  }
+}

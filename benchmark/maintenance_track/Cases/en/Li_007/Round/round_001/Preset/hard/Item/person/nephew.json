@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "the earl's nephew",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "nephew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Nephew",
+  "properties": {
+    "name": "Nephew",
+    "role": "Manor Relative"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

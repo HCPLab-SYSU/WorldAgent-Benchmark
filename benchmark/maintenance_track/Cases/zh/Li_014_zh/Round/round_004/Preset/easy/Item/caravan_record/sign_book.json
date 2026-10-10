@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sign_book",
+  "item_type_id": "caravan_record",
+  "name": "签押册",
+  "description": "签押册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "签押册",
+    "category": "签押册"
+  },
+  "state": {
+    "content": "empty",
+    "phase": "blank",
+    "signed": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "trade_clerk"
+  }
+}

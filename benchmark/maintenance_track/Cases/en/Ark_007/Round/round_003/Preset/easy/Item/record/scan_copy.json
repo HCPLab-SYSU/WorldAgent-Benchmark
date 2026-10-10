@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_copy.json",
+  "description": "Separate blank scan medium; not the original ledger",
+  "holder": {
+    "id": "reading",
+    "kind": "second_level_graph"
+  },
+  "id": "scan_copy",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Scan Medium",
+  "properties": {
+    "purpose": "Separate blank scan medium; not the original ledger"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": false,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

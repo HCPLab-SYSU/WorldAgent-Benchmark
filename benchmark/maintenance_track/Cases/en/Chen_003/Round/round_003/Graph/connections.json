@@ -1,0 +1,202 @@
+{
+  "connections": {
+    "cell_m1_m1__emergency_yard": {
+      "a_id": "cell_m1_m1",
+      "b_id": "emergency_yard",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m1__emergency_yard",
+      "name": "Wasteland (-1,-1) to Emergency Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_m1__west_abutment": {
+      "a_id": "cell_m1_m1",
+      "b_id": "west_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_m1__west_abutment",
+      "name": "Wasteland (-1,-1) to West Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m1_p1__west_abutment": {
+      "a_id": "cell_m1_p1",
+      "b_id": "west_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m1_p1__west_abutment",
+      "name": "Levee Road (-1,1) to West Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p0__emergency_yard": {
+      "a_id": "cell_m3_p0",
+      "b_id": "emergency_yard",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p0__emergency_yard",
+      "name": "Wasteland (-3,0) to Emergency Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_m3_p1__emergency_yard": {
+      "a_id": "cell_m3_p1",
+      "b_id": "emergency_yard",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_m3_p1__emergency_yard",
+      "name": "Wasteland (-3,1) to Emergency Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p1_m2__east_abutment": {
+      "a_id": "cell_p1_m2",
+      "b_id": "east_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p1_m2__east_abutment",
+      "name": "Wasteland (1,-2) to East Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_m2__east_abutment": {
+      "a_id": "cell_p2_m2",
+      "b_id": "east_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_m2__east_abutment",
+      "name": "Wasteland (2,-2) to East Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clinic__emergency_yard": {
+      "a_id": "clinic",
+      "b_id": "emergency_yard",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "clinic__emergency_yard",
+      "name": "Clinic to Emergency Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clinic__west_abutment": {
+      "a_id": "clinic",
+      "b_id": "west_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "clinic__west_abutment",
+      "name": "Clinic to West Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_abutment__north_bank": {
+      "a_id": "east_abutment",
+      "b_id": "north_bank",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "east_abutment__north_bank",
+      "name": "East Abutment to North Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_abutment__north_bridge": {
+      "a_id": "east_abutment",
+      "b_id": "north_bridge",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "east_abutment__north_bridge",
+      "name": "East Abutment to North Bridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_abutment__warehouse": {
+      "a_id": "east_abutment",
+      "b_id": "warehouse",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "east_abutment__warehouse",
+      "name": "East Abutment to Medicine Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "emergency_yard__town_hall": {
+      "a_id": "emergency_yard",
+      "b_id": "town_hall",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "emergency_yard__town_hall",
+      "name": "Emergency Yard to Town Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "emergency_yard__west_abutment": {
+      "a_id": "emergency_yard",
+      "b_id": "west_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "emergency_yard__west_abutment",
+      "name": "Emergency Yard to West Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bridge__west_abutment": {
+      "a_id": "north_bridge",
+      "b_id": "west_abutment",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "north_bridge__west_abutment",
+      "name": "North Bridge to West Abutment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

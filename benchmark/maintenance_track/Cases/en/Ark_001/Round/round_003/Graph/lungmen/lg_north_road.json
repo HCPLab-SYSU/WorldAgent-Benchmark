@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Connects the original north entrance with the relocated temporary checkpoint, preventing bypassing freight trucks from jumping directly into the city.",
+  "id": "lg_north_road",
+  "kind": "graph",
+  "name": "Road Outside the City North of Lungmen",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

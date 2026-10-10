@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "North Gate city-entry checkpoint",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "checkpoint",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "North Gate checkpoint",
+  "properties": {
+    "name": "North Gate checkpoint",
+    "purpose": "City-entry inspection"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

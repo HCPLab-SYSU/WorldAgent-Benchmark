@@ -1,0 +1,21 @@
+{
+  "description": "博士叮嘱如果症状持续恶化，需要考虑建立临时隔离区；此指示不宣称症状已恶化或设施已建成；实际把本次内容写入记录。",
+  "id": "advise_conditional_isolation",
+  "kind": "logic",
+  "name": "提出隔离区条件预案",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "提出预案的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "isolation_advice",
+    "target_kind": "item",
+    "value": "如果症状持续恶化，需要考虑建立临时隔离区"
+  },
+  "asset_path": null
+}

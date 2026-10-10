@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Passage behind the nursery connecting the south corridor and the service bay",
+  "id": "nursery_service",
+  "kind": "graph",
+  "name": "Nursery Service Corridor",
+  "parent_id": "cultivation",
+  "q": 4,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

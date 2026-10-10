@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "A spare relay carried by the engineering team, used to restart the backup generator unit",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "relay_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Spare relay",
+  "properties": {
+    "function": "Power restoration",
+    "name": "Spare relay"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

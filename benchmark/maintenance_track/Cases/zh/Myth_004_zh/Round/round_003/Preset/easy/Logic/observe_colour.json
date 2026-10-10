@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_colour",
+  "name": "观察实际冷光颜色",
+  "description": "在对应冷光仪照明下隔密封窗实际观察一盒发出的颜色，只取得该盒本次颜色，不借用透射报告推造读数",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际操作者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际受检盒"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "对应冷光仪"
+    },
+    "colour": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际看见的蓝或琥珀色"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.colour",
+    "value": "$colour"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "physical_document",
+  "name": "实物盟约副本",
+  "description": "实物盟约副本；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/document.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已写文字"
+    }
+  }
+}

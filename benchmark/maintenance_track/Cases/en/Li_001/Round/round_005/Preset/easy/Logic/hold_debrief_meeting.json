@@ -1,0 +1,16 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "hold_debrief_meeting",
+  "name": "Hold on-site debrief meeting",
+  "description": "Actually hold the debrief meeting after loss, follow-up, and shelter settlement materials are complete; includes no filing of minutes",
+  "asset_path": null,
+  "trigger_inputs": {
+    "minutes_book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "Book used to subsequently file the meeting minutes"
+    }
+  },
+  "write": null
+}

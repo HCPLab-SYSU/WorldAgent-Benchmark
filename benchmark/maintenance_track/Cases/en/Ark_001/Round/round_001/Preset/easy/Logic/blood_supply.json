@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The medical team puts the portable blood bank already in the emergency room into supply; only supply is activated here, transport must be written in with another actual holder.",
+  "id": "blood_supply",
+  "kind": "logic",
+  "name": "Portable blood bank put into supply",
+  "trigger_inputs": {
+    "blood": {
+      "description": "Actually activated portable blood bank",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "Medical team performing blood supply support",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": true
+  }
+}

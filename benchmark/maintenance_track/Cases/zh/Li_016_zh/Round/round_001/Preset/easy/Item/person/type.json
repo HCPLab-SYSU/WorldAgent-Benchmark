@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "人物身份类别，可记录姓名、身份与所在位置",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "人物姓名",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "身份或职司",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "是否已就位",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "verified 的实际状态"
+    },
+    "rank": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "rank 的实际状态"
+    },
+    "realm": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "realm 的实际状态"
+    },
+    "practice_phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "practice_phase 的实际状态"
+    },
+    "drug_phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "drug_phase 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

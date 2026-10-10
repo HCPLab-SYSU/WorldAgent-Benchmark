@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor actually counts the on-site objects designated by the document and records the observed quantity or absence result; the counted objects are not generated or transferred out of thin air.",
+  "id": "count_present",
+  "kind": "logic",
+  "name": "Objects actually counted on site",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

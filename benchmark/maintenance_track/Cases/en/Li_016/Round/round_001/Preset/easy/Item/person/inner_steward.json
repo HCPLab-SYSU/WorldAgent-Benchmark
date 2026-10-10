@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "steward at the Inner Affairs Hall in charge of reporting and task assignment",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "inner_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Inner Steward",
+  "properties": {
+    "name": "Inner Steward",
+    "role": "Inner Steward"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

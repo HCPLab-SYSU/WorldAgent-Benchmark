@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "analyze_sample",
+  "name": "Test Sample",
+  "description": "Medical staff physically test the sample in the specified sample tube; this does not simultaneously record a patient diagnosis.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "tube": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "sample tube that was sampled"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "patient receiving quarantine"
+    }
+  },
+  "write": null
+}

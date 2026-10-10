@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "清剿后负责逐户搜查及起获遗留物的军警",
+  "holder": {
+    "id": "slum_south",
+    "kind": "second_level_graph"
+  },
+  "id": "police_searcher",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "军警搜查队",
+  "properties": {
+    "name": "军警搜查队",
+    "role": "军警搜查队"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

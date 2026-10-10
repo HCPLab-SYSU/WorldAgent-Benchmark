@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually reads the existing telegram; the conclusion stays in this trigger log and is not written back to the original telegram or substituted for the alarm registration.",
+  "id": "read_dispatch_telegram",
+  "kind": "logic",
+  "name": "Read the disaster courier telegram",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual reader",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the actual warning read this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "existing telegram",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

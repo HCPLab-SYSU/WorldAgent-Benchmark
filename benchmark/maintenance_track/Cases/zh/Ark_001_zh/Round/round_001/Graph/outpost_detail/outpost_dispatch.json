@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "临时指挥台相邻的协调房间。",
+  "id": "outpost_dispatch",
+  "kind": "graph",
+  "name": "任务协调间",
+  "parent_id": "outpost_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

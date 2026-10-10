@@ -1,0 +1,23 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Manor buildings, corridors, and evidence courtyard",
+  "id": "willow_manor",
+  "kind": "graph",
+  "name": "Willow Brook Manor",
+  "parent_id": "willow_manor_graph",
+  "second_level_graph_ids": [
+    "courtyard",
+    "service_lane",
+    "laundry",
+    "stable_lane",
+    "stable",
+    "kitchen_lane",
+    "kitchen",
+    "garden_path",
+    "garden_row_one",
+    "garden_row_two",
+    "garden_shed"
+  ],
+  "type": "first_level_graph_meta"
+}

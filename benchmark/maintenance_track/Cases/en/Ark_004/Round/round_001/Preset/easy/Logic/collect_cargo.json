@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The actor collects a supply from its storage place, changing only that supply's direct holder.",
+  "id": "collect_cargo",
+  "kind": "logic",
+  "name": "Collect Supplies",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rack_lane",
+  "parent_id": "scenery",
+  "name": "景架通道",
+  "description": "库房一侧的完整架间道路，入口仍在转运廊之后",
+  "q": 2,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

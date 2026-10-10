@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The student team approaches the back door via the alley from the edge of the slum.",
+  "id": "school_back_lane",
+  "kind": "graph",
+  "name": "Approach alley outside the school back door",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

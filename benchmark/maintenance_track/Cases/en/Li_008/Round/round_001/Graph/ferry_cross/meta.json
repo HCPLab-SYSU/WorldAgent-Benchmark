@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited adjacent roads and functional rooms of the Ferry Crossing and Evidence Offices",
+  "id": "ferry_cross",
+  "kind": "graph",
+  "name": "Ferry Crossing and Evidence Offices",
+  "parent_id": "tide_wharf_graph",
+  "second_level_graph_ids": [
+    "justice_entry",
+    "evidence_entry",
+    "evidence_room"
+  ],
+  "type": "first_level_graph_meta"
+}

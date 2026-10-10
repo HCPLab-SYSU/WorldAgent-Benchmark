@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "noan",
+  "item_type_id": "person",
+  "name": "诺安",
+  "description": "另一独立见证人，初在东入口，尚未进入阅览室",
+  "asset_path": "Assets/objects/Ark/archive_witness.json",
+  "properties": {
+    "purpose": "另一独立见证人，初在东入口，尚未进入阅览室"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_entry"
+  }
+}

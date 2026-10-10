@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "kitchen",
+  "parent_id": "quiet_wing",
+  "name": "厨房",
+  "description": "昨夜收条的作业地点，原收条本轮已在餐厅保管",
+  "q": 2,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

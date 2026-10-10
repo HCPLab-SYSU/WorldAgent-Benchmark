@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "Elder; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "elder",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Elder",
+  "properties": {
+    "name": "Elder",
+    "role": "Elder"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "official",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

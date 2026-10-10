@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "return_document",
+  "name": "原文书归资料袋",
+  "description": "把已封装的同一原文书放回现场资料袋，只改变文书 holder，不封装或更换内容。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "归存者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已封装原文书"
+    },
+    "bag": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同地资料袋"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$bag"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Records the operational state of the actual clearance action from its start to its transition into the final phase; orders issued or meeting minutes do not automatically substitute for world progress.",
+  "holder": {
+    "id": "command_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "ark2_clearance_operation",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Chernobog clearance operation command status",
+  "properties": {
+    "name": "Chernobog clearance operation command status",
+    "purpose": "active clearance operation phase"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_started"
+  },
+  "type": "item_instance"
+}

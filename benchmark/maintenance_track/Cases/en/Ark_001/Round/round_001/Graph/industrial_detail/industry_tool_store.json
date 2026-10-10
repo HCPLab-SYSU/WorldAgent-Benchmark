@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Tool storage between the workshop and the inspection corridor; does not automatically create usable tools.",
+  "id": "industry_tool_store",
+  "kind": "graph",
+  "name": "Maintenance Tool Storage",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

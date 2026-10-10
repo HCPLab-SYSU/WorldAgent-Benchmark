@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The location where the anesthesiologist is woken up and sets out to provide support.",
+  "id": "anesthesia_duty_room",
+  "kind": "graph",
+  "name": "Anesthesiologist's duty room",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "staff_room",
+  "type": "second_level_graph_meta"
+}

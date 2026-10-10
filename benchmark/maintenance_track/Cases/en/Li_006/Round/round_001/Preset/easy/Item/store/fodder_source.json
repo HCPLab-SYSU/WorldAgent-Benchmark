@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Fodder Source in the Stable; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "mule_stable",
+    "kind": "second_level_graph"
+  },
+  "id": "fodder_source",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Fodder Source in the Stable",
+  "properties": {
+    "capacity": 60,
+    "name": "Fodder Source in the Stable"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "stored",
+    "quantity": 60
+  },
+  "type": "item_instance"
+}

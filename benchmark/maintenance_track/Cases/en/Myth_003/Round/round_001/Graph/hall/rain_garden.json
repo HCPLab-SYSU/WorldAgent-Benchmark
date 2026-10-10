@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "description": "Water-retaining ground separating the foyer from the maintenance stone path",
+  "id": "rain_garden",
+  "kind": "graph",
+  "name": "Sunken rain garden",
+  "parent_id": "hall",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

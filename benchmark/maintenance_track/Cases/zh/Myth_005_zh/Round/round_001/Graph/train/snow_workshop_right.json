@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_workshop_right",
+  "parent_id": "train",
+  "name": "检修车右侧积雪",
+  "description": "车壁外积雪，不能绕到其他车厢",
+  "q": -21,
+  "r": 2,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

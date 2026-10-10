@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_medic.json",
+  "description": "physician standing outside the medical car door on the siding, attending the casualty",
+  "holder": {
+    "id": "siding",
+    "kind": "second_level_graph"
+  },
+  "id": "ila",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ila",
+  "properties": {
+    "purpose": "physician standing outside the medical car door on the siding, attending the casualty"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

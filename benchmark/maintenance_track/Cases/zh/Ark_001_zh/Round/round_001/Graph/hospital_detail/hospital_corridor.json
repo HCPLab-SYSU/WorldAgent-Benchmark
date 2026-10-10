@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "护士推动担架床的院内走廊，连接急诊、血库与手术区。",
+  "id": "hospital_corridor",
+  "kind": "graph",
+  "name": "院内医疗走廊",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

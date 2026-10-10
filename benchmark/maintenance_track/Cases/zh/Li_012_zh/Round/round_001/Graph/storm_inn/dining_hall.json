@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dining_hall",
+  "parent_id": "storm_inn",
+  "name": "堂面",
+  "description": "堂面；实物在本格定位",
+  "q": 2,
+  "r": 0,
+  "terrain": "hall",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

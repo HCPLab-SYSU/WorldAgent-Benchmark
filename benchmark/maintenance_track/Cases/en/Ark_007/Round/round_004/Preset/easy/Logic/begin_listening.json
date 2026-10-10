@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person physically holds the monitor key beside the broadcast terminal, entering a continuous-listening busy state; this only changes the person's own state and does not start the broadcast automatically.",
+  "id": "begin_listening",
+  "kind": "logic",
+  "name": "Hold the monitor key",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual person pressing the monitor key",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "terminal": {
+      "description": "Broadcast terminal at the same location",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "listening"
+  }
+}

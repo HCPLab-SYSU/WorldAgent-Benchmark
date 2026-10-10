@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The designated suspect actually attempts to blend into the crowd entering the city at the north entrance; no new destination position is produced, this cannot be inferred retrospectively from being intercepted later, nor does it mean the checkpoint card has been successfully passed.",
+  "id": "r2_attempt_to_blend_in",
+  "kind": "logic",
+  "name": "Suspect attempts to blend in at the north entrance",
+  "trigger_inputs": {
+    "entrance": {
+      "description": "North entrance where an infiltration attempt is carried out",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "patient": {
+      "description": "The one who actually attempts to infiltrate",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

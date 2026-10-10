@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tower",
+  "parent_id": "station",
+  "name": "塔台",
+  "description": "观察火山与海湾并登记灰云警报的地点",
+  "q": 3,
+  "r": -3,
+  "terrain": "tower",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

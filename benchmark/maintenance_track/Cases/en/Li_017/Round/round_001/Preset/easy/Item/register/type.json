@@ -1,0 +1,59 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "register entity type in the rune artisan exam case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "register",
+  "kind": "item",
+  "name": "register",
+  "properties": {
+    "category": {
+      "description": "fixed description field of category ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "archived": {
+      "description": "actual state of archived ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "current state of content ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "decision": {
+      "description": "actual state of decision ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "review": {
+      "description": "actual state of review ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "actual state of sealed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "self_check": {
+      "description": "actual state of self_check ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

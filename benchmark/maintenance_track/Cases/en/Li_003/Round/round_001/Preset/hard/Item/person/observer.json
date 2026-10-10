@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Collapse Observer; independent identity and actual state",
+  "holder": {
+    "id": "muster_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "observer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Collapse Observer",
+  "properties": {
+    "count": 1,
+    "name": "Collapse Observer",
+    "role": "Collapse Observer"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

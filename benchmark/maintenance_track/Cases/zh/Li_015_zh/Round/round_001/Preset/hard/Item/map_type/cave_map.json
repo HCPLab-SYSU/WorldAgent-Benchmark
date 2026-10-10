@@ -1,0 +1,18 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cave_map",
+  "item_type_id": "map_type",
+  "name": "洞窟草图",
+  "description": "洞窟草图；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "洞窟草图"
+  },
+  "state": {
+    "known": [],
+    "content": "待勘探",
+    "phase": "working"
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "门房休班与镇上往来的记录",
+  "holder": {
+    "kind": "item",
+    "id": "detective"
+  },
+  "id": "gatekeeper_trail_record",
+  "item_type_id": "gatekeeper_trail_record",
+  "kind": "item",
+  "name": "门房行踪往来记录",
+  "properties": {
+    "name": "门房行踪往来记录"
+  },
+  "state": {
+    "content": "未记载",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

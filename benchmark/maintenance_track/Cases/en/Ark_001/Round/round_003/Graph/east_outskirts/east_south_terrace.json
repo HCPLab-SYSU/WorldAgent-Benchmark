@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "The wasteland terrace on the outskirts of the farm station.",
+  "id": "east_south_terrace",
+  "kind": "graph",
+  "name": "Southeast wasteland terrace",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

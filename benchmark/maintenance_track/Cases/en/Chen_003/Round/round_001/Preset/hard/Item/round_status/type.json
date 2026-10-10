@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Chen/record.json",
+  "description": "round_status entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "round_status",
+  "kind": "item",
+  "name": "round_status",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "current state of status ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

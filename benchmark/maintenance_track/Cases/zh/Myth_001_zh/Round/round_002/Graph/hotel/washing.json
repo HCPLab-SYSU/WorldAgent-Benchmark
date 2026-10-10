@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "washing",
+  "parent_id": "hotel",
+  "name": "清洗边台",
+  "description": "检验室南侧清洁通道，提供同翼替代路线",
+  "q": 4,
+  "r": -1,
+  "terrain": "laboratory",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/laboratory.json"
+}

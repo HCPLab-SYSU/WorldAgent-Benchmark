@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "description": "Independent person identity, wristband, medical record and boarding registration; may be carried by a boat",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "boat"
+    ],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Harbor personnel",
+  "properties": {
+    "medical_record": {
+      "description": "Personal medical-record identity",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "wristband": {
+      "description": "Personal wristband identifier",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "registered": {
+      "description": "Whether boarding information has been registered",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

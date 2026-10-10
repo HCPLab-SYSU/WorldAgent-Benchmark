@@ -1,0 +1,51 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "Independent identity, location, sustained work, and statement",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Archive investigator",
+  "properties": {},
+  "state": {
+    "archiving": {
+      "description": "Whether this person's own archiving of this route's materials is in progress, which is different from original-page guard",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "comparing": {
+      "description": "Whether physical-evidence comparison work is in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "guarding": {
+      "description": "Whether the deed pages involved in the case are under sustained guard; other independent records are kept by their respective verifiers",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "interviewing": {
+      "description": "Whether the independent interview record window is open",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "searching": {
+      "description": "Whether an independent archive search is in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "statement": {
+      "description": "The party's original statement",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "verification": {
+      "description": "Understanding of an existing statement as pending verification, supported, or refuted by external evidence; the original statement and historical versions are still retained",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

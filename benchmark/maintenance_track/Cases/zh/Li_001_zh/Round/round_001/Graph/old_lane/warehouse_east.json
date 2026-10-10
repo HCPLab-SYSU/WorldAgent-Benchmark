@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "warehouse_east",
+  "parent_id": "old_lane",
+  "name": "东仓门外",
+  "description": "东门值守操作处",
+  "q": 2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

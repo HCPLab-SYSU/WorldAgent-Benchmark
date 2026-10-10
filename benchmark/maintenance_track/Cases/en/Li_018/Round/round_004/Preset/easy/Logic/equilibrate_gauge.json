@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Gauges settle to the same temperature; completes only this independent state change",
+  "id": "equilibrate_gauge",
+  "kind": "logic",
+  "name": "Gauges settle to the same temperature",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.thermal",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "settled"
+  }
+}

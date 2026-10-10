@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/rubble.json",
+  "description": "The actual space cell of the garden ash heap",
+  "id": "ash_heap",
+  "kind": "graph",
+  "name": "Garden Ash Heap",
+  "parent_id": "willow_manor",
+  "q": -5,
+  "r": 6,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "rubble",
+  "type": "second_level_graph_meta"
+}

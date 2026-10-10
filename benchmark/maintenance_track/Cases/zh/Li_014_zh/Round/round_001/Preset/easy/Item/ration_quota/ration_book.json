@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ration_book",
+  "item_type_id": "ration_quota",
+  "name": "配给册",
+  "description": "配给册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "配给册",
+    "rule": "每人每日半囊"
+  },
+  "state": {
+    "content": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ration_clerk"
+  }
+}

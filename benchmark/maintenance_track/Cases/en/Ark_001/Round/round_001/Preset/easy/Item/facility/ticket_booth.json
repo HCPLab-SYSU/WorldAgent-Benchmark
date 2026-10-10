@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "the ticket booth ignited by Reunion members",
+  "holder": {
+    "id": "west_ticket",
+    "kind": "second_level_graph"
+  },
+  "id": "ticket_booth",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "West Gate ticket booth",
+  "properties": {
+    "name": "West Gate ticket booth",
+    "purpose": "the ticket booth ignited by Reunion members"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

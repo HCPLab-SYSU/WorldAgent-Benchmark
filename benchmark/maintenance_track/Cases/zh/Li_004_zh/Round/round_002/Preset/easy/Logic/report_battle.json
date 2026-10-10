@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "report_battle",
+  "name": "望楼亲见战况报告",
+  "description": "在望楼值守的斥候独立报告两门被围，不挪动自己或城门",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.battle_report",
+    "value": "已报两门被围"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vestibule",
+  "parent_id": "train",
+  "name": "连接平台",
+  "description": "乘务与卧铺车之间，原封车记录在内侧台，外门保持封闭；台边检查灯复示端与隔间门前接收同一明暗提示，不要求跨端台直接看见另一人",
+  "q": -7,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [
+    "check_signal_repeater"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

@@ -1,0 +1,26 @@
+{
+  "description": "侦察员对已经发现的谷仓横梁整合运动徽章拍照留证；不代替发现，不声称取走徽章；实际留下影像记录。",
+  "id": "photograph_barn_badge",
+  "kind": "logic",
+  "name": "徽章拍照留证",
+  "trigger_inputs": {
+    "actor": {
+      "description": "侦察干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "badge": {
+      "description": "横梁徽章",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "badge_photo",
+    "target_kind": "item",
+    "value": "谷仓横梁上的整合运动徽章已拍照留证"
+  },
+  "asset_path": null
+}

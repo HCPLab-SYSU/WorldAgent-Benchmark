@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the assessor checks one of the four items (ventilation, support, gas, geology) at the office shed; item-by-item submissions must preserve earlier valid checks",
+  "id": "assessment_check",
+  "kind": "logic",
+  "name": "item-by-item assessment material check",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the real field content produced by this single action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

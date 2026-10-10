@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clinic_worker",
+  "item_type_id": "person",
+  "name": "诊所工作人员",
+  "description": "未具名的诊所窗内工作人员，负责腾出验收台",
+  "properties": {
+    "duty": "准备诊所验收台"
+  },
+  "state": {
+    "health": "健康",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "不适用",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clinic"
+  },
+  "asset_path": "Assets/objects/Ark/civilian.json"
+}

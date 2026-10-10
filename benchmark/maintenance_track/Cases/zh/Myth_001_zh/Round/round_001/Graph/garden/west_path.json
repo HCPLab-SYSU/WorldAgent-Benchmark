@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_path",
+  "parent_id": "garden",
+  "name": "西步道",
+  "description": "钟旁西侧的宽步道",
+  "q": -1,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

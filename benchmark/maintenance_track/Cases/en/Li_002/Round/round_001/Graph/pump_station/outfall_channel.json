@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "in-channel maintenance waterway; personnel entry or work is strictly forbidden while any unit runs",
+  "id": "outfall_channel",
+  "kind": "graph",
+  "name": "outfall channel",
+  "parent_id": "pump_station",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

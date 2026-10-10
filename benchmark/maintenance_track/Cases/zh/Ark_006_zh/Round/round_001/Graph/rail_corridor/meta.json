@@ -1,0 +1,29 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "rail_corridor",
+  "parent_id": "grey_ridge",
+  "name": "外缘轨道走廊",
+  "description": "连接整备场与避风区的多段露天钢轨及独立巡检步道",
+  "second_level_graph_ids": [
+    "cinder_west",
+    "retaining_north",
+    "embankment_north",
+    "signal_hut",
+    "observation_toe",
+    "track_west",
+    "wind_cut",
+    "relay",
+    "track_east",
+    "refuge_approach",
+    "path_west",
+    "path_drain",
+    "path_relay",
+    "path_east",
+    "path_border",
+    "gully",
+    "ash_slope"
+  ],
+  "cell_size": 1.7,
+  "asset_path": null
+}

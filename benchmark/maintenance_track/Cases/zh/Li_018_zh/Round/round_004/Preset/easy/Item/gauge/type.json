@@ -1,0 +1,49 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "可校准、有量程与检定有效期的量具类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "gauge",
+  "kind": "item",
+  "name": "量具",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "calibrated": {
+      "description": "是否已校准合格",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "valid_until": {
+      "description": "检定有效期",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "thermal": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "thermal 的实际世界状态"
+    },
+    "comparison": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "comparison 的实际世界状态"
+    },
+    "correction": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "correction 的实际世界状态"
+    }
+  },
+  "type": "item_type"
+}

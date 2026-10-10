@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "receive_reception_reply",
+  "name": "收到诊所接收回复",
+  "description": "调度员经电台实际收到城郊诊所同意接收两批药品的回复；本次不同时归档回执。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "收到回复的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于接收回复的电台"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "诊所实际发回的接收内容"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "move_person",
+  "name": "人物沿一条开放相邻连接移动",
+  "description": "人物沿一条开放相邻连接移动；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "当前直接相邻的实际目的格"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  },
+  "asset_path": null
+}

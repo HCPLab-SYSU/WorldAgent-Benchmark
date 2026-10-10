@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "the cellar beneath the slum water tower that can hold the wounded; the position is indicated by an entrant holder pointing to this facility",
+  "holder": {
+    "id": "water_cellar_interior",
+    "kind": "second_level_graph"
+  },
+  "id": "water_cellar",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Water tower cellar",
+  "properties": {
+    "name": "Water tower cellar",
+    "purpose": "temporary hiding place for the wounded"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

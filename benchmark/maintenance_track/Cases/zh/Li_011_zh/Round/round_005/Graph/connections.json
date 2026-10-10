@@ -1,0 +1,214 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "weaving_order_graph",
+  "connections": {
+    "berth_ship__final_shed": {
+      "id": "berth_ship__final_shed",
+      "a_id": "berth_ship",
+      "b_id": "final_shed",
+      "form": "path",
+      "name": "berth_ship 至 final_shed",
+      "description": "码头通路（既有端点）",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_to_second_berth": {
+      "id": "quay_to_second_berth",
+      "a_id": "quay_walk",
+      "b_id": "berth_two",
+      "form": "path",
+      "name": "岸道至第二船泊位",
+      "description": "二批装船岸侧入口",
+      "tags": [
+        "land"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ramp_to_second_berth": {
+      "id": "ramp_to_second_berth",
+      "a_id": "cargo_ramp",
+      "b_id": "berth_two",
+      "form": "path",
+      "name": "北坡至第二船泊位",
+      "description": "北侧装卸支路",
+      "tags": [
+        "land"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "second_berth_to_north_channel": {
+      "id": "second_berth_to_north_channel",
+      "a_id": "berth_two",
+      "b_id": "north_channel",
+      "form": "waterway",
+      "name": "第二船泊位至北出航弯",
+      "description": "第二船先驶离北泊位",
+      "tags": [
+        "ship_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_channel_to_main": {
+      "id": "north_channel_to_main",
+      "a_id": "north_channel",
+      "b_id": "river_channel",
+      "form": "waterway",
+      "name": "北出航弯至主航道",
+      "description": "转入可驶出本河段的连续主航道",
+      "tags": [
+        "ship_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_to_final_shed": {
+      "id": "quay_to_final_shed",
+      "a_id": "quay_walk",
+      "b_id": "final_shed",
+      "form": "path",
+      "name": "岸道至尾批棚",
+      "description": "码头南侧连续货道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "final_shed_to_third_berth": {
+      "id": "final_shed_to_third_berth",
+      "a_id": "final_shed",
+      "b_id": "berth_three",
+      "form": "path",
+      "name": "尾批棚至第三船泊位",
+      "description": "三批装船岸侧入口",
+      "tags": [
+        "land"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "third_berth_to_channel": {
+      "id": "third_berth_to_channel",
+      "a_id": "berth_three",
+      "b_id": "river_channel",
+      "form": "waterway",
+      "name": "第三船泊位至航道",
+      "description": "三船实际离泊水路",
+      "tags": [
+        "ship_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inspect_to_east_passage": {
+      "id": "inspect_to_east_passage",
+      "a_id": "inspect_bench",
+      "b_id": "east_passage",
+      "form": "path",
+      "name": "验案至东廊",
+      "description": "归档沿既有坊内道路实际到东廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_passage_to_ledger": {
+      "id": "east_passage_to_ledger",
+      "a_id": "east_passage",
+      "b_id": "ledger_room",
+      "form": "door",
+      "name": "东廊至账房阁",
+      "description": "阁屋入口，不与账房隔格直连",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "subrack_to_ledger": {
+      "id": "subrack_to_ledger",
+      "a_id": "sub_rack",
+      "b_id": "ledger_room",
+      "form": "path",
+      "name": "次布架至账房阁",
+      "description": "北侧替代通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "bay_a_to_receipt": {
+      "id": "bay_a_to_receipt",
+      "a_id": "loom_bay_a",
+      "b_id": "receipt_desk",
+      "form": "path",
+      "name": "甲机位至回执案",
+      "description": "沿北侧过道逐格到案",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "subrack_to_receipt": {
+      "id": "subrack_to_receipt",
+      "a_id": "sub_rack",
+      "b_id": "receipt_desk",
+      "form": "path",
+      "name": "次布架至回执案",
+      "description": "回执案与北道形成回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_to_idle": {
+      "id": "service_to_idle",
+      "a_id": "service_walk",
+      "b_id": "idle_rack",
+      "form": "path",
+      "name": "南过道至器具架",
+      "description": "归位器具的搬运路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_passage_to_idle": {
+      "id": "east_passage_to_idle",
+      "a_id": "east_passage",
+      "b_id": "idle_rack",
+      "form": "path",
+      "name": "东廊至器具架",
+      "description": "阁外南侧工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

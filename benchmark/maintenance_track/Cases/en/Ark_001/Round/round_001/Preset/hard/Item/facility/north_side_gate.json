@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Side gate collapsed in the North Gate explosion; status indicates gate integrity",
+  "holder": {
+    "id": "north_side_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "north_side_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "North Gate Side Gate",
+  "properties": {
+    "name": "North Gate Side Gate",
+    "purpose": "Side gate collapsed in the North Gate explosion; status indicates gate integrity"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

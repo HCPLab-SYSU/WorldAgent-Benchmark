@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quarry_approach",
+  "parent_id": "granite_reach",
+  "name": "采石坡道",
+  "description": "绕河沟上行的石料运输坡道",
+  "q": 4,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

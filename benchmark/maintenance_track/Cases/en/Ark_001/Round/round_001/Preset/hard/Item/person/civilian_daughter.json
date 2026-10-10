@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Daughter crouching with her mother under the clock tower street lamp, has independent holder",
+  "holder": {
+    "id": "lamp_exposure",
+    "kind": "second_level_graph"
+  },
+  "id": "civilian_daughter",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Daughter under the street lamp",
+  "properties": {
+    "name": "Daughter under the street lamp",
+    "role": "Civilian"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

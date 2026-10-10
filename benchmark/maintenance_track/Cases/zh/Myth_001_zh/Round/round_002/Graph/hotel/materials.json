@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "materials",
+  "parent_id": "hotel",
+  "name": "耗材间",
+  "description": "检验翼入口旁的空套与器材存放处",
+  "q": 3,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

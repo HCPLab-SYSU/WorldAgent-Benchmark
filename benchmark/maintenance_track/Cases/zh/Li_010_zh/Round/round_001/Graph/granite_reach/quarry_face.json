@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quarry_face",
+  "parent_id": "granite_reach",
+  "name": "采石场",
+  "description": "石料在此开采，不在料场凭空增加",
+  "q": 5,
+  "r": -2,
+  "terrain": "quarry",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

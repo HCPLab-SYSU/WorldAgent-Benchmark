@@ -1,0 +1,15 @@
+{
+  "description": "工业供电波动使医院血库冷藏柜告警灯亮起；不把告警等同于血液失效。",
+  "id": "blood_alarm",
+  "kind": "logic",
+  "name": "血库冷藏柜供电告警",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "blood_fridge_alarm",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

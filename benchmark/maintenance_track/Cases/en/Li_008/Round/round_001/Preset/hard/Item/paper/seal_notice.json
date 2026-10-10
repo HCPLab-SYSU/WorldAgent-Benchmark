@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Case Sealing Notice Original; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "officer",
+    "kind": "item"
+  },
+  "id": "seal_notice",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Case Sealing Notice Original",
+  "properties": {
+    "name": "Case Sealing Notice Original",
+    "source_text": "Sealing notice for the warehouse in this case."
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": null,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write_new_card",
+  "name": "书写独立更正卡",
+  "description": "在一张独立新卡写入已确认配方与其固定盒身份，不安装卡，也不涂改旧卡",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "写卡者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "该卡对应的盒子"
+    },
+    "card": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立新卡纸张"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已确认的对应关系文字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$card",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

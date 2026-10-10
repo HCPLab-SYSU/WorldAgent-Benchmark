@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "South Lane's real spatial cell",
+  "id": "south_lane",
+  "kind": "graph",
+  "name": "South Lane",
+  "parent_id": "dune_belt",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "official_road",
+  "parent_id": "grain_depot",
+  "name": "官道疑兵位",
+  "description": "官道疑兵位的实际空间地块",
+  "q": 6,
+  "r": -2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

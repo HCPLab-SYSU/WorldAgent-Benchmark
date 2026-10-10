@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "recruitment notice spot; the physical object is located in this cell",
+  "id": "notice_board",
+  "kind": "graph",
+  "name": "recruitment notice spot",
+  "parent_id": "storm_inn",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

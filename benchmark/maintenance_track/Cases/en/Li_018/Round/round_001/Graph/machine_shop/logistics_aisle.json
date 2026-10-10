@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Material-hauling route from the loading dock to the crane bay",
+  "id": "logistics_aisle",
+  "kind": "graph",
+  "name": "Hauling passage west section",
+  "parent_id": "machine_shop",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

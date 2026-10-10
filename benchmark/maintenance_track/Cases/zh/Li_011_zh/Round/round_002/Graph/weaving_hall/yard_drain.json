@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "yard_drain",
+  "parent_id": "weaving_hall",
+  "name": "坊院排水沟",
+  "description": "后院南缘敞沟，不能跨沟抄近路",
+  "q": 3,
+  "r": 2,
+  "terrain": "ditch",
+  "tags": [
+    "barrier",
+    "drain"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "arrow_reserve",
+  "item_type_id": "stock",
+  "name": "城内箭库实箭",
+  "description": "城内箭库实箭；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "城内箭库实箭"
+  },
+  "state": {
+    "amount": 500
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "arrow_store"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "dough portion basin; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "dough_basin",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "dough portion basin",
+  "properties": {
+    "name": "dough portion basin"
+  },
+  "state": {
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

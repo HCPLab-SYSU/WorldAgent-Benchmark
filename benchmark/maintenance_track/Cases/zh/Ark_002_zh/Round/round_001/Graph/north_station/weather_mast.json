@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "weather_mast",
+  "parent_id": "north_station",
+  "name": "气象杆坪",
+  "description": "电台与山脊入口之间的观测小坪",
+  "q": -3,
+  "r": 0,
+  "terrain": "tower",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

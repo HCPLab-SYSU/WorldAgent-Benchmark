@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "well shaft is not standable; the physical object is located in this cell",
+  "id": "well_depth",
+  "kind": "graph",
+  "name": "well shaft is not standable",
+  "parent_id": "storm_inn",
+  "q": 7,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

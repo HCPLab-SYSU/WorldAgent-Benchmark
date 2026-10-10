@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "original_film",
+  "item_type_id": "document",
+  "name": "验装连续原底片",
+  "description": "剧院本轮已交到检验间的连续原片；历史画面已存在但尚未核验",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "剧院验装档案原片"
+  },
+  "state": {
+    "content": "银面具内缘有旧修补缺口，装在十七号封条、三角铆钉的红箱；连续画面显示真箱装在后部展品滚台，星形铆钉空景箱已在独立的前升降台，两箱并非同一托位。",
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

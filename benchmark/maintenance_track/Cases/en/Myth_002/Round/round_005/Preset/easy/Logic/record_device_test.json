@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Keep this actual test observation on the equipment itself, including a keyless test turn and a release observation; does not change the setting, start the line, or substitute text for the actual test.",
+  "id": "record_device_test",
+  "kind": "logic",
+  "name": "Record an actual equipment test",
+  "trigger_inputs": {
+    "actor": {
+      "description": "on-site tester",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "the equipment actually tested",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation": {
+      "description": "this round's actual test process and observations",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.test_record",
+    "target_id": "$device",
+    "target_kind": "item",
+    "value": "$observation"
+  }
+}

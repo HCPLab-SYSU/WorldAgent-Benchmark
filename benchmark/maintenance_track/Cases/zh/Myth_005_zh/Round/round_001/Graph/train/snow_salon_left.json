@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_salon_left",
+  "parent_id": "train",
+  "name": "休息车左侧积雪",
+  "description": "开柜外是完整车壁，不是藏身出口",
+  "q": 1,
+  "r": -2,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

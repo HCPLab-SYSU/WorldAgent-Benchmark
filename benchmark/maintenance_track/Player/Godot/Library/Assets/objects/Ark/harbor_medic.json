@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_medic.png",
+  "tint": "#FFFFFF",
+  "priority": 18,
+  "state_overlays": [
+    {
+      "field": "registered",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    }
+  ]
+}

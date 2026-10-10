@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The fork on the truck bypass side road outside the sentry position, with no exit that skips the checkpoint and enters the city area.",
+  "id": "lg_bypass_outer",
+  "kind": "graph",
+  "name": "Outer Fork of the Bypass Side Road",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

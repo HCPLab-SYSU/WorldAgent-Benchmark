@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "从后门进入后先到门厅，再经医疗走廊到急诊，不后门直通急诊室。",
+  "id": "hospital_rear_lobby",
+  "kind": "graph",
+  "name": "医院后门厅",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "lobby",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "elevation boundary on the north side of the yard, cannot be climbed",
+  "id": "ridge_yard",
+  "kind": "graph",
+  "name": "Grey Ridge Rock Ledge",
+  "parent_id": "yard",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

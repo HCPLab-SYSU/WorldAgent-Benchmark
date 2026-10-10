@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "受爆炸震塌的侧闸所在位置。",
+  "id": "north_side_gate",
+  "kind": "graph",
+  "name": "北门侧闸",
+  "parent_id": "north_gate_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

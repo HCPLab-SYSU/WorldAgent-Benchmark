@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "counting_room",
+  "parent_id": "weaving_hall",
+  "name": "账房",
+  "description": "织坊账房",
+  "q": 2,
+  "r": -1,
+  "terrain": "indoor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

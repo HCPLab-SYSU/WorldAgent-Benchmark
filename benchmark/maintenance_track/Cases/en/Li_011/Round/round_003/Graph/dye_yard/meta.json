@@ -1,0 +1,25 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "The hired dye-and-dry yard",
+  "id": "dye_yard",
+  "kind": "graph",
+  "name": "Dye-and-dry yard",
+  "parent_id": "weaving_order_graph",
+  "second_level_graph_ids": [
+    "dye_vat_row",
+    "vat_one",
+    "vat_two",
+    "dry_rack_row",
+    "rain_shed",
+    "rain_lane",
+    "dye_office",
+    "sunny_yard",
+    "dye_entrance",
+    "rack_west_walk",
+    "dye_drain",
+    "dye_east_gate",
+    "wharf_approach"
+  ],
+  "type": "first_level_graph_meta"
+}

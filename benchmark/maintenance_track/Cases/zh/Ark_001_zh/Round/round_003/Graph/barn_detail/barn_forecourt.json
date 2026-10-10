@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "谷仓外部的接近地坪，不等同进入谷仓地面。",
+  "id": "barn_forecourt",
+  "kind": "graph",
+  "name": "谷仓门前荒坪",
+  "parent_id": "barn_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "servant_walk",
+  "parent_id": "moor_estate",
+  "name": "仆舍前路",
+  "description": "园径向仆舍延伸的途中路段",
+  "q": 0,
+  "r": 2,
+  "terrain": "road",
+  "tags": [
+    "mud_path"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

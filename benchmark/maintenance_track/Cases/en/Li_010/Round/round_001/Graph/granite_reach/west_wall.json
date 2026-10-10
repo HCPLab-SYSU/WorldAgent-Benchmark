@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "continuous wall west of the station front, with no shortcut through it",
+  "id": "west_wall",
+  "kind": "graph",
+  "name": "West Wall",
+  "parent_id": "granite_reach",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "obstacle"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "将走廊学生带回教室的教师群体",
+  "holder": {
+    "id": "school_corridor",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_teaching_staff",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "教务主任与教师",
+  "properties": {
+    "name": "教务主任与教师",
+    "role": "将走廊学生带回教室的教师群体"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

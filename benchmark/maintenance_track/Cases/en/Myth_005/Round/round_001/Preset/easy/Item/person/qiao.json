@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "description": "Assistant Qiao Jian, initially in the corridor",
+  "holder": {
+    "id": "corridor",
+    "kind": "second_level_graph"
+  },
+  "id": "qiao",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Assistant Qiao Jian",
+  "properties": {
+    "source": "Assistant Qiao Jian, initially in the corridor"
+  },
+  "state": {
+    "analyzing": false,
+    "interviewing": false,
+    "observing": false,
+    "testimony": []
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "weather",
+  "name": "环境风暴",
+  "description": "环境风暴；字段只表示本类别的物理状态或记录内容",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定的对象名称"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "平静、来袭或过境等环境阶段"
+    }
+  },
+  "holder": {
+    "mode": "none",
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": []
+  }
+}

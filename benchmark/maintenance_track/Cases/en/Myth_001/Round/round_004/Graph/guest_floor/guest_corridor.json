@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the central branching corridor of the guest floor",
+  "id": "guest_corridor",
+  "kind": "graph",
+  "name": "guest corridor",
+  "parent_id": "guest_floor",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

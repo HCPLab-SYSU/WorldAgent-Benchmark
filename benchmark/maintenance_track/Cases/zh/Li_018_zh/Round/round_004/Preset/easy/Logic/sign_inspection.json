@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "sign_inspection",
+  "name": "签认工件检验单",
+  "description": "签认工件检验单；只完成本次独立状态变化",
+  "asset_path": null,
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "item",
+    "target_id": "inspection_sheet",
+    "path": "state.signed",
+    "value": true
+  }
+}

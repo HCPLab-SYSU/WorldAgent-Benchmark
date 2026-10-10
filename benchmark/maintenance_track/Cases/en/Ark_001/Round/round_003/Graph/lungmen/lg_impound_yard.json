@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "A parking apron adjacent to the impound lot that does not change the impounded status of freight trucks.",
+  "id": "lg_impound_yard",
+  "kind": "graph",
+  "name": "Outer Parking Apron of the Impound Lot",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

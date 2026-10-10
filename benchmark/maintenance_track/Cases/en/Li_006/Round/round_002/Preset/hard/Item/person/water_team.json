@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Independent Water Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_convoy",
+    "kind": "item"
+  },
+  "id": "water_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Independent Water Team",
+  "properties": {
+    "name": "Independent Water Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

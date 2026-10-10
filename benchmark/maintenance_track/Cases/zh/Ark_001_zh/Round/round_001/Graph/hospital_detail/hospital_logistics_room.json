@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "医院后门侧的常规后勤接收空间，进入急诊仍需真实室内移动。",
+  "id": "hospital_logistics_room",
+  "kind": "graph",
+  "name": "后勤接收间",
+  "parent_id": "hospital_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

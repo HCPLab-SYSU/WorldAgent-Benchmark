@@ -1,0 +1,19 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Market where raw silk is bought",
+  "id": "silk_market",
+  "kind": "graph",
+  "name": "Silk Market",
+  "parent_id": "weaving_order_graph",
+  "second_level_graph_ids": [
+    "silk_shop_a",
+    "silk_shop_b",
+    "market_street",
+    "porter_guild",
+    "sample_desk",
+    "market_gate",
+    "market_west_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

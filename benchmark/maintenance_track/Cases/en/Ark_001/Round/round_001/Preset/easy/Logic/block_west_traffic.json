@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The construction material trucks actually block the West Gate freight vehicle access, but do not automatically seal all pedestrian routes.",
+  "id": "block_west_traffic",
+  "kind": "logic",
+  "name": "Material trucks blocking the freight gate",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_gate",
+    "target_kind": "item",
+    "value": "vehicle_access_blocked"
+  }
+}

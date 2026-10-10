@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "近卫局整体的详情入口，只到建筑正门前场。",
+  "id": "lg_hq_entry",
+  "kind": "graph",
+  "name": "近卫局正门前场",
+  "parent_id": "lg_hq_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person actually walks and changes their own direct position; it does not imply collecting, handing over, or any other position write for an object.",
+  "id": "walk",
+  "kind": "logic",
+  "name": "Personnel Walk",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The location reached by this walk",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

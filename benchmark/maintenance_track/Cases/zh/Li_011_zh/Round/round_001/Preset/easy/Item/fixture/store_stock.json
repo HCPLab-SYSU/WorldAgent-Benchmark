@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "store_stock",
+  "item_type_id": "fixture",
+  "name": "织坊库房",
+  "description": "织坊库房",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store_room"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "织坊库房",
+    "category": "fixture",
+    "capacity": 20,
+    "capacity_unit": "担"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

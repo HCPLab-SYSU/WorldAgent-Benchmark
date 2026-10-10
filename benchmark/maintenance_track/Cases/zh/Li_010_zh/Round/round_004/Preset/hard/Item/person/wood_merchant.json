@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "灰岩驿站故事中的木作坊主",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_merchant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "木作坊主",
+  "properties": {
+    "name": "木作坊主",
+    "role": "商人"
+  },
+  "state": {
+    "ready": false,
+    "activity": "空闲",
+    "employment": "既有职务"
+  },
+  "type": "item_instance"
+}

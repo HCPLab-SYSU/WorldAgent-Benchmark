@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "auxiliary equipment space beside the inner corridor",
+  "id": "supply",
+  "kind": "graph",
+  "name": "examination supply room",
+  "parent_id": "inquiry",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

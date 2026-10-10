@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_bed_observation",
+  "name": "开始留守观察",
+  "description": "一人在污染床旁开始持续观察，只改此人的观察状态，不代替诊断或灭菌。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际留守者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同场原污染床体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.observing",
+    "value": true
+  }
+}

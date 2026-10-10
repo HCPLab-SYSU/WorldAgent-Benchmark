@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_recheck",
+  "name": "复检首件并追加合格结论",
+  "description": "复检首件并追加合格结论；仅记录已发生事实，保留此前历史，不执行被记录的其他行为",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际作用对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次原子行为造成的直接结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

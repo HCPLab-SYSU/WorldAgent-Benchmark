@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "The residential yard in the direction of the school; does not constitute an entrance into the school itself.",
+  "id": "slum_south_court",
+  "kind": "graph",
+  "name": "Residential yard toward the school",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

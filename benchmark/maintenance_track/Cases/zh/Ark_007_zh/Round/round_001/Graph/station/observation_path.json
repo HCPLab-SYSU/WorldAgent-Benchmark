@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "observation_path",
+  "parent_id": "station",
+  "name": "塔外观察步道",
+  "description": "塔台与外庭之间的安全步行路线",
+  "q": 2,
+  "r": -3,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

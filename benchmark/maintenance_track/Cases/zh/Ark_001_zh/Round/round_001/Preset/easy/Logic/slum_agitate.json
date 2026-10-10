@@ -1,0 +1,16 @@
+{
+  "description": "鼓动者在旧水塔下实际高喊煽动口号，触发记录这次呼喊；不自动使感染者聚集，也不自动发生军警冲突。",
+  "id": "slum_agitate",
+  "kind": "logic",
+  "name": "在旧水塔下煽动感染者聚集",
+  "trigger_inputs": {
+    "agitator": {
+      "description": "实际在贫民区煽动聚集的鼓动者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

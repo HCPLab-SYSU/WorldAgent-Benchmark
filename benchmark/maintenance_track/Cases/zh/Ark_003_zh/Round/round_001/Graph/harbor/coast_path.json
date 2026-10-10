@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "coast_path",
+  "parent_id": "harbor",
+  "name": "高栈道入口",
+  "description": "从候船棚沿干燥岸面进入栈道",
+  "q": -2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

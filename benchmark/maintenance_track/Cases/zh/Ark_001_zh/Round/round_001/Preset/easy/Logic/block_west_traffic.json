@@ -1,0 +1,15 @@
+{
+  "description": "建材卡车实际堵住西门货运车辆进出位置，不自动封死所有步行通路。",
+  "id": "block_west_traffic",
+  "kind": "logic",
+  "name": "建材车堵货运闸口",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_gate",
+    "target_kind": "item",
+    "value": "vehicle_access_blocked"
+  },
+  "asset_path": null
+}

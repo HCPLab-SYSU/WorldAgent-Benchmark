@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "In the disconnected maintenance state, actively test-turn the selector with the designated work key, changing only that device's selection setting; does not automatically start a line, move a box, verify a signature or assign responsibility.",
+  "id": "test_selector",
+  "kind": "logic",
+  "name": "Test-turn the selector with the key",
+  "trigger_inputs": {
+    "actor": {
+      "description": "maintenance operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "key": {
+      "description": "the key actually tried",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "selection": {
+      "description": "the setting actively selected this round",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "selector": {
+      "description": "the actual control selector",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.setting",
+    "target_id": "$selector",
+    "target_kind": "item",
+    "value": "$selection"
+  }
+}

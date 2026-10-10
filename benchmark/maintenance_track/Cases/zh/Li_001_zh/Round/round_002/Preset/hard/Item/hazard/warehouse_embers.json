@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "warehouse_embers",
+  "item_type_id": "hazard",
+  "name": "旧仓屋顶余烬",
+  "description": "旧仓屋顶余烬；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_inside"
+  },
+  "properties": {
+    "name": "旧仓屋顶余烬",
+    "category": "hazard"
+  },
+  "state": {
+    "count": 1,
+    "status": "无明火"
+  }
+}

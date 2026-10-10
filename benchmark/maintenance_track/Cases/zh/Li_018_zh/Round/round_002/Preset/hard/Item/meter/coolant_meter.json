@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "机床区的水温表，尚未读数",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_meter",
+  "item_type_id": "meter",
+  "kind": "item",
+  "name": "水温表",
+  "properties": {
+    "name": "水温表"
+  },
+  "state": {
+    "reading": "未读数"
+  },
+  "type": "item_instance"
+}

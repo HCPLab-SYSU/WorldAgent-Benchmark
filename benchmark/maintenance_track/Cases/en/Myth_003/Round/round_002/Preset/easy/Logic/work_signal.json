@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The speaker actually relays a power-on command or a check-completed message to recipients at the same location, and the signal remains in the log; it does not switch any device on or off for the recipient, nor does it replace the check.",
+  "id": "work_signal",
+  "kind": "logic",
+  "name": "Relay an on-site work signal",
+  "trigger_inputs": {
+    "message": {
+      "description": "The actual command or message this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "Actual on-site recipients",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "speaker": {
+      "description": "On-site speaker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

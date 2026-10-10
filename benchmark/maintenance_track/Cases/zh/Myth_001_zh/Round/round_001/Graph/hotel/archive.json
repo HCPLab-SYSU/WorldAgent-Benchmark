@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive",
+  "parent_id": "hotel",
+  "name": "档案室",
+  "description": "原纸带和失窃柜所在",
+  "q": 1,
+  "r": -1,
+  "terrain": "archive",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/archive.json"
+}

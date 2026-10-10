@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Impassable boundary outside the head-end car body",
+  "id": "snow_head",
+  "kind": "graph",
+  "name": "Snow slope at the head",
+  "parent_id": "train",
+  "q": -26,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

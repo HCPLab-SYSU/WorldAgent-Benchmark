@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Face One adit, collapse boundary and trapped pocket",
+  "id": "face_one",
+  "kind": "graph",
+  "name": "Face One Collapse Work Area",
+  "parent_id": "tunnel_rescue_graph",
+  "second_level_graph_ids": [
+    "adit_track",
+    "breast_one",
+    "muck_heap_one",
+    "lining_bench",
+    "breakthrough_point",
+    "final_lining_seg",
+    "face_one_entry",
+    "trapped_pocket",
+    "one_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "灰河渡口故事中的赤鸢医士",
+  "holder": {
+    "id": "south_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "赤鸢医士",
+  "properties": {
+    "name": "赤鸢医士",
+    "role": "医士"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  },
+  "type": "item_instance"
+}

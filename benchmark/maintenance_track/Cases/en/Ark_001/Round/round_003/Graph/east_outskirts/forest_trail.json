@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "The frequently trodden path in the woodland two kilometers northeast of the farm station in the original text; this textual distance is not derived from local q/r.",
+  "id": "forest_trail",
+  "kind": "graph",
+  "name": "Forest trail northeast of the farm station",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "input:northeast_two_km"
+  ],
+  "terrain": "forest_path",
+  "type": "second_level_graph_meta"
+}

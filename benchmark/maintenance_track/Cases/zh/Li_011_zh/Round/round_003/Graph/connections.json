@@ -1,0 +1,215 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "weaving_order_graph",
+  "connections": {
+    "dye_vat_row__vat_one": {
+      "id": "dye_vat_row__vat_one",
+      "a_id": "dye_vat_row",
+      "b_id": "vat_one",
+      "form": "path",
+      "name": "dye_vat_row 至 vat_one",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dye_vat_row__vat_two": {
+      "id": "dye_vat_row__vat_two",
+      "a_id": "dye_vat_row",
+      "b_id": "vat_two",
+      "form": "path",
+      "name": "dye_vat_row 至 vat_two",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dry_rack_row__vat_one": {
+      "id": "dry_rack_row__vat_one",
+      "a_id": "dry_rack_row",
+      "b_id": "vat_one",
+      "form": "path",
+      "name": "dry_rack_row 至 vat_one",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dye_vat_row__rain_lane": {
+      "id": "dye_vat_row__rain_lane",
+      "a_id": "dye_vat_row",
+      "b_id": "rain_lane",
+      "form": "path",
+      "name": "dye_vat_row 至 rain_lane",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dye_office__dye_vat_row": {
+      "id": "dye_office__dye_vat_row",
+      "a_id": "dye_office",
+      "b_id": "dye_vat_row",
+      "form": "path",
+      "name": "dye_office 至 dye_vat_row",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dry_rack_row__sunny_yard": {
+      "id": "dry_rack_row__sunny_yard",
+      "a_id": "dry_rack_row",
+      "b_id": "sunny_yard",
+      "form": "path",
+      "name": "dry_rack_row 至 sunny_yard",
+      "description": "染场通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_to_side_gate": {
+      "id": "inner_to_side_gate",
+      "a_id": "gate_inner",
+      "b_id": "hall_side_gate",
+      "form": "path",
+      "name": "门内道至南侧门",
+      "description": "沿库西出入，不越院沟",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_gate_to_lane": {
+      "id": "side_gate_to_lane",
+      "a_id": "hall_side_gate",
+      "b_id": "south_lane",
+      "form": "gate",
+      "name": "南侧门至货巷",
+      "description": "门外一段实体货巷",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_to_dye_entrance": {
+      "id": "lane_to_dye_entrance",
+      "a_id": "south_lane",
+      "b_id": "dye_entrance",
+      "form": "road",
+      "name": "坊南货巷至染场西口",
+      "description": "相邻地区接壤路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dye_entrance_to_rain_lane": {
+      "id": "dye_entrance_to_rain_lane",
+      "a_id": "dye_entrance",
+      "b_id": "rain_lane",
+      "form": "road",
+      "name": "染场西口至避雨巷",
+      "description": "西侧连续货运路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vat_two_to_rack_walk": {
+      "id": "vat_two_to_rack_walk",
+      "a_id": "vat_two",
+      "b_id": "rack_west_walk",
+      "form": "path",
+      "name": "二号缸至架西通道",
+      "description": "二缸出布先过架西通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rack_walk_to_racks": {
+      "id": "rack_walk_to_racks",
+      "a_id": "rack_west_walk",
+      "b_id": "dry_rack_row",
+      "form": "path",
+      "name": "架西通道至晾架",
+      "description": "上架抢收的进出路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rack_walk_to_shed": {
+      "id": "rack_walk_to_shed",
+      "a_id": "rack_west_walk",
+      "b_id": "rain_shed",
+      "form": "path",
+      "name": "架西通道至苫棚",
+      "description": "绕染水沟的避雨通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "office_to_sunny": {
+      "id": "office_to_sunny",
+      "a_id": "dye_office",
+      "b_id": "sunny_yard",
+      "form": "path",
+      "name": "染场账房至晒场",
+      "description": "南侧作业通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "racks_to_east_gate": {
+      "id": "racks_to_east_gate",
+      "a_id": "dry_rack_row",
+      "b_id": "dye_east_gate",
+      "form": "path",
+      "name": "晾架至东货门",
+      "description": "干布外运货道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_gate_to_approach": {
+      "id": "east_gate_to_approach",
+      "a_id": "dye_east_gate",
+      "b_id": "wharf_approach",
+      "form": "road",
+      "name": "东货门至沿河货路",
+      "description": "染场至码头中间路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

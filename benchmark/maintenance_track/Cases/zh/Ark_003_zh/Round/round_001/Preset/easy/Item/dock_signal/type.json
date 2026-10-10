@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "dock_signal",
+  "name": "码头引航信号设施",
+  "description": "记录医院浮码头接船准备与引航灯状态的固定设施",
+  "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设施的现实职责"
+    }
+  },
+  "state": {
+    "receiving_prepared": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "医院是否已经开始准备接船"
+    },
+    "guidance_light": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "浮码头引航灯是否亮起"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the half pawn ticket seized outside the nephew's window",
+  "holder": {
+    "id": "nephew_window",
+    "kind": "second_level_graph"
+  },
+  "id": "pawn_ticket",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "Half Pawn Ticket",
+  "properties": {
+    "name": "Half Pawn Ticket"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "not yet inspected",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

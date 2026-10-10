@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outer_wall",
+  "parent_id": "scenery",
+  "name": "库区外墙",
+  "description": "后侧无外来通路，不能从此补放证据",
+  "q": 3,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "可计量并可净洗的符料与净化用剂实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "crystal",
+  "kind": "item",
+  "name": "crystal",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "amount 的当前状态",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "washed": {
+      "description": "washed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

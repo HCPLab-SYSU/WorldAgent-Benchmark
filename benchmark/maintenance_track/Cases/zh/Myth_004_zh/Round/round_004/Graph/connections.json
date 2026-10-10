@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "glass_court",
+  "connections": {
+    "cold_catalogue_passage": {
+      "id": "cold_catalogue_passage",
+      "a_id": "cold",
+      "b_id": "catalogue_passage",
+      "form": "door",
+      "name": "冷光室编目侧门",
+      "description": "先离开工作间进入走道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "catalogue_passage_catalogue": {
+      "id": "catalogue_passage_catalogue",
+      "a_id": "catalogue_passage",
+      "b_id": "catalogue",
+      "form": "door",
+      "name": "编目室门",
+      "description": "经走道进入编目室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gallery_catalogue": {
+      "id": "north_gallery_catalogue",
+      "a_id": "north_gallery",
+      "b_id": "catalogue",
+      "form": "door",
+      "name": "编目室南门",
+      "description": "文献可由北展廊送入，无需穿过受检样本",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

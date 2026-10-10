@@ -1,0 +1,21 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "pump_station",
+  "parent_id": "flood_levee_graph",
+  "name": "泵站区",
+  "description": "控制室、泵台及与渠内隔离的岸上巡查道",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "pump_pad",
+    "pump_house",
+    "drain_gate",
+    "outfall_channel",
+    "fuel_dump",
+    "pump_slip",
+    "channel_patrol_start",
+    "channel_patrol_mid",
+    "channel_patrol_end"
+  ]
+}

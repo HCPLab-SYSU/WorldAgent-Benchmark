@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "卸石驳承运的抛投石料批",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stone_yard"
+  },
+  "id": "stone_lot_barge",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "驳运石料批",
+  "properties": {
+    "category": "石料批",
+    "name": "驳运石料批"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "方"
+  },
+  "type": "item_instance"
+}

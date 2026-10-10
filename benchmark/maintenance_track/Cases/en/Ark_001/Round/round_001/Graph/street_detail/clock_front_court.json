@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "The open ground outside the entrance hall of the clock tower; you cannot go directly up to the window via the stairway.",
+  "id": "clock_front_court",
+  "kind": "graph",
+  "name": "Open ground south of the front of the clock tower",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

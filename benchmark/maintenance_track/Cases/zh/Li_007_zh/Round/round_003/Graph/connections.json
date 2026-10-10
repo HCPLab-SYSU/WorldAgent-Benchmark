@@ -1,0 +1,204 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "moor_graph",
+  "connections": {
+    "lodge_road": {
+      "id": "lodge_road",
+      "a_id": "lodge_gate",
+      "b_id": "moor_road",
+      "form": "door",
+      "name": "庄园西门",
+      "description": "出庄经西门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "road_farm": {
+      "id": "road_farm",
+      "a_id": "moor_road",
+      "b_id": "farm_lane",
+      "form": "road",
+      "name": "田边车道",
+      "description": "实际途中路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "farm_causeway": {
+      "id": "farm_causeway",
+      "a_id": "farm_lane",
+      "b_id": "causeway",
+      "form": "road",
+      "name": "田边堤路",
+      "description": "实际途中路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "causeway_gate": {
+      "id": "causeway_gate",
+      "a_id": "causeway",
+      "b_id": "town_gate",
+      "form": "road",
+      "name": "堤路镇口交界",
+      "description": "同尺度道路的区域边界衔接",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_road": {
+      "id": "gate_road",
+      "a_id": "town_gate",
+      "b_id": "town_road",
+      "form": "road",
+      "name": "栅门内街",
+      "description": "进镇沿街前行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "road_market": {
+      "id": "road_market",
+      "a_id": "town_road",
+      "b_id": "market_square",
+      "form": "road",
+      "name": "商街西段",
+      "description": "到广场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_pawn": {
+      "id": "market_pawn",
+      "a_id": "market_square",
+      "b_id": "pawn_shop",
+      "form": "door",
+      "name": "当铺门",
+      "description": "到店内核验",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_inn_lane": {
+      "id": "market_inn_lane",
+      "a_id": "market_square",
+      "b_id": "inn_lane",
+      "form": "road",
+      "name": "商街东段",
+      "description": "经街道再到客栈",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_inn": {
+      "id": "lane_inn",
+      "a_id": "inn_lane",
+      "b_id": "town_inn",
+      "form": "door",
+      "name": "客栈门",
+      "description": "到店内核验",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "market_quay": {
+      "id": "market_quay",
+      "a_id": "market_square",
+      "b_id": "quay_road",
+      "form": "road",
+      "name": "广场岸路",
+      "description": "到码头支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_ferry": {
+      "id": "quay_ferry",
+      "a_id": "quay_road",
+      "b_id": "ferry_wharf",
+      "form": "road",
+      "name": "岸路南段",
+      "description": "陆路抵达渡口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_den": {
+      "id": "quay_den",
+      "a_id": "quay_road",
+      "b_id": "gambling_den",
+      "form": "door",
+      "name": "赌坊正门",
+      "description": "岸路到赌坊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inn_court": {
+      "id": "inn_court",
+      "a_id": "town_inn",
+      "b_id": "shop_court",
+      "form": "door",
+      "name": "客栈后门",
+      "description": "服务院通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "court_den": {
+      "id": "court_den",
+      "a_id": "shop_court",
+      "b_id": "gambling_den",
+      "form": "road",
+      "name": "后院横路",
+      "description": "普通支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wharf_river": {
+      "id": "wharf_river",
+      "a_id": "ferry_wharf",
+      "b_id": "river_reach",
+      "form": "border",
+      "name": "渡口岸线",
+      "description": "水面不替代步行路",
+      "tags": [
+        "water_barrier"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

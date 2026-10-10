@@ -1,0 +1,47 @@
+{
+  "description": "water_component entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "water_component",
+  "kind": "item",
+  "name": "water_component",
+  "properties": {
+    "category": {
+      "description": "fixed description field of category ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "closed": {
+      "description": "current state of closed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "remediation": {
+      "description": "current state of remediation ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "safe": {
+      "description": "current state of safe ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "source_confirmed": {
+      "description": "current state of source_confirmed ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type",
+  "asset_path": null
+}

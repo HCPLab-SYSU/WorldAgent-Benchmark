@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "read_meter",
+  "name": "读取地线表",
+  "description": "行动者读取指定的一只地线表并保存本次实际读数，不代替另一只表；读数本身是记录，不另写已完成标记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "reading": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际读出的测量结果，不规定固定数值"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.reading",
+    "value": "$reading"
+  }
+}

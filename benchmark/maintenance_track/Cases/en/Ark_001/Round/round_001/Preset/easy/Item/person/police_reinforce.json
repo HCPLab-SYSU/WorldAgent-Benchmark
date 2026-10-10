@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Military police reinforcements gathering outside the North Gate area, not yet at their North Gate positions; ready indicates they are in place",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "police_reinforce",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "military police reinforcement squad",
+  "properties": {
+    "name": "military police reinforcement squad",
+    "role": "military police"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "storm_inn_graph",
+  "connections": {
+    "road_outer__town_lane1": {
+      "id": "road_outer__town_lane1",
+      "a_id": "road_outer",
+      "b_id": "town_lane1",
+      "form": "path",
+      "name": "road_outer 至 town_lane1",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "town_lane1__town_lane2": {
+      "id": "town_lane1__town_lane2",
+      "a_id": "town_lane1",
+      "b_id": "town_lane2",
+      "form": "path",
+      "name": "town_lane1 至 town_lane2",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "town_lane2__town_market": {
+      "id": "town_lane2__town_market",
+      "a_id": "town_lane2",
+      "b_id": "town_market",
+      "form": "path",
+      "name": "town_lane2 至 town_market",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "town_market__grain_shop": {
+      "id": "town_market__grain_shop",
+      "a_id": "town_market",
+      "b_id": "grain_shop",
+      "form": "path",
+      "name": "town_market 至 grain_shop",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

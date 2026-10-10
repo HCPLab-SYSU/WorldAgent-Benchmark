@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "actual storage site with a depot capacity of thirty items",
+  "id": "freight_depot",
+  "kind": "graph",
+  "name": "Freight Depot",
+  "parent_id": "granite_reach",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "depot",
+  "type": "second_level_graph_meta"
+}

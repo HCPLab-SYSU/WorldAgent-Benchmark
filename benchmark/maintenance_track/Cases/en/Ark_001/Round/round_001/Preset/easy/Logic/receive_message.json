@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The receiver actually obtains the message sent by the source described in the document and saves the reception result; does not replace the source's sending action or automatically execute the message.",
+  "id": "receive_message",
+  "kind": "logic",
+  "name": "Received a message from a clear source",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

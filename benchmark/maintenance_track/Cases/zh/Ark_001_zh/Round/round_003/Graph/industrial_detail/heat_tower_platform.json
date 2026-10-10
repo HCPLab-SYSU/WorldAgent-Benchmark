@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "排热塔外围维护平台，不新增观测结论。",
+  "id": "heat_tower_platform",
+  "kind": "graph",
+  "name": "排热塔外围平台",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

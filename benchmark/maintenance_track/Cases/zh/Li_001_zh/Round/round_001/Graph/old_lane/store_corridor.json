@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store_corridor",
+  "parent_id": "old_lane",
+  "name": "仓内走道",
+  "description": "连接东西作业区",
+  "q": 1,
+  "r": -2,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

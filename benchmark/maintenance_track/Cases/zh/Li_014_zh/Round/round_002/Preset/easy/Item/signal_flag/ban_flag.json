@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ban_flag",
+  "item_type_id": "signal_flag",
+  "name": "禁行旗",
+  "description": "禁行旗；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "禁行旗"
+  },
+  "state": {
+    "phase": "lifted"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ration_clerk"
+  }
+}

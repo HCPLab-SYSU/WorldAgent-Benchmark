@@ -1,0 +1,30 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/power_generator.png",
+  "tint": "#AEC7CB",
+  "priority": 41,
+  "state_overlays": [
+    {
+      "field": "isolated",
+      "equals": true,
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "ready",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "charging",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "empty",
+      "icon": "Assets/icons/Ark/power_off.svg"
+    }
+  ]
+}
+

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Start treating the well water filter after the main valve is closed; single-field write to state.remediation",
+  "id": "start_water_remediation",
+  "kind": "logic",
+  "name": "Start treating the well water filter after the main valve is closed",
+  "trigger_inputs": {
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "valve": {
+      "description": "the valve provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remediation",
+    "target_id": "$source",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mark_photo",
+  "item_type_id": "document",
+  "name": "箱底特征照片载体",
+  "description": "尚未曝光记录的独立照片载体",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "本次星钉箱底面摄影"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

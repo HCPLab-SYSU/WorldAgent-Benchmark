@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lin",
+  "item_type_id": "person",
+  "name": "助手林栖",
+  "description": "助手林栖，初在柜台",
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "properties": {
+    "source": "助手林栖，初在柜台"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "displaying": false,
+    "analyzing": false,
+    "testimony": [],
+    "conclusion": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

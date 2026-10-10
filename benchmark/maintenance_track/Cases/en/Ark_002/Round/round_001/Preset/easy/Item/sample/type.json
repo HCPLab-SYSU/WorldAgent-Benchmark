@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "sample",
+  "name": "sample container",
+  "description": "An independent sample tube that can hold a specified patient's collected material",
+  "asset_path": "Assets/objects/Ark/relay_sample.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "sampling purpose"
+    }
+  },
+  "state": {
+    "source": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "patient the actually collected sample belongs to"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

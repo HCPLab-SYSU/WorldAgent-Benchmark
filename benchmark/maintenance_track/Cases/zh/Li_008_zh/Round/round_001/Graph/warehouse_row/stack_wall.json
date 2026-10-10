@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stack_wall",
+  "parent_id": "warehouse_row",
+  "name": "货栈外墙",
+  "description": "货栈外墙的实际空间格位",
+  "q": -2,
+  "r": -1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

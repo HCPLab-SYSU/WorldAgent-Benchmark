@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "指挥塔外沿维护平台，不作为新增观测评分点。",
+  "id": "tower_roof",
+  "kind": "graph",
+  "name": "指挥塔外沿平台",
+  "parent_id": "tower_detail",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

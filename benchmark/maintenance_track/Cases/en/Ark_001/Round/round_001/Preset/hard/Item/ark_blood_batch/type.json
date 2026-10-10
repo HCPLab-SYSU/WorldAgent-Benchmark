@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "A batch of blood bags that can be inspected, transported, and used for transfusion; its location is uniquely determined by holder.",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "equipment",
+      "person",
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark_blood_batch",
+  "kind": "item",
+  "name": "Blood product batch",
+  "properties": {
+    "name": {
+      "description": "Blood bag batch name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source": {
+      "description": "Blood source",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "compatibility_checked": {
+      "description": "Whether the nurse has verified the blood type labels of this batch",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "temperature_checked": {
+      "description": "Whether the blood bank technician has actually checked the temperature",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "viable": {
+      "description": "Whether the blood products are still usable; inspection cannot restore expired blood out of nowhere",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

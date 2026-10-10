@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "The shared entrance hall of the southwestern residence; does not add to the mandatory list for house-to-house searches.",
+  "id": "slum_tenement_hall",
+  "kind": "graph",
+  "name": "Entrance hall of the southwestern residence",
+  "parent_id": "slum_detail",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

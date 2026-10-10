@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Camp Intake Medic; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "medic_front",
+    "kind": "second_level_graph"
+  },
+  "id": "camp_medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Camp Intake Medic",
+  "properties": {
+    "name": "Camp Intake Medic"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

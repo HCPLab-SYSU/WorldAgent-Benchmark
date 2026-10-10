@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ration_ledger",
+  "item_type_id": "record",
+  "name": "三营领用账",
+  "description": "三营领用账；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "三营领用账"
+  },
+  "state": {
+    "content": "尚无登记",
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "front_clerk"
+  }
+}

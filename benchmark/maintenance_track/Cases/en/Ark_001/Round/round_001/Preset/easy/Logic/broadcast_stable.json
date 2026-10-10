@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The plaza broadcast resumes using restored city power and continues broadcasting steadily.",
+  "id": "broadcast_stable",
+  "kind": "logic",
+  "name": "Plaza broadcast power supply restored and stable",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "plaza_broadcast",
+    "target_kind": "item",
+    "value": "order_broadcast_stable"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Checkpoint Supplies Warehouse",
+  "holder": {
+    "id": "north_warehouse",
+    "kind": "second_level_graph"
+  },
+  "id": "warehouse",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Supply warehouse",
+  "properties": {
+    "name": "Supply warehouse",
+    "purpose": "Stores military rations and first-aid kits"
+  },
+  "state": {
+    "operational": true,
+    "status": "locked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guest_room",
+  "item_type_id": "fixture",
+  "name": "新客房床位",
+  "description": "新客房床位；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "新客房床位"
+  },
+  "state": {
+    "phase": "unfinished",
+    "capacity": 8
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "guest_wing"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

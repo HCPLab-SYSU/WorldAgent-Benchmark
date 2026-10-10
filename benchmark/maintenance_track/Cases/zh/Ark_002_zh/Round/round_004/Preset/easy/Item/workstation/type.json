@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "workstation",
+  "name": "诊所工作台",
+  "description": "可用于验收等诊所作业并记录就绪状态的固定设施",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "工作台的指定用途"
+    }
+  },
+  "state": {
+    "ready": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "工作台是否已腾出并就绪"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "asset_path": "Assets/objects/Ark/relay_acceptance_table.json"
+}

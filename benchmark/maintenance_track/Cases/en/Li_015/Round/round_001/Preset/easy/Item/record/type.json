@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Caving Record Document",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Caving Record Document",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "accumulated record, not a physical state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "blank, writing, written or archived",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

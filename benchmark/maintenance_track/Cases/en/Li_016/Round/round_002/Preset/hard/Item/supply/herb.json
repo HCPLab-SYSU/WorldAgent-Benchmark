@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "spirit herbs gathered in the herb garden",
+  "holder": {
+    "id": "lin_han",
+    "kind": "item"
+  },
+  "id": "herb",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Spirit Herb",
+  "properties": {
+    "name": "Spirit Herb"
+  },
+  "state": {
+    "amount": 0,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

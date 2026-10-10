@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Daily maintenance space of the dry area, with an inner door used by staff",
+  "id": "dry_aux",
+  "kind": "graph",
+  "name": "Dry Auxiliary Room",
+  "parent_id": "archive",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

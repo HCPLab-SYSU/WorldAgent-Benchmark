@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "Bandaging instruments usable for treating wounded soldiers at the shelter point",
+  "holder": {
+    "id": "holding_point",
+    "kind": "second_level_graph"
+  },
+  "id": "bandage_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Shelter bandaging instruments",
+  "properties": {
+    "function": "bandaging",
+    "name": "Shelter bandaging instruments"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

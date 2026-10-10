@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "两栋危楼中的甲楼顶，尚未被狙击手占据或炮击",
+  "holder": {
+    "id": "ruin_a_roof",
+    "kind": "second_level_graph"
+  },
+  "id": "ruin_roof_a",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "南巷危楼甲楼顶",
+  "properties": {
+    "name": "南巷危楼甲楼顶",
+    "purpose": "楼顶阵位"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

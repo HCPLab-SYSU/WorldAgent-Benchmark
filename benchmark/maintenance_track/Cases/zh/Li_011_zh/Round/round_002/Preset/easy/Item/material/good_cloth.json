@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "good_cloth",
+  "item_type_id": "material",
+  "name": "首批五十六匹合格白坯",
+  "description": "首批五十六匹合格白坯",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inspect_bench"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "首批五十六匹合格白坯",
+    "category": "material",
+    "unit": "匹"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "尚未加工",
+    "quality": "待判定",
+    "finish": "白坯",
+    "covered": false
+  }
+}

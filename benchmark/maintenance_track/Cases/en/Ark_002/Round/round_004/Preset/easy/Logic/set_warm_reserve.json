@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The engineer switches the generator's operating mode to warm reserve.",
+  "id": "set_warm_reserve",
+  "kind": "logic",
+  "name": "Switch to Warm Reserve",
+  "trigger_inputs": {
+    "actor": {
+      "description": "person performing this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "equipment": {
+      "description": "generator changing operating mode",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.mode",
+    "target_id": "$equipment",
+    "target_kind": "item",
+    "value": "warm reserve"
+  }
+}

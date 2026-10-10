@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The back alley on the west side of Central Avenue, connecting the shops with the southern streetfront.",
+  "id": "street_west_lane",
+  "kind": "graph",
+  "name": "Back alley behind the western shops",
+  "parent_id": "street_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

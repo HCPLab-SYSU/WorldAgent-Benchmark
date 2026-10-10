@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "操场向东南延伸的铺地，不增加集合人数。",
+  "id": "school_playing_field",
+  "kind": "graph",
+  "name": "操场东南铺地",
+  "parent_id": "school_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "school",
+  "type": "second_level_graph_meta"
+}

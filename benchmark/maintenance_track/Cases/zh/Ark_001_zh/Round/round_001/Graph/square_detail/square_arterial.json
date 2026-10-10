@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "护栏外通向主干道的通行位置；原文要求已翻栏并向主干道逃，不要求到达城市主干道的另一个终点。",
+  "id": "square_arterial",
+  "kind": "graph",
+  "name": "护栏外主干道接驳处",
+  "parent_id": "square_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

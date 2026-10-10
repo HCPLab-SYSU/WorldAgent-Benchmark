@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the detour segment from the north walkway to the west walkway",
+  "id": "northwest_path",
+  "kind": "graph",
+  "name": "northwest walkway",
+  "parent_id": "garden",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

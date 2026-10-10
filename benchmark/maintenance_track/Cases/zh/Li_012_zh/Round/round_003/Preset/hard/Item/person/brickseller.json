@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "brickseller",
+  "item_type_id": "person",
+  "name": "砖商",
+  "description": "砖商；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "砖商"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "brick_shop"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json"
+}

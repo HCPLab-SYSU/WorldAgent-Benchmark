@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "install_fuse",
+  "name": "Install Fuse",
+  "description": "An engineer installs the spare fuse already present in the generator's service slot into the working position, changing only the installation state.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "generator receiving the spare fuse"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$equipment",
+    "path": "state.fuse_installed",
+    "value": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "哨兵执行关闸，爆炸受损的液压杆使主闸卡在半闭；写入的是卡死结果。",
+  "id": "close_main_gate",
+  "kind": "logic",
+  "name": "主闸卡在半开",
+  "trigger_inputs": {
+    "gate": {
+      "description": "北门主闸",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$gate",
+    "target_kind": "item",
+    "value": "hydraulic_damage_half_stuck"
+  },
+  "asset_path": null
+}

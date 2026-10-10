@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "Covered open area used by visitors after the opening was postponed",
+  "id": "ticket_shelter",
+  "kind": "graph",
+  "name": "Rain-Shelter Waiting Area",
+  "parent_id": "court",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

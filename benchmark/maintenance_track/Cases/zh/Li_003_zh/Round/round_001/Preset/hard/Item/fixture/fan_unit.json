@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/ventilation_fan.json",
+  "description": "洞口通风机组",
+  "holder": {
+    "id": "vent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "fan_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "通风机组",
+  "properties": {
+    "category": "fixture",
+    "name": "通风机组"
+  },
+  "state": {
+    "status": "待吊装"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "riprap_zone",
+  "parent_id": "river_bend",
+  "name": "外坡抛石落区",
+  "description": "石料从相邻砾料岸坪抛入的外坡区域，禁止人员步行进入",
+  "q": 1,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

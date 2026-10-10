@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "peak_gauge",
+  "parent_id": "river_bend",
+  "name": "洪峰水尺",
+  "description": "观测洪峰位的水尺",
+  "q": 2,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

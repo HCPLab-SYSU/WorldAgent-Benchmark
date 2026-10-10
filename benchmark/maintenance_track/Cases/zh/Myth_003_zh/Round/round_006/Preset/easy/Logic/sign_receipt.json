@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "sign_receipt",
+  "name": "签收归档材料",
+  "description": "对一座柜中已经到齐的材料签写接收记录，只完成签收，不代替搬运或锁柜",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收签名者"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收柜"
+    },
+    "receipt": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际到柜载体身份清单"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cabinet",
+    "path": "state.receipt",
+    "value": "$receipt"
+  }
+}

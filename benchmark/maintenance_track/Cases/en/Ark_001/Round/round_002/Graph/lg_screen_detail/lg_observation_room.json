@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Routine observation beds after completed screening, kept separate from the positive-case isolation room and the old warehouse isolation area.",
+  "id": "lg_observation_room",
+  "kind": "graph",
+  "name": "Routine observation room",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "medical",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Cloth Load; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "cloth_load",
+  "item_type_id": "cargo_load",
+  "kind": "item",
+  "name": "Cloth Load",
+  "properties": {
+    "count": 25,
+    "goods": "Cloth Load",
+    "name": "Cloth Load"
+  },
+  "state": {
+    "status": "unchecked"
+  },
+  "type": "item_instance"
+}

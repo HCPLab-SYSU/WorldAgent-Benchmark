@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Pressure gauge in the coolant gallery, no reading yet",
+  "holder": {
+    "id": "coolant_gallery",
+    "kind": "second_level_graph"
+  },
+  "id": "pressure_meter",
+  "item_type_id": "meter",
+  "kind": "item",
+  "name": "Pressure gauge",
+  "properties": {
+    "name": "Pressure gauge"
+  },
+  "state": {
+    "reading": "no reading"
+  },
+  "type": "item_instance"
+}

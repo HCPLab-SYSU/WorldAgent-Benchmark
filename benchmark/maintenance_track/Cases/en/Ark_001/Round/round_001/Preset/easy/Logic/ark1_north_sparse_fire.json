@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Gunfire at the North Gate gradually thins out; only change the state.status of this object; do not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_north_sparse_fire",
+  "kind": "logic",
+  "name": "Gunfire at the North Gate gradually thins out",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_fire",
+    "target_kind": "item",
+    "value": "sparse"
+  }
+}

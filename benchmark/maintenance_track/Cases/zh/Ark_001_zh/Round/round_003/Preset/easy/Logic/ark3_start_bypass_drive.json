@@ -1,0 +1,26 @@
+{
+  "description": "司机驾驶同一货车开始沿小路绕行进入龙门；实际将车辆行驶状态设为行驶中，逐段位移仍由holder修改完成。",
+  "id": "ark3_start_bypass_drive",
+  "kind": "logic",
+  "name": "货车沿绕行小路行驶",
+  "trigger_inputs": {
+    "driver": {
+      "description": "driver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

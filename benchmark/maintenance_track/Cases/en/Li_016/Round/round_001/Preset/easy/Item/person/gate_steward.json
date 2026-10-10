@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "Gate Steward; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "sect_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "gate_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Gate Steward",
+  "properties": {
+    "name": "Gate Steward",
+    "role": "Gate Steward"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "official",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

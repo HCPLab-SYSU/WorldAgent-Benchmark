@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hall_north_wall",
+  "parent_id": "weaving_hall",
+  "name": "北机房墙",
+  "description": "账房和甲机位外缘实墙",
+  "q": 3,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

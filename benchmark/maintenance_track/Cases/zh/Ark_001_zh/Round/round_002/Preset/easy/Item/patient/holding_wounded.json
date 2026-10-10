@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "南侧战斗后的受审整合伤兵；治疗不得将其带离收容点",
+  "holder": {
+    "id": "slum_south",
+    "kind": "second_level_graph"
+  },
+  "id": "holding_wounded",
+  "item_type_id": "patient",
+  "kind": "item",
+  "name": "待集中收容的伤兵",
+  "properties": {
+    "name": "待集中收容的伤兵",
+    "role": "受审整合伤兵"
+  },
+  "state": {
+    "care": "untreated",
+    "condition": "wounded",
+    "screening": "not_applicable"
+  },
+  "type": "item_instance"
+}

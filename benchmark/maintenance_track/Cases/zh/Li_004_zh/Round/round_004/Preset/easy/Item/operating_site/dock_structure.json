@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dock_structure",
+  "item_type_id": "operating_site",
+  "name": "渡口码头栈桥",
+  "description": "渡口码头栈桥；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/bridge.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dock_plank"
+  },
+  "properties": {
+    "name": "渡口码头栈桥"
+  },
+  "state": {
+    "status": "待修",
+    "channel_open": null
+  }
+}

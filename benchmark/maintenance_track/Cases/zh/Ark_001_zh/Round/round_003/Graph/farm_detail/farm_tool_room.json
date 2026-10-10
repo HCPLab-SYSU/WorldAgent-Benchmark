@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "主屋侧面的旧工具间，不新增证据或可用设备。",
+  "id": "farm_tool_room",
+  "kind": "graph",
+  "name": "农业站工具间",
+  "parent_id": "farm_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

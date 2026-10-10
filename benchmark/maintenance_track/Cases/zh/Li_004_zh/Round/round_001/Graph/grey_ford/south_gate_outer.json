@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_gate_outer",
+  "parent_id": "grey_ford",
+  "name": "南门外阵地",
+  "description": "攻击南门及本方伤员救护位",
+  "q": 2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

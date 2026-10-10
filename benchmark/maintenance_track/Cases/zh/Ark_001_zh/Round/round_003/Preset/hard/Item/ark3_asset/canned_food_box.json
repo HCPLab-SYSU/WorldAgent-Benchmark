@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "农业站临时据点遗留的一箱罐头",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "canned_food_box",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "未拆封罐头箱",
+  "properties": {
+    "name": "未拆封罐头箱",
+    "purpose": "农业站临时据点遗留的一箱罐头"
+  },
+  "state": {
+    "status": "sealed"
+  },
+  "type": "item_instance"
+}

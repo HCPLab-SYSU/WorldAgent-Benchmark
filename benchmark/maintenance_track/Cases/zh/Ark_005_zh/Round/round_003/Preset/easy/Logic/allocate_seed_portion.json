@@ -1,0 +1,37 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "allocate_seed_portion",
+  "name": "划出播种份额",
+  "description": "行动者从原种包划出本次播种用量，记录划出后的实际剩余份数，不自动播种。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次划出后包中剩余份数"
+    },
+    "tray": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次划出份额将用于的苗盘"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.remaining",
+    "value": "$remaining"
+  }
+}
+

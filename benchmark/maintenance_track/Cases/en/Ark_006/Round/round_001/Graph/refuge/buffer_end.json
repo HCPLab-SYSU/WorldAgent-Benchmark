@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "short rail after the parking area; no further movement past the terminal stop",
+  "id": "buffer_end",
+  "kind": "graph",
+  "name": "Wind-Shelter Terminal Track",
+  "parent_id": "refuge",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

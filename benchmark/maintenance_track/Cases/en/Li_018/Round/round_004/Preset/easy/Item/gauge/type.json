@@ -1,0 +1,49 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "A kind of gauge that can be calibrated and has a range and a verification validity period",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "gauge",
+  "kind": "item",
+  "name": "Gauge",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "calibrated": {
+      "description": "whether it is already calibrated and passing",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "comparison": {
+      "description": "the actual world state of comparison",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "correction": {
+      "description": "the actual world state of correction",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "thermal": {
+      "description": "the actual world state of thermal",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "valid_until": {
+      "description": "verification validity period",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Trebuchet; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "trebuchet",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "Trebuchet",
+  "properties": {
+    "name": "Trebuchet"
+  },
+  "state": {
+    "status": "Awaiting Move"
+  },
+  "type": "item_instance"
+}

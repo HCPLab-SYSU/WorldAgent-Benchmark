@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "boot_brush",
+  "item_type_id": "evidence",
+  "name": "灰堆中被弃的靴刷",
+  "description": "灰堆中被弃的靴刷；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "灰堆中被弃的靴刷"
+  },
+  "state": {
+    "phase": "present",
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ash_heap"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

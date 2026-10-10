@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fire_station",
+  "parent_id": "old_lane",
+  "name": "Fire station",
+  "description": "Standby place before reinforcement dispatch",
+  "q": 6,
+  "r": 0,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Fixed building boundary",
+  "id": "glass_corner",
+  "kind": "graph",
+  "name": "Northeast Glass Corner",
+  "parent_id": "court",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

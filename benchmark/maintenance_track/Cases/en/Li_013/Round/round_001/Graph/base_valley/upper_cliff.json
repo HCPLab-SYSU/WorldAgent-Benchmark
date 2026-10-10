@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "upstream rock wall; a real cell in this bounded region",
+  "id": "upper_cliff",
+  "kind": "graph",
+  "name": "upstream rock wall",
+  "parent_id": "base_valley",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

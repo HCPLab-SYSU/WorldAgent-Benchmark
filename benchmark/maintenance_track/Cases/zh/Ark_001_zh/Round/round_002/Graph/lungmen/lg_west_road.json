@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "连接城区西部服务设施的道路。",
+  "id": "lg_west_road",
+  "kind": "graph",
+  "name": "近卫局西侧城市支路",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

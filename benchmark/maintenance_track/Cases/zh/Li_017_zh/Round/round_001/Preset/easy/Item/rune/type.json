@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "符工考核案例中的 rune 实体类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "register",
+      "formation",
+      "ward"
+    ]
+  },
+  "id": "rune",
+  "kind": "item",
+  "name": "rune",
+  "properties": {
+    "element": {
+      "description": "element 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "inspected": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "inspected 的实际状态"
+    },
+    "slot": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "slot 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

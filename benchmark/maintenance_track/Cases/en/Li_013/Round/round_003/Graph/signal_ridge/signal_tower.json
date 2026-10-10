@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "abandoned signal tower; a real cell in this bounded region",
+  "id": "signal_tower",
+  "kind": "graph",
+  "name": "abandoned signal tower",
+  "parent_id": "signal_ridge",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Original Summons Ticket; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "tally_office",
+    "kind": "second_level_graph"
+  },
+  "id": "summons_ticket",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Original Summons Ticket",
+  "properties": {
+    "name": "Original Summons Ticket",
+    "source_text": null
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": null,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

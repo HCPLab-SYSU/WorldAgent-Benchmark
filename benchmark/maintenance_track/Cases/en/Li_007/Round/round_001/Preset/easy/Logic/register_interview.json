@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Record one interview entry; single-field write to state.content",
+  "id": "register_interview",
+  "kind": "logic",
+  "name": "Record the interview entry",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "register": {
+      "description": "the register provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$register",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

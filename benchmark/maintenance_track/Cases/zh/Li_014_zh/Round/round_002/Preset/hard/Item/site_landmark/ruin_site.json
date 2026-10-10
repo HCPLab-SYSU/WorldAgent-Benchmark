@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ruin_site",
+  "item_type_id": "site_landmark",
+  "name": "瞭望塔遗址",
+  "description": "瞭望塔遗址；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "瞭望塔遗址",
+    "kind": "瞭望塔遗址"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lookout_ruin"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_salvage",
+  "name": "结束已经完成的抢收作业",
+  "description": "结束已经完成的抢收作业；一次触发只完成本动作，不自动完成前置、移动或后续登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作的实际执行人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.activity",
+    "value": "空闲"
+  }
+}

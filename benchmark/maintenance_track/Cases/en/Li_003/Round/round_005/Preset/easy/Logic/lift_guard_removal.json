@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the guard lift and barrier removal in the guard post status; single-item write to state.status",
+  "id": "lift_guard_removal",
+  "kind": "logic",
+  "name": "register guard lift",
+  "trigger_inputs": {
+    "barrier": {
+      "description": "the barrier provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$barrier",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

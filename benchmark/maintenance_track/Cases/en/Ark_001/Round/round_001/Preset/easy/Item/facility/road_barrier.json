@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "two vehicles placed crosswise block only north-south vehicular traffic, and do not automatically prevent pedestrians",
+  "holder": {
+    "id": "street_junction",
+    "kind": "second_level_graph"
+  },
+  "id": "road_barrier",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "two trucks at the end of the avenue",
+  "properties": {
+    "name": "two trucks at the end of the avenue",
+    "purpose": "two vehicles placed crosswise block only north-south vehicular traffic, and do not automatically prevent pedestrians"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_blocking"
+  },
+  "type": "item_instance"
+}

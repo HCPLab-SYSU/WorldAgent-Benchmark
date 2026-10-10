@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The actor writes the diagnosis obtained from the earlier inspection into that aerial's device record, registering only the diagnosis, without simultaneously performing the inspection or cutting power.",
+  "id": "diagnose_aerial",
+  "kind": "logic",
+  "name": "Register Aerial Diagnosis",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "The diagnosis actually obtained from the inspection",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.diagnosis",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

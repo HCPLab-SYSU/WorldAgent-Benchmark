@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "lift_ban_flag",
+  "name": "升旗实际解禁",
+  "description": "升旗实际解禁；仅写本路径，不替代到场或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际对象 的真实状态或固定属性"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.phase",
+    "value": "lifted"
+  }
+}

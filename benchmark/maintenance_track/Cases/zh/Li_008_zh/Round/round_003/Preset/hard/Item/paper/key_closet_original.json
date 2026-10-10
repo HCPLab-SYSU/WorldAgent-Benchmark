@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_closet_original",
+  "item_type_id": "paper",
+  "name": "柜房出借原底册",
+  "description": "柜房出借原底册；固定原文保留，调查和业务新条目写入entry，不覆盖source_text",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "柜房出借原底册",
+    "source_text": "第二把货栈钥匙曾于潮夜前三日出借。"
+  },
+  "state": {
+    "entry": null,
+    "count": null,
+    "elapsed_steps": null,
+    "signed": false,
+    "displayed": false,
+    "stamped": false,
+    "approved": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "key_closet"
+  }
+}

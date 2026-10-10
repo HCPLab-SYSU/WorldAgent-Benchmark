@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+  "description": "The armored vehicle leading the clearance operation, still standing by at the North Gate",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "police_armor",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Military police armored vehicle",
+  "properties": {
+    "kind": "Armored vehicle",
+    "name": "Military police armored vehicle"
+  },
+  "state": {
+    "blocked": false,
+    "moving": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "临时哨整体详情入口和货车拦停接近位置。",
+  "id": "outpost2_approach",
+  "kind": "graph",
+  "name": "临时哨拦查接近区",
+  "parent_id": "lg_outpost_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

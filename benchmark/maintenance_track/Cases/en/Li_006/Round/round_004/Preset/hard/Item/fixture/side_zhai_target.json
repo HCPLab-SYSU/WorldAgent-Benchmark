@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Side Camp Defense Target; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "side_zhai",
+    "kind": "second_level_graph"
+  },
+  "id": "side_zhai_target",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Side Camp Defense Target",
+  "properties": {
+    "name": "Side Camp Defense Target"
+  },
+  "state": {
+    "phase": "free"
+  },
+  "type": "item_instance"
+}

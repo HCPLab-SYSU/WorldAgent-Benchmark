@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Central Army Clerk; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "staff_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Central Army Clerk",
+  "properties": {
+    "name": "Central Army Clerk"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

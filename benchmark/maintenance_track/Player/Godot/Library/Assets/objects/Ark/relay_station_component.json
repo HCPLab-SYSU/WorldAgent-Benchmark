@@ -1,0 +1,20 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#B7C9CC",
+  "priority": 52,
+  "state_overlays": [
+    {
+      "field": "released",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "released",
+      "equals": false,
+      "icon": "Assets/icons/Ark/locked.svg"
+    }
+  ]
+}
+

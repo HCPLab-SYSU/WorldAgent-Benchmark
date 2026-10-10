@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The ordinary residential block east of the outpost.",
+  "id": "city_east_housing",
+  "kind": "graph",
+  "name": "Eastern residential block",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

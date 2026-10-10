@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#A99068",
+  "priority": 53,
+  "state_overlays": [
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "contaminated",
+      "equals": true,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}
+

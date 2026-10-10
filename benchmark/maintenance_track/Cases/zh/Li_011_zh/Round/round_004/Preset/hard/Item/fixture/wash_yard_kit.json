@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wash_yard_kit",
+  "item_type_id": "fixture",
+  "name": "拆洗场",
+  "description": "拆洗场",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sub_wash"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "拆洗场",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

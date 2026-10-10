@@ -1,0 +1,41 @@
+{
+  "asset_path": null,
+  "description": "The Doctor actually sends the reconnaissance report, map photos, and the control tower notice via the ship's already-connected encrypted channel, leaving a transmission record; this trigger does not replace picking up the communicator or establishing the connection.",
+  "id": "send_intel_to_main_ship",
+  "kind": "logic",
+  "name": "Send intelligence via the ship's encrypted channel",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The transmitting Doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map_photo": {
+      "description": "The map photo sent",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Outpost encrypted radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "The reconnaissance report sent",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tower_report": {
+      "description": "The control tower notice sent",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ship_dispatch",
+    "target_kind": "item",
+    "value": "The reconnaissance report, map photos, and control tower notice have been sent via the ship's encrypted channel"
+  }
+}

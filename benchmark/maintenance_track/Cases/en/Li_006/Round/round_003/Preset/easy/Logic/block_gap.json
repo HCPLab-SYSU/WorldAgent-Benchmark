@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Accident blocks the south-bank passage; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "block_gap",
+  "kind": "logic",
+  "name": "Accident blocks the south-bank passage",
+  "trigger_inputs": {
+    "target": {
+      "description": "the single real object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "blocked"
+  }
+}

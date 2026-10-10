@@ -1,0 +1,207 @@
+{
+  "format_version": 1,
+  "title": "砂海回声站",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "aerial": {
+          "availability_id": "A009",
+          "description": "失效中继天线",
+          "asset_path": "Assets/objects/Ark/relay_station_aerial.json"
+        },
+        "east_meter": {
+          "availability_id": "A010",
+          "description": "东地线表",
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json"
+        },
+        "west_meter": {
+          "availability_id": "A011",
+          "description": "西地线表",
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json"
+        },
+        "ledger": {
+          "availability_id": "A012",
+          "description": "站务簿",
+          "asset_path": "Assets/objects/Ark/relay_station_ledger.json"
+        },
+        "capacitor": {
+          "availability_id": "A013",
+          "description": "替换电容",
+          "asset_path": "Assets/objects/Ark/relay_station_component.json"
+        },
+        "engineer": {
+          "availability_id": "A014",
+          "description": "工程师苇",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "east_worker": {
+          "availability_id": "A015",
+          "description": "东侧操作员砾",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "west_worker": {
+          "availability_id": "A016",
+          "description": "西侧操作员朔",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "signal_worker": {
+          "availability_id": "A017",
+          "description": "报务员弦",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "keeper": {
+          "availability_id": "A018",
+          "description": "库管岚",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "courier": {
+          "availability_id": "A019",
+          "description": "运送员栈",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "type_person": {
+          "availability_id": "A020",
+          "description": "站务人员类别的中性外观，具体人员由 Item-A 外观覆盖",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "type_antenna": {
+          "availability_id": "A021",
+          "description": "可诊断、隔离、接地、供电和校准的通信天线类别",
+          "asset_path": "Assets/objects/Ark/relay_station_aerial.json"
+        },
+        "type_meter": {
+          "availability_id": "A022",
+          "description": "可各自保存测量结果的仪表类别",
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json"
+        },
+        "type_ledger": {
+          "availability_id": "A023",
+          "description": "保存不同站务事实的记录簿类别",
+          "asset_path": "Assets/objects/Ark/relay_station_ledger.json"
+        },
+        "type_cargo": {
+          "availability_id": "A024",
+          "description": "可由人员携带、领取、交付和安装的维修物资类别",
+          "asset_path": "Assets/objects/Ark/relay_station_component.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "test_battery": {
+          "availability_id": "A033",
+          "description": "试验电池",
+          "asset_path": "Assets/objects/Ark/relay_station_test_battery.json"
+        },
+        "east_switch": {
+          "availability_id": "A034",
+          "description": "东闸",
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json"
+        },
+        "west_switch": {
+          "availability_id": "A035",
+          "description": "西闸",
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json"
+        },
+        "pulse": {
+          "availability_id": "A036",
+          "description": "本地脉冲记录",
+          "asset_path": "Assets/objects/Ark/relay_station_reception.json"
+        },
+        "type_power_unit": {
+          "availability_id": "A037",
+          "description": "具有工作阶段、隔离和主供电标志的电力或散热设备类别，各标志互相独立",
+          "asset_path": "Assets/objects/Ark/relay_station_power_device.json"
+        },
+        "type_switch": {
+          "availability_id": "A038",
+          "description": "具有独立接通状态的供电闸类别",
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json"
+        },
+        "type_document": {
+          "availability_id": "A039",
+          "description": "可保留正文、封存、发送、核验和归档事实的通信记录类别",
+          "asset_path": "Assets/objects/Ark/relay_station_document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "sealed_order": {
+          "availability_id": "A048",
+          "description": "本次原始密件",
+          "asset_path": "Assets/objects/Ark/relay_station_order.json"
+        },
+        "east_beacon": {
+          "availability_id": "A049",
+          "description": "东信标",
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json"
+        },
+        "west_beacon": {
+          "availability_id": "A050",
+          "description": "西信标",
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json"
+        },
+        "radiator": {
+          "availability_id": "A051",
+          "description": "散热器",
+          "asset_path": "Assets/objects/Ark/relay_station_cooling.json"
+        },
+        "request": {
+          "availability_id": "A052",
+          "description": "北方车队请求记录",
+          "asset_path": "Assets/objects/Ark/relay_station_reception.json"
+        },
+        "type_beacon": {
+          "availability_id": "A053",
+          "description": "可分别调谐与终检的信标类别",
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "old_receipt": {
+          "availability_id": "A061",
+          "description": "上次运输旧回执",
+          "asset_path": "Assets/objects/Ark/relay_station_old_receipt.json"
+        },
+        "fresh_receipt": {
+          "availability_id": "A062",
+          "description": "本次新回执",
+          "asset_path": "Assets/objects/Ark/relay_station_receipt.json"
+        },
+        "east_reserve": {
+          "availability_id": "A063",
+          "description": "东储备电池",
+          "asset_path": "Assets/objects/Ark/relay_station_reserve.json"
+        },
+        "west_reserve": {
+          "availability_id": "A064",
+          "description": "西储备电池",
+          "asset_path": "Assets/objects/Ark/relay_station_reserve.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "temporary_feeder": {
+          "availability_id": "A069",
+          "description": "临时馈线",
+          "asset_path": "Assets/objects/Ark/relay_station_feeder.json"
+        },
+        "main_power": {
+          "availability_id": "A070",
+          "description": "正式主电源",
+          "asset_path": "Assets/objects/Ark/relay_station_main_power.json"
+        },
+        "unused_joint": {
+          "availability_id": "A071",
+          "description": "未用备用接头",
+          "asset_path": "Assets/objects/Ark/relay_station_component.json"
+        }
+      }
+    }
+  }
+}

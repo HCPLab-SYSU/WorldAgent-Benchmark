@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Capacity ledger of the old warehouse east hall",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_inside"
+  },
+  "id": "east_hall",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Old warehouse east hall",
+  "properties": {
+    "category": "site",
+    "name": "Old warehouse east hall"
+  },
+  "state": {
+    "capacity": 10,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

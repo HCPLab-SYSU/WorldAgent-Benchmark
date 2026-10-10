@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "天桥车道的供电回路",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "crane_feed",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "天车回路",
+  "properties": {
+    "name": "天车回路"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "type": "item_instance"
+}

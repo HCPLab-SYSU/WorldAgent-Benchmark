@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "side_zhai_target",
+  "item_type_id": "fixture",
+  "name": "偏寨守备目标",
+  "description": "偏寨守备目标；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "偏寨守备目标"
+  },
+  "state": {
+    "phase": "free"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "side_zhai"
+  }
+}

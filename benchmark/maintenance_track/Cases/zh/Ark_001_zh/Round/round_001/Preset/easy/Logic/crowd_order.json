@@ -1,0 +1,21 @@
+{
+  "description": "广场值班员实际持续播报保持秩序；此时供电仍不稳定，播报不代表人群已停止踩踏。",
+  "id": "crowd_order",
+  "kind": "logic",
+  "name": "广播维持广场秩序",
+  "trigger_inputs": {
+    "station": {
+      "description": "广场广播站",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$station",
+    "target_kind": "item",
+    "value": "order_broadcast_unstable"
+  },
+  "asset_path": null
+}

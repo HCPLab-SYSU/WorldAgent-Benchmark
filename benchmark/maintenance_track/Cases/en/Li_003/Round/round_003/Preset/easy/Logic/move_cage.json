@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "only a lifting cage moves along a cage_only Connection; its load follows along the holder chain",
+  "id": "move_cage",
+  "kind": "logic",
+  "name": "cage raises and lowers section by section",
+  "trigger_inputs": {
+    "destination": {
+      "description": "an adjacent destination reachable via a Connection currently open to this kind of object",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the direct object of this move",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

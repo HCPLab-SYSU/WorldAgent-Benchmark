@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Thick impassable wall north of the entry hall",
+  "id": "fort_wall_nw",
+  "kind": "graph",
+  "name": "Fort Northwest Wall",
+  "parent_id": "relay_inner",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

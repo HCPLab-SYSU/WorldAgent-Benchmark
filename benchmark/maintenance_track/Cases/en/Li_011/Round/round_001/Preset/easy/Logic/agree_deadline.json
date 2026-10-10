@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Agree this order's first-batch delivery date at the sample ticket desk; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "agree_deadline",
+  "kind": "logic",
+  "name": "Both parties agree this order's first-batch delivery date at the sample ticket desk",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The direct result of this action; for registration types, previously occurred entries must be kept",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

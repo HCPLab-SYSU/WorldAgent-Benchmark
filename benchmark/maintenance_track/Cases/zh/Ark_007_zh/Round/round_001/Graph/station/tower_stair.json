@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tower_stair",
+  "parent_id": "station",
+  "name": "塔台梯坪",
+  "description": "从园区前廊接近塔台的多段步道中继点",
+  "q": 2,
+  "r": -2,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

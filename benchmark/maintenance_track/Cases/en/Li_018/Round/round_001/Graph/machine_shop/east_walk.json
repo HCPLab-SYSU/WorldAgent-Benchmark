@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Pedestrian corridor from the control room to the machine workstation",
+  "id": "east_walk",
+  "kind": "graph",
+  "name": "South corridor east section",
+  "parent_id": "machine_shop",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

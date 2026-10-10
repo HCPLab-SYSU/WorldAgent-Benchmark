@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The crowd waiting at the North Gate forms a long queue; only changes that object's state.status; does not automatically complete other movement, observation, or subsequent results.",
+  "id": "ark1_queue_forms",
+  "kind": "logic",
+  "name": "The crowd waiting at the North Gate forms a long queue",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_queue",
+    "target_kind": "item",
+    "value": "long_queue"
+  }
+}

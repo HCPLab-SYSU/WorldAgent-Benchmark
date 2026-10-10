@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "survey map; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "map",
+  "kind": "item",
+  "name": "survey map",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "known": {
+      "description": "Set of known cells supported by on-site observation",
+      "nullable": false,
+      "value_type": "second_level_graph_ref_list"
+    }
+  },
+  "type": "item_type"
+}

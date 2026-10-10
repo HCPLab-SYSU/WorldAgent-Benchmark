@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "allot_grain",
+  "name": "单个实粮库存分拨数量变化",
+  "description": "一次只改一个实际粮食库存或批次数量；分拨与入批同Step守恒，消耗须独立发生",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次独立粮食对象"
+    },
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次实际转出、转入或消费后的数量"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "与粮食同地的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.amount",
+    "value": "$amount"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "the sealed red box originally in the scenery store; this investigation has not yet checked its marks or opened its lid",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "original_box",
+  "item_type_id": "container",
+  "kind": "item",
+  "name": "No. 17 triangular-rivet red box",
+  "properties": {
+    "mark": "red front face, triangular rivets on the bottom, No. 17 original seal"
+  },
+  "state": {
+    "closure": "sealed",
+    "examination": null,
+    "mass": null
+  },
+  "type": "item_instance"
+}

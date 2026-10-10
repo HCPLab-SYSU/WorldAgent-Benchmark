@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "northwest_path",
+  "parent_id": "garden",
+  "name": "西北步道",
+  "description": "北步道至西步道的绕行段",
+  "q": -1,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

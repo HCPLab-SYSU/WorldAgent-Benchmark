@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "指挥塔内起初可用、随后遭破坏并由工程组修复的通讯中继",
+  "holder": {
+    "id": "tower_relay",
+    "kind": "second_level_graph"
+  },
+  "id": "tower_relay",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "指挥塔通讯中继",
+  "properties": {
+    "function": "通讯中继",
+    "name": "指挥塔通讯中继"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_stone_transaction",
+  "name": "追加真实收入支出来源，保留旧条目",
+  "description": "追加真实收入支出来源，保留旧条目；仅实施本项单路径写入，不代替到达或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际作用对象 的实际状态"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次直接结果 的实际状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "description": "织坊大单中已由GT声明的人物",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "name": "人物",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    }
+  },
+  "state": {
+    "activity": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "当前实际作业状态"
+    }
+  }
+}

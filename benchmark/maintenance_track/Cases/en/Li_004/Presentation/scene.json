@@ -1,0 +1,372 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "banner_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A021",
+          "description": "Pacts and Wartime Ledgers"
+        },
+        "beacon_pile": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A025",
+          "description": "Category that can express the beacon state"
+        },
+        "boom": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A030",
+          "description": "Category of facilities that can express a river boom's position and its not_set, blocked, damaged, demolished states"
+        },
+        "gatework": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A020",
+          "description": "Gates and Posts"
+        },
+        "gear": {
+          "asset_path": "Assets/objects/Li/cargo_boat.json",
+          "availability_id": "A019",
+          "description": "Raft or Boat (Whole Unit)"
+        },
+        "kite_pact_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A036",
+          "description": "Kite physical pact copy"
+        },
+        "kite_runner": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A034",
+          "description": "Kite Password Runner"
+        },
+        "north_beacon": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A024",
+          "description": "North Bank Beacon Pile"
+        },
+        "north_engineers": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A031",
+          "description": "Crow Gang North Line Artisan Group"
+        },
+        "person": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A018",
+          "description": "Personnel and Specialized Crews"
+        },
+        "physical_document": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A037",
+          "description": "Category of physical documents that can be carried, placed, and bear written content"
+        },
+        "south_engineers": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A032",
+          "description": "Crow Gang South Line Artisan Group"
+        },
+        "south_river_boom": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A029",
+          "description": "South line river boom, a different entity from the north line river boom"
+        },
+        "watch_post": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A027",
+          "description": "Watchtower Post"
+        },
+        "wolf_pact_copy": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A035",
+          "description": "Wolf physical pact copy"
+        },
+        "wolf_runner": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A033",
+          "description": "Wolf Password Runner"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "casualty": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A052",
+          "description": "Independent Wounded Unit"
+        },
+        "drawn_rations": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A066",
+          "description": "The 50-shi ration batch drawn by the garrison, initial quantity zero"
+        },
+        "force": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A051",
+          "description": "Independent Force"
+        },
+        "grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A055",
+          "description": "Independent Real-Grain Store"
+        },
+        "kite_stretcher": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A065",
+          "description": "Kite Evacuation Stretcher Team"
+        },
+        "kite_wounded": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A064",
+          "description": "Kite wounded unit: the healthy soldier subunit following the Kite main force before the battle"
+        },
+        "south_beacon": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A057",
+          "description": "South Bank Beacon Pile"
+        },
+        "stretcher": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A060",
+          "description": "Evacuation Stretcher"
+        },
+        "stretcher_status": {
+          "asset_path": "Assets/objects/Li/stretcher.json",
+          "availability_id": "A061",
+          "description": "Category that can express the wounded evacuation state"
+        },
+        "wolf_wounded": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A063",
+          "description": "Wolf wounded unit: the healthy soldier subunit following the Wolf main force before the battle"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "burial_crew": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A100",
+          "description": "Joint Burial Team"
+        },
+        "channel_chart": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A089",
+          "description": "Channel Chart"
+        },
+        "channel_surveyor": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A103",
+          "description": "Joint Channel Surveyor"
+        },
+        "charter": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A090",
+          "description": "Category that can express ford documents and ledgers"
+        },
+        "fallen_bodies": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A098",
+          "description": "Group of fallen bodies in the town market street awaiting burial"
+        },
+        "first_guard": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A104",
+          "description": "Joint-Administration First Ford Guard"
+        },
+        "ford_operating": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A093",
+          "description": "Grey River Ford trade facility, initially with navigation closed and trade stopped"
+        },
+        "granary_door": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A094",
+          "description": "Ford original granary door, initially unsealed"
+        },
+        "guard_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A086",
+          "description": "Joint-Administration Guard Roster"
+        },
+        "merchant_scout": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A102",
+          "description": "Caravan Pathfinder"
+        },
+        "office_site_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A084",
+          "description": "Joint-Administration Office Site Map"
+        },
+        "operating_site": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A078",
+          "description": "Real trade and storage facility"
+        },
+        "parley_tent_item": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A095",
+          "description": "Unpitched parley tent beside the granary"
+        },
+        "relief_guard": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A105",
+          "description": "Joint-Administration Relief Ford Guard"
+        },
+        "route_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A092",
+          "description": "Caravan Pathfinding Writ"
+        },
+        "seal_writ": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A091",
+          "description": "Granary Seal-and-Inspect Writ"
+        },
+        "stores": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A099",
+          "description": "Category of weapon-and-body collections that can be placed on site or carried by a unit and have a handling state"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "crow_remnant": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A136",
+          "description": "Upstream Crow remnant, independent of the original garrison that has already surrendered"
+        },
+        "dock_crew": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A139",
+          "description": "Dock Repair Artisan Group"
+        },
+        "dock_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A127",
+          "description": "Plank Bridge Repair Writ"
+        },
+        "dock_structure": {
+          "asset_path": "Assets/objects/Li/bridge.json",
+          "availability_id": "A138",
+          "description": "Ford dock plank bridge entity, initially awaiting repair"
+        },
+        "duty_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A110",
+          "description": "Ford Duty Roster"
+        },
+        "first_caravan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A135",
+          "description": "The actual first caravan force"
+        },
+        "ford_tax_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A126",
+          "description": "Ford Tax Register"
+        },
+        "joint_office": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A128",
+          "description": "Joint-administration office entity whose site has been chosen, not yet opened"
+        },
+        "kite_grain_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A130",
+          "description": "Kite allocated grain batch, initially 0 shi, finally stored in the south bank camp granary"
+        },
+        "kite_quartermaster": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A133",
+          "description": "Kite Grain Transport Officer"
+        },
+        "pass_writ": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A112",
+          "description": "Customs Pass"
+        },
+        "refusal_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A122",
+          "description": "Envoy Refusal Writ"
+        },
+        "relief_granary": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A118",
+          "description": "Reserve Granary"
+        },
+        "remnant_envoy": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A137",
+          "description": "Upstream Remnant Envoy"
+        },
+        "remnant_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A120",
+          "description": "Remnant Movement Report"
+        },
+        "reserve_grain_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A131",
+          "description": "Reserve grain batch, initially 0 shi, finally stored in the reserve granary"
+        },
+        "storekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A134",
+          "description": "Joint-Administration Storekeeper"
+        },
+        "surrender_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A116",
+          "description": "Surrendered Soldier Settlement Register"
+        },
+        "tariff_rule": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A114",
+          "description": "Tariff Rules"
+        },
+        "wolf_grain_batch": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A129",
+          "description": "Wolf allocated grain batch, initially 0 shi, finally stored in the north bank camp granary"
+        },
+        "wolf_quartermaster": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A132",
+          "description": "Wolf Grain Transport Officer"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "granary_grain": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A054",
+          "description": "Granary Grain Store"
+        },
+        "market_warden": {
+          "asset_path": "Assets/objects/Li/guard.json",
+          "availability_id": "A153",
+          "description": "Ford Market Warden"
+        },
+        "north_beacon": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A024",
+          "description": "North Bank Beacon Pile"
+        },
+        "remnant_weapons": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A151",
+          "description": "Weapons carried by the upstream remnant, not the same objects as the weapons handed over by the original garrison"
+        },
+        "riverside_market_item": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A152",
+          "description": "Ford riverside market entity, open for business since trade resumed"
+        }
+      }
+    }
+  },
+  "title": "Grey River / Ford Contest"
+}

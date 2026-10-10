@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "corridor",
+  "parent_id": "station",
+  "name": "中央检修廊",
+  "description": "机房、阅览室和保管区后门之间的绕行通路",
+  "q": 1,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

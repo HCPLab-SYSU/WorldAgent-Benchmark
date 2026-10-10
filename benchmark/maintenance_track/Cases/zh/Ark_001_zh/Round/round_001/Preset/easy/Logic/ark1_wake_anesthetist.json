@@ -1,0 +1,15 @@
+{
+  "description": "麻醉医生被叫醒，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_wake_anesthetist",
+  "kind": "logic",
+  "name": "麻醉医生被叫醒",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_anesthetist",
+    "target_kind": "item",
+    "value": "awake"
+  },
+  "asset_path": null
+}

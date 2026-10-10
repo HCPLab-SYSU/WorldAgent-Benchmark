@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The sentry closes the gate; the explosion-damaged hydraulic rod leaves the main gate jammed half-closed; what is written is the jammed result.",
+  "id": "close_main_gate",
+  "kind": "logic",
+  "name": "Main gate jammed half-open",
+  "trigger_inputs": {
+    "gate": {
+      "description": "North Gate main gate",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$gate",
+    "target_kind": "item",
+    "value": "hydraulic_damage_half_stuck"
+  }
+}

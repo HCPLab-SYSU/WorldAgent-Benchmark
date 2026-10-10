@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reading",
+  "parent_id": "station",
+  "name": "阅览室",
+  "description": "见证、扫描和广播工作区，与接收室之间设隔离门",
+  "q": 1,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

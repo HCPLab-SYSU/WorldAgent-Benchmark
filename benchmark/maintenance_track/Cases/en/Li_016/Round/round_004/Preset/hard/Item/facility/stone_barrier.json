@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "stone barrier blocking the spirit-vein cave mouth",
+  "holder": {
+    "id": "spirit_mine_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_barrier",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Cave-Mouth Stone Barrier",
+  "properties": {
+    "name": "Cave-Mouth Stone Barrier"
+  },
+  "state": {
+    "phase": "unbroken",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

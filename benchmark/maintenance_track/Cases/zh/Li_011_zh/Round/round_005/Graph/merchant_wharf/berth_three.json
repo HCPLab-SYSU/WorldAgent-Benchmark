@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "berth_three",
+  "parent_id": "merchant_wharf",
+  "name": "第三船泊位",
+  "description": "第三只商船独立泊位及同格岸侧装卸点",
+  "q": 3,
+  "r": 1,
+  "terrain": "river",
+  "tags": [
+    "berth",
+    "quay"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

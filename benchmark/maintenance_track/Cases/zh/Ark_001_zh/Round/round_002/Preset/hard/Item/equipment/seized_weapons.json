@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/weapon.json",
+  "description": "水塔下整合运动遗留的一批武器，尚未被军警起获",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "seized_weapons",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "整合遗留武器",
+  "properties": {
+    "function": "遗留武器",
+    "name": "整合遗留武器"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

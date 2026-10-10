@@ -1,0 +1,33 @@
+{
+  "connections": {
+    "ash_path_ash_heap": {
+      "a_id": "ash_path",
+      "b_id": "ash_heap",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "ash_path_ash_heap",
+      "name": "ash_path to ash_heap",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_shed_ash_path": {
+      "a_id": "garden_shed",
+      "b_id": "ash_path",
+      "description": "Real doorway or path between adjacent cells",
+      "form": "path",
+      "id": "garden_shed_ash_path",
+      "name": "garden_shed to ash_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "willow_manor_graph",
+  "type": "graph_connections"
+}

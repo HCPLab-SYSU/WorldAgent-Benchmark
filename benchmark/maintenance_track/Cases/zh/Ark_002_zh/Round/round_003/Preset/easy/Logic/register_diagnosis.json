@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_diagnosis",
+  "name": "登记检疫诊断",
+  "description": "医护根据检验结果登记一位患者的检疫诊断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "诊断对应患者"
+    },
+    "diagnosis": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次检疫诊断结论"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.diagnosis",
+    "value": "$diagnosis"
+  }
+}

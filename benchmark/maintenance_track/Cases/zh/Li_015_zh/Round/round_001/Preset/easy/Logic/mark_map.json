@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "mark_map",
+  "name": "增记有观察依据的已知地块集合",
+  "description": "增记有观察依据的已知地块集合；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "测绘者"
+    },
+    "map": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "草图"
+    },
+    "known": {
+      "value_type": "second_level_graph_ref_list",
+      "nullable": false,
+      "description": "保留先前有效项目的完整集合"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$map",
+    "path": "state.known",
+    "value": "$known"
+  },
+  "asset_path": null
+}

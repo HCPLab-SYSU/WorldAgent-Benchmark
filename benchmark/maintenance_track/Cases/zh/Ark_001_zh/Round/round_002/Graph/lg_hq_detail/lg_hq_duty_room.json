@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "值班警司的工作空间，未预置召集会议。",
+  "id": "lg_hq_duty_room",
+  "kind": "graph",
+  "name": "近卫局值班室",
+  "parent_id": "lg_hq_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

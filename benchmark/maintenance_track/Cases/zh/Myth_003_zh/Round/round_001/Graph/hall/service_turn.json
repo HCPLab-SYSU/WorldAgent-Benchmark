@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_turn",
+  "parent_id": "hall",
+  "name": "东楼转角",
+  "description": "回廊与收货区转向节点",
+  "q": 2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

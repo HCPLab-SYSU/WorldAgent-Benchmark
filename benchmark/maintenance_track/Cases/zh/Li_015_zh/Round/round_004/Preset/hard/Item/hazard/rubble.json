@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rubble",
+  "item_type_id": "hazard",
+  "name": "风口堵塞乱石",
+  "description": "风口堵塞乱石；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "风口堵塞乱石"
+  },
+  "state": {
+    "phase": "blocked",
+    "quantity": 10
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "rubble_gap"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

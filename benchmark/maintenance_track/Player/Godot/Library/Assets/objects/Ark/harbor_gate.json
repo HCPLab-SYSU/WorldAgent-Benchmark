@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/sluice_gate.png",
+  "tint": "#FFFFFF",
+  "priority": 45,
+  "state_overlays": [
+    {
+      "field": "open",
+      "equals": false,
+      "icon": "Assets/icons/Ark/closed.svg"
+    },
+    {
+      "field": "open",
+      "equals": true,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}

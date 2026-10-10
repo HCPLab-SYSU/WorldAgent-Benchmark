@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "An inner-side passage along the northern city boundary equipment.",
+  "id": "city_northeast_wallwalk",
+  "kind": "graph",
+  "name": "Northeast inner city wall edge",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

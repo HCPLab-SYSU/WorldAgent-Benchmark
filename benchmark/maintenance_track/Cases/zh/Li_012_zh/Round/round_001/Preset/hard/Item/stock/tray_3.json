@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tray_3",
+  "item_type_id": "stock",
+  "name": "第3桌独立餐盘",
+  "description": "第3桌独立餐盘；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "第3桌独立餐盘"
+  },
+  "state": {
+    "quantity": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kitchen"
+  },
+  "asset_path": "Assets/objects/Li/barrel.json"
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "Martial Instructor; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "martial_ground",
+    "kind": "second_level_graph"
+  },
+  "id": "martial_teacher",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Martial Instructor",
+  "properties": {
+    "name": "Martial Instructor",
+    "role": "Martial Instructor"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "teacher",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

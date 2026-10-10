@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "aerial",
+  "item_type_id": "antenna",
+  "name": "中继天线",
+  "description": "失效的中继通信天线",
+  "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+  "properties": {},
+  "state": {
+    "diagnosis": "unknown",
+    "isolated": false,
+    "grounded": false,
+    "powered": false,
+    "aligned": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "aerial_pad"
+  }
+}

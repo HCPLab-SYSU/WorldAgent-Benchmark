@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "reception",
+  "parent_id": "station",
+  "name": "接收室",
+  "description": "两份原件初始存放地，直达阅览室的门可以独立封闭",
+  "q": 0,
+  "r": 0,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

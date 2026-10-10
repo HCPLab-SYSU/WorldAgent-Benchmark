@@ -1,0 +1,50 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "distinguishes original testimony, original film, photographs, on-site observations and revisable investigative judgements; verification is not treated as producing historical content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ],
+    "mode": "required"
+  },
+  "id": "document",
+  "kind": "item",
+  "name": "independent document and investigation carriers",
+  "properties": {
+    "source": {
+      "description": "the carrier's fixed source and purpose",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "conclusion": {
+      "description": "explicit inference written on this document; not original evidence",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "content": {
+      "description": "actual document content; null for a fresh record sheet",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "custody": {
+      "description": "custody registration phase, unregistered / in_progress / handover_complete",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "whether the document has been sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "verified": {
+      "description": "whether the original has been verified in this investigation",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

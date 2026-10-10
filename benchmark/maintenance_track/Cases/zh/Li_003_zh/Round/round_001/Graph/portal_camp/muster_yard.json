@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "muster_yard",
+  "parent_id": "portal_camp",
+  "name": "集结场",
+  "description": "救援队伍集结与指挥场地",
+  "q": 2,
+  "r": 0,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

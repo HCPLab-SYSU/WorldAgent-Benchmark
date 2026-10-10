@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the room in the manor where the silverware is kept",
+  "holder": {
+    "id": "silver_chamber",
+    "kind": "second_level_graph"
+  },
+  "id": "silver_room",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Silver Chamber",
+  "properties": {
+    "name": "Silver Chamber"
+  },
+  "state": {
+    "sealed": false,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

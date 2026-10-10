@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "root_stone",
+  "item_type_id": "facility",
+  "name": "测灵石",
+  "description": "测灵石；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "properties": {
+    "name": "测灵石"
+  },
+  "state": {
+    "phase": "idle",
+    "water_light": false,
+    "wood_light": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "root_stone_platform"
+  }
+}

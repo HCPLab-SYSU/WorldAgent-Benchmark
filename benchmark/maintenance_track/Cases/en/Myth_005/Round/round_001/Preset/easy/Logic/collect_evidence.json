@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "At the original's location, claim one existing original object, only changing that object's holder to the claimant; the claimant is actually present, and carried items then move step by step with the person along the existing holder chain, without automatic teleporting or registration.",
+  "id": "collect_evidence",
+  "kind": "logic",
+  "name": "Claim one existing original object",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The claimant present at the same scene as the original object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The independent original object claimed this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "item"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "清虚山门外门弟子，本轮测灵后入内门",
+  "holder": {
+    "id": "sect_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lin_han",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "林寒",
+  "properties": {
+    "name": "林寒",
+    "role": "外门弟子，后入内门"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

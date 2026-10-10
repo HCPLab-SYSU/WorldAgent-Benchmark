@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "天灾信使观测异常云层的城郊位置；原文未限定朝向，坐标仅用于本区布局。",
+  "id": "cloud_observation",
+  "kind": "graph",
+  "name": "城郊观云点",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "input:round_001",
+    "orientation_unspecified"
+  ],
+  "terrain": "outskirts",
+  "type": "second_level_graph_meta"
+}

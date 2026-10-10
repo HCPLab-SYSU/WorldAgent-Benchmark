@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "Pump No. 1 with an independent run/stop state, remotely controllable from the pump house console",
+  "holder": {
+    "id": "pump_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "pump_units",
+  "item_type_id": "pump_gear",
+  "kind": "item",
+  "name": "Pump Unit No. 1",
+  "properties": {
+    "category": "pump",
+    "name": "the pump station's three units"
+  },
+  "state": {
+    "status": "state: not surveyed"
+  },
+  "type": "item_instance"
+}

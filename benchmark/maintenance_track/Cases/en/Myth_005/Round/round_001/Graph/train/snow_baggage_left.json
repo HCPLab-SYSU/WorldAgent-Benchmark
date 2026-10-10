@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Car wall outside the locker area cannot be crossed",
+  "id": "snow_baggage_left",
+  "kind": "graph",
+  "name": "Snow left of the baggage car",
+  "parent_id": "train",
+  "q": 13,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

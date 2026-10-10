@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "riverside_market_item",
+  "item_type_id": "operating_site",
+  "name": "河畔市场",
+  "description": "河畔市场；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "riverside_market"
+  },
+  "properties": {
+    "name": "河畔市场"
+  },
+  "state": {
+    "status": "营业",
+    "channel_open": null
+  }
+}

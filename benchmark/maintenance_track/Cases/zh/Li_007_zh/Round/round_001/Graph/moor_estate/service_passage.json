@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_passage",
+  "parent_id": "moor_estate",
+  "name": "服务走廊",
+  "description": "连接库房、酒窖和厨房的走廊",
+  "q": 0,
+  "r": -1,
+  "terrain": "indoor",
+  "tags": [
+    "corridor"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

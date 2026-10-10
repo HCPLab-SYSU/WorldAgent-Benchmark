@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dispatch",
+  "item_type_id": "facility",
+  "name": "调度台",
+  "description": "控制塔的天气与调度记录设施",
+  "asset_path": "Assets/objects/Ark/rail_dispatch.json",
+  "properties": {
+    "purpose": "控制塔的天气与调度记录设施"
+  },
+  "state": {
+    "inspection": null,
+    "power": "off",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 0,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": null,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tower"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Ford Market Warden; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "co_manage_office",
+    "kind": "second_level_graph"
+  },
+  "id": "market_warden",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ford Market Warden",
+  "properties": {
+    "name": "Ford Market Warden",
+    "role": "Ford Market Warden"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "description": "龙门广播实际持续反复播送已经发布的近卫局设卡通知，使该广播进入本轮通知播放状态。",
+  "id": "r2_broadcast_notice",
+  "kind": "logic",
+  "name": "反复播送设卡通知",
+  "trigger_inputs": {
+    "broadcast": {
+      "description": "龙门广播设备",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "notice": {
+      "description": "已发布的设卡通知",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$broadcast",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

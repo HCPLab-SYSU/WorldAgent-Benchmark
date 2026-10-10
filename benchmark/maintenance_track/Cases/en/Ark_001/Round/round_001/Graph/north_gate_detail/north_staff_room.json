@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A room for staff to rest; no extra personnel or events are preset.",
+  "id": "north_staff_room",
+  "kind": "graph",
+  "name": "Checkpoint Rest Room",
+  "parent_id": "north_gate_detail",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

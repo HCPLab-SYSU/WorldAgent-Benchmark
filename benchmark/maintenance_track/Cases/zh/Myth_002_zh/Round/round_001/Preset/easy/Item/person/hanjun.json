@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hanjun",
+  "item_type_id": "person",
+  "name": "韩隽",
+  "description": "等候调查的剧院舞监",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "role": "舞监"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "console"
+  }
+}

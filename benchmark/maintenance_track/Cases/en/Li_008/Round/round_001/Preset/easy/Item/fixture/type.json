@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Fixed Premises and Site Facilities; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "Fixed Premises and Site Facilities",
+  "properties": {
+    "capacity": {
+      "description": "Author-specified fixed holding limit; null is not applicable",
+      "nullable": true,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "curfew_hour": {
+      "description": "Current hour applicable only to the current curfew facility, not the historical register hour; null is not applicable",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "custodian": {
+      "description": "independent custody identity; null is not applicable",
+      "nullable": true,
+      "value_type": "item_ref"
+    },
+    "sealed": {
+      "description": "whether the premises has actually been sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

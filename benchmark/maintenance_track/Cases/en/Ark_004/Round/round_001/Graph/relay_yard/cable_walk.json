@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Passable cable walk from the west measurement pad to the fort gate",
+  "id": "cable_walk",
+  "kind": "graph",
+  "name": "Cable Walk",
+  "parent_id": "relay_yard",
+  "q": 4,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

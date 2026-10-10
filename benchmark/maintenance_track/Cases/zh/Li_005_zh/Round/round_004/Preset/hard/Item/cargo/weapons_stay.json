@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "weapons_stay",
+  "item_type_id": "cargo",
+  "name": "愿留降卒兵器",
+  "description": "愿留降卒兵器；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "愿留降卒兵器"
+  },
+  "state": {
+    "status": "携带"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "captives_stay"
+  }
+}

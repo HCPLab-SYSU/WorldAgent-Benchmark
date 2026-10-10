@@ -1,0 +1,26 @@
+{
+  "description": "通讯器传来本舰回复：按博士判断准备，本舰十二小时内抵达切城外围；不表示本舰此刻已经到达；实际把本次内容写入记录。",
+  "id": "receive_main_ship_reply",
+  "kind": "logic",
+  "name": "收到本舰行动承诺",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "收到本舰回复的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "通讯设备",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ship_reply",
+    "target_kind": "item",
+    "value": "按博士的判断准备，本舰承诺十二小时内抵达切城外围"
+  },
+  "asset_path": null
+}

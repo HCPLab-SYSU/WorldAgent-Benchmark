@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "identify_record",
+  "name": "鉴别载体身份",
+  "description": "根据已完成工作或核验证据给一份现有载体标注身份认识，不创造或替换原实体",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "鉴别者"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被鉴别的载体"
+    },
+    "identity": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该载体的身份鉴别"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.identity",
+    "value": "$identity"
+  }
+}

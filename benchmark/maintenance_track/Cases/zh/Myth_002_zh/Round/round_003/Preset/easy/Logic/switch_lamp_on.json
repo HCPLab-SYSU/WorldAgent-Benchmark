@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "switch_lamp_on",
+  "name": "点亮一盏灯",
+  "description": "开始一盏灯的照明，只改变这盏灯的运行状态，不产生观察、不移动器具。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "操作者"
+    },
+    "lamp": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次灯具"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$lamp",
+    "path": "state.running",
+    "value": true
+  }
+}

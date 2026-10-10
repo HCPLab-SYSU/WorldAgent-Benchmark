@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The armored vehicle gunner bombards a rooftop using the vehicle-mounted cannon whose field of fire has actually been adjusted to that rooftop, recording that rooftop as having come under bombardment; this operation does not replace a prior field-of-fire adjustment, does not automatically write to another rooftop, and does not determine the sniper's death.",
+  "id": "r2_shell_roof",
+  "kind": "logic",
+  "name": "Bombard the rooftop along the adjusted field of fire",
+  "trigger_inputs": {
+    "car": {
+      "description": "Armored vehicle carrying out the bombardment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gun": {
+      "description": "Vehicle-mounted cannon with adjusted field of fire actually used in the bombardment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "roof": {
+      "description": "Rooftop actually under bombardment",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$roof",
+    "target_kind": "item",
+    "value": "shelled"
+  }
+}

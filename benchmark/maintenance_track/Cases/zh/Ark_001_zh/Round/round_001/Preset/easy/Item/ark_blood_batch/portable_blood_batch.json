@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "医疗组便携血库内将被护士核对并送往手术室的第一批血袋",
+  "holder": {
+    "id": "portable_blood",
+    "kind": "item"
+  },
+  "id": "portable_blood_batch",
+  "item_type_id": "ark_blood_batch",
+  "kind": "item",
+  "name": "便携血库首批血袋",
+  "properties": {
+    "name": "便携血库首批血袋",
+    "source": "罗德岛便携血库"
+  },
+  "state": {
+    "compatibility_checked": false,
+    "temperature_checked": false,
+    "viable": true
+  },
+  "type": "item_instance"
+}

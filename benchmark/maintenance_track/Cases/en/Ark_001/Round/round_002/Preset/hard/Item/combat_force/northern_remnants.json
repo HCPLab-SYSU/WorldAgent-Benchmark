@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "Reunion remnants resisting on the north side of the slum, then ordered to break out southward",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "northern_remnants",
+  "item_type_id": "combat_force",
+  "kind": "item",
+  "name": "North-side Reunion remnants",
+  "properties": {
+    "name": "North-side Reunion remnants",
+    "role": "Reunion remnants"
+  },
+  "state": {
+    "attempts": 0,
+    "posture": "waiting"
+  },
+  "type": "item_instance"
+}

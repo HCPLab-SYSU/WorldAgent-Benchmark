@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "crest_mark",
+  "item_type_id": "site_landmark",
+  "name": "棱线观察地标",
+  "description": "棱线观察地标；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "棱线观察地标",
+    "kind": "棱线观察地标"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dune_crest"
+  }
+}

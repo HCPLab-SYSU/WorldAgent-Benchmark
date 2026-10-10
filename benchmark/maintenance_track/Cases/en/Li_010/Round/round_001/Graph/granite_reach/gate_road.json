@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "open ground before the station where the caravan stops and the signboard is hung",
+  "id": "gate_road",
+  "kind": "graph",
+  "name": "Station Front Road",
+  "parent_id": "granite_reach",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "筛查点整体详情入口与移交位置。",
+  "id": "lg_screen_entry",
+  "kind": "graph",
+  "name": "筛查点入口",
+  "parent_id": "lg_screen_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "alarm_rig",
+  "item_type_id": "device",
+  "name": "服务间检修报警触点",
+  "description": "服务间检修台上的报警空载触点，与原报警座分开，初未按压，松手即恢复",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": "服务间检修台上的报警空载触点，与原报警座分开，初未按压，松手即恢复"
+  },
+  "state": {
+    "sealed": false,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service_bench"
+  }
+}

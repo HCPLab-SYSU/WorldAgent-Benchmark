@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "description": "North Gate military police return fire toward the assault direction from behind checkpoint cover, recording this instance of opening fire.",
+  "id": "guard_return_fire",
+  "kind": "logic",
+  "name": "North Gate military police return fire from cover",
+  "trigger_inputs": {
+    "cop": {
+      "description": "The triggered military police",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

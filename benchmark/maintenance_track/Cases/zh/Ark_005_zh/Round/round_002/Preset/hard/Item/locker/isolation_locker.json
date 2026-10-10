@@ -1,0 +1,15 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "isolation_locker",
+  "item_type_id": "locker",
+  "name": "隔离柜",
+  "description": "始终固定在隔离柜间的收存柜",
+  "asset_path": "Assets/objects/Ark/greenhouse_locker.json",
+  "properties": {},
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "locker_room"
+  }
+}

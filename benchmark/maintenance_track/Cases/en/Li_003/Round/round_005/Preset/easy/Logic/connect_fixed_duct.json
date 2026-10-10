@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "at the fan pad the technician connects the fixed duct; does not remove the temporary duct",
+  "id": "connect_fixed_duct",
+  "kind": "logic",
+  "name": "connect the fixed duct",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "connected"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_cliff",
+  "parent_id": "grey_ford",
+  "name": "北岸坡界",
+  "description": "北营以北陡坡，限定活动区域",
+  "q": -2,
+  "r": -3,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "农业站场地整体；其详情还原主屋、院地和沟灌，周围警戒范围属于本一级城郊区。",
+  "id": "farm_station",
+  "kind": "graph",
+  "name": "废弃农业站",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farm",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Physically confirms the device's current power state beside it, keeping a separate inspection log; does not change power, does not overwrite earlier fault inspections, and does not stand in for isolation, start-up or repair.",
+  "id": "confirm_power",
+  "kind": "logic",
+  "name": "Physically confirm a device's power state",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual inspector",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "expected_power": {
+      "description": "The isolated or running state actually confirmed this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "One independent device inspected this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

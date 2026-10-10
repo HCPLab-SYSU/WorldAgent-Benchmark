@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "调车坪旁的停车地坪，不预置车辆移动。",
+  "id": "west_staff_parking",
+  "kind": "graph",
+  "name": "货场职工停车坪",
+  "parent_id": "west_gate_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

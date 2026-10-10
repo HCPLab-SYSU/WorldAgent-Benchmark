@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "trade_ledger",
+  "item_type_id": "caravan_record",
+  "name": "点交账",
+  "description": "点交账；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "点交账",
+    "category": "点交账"
+  },
+  "state": {
+    "content": "empty",
+    "phase": "blank",
+    "signed": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "trade_clerk"
+  }
+}

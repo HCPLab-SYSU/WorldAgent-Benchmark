@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The interior of the emergency room where the wounded and the portable blood bank are received.",
+  "id": "emergency_room",
+  "kind": "graph",
+  "name": "Emergency room",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "medical",
+  "type": "second_level_graph_meta"
+}

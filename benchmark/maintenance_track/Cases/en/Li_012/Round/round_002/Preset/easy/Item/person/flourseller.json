@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "grain merchant; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "flourseller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "grain merchant",
+  "properties": {
+    "name": "grain merchant"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

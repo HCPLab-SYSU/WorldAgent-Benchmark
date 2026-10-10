@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "test_cart",
+  "item_type_id": "container",
+  "name": "空试验台车",
+  "description": "放在后线滚台的独立空试验器具，不是红箱或面具的复制品",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": "无盖空台车，试验用白色横线"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "open"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lower"
+  }
+}

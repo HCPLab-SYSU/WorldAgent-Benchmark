@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "Shared entrance hall of residential buildings; no new named objects requiring search are added.",
+  "id": "slum_common_hall",
+  "kind": "graph",
+  "name": "Shared entrance hall at the southern end",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

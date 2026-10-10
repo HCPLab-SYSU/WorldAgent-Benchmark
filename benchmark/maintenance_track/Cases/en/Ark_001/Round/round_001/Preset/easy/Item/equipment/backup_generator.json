@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generator.json",
+  "description": "The backup unit that failed to switch on automatically and was actually restarted by the engineering team and maintenance crew",
+  "holder": {
+    "id": "backup_power",
+    "kind": "second_level_graph"
+  },
+  "id": "backup_generator",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Backup generator",
+  "properties": {
+    "function": "The backup unit that failed to switch on automatically and was actually restarted by the engineering team and maintenance crew",
+    "name": "Backup generator"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

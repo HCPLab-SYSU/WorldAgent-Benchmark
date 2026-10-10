@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "merchant_steward",
+  "item_type_id": "person",
+  "name": "商号管家",
+  "description": "商号管家",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sample_desk"
+  },
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "properties": {
+    "name": "商号管家",
+    "category": "person"
+  },
+  "state": {
+    "activity": "空闲"
+  }
+}

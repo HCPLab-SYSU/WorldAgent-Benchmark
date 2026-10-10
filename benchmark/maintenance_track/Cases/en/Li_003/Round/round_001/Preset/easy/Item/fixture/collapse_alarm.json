@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "collapse alarm at the tunnel excavation face",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "collapse_alarm",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Collapse Alarm",
+  "properties": {
+    "category": "fixture",
+    "name": "Collapse Alarm"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fuel_pad",
+  "parent_id": "yard",
+  "name": "机组后坪",
+  "description": "维修棚背面的维护空间",
+  "q": -1,
+  "r": 2,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

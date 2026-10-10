@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cabinet",
+  "item_type_id": "device",
+  "name": "分格档案柜",
+  "description": "密存室空的分格档案柜，尚未签收或锁定，能够分别保存原契据、替入页和辅助材料",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {},
+  "state": {
+    "powered": false,
+    "locked": false,
+    "receipt": null,
+    "light_mode": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vault"
+  }
+}

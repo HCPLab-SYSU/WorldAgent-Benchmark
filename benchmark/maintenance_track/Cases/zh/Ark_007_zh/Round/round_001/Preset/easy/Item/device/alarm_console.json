@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "alarm_console",
+  "item_type_id": "device",
+  "name": "塔台警报终端",
+  "description": "保存警报与文献交接审计记录的终端",
+  "asset_path": "Assets/objects/Ark/archive_alarm.json",
+  "properties": {
+    "purpose": "保存警报与文献交接审计记录的终端"
+  },
+  "state": {
+    "power": "off",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tower"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "platform_recorder",
+  "item_type_id": "device",
+  "name": "听音平台录音机",
+  "description": "用于平台采集的便携录音机，初在庭院且尚未布置，独立保存平台声段",
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "properties": {
+    "source": "用于平台采集的便携录音机，初在庭院且尚未布置，独立保存平台声段"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "courtyard"
+  }
+}

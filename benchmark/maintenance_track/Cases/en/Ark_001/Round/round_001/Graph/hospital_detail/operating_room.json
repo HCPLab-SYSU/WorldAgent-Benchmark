@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The location illuminated by the operating lamp where the first batch of blood bags is verified upon arrival.",
+  "id": "operating_room",
+  "kind": "graph",
+  "name": "Operating Room",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "operating",
+  "type": "second_level_graph_meta"
+}

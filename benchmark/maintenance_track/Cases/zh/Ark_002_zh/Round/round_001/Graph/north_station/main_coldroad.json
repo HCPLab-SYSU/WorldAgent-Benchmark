@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "main_coldroad",
+  "parent_id": "north_station",
+  "name": "冷柜主路",
+  "description": "检修棚东侧通向中继站的主路",
+  "q": 0,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

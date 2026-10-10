@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "iron_blank",
+  "item_type_id": "stock",
+  "name": "铁匠自备门闩铁坯",
+  "description": "铁匠自备门闩铁坯；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "铁匠自备门闩铁坯"
+  },
+  "state": {
+    "quantity": 1,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "forge"
+  },
+  "asset_path": "Assets/objects/Li/workpiece.json"
+}

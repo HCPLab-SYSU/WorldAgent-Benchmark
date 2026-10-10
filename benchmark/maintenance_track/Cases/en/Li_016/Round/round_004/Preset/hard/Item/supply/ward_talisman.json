@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "one-use talisman for breaking the stone barrier",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "ward_talisman",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Barrier-Breaking Talisman",
+  "properties": {
+    "name": "Barrier-Breaking Talisman"
+  },
+  "state": {
+    "amount": 1,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

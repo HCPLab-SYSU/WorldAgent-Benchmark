@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "coolant_pipe",
+  "item_type_id": "facility",
+  "name": "冷却管",
+  "description": "尚有压力且存在裂口的独立管道",
+  "asset_path": "Assets/objects/Ark/rail_pipe.json",
+  "properties": {
+    "purpose": "尚有压力且存在裂口的独立管道"
+  },
+  "state": {
+    "inspection": null,
+    "power": "off",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 1,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": null,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shed"
+  }
+}

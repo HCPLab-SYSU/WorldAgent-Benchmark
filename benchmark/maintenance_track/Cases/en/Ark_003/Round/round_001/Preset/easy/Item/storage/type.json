@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "Fixed storage facility that receives medicine",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "storage",
+  "kind": "item",
+  "name": "Hospital medicine cabinet",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

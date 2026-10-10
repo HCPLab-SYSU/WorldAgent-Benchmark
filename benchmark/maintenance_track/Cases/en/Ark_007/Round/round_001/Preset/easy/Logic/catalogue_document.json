@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually catalogues one original document, saving only the cataloguing-completion flag; the inventory content must be written separately onto that object's sleeve by a same-location record action, and this does not stand in for registration.",
+  "id": "catalogue_document",
+  "kind": "logic",
+  "name": "Catalogue a document page by page or sheet by sheet",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.catalogued",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "This case's gaol inner room, formal custody capacity one person; the count is derived from present characters and custody states, and no occupancy index is stored",
+  "holder": {
+    "id": "gaol_inner",
+    "kind": "second_level_graph"
+  },
+  "id": "gaol",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Gaol Inner Room Facility",
+  "properties": {
+    "capacity": 1,
+    "name": "Gaol Inner Room Facility"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

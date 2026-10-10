@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "road between the power skid, decon point and first aid room",
+  "id": "medical_lane",
+  "kind": "graph",
+  "name": "Med Lane",
+  "parent_id": "portal_camp",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

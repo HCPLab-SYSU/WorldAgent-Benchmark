@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "steward who handles exchanging spirit stones for pills",
+  "holder": {
+    "id": "alchemy_room",
+    "kind": "second_level_graph"
+  },
+  "id": "alchemy_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Alchemy Steward",
+  "properties": {
+    "name": "Alchemy Steward",
+    "role": "Alchemy Steward"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

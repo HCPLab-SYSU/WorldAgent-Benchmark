@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "急诊入口旁的分诊空间，不新增治疗或接诊评分对象。",
+  "id": "hospital_triage",
+  "kind": "graph",
+  "name": "急诊分诊区",
+  "parent_id": "hospital_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

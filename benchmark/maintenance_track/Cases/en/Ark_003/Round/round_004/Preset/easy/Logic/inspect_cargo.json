@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Actually inspect the medicine box's seal and water ingress, recording what is seen; does not replace formal acceptance",
+  "id": "inspect_cargo",
+  "kind": "logic",
+  "name": "Inspect the medicine box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cargo": {
+      "description": "The original medicine box actually inspected",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "What is seen in this inspection",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.inspection",
+    "target_id": "$cargo",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

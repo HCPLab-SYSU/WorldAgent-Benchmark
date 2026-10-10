@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "Pump and water tank in the Old Granary Lane story",
+  "holder": {
+    "id": "pump_point",
+    "kind": "second_level_graph"
+  },
+  "id": "water_tank",
+  "item_type_id": "tank",
+  "kind": "item",
+  "name": "Pump and water tank",
+  "properties": {
+    "category": "tank",
+    "name": "Pump and water tank"
+  },
+  "state": {
+    "capacity": 12,
+    "remaining": 12
+  },
+  "type": "item_instance"
+}

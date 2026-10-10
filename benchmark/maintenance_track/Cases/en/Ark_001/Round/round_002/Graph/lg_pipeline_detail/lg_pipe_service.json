@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The equipment annex beside the gate, with no additional usable tool objects added.",
+  "id": "lg_pipe_service",
+  "kind": "graph",
+  "name": "Pipeline equipment annex",
+  "parent_id": "lg_pipeline_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

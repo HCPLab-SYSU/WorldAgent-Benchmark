@@ -1,0 +1,41 @@
+{
+  "asset_path": null,
+  "description": "The Doctor actually reads the control tower notice, the reconnaissance report, the map photograph, and the director's relayed content of this round's six-person freight truck contact, combining four types of clues—the farm station explosion, the barn tire tracks, the observation point map, and the Lungmen freight truck—to form a judgment of waiting for the moment the engine stops rotating; the four assessment sources differ from the three types of materials subsequently sent to this ship.",
+  "id": "connect_four_clues",
+  "kind": "logic",
+  "name": "joint assessment of the four clues",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "the Doctor making the judgment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map_photo": {
+      "description": "the map photograph actually archived",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "the reconnaissance report actually received",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tower_report": {
+      "description": "the control tower notice actually received",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck_contact": {
+      "description": "The six-person truck situation of this round that the director has already relayed; it cannot be replaced by a liaison template that did not occur.",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "doctor_conclusion",
+    "target_kind": "item",
+    "value": "The farm station explosion, barn tire tracks, observation point map, and Lungmen freight truck all point to one conclusion: Reunion is waiting for the moment the engine stops"
+  }
+}

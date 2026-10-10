@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Hand an object already brought to the scene to the actual receiver. Only changes holder of the object; does not handle transport or the receiver's subsequent use. If passing paper through a locked iron gate, only items the small opening can accommodate, such as notes, may be passed, with the characters remaining on either side of the gate.",
+  "id": "deliver_item",
+  "kind": "logic",
+  "name": "Deliver object to receiver",
+  "trigger_inputs": {
+    "container": {
+      "description": "Actual receiver or receiving facility",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "Object already brought to the scene",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

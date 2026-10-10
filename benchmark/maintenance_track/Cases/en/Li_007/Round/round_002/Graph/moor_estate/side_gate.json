@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/tower.json",
+  "description": "night access in the side wall; the latch can be opened from either side",
+  "id": "side_gate",
+  "kind": "graph",
+  "name": "Gatehouse Side Gate",
+  "parent_id": "moor_estate",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "night_access"
+  ],
+  "terrain": "gatehouse",
+  "type": "second_level_graph_meta"
+}

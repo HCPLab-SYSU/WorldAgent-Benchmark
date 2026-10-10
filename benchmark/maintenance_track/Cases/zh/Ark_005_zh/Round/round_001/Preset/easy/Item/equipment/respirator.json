@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "respirator",
+  "item_type_id": "equipment",
+  "name": "呼吸防护具",
+  "description": "物资间可领取的一套独立防护具",
+  "asset_path": "Assets/objects/Ark/greenhouse_respirator.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "open": false,
+    "checked": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "supply_room"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化东码头整体：外场、接近通道、装卸地坪、货棚、管理房、岸沿及不可步行的泊位水面。",
+  "id": "lg_dock_detail",
+  "kind": "graph",
+  "name": "龙门东码头详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_dock_entry",
+    "lg_dock_access",
+    "lg_dock_apron",
+    "lg_dock_shed",
+    "lg_dock_office",
+    "lg_dock_quay",
+    "lg_dock_basin",
+    "lg_dock_service"
+  ],
+  "type": "first_level_graph_meta"
+}

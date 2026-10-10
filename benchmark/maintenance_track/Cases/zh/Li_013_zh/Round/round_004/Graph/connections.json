@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "frostbelt_graph",
+  "connections": {
+    "base_camp_heli_path": {
+      "id": "base_camp_heli_path",
+      "a_id": "base_camp",
+      "b_id": "heli_path",
+      "form": "road",
+      "name": "base_camp 至 heli_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "heli_path_heli_pad": {
+      "id": "heli_path_heli_pad",
+      "a_id": "heli_path",
+      "b_id": "heli_pad",
+      "form": "road",
+      "name": "heli_path 至 heli_pad",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "heli_pad_air_pickup": {
+      "id": "heli_pad_air_pickup",
+      "a_id": "heli_pad",
+      "b_id": "air_pickup",
+      "form": "air",
+      "name": "heli_pad 至 air_pickup",
+      "description": "相邻的直升机起离航段；仅限直升机及其真实机载乘客，禁止地面步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+  "description": "Communication facility that can be diagnosed, isolated, grounded, powered and aligned separately",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "antenna",
+  "kind": "item",
+  "name": "Communication Aerial",
+  "properties": {},
+  "state": {
+    "aligned": {
+      "description": "Whether direction is aligned",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "diagnosis": {
+      "description": "Registered device diagnosis; unknown when not yet written to the record; on-site inspection itself does not change this record",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "grounded": {
+      "description": "Whether grounding is complete",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "isolated": {
+      "description": "Isolated from power",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "powered": {
+      "description": "Whether working power is connected",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

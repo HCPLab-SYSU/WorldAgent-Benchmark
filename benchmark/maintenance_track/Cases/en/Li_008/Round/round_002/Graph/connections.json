@@ -1,0 +1,215 @@
+{
+  "connections": {
+    "clock_tower__yamen_lane": {
+      "a_id": "clock_tower",
+      "b_id": "yamen_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "clock_tower__yamen_lane",
+      "name": "clock_tower to yamen_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "drum_bench__tower_lane": {
+      "a_id": "drum_bench",
+      "b_id": "tower_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "drum_bench__tower_lane",
+      "name": "drum_bench to tower_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "drum_entry__drum_bench": {
+      "a_id": "drum_entry",
+      "b_id": "drum_bench",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "drum_entry__drum_bench",
+      "name": "drum_entry to drum_bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "front_out_lane__row_gate": {
+      "a_id": "front_out_lane",
+      "b_id": "row_gate",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "front_out_lane__row_gate",
+      "name": "front_out_lane to row_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_house__cart_stand": {
+      "a_id": "gate_house",
+      "b_id": "cart_stand",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "gate_house__cart_stand",
+      "name": "gate_house to cart_stand",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "key_lane__key_closet": {
+      "a_id": "key_lane",
+      "b_id": "key_closet",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "key_lane__key_closet",
+      "name": "key_lane to key_closet",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mud_near__mud_flat": {
+      "a_id": "mud_near",
+      "b_id": "mud_flat",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "mud_near__mud_flat",
+      "name": "mud_near to mud_flat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "river_lane__riverside_step": {
+      "a_id": "river_lane",
+      "b_id": "riverside_step",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "river_lane__riverside_step",
+      "name": "river_lane to riverside_step",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "riverside_step__mud_near": {
+      "a_id": "riverside_step",
+      "b_id": "mud_near",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "riverside_step__mud_near",
+      "name": "riverside_step to mud_near",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "row_gate__cart_stand": {
+      "a_id": "row_gate",
+      "b_id": "cart_stand",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "row_gate__cart_stand",
+      "name": "row_gate to cart_stand",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stack_alley__well_alley": {
+      "a_id": "stack_alley",
+      "b_id": "well_alley",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "stack_alley__well_alley",
+      "name": "stack_alley to well_alley",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_lane__clock_tower": {
+      "a_id": "tower_lane",
+      "b_id": "clock_tower",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "tower_lane__clock_tower",
+      "name": "tower_lane to clock_tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watch_nook__drum_entry": {
+      "a_id": "watch_nook",
+      "b_id": "drum_entry",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "watch_nook__drum_entry",
+      "name": "watch_nook to drum_entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_alley__key_lane": {
+      "a_id": "well_alley",
+      "b_id": "key_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "well_alley__key_lane",
+      "name": "well_alley to key_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yamen_lane__river_lane": {
+      "a_id": "yamen_lane",
+      "b_id": "river_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "yamen_lane__river_lane",
+      "name": "yamen_lane to river_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yamen_post__yamen_lane": {
+      "a_id": "yamen_post",
+      "b_id": "yamen_lane",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "yamen_post__yamen_lane",
+      "name": "yamen_post to yamen_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "tide_wharf_graph",
+  "type": "graph_connections"
+}

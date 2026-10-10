@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_wall",
+  "parent_id": "hotel",
+  "name": "北翼实墙",
+  "description": "没有门洞的承重墙，不能抄近路入检验翼",
+  "q": 2,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "隔离区内部储物空间，不预置口罩或试剂已发放。",
+  "id": "lg_quarantine_store",
+  "kind": "graph",
+  "name": "隔离区内部用品间",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

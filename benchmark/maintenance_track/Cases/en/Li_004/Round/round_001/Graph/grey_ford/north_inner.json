@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "A lane entering the town market street from the north gate",
+  "id": "north_inner",
+  "kind": "graph",
+  "name": "North Gate Inner Lane",
+  "parent_id": "grey_ford",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

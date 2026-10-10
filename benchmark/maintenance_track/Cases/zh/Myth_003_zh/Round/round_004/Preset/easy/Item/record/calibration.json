@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "calibration",
+  "item_type_id": "record",
+  "name": "门房校时签收夹",
+  "description": "独立记录夹含同框校时照片：标准钟十八点、门房钟十八点零四分；同夹逐笔签收连续覆盖叶松标准零五至二十五分在门房",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "独立校时及签收夹",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "duty"
+  }
+}

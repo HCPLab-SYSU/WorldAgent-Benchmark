@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "An inner-wall patrol path adjacent to the West Gate.",
+  "id": "city_west_wallwalk",
+  "kind": "graph",
+  "name": "Western inner wall edge",
+  "parent_id": "chernobog",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

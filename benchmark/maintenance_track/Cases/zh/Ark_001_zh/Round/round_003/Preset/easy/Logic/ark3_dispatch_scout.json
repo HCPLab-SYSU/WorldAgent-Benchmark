@@ -1,0 +1,26 @@
+{
+  "description": "罗德岛前哨向侦察小组下达前往城郊的实际派遣命令；小组离开前哨与到达分别由holder变化表达。",
+  "id": "ark3_dispatch_scout",
+  "kind": "logic",
+  "name": "前哨派出侦察小组",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_scout_dispatch",
+    "target_kind": "item",
+    "value": "前哨已派侦察小组前往城郊开展侦察"
+  },
+  "asset_path": null
+}

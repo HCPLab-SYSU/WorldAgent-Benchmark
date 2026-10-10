@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "new guest rooms; the physical object is located in this cell",
+  "id": "guest_wing",
+  "kind": "graph",
+  "name": "new guest rooms",
+  "parent_id": "storm_inn",
+  "q": 1,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

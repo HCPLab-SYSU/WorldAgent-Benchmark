@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "record book for sealing the final-review verdict",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "verdict_record",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Final Verdict Record",
+  "properties": {
+    "category": "Final Verdict Record",
+    "name": "Final Verdict Record"
+  },
+  "state": {
+    "archived": false,
+    "content": "unwritten record",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

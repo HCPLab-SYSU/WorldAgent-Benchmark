@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The reconnaissance team discovers a Reunion badge on the barn crossbeam; the original badge remains in place on the crossbeam and enters a discovered state; no photographing or removal this time.",
+  "id": "ark3_find_barn_badge",
+  "kind": "logic",
+  "name": "Discover badge on crossbeam",
+  "trigger_inputs": {
+    "badge": {
+      "description": "badge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$badge",
+    "target_kind": "item",
+    "value": "on_beam_found"
+  }
+}

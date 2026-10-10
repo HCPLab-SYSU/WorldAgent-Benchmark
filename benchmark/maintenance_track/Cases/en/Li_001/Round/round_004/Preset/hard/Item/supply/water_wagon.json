@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "Water wagon in the Old Granary Lane story",
+  "holder": {
+    "id": "second_water",
+    "kind": "second_level_graph"
+  },
+  "id": "water_wagon",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Water wagon",
+  "properties": {
+    "category": "supply",
+    "name": "Water wagon"
+  },
+  "state": {
+    "quantity": 20,
+    "unit": "buckets"
+  },
+  "type": "item_instance"
+}

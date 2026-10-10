@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drip_pool",
+  "parent_id": "echo_cave",
+  "name": "不可进入的深潭",
+  "description": "不可进入的深潭的真实地块",
+  "q": 4,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

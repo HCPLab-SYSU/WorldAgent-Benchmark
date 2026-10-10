@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "work_signal",
+  "name": "传达检验提示或工作要求",
+  "description": "向明确接收者传达一则共同检验时点提示或工作要求；保留实际传达日志，不替接收者开关仪器、观察、推理或书写",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "原文指定的发话人；共用报读标尺等未指定发话人的提示可为空"
+    },
+    "recipients": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "实际收到本提示或工作要求的人"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际传达的单条提示或要求"
+    }
+  },
+  "write": null
+}

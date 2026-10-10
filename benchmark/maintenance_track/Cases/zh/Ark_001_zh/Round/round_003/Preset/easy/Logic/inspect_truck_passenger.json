@@ -1,0 +1,26 @@
+{
+  "description": "哨兵逐一核查本轮货厢乘客，确认其没有登记证明；不把查获当成已经正式扣留或完成传染病检测",
+  "id": "inspect_truck_passenger",
+  "kind": "logic",
+  "name": "查获未登记货车乘客",
+  "trigger_inputs": {
+    "patient": {
+      "description": "货车内的本轮乘客",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "查车哨兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "未登记已查获，尚待复查"
+  },
+  "asset_path": null
+}

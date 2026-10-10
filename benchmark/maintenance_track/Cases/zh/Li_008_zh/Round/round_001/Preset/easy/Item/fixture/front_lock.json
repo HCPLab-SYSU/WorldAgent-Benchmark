@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "front_lock",
+  "item_type_id": "fixture",
+  "name": "前门锁",
+  "description": "前门外可观察的锁，保留潮夜后实际撬痕，尚待勘验",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "前门锁",
+    "capacity": null
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seal_door"
+  }
+}

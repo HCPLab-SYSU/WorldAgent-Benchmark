@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Vat One",
+  "holder": {
+    "id": "vat_one",
+    "kind": "second_level_graph"
+  },
+  "id": "vat_one_stock",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Vat One",
+  "properties": {
+    "capacity": 4,
+    "capacity_unit": "bolt",
+    "category": "fixture",
+    "name": "Vat One"
+  },
+  "state": {
+    "note": "Not yet recorded",
+    "status": "Idle"
+  },
+  "type": "item_instance"
+}

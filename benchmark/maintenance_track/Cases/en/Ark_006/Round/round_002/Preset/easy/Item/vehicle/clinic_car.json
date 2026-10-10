@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_medical_car.json",
+  "description": "independent trailer on the siding awaiting coupling, its single-car brake not yet checked",
+  "holder": {
+    "id": "siding",
+    "kind": "second_level_graph"
+  },
+  "id": "clinic_car",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "medical car",
+  "properties": {
+    "purpose": "independent trailer on the siding awaiting coupling, its single-car brake not yet checked"
+  },
+  "state": {
+    "brake_checked": false,
+    "brake_test": "pending",
+    "brakes": null,
+    "door_open": true,
+    "inspection": null,
+    "stairs_open": false
+  },
+  "type": "item_instance"
+}

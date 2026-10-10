@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lodge_walk",
+  "parent_id": "moor_estate",
+  "name": "门房步道",
+  "description": "前庭到门房的普通途中路段",
+  "q": -1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

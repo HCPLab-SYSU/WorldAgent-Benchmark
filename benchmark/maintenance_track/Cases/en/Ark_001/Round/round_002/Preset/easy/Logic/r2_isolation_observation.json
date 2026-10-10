@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Begin isolation observation of the specified personnel confirmed positive, writing in an isolation care status; their actual isolation location must still be supported by the holder write-in.",
+  "id": "r2_isolation_observation",
+  "kind": "logic",
+  "name": "Implement isolation observation for positive individuals",
+  "trigger_inputs": {
+    "medic": {
+      "description": "Medical staff enforcing isolation",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "Personnel confirmed positive",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "isolated_observation"
+  }
+}

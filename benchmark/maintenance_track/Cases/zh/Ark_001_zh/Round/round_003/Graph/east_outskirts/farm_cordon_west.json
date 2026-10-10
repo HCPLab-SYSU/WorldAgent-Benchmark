@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "爆炸点周围两公里警戒范围的西侧表达；不是新增固定哨位数量要求。",
+  "id": "farm_cordon_west",
+  "kind": "graph",
+  "name": "爆炸点外围西侧警戒区",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "scope:two_km"
+  ],
+  "terrain": "perimeter",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gate_sentry",
+  "item_type_id": "person",
+  "name": "营外对号哨",
+  "description": "营外对号哨；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "营外对号哨"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gate_pick"
+  }
+}

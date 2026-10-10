@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/lantern.json",
+  "description": "mine lamp for lighting inside the cave; must be returned on leaving",
+  "holder": {
+    "id": "rear_mountain_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "mine_lamp",
+  "item_type_id": "carry",
+  "kind": "item",
+  "name": "Mine Lamp",
+  "properties": {
+    "name": "Mine Lamp"
+  },
+  "state": {
+    "status": "in store"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Dead-end for daily washing; provides no extra purification water",
+  "id": "wash_court",
+  "kind": "graph",
+  "name": "Wash Court",
+  "parent_id": "rune_hall",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

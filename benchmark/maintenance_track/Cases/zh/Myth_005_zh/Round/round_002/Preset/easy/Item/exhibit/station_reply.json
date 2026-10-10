@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "station_reply",
+  "item_type_id": "exhibit",
+  "name": "调度台回执载体",
+  "description": "调度台回执载体，本次车站消息尚未接收",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "调度台回执载体，本次车站消息尚未接收"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dispatch"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Mutually independent transmission frames and cold-light instruments that store only their illumination state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "Optical examination device",
+  "properties": {},
+  "state": {
+    "powered": {
+      "description": "Whether the device is currently under illumination",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

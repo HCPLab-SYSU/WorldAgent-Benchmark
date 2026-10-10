@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "sheltered ice cave; a real cell in this bounded region",
+  "id": "ice_cave",
+  "kind": "graph",
+  "name": "sheltered ice cave",
+  "parent_id": "ice_pass",
+  "q": 7,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

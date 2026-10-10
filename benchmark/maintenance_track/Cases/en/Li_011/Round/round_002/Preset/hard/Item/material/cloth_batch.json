@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Cloth batch",
+  "holder": {
+    "id": "loom_row",
+    "kind": "second_level_graph"
+  },
+  "id": "cloth_batch",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Cloth batch",
+  "properties": {
+    "category": "material",
+    "name": "Cloth batch",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Undetermined"
+  },
+  "type": "item_instance"
+}

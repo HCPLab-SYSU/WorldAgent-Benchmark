@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Departure Depot Holding 100 dan; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "depot_store",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Departure Depot Holding 100 dan",
+  "properties": {
+    "capacity": 500,
+    "name": "Departure Depot Holding 100 dan"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "closed",
+    "quantity": 100
+  },
+  "type": "item_instance"
+}

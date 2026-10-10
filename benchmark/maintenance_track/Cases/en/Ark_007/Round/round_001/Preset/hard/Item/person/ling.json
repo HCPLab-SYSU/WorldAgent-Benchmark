@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "description": "Tower scout",
+  "holder": {
+    "id": "tower",
+    "kind": "second_level_graph"
+  },
+  "id": "ling",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ling",
+  "properties": {
+    "purpose": "Tower scout"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "type": "item_instance"
+}

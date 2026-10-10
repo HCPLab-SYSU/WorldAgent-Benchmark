@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "envoy_tally",
+  "item_type_id": "cargo",
+  "name": "军使标识",
+  "description": "军使标识；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "军使标识"
+  },
+  "state": {
+    "status": "未签发"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "staff_desk"
+  }
+}

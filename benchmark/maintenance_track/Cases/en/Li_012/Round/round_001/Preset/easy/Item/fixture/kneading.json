@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "dough-kneading process entity; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "kneading",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "dough-kneading process entity",
+  "properties": {
+    "name": "dough-kneading process entity"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

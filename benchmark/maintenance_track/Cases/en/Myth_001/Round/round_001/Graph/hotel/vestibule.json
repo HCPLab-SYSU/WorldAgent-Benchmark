@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "a buffer space where the street edge enters the lobby; it has another fixed soundproof witness window, letting a speaker and a listener in the same group stand on opposite sides, unheard by the north-corridor-corner witness window, and the window is not a passage",
+  "id": "vestibule",
+  "kind": "graph",
+  "name": "front-door vestibule",
+  "parent_id": "hotel",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "soundproof_witness_window"
+  ],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

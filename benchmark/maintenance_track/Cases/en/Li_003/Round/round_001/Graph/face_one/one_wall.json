@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "impassable rock-wall boundary",
+  "id": "one_wall",
+  "kind": "graph",
+  "name": "Face One Side Wall",
+  "parent_id": "face_one",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

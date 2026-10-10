@@ -1,0 +1,15 @@
+{
+  "description": "技工对三号机组关闭进气阀，不代替皮带或接头维修。",
+  "id": "close_generator_valve",
+  "kind": "logic",
+  "name": "关闭三号机组进气阀",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.valve_open",
+    "target_id": "generator_3",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

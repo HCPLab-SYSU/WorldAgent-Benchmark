@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Pacification Officer; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "civic_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Pacification Officer",
+  "properties": {
+    "name": "Pacification Officer"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

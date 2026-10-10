@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic_point",
+  "parent_id": "old_lane",
+  "name": "Temporary treatment point",
+  "description": "North-side treatment room with a duty telephone",
+  "q": 5,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/clinic.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The pedestrian zone on the southwest side of the plaza.",
+  "id": "square_west_walk",
+  "kind": "graph",
+  "name": "Southwest walkway of the plaza",
+  "parent_id": "square_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

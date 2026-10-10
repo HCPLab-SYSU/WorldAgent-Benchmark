@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "医院设备的供电是否稳定",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_power",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "医院设备供电",
+  "properties": {
+    "name": "医院设备供电",
+    "purpose": "医院设备的供电是否稳定"
+  },
+  "state": {
+    "operational": true,
+    "status": "unstable"
+  },
+  "type": "item_instance"
+}

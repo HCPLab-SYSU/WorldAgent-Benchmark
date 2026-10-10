@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "remove_cordon_layer",
+  "name": "Remove one cordon layer",
+  "description": "Remove only the specified cordon layer and write the actual remaining range; must not use this trigger to complete other actions",
+  "asset_path": null,
+  "trigger_inputs": {
+    "cordon": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The direct target of this action"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "The value after this single state transition; must match the action semantics"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cordon",
+    "path": "state.status",
+    "value": "$value"
+  }
+}

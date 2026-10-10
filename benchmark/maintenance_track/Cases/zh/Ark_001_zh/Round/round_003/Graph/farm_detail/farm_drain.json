@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "找到被踩碎对讲机的位置，不与东侧灌木内完好无线电混淆。",
+  "id": "farm_drain",
+  "kind": "graph",
+  "name": "农业站排水沟",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "drain",
+  "type": "second_level_graph_meta"
+}

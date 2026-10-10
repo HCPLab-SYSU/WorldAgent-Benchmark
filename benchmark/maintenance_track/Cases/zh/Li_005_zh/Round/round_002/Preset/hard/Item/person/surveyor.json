@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "surveyor",
+  "item_type_id": "person",
+  "name": "战区测绘哨",
+  "description": "战区测绘哨；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": "战区测绘哨"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "main_camp"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "登记驿站重新开张；单项写入 state.content",
+  "id": "open_station",
+  "kind": "logic",
+  "name": "登记重新开张",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "触发时提供的 log",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

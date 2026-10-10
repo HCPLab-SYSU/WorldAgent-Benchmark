@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Vent Permanent Marker; keeps the same identity, and recorded content does not replace physical change",
+  "holder": {
+    "id": "air_vent",
+    "kind": "second_level_graph"
+  },
+  "id": "exit_mark",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Vent Permanent Marker",
+  "properties": {
+    "name": "Vent Permanent Marker"
+  },
+  "state": {
+    "phase": "unmarked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "灰岩驿站案例中的 works 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "works",
+  "kind": "item",
+  "name": "works",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "frame_status": {
+      "description": "frame_status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "roof_status": {
+      "description": "roof_status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

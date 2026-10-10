@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "guild register in which the Rune Artisan Guild records artisan names",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "artisan_roll",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Artisan Register",
+  "properties": {
+    "category": "Artisan Register",
+    "name": "Artisan Register"
+  },
+  "state": {
+    "archived": false,
+    "content": "empty",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

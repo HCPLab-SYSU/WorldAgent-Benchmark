@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lighting",
+  "item_type_id": "fixture",
+  "name": "巷内照明",
+  "description": "巷内照明；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  },
+  "properties": {
+    "name": "巷内照明",
+    "category": "fixture"
+  },
+  "state": {
+    "status": "停用"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tank_lane",
+  "parent_id": "dune_belt",
+  "name": "乙缸接近道",
+  "description": "乙缸接近道的真实空间地块",
+  "q": 5,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

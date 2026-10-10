@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "可展开地图和讨论的简报室，不新增决策事件。",
+  "id": "lg_hq_briefing",
+  "kind": "graph",
+  "name": "督察组简报室",
+  "parent_id": "lg_hq_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

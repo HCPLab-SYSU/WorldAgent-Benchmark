@@ -1,0 +1,748 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "north_medical_graph",
+  "connections": {
+    "c01": {
+      "id": "c01",
+      "a_id": "store",
+      "b_id": "radio",
+      "form": "road",
+      "name": "Radio Station Road",
+      "description": "Medicine store to the radio station to the west",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c02": {
+      "id": "c02",
+      "a_id": "store",
+      "b_id": "loading_lane",
+      "form": "road",
+      "name": "Medicine Store East Gate Road",
+      "description": "Medicine store heading through loading lane to the workshop",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c03": {
+      "id": "c03",
+      "a_id": "store",
+      "b_id": "ridge",
+      "form": "road",
+      "name": "Ridge Entrance Road",
+      "description": "Medicine store joining the northern wind-sheltered branch",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c04": {
+      "id": "c04",
+      "a_id": "ridge",
+      "b_id": "bypass",
+      "form": "road",
+      "name": "Ridge Road",
+      "description": "Entrance to the ridge branch road",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c05": {
+      "id": "c05",
+      "a_id": "bypass",
+      "b_id": "ridge_pass",
+      "form": "road",
+      "name": "Ridge Pass West Road",
+      "description": "Along the branch into the pass",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c06": {
+      "id": "c06",
+      "a_id": "workshop",
+      "b_id": "main_coldroad",
+      "form": "road",
+      "name": "Main Coldroad West Section",
+      "description": "Workshop to the main coldroad",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c07": {
+      "id": "c07",
+      "a_id": "store",
+      "b_id": "quarantine_approach",
+      "form": "road",
+      "name": "Quarantine North Road",
+      "description": "Medicine store heading south onto the quarantine approach",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c08": {
+      "id": "c08",
+      "a_id": "quarantine",
+      "b_id": "ward",
+      "form": "door",
+      "name": "Ward Door",
+      "description": "Medical passage allowed; Yeye's room-leave is bound by personal quarantine and clearance",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c09": {
+      "id": "c09",
+      "a_id": "ward",
+      "b_id": "quarantine_exit",
+      "form": "door",
+      "name": "Ward East Door",
+      "description": "Isolation ward to the quarantine east road; Yeye's room-leave is likewise bound by personal clearance",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c10": {
+      "id": "c10",
+      "a_id": "relay",
+      "b_id": "relay_exit",
+      "form": "road",
+      "name": "Relay East Road",
+      "description": "Downhill descent leaving the relay station",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c11": {
+      "id": "c11",
+      "a_id": "gate",
+      "b_id": "clinic",
+      "form": "door",
+      "name": "Clinic West Door",
+      "description": "Entrance to the interior holding acceptance and waiting areas, not to be confused with a yard position",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c12": {
+      "id": "c12",
+      "a_id": "relay",
+      "b_id": "northern_storetrail",
+      "form": "road",
+      "name": "Northern Storetrail West Section",
+      "description": "Relay station via the northern storetrail to the clinic",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c13": {
+      "id": "c13",
+      "a_id": "depot",
+      "b_id": "clinic_northdoor",
+      "form": "road",
+      "name": "Depot South Road",
+      "description": "Depot to the clinic northdoor front",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c14": {
+      "id": "c14",
+      "a_id": "clinic_northdoor",
+      "b_id": "clinic",
+      "form": "door",
+      "name": "Clinic North Door",
+      "description": "Northdoor front into the clinic interior",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c15": {
+      "id": "c15",
+      "a_id": "clinic",
+      "b_id": "garden_path",
+      "form": "door",
+      "name": "Clinic Yard Door",
+      "description": "Door between the interior and the garden path",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c16": {
+      "id": "c16",
+      "a_id": "garden_path",
+      "b_id": "courtyard_windbreak",
+      "form": "road",
+      "name": "Courtyard East Walk",
+      "description": "Garden path to the courtyard windbreak to the east",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c17": {
+      "id": "c17",
+      "a_id": "clinic",
+      "b_id": "clinic_utility",
+      "form": "door",
+      "name": "Clinic Service Door",
+      "description": "Clinic connected to the clinic utility road to the east",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c18": {
+      "id": "c18",
+      "a_id": "loading_lane",
+      "b_id": "workshop",
+      "form": "road",
+      "name": "Workshop Road",
+      "description": "Loading lane to the workshop",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c19": {
+      "id": "c19",
+      "a_id": "ridge_pass",
+      "b_id": "ridge_descent",
+      "form": "road",
+      "name": "Ridge Pass East Road",
+      "description": "Pass to the ridge descent",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c20": {
+      "id": "c20",
+      "a_id": "ridge_descent",
+      "b_id": "relay",
+      "form": "road",
+      "name": "Relay North Road",
+      "description": "Ridge descent arriving at the relay station",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c21": {
+      "id": "c21",
+      "a_id": "main_coldroad",
+      "b_id": "relay",
+      "form": "road",
+      "name": "Main Coldroad East Section",
+      "description": "Main road arriving at the relay station",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c22": {
+      "id": "c22",
+      "a_id": "quarantine_approach",
+      "b_id": "quarantine",
+      "form": "road",
+      "name": "Quarantine South Road",
+      "description": "Quarantine approach to the checkpoint",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c23": {
+      "id": "c23",
+      "a_id": "quarantine_exit",
+      "b_id": "south_checkpoint",
+      "form": "road",
+      "name": "Quarantine Post Road",
+      "description": "Quarantine east road to the eastbound post road",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c24": {
+      "id": "c24",
+      "a_id": "south_checkpoint",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "Eastbound Main Road",
+      "description": "Post road to the clinic approach",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c25": {
+      "id": "c25",
+      "a_id": "clinic_approach",
+      "b_id": "gate",
+      "form": "road",
+      "name": "Gate West Road",
+      "description": "Clinic approach to the gate",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c26": {
+      "id": "c26",
+      "a_id": "relay_exit",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "Relay Descent Road",
+      "description": "Relay east road to the clinic approach",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c27": {
+      "id": "c27",
+      "a_id": "northern_storetrail",
+      "b_id": "depot",
+      "form": "road",
+      "name": "Depot West Road",
+      "description": "Northern storetrail to the depot",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c28": {
+      "id": "c28",
+      "a_id": "garden_path",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "Yard Corridor",
+      "description": "Warm-lit courtyard to the corridor at the clinic's front door",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c29": {
+      "id": "c29",
+      "a_id": "gate",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "Yard West Entrance",
+      "description": "From the gate to the outdoor yard; the clinic interior is not yet entered",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c30": {
+      "id": "c30",
+      "a_id": "clinic_utility",
+      "b_id": "waste",
+      "form": "road",
+      "name": "Logistics South Road",
+      "description": "Clinic utility road to the logistics ground",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c31": {
+      "id": "c31",
+      "a_id": "clinic_utility",
+      "b_id": "courtyard_windbreak",
+      "form": "road",
+      "name": "East Loop",
+      "description": "Service road to the courtyard windbreak to the east",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c32": {
+      "id": "c32",
+      "a_id": "waste",
+      "b_id": "depot",
+      "form": "road",
+      "name": "Logistics Cross Road",
+      "description": "Logistics ground joining the depot",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c33": {
+      "id": "c33",
+      "a_id": "northern_storetrail",
+      "b_id": "northern_turn",
+      "form": "road",
+      "name": "North Gate Branch West Section",
+      "description": "Storetrail fork to the northern turn",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c34": {
+      "id": "c34",
+      "a_id": "northern_turn",
+      "b_id": "clinic_northdoor",
+      "form": "road",
+      "name": "North Gate Branch East Section",
+      "description": "Fork to the clinic northdoor front",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c35": {
+      "id": "c35",
+      "a_id": "radio",
+      "b_id": "snow_court",
+      "form": "road",
+      "name": "Radio Court Road",
+      "description": "Radio station to the lee court below",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c36": {
+      "id": "c36",
+      "a_id": "snow_court",
+      "b_id": "store",
+      "form": "road",
+      "name": "Store West Court Road",
+      "description": "Lee court back to the medicine store",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c37": {
+      "id": "c37",
+      "a_id": "radio",
+      "b_id": "weather_mast",
+      "form": "road",
+      "name": "Observation Path",
+      "description": "Radio station to the weather mast yard",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c38": {
+      "id": "c38",
+      "a_id": "weather_mast",
+      "b_id": "ridge",
+      "form": "road",
+      "name": "Ridge Observation Road",
+      "description": "Observation court joining the ridge entrance",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c39": {
+      "id": "c39",
+      "a_id": "ridge",
+      "b_id": "ridge_watch",
+      "form": "road",
+      "name": "Watch Shortcut",
+      "description": "Ridge entrance to the open watch dead end",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c40": {
+      "id": "c40",
+      "a_id": "bypass",
+      "b_id": "ridge_shelter",
+      "form": "road",
+      "name": "Shelter Fork",
+      "description": "Branch road to the open-air shelter",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c41": {
+      "id": "c41",
+      "a_id": "loading_lane",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "Workshop South Lane",
+      "description": "Loading lane to the service court",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c42": {
+      "id": "c42",
+      "a_id": "service_court",
+      "b_id": "workshop",
+      "form": "road",
+      "name": "Service Court Workshop Road",
+      "description": "Service court to the workshop",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c43": {
+      "id": "c43",
+      "a_id": "service_court",
+      "b_id": "power_yard",
+      "form": "road",
+      "name": "Power Yard Road",
+      "description": "Service court to the wiring-maintenance yard",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c44": {
+      "id": "c44",
+      "a_id": "power_yard",
+      "b_id": "main_coldroad",
+      "form": "road",
+      "name": "Power Yard North Road",
+      "description": "Power yard joining the main coldroad",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c45": {
+      "id": "c45",
+      "a_id": "loading_lane",
+      "b_id": "buffer_court",
+      "form": "road",
+      "name": "Quarantine Buffer Road",
+      "description": "Loading lane south to the buffer court",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c46": {
+      "id": "c46",
+      "a_id": "buffer_court",
+      "b_id": "quarantine",
+      "form": "road",
+      "name": "Buffer Check Road",
+      "description": "Buffer court to the quarantine gate",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c47": {
+      "id": "c47",
+      "a_id": "buffer_court",
+      "b_id": "quarantine_exit",
+      "form": "road",
+      "name": "Ward Bypass",
+      "description": "Outdoor path bypassing the isolation ward without crossing the patient's room",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c48": {
+      "id": "c48",
+      "a_id": "quarantine_exit",
+      "b_id": "south_lane",
+      "form": "road",
+      "name": "South Lane Entrance",
+      "description": "Quarantine east road joining the south lane",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c49": {
+      "id": "c49",
+      "a_id": "south_lane",
+      "b_id": "south_turn",
+      "form": "road",
+      "name": "Boundary Snow Road",
+      "description": "Along the snow wall to the south turn",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c50": {
+      "id": "c50",
+      "a_id": "south_turn",
+      "b_id": "clinic_approach",
+      "form": "road",
+      "name": "South Turn Rejoin",
+      "description": "South lane rejoining the clinic approach",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c51": {
+      "id": "c51",
+      "a_id": "clinic_approach",
+      "b_id": "road_snowedge",
+      "form": "road",
+      "name": "Road Snowedge North Section",
+      "description": "Clinic approach branching off the road snowedge",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c52": {
+      "id": "c52",
+      "a_id": "road_snowedge",
+      "b_id": "courtyard",
+      "form": "road",
+      "name": "Road Snowedge East Section",
+      "description": "From the snowedge into the yard without entering the clinic interior",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c53": {
+      "id": "c53",
+      "a_id": "depot",
+      "b_id": "fuel_depot",
+      "form": "road",
+      "name": "Fuel Depot Road",
+      "description": "Depot to the fuel depot",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c54": {
+      "id": "c54",
+      "a_id": "fuel_depot",
+      "b_id": "northern_storeyard",
+      "form": "road",
+      "name": "Storeyard Cross Road",
+      "description": "Fuel depot to the northern storeyard",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c55": {
+      "id": "c55",
+      "a_id": "northern_storeyard",
+      "b_id": "northern_storetrail",
+      "form": "road",
+      "name": "Storetrail Yard Branch",
+      "description": "Northern storeyard joining the storetrail",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c56": {
+      "id": "c56",
+      "a_id": "snow_court",
+      "b_id": "ruined_lodge",
+      "form": "door",
+      "name": "Sealed Lodge Door",
+      "description": "Lodge door is sealed, cannot be entered",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "c57": {
+      "id": "c57",
+      "a_id": "ridge_descent",
+      "b_id": "abandoned_hut",
+      "form": "door",
+      "name": "Abandoned Hut Door",
+      "description": "Abandoned hut entrance is sealed, cannot be entered",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

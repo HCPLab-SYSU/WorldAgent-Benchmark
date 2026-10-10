@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Walkway on the north side of the generator unit for maintenance use.",
+  "id": "industry_north_gantry",
+  "kind": "graph",
+  "name": "North walkway of the generator unit",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

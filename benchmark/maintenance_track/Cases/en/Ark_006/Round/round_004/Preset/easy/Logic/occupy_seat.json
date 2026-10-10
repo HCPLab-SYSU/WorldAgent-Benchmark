@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "A person already aboard occupies one specific in-car seat; records only this person's seat and does not substitute for boarding or reserve a seat for another person.",
+  "id": "occupy_seat",
+  "kind": "logic",
+  "name": "Actually take a seat in the car",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person actually taking the seat",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "seat": {
+      "description": "the actual seat identifier occupied; independent seats should differ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "vehicle": {
+      "description": "the vehicle already boarded",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.seat",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "$seat"
+  }
+}

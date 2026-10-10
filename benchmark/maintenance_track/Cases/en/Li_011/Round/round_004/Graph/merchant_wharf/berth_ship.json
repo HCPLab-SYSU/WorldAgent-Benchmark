@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Merchant ship berth",
+  "id": "berth_ship",
+  "kind": "graph",
+  "name": "Merchant Ship Berth",
+  "parent_id": "merchant_wharf",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

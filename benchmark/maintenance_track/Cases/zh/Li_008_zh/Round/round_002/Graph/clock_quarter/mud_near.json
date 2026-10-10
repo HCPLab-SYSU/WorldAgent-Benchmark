@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "mud_near",
+  "parent_id": "clock_quarter",
+  "name": "近岸退潮泥滩",
+  "description": "近岸退潮泥滩的实际空间格位",
+  "q": 3,
+  "r": -1,
+  "terrain": "sand",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/sand.json"
+}

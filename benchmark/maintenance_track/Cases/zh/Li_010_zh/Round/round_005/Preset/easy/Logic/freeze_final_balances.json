@@ -1,0 +1,26 @@
+{
+  "id": "freeze_final_balances",
+  "name": "填写总账独立年终结余栏",
+  "description": "填写总账独立年终结余栏；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "log": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "balances": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "年终结平各项实际结余，后续约定不覆盖此栏"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$log",
+    "path": "state.final_balances",
+    "value": "$balances"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "Current mode of emergency lighting and formal lighting",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "control_lighting",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Control room lighting",
+  "properties": {
+    "name": "Control room lighting",
+    "purpose": "Current mode of emergency lighting and formal lighting"
+  },
+  "state": {
+    "operational": true,
+    "status": "normal_lighting"
+  },
+  "type": "item_instance"
+}

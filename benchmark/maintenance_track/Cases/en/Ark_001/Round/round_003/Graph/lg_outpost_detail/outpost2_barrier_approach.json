@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The approach area before the barricade, without presuming the truck has already stopped.",
+  "id": "outpost2_barrier_approach",
+  "kind": "graph",
+  "name": "Checkpoint barricade approach strip",
+  "parent_id": "lg_outpost_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

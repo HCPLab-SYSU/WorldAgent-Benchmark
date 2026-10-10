@@ -1,0 +1,24 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "inquiry",
+  "parent_id": "double_stage",
+  "name": "调查附楼",
+  "description": "隔声问询室、检验环廊与原片保管房，格边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "public_entry",
+    "waiting",
+    "records",
+    "desk",
+    "quiet_buffer",
+    "record_vest",
+    "interior_hall",
+    "scale_prep",
+    "lab",
+    "supply",
+    "wash",
+    "archive_wall"
+  ]
+}

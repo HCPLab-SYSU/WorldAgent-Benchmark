@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "huiyu",
+  "item_type_id": "person",
+  "name": "灰羽",
+  "description": "罗德岛蓝签运送员",
+  "properties": {
+    "duty": "负责蓝签血清"
+  },
+  "state": {
+    "health": "健康",
+    "symptoms_record": "未登记",
+    "diagnosis": "未检验",
+    "isolation": "不适用",
+    "treatment_source": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  },
+  "asset_path": "Assets/objects/Ark/relay_operator.json"
+}

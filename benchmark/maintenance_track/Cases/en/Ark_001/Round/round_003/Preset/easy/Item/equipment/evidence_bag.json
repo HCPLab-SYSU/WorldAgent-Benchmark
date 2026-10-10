@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "A sealing bag that can hold the map, not yet sealed",
+  "holder": {
+    "id": "farm_corner",
+    "kind": "second_level_graph"
+  },
+  "id": "evidence_bag",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Evidence bag",
+  "properties": {
+    "function": "Seal the original map",
+    "name": "Evidence bag"
+  },
+  "state": {
+    "active": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

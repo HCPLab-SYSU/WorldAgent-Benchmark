@@ -1,0 +1,66 @@
+{
+  "format_version": 3,
+  "gt_directory": "GT",
+  "id": "Li_018_zh",
+  "initials": {
+    "easy": "Initial/easy",
+    "extreme": "Initial/extreme",
+    "hard": "Initial/hard"
+  },
+  "interaction_budget": 1000,
+  "language": "zh",
+  "presentation": "Presentation/scene.json",
+  "rounds": [
+    {
+      "graph": "Round/round_001/Graph",
+      "id": "round_001",
+      "input": "Input/round_001.md",
+      "presets": {
+        "easy": "Round/round_001/Preset/easy",
+        "extreme": "Round/round_001/Preset/extreme",
+        "hard": "Round/round_001/Preset/hard"
+      }
+    },
+    {
+      "graph": "Round/round_002/Graph",
+      "id": "round_002",
+      "input": "Input/round_002.md",
+      "presets": {
+        "easy": "Round/round_002/Preset/easy",
+        "extreme": "Round/round_002/Preset/extreme",
+        "hard": "Round/round_002/Preset/hard"
+      }
+    },
+    {
+      "graph": "Round/round_003/Graph",
+      "id": "round_003",
+      "input": "Input/round_003.md",
+      "presets": {
+        "easy": "Round/round_003/Preset/easy",
+        "extreme": "Round/round_003/Preset/extreme",
+        "hard": "Round/round_003/Preset/hard"
+      }
+    },
+    {
+      "graph": "Round/round_004/Graph",
+      "id": "round_004",
+      "input": "Input/round_004.md",
+      "presets": {
+        "easy": "Round/round_004/Preset/easy",
+        "extreme": "Round/round_004/Preset/extreme",
+        "hard": "Round/round_004/Preset/hard"
+      }
+    },
+    {
+      "graph": "Round/round_005/Graph",
+      "id": "round_005",
+      "input": "Input/round_005.md",
+      "presets": {
+        "easy": "Round/round_005/Preset/easy",
+        "extreme": "Round/round_005/Preset/extreme",
+        "hard": "Round/round_005/Preset/hard"
+      }
+    }
+  ],
+  "title": "车间点亮"
+}

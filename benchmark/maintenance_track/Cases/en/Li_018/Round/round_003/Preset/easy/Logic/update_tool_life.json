@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Increase the main tool life count after actual machining completes; it cannot be zeroed or decreased",
+  "id": "update_tool_life",
+  "kind": "logic",
+  "name": "Accumulate the main tool's actual life",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.life",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "warehouse_east",
+  "parent_id": "old_lane",
+  "name": "Outside the east warehouse door",
+  "description": "East door keeper operating point",
+  "q": 2,
+  "r": -1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

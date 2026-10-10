@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Sand-Sea Water Supply Line ration_quota entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "ration_quota",
+  "kind": "item",
+  "name": "ration_quota",
+  "properties": {
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "rule": {
+      "description": "rule's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "content's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

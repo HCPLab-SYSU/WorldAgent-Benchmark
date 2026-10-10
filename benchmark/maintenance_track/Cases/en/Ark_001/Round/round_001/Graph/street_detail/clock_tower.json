@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "The building entrance of the clock tower at the Central Avenue intersection.",
+  "id": "clock_tower",
+  "kind": "graph",
+  "name": "clock tower entrance hall",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

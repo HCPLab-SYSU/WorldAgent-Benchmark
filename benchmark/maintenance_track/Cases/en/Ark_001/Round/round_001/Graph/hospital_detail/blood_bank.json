@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The location for refrigerator checks, blood bag inspection, and transport box handling.",
+  "id": "blood_bank",
+  "kind": "graph",
+  "name": "Blood bank",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "medical_storage",
+  "type": "second_level_graph_meta"
+}

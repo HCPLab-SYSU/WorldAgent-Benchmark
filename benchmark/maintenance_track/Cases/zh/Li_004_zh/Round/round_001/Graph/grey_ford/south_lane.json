@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_lane",
+  "parent_id": "grey_ford",
+  "name": "南营营道",
+  "description": "南营与临河道路之间的营道",
+  "q": -3,
+  "r": 4,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

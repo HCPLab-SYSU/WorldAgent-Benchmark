@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "A usable structure does not mean establishment, destruction, activation, or alert actions have been executed",
+  "holder": {
+    "id": "outpost2_question_room",
+    "kind": "second_level_graph"
+  },
+  "id": "question_room",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Sentry post questioning room",
+  "properties": {
+    "name": "Sentry post questioning room",
+    "purpose": "Room for separate questioning of the driver"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

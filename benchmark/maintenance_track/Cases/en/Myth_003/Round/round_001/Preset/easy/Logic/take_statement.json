@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The interviewer hears one statement from one party and preserves the meaning of the words, without judging whether the statement is true or false",
+  "id": "take_statement",
+  "kind": "logic",
+  "name": "Take a statement",
+  "trigger_inputs": {
+    "interviewer": {
+      "description": "The interviewer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "Independent speaker",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "statement": {
+      "description": "The statement the person actually made",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.statement",
+    "target_id": "$speaker",
+    "target_kind": "item",
+    "value": "$statement"
+  }
+}

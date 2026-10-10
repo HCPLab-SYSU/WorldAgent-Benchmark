@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "学生组从后巷抵达的锁闭铁门外侧；与校内 school_rear_inner 隔栏交谈和接收纸条，不表示开门或学生离校。",
+  "id": "school_rear",
+  "kind": "graph",
+  "name": "学校后门外侧",
+  "parent_id": "school_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "school_rear_gate",
+    "outside"
+  ],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

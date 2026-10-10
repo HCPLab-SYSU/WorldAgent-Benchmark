@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "teachers bringing students in the corridor back to the classroom",
+  "holder": {
+    "id": "school_corridor",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_teaching_staff",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "dean of studies and teachers",
+  "properties": {
+    "name": "dean of studies and teachers",
+    "role": "teachers bringing students in the corridor back to the classroom"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

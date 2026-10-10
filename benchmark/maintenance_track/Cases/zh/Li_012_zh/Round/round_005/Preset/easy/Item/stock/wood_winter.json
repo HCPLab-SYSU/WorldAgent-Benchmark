@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wood_winter",
+  "item_type_id": "stock",
+  "name": "冬柴十二捆",
+  "description": "冬柴十二捆；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "冬柴十二捆"
+  },
+  "state": {
+    "quantity": 12,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "town_market"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

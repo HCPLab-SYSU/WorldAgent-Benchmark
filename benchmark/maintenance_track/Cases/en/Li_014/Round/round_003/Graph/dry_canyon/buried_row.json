@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/sand.json",
+  "description": "Buried Row's real spatial cell",
+  "id": "buried_row",
+  "kind": "graph",
+  "name": "Buried Row",
+  "parent_id": "dry_canyon",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sand",
+  "type": "second_level_graph_meta"
+}

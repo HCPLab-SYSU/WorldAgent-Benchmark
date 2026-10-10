@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Based on explicitly cited existing exhibits, documents or verified log features, write one inference on a touchable investigative document or the person's own carried record; changes only that carrier's conclusion, without creating or certifying original evidence.",
+  "id": "infer_finding",
+  "kind": "logic",
+  "name": "Form one inference from evidence",
+  "trigger_inputs": {
+    "actor": {
+      "description": "inferrer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "a touchable document, or the inferrer's own carried record as carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "this round's single judgement and its reason",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sources": {
+      "description": "the existing sources actually used",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.conclusion",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

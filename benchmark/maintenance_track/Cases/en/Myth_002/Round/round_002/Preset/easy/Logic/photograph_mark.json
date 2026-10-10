@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Photograph an object's currently visible features onto an independent photograph carrier, forming only that feature photograph, without modifying the object or original film.",
+  "id": "photograph_mark",
+  "kind": "logic",
+  "name": "Photograph an object's visible features",
+  "trigger_inputs": {
+    "actor": {
+      "description": "photographer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "independent photograph carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "image_record": {
+      "description": "this round's actual image features",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "subject": {
+      "description": "the photographed object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": "$image_record"
+  }
+}

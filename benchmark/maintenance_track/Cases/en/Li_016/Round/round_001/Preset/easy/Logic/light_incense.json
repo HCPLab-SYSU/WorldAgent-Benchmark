@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "light the existing incense without deducting a whole stick; implements only this single-path write and does not replace arrival or other stages",
+  "id": "light_incense",
+  "kind": "logic",
+  "name": "light the existing incense without deducting a whole stick",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.burning",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

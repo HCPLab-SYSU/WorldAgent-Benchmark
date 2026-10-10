@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "One person moves only along currently existing and passable doors or corridor sections into an adjacent, enterable cell; only changes that person's holder, and carried items move step by step along the holder chain. Does not cross partitions, does not enter the sealed original compartment, the snow outside the car, or the closed head/tail and vestibule outer doors, and does not combine several sections into one crossing.",
+  "id": "move_person",
+  "kind": "logic",
+  "name": "Move along a passable adjacent cell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The executor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "An adjacent cell that has a passable connection to the current position and is currently enterable",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The person moved directly this time; carried originals keep their holder relation and do not move across cells through this action alone",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

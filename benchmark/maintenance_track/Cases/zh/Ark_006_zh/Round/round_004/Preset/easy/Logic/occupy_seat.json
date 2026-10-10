@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "occupy_seat",
+  "name": "在车内实际入座",
+  "description": "一名已登车人员占用车内一个明确座位；只记此人的座位，不代替登车或替另一人占座。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际入座者"
+    },
+    "vehicle": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已进入的车辆"
+    },
+    "seat": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际占用座位标识；独立座位应不同"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.seat",
+    "value": "$seat"
+  }
+}

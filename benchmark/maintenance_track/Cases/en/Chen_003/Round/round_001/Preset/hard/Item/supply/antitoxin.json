@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/medicine.json",
+  "description": "Antitoxin in the Copper Valley story",
+  "holder": {
+    "id": "warehouse",
+    "kind": "second_level_graph"
+  },
+  "id": "antitoxin",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Antitoxin",
+  "properties": {
+    "category": "emergency medicine",
+    "name": "Antitoxin"
+  },
+  "state": {
+    "consumed": false,
+    "released": false
+  },
+  "type": "item_instance"
+}

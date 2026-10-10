@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Passage and guard space within the North Gate checkpoint grounds.",
+  "id": "north_checkpoint",
+  "kind": "graph",
+  "name": "Inside the checkpoint grounds",
+  "parent_id": "north_gate_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

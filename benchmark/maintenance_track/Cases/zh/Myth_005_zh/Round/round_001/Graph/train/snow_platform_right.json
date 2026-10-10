@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_platform_right",
+  "parent_id": "train",
+  "name": "连接台右侧雪阶",
+  "description": "平台右外门外积雪，封车期间不可下车",
+  "q": -7,
+  "r": 1,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

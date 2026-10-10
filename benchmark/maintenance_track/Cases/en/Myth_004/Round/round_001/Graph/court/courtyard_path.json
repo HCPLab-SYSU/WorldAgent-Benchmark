@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "Covered courtyard path between the reception desk and the west examination wing",
+  "id": "courtyard_path",
+  "kind": "graph",
+  "name": "West Courtyard Cloister",
+  "parent_id": "court",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

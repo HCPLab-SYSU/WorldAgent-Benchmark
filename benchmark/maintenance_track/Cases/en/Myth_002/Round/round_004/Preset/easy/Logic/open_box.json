@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Open one box, setting the closure phase to open; does not erase the verified original-seal record or automatically take out contents.",
+  "id": "open_box",
+  "kind": "logic",
+  "name": "Open one box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "opener",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "this round's box",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.closure",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "open"
+  }
+}

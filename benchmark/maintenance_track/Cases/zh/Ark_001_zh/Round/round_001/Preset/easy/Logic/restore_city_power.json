@@ -1,0 +1,15 @@
+{
+  "description": "已重启的备用机组实际恢复城市供电。",
+  "id": "restore_city_power",
+  "kind": "logic",
+  "name": "备用机组恢复城市供电",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "power_grid",
+    "target_kind": "item",
+    "value": "stable"
+  },
+  "asset_path": null
+}

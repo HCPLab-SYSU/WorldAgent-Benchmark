@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "The farm station grounds as a whole; its details include the main house, yard, and furrow irrigation, while the surrounding alert perimeter belongs to this first-level outskirts area.",
+  "id": "farm_station",
+  "kind": "graph",
+  "name": "Abandoned farm station",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farm",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "只登记客簿，不替代宴席实际开席或收席",
+  "id": "host_banquet",
+  "kind": "logic",
+  "name": "登记宴席与客簿",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

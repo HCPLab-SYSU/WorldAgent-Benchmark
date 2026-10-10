@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The approach space on the south side of the plaza, with no hidden shortcut to the hospital newly built.",
+  "id": "square_south_entrance",
+  "kind": "graph",
+  "name": "Outer edge of the south side of the plaza",
+  "parent_id": "square_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

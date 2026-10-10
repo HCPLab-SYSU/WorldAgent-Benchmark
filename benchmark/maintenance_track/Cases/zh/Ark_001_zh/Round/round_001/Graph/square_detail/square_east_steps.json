@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "护栏内侧的矮台阶，未开辟另一条直接跨栏通路。",
+  "id": "square_east_steps",
+  "kind": "graph",
+  "name": "广场东南矮台阶",
+  "parent_id": "square_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "alert line markers at the hospital back door that have not yet been deployed",
+  "holder": {
+    "id": "hospital_rear",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_alert_sign",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "hospital alert markers",
+  "properties": {
+    "function": "hospital alert",
+    "name": "hospital alert markers"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

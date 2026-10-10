@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gate_register",
+  "item_type_id": "paper",
+  "name": "门房出入册原册",
+  "description": "门房出入册原册；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "门房出入册原册"
+  },
+  "state": {
+    "content": "昨夜女仆出庄休假、无人持花房钥匙出入",
+    "filed": true,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "gatekeeper"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

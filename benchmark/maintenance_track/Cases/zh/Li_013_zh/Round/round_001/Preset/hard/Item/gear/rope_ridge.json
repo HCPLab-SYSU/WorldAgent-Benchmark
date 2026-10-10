@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rope_ridge",
+  "item_type_id": "gear",
+  "name": "攀登绳包（两卷）",
+  "description": "攀登绳包（两卷）；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "攀登绳包（两卷）"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 2
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "base_camp"
+  },
+  "asset_path": "Assets/objects/Li/rope.json"
+}

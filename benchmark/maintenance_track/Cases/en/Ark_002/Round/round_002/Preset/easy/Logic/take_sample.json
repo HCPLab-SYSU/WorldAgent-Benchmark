@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "take_sample",
+  "name": "Take Patient Sample",
+  "description": "Medical staff collect the specified patient's throat sample into the sample tube, recording only the source of the collected sample without test diagnosis.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "patient the sample comes from"
+    },
+    "tube": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "sample tube used for collection"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$tube",
+    "path": "state.source",
+    "value": "$patient"
+  }
+}

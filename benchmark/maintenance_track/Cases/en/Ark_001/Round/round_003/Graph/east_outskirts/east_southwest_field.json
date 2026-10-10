@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "An abandoned field plot southwest of the farm station.",
+  "id": "east_southwest_field",
+  "kind": "graph",
+  "name": "Abandoned field plot to the southwest",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

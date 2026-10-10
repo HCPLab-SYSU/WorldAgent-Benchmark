@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "actual second-level cell of Formation Lane",
+  "id": "formation_lane",
+  "kind": "graph",
+  "name": "Formation Lane",
+  "parent_id": "grain_depot",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

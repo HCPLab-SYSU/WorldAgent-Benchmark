@@ -1,0 +1,75 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "Records physical identity, observation, reproduction, identification, and custody; the original content is retained by specific descriptions",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record",
+      "device"
+    ],
+    "mode": "required"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Independent evidence carrier",
+  "properties": {},
+  "state": {
+    "comparison": {
+      "description": "Comparison result with explicit materials",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "compartment": {
+      "description": "The carrier's actual archive compartment",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "completed": {
+      "description": "Whether the case has completed the investigation handover",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "copy_text": {
+      "description": "Working copy content or newly written summary content",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "finding": {
+      "description": "What was seen by observing or reading the carrier",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "identity": {
+      "description": "The identified carrier identity",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "inference": {
+      "description": "The stage case inference recorded on the case board",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "playing": {
+      "description": "The actual playing state of an image carrier this time; ordinary paper documents do not activate this state",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Whether a protective sleeve or bag is sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "timeline": {
+      "description": "The unified timeline recorded on the case board",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "verification": {
+      "description": "A conclusion that the content has been corroborated by external evidence",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "extinguish_fire",
+  "name": "扑灭一处明火",
+  "description": "对一处明火完成扑灭，写入该火源熄灭；不关闭水枪或登记全局结论",
+  "asset_path": null,
+  "trigger_inputs": {
+    "fire": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$fire",
+    "path": "state.status",
+    "value": "熄灭"
+  }
+}

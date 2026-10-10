@@ -1,0 +1,22 @@
+# Docker 构建上下文是仓库根；只放行各 Dockerfile 真正 COPY 的文件。
+# 规则：** 先全排除；逐级放行目录使 walker 能走到目标文件；各层 /**
+# 再排除该层全部内容；最后逐个放行 COPY 的文件（最后匹配者生效）。
+**
+!benchmark/
+benchmark/**
+!benchmark/common/
+benchmark/common/**
+!benchmark/common/deploy/
+benchmark/common/deploy/**
+!benchmark/common/deploy/paos/
+benchmark/common/deploy/paos/**
+!benchmark/common/deploy/paos/paos_adapter_core.py
+!benchmark/common/deploy/paos/benchmark_agent.py
+!benchmark/common/deploy/dsh/
+benchmark/common/deploy/dsh/**
+!benchmark/common/deploy/dsh/agent_entrypoint.sh
+!benchmark/deduction_track/
+benchmark/deduction_track/**
+!benchmark/deduction_track/agents/
+benchmark/deduction_track/agents/**
+!benchmark/deduction_track/agents/paos_agent.py

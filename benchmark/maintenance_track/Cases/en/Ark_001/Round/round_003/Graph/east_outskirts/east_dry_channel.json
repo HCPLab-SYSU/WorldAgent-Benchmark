@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The dry ditch edge passing through abandoned farmland, distinguished from the in-station drainage ditch.",
+  "id": "east_dry_channel",
+  "kind": "graph",
+  "name": "Southwest dry ditch edge",
+  "parent_id": "east_outskirts",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

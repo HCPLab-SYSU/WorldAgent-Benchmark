@@ -1,0 +1,32 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "sow_tray",
+  "name": "播种一盘",
+  "description": "行动者将已从种包划出的份额实际播入指定苗盘，不自动扣除种量或启动萌发。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "seed_lot": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次使用的原种包"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.planted",
+    "value": true
+  }
+}
+

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the filter trench that drains the seepage at the back slope toe",
+  "holder": {
+    "id": "back_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "trench_filter",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "filter trench",
+  "properties": {
+    "category": "filter trench",
+    "name": "filter trench"
+  },
+  "state": {
+    "content": "none",
+    "status": "not excavated"
+  },
+  "type": "item_instance"
+}

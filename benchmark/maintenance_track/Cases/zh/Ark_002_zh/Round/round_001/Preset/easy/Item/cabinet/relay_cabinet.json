@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relay_cabinet",
+  "item_type_id": "cabinet",
+  "name": "中继冷柜",
+  "description": "中继站已有冷柜，当前空置",
+  "properties": {
+    "service": "中继站冷藏"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "relay"
+  },
+  "asset_path": "Assets/objects/Ark/crate.json"
+}

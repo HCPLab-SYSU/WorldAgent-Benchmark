@@ -1,0 +1,176 @@
+{
+  "connections": {
+    "accounts_to_weigh": {
+      "a_id": "counting_room",
+      "b_id": "weigh_post",
+      "description": "North weighing passage",
+      "form": "path",
+      "id": "accounts_to_weigh",
+      "name": "Counting room to the weighing post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "bay_a_to_subrack": {
+      "a_id": "loom_bay_a",
+      "b_id": "sub_rack",
+      "description": "Continuous passage east of Loom Bay A",
+      "form": "path",
+      "id": "bay_a_to_subrack",
+      "name": "Loom Bay A to the defect cloth rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "bay_b_to_service": {
+      "a_id": "loom_bay_b",
+      "b_id": "service_walk",
+      "description": "Forms a real loop with the inspection bench",
+      "form": "path",
+      "id": "bay_b_to_service",
+      "name": "Loom Bay B to the south passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inspect_bench__loom_bay_b": {
+      "a_id": "inspect_bench",
+      "b_id": "loom_bay_b",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "inspect_bench__loom_bay_b",
+      "name": "inspect_bench to loom_bay_b",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inspect_bench__sub_rack": {
+      "a_id": "inspect_bench",
+      "b_id": "sub_rack",
+      "description": "Internal workshop passage",
+      "form": "path",
+      "id": "inspect_bench__sub_rack",
+      "name": "inspect_bench to sub_rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inspect_to_service": {
+      "a_id": "inspect_bench",
+      "b_id": "service_walk",
+      "description": "Inspection bench south hauling passage",
+      "form": "path",
+      "id": "inspect_to_service",
+      "name": "Cloth inspection bench to the south passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loom_row__hall_yard": {
+      "a_id": "loom_row",
+      "b_id": "hall_yard",
+      "description": "Internal workshop passage (existing endpoint)",
+      "form": "path",
+      "id": "loom_row__hall_yard",
+      "name": "loom_row to hall_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "loom_row_to_inspect": {
+      "a_id": "loom_row",
+      "b_id": "inspect_bench",
+      "description": "The central passage leads east to the inspection bench",
+      "form": "path",
+      "id": "loom_row_to_inspect",
+      "name": "Cloth rack to the cloth inspection bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "reel_aisle_to_yard": {
+      "a_id": "reel_aisle",
+      "b_id": "hall_yard",
+      "description": "Storehouse-to-backyard segmented passage",
+      "form": "path",
+      "id": "reel_aisle_to_yard",
+      "name": "South workstation lane to the Workshop Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "weigh_to_bay_a": {
+      "a_id": "weigh_post",
+      "b_id": "loom_bay_a",
+      "description": "Road inside the North Hall Wall",
+      "form": "path",
+      "id": "weigh_to_bay_a",
+      "name": "Weighing post to Loom Bay A",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "weigh_to_warp": {
+      "a_id": "weigh_post",
+      "b_id": "warp_bench",
+      "description": "North workstation entrance",
+      "form": "path",
+      "id": "weigh_to_warp",
+      "name": "Weighing post to the warping bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_to_bay_b": {
+      "a_id": "hall_yard",
+      "b_id": "loom_bay_b",
+      "description": "South continuous hauling road",
+      "form": "path",
+      "id": "yard_to_bay_b",
+      "name": "Workshop Yard to Loom Bay B",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_to_warp": {
+      "a_id": "hall_yard",
+      "b_id": "warp_bench",
+      "description": "Warping room south gate",
+      "form": "door",
+      "id": "yard_to_warp",
+      "name": "Workshop Yard to the warping bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "weaving_order_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The Lungmen Guard Department, based on its own prior-round involvement in the entrance interception and positive test facts, assesses the crowd movement risk and brings the existing information into this round's checkpoint discussion; do not fabricate the Doctor forwarding information to the Lungmen Guard Department.",
+  "id": "receive_infected_flow",
+  "kind": "logic",
+  "name": "Lungmen Guard Department discusses known movement risk",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Lungmen Guard Department personnel discussing known information",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "flow_message",
+    "target_kind": "item",
+    "value": "The existing entrance interception and positive test facts show the Infected continue moving; that risk enters the Lungmen Guard Department's current checkpoint discussion"
+  }
+}

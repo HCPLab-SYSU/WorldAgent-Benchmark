@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Medic A begins smoke clearing and oxygen for the rescued injured at the aid point",
+  "id": "treat_injured_a",
+  "kind": "logic",
+  "name": "Begin smoke clearing and oxygen",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "injured": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$injured",
+    "target_kind": "item",
+    "value": "oxygen first aid in progress"
+  }
+}

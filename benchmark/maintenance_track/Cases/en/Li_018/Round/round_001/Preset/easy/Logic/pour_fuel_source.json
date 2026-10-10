@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actual source-side decrease when one drum of diesel is poured, without moving the drum or recording a ledger entry",
+  "id": "pour_fuel_source",
+  "kind": "logic",
+  "name": "Decrease of the source drum when pouring diesel",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

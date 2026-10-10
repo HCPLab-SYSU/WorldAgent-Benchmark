@@ -1,0 +1,39 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "设备类别，保留原封状态、按压和读数，允许保管证物",
+  "description": "设备类别，保留原封状态、按压和读数，允许保管证物",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "公开原始身份与物理背景，不表示本轮已经调查"
+    }
+  },
+  "state": {
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原现场设备封签状态"
+    },
+    "pressed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "检修装置是否被操作者持续按压"
+    },
+    "measurement": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "实际测量或直接检视历史"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

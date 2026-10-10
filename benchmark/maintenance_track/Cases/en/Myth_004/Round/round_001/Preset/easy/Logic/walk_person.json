@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person moves along one open connection to an adjacent location; any carried object keeps its holding relation, and multi-step routes are not planned automatically",
+  "id": "walk_person",
+  "kind": "logic",
+  "name": "Move along a passage",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The adjacent location moved to this time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "person": {
+      "description": "The mover",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

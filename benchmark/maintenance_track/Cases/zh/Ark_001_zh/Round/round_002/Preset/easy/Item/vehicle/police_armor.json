@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/vehicle_marker.json",
+  "description": "清剿前锋装甲车，尚在北门待命",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "police_armor",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "军警装甲车",
+  "properties": {
+    "kind": "装甲车",
+    "name": "军警装甲车"
+  },
+  "state": {
+    "blocked": false,
+    "moving": false
+  },
+  "type": "item_instance"
+}

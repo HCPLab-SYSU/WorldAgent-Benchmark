@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An auxiliary passage connecting the tower door to the relay machine room.",
+  "id": "tower_corridor",
+  "kind": "graph",
+  "name": "Passage inside the control tower",
+  "parent_id": "tower_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

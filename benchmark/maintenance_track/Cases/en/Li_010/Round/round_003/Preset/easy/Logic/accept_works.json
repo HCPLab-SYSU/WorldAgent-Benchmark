@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "accept completed work and register it; a single write to state.content",
+  "id": "accept_works",
+  "kind": "logic",
+  "name": "register the completion acceptance",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "log provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

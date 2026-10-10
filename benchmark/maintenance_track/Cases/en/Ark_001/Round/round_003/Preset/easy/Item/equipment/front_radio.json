@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "An encrypted communicator the Doctor can pick up; initially not connected to the ship, active represents the current communication status, and the existence of the device does not mean a message has been received",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "front_radio",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Outpost encrypted radio",
+  "properties": {
+    "function": "Encrypted communication",
+    "name": "Outpost encrypted radio"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

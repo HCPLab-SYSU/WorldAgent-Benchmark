@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Independent Barricade-Breaking Team; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "gate_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "break_team",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Independent Barricade-Breaking Team",
+  "properties": {
+    "name": "Independent Barricade-Breaking Team"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

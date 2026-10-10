@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clean_seed",
+  "item_type_id": "seed_lot",
+  "name": "原净种包",
+  "description": "无后续补给的原净种包",
+  "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+  "properties": {
+    "origin": "流民营保存的可靠净种"
+  },
+  "state": {
+    "provenance_confirmed": false,
+    "released": false,
+    "remaining": 2
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seed_store"
+  }
+}

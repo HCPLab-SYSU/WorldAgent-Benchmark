@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "firewood and grain market; the physical object is located in this cell",
+  "id": "town_market",
+  "kind": "graph",
+  "name": "firewood and grain market",
+  "parent_id": "storm_inn",
+  "q": -6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

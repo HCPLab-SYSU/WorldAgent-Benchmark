@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "corridor",
+  "parent_id": "train",
+  "name": "车厢走廊",
+  "description": "卧铺车中廊，乔简起点，走廊影片覆盖此车公开通路",
+  "q": -4,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

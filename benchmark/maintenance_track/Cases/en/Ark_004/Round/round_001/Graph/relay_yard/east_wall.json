@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Impassable wall footing at the southeast edge of the measurement area",
+  "id": "east_wall",
+  "kind": "graph",
+  "name": "East Enclosing Wall Footing",
+  "parent_id": "relay_yard",
+  "q": 6,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

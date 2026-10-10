@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "被带回教室的群体，区别操场三十六人",
+  "holder": {
+    "id": "school_corridor",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_corridor_students",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "走廊学生",
+  "properties": {
+    "name": "走廊学生",
+    "role": "被带回教室的群体，区别操场三十六人"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

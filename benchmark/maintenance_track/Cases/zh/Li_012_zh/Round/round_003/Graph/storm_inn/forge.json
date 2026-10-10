@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "forge",
+  "parent_id": "storm_inn",
+  "name": "铁匠作坊",
+  "description": "铁匠作坊；实物在本格定位",
+  "q": 5,
+  "r": 2,
+  "terrain": "workshop",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

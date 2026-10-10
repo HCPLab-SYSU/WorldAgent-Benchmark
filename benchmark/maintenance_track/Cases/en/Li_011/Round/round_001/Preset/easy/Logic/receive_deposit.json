@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually receive the deposit accompanying this order; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "receive_deposit",
+  "kind": "logic",
+  "name": "Actually receive the deposit accompanying this order",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.deposit_received",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

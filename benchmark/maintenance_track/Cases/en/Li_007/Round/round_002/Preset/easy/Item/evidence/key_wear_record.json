@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "inspection record of the wear on the spare key's teeth",
+  "holder": {
+    "id": "detective",
+    "kind": "item"
+  },
+  "id": "key_wear_record",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "Key Wear Inspection Record",
+  "properties": {
+    "name": "Key Wear Inspection Record"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "not yet inspected",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

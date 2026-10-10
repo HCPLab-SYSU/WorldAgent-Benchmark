@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Access passage between the main corridor and the east nursery",
+  "id": "clean_approach",
+  "kind": "graph",
+  "name": "Nursery Approach",
+  "parent_id": "cultivation",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

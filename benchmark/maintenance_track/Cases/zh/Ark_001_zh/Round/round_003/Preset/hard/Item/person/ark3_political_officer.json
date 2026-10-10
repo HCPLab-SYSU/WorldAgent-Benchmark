@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "本轮可执行行动的人物；初始位置仅是预置实现起点，未代表 Input 中后续行动已经发生",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_political_officer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "近卫局政务官",
+  "properties": {
+    "name": "近卫局政务官",
+    "role": "参与设卡争论的政务官"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/generator.json",
+  "description": "Diesel generator set at the generator bay",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "generator",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Diesel generator set",
+  "properties": {
+    "name": "Diesel generator set"
+  },
+  "state": {
+    "status": "stopped"
+  },
+  "type": "item_instance"
+}

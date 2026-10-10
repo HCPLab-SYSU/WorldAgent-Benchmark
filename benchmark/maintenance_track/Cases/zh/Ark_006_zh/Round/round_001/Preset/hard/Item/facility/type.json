@@ -1,0 +1,74 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "facility",
+  "name": "场站设施",
+  "description": "场站设施；实例具有独立身份；各状态字段按对象职责使用，不适用字段保持默认值",
+  "asset_path": "Assets/objects/Ark/rail_facility.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该对象的固定职责或来源"
+    }
+  },
+  "state": {
+    "inspection": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际检查结论，null表示尚未检查"
+    },
+    "power": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "供能状态：off停机、on运行、isolated隔离；三者互斥"
+    },
+    "repair": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "检修阶段：pending、working或complete"
+    },
+    "locked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "该夹具是否锁定"
+    },
+    "pressure": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "管内当前压力"
+    },
+    "weather": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "最新已登记天气消息"
+    },
+    "stage": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "调度台当前阶段验收记录"
+    },
+    "permission": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已获得送电许可"
+    },
+    "direction": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "人工道岔的当前方向"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "软管是否封闭"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle"
+    ]
+  }
+}

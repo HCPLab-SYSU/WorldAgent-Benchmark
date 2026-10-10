@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person actually opens an interview-room door whose isolation has ended while at one side of the corresponding Connection endpoint; only restores that door's passage, does not move people.",
+  "id": "open_door",
+  "kind": "logic",
+  "name": "Reopen an interview-room door",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Door-side operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The door's real Connection",
+      "nullable": false,
+      "value_type": "connection_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "$target",
+    "target_kind": "connection",
+    "value": true
+  }
+}

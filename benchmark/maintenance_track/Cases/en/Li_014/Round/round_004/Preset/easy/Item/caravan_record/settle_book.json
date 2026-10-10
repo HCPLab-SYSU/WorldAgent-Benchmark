@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Settlement Book; the same real identity as described in every Round",
+  "holder": {
+    "id": "scribe",
+    "kind": "item"
+  },
+  "id": "settle_book",
+  "item_type_id": "caravan_record",
+  "kind": "item",
+  "name": "Settlement Book",
+  "properties": {
+    "category": "Settlement Book",
+    "name": "Settlement Book"
+  },
+  "state": {
+    "archived": false,
+    "content": "empty",
+    "phase": "blank",
+    "signed": false
+  },
+  "type": "item_instance"
+}

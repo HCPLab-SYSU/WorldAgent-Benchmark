@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "The manor patrol, already at the ferry wharf when first available this round, with no ambush set yet",
+  "holder": {
+    "id": "ferry_wharf",
+    "kind": "second_level_graph"
+  },
+  "id": "patrol",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Patrol",
+  "properties": {
+    "name": "Patrol",
+    "role": "Patrol"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

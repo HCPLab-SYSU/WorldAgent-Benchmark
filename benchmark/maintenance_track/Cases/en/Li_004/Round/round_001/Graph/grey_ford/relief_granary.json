@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Granary that independently receives 60 shi of reserve grain",
+  "id": "relief_granary",
+  "kind": "graph",
+  "name": "Reserve Granary",
+  "parent_id": "grey_ford",
+  "q": 6,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

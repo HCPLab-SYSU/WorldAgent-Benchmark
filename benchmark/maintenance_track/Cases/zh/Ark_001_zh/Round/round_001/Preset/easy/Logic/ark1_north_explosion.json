@@ -1,0 +1,10 @@
+{
+  "description": "城门方向实际发生爆炸并传出爆炸声；本触发记录爆炸本身，不自动写入侧闸、拒马、窗户、路灯或液压杆损坏。",
+  "id": "ark1_north_explosion",
+  "kind": "logic",
+  "name": "北门爆炸发生",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

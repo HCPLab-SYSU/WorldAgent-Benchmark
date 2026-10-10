@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_box",
+  "name": "同地安置手持箱体",
+  "description": "把自己已携带的一只箱体放到当前地块；不移动人物、不使用器具线路，也不替代此前领取或携运。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "安置者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已持有箱体"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "操作者当前地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

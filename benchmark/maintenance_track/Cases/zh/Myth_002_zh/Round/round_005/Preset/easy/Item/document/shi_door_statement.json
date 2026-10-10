@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "shi_door_statement",
+  "item_type_id": "document",
+  "name": "石弦门口见证纸",
+  "description": "独立于签单见证的另一张空白纸",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "石弦对当晚控制间和工作区出入口的陈述"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

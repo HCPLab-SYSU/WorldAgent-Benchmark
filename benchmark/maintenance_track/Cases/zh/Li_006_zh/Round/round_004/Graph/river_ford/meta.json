@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "river_ford",
+  "parent_id": "grain_route_graph",
+  "name": "渡口区",
+  "description": "渡口区的有限道路与功能区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "side_path",
+    "side_approach",
+    "side_gate",
+    "side_zhai",
+    "main_zhai"
+  ]
+}

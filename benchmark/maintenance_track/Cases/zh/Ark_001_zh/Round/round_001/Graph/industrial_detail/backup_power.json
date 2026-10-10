@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "工程组与维护班合作重启备用机组的位置。",
+  "id": "backup_power",
+  "kind": "graph",
+  "name": "备用发电机位",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "machinery",
+  "type": "second_level_graph_meta"
+}

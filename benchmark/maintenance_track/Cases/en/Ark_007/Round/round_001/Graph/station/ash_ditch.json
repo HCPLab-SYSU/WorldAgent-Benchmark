@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Deep ash-drainage ditch by the logistics exit; cannot be crossed",
+  "id": "ash_ditch",
+  "kind": "graph",
+  "name": "Logistics Ash Drainage Ditch",
+  "parent_id": "station",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "drainage",
+  "type": "second_level_graph_meta"
+}

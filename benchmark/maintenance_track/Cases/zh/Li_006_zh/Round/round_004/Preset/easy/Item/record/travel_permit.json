@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "travel_permit",
+  "item_type_id": "record",
+  "name": "原运输路引",
+  "description": "原运输路引；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "原运输路引"
+  },
+  "state": {
+    "content": "本车队运输授权",
+    "phase": "unchecked"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "scribe"
+  }
+}

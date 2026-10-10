@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Document entity type in the Chernobog case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "optional"
+  },
+  "id": "document",
+  "kind": "item",
+  "name": "document",
+  "properties": {
+    "content": {
+      "description": "fixed description field of content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "recorded": {
+      "description": "current state of recorded",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

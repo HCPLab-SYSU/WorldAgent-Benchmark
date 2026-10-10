@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/weapon.json",
+  "description": "The cannon mounted on the leading armored vehicle; its field of fire has not yet been adjusted for the dilapidated building rooftop.",
+  "holder": {
+    "id": "police_armor",
+    "kind": "item"
+  },
+  "id": "ark2_armor_gun",
+  "item_type_id": "ark2_gun",
+  "kind": "item",
+  "name": "Clearance armored vehicle cannon",
+  "properties": {
+    "name": "Clearance armored vehicle cannon"
+  },
+  "state": {
+    "aimed_roofs": []
+  },
+  "type": "item_instance"
+}

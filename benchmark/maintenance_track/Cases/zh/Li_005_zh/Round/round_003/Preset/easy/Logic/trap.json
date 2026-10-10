@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "trap",
+  "name": "铁闸机关触发落闸",
+  "description": "水门未攻破，外侧闸下突袭触动机关，铁闸自身由悬启变落闸；不改变水门或船队位置。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.status",
+    "value": "落闸"
+  }
+}

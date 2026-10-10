@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Measure the workpiece outer diameter; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "measure_diameter",
+  "kind": "logic",
+  "name": "Measure the workpiece outer diameter",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.diameter",
+    "target_id": "inspection_sheet",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

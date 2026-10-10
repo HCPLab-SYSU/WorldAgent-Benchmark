@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "public_entry",
+  "parent_id": "inquiry",
+  "name": "附楼门厅",
+  "description": "从剧院前厅进入调查附楼",
+  "q": 0,
+  "r": -1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "description": "Rainwater collection channel, not a walking path",
+  "id": "garden_drain",
+  "kind": "graph",
+  "name": "West drain",
+  "parent_id": "hall",
+  "q": -3,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "drain",
+  "type": "second_level_graph_meta"
+}

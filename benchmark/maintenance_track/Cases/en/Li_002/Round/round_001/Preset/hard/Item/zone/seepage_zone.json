@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the containment zone around the seepage group",
+  "holder": {
+    "id": "seepage_point",
+    "kind": "second_level_graph"
+  },
+  "id": "seepage_zone",
+  "item_type_id": "zone",
+  "kind": "item",
+  "name": "seepage-point containment zone",
+  "properties": {
+    "category": "containment zone",
+    "name": "seepage-point containment zone"
+  },
+  "state": {
+    "status": "not contained"
+  },
+  "type": "item_instance"
+}

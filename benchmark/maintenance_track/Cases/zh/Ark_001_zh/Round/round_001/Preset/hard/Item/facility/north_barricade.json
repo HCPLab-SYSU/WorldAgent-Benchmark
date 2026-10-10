@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "主闸卡死后使用的拒马与沙袋封口",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "north_barricade",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北门临时封口工事",
+  "properties": {
+    "name": "北门临时封口工事",
+    "purpose": "主闸卡死后使用的拒马与沙袋封口"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_deployed"
+  },
+  "type": "item_instance"
+}

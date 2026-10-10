@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "cage loading platform; load and unload only while the cage is properly stopped",
+  "id": "cage_lower_landing",
+  "kind": "graph",
+  "name": "Cage Lower Landing",
+  "parent_id": "shaft_vent",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

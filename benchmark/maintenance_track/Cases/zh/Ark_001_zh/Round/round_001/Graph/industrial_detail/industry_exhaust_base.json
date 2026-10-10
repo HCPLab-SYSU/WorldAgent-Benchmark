@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "引擎外围设施的底坪；排热塔本体到后续 Round 首次显露。",
+  "id": "industry_exhaust_base",
+  "kind": "graph",
+  "name": "排热设施外围底坪",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

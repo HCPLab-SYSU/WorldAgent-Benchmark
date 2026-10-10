@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The water gate is not breached; a raid below the outer sluice triggers the mechanism, and the iron sluice itself changes from suspended to dropped; it does not change the water gate's or the fleet's position.",
+  "id": "trap",
+  "kind": "logic",
+  "name": "Iron-Sluice Mechanism Triggering Drop",
+  "trigger_inputs": {
+    "target": {
+      "description": "The sole object modified this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "Dropped"
+  }
+}

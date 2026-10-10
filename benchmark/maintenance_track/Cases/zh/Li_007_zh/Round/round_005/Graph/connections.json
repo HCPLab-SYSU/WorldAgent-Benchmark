@@ -1,0 +1,33 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "moor_graph",
+  "connections": {
+    "market_office": {
+      "id": "market_office",
+      "a_id": "market_square",
+      "b_id": "office_street",
+      "form": "road",
+      "name": "衙署街口",
+      "description": "押送途中街道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "office_lockup": {
+      "id": "office_lockup",
+      "a_id": "office_street",
+      "b_id": "town_lockup",
+      "form": "door",
+      "name": "拘留室门",
+      "description": "从署前街入所",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

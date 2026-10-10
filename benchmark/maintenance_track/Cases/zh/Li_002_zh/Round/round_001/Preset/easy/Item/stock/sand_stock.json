@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "沙袋集中堆存的堆场（存量 800 只）",
+  "holder": {
+    "id": "sand_stock",
+    "kind": "second_level_graph"
+  },
+  "id": "sand_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "沙袋堆场",
+  "properties": {
+    "category": "沙袋",
+    "name": "沙袋堆场"
+  },
+  "state": {
+    "quantity": 800,
+    "unit": "只"
+  },
+  "type": "item_instance"
+}

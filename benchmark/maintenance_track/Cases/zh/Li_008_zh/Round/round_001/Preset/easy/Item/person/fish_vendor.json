@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fish_vendor",
+  "item_type_id": "person",
+  "name": "鱼市摊贩",
+  "description": "鱼市摊贩；原物身份不由调查文字替代",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": "鱼市摊贩"
+  },
+  "state": {
+    "activity": "空闲",
+    "summoned": false,
+    "in_custody": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "fish_stalls"
+  }
+}

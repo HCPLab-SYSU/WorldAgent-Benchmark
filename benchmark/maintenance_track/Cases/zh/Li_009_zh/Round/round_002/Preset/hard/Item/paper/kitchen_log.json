@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "kitchen_log",
+  "item_type_id": "paper",
+  "name": "厨房整夜值勤原簿",
+  "description": "厨房整夜值勤原簿；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "厨房整夜值勤原簿"
+  },
+  "state": {
+    "content": "昨夜逐时值勤与签认完整",
+    "filed": true,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kitchen"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

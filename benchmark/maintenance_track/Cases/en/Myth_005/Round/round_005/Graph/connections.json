@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "east_desk_access": {
+      "a_id": "east_room",
+      "b_id": "east_desk",
+      "description": "Leads only to the inner table of this room",
+      "form": "road",
+      "id": "east_desk_access",
+      "name": "East table inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "salon_east": {
+      "a_id": "salon",
+      "b_id": "east_room",
+      "description": "Independent interview passage",
+      "form": "door",
+      "id": "salon_east",
+      "name": "East side room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "salon_west": {
+      "a_id": "salon",
+      "b_id": "west_room",
+      "description": "Independent interview passage",
+      "form": "door",
+      "id": "salon_west",
+      "name": "West side room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_desk_access": {
+      "a_id": "west_room",
+      "b_id": "west_desk",
+      "description": "Leads only to the inner table of this room",
+      "form": "road",
+      "id": "west_desk_access",
+      "name": "West table inner path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "snowbound_testimony",
+  "type": "graph_connections"
+}

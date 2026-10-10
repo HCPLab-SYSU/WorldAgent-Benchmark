@@ -1,0 +1,254 @@
+{
+  "connections": {
+    "ante_dining": {
+      "a_id": "dining_ante",
+      "b_id": "dining",
+      "description": "closed during interviews, which does not interrupt custody of the original",
+      "form": "door",
+      "id": "ante_dining",
+      "name": "dining-room inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ante_pantry": {
+      "a_id": "dining_ante",
+      "b_id": "pantry",
+      "description": "an alternative passage from the vestibule to the service loop",
+      "form": "door",
+      "id": "ante_pantry",
+      "name": "pantry door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ante_study": {
+      "a_id": "study_ante",
+      "b_id": "study",
+      "description": "the door is closed for soundproofing during interviews; entry or exit requires first ending the isolated interview",
+      "form": "door",
+      "id": "ante_study",
+      "name": "study inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_linen": {
+      "a_id": "guest_corridor",
+      "b_id": "linen_room",
+      "description": "separate service entrance",
+      "form": "door",
+      "id": "corridor_linen",
+      "name": "linen-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_lu_room": {
+      "a_id": "guest_corridor",
+      "b_id": "lu_room",
+      "description": "a separate guest-room door off the guest corridor",
+      "form": "door",
+      "id": "corridor_lu_room",
+      "name": "Lu Heng's guest-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_other_room": {
+      "a_id": "guest_corridor",
+      "b_id": "other_room",
+      "description": "can be entered without crossing Lu Heng's room",
+      "form": "door",
+      "id": "corridor_other_room",
+      "name": "other guest-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dining_kitchen": {
+      "a_id": "dining",
+      "b_id": "kitchen",
+      "description": "closed during interviews to shut off service noise",
+      "form": "door",
+      "id": "dining_kitchen",
+      "name": "kitchen door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_dining_ante": {
+      "a_id": "quiet_entry",
+      "b_id": "dining_ante",
+      "description": "a dining-room entrance separate from the study branch",
+      "form": "road",
+      "id": "entry_dining_ante",
+      "name": "south branch forecorridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "guest_stair_landing": {
+      "a_id": "guest_stair",
+      "b_id": "guest_landing",
+      "description": "the up-down scale switch opened this round, with a person walking within the stair flight",
+      "form": "detail",
+      "id": "guest_stair_landing",
+      "name": "guest stair",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen_yard": {
+      "a_id": "kitchen",
+      "b_id": "service_yard",
+      "description": "another access segment to the service loop",
+      "form": "door",
+      "id": "kitchen_yard",
+      "name": "kitchen side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "landing_corridor": {
+      "a_id": "guest_landing",
+      "b_id": "guest_corridor",
+      "description": "the landing enters the guest corridor",
+      "form": "road",
+      "id": "landing_corridor",
+      "name": "stair-top corridor segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pantry_kitchen": {
+      "a_id": "pantry",
+      "b_id": "kitchen",
+      "description": "an inner pantry door that personnel may pass through",
+      "form": "door",
+      "id": "pantry_kitchen",
+      "name": "pantry-hatch passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pantry_yard": {
+      "a_id": "pantry",
+      "b_id": "service_yard",
+      "description": "enters the enclosed yard",
+      "form": "door",
+      "id": "pantry_yard",
+      "name": "service yard door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quiet_entry_hall": {
+      "a_id": "quiet_entry",
+      "b_id": "quiet_hall",
+      "description": "the separate branch leading to the study",
+      "form": "road",
+      "id": "quiet_entry_hall",
+      "name": "north branch forecorridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quiet_hall_ante": {
+      "a_id": "quiet_hall",
+      "b_id": "study_ante",
+      "description": "outside the soundproof vestibule",
+      "form": "door",
+      "id": "quiet_hall_ante",
+      "name": "study outer door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "repair_service": {
+      "a_id": "repair_room",
+      "b_id": "service_turn",
+      "description": "where the outer service route connects",
+      "form": "door",
+      "id": "repair_service",
+      "name": "restoration-room back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_quiet_entry": {
+      "a_id": "service_hall",
+      "b_id": "quiet_entry",
+      "description": "the partition door opened this round from the main building's service corridor",
+      "form": "detail",
+      "id": "service_quiet_entry",
+      "name": "quiet-wing main door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "study_repair": {
+      "a_id": "study",
+      "b_id": "repair_room",
+      "description": "a usable indoor passage, kept closed during interviews",
+      "form": "door",
+      "id": "study_repair",
+      "name": "restoration-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "turn_kitchen": {
+      "a_id": "service_turn",
+      "b_id": "kitchen",
+      "description": "cell-by-cell passage from the restoration area to the kitchen",
+      "form": "road",
+      "id": "turn_kitchen",
+      "name": "service straight segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "thirteenth_chime",
+  "type": "graph_connections"
+}

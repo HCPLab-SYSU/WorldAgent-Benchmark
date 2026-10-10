@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_guard",
+  "name": "结束持续样本看护",
+  "description": "一名人员结束持续样本看护，只结束该状态，不自动封存原卡或更正标签",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "看护者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.guarding",
+    "value": false
+  }
+}

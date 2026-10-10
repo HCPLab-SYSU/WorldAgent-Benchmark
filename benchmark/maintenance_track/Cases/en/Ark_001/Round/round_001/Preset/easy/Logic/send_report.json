@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The speaker actually sends this report to the recipient indicated in the document content. Only this sending is recorded; it does not automatically produce receipt, execution, or world facts mentioned in the report.",
+  "id": "send_report",
+  "kind": "logic",
+  "name": "Send a clear report or communication",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

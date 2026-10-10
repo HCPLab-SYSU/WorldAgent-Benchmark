@@ -1,0 +1,36 @@
+{
+  "description": "博士在前哨夜会中实际报告、确认或核对record所载的具体内容，使用sources引用的已有状态或信息，并记录已在会议中提出。报告不创造来源中尚未发生的过程或状态。",
+  "id": "r2_meeting_report",
+  "kind": "logic",
+  "name": "前哨夜会报告与核对",
+  "trigger_inputs": {
+    "chair": {
+      "description": "博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "places": {
+      "description": "本次确认所涉及的实际Graph地点；无额外地点时为空列表",
+      "nullable": false,
+      "value_type": "second_level_graph_ref_list"
+    },
+    "record": {
+      "description": "本次会议具体记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "真实采用的对象或信息来源",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

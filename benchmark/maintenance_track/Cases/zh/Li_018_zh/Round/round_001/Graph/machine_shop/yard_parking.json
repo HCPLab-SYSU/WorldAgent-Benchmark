@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "yard_parking",
+  "parent_id": "machine_shop",
+  "name": "厂门等候湾",
+  "description": "车辆等候与库门前回转空间",
+  "q": -2,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

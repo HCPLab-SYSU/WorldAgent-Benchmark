@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "护坡植草用的草皮",
+  "holder": {
+    "id": "sod_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "sod_rolls",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "草皮",
+  "properties": {
+    "category": "草皮",
+    "name": "草皮"
+  },
+  "state": {
+    "content": "无",
+    "status": "未铺植"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Sound-isolation buffer segment passed before entering the west room",
+  "id": "west_vestibule",
+  "kind": "graph",
+  "name": "West room vestibule",
+  "parent_id": "hall",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

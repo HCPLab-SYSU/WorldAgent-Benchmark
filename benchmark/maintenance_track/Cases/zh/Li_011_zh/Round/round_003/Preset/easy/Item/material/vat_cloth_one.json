@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "vat_cloth_one",
+  "item_type_id": "material",
+  "name": "一号缸反复周转的四匹布包",
+  "description": "一号缸反复周转的四匹布包",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dye_vat_row"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "一号缸反复周转的四匹布包",
+    "category": "material",
+    "unit": "匹"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "尚未加工",
+    "quality": "合格",
+    "finish": "白坯",
+    "covered": false
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "format_version": 1,
+  "title": "火山灰里的原件",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "staff": {
+          "availability_id": "A001",
+          "description": "档案站人员类别",
+          "asset_path": "Assets/objects/Ark/archive_crew.json"
+        },
+        "devices": {
+          "availability_id": "A002",
+          "description": "独立场站设备类别",
+          "asset_path": "Assets/objects/Ark/archive_device.json"
+        },
+        "records": {
+          "availability_id": "A003",
+          "description": "可保管载体类别",
+          "asset_path": "Assets/objects/Ark/archive_record.json"
+        },
+        "alarm_console": {
+          "availability_id": "A009",
+          "description": "塔台警报终端",
+          "asset_path": "Assets/objects/Ark/archive_alarm.json"
+        },
+        "west_shutter": {
+          "availability_id": "A010",
+          "description": "西百叶窗",
+          "asset_path": "Assets/objects/Ark/archive_shutter.json"
+        },
+        "east_shutter": {
+          "availability_id": "A011",
+          "description": "东百叶窗",
+          "asset_path": "Assets/objects/Ark/archive_shutter.json"
+        },
+        "ventilator": {
+          "availability_id": "A012",
+          "description": "通风机与过滤座",
+          "asset_path": "Assets/objects/Ark/archive_ventilator.json"
+        },
+        "old_filter": {
+          "availability_id": "A013",
+          "description": "旧过滤架",
+          "asset_path": "Assets/objects/Ark/archive_filter_old.json"
+        },
+        "original_ledger": {
+          "availability_id": "A014",
+          "description": "唯一潮汐原始账册",
+          "asset_path": "Assets/objects/Ark/archive_ledger.json"
+        },
+        "glass_negatives": {
+          "availability_id": "A015",
+          "description": "唯一玻璃底片原盒",
+          "asset_path": "Assets/objects/Ark/archive_negatives.json"
+        },
+        "clean_filter": {
+          "availability_id": "A016",
+          "description": "干净滤芯",
+          "asset_path": "Assets/objects/Ark/archive_filter_new.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "west_cooler": {
+          "availability_id": "A028",
+          "description": "西冷却机",
+          "asset_path": "Assets/objects/Ark/archive_cooler.json"
+        },
+        "east_cooler": {
+          "availability_id": "A029",
+          "description": "东冷却机",
+          "asset_path": "Assets/objects/Ark/archive_cooler.json"
+        },
+        "west_toolkit": {
+          "availability_id": "A058",
+          "description": "珂恩独立工具箱",
+          "asset_path": "Assets/objects/Ark/archive_device.json"
+        },
+        "east_toolkit": {
+          "availability_id": "A059",
+          "description": "眠独立工具箱",
+          "asset_path": "Assets/objects/Ark/archive_device.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "witness_heri": {
+          "availability_id": "A035",
+          "description": "见证人赫里",
+          "asset_path": "Assets/objects/Ark/archive_witness.json"
+        },
+        "witness_noan": {
+          "availability_id": "A036",
+          "description": "见证人诺安",
+          "asset_path": "Assets/objects/Ark/archive_witness.json"
+        },
+        "testimony": {
+          "availability_id": "A037",
+          "description": "证词册",
+          "asset_path": "Assets/objects/Ark/archive_testimony.json"
+        },
+        "public_copy": {
+          "availability_id": "A038",
+          "description": "独立扫描载体",
+          "asset_path": "Assets/objects/Ark/archive_copy.json"
+        },
+        "storage_cabinet": {
+          "availability_id": "A039",
+          "description": "密存室档案柜",
+          "asset_path": "Assets/objects/Ark/archive_cabinet.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "broadcast": {
+          "availability_id": "A051",
+          "description": "阅览室广播终端",
+          "asset_path": "Assets/objects/Ark/archive_broadcast.json"
+        }
+      }
+    }
+  }
+}

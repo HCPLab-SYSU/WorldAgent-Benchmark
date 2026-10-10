@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "captive_guard",
+  "item_type_id": "person",
+  "name": "营内俘虏看守",
+  "description": "营内俘虏看守；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "营内俘虏看守"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "front_granary"
+  }
+}

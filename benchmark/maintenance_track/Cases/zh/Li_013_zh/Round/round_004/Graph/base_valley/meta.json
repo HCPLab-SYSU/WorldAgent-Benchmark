@@ -1,0 +1,15 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "base_valley",
+  "parent_id": "frostbelt_graph",
+  "name": "基地谷",
+  "description": "大本营、前进营地、坡地及溪岸围成的有限谷盆区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "heli_path",
+    "heli_pad",
+    "air_pickup"
+  ]
+}

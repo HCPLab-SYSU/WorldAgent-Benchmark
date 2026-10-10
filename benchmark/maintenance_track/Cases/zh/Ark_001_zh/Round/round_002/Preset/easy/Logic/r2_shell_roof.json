@@ -1,0 +1,31 @@
+{
+  "description": "装甲车炮手使用已实际调整到对应楼顶的火炮射界轰击该楼顶，将该楼顶记录为受到炮击；本操作不代替此前的射界调整，不自动替另一个楼顶写入，也不判定狙击手死亡。",
+  "id": "r2_shell_roof",
+  "kind": "logic",
+  "name": "沿已调整射界炮击楼顶",
+  "trigger_inputs": {
+    "car": {
+      "description": "实施炮击的装甲车",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gun": {
+      "description": "已调整射界并实际用于轰击的车载火炮",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "roof": {
+      "description": "实际受到炮击的楼顶",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$roof",
+    "target_kind": "item",
+    "value": "shelled"
+  },
+  "asset_path": null
+}

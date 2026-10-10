@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "description": "Archive station staff; each instance keeps an independent identity and each semantic state applies only to the objects it fits",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Archive Station Staff",
+  "properties": {
+    "purpose": {
+      "description": "Fixed duty, original identity or media provenance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "condition": {
+      "description": "Personnel state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

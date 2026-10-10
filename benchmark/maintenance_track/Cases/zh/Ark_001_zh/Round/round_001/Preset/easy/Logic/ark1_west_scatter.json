@@ -1,0 +1,15 @@
+{
+  "description": "本次西门整合成员丧失原交战组织并实际溃散；只改变成员群体状态，不自动结束双方交火。",
+  "id": "ark1_west_scatter",
+  "kind": "logic",
+  "name": "西门整合成员实际溃散",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_west_reunion",
+    "target_kind": "item",
+    "value": "dispersed"
+  },
+  "asset_path": null
+}

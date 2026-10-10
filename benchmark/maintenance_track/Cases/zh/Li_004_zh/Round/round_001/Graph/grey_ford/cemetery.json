@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cemetery",
+  "parent_id": "grey_ford",
+  "name": "城外墓地",
+  "description": "遗体实际安葬地点，位于城墙外",
+  "q": 3,
+  "r": 3,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

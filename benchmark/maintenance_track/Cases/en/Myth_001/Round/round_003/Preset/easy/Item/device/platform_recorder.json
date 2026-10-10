@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "description": "a portable recorder for platform collection, initially in the courtyard and not yet placed; it separately keeps the platform sound segment",
+  "holder": {
+    "id": "courtyard",
+    "kind": "second_level_graph"
+  },
+  "id": "platform_recorder",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "listening-platform recorder",
+  "properties": {
+    "source": "a portable recorder for platform collection, initially in the courtyard and not yet placed; it separately keeps the platform sound segment"
+  },
+  "state": {
+    "measurement": [],
+    "running": false
+  },
+  "type": "item_instance"
+}

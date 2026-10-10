@@ -1,0 +1,21 @@
+{
+  "description": "指定医疗、学生或工程组实际完成编组；ready 从未编组变为可出发，不自动携带装备。",
+  "id": "ark1_form_team",
+  "kind": "logic",
+  "name": "行动干员完成一组编组",
+  "trigger_inputs": {
+    "team": {
+      "description": "本次编组完成的支援组",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$team",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

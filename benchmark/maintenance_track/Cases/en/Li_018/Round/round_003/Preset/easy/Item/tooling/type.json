@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "A kind of tooling that can be clamped, aligned and life-counted",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "tooling",
+  "kind": "item",
+  "name": "Tooling",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "aligned": {
+      "description": "the actual world state of aligned",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "life": {
+      "description": "accumulated life count",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "mounted": {
+      "description": "whether it is already clamped in place",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

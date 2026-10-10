@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "在场人物观察文档所述场景并留下观察结果；不自动传达、拿取、拍照或形成额外推论。",
+  "id": "observe_scene",
+  "kind": "logic",
+  "name": "实际观察现场情况",
+  "trigger_inputs": {
+    "record": {
+      "description": "具有明确内容和来源的本次行为记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "实际执行本能力的行为者；接报时为接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

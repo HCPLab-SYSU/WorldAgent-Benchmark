@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_landing",
+  "parent_id": "grey_ford",
+  "name": "北线东侧登岸位",
+  "description": "舟筏驶抵后在同格卸下部队",
+  "q": 1,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

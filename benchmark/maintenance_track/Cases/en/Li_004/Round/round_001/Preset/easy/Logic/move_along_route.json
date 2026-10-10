@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A single person, a whole raft or boat, a stretcher team, or an object changes holder along one adjacent Connection open to it; each direct mover crosses at most one edge per Step; loads travel automatically with the holder chain",
+  "id": "move_along_route",
+  "kind": "logic",
+  "name": "Move Along Edges",
+  "trigger_inputs": {
+    "destination": {
+      "description": "Adjacent destination cell currently open to passage",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The sole direct mover of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "仓外田边，和农业站主屋的场地不混同。",
+  "id": "barn_field_margin",
+  "kind": "graph",
+  "name": "谷仓西侧田边",
+  "parent_id": "barn_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

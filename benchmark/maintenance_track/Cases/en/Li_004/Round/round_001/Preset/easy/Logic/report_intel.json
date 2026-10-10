@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Completes the report after actually returning to the watchtower; does not move the scout automatically",
+  "id": "report_intel",
+  "kind": "logic",
+  "name": "Eyewitness Report of the Alliance",
+  "trigger_inputs": {
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

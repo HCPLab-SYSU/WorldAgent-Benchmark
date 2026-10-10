@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_generator.json",
+  "description": "Running generator suspected of fault; the spare fuse is in the service slot",
+  "holder": {
+    "id": "workshop",
+    "kind": "second_level_graph"
+  },
+  "id": "cold_generator",
+  "item_type_id": "generator",
+  "kind": "item",
+  "name": "Route Cabinet Generator",
+  "properties": {
+    "service": "relay cabinet and quarantine cabinet",
+    "spare": "spare fuse already stored in the service slot but not properly installed"
+  },
+  "state": {
+    "certification": "not certified",
+    "fuse_installed": false,
+    "handover_record": "not recorded",
+    "mode": "running",
+    "powered": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_ditch",
+  "parent_id": "archive",
+  "name": "设备后排灰沟",
+  "description": "后院边缘不能进入的排灰沟",
+  "q": -2,
+  "r": 2,
+  "terrain": "drainage",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "yi_reserve",
+  "item_type_id": "water_tank",
+  "name": "乙位密封备水",
+  "description": "乙位密封备水；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "乙位密封备水",
+    "site": "乙位密封备水",
+    "capacity": 20
+  },
+  "state": {
+    "status": "sealed",
+    "stock": 20,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tank_yi"
+  }
+}

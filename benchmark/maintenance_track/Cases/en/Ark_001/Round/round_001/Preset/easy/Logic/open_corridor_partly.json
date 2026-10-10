@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "After the priority targets at the hospital and school are protected, the Central Avenue evacuation corridor becomes partially usable; do not claim all civilians have reached the hospital or that the entire route is open.",
+  "id": "open_corridor_partly",
+  "kind": "logic",
+  "name": "Evacuation corridor half opened",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "evac_corridor",
+    "target_kind": "item",
+    "value": "partly_open"
+  }
+}

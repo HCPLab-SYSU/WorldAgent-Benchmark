@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person ends one sustained independent archive search, without automatically producing a consolidated timeline",
+  "id": "end_search",
+  "kind": "logic",
+  "name": "End independent archive search",
+  "trigger_inputs": {
+    "person": {
+      "description": "The searcher",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.searching",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+  "description": "Independent power-connection device",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "switch",
+  "kind": "item",
+  "name": "Power Switch",
+  "properties": {},
+  "state": {
+    "engaged": {
+      "description": "Power switch closed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

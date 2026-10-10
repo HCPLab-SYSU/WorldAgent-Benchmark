@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the counted yard material quantity; a single write to state.quantity",
+  "id": "count_supplies",
+  "kind": "logic",
+  "name": "register material count",
+  "trigger_inputs": {
+    "quantity": {
+      "description": "the quantity provided on trigger",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "the stock provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$quantity"
+  }
+}

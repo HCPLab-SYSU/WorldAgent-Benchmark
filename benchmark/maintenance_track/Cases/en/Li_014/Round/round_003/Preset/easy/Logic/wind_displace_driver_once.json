@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "description": "Only the designated camel driver is force-moved edge by edge by the storm; same-cell detachment is allowed; writes only this path and does not replace arrival or other phases",
+  "id": "wind_displace_driver_once",
+  "kind": "logic",
+  "name": "Only the designated camel driver is force-moved edge by edge by the storm; same-cell detachment is allowed",
+  "trigger_inputs": {
+    "destination": {
+      "description": "destination's real state or fixed property",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "lost_driver",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

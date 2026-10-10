@@ -1,0 +1,70 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "paper",
+  "name": "原文书与调查记录",
+  "description": "原文书与调查记录；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    },
+    "source_text": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "固定原文；null表示初始无原文"
+    }
+  },
+  "state": {
+    "entry": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "保留先前有效条目后增加当前调查或业务事实；null表示尚无登记"
+    },
+    "count": {
+      "value_type": "integer",
+      "nullable": true,
+      "description": "仅货台账册适用的当前登记箱数，其他册为null"
+    },
+    "elapsed_steps": {
+      "value_type": "integer",
+      "nullable": true,
+      "description": "仅复走计时册适用的实耗Step数，其他册为null"
+    },
+    "signed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本案原文书的独立署押状态"
+    },
+    "displayed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原公告是否已实际公示"
+    },
+    "stamped": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本案呈文是否已实际用印"
+    },
+    "approved": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本案批文是否已正式核准"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本案原文書是否已正式归档"
+    }
+  },
+  "holder": {
+    "mode": "optional",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_register",
+  "item_type_id": "document",
+  "name": "钥匙登记原页",
+  "description": "来自剧院保管处的当晚原页，尚未完成本次核验",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "钥匙保管登记原册连续页"
+  },
+  "state": {
+    "content": "当晚唯一工作钥匙由韩隽签领；备用钥匙整晚保管封签完整，原页编号连续。",
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

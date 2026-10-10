@@ -1,0 +1,21 @@
+{
+  "description": "货车司机向哨兵辩称只是顺路捎人，作为实际对话记录；不改变扣留或人员状态",
+  "id": "driver_explains",
+  "kind": "logic",
+  "name": "司机辩称顺路捎人",
+  "trigger_inputs": {
+    "driver": {
+      "description": "被拦货车司机",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "执勤哨兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

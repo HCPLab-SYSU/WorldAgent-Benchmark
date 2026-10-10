@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "被整合成员点燃的验票亭",
+  "holder": {
+    "id": "west_ticket",
+    "kind": "second_level_graph"
+  },
+  "id": "ticket_booth",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "西门验票亭",
+  "properties": {
+    "name": "西门验票亭",
+    "purpose": "被整合成员点燃的验票亭"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,722 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "mist_harbor",
+  "connections": {
+    "c01": {
+      "id": "c01",
+      "a_id": "control",
+      "b_id": "wharf",
+      "form": "road",
+      "name": "电台路",
+      "description": "岸上电台通内港码头，仅供步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c02": {
+      "id": "c02",
+      "a_id": "wharf",
+      "b_id": "west_pump_room",
+      "form": "road",
+      "name": "西泵路",
+      "description": "码头通西泵房的岸路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c03": {
+      "id": "c03",
+      "a_id": "west_pump_room",
+      "b_id": "pump_control",
+      "form": "road",
+      "name": "共控室西廊",
+      "description": "西泵滤网旁通岸上共控台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c04": {
+      "id": "c04",
+      "a_id": "pump_control",
+      "b_id": "east_pump_room",
+      "form": "road",
+      "name": "共控室东廊",
+      "description": "岸上共控台通东泵滤网旁",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c05": {
+      "id": "c05",
+      "a_id": "wharf",
+      "b_id": "west_gate_cell",
+      "form": "border",
+      "name": "内港泊道",
+      "description": "仅供艇从内港码头驶入内侧泊道，不穿西闸来水口，西闸关闭不阻断此边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c06": {
+      "id": "c06",
+      "a_id": "west_gate_cell",
+      "b_id": "inner_basin",
+      "form": "border",
+      "name": "内侧转泊航段",
+      "description": "内侧泊道通转泊水域，仅供艇航行，不穿西闸来水口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c07": {
+      "id": "c07",
+      "a_id": "chamber",
+      "b_id": "east_gate_cell",
+      "form": "border",
+      "name": "东闸前航段",
+      "description": "闸室通东闸内口，仅供艇航行，尚未越过东闸",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c08": {
+      "id": "c08",
+      "a_id": "east_gate_cell",
+      "b_id": "outer_bay",
+      "form": "border",
+      "name": "东闸通湾口",
+      "description": "唯一穿越东闸的航口；仅当外侧东闸实际处于开门状态才能由艇通过（预置记录为 east_gate.state.open），关闭时不得穿越；门状态是条件权威，不另设重复开闭状态",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c09": {
+      "id": "c09",
+      "a_id": "outer_bay",
+      "b_id": "sea_lane",
+      "form": "border",
+      "name": "医院主航段",
+      "description": "外湾至医院近岸航道，仅供艇航行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c10": {
+      "id": "c10",
+      "a_id": "wharf",
+      "b_id": "shelter",
+      "form": "road",
+      "name": "候船路",
+      "description": "内港码头与高位候船棚之间的步行路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c11": {
+      "id": "c11",
+      "a_id": "shelter",
+      "b_id": "coast_path",
+      "form": "road",
+      "name": "棚后步道",
+      "description": "候船棚通高栈道入口，仅供步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c12": {
+      "id": "c12",
+      "a_id": "coast_path",
+      "b_id": "coast_mid",
+      "form": "road",
+      "name": "高栈道西段",
+      "description": "沿岸高位步行通道，不通水面",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c13": {
+      "id": "c13",
+      "a_id": "cliff_path",
+      "b_id": "cliff_rise",
+      "form": "road",
+      "name": "灯塔上坡",
+      "description": "崖侧栈道至灯塔坡段的步路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c14": {
+      "id": "c14",
+      "a_id": "lighthouse",
+      "b_id": "north_walk",
+      "form": "road",
+      "name": "引桥步道",
+      "description": "灯塔至医院引桥，仅供步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c15": {
+      "id": "c15",
+      "a_id": "north_walk",
+      "b_id": "hospital_court",
+      "form": "road",
+      "name": "医院陆路",
+      "description": "引桥通医院岸上院落，不需乘艇",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c16": {
+      "id": "c16",
+      "a_id": "hospital_court",
+      "b_id": "pharmacy_entry",
+      "form": "detail",
+      "name": "药房室内入口",
+      "description": "院落药房门进入医院室内门厅的空间细化，不是跨湾捷径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c17": {
+      "id": "c17",
+      "a_id": "hospital_dock",
+      "b_id": "hospital_court",
+      "form": "road",
+      "name": "上岸路",
+      "description": "浮码头步行通等候院落，不允许艇驶入医院",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c18": {
+      "id": "c18",
+      "a_id": "pharmacy_entry",
+      "b_id": "pharmacy",
+      "form": "door",
+      "name": "收药间门",
+      "description": "从室内门厅进入药柜区，仅供步行和携物",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c19": {
+      "id": "c19",
+      "a_id": "coast_mid",
+      "b_id": "cliff_path",
+      "form": "road",
+      "name": "高栈道中段",
+      "description": "绕开闸室南墙的岸侧步行段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c20": {
+      "id": "c20",
+      "a_id": "cliff_rise",
+      "b_id": "north_walk",
+      "form": "road",
+      "name": "引桥前步路",
+      "description": "灯塔坡段接入医院引桥，再分别前往医院院落或引航灯下",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c21": {
+      "id": "c21",
+      "a_id": "inner_basin",
+      "b_id": "chamber",
+      "form": "border",
+      "name": "入闸室航段",
+      "description": "转泊水域通闸室，仅供艇航行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c22": {
+      "id": "c22",
+      "a_id": "sea_lane",
+      "b_id": "hospital_channel",
+      "form": "border",
+      "name": "医院引航段",
+      "description": "近岸主航道通浮码头进港水面，仅供艇航行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c23": {
+      "id": "c23",
+      "a_id": "hospital_channel",
+      "b_id": "hospital_dock",
+      "form": "border",
+      "name": "浮码头靠泊口",
+      "description": "艇从进港水面靠泊浮码头，行人不能沿水道踏水而来",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c24": {
+      "id": "c24",
+      "a_id": "pharmacy",
+      "b_id": "pharmacy_storage",
+      "form": "door",
+      "name": "药房内侧门",
+      "description": "药柜区与备用间之间的步行门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c25": {
+      "id": "c25",
+      "a_id": "pharmacy_entry",
+      "b_id": "pharmacy_storage",
+      "form": "door",
+      "name": "备用间门",
+      "description": "门厅通备用工作间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c26": {
+      "id": "c26",
+      "a_id": "control",
+      "b_id": "dispatch_yard",
+      "form": "road",
+      "name": "电台前门路",
+      "description": "调度室通干燥前坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c27": {
+      "id": "c27",
+      "a_id": "dispatch_yard",
+      "b_id": "shelter",
+      "form": "road",
+      "name": "前坪候船路",
+      "description": "电台前坪通候船棚的步行支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c28": {
+      "id": "c28",
+      "a_id": "dispatch_yard",
+      "b_id": "shelter_rear",
+      "form": "road",
+      "name": "棚后小路",
+      "description": "电台前坪通棚后避风院",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c29": {
+      "id": "c29",
+      "a_id": "shelter_rear",
+      "b_id": "dry_store",
+      "form": "road",
+      "name": "旧仓后路",
+      "description": "棚后院通旧救生仓，仅供步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c30": {
+      "id": "c30",
+      "a_id": "flood_channel",
+      "b_id": "west_gate_cell",
+      "form": "border",
+      "name": "西闸来水口",
+      "description": "西闸挡住的来水通口；仅当内港西闸实际处于开门状态才能由艇通过（预置记录为 west_gate.state.open），关闭后此口不通；与 c05、c06 的内侧泊道不是同一条边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c31": {
+      "id": "c31",
+      "a_id": "shelter",
+      "b_id": "dry_store",
+      "form": "road",
+      "name": "旧仓入口路",
+      "description": "候船棚通空置救生仓",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c32": {
+      "id": "c32",
+      "a_id": "dry_store",
+      "b_id": "supply_court",
+      "form": "road",
+      "name": "补给坪西路",
+      "description": "旧仓通棚后补给坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c33": {
+      "id": "c33",
+      "a_id": "coast_path",
+      "b_id": "supply_court",
+      "form": "road",
+      "name": "补给坪北路",
+      "description": "主栈道入口与后坪之间的步路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c34": {
+      "id": "c34",
+      "a_id": "supply_court",
+      "b_id": "side_shelter",
+      "form": "road",
+      "name": "避风亭西路",
+      "description": "补给坪通岸侧避风亭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c35": {
+      "id": "c35",
+      "a_id": "coast_mid",
+      "b_id": "side_shelter",
+      "form": "road",
+      "name": "避风亭入口",
+      "description": "主栈道中段通避风亭",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c36": {
+      "id": "c36",
+      "a_id": "side_shelter",
+      "b_id": "stair_rest",
+      "form": "road",
+      "name": "回旋坪支路",
+      "description": "避风亭通栈道回旋坪",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c37": {
+      "id": "c37",
+      "a_id": "stair_rest",
+      "b_id": "cliff_path",
+      "form": "road",
+      "name": "回到主栈道",
+      "description": "回旋坪返回崖侧栈道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c38": {
+      "id": "c38",
+      "a_id": "cliff_rise",
+      "b_id": "beacon_keeper",
+      "form": "road",
+      "name": "守灯屋入口",
+      "description": "灯塔坡段通守灯人旧屋",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c39": {
+      "id": "c39",
+      "a_id": "beacon_keeper",
+      "b_id": "cliff_path",
+      "form": "road",
+      "name": "守灯屋下路",
+      "description": "旧屋与崖侧栈道的步行支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c40": {
+      "id": "c40",
+      "a_id": "beacon_keeper",
+      "b_id": "north_walk",
+      "form": "road",
+      "name": "守灯屋上路",
+      "description": "旧屋通医院引桥，再经引桥前往灯下；不接入下方水道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c41": {
+      "id": "c41",
+      "a_id": "pump_control",
+      "b_id": "tide_monitor",
+      "form": "road",
+      "name": "潮尺观察路",
+      "description": "共控室通岸上观察台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c42": {
+      "id": "c42",
+      "a_id": "east_pump_room",
+      "b_id": "tide_service",
+      "form": "road",
+      "name": "潮尺维护路",
+      "description": "东泵房通岸上检修台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c43": {
+      "id": "c43",
+      "a_id": "tide_service",
+      "b_id": "tide_monitor",
+      "form": "road",
+      "name": "观测台阶",
+      "description": "两处岸上台面之间的步行台阶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c44": {
+      "id": "c44",
+      "a_id": "east_pump_room",
+      "b_id": "tide_monitor",
+      "form": "road",
+      "name": "东泵观测侧路",
+      "description": "东泵房通来水观察台，不进入来水渠",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c45": {
+      "id": "c45",
+      "a_id": "flood_channel",
+      "b_id": "tide_storage",
+      "form": "border",
+      "name": "来潮渠段",
+      "description": "西闸外来水渠通蓄水弯，仅供艇航行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c46": {
+      "id": "c46",
+      "a_id": "tide_storage",
+      "b_id": "upper_inlet",
+      "form": "border",
+      "name": "回水湾口",
+      "description": "来水弯通上游回水湾，尽端被分水堤封住，不能绕往外湾",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c47": {
+      "id": "c47",
+      "a_id": "outer_bay",
+      "b_id": "bay_turn",
+      "form": "border",
+      "name": "外湾北向支口",
+      "description": "出闸后可转入外湾北侧水面，仅供艇航行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c48": {
+      "id": "c48",
+      "a_id": "bay_turn",
+      "b_id": "bay_north",
+      "form": "border",
+      "name": "外湾北汊段",
+      "description": "外侧北汊的航路，与来水湾隔堤无连接",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c49": {
+      "id": "c49",
+      "a_id": "bay_north",
+      "b_id": "bay_rest",
+      "form": "border",
+      "name": "外湾支航路",
+      "description": "北汊通外侧支航段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c50": {
+      "id": "c50",
+      "a_id": "bay_rest",
+      "b_id": "sea_lane",
+      "form": "border",
+      "name": "支航路汇入口",
+      "description": "外侧支路汇入医院主航道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c51": {
+      "id": "c51",
+      "a_id": "bay_rest",
+      "b_id": "rescue_cove",
+      "form": "border",
+      "name": "避风汊口",
+      "description": "外侧支航段通避风水域",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c52": {
+      "id": "c52",
+      "a_id": "bay_rest",
+      "b_id": "channel_buoy",
+      "form": "border",
+      "name": "浮标外侧航路",
+      "description": "外侧支航段通近岸浮标水域",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c53": {
+      "id": "c53",
+      "a_id": "channel_buoy",
+      "b_id": "hospital_channel",
+      "form": "border",
+      "name": "浮标进港路",
+      "description": "浮标水域汇入医院进港水面",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c54": {
+      "id": "c54",
+      "a_id": "sea_lane",
+      "b_id": "channel_buoy",
+      "form": "border",
+      "name": "浮标内侧航路",
+      "description": "主航道与近岸浮标之间的短支航路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "c55": {
+      "id": "c55",
+      "a_id": "lighthouse",
+      "b_id": "hospital_dock",
+      "form": "road",
+      "name": "灯下码头短路",
+      "description": "引航灯平台通相邻浮码头的岸上接驳路，仅供步行，不供艇通行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

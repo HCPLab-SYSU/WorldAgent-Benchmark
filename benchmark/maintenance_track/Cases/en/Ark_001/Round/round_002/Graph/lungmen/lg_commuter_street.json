@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "Street connecting the western residential area with the public service area.",
+  "id": "lg_commuter_street",
+  "kind": "graph",
+  "name": "Western commuter street",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

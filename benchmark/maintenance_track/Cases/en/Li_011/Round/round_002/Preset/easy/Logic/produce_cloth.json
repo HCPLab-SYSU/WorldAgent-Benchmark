@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Increase a batch of new grey cloth output with an actual weaving consumption source; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "produce_cloth",
+  "kind": "logic",
+  "name": "Increase a batch of new grey cloth output with an actual weaving consumption source",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "The direct result of this batch's quantity, which must obey the actual consumption or split/merge source",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

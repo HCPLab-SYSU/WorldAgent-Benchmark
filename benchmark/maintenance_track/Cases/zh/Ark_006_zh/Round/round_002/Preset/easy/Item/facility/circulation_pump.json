@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "circulation_pump",
+  "item_type_id": "facility",
+  "name": "循环泵",
+  "description": "为冷却管建立循环的独立设备",
+  "asset_path": "Assets/objects/Ark/rail_pump.json",
+  "properties": {
+    "purpose": "为冷却管建立循环的独立设备"
+  },
+  "state": {
+    "inspection": null,
+    "power": "off",
+    "repair": "pending",
+    "locked": false,
+    "pressure": 0,
+    "weather": null,
+    "stage": null,
+    "permission": false,
+    "direction": null,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "shed"
+  }
+}

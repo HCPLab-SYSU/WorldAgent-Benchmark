@@ -1,0 +1,20 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/field_terminal.png",
+  "tint": "#C4CFD6",
+  "priority": 48,
+  "state_overlays": [
+    {
+      "field": "engaged",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "engaged",
+      "equals": false,
+      "icon": "Assets/icons/Ark/power_off.svg"
+    }
+  ]
+}
+

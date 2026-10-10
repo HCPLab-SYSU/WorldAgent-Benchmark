@@ -1,0 +1,722 @@
+{
+  "connections": {
+    "c01": {
+      "a_id": "control",
+      "b_id": "wharf",
+      "description": "The shore radio station connects to the inner-harbor wharf; walking only",
+      "form": "road",
+      "id": "c01",
+      "name": "Radio Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c02": {
+      "a_id": "wharf",
+      "b_id": "west_pump_room",
+      "description": "Shore road from the wharf to the west pump room",
+      "form": "road",
+      "id": "c02",
+      "name": "West Pump Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c03": {
+      "a_id": "west_pump_room",
+      "b_id": "pump_control",
+      "description": "From beside the west pump strainer to the shore shared control console",
+      "form": "road",
+      "id": "c03",
+      "name": "West Corridor of the Shared Control Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c04": {
+      "a_id": "pump_control",
+      "b_id": "east_pump_room",
+      "description": "From the shore shared control console to beside the east pump strainer",
+      "form": "road",
+      "id": "c04",
+      "name": "East Corridor of the Shared Control Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c05": {
+      "a_id": "wharf",
+      "b_id": "west_gate_cell",
+      "description": "Boats only, from the inner-harbor wharf into the inner berth lane; it does not pass through the West Gate inlet, and closing the West Gate does not block this edge",
+      "form": "border",
+      "id": "c05",
+      "name": "Inner-harbor Berth Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c06": {
+      "a_id": "west_gate_cell",
+      "b_id": "inner_basin",
+      "description": "The inner berth lane connects to the turning water; boats only; it does not pass through the West Gate inlet",
+      "form": "border",
+      "id": "c06",
+      "name": "Inner Turning Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c07": {
+      "a_id": "chamber",
+      "b_id": "east_gate_cell",
+      "description": "The lock chamber connects to the inner mouth of the East Gate; boats only; it has not yet crossed the East Gate",
+      "form": "border",
+      "id": "c07",
+      "name": "Leg before the East Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c08": {
+      "a_id": "east_gate_cell",
+      "b_id": "outer_bay",
+      "description": "The only passage through the East Gate; boats may pass only when the outer East Gate is actually open (preset records east_gate.state.open); it must not be crossed when closed; the gate state is the authoritative condition, and no duplicate open/closed state is defined",
+      "form": "border",
+      "id": "c08",
+      "name": "East Gate Bay Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c09": {
+      "a_id": "outer_bay",
+      "b_id": "sea_lane",
+      "description": "From the outer bay to the hospital nearshore channel; boats only",
+      "form": "border",
+      "id": "c09",
+      "name": "Hospital Main Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c10": {
+      "a_id": "wharf",
+      "b_id": "shelter",
+      "description": "Footpath between the inner-harbor wharf and the elevated waiting shelter",
+      "form": "road",
+      "id": "c10",
+      "name": "Waiting Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c11": {
+      "a_id": "shelter",
+      "b_id": "coast_path",
+      "description": "The waiting shelter connects to the high-boardwalk entrance; walking only",
+      "form": "road",
+      "id": "c11",
+      "name": "Shelter Rear Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c12": {
+      "a_id": "coast_path",
+      "b_id": "coast_mid",
+      "description": "Elevated coastal footpath; not connected to the water",
+      "form": "road",
+      "id": "c12",
+      "name": "West Section of the High Boardwalk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c13": {
+      "a_id": "cliff_path",
+      "b_id": "cliff_rise",
+      "description": "Footpath from the cliffside boardwalk to the lighthouse slope",
+      "form": "road",
+      "id": "c13",
+      "name": "Lighthouse Ascent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c14": {
+      "a_id": "lighthouse",
+      "b_id": "north_walk",
+      "description": "From the lighthouse to the hospital approach bridge; walking only",
+      "form": "road",
+      "id": "c14",
+      "name": "Approach Bridge Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c15": {
+      "a_id": "north_walk",
+      "b_id": "hospital_court",
+      "description": "The approach bridge connects to the hospital's shore courtyard; no boat needed",
+      "form": "road",
+      "id": "c15",
+      "name": "Hospital Land Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c16": {
+      "a_id": "hospital_court",
+      "b_id": "pharmacy_entry",
+      "description": "Spatial detail where the courtyard pharmacy door enters the hospital's indoor entry hall; it is not a shortcut across the bay",
+      "form": "detail",
+      "id": "c16",
+      "name": "Pharmacy Indoor Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c17": {
+      "a_id": "hospital_dock",
+      "b_id": "hospital_court",
+      "description": "The floating dock connects on foot to the waiting courtyard; boats are not allowed into the hospital",
+      "form": "road",
+      "id": "c17",
+      "name": "Landing Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c18": {
+      "a_id": "pharmacy_entry",
+      "b_id": "pharmacy",
+      "description": "From the indoor entry hall into the cabinet area; walking and carrying items only",
+      "form": "door",
+      "id": "c18",
+      "name": "Medicine-Receiving Room Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c19": {
+      "a_id": "coast_mid",
+      "b_id": "cliff_path",
+      "description": "Shore-side walking section that bypasses the lock chamber's south wall",
+      "form": "road",
+      "id": "c19",
+      "name": "Middle Section of the High Boardwalk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c20": {
+      "a_id": "cliff_rise",
+      "b_id": "north_walk",
+      "description": "The lighthouse slope joins the hospital approach bridge, then leads separately to the hospital courtyard or the lighthouse",
+      "form": "road",
+      "id": "c20",
+      "name": "Path before the approach bridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c21": {
+      "a_id": "inner_basin",
+      "b_id": "chamber",
+      "description": "The turning water connects to the lock chamber; boats only",
+      "form": "border",
+      "id": "c21",
+      "name": "Lock-Chamber Entry Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c22": {
+      "a_id": "sea_lane",
+      "b_id": "hospital_channel",
+      "description": "The nearshore main channel connects to the floating dock's harbor-approach water; boats only",
+      "form": "border",
+      "id": "c22",
+      "name": "Hospital Approach Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c23": {
+      "a_id": "hospital_channel",
+      "b_id": "hospital_dock",
+      "description": "Boats berth at the floating dock from the harbor-approach water; pedestrians cannot walk along the waterway",
+      "form": "border",
+      "id": "c23",
+      "name": "Floating Dock Berthing Mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c24": {
+      "a_id": "pharmacy",
+      "b_id": "pharmacy_storage",
+      "description": "Walking door between the cabinet area and the spare room",
+      "form": "door",
+      "id": "c24",
+      "name": "Pharmacy Inner Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c25": {
+      "a_id": "pharmacy_entry",
+      "b_id": "pharmacy_storage",
+      "description": "The entry hall connects to the spare work room",
+      "form": "door",
+      "id": "c25",
+      "name": "Spare Room Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c26": {
+      "a_id": "control",
+      "b_id": "dispatch_yard",
+      "description": "The dispatch room connects to the dry front apron",
+      "form": "road",
+      "id": "c26",
+      "name": "Radio Front Door Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c27": {
+      "a_id": "dispatch_yard",
+      "b_id": "shelter",
+      "description": "Footpath from the radio front apron to the waiting shelter",
+      "form": "road",
+      "id": "c27",
+      "name": "Front-Apron Waiting Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c28": {
+      "a_id": "dispatch_yard",
+      "b_id": "shelter_rear",
+      "description": "The radio front apron connects to the sheltered yard behind the shelter",
+      "form": "road",
+      "id": "c28",
+      "name": "Shelter Rear Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c29": {
+      "a_id": "shelter_rear",
+      "b_id": "dry_store",
+      "description": "The shelter rear yard connects to the old rescue storehouse; walking only",
+      "form": "road",
+      "id": "c29",
+      "name": "Old Storehouse Rear Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c30": {
+      "a_id": "flood_channel",
+      "b_id": "west_gate_cell",
+      "description": "The inlet blocked by the West Gate; boats may pass only when the inner-harbor West Gate is actually open (preset records west_gate.state.open); when closed this mouth is impassable; it is not the same edge as the inner berth lanes c05 and c06",
+      "form": "border",
+      "id": "c30",
+      "name": "West Gate Inlet",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c31": {
+      "a_id": "shelter",
+      "b_id": "dry_store",
+      "description": "The waiting shelter connects to the empty rescue storehouse",
+      "form": "road",
+      "id": "c31",
+      "name": "Old Storehouse Entrance Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c32": {
+      "a_id": "dry_store",
+      "b_id": "supply_court",
+      "description": "The old storehouse connects to the supply yard behind the shelter",
+      "form": "road",
+      "id": "c32",
+      "name": "Supply Yard West Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c33": {
+      "a_id": "coast_path",
+      "b_id": "supply_court",
+      "description": "Footpath between the main boardwalk entrance and the rear yard",
+      "form": "road",
+      "id": "c33",
+      "name": "Supply Yard North Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c34": {
+      "a_id": "supply_court",
+      "b_id": "side_shelter",
+      "description": "The supply yard connects to the shore-side shelter pavilion",
+      "form": "road",
+      "id": "c34",
+      "name": "Shelter Pavilion West Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c35": {
+      "a_id": "coast_mid",
+      "b_id": "side_shelter",
+      "description": "The middle of the main boardwalk connects to the shelter pavilion",
+      "form": "road",
+      "id": "c35",
+      "name": "Shelter Pavilion Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c36": {
+      "a_id": "side_shelter",
+      "b_id": "stair_rest",
+      "description": "The shelter pavilion connects to the boardwalk turning yard",
+      "form": "road",
+      "id": "c36",
+      "name": "Turning Yard Spur",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c37": {
+      "a_id": "stair_rest",
+      "b_id": "cliff_path",
+      "description": "The turning yard returns to the cliffside boardwalk",
+      "form": "road",
+      "id": "c37",
+      "name": "Back to the Main Boardwalk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c38": {
+      "a_id": "cliff_rise",
+      "b_id": "beacon_keeper",
+      "description": "The lighthouse slope connects to the lightkeeper's old house",
+      "form": "road",
+      "id": "c38",
+      "name": "Keeper's House Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c39": {
+      "a_id": "beacon_keeper",
+      "b_id": "cliff_path",
+      "description": "Footpath spur between the old house and the cliffside boardwalk",
+      "form": "road",
+      "id": "c39",
+      "name": "Keeper's House Lower Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c40": {
+      "a_id": "beacon_keeper",
+      "b_id": "north_walk",
+      "description": "The old house connects to the hospital approach bridge, then via the bridge to the lighthouse; it does not join the waterway below",
+      "form": "road",
+      "id": "c40",
+      "name": "Keeper's House Upper Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c41": {
+      "a_id": "pump_control",
+      "b_id": "tide_monitor",
+      "description": "The shared control room connects to the shore observation platform",
+      "form": "road",
+      "id": "c41",
+      "name": "Tide-Gauge Observation Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c42": {
+      "a_id": "east_pump_room",
+      "b_id": "tide_service",
+      "description": "The east pump room connects to the shore service platform",
+      "form": "road",
+      "id": "c42",
+      "name": "Tide-Gauge Maintenance Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c43": {
+      "a_id": "tide_service",
+      "b_id": "tide_monitor",
+      "description": "Walking steps between the two shore platforms",
+      "form": "road",
+      "id": "c43",
+      "name": "Observation Steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c44": {
+      "a_id": "east_pump_room",
+      "b_id": "tide_monitor",
+      "description": "The east pump room connects to the inflow observation platform; it does not enter the inflow channel",
+      "form": "road",
+      "id": "c44",
+      "name": "East Pump Observation Side Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c45": {
+      "a_id": "flood_channel",
+      "b_id": "tide_storage",
+      "description": "The inflow channel outside the West Gate connects to the storage bend; boats only",
+      "form": "border",
+      "id": "c45",
+      "name": "Inflow Channel Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c46": {
+      "a_id": "tide_storage",
+      "b_id": "upper_inlet",
+      "description": "The inflow bend connects to the upstream backwater bay; its far end is sealed by the dividing seawall and cannot lead around to the outer bay",
+      "form": "border",
+      "id": "c46",
+      "name": "Backwater Bay Mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c47": {
+      "a_id": "outer_bay",
+      "b_id": "bay_turn",
+      "description": "After exiting the gate, boats can turn into the water north of the outer bay; boats only",
+      "form": "border",
+      "id": "c47",
+      "name": "Outer Bay North Spur Mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c48": {
+      "a_id": "bay_turn",
+      "b_id": "bay_north",
+      "description": "Navigable route in the outer north branch; it has no connection across the dividing seawall to the inflow bay",
+      "form": "border",
+      "id": "c48",
+      "name": "Outer Bay North Branch Leg",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c49": {
+      "a_id": "bay_north",
+      "b_id": "bay_rest",
+      "description": "The north branch connects to the outer branch leg",
+      "form": "border",
+      "id": "c49",
+      "name": "Outer Bay Branch Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c50": {
+      "a_id": "bay_rest",
+      "b_id": "sea_lane",
+      "description": "The outer branch merges into the hospital main channel",
+      "form": "border",
+      "id": "c50",
+      "name": "Branch Route Confluence",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c51": {
+      "a_id": "bay_rest",
+      "b_id": "rescue_cove",
+      "description": "The outer branch leg connects to the sheltered water",
+      "form": "border",
+      "id": "c51",
+      "name": "Shelter Branch Mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c52": {
+      "a_id": "bay_rest",
+      "b_id": "channel_buoy",
+      "description": "The outer branch leg connects to the nearshore buoy water",
+      "form": "border",
+      "id": "c52",
+      "name": "Buoy Outer Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c53": {
+      "a_id": "channel_buoy",
+      "b_id": "hospital_channel",
+      "description": "The buoy water merges into the hospital harbor-approach water",
+      "form": "border",
+      "id": "c53",
+      "name": "Buoy Harbor-Approach Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c54": {
+      "a_id": "sea_lane",
+      "b_id": "channel_buoy",
+      "description": "Short branch route between the main channel and the nearshore buoy",
+      "form": "border",
+      "id": "c54",
+      "name": "Buoy Inner Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c55": {
+      "a_id": "lighthouse",
+      "b_id": "hospital_dock",
+      "description": "Shore connection from the pilot-light platform to the adjacent floating dock; walking only, no boat passage",
+      "form": "road",
+      "id": "c55",
+      "name": "Lighthouse Dock Short Link",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "mist_harbor",
+  "type": "graph_connections"
+}

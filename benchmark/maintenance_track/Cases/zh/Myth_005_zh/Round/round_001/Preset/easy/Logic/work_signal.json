@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "work_signal",
+  "name": "发出共同灯号或口令",
+  "description": "向明确接收者发出一次开始或结束灯号或口令，只留下本次提示日志，不代替接收者行动。灯号经各操作点的非语音复示端同步送达，闭门不阻断灯号；口令须在同场可听范围。不得用该提示传送口供、图像或物证，也不控制原报警与门锁。未指定发话人的共同提示可用空 speaker。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "原文明示的发话人，未指定则为空"
+    },
+    "recipients": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "实际收到共同提示的人员"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次共同提示"
+    }
+  },
+  "write": null
+}

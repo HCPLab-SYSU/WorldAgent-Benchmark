@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "control-tower dispatcher",
+  "holder": {
+    "id": "tower",
+    "kind": "second_level_graph"
+  },
+  "id": "kui",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Kui",
+  "properties": {
+    "purpose": "control-tower dispatcher"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

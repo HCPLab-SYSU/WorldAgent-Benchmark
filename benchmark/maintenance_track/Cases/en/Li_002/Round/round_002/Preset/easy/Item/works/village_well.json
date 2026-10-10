@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the village well in the well lane",
+  "holder": {
+    "id": "well_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "village_well",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "village well",
+  "properties": {
+    "category": "well",
+    "name": "village well"
+  },
+  "state": {
+    "content": "none",
+    "status": "in use"
+  },
+  "type": "item_instance"
+}

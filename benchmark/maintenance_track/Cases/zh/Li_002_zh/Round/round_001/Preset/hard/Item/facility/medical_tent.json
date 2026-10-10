@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "抢险现场的医疗棚",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "patrol_post"
+  },
+  "id": "medical_tent",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "医疗棚",
+  "properties": {
+    "category": "医疗",
+    "name": "医疗棚"
+  },
+  "state": {
+    "status": "折叠待运"
+  },
+  "type": "item_instance"
+}

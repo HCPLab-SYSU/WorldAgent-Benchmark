@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Convey one shared examination timing prompt or work request to explicit recipients; it keeps a log of the actual conveyance and does not switch instruments, observe, reason or write on the recipients' behalf",
+  "id": "work_signal",
+  "kind": "logic",
+  "name": "Convey an examination prompt or work request",
+  "trigger_inputs": {
+    "message": {
+      "description": "The single prompt or request actually conveyed this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "The people who actually receive this prompt or work request",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "speaker": {
+      "description": "The speaker specified by the text; for prompts such as the shared reading scale with no specified speaker, this may be empty",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

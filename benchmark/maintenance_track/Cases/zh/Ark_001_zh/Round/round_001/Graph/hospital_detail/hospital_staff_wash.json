@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "与手术区和观察室相接的医护清洁空间。",
+  "id": "hospital_staff_wash",
+  "kind": "graph",
+  "name": "医护清洁间",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

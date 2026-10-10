@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_desk",
+  "parent_id": "train",
+  "name": "东单间询问桌",
+  "description": "周汀与乔简的内侧桌位，独立走廊原片和衣扣在此检视；关门后可见本桌共同灯号复示端，只显示开始和结束提示",
+  "q": 2,
+  "r": 2,
+  "terrain": "study",
+  "tags": [
+    "work_signal_repeater"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

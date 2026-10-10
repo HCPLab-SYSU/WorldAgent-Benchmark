@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "horizontal branch turning off the shared first section of the rear-rolling cart toward the front side port, with a personnel safety strip alongside; does not lead to the freight lift or storage area",
+  "id": "side_track",
+  "kind": "graph",
+  "name": "side-transfer track section",
+  "parent_id": "understage",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "front_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

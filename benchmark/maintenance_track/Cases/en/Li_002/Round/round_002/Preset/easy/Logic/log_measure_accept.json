@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the riprap quantity acceptance and sub-crest acceptance conclusions into the book; a single write to state.content",
+  "id": "log_measure_accept",
+  "kind": "logic",
+  "name": "register quantity acceptance",
+  "trigger_inputs": {
+    "book": {
+      "description": "the book provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

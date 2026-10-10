@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The shore shared control console connects the start/stop circuits of the two pumps separately, and also carries the remote handwheel for the lock chamber's drain/balance valve; the two pump strainers still require on-site handling separately",
+  "id": "pump_control",
+  "kind": "graph",
+  "name": "Shared Control Room for Both Pumps",
+  "parent_id": "harbor",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

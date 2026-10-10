@@ -1,0 +1,26 @@
+{
+  "description": "指挥塔按既有计划将军警搜索部署范围实际扩展到东侧城郊，更新部署设施的生效覆盖范围；不强制再次下达命令，也不代替搜索队逐段移动。",
+  "id": "ark3_expand_search",
+  "kind": "logic",
+  "name": "实际扩大城郊搜索部署范围",
+  "trigger_inputs": {
+    "staff": {
+      "description": "staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark3_search_deployment",
+    "target_kind": "item",
+    "value": "expanded_to_eastern_suburbs"
+  },
+  "asset_path": null
+}

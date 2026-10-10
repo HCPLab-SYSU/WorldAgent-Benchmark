@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/tactical_operator.png",
+  "tint": "#FFFFFF",
+  "priority": 16,
+  "state_overlays": [
+    {
+      "field": "health",
+      "equals": "发热咳嗽",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "health",
+      "equals": "fever and cough",
+      "icon": "Assets/icons/Ark/injured.svg"
+    },
+    {
+      "field": "health",
+      "equals": "康复",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "health",
+      "equals": "recovered",
+      "icon": "Assets/icons/Ark/ready.svg"
+    }
+  ]
+}

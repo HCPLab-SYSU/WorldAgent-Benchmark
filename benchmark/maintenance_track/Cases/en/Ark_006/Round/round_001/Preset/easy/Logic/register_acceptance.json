@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Register a stage acceptance; this action only completes this direct state change and does not automatically perform any other action.",
+  "id": "register_acceptance",
+  "kind": "logic",
+  "name": "Register a stage acceptance",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "decision": {
+      "description": "the direct conclusion of this acceptance",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stage",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$decision"
+  }
+}

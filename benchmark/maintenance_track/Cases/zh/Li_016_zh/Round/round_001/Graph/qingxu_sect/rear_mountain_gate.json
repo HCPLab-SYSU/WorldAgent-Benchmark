@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_mountain_gate",
+  "parent_id": "qingxu_sect",
+  "name": "后山道口",
+  "description": "矿灯借还库位，不是矿洞门体",
+  "q": 6,
+  "r": 4,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

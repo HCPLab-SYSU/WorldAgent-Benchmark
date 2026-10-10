@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The driver starts driving the same freight truck along the detour trail toward Lungmen; this actually sets the vehicle's driving state to in motion, and segment-by-segment movement is still completed through modification by holder.",
+  "id": "ark3_start_bypass_drive",
+  "kind": "logic",
+  "name": "Freight truck drives along the detour trail",
+  "trigger_inputs": {
+    "driver": {
+      "description": "driver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": true
+  }
+}

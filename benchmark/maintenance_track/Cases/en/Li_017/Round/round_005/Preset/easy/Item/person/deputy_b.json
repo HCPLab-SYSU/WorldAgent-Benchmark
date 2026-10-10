@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "deputy examiner B; the same object described in the author's per-round GT",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "deputy_b",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Deputy Examiner B",
+  "properties": {
+    "name": "Deputy Examiner B",
+    "role": "Deputy Examiner B"
+  },
+  "state": {
+    "rank": "examiner",
+    "ready": true,
+    "review_phase": "idle"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Under the illumination of the corresponding transmission frame, actually observe one box's resin texture through the sealed window; this only obtains that box's transmission pattern this time and does not automatically identify the recipe",
+  "id": "observe_pattern",
+  "kind": "logic",
+  "name": "Observe the stable transmission pattern",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The box actually examined",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "The corresponding transmission frame",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pattern": {
+      "description": "The striped or uniform pattern actually seen",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.pattern",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "$pattern"
+  }
+}

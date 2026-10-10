@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "description": "Separates the western inflow tide; the evacuation boat's berth lane is inside it",
+  "holder": {
+    "id": "west_gate_cell",
+    "kind": "second_level_graph"
+  },
+  "id": "west_gate",
+  "item_type_id": "gate",
+  "kind": "item",
+  "name": "West Gate",
+  "properties": {
+    "role": "Separates the western inflow tide; the evacuation boat's berth lane is inside it"
+  },
+  "state": {
+    "open": true
+  },
+  "type": "item_instance"
+}

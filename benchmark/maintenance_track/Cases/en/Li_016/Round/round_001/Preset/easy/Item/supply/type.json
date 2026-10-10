@@ -1,0 +1,44 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "consumable category; can record an integer quantity and be carried by a character",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "supply",
+  "properties": {
+    "name": {
+      "description": "material name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "recorded quantity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "bundled": {
+      "description": "the actual state of bundled",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "burning": {
+      "description": "the actual state of burning",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "weighed": {
+      "description": "the actual state of weighed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

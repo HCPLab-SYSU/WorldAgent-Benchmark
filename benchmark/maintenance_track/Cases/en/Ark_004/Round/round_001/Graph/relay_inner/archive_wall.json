@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Thick impassable wall east of the archive area",
+  "id": "archive_wall",
+  "kind": "graph",
+  "name": "Archive East Wall",
+  "parent_id": "relay_inner",
+  "q": 4,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

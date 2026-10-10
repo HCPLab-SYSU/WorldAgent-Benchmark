@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Grain-Buying Civilians Who Have Paid; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "grain_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "buyers",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Grain-Buying Civilians Who Have Paid",
+  "properties": {
+    "name": "Grain-Buying Civilians Who Have Paid"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

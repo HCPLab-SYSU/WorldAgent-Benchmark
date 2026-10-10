@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "person entity type in the Granite Reach Station case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "fixed description field of role",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "activity": {
+      "description": "the actual procurement work the character is currently performing",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "employment": {
+      "description": "the character's current employment and term state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "current state of ready",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

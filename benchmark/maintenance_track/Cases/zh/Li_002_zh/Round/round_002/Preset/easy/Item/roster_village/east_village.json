@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "名册记录不是村民物理群体，不随村民移动",
+  "holder": {
+    "id": "village_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "east_village",
+  "item_type_id": "roster_village",
+  "kind": "item",
+  "name": "东岸村 176 人名册",
+  "properties": {
+    "category": "村庄名册",
+    "name": "东岸村"
+  },
+  "state": {
+    "content": "名册在册，未转移"
+  },
+  "type": "item_instance"
+}

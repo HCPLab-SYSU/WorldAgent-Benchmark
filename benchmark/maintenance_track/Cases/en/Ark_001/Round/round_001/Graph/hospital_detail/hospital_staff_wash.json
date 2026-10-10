@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A medical staff cleaning space connected to the surgical area and observation room.",
+  "id": "hospital_staff_wash",
+  "kind": "graph",
+  "name": "Medical Staff Cleaning Room",
+  "parent_id": "hospital_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

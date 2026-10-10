@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pump_point",
+  "parent_id": "old_lane",
+  "name": "Manual pump point",
+  "description": "Operators and the 12-bucket water tank; the hose leads into the hall",
+  "q": 1,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

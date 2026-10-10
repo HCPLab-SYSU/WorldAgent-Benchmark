@@ -1,0 +1,30 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stores",
+  "name": "兵器与遗体实物集合",
+  "description": "兵器与遗体实物集合；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force",
+      "person"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该集合的实际处理状态"
+    }
+  }
+}

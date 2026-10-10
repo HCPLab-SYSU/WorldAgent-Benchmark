@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The engineering team actually inspects the specified gate at the underground pipeline entrance, recording that the inspection has occurred; it does not by itself change the gate's state to intact, damaged, or locked.",
+  "id": "r2_inspect_gate",
+  "kind": "logic",
+  "name": "Inspect the pipeline gate",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "Engineering team on site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "Gate under inspection",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "Inspection record",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

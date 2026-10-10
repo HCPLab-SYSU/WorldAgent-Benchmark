@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "the front desk custody ledger, separately keeping this investigation's exhibit receipt record",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "custody_ledger",
+  "item_type_id": "exhibit",
+  "kind": "item",
+  "name": "front desk custody ledger",
+  "properties": {
+    "source": "the front desk custody ledger, separately keeping this investigation's exhibit receipt record"
+  },
+  "state": {
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "finding": [],
+    "image": null,
+    "published": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

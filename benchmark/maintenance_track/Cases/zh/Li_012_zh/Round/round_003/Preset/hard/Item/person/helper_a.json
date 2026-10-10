@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "helper_a",
+  "item_type_id": "person",
+  "name": "帮工甲",
+  "description": "帮工甲；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "帮工甲"
+  },
+  "state": {
+    "phase": "unhired"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "notice_board"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json"
+}

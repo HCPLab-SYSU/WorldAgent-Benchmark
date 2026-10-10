@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "导流沟口开挖的导流沟",
+  "holder": {
+    "id": "overflow_ditch",
+    "kind": "second_level_graph"
+  },
+  "id": "diversion_ditch",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "导流沟",
+  "properties": {
+    "category": "导流沟",
+    "name": "导流沟"
+  },
+  "state": {
+    "content": "无",
+    "status": "未开挖"
+  },
+  "type": "item_instance"
+}

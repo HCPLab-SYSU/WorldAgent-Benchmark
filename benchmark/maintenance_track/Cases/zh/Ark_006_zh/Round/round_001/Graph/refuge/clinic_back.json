@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic_back",
+  "parent_id": "refuge",
+  "name": "诊所后门路",
+  "description": "绕过前门的备用人员路线",
+  "q": 1,
+  "r": 2,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

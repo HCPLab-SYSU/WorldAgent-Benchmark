@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_channel",
+  "parent_id": "merchant_wharf",
+  "name": "北泊位出航弯",
+  "description": "第二泊位驶向主航道前实际经过的一段北侧水路",
+  "q": 4,
+  "r": -1,
+  "terrain": "river",
+  "tags": [
+    "waterway"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

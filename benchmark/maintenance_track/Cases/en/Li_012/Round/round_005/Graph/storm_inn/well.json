@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "water-drawing spot by the well; the physical object is located in this cell",
+  "id": "well",
+  "kind": "graph",
+  "name": "water-drawing spot by the well",
+  "parent_id": "storm_inn",
+  "q": 6,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

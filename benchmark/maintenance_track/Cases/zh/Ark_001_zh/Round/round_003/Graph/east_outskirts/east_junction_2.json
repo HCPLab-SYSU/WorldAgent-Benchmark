@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "分岔至农业站的路口，也是返程标记之一。",
+  "id": "east_junction_2",
+  "kind": "graph",
+  "name": "城郊第二路口",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "junction",
+  "type": "second_level_graph_meta"
+}

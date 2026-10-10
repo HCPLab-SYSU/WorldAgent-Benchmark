@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "spot for interception ashore and external ferry check",
+  "id": "ferry_wharf",
+  "kind": "graph",
+  "name": "Ferry Wharf",
+  "parent_id": "ashford_town",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "land"
+  ],
+  "terrain": "dock",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "End an already-completed on-site task; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "end_activity",
+  "kind": "logic",
+  "name": "End an already-completed on-site task",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.activity",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "idle"
+  }
+}

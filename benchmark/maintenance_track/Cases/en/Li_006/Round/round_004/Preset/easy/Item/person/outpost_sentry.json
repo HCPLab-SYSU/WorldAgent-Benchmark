@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Front-Line Outpost; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "outpost_pick",
+    "kind": "second_level_graph"
+  },
+  "id": "outpost_sentry",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Front-Line Outpost",
+  "properties": {
+    "name": "Front-Line Outpost"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

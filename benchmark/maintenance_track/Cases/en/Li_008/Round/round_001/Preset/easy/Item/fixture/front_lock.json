@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Observable lock outside the front door, retaining the actual pry marks after the tide night, pending inspection",
+  "holder": {
+    "id": "seal_door",
+    "kind": "second_level_graph"
+  },
+  "id": "front_lock",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Front Door Lock",
+  "properties": {
+    "capacity": null,
+    "name": "Front Door Lock"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

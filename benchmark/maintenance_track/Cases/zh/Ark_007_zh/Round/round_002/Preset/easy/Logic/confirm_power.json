@@ -1,0 +1,12 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "confirm_power",
+  "name": "实际确认设备供能状态",
+  "description": "在设备旁实际确认其当前供能状态，保留独立检查日志，不改变供能、不覆盖先前故障检查，不代替隔离、启动或修复。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际检查人"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "本次检查的一台独立设备"},
+    "expected_power": {"value_type": "string", "nullable": false, "description": "本次实际确认的隔离或运行状态"}
+  },
+  "write": null
+}

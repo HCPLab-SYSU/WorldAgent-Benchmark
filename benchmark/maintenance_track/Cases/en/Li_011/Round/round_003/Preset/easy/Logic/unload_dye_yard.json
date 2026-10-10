@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Unload the original grey cloth actually carried to the dye yard onto the distribution bench; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "unload_dye_yard",
+  "kind": "logic",
+  "name": "Unload the original grey cloth actually carried to the dye yard onto the distribution bench",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The cell actually involved in this action",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

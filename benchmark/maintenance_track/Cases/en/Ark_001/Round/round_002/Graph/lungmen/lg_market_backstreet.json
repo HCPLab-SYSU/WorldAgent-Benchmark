@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "The in-city street on the north side of the morning market, not connected to the out-of-city detour trail.",
+  "id": "lg_market_backstreet",
+  "kind": "graph",
+  "name": "Street North of the Morning Market",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

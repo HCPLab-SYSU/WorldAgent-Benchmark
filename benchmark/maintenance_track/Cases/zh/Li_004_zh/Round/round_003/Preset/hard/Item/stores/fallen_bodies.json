@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fallen_bodies",
+  "item_type_id": "stores",
+  "name": "战死者遗体组",
+  "description": "战死者遗体组；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "market_street"
+  },
+  "properties": {
+    "name": "战死者遗体组"
+  },
+  "state": {
+    "content": "待收殓"
+  }
+}

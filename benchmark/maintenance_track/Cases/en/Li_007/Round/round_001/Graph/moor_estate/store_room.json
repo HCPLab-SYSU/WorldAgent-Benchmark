@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "on-site inspection point for the store-room lock",
+  "id": "store_room",
+  "kind": "graph",
+  "name": "Store Room Entrance",
+  "parent_id": "moor_estate",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

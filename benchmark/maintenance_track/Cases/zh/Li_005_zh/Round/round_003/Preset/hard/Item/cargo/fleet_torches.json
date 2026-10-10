@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fleet_torches",
+  "item_type_id": "cargo",
+  "name": "船队火把束",
+  "description": "船队火把束；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/torch.json",
+  "properties": {
+    "name": "船队火把束"
+  },
+  "state": {
+    "status": "燃亮"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "fleet"
+  }
+}

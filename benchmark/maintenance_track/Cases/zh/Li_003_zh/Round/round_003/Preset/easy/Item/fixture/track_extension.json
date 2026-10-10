@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "向两工作面延伸的轨道段",
+  "holder": {
+    "id": "adit_track",
+    "kind": "second_level_graph"
+  },
+  "id": "track_extension",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "轨道延伸段",
+  "properties": {
+    "category": "fixture",
+    "name": "轨道延伸段"
+  },
+  "state": {
+    "status": "未延伸"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_alarm",
+  "name": "报警独立登记",
+  "description": "把已经鸣响的报警记入独立报警册，不操纵报警器",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一状态变化的直接对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一行为产生的真实字段内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

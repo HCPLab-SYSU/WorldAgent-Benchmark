@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The open ground used for daily passage in the northeast block.",
+  "id": "lg_northeast_court",
+  "kind": "graph",
+  "name": "Northeast Block Open Ground",
+  "parent_id": "lungmen",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

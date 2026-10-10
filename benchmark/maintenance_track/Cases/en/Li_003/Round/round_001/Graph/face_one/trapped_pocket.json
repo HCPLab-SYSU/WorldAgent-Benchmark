@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "initial location of the two trapped workers. The borehole can only deliver small supplies; people must wait for the normal passage to breach",
+  "id": "trapped_pocket",
+  "kind": "graph",
+  "name": "Trapped Pocket",
+  "parent_id": "face_one",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

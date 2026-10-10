@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "装卸台上的第二桶柴油",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "drum_two",
+  "item_type_id": "fuel",
+  "kind": "item",
+  "name": "第二桶柴油",
+  "properties": {
+    "name": "第二桶柴油"
+  },
+  "state": {
+    "amount": 20
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "polluted_bed",
+  "item_type_id": "bed",
+  "name": "西旧床床体",
+  "description": "西床灰粉来源，尚未诊断或灭菌",
+  "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+  "properties": {},
+  "state": {
+    "diagnosis": "unknown",
+    "phase": "polluted"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_bed"
+  }
+}

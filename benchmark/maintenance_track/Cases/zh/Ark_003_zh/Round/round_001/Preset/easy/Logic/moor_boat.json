@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "moor_boat",
+  "name": "系泊避难艇",
+  "description": "把艇缆绳系于当前码头；不移动艇、不核缆、不搭跳板",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次系泊的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$boat",
+    "path": "state.moored",
+    "value": true
+  }
+}

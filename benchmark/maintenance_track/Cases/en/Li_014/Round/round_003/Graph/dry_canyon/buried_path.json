@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Buried Path's real spatial cell",
+  "id": "buried_path",
+  "kind": "graph",
+  "name": "Buried Path",
+  "parent_id": "dry_canyon",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

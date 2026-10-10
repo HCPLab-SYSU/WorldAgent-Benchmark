@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "when a material batch is actually drawn, the source inventory decrement and the drawn batch increment are separate independent triggers; write only one target quantity and preserve quantity conservation",
+  "id": "requisition_sandbags",
+  "kind": "logic",
+  "name": "draw a material batch with separate accounting entries",
+  "trigger_inputs": {
+    "quantity": {
+      "description": "the balance after this actual receipt or payment, not an arbitrary number",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "target": {
+      "description": "inventory or batch written in a single operation",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$quantity"
+  }
+}

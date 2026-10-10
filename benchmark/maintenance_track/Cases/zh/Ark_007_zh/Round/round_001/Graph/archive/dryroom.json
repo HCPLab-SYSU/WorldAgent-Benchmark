@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dryroom",
+  "parent_id": "archive",
+  "name": "干燥室",
+  "description": "账册临时保管与查阅地点，和冷藏室有独立内门",
+  "q": 0,
+  "r": -1,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

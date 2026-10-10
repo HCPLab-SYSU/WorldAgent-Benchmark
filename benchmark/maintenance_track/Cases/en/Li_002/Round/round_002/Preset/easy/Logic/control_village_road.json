@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the village road control state into the control sign; a single write to state.status",
+  "id": "control_village_road",
+  "kind": "logic",
+  "name": "register village road control",
+  "trigger_inputs": {
+    "sign": {
+      "description": "the sign provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$sign",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

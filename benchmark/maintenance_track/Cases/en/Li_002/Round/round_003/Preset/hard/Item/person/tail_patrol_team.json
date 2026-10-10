@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "levee tail patrol team with an independent position and state",
+  "holder": {
+    "id": "watch_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "tail_patrol_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "levee tail patrol team",
+  "properties": {
+    "name": "levee tail patrol team",
+    "role": "levee tail patrol team"
+  },
+  "state": {
+    "status": "standing by"
+  },
+  "type": "item_instance"
+}

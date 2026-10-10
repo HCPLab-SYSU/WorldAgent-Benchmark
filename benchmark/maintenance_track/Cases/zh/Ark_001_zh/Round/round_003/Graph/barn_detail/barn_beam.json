@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "徽章所在横梁位置；发现和拍照并不强制人物攀登。",
+  "id": "barn_beam",
+  "kind": "graph",
+  "name": "谷仓横梁检视位置",
+  "parent_id": "barn_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "beam",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "face_two",
+  "parent_id": "tunnel_rescue_graph",
+  "name": "二号塌体工作面",
+  "description": "经既有绕行侧洞抵达的另一侧作业段",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "adit_bend",
+    "breast_two",
+    "muck_heap_two",
+    "steel_rack",
+    "upper_bench",
+    "invert_arc",
+    "face_two_entry",
+    "two_wall"
+  ]
+}

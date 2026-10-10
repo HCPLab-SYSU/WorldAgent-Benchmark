@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "shared wall and roof of the row of guest-and-cargo rooms; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "build_site",
+    "kind": "second_level_graph"
+  },
+  "id": "roof",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "shared wall and roof of the row of guest-and-cargo rooms",
+  "properties": {
+    "name": "shared wall and roof of the row of guest-and-cargo rooms"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

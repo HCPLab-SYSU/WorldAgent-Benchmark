@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_rock",
+  "parent_id": "north_station",
+  "name": "North Rock",
+  "description": "Steep slope beyond the northern storetrail",
+  "q": 2,
+  "r": -4,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

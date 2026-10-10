@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "lab_entry_lab": {
+      "a_id": "lab_entry",
+      "b_id": "lab",
+      "description": "The examination room can be entered only after passing through the antechamber",
+      "form": "door",
+      "id": "lab_entry_lab",
+      "name": "Examination room inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_hall_lab_entry": {
+      "a_id": "west_hall",
+      "b_id": "lab_entry",
+      "description": "Enter the antechamber along the west gallery",
+      "form": "road",
+      "id": "west_hall_lab_entry",
+      "name": "Examination wing front segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_vestibule_lab_entry": {
+      "a_id": "west_vestibule",
+      "b_id": "lab_entry",
+      "description": "From the main gallery through the west vestibule one can reach the antechamber without entering the interview room",
+      "form": "road",
+      "id": "west_vestibule_lab_entry",
+      "name": "North junction segment of the antechamber",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "rain_archive",
+  "type": "graph_connections"
+}

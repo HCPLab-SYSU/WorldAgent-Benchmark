@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Li_003 案例中的 site 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "site",
+  "kind": "item",
+  "name": "site",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "capacity": {
+      "description": "容量上限",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "status": {
+      "description": "当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "registered_count": {
+      "description": "独立盘点/收治登记快照，不缓存holder占用",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "cycle_advance": {
+      "value_type": "number",
+      "nullable": true,
+      "description": "仅工作面记录当前循环实际进尺（米）；其他场所不适用为null"
+    }
+  },
+  "type": "item_type"
+}

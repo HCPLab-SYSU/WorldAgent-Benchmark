@@ -1,0 +1,67 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_device.json",
+  "description": "Station devices; each instance keeps an independent identity and each semantic state applies only to the objects it fits",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "Station Devices",
+  "properties": {
+    "purpose": {
+      "description": "Fixed duty, original identity or media provenance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "alarm": {
+      "description": "Latest ash-cloud alarm record",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "broadcast_started": {
+      "description": "Whether this summary send has begun; while not yet published it is still sending",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "closed": {
+      "description": "Shutter closed state",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "handover": {
+      "description": "Document custody conclusion of the handover audit",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "inspection": {
+      "description": "Conclusion of the actual inspection or review",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "locked": {
+      "description": "Cabinet door locked state",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "power": {
+      "description": "Mutually exclusive power states: off, on, isolated",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "published": {
+      "description": "Whether the broadcast terminal has sent the summary",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "repair": {
+      "description": "Device repair phase: pending, working or complete",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

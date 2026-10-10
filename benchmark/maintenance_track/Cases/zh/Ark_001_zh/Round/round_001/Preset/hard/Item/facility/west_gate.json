@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "西门货运闸口",
+  "holder": {
+    "id": "west_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "west_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "西门货运闸口",
+  "properties": {
+    "name": "西门货运闸口",
+    "purpose": "货运通行"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

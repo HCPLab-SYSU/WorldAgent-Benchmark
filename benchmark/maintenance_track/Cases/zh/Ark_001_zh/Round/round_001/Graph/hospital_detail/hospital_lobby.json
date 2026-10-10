@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "正门与院内走廊之间的辅助门厅。",
+  "id": "hospital_lobby",
+  "kind": "graph",
+  "name": "医院前门厅",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "lobby",
+  "type": "second_level_graph_meta"
+}

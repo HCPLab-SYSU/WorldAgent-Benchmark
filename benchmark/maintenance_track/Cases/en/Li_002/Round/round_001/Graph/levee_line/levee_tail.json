@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the easternmost patrol segment of the full levee line",
+  "id": "levee_tail",
+  "kind": "graph",
+  "name": "levee tail patrol segment",
+  "parent_id": "levee_line",
+  "q": 6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

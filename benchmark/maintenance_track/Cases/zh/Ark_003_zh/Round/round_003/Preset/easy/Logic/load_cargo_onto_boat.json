@@ -1,0 +1,39 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "load_cargo_onto_boat",
+  "name": "药箱装入避难艇",
+  "description": "通过码头绳吊把同一药箱装入避难艇的干燥货位；不隐含携药者移动或医院验收",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "把药箱交到绳吊旁的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被装入避难艇的药箱"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "承载药箱的避难艇"
+    },
+    "hoist": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际使用的内港码头绳吊"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$boat"
+    }
+  }
+}

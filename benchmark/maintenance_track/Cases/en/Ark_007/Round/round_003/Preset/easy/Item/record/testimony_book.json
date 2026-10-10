@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_testimony.json",
+  "description": "Blank testimony medium in the Reading Room, no statement written yet",
+  "holder": {
+    "id": "reading",
+    "kind": "second_level_graph"
+  },
+  "id": "testimony_book",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Testimony Book",
+  "properties": {
+    "purpose": "Blank testimony medium in the Reading Room, no statement written yet"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": false,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

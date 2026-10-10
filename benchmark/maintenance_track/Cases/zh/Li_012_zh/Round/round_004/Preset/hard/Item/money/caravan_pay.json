@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "caravan_pay",
+  "item_type_id": "money",
+  "name": "首领宴宿与定银钱袋",
+  "description": "首领宴宿与定银钱袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "首领宴宿与定银钱袋"
+  },
+  "state": {
+    "quantity": 46
+  },
+  "holder": {
+    "kind": "item",
+    "id": "caravan_1"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

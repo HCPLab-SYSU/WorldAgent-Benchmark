@@ -1,0 +1,33 @@
+{
+  "connections": {
+    "eastlane_fodder": {
+      "a_id": "east_stable_lane",
+      "b_id": "fodder_shed",
+      "description": "fodder building-material transport road",
+      "form": "road",
+      "id": "eastlane_fodder",
+      "name": "East Stable Lane to Fodder Shed site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_fodder": {
+      "a_id": "well_point",
+      "b_id": "fodder_shed",
+      "description": "road on the north side of the construction site",
+      "form": "road",
+      "id": "well_fodder",
+      "name": "Well Point to Fodder Shed site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "granite_reach_graph",
+  "type": "graph_connections"
+}

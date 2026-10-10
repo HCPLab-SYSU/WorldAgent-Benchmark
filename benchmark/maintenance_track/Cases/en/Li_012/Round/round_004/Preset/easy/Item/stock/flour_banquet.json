@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "thirty portions of banquet flour; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "flour_banquet",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "thirty portions of banquet flour",
+  "properties": {
+    "name": "thirty portions of banquet flour"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 30
+  },
+  "type": "item_instance"
+}

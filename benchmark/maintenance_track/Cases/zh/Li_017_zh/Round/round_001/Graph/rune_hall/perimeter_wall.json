@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "perimeter_wall",
+  "parent_id": "rune_hall",
+  "name": "南院墙",
+  "description": "固定边界，无穿墙道路",
+  "q": 3,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Start North Bridge reinforcement after closure; single-field write to state.work_phase",
+  "id": "start_bridge_reinforcement",
+  "kind": "logic",
+  "name": "Start North Bridge reinforcement after closure",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.work_phase",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": "storm_active"
+  }
+}

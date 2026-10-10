@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "baggage_locker",
+  "parent_id": "train",
+  "name": "私人行李锁柜区",
+  "description": "未授权开柜，不与调查行李室相通",
+  "q": 13,
+  "r": -1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

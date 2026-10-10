@@ -1,0 +1,59 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "document",
+  "name": "通信文件",
+  "description": "原始通信正文和各自的保管核验事实",
+  "asset_path": "Assets/objects/Ark/relay_station_document.json",
+  "properties": {
+    "batch": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "通信所属批次或用途"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该文件的正文或收讯内容"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "封口是否完好且已密封"
+    },
+    "sent": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已发送"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已归档"
+    },
+    "recognized": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已辨认历史身份"
+    },
+    "quarantined": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否隔离"
+    },
+    "verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本次核验是否通过"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

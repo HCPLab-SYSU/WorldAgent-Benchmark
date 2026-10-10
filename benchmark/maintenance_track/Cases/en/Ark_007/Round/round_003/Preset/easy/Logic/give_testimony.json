@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Represents only this witness's actual statement; does not speak for others and does not automatically write the testimony book.",
+  "id": "give_testimony",
+  "kind": "logic",
+  "name": "One witness gives an independent statement",
+  "trigger_inputs": {
+    "account": {
+      "description": "This witness's statement",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "listener": {
+      "description": "Mian, physically present in the Reading Room listening to this statement",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actual speaker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

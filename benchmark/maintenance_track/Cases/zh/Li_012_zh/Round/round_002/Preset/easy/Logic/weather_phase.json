@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "weather_phase",
+  "name": "自然天气阶段自行变化",
+  "description": "自然天气阶段自行变化；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "风势或季节"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际自然阶段"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.phase",
+    "value": "$value"
+  },
+  "asset_path": null
+}

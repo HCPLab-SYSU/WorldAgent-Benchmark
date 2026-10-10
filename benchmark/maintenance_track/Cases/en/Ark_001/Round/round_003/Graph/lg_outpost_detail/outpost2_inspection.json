@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The inspection ground beside the stop-and-check area, not equivalent to a completed inspection.",
+  "id": "outpost2_inspection",
+  "kind": "graph",
+  "name": "Checkpoint inspection side ground",
+  "parent_id": "lg_outpost_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "丹房炼制的聚气丹药，按枚计数",
+  "holder": {
+    "id": "alchemy_room",
+    "kind": "second_level_graph"
+  },
+  "id": "spirit_pill",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "聚气丹",
+  "properties": {
+    "name": "聚气丹"
+  },
+  "state": {
+    "amount": 1,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

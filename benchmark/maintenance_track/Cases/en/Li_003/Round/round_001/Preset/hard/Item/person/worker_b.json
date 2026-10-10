@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "excavation worker B trapped at the Face One collapse face",
+  "holder": {
+    "id": "trapped_pocket",
+    "kind": "second_level_graph"
+  },
+  "id": "worker_b",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Trapped Excavation Worker B",
+  "properties": {
+    "count": 1,
+    "name": "Trapped Excavation Worker B",
+    "role": "person"
+  },
+  "state": {
+    "status": "trapped"
+  },
+  "type": "item_instance"
+}

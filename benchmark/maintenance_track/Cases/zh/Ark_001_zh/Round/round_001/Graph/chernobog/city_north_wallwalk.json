@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "城门设施后方的巡检步道，不代表封城令已解除。",
+  "id": "city_north_wallwalk",
+  "kind": "graph",
+  "name": "北部城墙巡道",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "id": "start_clearance",
+  "kind": "logic",
+  "type": "logic_definition",
+  "name": "开始执行清剿部署",
+  "description": "根据已发布的本轮清剿令实际开始执行；不把下令等同执行，也不代表各战斗已经完成。",
+  "trigger_inputs": {
+    "operation": {
+      "description": "同一清剿行动的实际阶段载体",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "使本次阶段变更成立的已发生来源",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "write": {
+    "path": "state.status",
+    "target_id": "$operation",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "联络处以西的居民街坊。",
+  "id": "lg_west_housing",
+  "kind": "graph",
+  "name": "西侧居民街坊",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

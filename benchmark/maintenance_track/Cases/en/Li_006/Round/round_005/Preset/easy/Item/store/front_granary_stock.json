@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Front-Line Camp Granary; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "front_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "front_granary_stock",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Front-Line Camp Granary",
+  "properties": {
+    "capacity": 1500,
+    "name": "Front-Line Camp Granary"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

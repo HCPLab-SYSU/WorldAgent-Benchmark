@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "In-Place Relic and Wall Carving",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "vestige_type",
+  "kind": "item",
+  "name": "In-Place Relic and Wall Carving",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "actual phase such as undisturbed or arranged",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,384 @@
+{
+  "connections": {
+    "c01": {
+      "a_id": "gate",
+      "b_id": "exam_lobby",
+      "description": "open adjacent-cell footpath",
+      "form": "path",
+      "id": "c01",
+      "name": "Gate Court Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c02": {
+      "a_id": "exam_lobby",
+      "b_id": "west_hall",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c02",
+      "name": "Lobby Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c03": {
+      "a_id": "west_hall",
+      "b_id": "inner_hall",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c03",
+      "name": "West-Inner Hall Link",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c04": {
+      "a_id": "west_hall",
+      "b_id": "judging_desk",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c04",
+      "name": "Judging Desk Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c05": {
+      "a_id": "judging_desk",
+      "b_id": "archive_passage",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c05",
+      "name": "Archive Passage Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c06": {
+      "a_id": "archive_passage",
+      "b_id": "inner_hall",
+      "description": "archive passage back to the Inner Hall",
+      "form": "path",
+      "id": "c06",
+      "name": "Inner Hall Side Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c07": {
+      "a_id": "archive_passage",
+      "b_id": "manual_pavilion",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c07",
+      "name": "Manual Pavilion Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c08": {
+      "a_id": "inner_hall",
+      "b_id": "craft_corridor",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c08",
+      "name": "Craft Corridor West Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c09": {
+      "a_id": "craft_corridor",
+      "b_id": "inscribing_desk",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c09",
+      "name": "Inscribing Desk Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c10": {
+      "a_id": "manual_pavilion",
+      "b_id": "rear_walk",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c10",
+      "name": "Rear Walk West Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c11": {
+      "a_id": "rear_walk",
+      "b_id": "inscribing_desk",
+      "description": "open hall corridor",
+      "form": "path",
+      "id": "c11",
+      "name": "Inscribing Desk Back Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c12": {
+      "a_id": "rear_walk",
+      "b_id": "array_approach",
+      "description": "open footpath",
+      "form": "path",
+      "id": "c12",
+      "name": "Array Approach Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c13": {
+      "a_id": "array_approach",
+      "b_id": "formation_yard",
+      "description": "open footpath",
+      "form": "path",
+      "id": "c13",
+      "name": "Formation Altar Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c14": {
+      "a_id": "inscribing_desk",
+      "b_id": "tool_niche",
+      "description": "workbench side door",
+      "form": "path",
+      "id": "c14",
+      "name": "Tool Niche Branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c15": {
+      "a_id": "craft_corridor",
+      "b_id": "stone_passage",
+      "description": "open corridor",
+      "form": "path",
+      "id": "c15",
+      "name": "Stone Passage Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c16": {
+      "a_id": "stone_passage",
+      "b_id": "elemental_vault",
+      "description": "open vault door",
+      "form": "path",
+      "id": "c16",
+      "name": "Elemental Vault Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c17": {
+      "a_id": "inscribing_desk",
+      "b_id": "elemental_vault",
+      "description": "adjacent vault door",
+      "form": "path",
+      "id": "c17",
+      "name": "Desk-Side Material Port",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c18": {
+      "a_id": "elemental_vault",
+      "b_id": "advanced_vault",
+      "description": "open vault door",
+      "form": "path",
+      "id": "c18",
+      "name": "Vault Interior Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c19": {
+      "a_id": "advanced_vault",
+      "b_id": "clean_corridor",
+      "description": "open side corridor",
+      "form": "path",
+      "id": "c19",
+      "name": "Isolation Annex Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c20": {
+      "a_id": "clean_corridor",
+      "b_id": "isolation_gallery",
+      "description": "open side corridor",
+      "form": "path",
+      "id": "c20",
+      "name": "Isolation Side Corridor Continuous Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c21": {
+      "a_id": "isolation_gallery",
+      "b_id": "seal_room",
+      "description": "open side corridor",
+      "form": "path",
+      "id": "c21",
+      "name": "Purification Room Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c22": {
+      "a_id": "isolation_gallery",
+      "b_id": "ward_west",
+      "description": "open maintenance path",
+      "form": "path",
+      "id": "c22",
+      "name": "West Pillar Branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c23": {
+      "a_id": "ward_west",
+      "b_id": "west_return",
+      "description": "open maintenance path",
+      "form": "path",
+      "id": "c23",
+      "name": "West Pillar Return West Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c24": {
+      "a_id": "west_return",
+      "b_id": "seal_room",
+      "description": "open maintenance path",
+      "form": "path",
+      "id": "c24",
+      "name": "West Pillar Return East Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c25": {
+      "a_id": "seal_room",
+      "b_id": "east_approach",
+      "description": "open maintenance path",
+      "form": "path",
+      "id": "c25",
+      "name": "East Pillar Approach Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c26": {
+      "a_id": "east_approach",
+      "b_id": "ward_east",
+      "description": "open maintenance path",
+      "form": "path",
+      "id": "c26",
+      "name": "East Pillar Branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c27": {
+      "a_id": "inner_hall",
+      "b_id": "side_garden",
+      "description": "open footpath",
+      "form": "path",
+      "id": "c27",
+      "name": "Rest Garden Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c28": {
+      "a_id": "side_garden",
+      "b_id": "wash_court",
+      "description": "open footpath",
+      "form": "path",
+      "id": "c28",
+      "name": "Wash Branch",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "c29": {
+      "a_id": "side_garden",
+      "b_id": "stone_passage",
+      "description": "side path back to the vault area",
+      "form": "path",
+      "id": "c29",
+      "name": "Garden Material Door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "rune_hall_graph",
+  "type": "graph_connections"
+}

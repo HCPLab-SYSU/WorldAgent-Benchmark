@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "money box; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "counter",
+    "kind": "second_level_graph"
+  },
+  "id": "cash_box",
+  "item_type_id": "money",
+  "kind": "item",
+  "name": "money box",
+  "properties": {
+    "name": "money box"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The interior space entered from the freight warehouse front yard, with no additional obtainable supplies.",
+  "id": "west_warehouse_bay",
+  "kind": "graph",
+  "name": "Warehouse interior",
+  "parent_id": "west_gate_detail",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

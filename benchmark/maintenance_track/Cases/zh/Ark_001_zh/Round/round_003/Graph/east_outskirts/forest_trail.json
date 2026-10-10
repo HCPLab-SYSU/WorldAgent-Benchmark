@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "原文农业站东北两公里林间、被频繁踩踏的小路；该文字距离不由局部 q/r 推导。",
+  "id": "forest_trail",
+  "kind": "graph",
+  "name": "农站东北林间小路",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "input:northeast_two_km"
+  ],
+  "terrain": "forest_path",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "车间与检修廊道之间的工具库，不自动创建可用工具。",
+  "id": "industry_tool_store",
+  "kind": "graph",
+  "name": "维修工具库",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

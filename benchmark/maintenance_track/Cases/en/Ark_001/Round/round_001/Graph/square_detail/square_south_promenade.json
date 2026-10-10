@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "South-side walkway of the plaza, with space reserved for walking around the fountain.",
+  "id": "square_south_promenade",
+  "kind": "graph",
+  "name": "South-side walkway of the plaza",
+  "parent_id": "square_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

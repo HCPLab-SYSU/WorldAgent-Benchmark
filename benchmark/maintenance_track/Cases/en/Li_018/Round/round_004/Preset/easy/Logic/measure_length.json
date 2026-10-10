@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Measure the workpiece length; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "measure_length",
+  "kind": "logic",
+  "name": "Measure the workpiece length",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.length",
+    "target_id": "inspection_sheet",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

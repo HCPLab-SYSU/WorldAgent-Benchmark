@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "A record medium for actual observation, judgment, or read/write entry; an unrecorded initial value does not mean the event has not occurred",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "scout_report",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "Reconnaissance report",
+  "properties": {
+    "name": "Reconnaissance report",
+    "purpose": "Report in which the reconnaissance results were actually delivered to the Doctor"
+  },
+  "state": {
+    "text": "Not yet recorded"
+  },
+  "type": "item_instance"
+}

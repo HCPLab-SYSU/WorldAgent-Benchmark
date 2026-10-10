@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Actual Grain Stock or Batch; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "grain",
+  "kind": "item",
+  "name": "Actual Grain Stock or Batch",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "The shi actually held by this identity, not the book amount",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

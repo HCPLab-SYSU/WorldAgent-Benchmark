@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "门口外侧后勤接近空间，不新增出口或病人转移。",
+  "id": "lg_quarantine_service",
+  "kind": "graph",
+  "name": "旧货仓外侧后勤坪",
+  "parent_id": "lg_screen_detail",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

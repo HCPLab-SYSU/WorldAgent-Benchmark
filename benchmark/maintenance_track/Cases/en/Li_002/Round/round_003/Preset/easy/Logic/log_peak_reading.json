@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the peak gauge reading into the water gauge; a single write to state.reading",
+  "id": "log_peak_reading",
+  "kind": "logic",
+  "name": "register peak observation",
+  "trigger_inputs": {
+    "gauge": {
+      "description": "the gauge provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reading": {
+      "description": "the reading provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.reading",
+    "target_id": "$gauge",
+    "target_kind": "item",
+    "value": "$reading"
+  }
+}

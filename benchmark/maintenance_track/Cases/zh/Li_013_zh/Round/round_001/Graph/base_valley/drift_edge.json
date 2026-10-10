@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drift_edge",
+  "parent_id": "base_valley",
+  "name": "风积雪边坡",
+  "description": "风积雪边坡；本有限区域中的真实地块",
+  "q": 0,
+  "r": -1,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/snow.json"
+}

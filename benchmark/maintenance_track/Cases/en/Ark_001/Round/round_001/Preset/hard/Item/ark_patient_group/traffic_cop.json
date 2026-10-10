@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "an independent traffic police officer who tried to intercept the assault squad convoy and was then knocked down",
+  "holder": {
+    "id": "street_junction",
+    "kind": "second_level_graph"
+  },
+  "id": "traffic_cop",
+  "item_type_id": "ark_patient_group",
+  "kind": "item",
+  "name": "intersection traffic police",
+  "properties": {
+    "name": "intersection traffic police",
+    "origin": "on duty at the Central Avenue intersection"
+  },
+  "state": {
+    "admitted": false,
+    "injured": false,
+    "iv_access": false,
+    "posture": "standing"
+  },
+  "type": "item_instance"
+}

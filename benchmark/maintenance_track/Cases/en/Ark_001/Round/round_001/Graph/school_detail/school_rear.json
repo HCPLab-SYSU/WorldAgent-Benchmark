@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The outside of the locked iron gate where the student team arrives via the back alley; talking across the fence with school_rear_inner inside the school and receiving a note does not mean the gate is opened or the students have left school.",
+  "id": "school_rear",
+  "kind": "graph",
+  "name": "Outside the school back door",
+  "parent_id": "school_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "school_rear_gate",
+    "outside"
+  ],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "after both patients have actually arrived and been decontaminated, independently register the admitted count; the snapshot is not a holder-occupancy cache",
+  "id": "admit_aid_room",
+  "kind": "logic",
+  "name": "register first aid room admission snapshot",
+  "trigger_inputs": {
+    "count": {
+      "description": "the actual in-treatment headcount checked this time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "room": {
+      "description": "admission registration site",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.registered_count",
+    "target_id": "$room",
+    "target_kind": "item",
+    "value": "$count"
+  }
+}

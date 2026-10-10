@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "两名失踪学生翻墙前往贫民区的墙边。",
+  "id": "school_wall",
+  "kind": "graph",
+  "name": "校园翻墙位置",
+  "parent_id": "school_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

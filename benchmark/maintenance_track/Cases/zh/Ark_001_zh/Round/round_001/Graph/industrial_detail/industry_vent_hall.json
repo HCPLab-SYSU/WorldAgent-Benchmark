@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "一号机组外围的通风设备空间。",
+  "id": "industry_vent_hall",
+  "kind": "graph",
+  "name": "通风设备间",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

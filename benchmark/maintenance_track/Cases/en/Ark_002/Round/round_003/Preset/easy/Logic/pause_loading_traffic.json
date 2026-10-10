@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "pause_loading_traffic",
+  "name": "Pause Loading Traffic",
+  "description": "The dispatcher pauses loading traffic at the medicine store entrance and records this traffic arrangement separately.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio storing the traffic arrangement"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.traffic_paused",
+    "value": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "asset_path": null,
+  "description": "使当前行驶中的同一车辆实际停车；只改变该车辆行驶状态，不自动移动、堵路或扣押。",
+  "id": "stop_vehicle",
+  "kind": "logic",
+  "name": "使车辆实际停止行驶",
+  "trigger_inputs": {
+    "vehicle": {"description": "实际停车的同一车辆", "nullable": false, "value_type": "item_ref"}
+  },
+  "type": "logic_definition",
+  "write": {"path": "state.moving", "target_id": "$vehicle", "target_kind": "item", "value": false}
+}

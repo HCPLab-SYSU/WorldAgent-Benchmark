@@ -1,0 +1,1008 @@
+{
+  "connections": {
+    "approach_road__north_bypass": {
+      "a_id": "approach_road",
+      "b_id": "north_bypass",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "approach_road__north_bypass",
+      "name": "Approach March Road to City-Outside North Post Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "approach_road__parley_field": {
+      "a_id": "approach_road",
+      "b_id": "parley_field",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "approach_road__parley_field",
+      "name": "Approach March Road to Frontline Parley and Letter-Shooting Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "arrow_store__canal_stair": {
+      "a_id": "arrow_store",
+      "b_id": "canal_stair",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "arrow_store__canal_stair",
+      "name": "Independent Inner-City Arrow Store to Inner-City Canal Bank Stair",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "barricade_corner__back_lane": {
+      "a_id": "barricade_corner",
+      "b_id": "back_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "barricade_corner__back_lane",
+      "name": "Barricade-Held Side Alley to Refusing-Enemy Back Alley",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "barricade_view__barricade_corner": {
+      "a_id": "barricade_view",
+      "b_id": "barricade_corner",
+      "description": "The back side alley may be entered only after barricade.status is broken; the breacher operates at the outside station",
+      "form": "gate",
+      "id": "barricade_view__barricade_corner",
+      "name": "Barricade-Outside Observation and Breaching Station to Barricade-Held Side Alley",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "boat_berth__boat_slip": {
+      "a_id": "boat_berth",
+      "b_id": "boat_slip",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "boat_berth__boat_slip",
+      "name": "Eight-Boat Outer Berth to Boatyard Slip and Torch-Discard Shore",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "boat_slip__outer_river_west": {
+      "a_id": "boat_slip",
+      "b_id": "outer_river_west",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "boat_slip__outer_river_west",
+      "name": "Boatyard Slip and Torch-Discard Shore to Outer River West Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_gate__approach_road": {
+      "a_id": "camp_gate",
+      "b_id": "approach_road",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "camp_gate__approach_road",
+      "name": "Curfew Camp Gate to Approach March Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_granary__staff_desk": {
+      "a_id": "camp_granary",
+      "b_id": "staff_desk",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "camp_granary__staff_desk",
+      "name": "Camp Granary to Army Document Desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_lane__camp_gate": {
+      "a_id": "camp_lane",
+      "b_id": "camp_gate",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "camp_lane__camp_gate",
+      "name": "Central Camp Lane to Curfew Camp Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "city_granary__treasury_front": {
+      "a_id": "city_granary",
+      "b_id": "treasury_front",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "city_granary__treasury_front",
+      "name": "Independent City Granary to Treasury-Front Seal-Inspection Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_camp__camp_lane": {
+      "a_id": "east_camp",
+      "b_id": "camp_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "east_camp__camp_lane",
+      "name": "East Camp Ground to Central Camp Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_end__city_granary": {
+      "a_id": "first_street_end",
+      "b_id": "city_granary",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_end__city_granary",
+      "name": "First Street East End to Independent City Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_end__lane_a": {
+      "a_id": "first_street_end",
+      "b_id": "lane_a",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_end__lane_a",
+      "name": "First Street East End to Alley A Courtyard-Outside Public Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_end__official_lane": {
+      "a_id": "first_street_end",
+      "b_id": "official_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_end__official_lane",
+      "name": "First Street East End to Prefect Office Front Street",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_mid__first_street_end": {
+      "a_id": "first_street_mid",
+      "b_id": "first_street_end",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_mid__first_street_end",
+      "name": "First Street Middle to First Street East End",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_mid__notice_wall": {
+      "a_id": "first_street_mid",
+      "b_id": "notice_wall",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_mid__notice_wall",
+      "name": "First Street Middle to City Center Notice Wall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_west__barricade_view": {
+      "a_id": "first_street_west",
+      "b_id": "barricade_view",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_west__barricade_view",
+      "name": "First Street West Section to Barricade-Outside Observation and Breaching Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "first_street_west__first_street_mid": {
+      "a_id": "first_street_west",
+      "b_id": "first_street_mid",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "first_street_west__first_street_mid",
+      "name": "First Street West Section to First Street Middle",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_yard__first_street_west": {
+      "a_id": "gate_yard",
+      "b_id": "first_street_west",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "gate_yard__first_street_west",
+      "name": "Barbican Alley Mouth to First Street West Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_yard__wall_stair": {
+      "a_id": "gate_yard",
+      "b_id": "wall_stair",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "gate_yard__wall_stair",
+      "name": "Barbican Alley Mouth to Inner Wall-Ascent Stair",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grain_shed__city_granary": {
+      "a_id": "grain_shed",
+      "b_id": "city_granary",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "grain_shed__city_granary",
+      "name": "Inner-City Flat-Sale Grain Shed to Independent City Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "homeward_gather__north_road_out": {
+      "a_id": "homeward_gather",
+      "b_id": "north_road_out",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "homeward_gather__north_road_out",
+      "name": "Homeward Rally Point to Withdrawal North Road Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "infirmary__east_camp": {
+      "a_id": "infirmary",
+      "b_id": "east_camp",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "infirmary__east_camp",
+      "name": "Rear Wounded Camp to East Camp Ground",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_canal__canal_stair": {
+      "a_id": "inner_canal",
+      "b_id": "canal_stair",
+      "description": "Inner-city canal bank stair; no sluice-bypassing path to the outer river",
+      "form": "dock",
+      "id": "inner_canal__canal_stair",
+      "name": "Inner-City Canal Bank to Inner-City Canal Bank Stair",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ladder_a__ladder_b": {
+      "a_id": "ladder_a",
+      "b_id": "ladder_b",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ladder_a__ladder_b",
+      "name": "North Gate Ladder Position 1 to North Gate Ladder Position 2",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ladder_b__north_gate_outer": {
+      "a_id": "ladder_b",
+      "b_id": "north_gate_outer",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ladder_b__north_gate_outer",
+      "name": "North Gate Ladder Position 2 to North Gate Outer Door-Leaf Breach Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ladder_shop__ram_shop": {
+      "a_id": "ladder_shop",
+      "b_id": "ram_shop",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ladder_shop__ram_shop",
+      "name": "Independent Ladder Workshop to Independent Ram Workshop",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_a__home_a": {
+      "a_id": "lane_a",
+      "b_id": "home_a",
+      "description": "Original residents pass freely; Rebel-Suppression personnel require the Courtyard A marker to be posted and must be an approved pacification officer or attendant; other troops may not force entry",
+      "form": "door",
+      "id": "lane_a__home_a",
+      "name": "Alley A Courtyard-Outside Public Entrance to Courtyard A Interior",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_a__lane_b": {
+      "a_id": "lane_a",
+      "b_id": "lane_b",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "lane_a__lane_b",
+      "name": "Alley A Courtyard-Outside Public Entrance to Alley B Courtyard-Outside Public Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_b__home_b": {
+      "a_id": "lane_b",
+      "b_id": "home_b",
+      "description": "Original residents pass freely; Rebel-Suppression personnel require the Courtyard B marker to be posted and must be an approved pacification officer or attendant; the Courtyard A marker cannot substitute",
+      "form": "door",
+      "id": "lane_b__home_b",
+      "name": "Alley B Courtyard-Outside Public Entrance to Courtyard B Interior",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_b__official_lane": {
+      "a_id": "lane_b",
+      "b_id": "official_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "lane_b__official_lane",
+      "name": "Alley B Courtyard-Outside Public Entrance to Prefect Office Front Street",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_camp__camp_lane": {
+      "a_id": "main_camp",
+      "b_id": "camp_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "main_camp__camp_lane",
+      "name": "Central Army Main Camp to Central Camp Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_camp__infirmary": {
+      "a_id": "main_camp",
+      "b_id": "infirmary",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "main_camp__infirmary",
+      "name": "Central Army Main Camp to Rear Wounded Camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_camp__staff_desk": {
+      "a_id": "main_camp",
+      "b_id": "staff_desk",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "main_camp__staff_desk",
+      "name": "Central Army Main Camp to Army Document Desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_camp__west_camp": {
+      "a_id": "main_camp",
+      "b_id": "west_camp",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "main_camp__west_camp",
+      "name": "Central Army Main Camp to West Camp Ground",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "moat_bridge__moat_inner": {
+      "a_id": "moat_bridge",
+      "b_id": "moat_inner",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "moat_bridge__moat_inner",
+      "name": "Moat-Bridge Span to Outer-Moat City-Side Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "moat_inner__ram_lane": {
+      "a_id": "moat_inner",
+      "b_id": "ram_lane",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "moat_inner__ram_lane",
+      "name": "Outer-Moat City-Side Road to Ram Lane and Battering Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "moat_inner__shield_line": {
+      "a_id": "moat_inner",
+      "b_id": "shield_line",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "moat_inner__shield_line",
+      "name": "Outer-Moat City-Side Road to Outer-Moat City-Side Shield Line",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "moat_outer__moat_bridge": {
+      "a_id": "moat_outer",
+      "b_id": "moat_bridge",
+      "description": "Passable only after the outer moat is actually filled and moat_bridge.status is route-complete; engineers work only at the outside station beforehand and cannot cross the moat early",
+      "form": "bridge",
+      "id": "moat_outer__moat_bridge",
+      "name": "Outer-Moat Outside Material-Prep Station to Moat-Bridge Span",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mustering_court__guard_barracks": {
+      "a_id": "mustering_court",
+      "b_id": "guard_barracks",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "mustering_court__guard_barracks",
+      "name": "Parade Ground and City-Defense Handover Platform to Relief Barracks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bypass__homeward_gather": {
+      "a_id": "north_bypass",
+      "b_id": "homeward_gather",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "north_bypass__homeward_gather",
+      "name": "City-Outside North Post Road to Homeward Rally Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bypass__spy_post": {
+      "a_id": "north_bypass",
+      "b_id": "spy_post",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "north_bypass__spy_post",
+      "name": "City-Outside North Post Road to City-Outside Scout Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gate_outer__north_gate_pass": {
+      "a_id": "north_gate_outer",
+      "b_id": "north_gate_pass",
+      "description": "Rebel-Suppression personnel, equipment, and cargo may pass only when the north gate.status is breached; original inner-city personnel do not use this to open the gate for the attackers",
+      "form": "gate",
+      "id": "north_gate_outer__north_gate_pass",
+      "name": "North Gate Outer Door-Leaf Breach Station to North Gate Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gate_pass__gate_yard": {
+      "a_id": "north_gate_pass",
+      "b_id": "gate_yard",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "north_gate_pass__gate_yard",
+      "name": "North Gate Passage to Barbican Alley Mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "notice_wall__grain_shed": {
+      "a_id": "notice_wall",
+      "b_id": "grain_shed",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "notice_wall__grain_shed",
+      "name": "City Center Notice Wall to Inner-City Flat-Sale Grain Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "official_lane__prefect_gate": {
+      "a_id": "official_lane",
+      "b_id": "prefect_gate",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "official_lane__prefect_gate",
+      "name": "Prefect Office Front Street to Prefect Office Front",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outer_river_mid__water_gate_outer": {
+      "a_id": "outer_river_mid",
+      "b_id": "water_gate_outer",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "outer_river_mid__water_gate_outer",
+      "name": "Outer River Middle Reach to Water Gate Outer Below-Sluice",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outer_river_west__outer_river_mid": {
+      "a_id": "outer_river_west",
+      "b_id": "outer_river_mid",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "outer_river_west__outer_river_mid",
+      "name": "Outer River West Reach to Outer River Middle Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "parley_field__moat_outer": {
+      "a_id": "parley_field",
+      "b_id": "moat_outer",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "parley_field__moat_outer",
+      "name": "Frontline Parley and Letter-Shooting Position to Outer-Moat Outside Material-Prep Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "parley_field__wall_parapet": {
+      "a_id": "parley_field",
+      "b_id": "wall_parapet",
+      "description": "Public letter-firing field: only the letter arrow and its bound document may be shot from the frontline to the wall top; it is not a passage for personnel, boats, equipment, or other cargo",
+      "form": "projectile",
+      "id": "parley_field__wall_parapet",
+      "name": "Frontline Parley and Letter-Shooting Position to Wall-Top Letter-Receiving and Defense Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "prefect_gate__mustering_court": {
+      "a_id": "prefect_gate",
+      "b_id": "mustering_court",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "prefect_gate__mustering_court",
+      "name": "Prefect Office Front to Parade Ground and City-Defense Handover Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ram_lane__ladder_a": {
+      "a_id": "ram_lane",
+      "b_id": "ladder_a",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ram_lane__ladder_a",
+      "name": "Ram Lane and Battering Station to North Gate Ladder Position 1",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ram_lane__north_gate_outer": {
+      "a_id": "ram_lane",
+      "b_id": "north_gate_outer",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ram_lane__north_gate_outer",
+      "name": "Ram Lane and Battering Station to North Gate Outer Door-Leaf Breach Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ram_shop__camp_gate": {
+      "a_id": "ram_shop",
+      "b_id": "camp_gate",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ram_shop__camp_gate",
+      "name": "Independent Ram Workshop to Curfew Camp Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ram_shop__workshop_yard": {
+      "a_id": "ram_shop",
+      "b_id": "workshop_yard",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "ram_shop__workshop_yard",
+      "name": "Independent Ram Workshop to Workshop-Outside Material Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "retreat_bay__retreat_reach": {
+      "a_id": "retreat_bay",
+      "b_id": "retreat_reach",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "retreat_bay__retreat_reach",
+      "name": "Outer Retreat Bay to Outer Return Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "retreat_reach__outer_river_mid": {
+      "a_id": "retreat_reach",
+      "b_id": "outer_river_mid",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "retreat_reach__outer_river_mid",
+      "name": "Outer Return Reach to Outer River Middle Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shield_line__ladder_c": {
+      "a_id": "shield_line",
+      "b_id": "ladder_c",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "shield_line__ladder_c",
+      "name": "Outer-Moat City-Side Shield Line to North Gate Ladder Position 3",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shore_path__boat_slip": {
+      "a_id": "shore_path",
+      "b_id": "boat_slip",
+      "description": "Only loading or unloading and boarding at the boatyard shore; a shore person may work at the same-cell boatyard shore but cannot enter the outer river unassisted",
+      "form": "dock",
+      "id": "shore_path__boat_slip",
+      "name": "Boatyard-Outside Land Bank Path to Boatyard Slip and Torch-Discard Shore",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shore_path__watch_path": {
+      "a_id": "shore_path",
+      "b_id": "watch_path",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "shore_path__watch_path",
+      "name": "Boatyard-Outside Land Bank Path to Sluice-Watch Platform Ascent Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "spy_post__trebuchet_position": {
+      "a_id": "spy_post",
+      "b_id": "trebuchet_position",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "spy_post__trebuchet_position",
+      "name": "City-Outside Scout Post to Trebuchet Deployment Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "staff_desk__ladder_shop": {
+      "a_id": "staff_desk",
+      "b_id": "ladder_shop",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "staff_desk__ladder_shop",
+      "name": "Army Document Desk to Independent Ladder Workshop",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "supply_entry__camp_granary": {
+      "a_id": "supply_entry",
+      "b_id": "camp_granary",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "supply_entry__camp_granary",
+      "name": "Grain and Forage Supply Entrance to Camp Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "treasury_front__mustering_court": {
+      "a_id": "treasury_front",
+      "b_id": "mustering_court",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "treasury_front__mustering_court",
+      "name": "Treasury-Front Seal-Inspection Station to Parade Ground and City-Defense Handover Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "treasury_front__treasury_inside": {
+      "a_id": "treasury_front",
+      "b_id": "treasury_inside",
+      "description": "While the treasury is sealed, carrying property across this door is forbidden; only in-place inspection that does not change stock and the unsealing procedure after seal inspection are allowed",
+      "form": "door",
+      "id": "treasury_front__treasury_inside",
+      "name": "Treasury-Front Seal-Inspection Station to Treasury Inner Vault",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trebuchet_position__moat_outer": {
+      "a_id": "trebuchet_position",
+      "b_id": "moat_outer",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "trebuchet_position__moat_outer",
+      "name": "Trebuchet Deployment Position to Outer-Moat Outside Material-Prep Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_stair__arrow_store": {
+      "a_id": "wall_stair",
+      "b_id": "arrow_store",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "wall_stair__arrow_store",
+      "name": "Inner Wall-Ascent Stair to Independent Inner-City Arrow Store",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_stair__wall_parapet": {
+      "a_id": "wall_stair",
+      "b_id": "wall_parapet",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "wall_stair__wall_parapet",
+      "name": "Inner Wall-Ascent Stair to Wall-Top Letter-Receiving and Defense Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watch_path__watchtower_sluce": {
+      "a_id": "watch_path",
+      "b_id": "watchtower_sluce",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "watch_path__watchtower_sluce",
+      "name": "Sluice-Watch Platform Ascent Path to Land Sluice-Watch Tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "water_gate_inner__inner_canal": {
+      "a_id": "water_gate_inner",
+      "b_id": "inner_canal",
+      "description": "Inner-city defender canal passage; must not be used as an attacker entrance while the water gate is unbreached",
+      "form": "water",
+      "id": "water_gate_inner__inner_canal",
+      "name": "Water Gate Inner City Canal to Inner-City Canal Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "water_gate_outer__retreat_bay": {
+      "a_id": "water_gate_outer",
+      "b_id": "retreat_bay",
+      "description": "Only manned fleets and their accompanying holder descendants may navigate; ordinary land people and teams cannot cross water cells unassisted",
+      "form": "water",
+      "id": "water_gate_outer__retreat_bay",
+      "name": "Water Gate Outer Below-Sluice to Outer Retreat Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "water_gate_outer__water_gate_inner": {
+      "a_id": "water_gate_outer",
+      "b_id": "water_gate_inner",
+      "description": "Even with the iron sluice suspended, attackers, fleets, and cargo may not enter while the water gate is unbreached, and certainly may not cross when the iron sluice is dropped",
+      "form": "gate",
+      "id": "water_gate_outer__water_gate_inner",
+      "name": "Water Gate Outer Below-Sluice to Water Gate Inner City Canal",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_camp__camp_pasture": {
+      "a_id": "west_camp",
+      "b_id": "camp_pasture",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "west_camp__camp_pasture",
+      "name": "West Camp Ground to Camp Rear Pasture",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wood_yard__moat_outer": {
+      "a_id": "wood_yard",
+      "b_id": "moat_outer",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "wood_yard__moat_outer",
+      "name": "Bridge-Timber Yard to Outer-Moat Outside Material-Prep Station",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wood_yard__shore_path": {
+      "a_id": "wood_yard",
+      "b_id": "shore_path",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "wood_yard__shore_path",
+      "name": "Bridge-Timber Yard to Boatyard-Outside Land Bank Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "workshop_yard__wood_yard": {
+      "a_id": "workshop_yard",
+      "b_id": "wood_yard",
+      "description": "Publicly adjacent passage; each subject crosses at most one edge per Step",
+      "form": "road",
+      "id": "workshop_yard__wood_yard",
+      "name": "Workshop-Outside Material Path to Bridge-Timber Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "siege_city_graph",
+  "type": "graph_connections"
+}

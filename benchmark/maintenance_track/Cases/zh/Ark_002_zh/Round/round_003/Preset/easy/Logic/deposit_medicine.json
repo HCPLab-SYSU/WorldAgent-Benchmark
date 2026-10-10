@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "deposit_medicine",
+  "name": "药品交柜",
+  "description": "持药人员将一批药品交入一个冷柜或诊所药柜；只改变药品的直接持有者，不包含人员移动或药品验收。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "交入柜子的药品批次"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收该批药品的柜子"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$cabinet"
+    }
+  }
+}

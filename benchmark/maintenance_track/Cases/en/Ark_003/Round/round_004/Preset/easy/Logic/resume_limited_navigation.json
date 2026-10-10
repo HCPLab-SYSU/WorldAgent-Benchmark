@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Change the harbor state to limited navigation; does not open any gate",
+  "id": "resume_limited_navigation",
+  "kind": "logic",
+  "name": "Limited navigation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Harbor radio terminal",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.navigation",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "limited"
+  }
+}

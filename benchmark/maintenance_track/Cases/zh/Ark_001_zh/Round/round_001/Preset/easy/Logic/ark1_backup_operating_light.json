@@ -1,0 +1,15 @@
+{
+  "description": "院内备用电源点亮手术无影灯，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_backup_operating_light",
+  "kind": "logic",
+  "name": "院内备用电源点亮手术无影灯",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_operating_lamp",
+    "target_kind": "item",
+    "value": "lit_on_local_backup"
+  },
+  "asset_path": null
+}

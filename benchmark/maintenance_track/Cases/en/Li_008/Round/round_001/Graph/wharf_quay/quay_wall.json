@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "actual space cell of the Impassable Quay Stone Wall",
+  "id": "quay_wall",
+  "kind": "graph",
+  "name": "Impassable Quay Stone Wall",
+  "parent_id": "wharf_quay",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

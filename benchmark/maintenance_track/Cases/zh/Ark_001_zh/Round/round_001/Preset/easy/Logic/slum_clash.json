@@ -1,0 +1,28 @@
+{
+  "description": "聚集感染者与维持秩序军警实际发生肢体冲突。",
+  "id": "slum_clash",
+  "kind": "logic",
+  "name": "贫民区肢体冲突",
+  "trigger_inputs": {
+    "crowd": {
+      "description": "实际发生冲突的聚集感染者群体",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "police": {
+      "description": "前来维持秩序的军警群体",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "slum",
+    "target_kind": "second_level_graph",
+    "value": [
+      "violent_clashes"
+    ]
+  },
+  "asset_path": null
+}

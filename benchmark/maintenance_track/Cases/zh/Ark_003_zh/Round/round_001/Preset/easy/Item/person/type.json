@@ -1,0 +1,39 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "港口人员",
+  "description": "独立人员身份、腕带、病历与登船登记；允许由艇承载",
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    },
+    "wristband": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "个人腕带标识"
+    },
+    "medical_record": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "个人病历身份标识"
+    }
+  },
+  "state": {
+    "registered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "登船信息是否已登记"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "boat"
+    ]
+  }
+}

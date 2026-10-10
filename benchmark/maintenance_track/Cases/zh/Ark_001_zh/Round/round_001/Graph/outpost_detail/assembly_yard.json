@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "干员完成编组与分别出发的位置。",
+  "id": "assembly_yard",
+  "kind": "graph",
+  "name": "前哨编组区",
+  "parent_id": "outpost_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "assembly",
+  "type": "second_level_graph_meta"
+}

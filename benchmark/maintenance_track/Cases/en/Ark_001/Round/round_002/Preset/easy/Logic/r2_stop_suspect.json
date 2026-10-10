@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The patrol officer at the north entrance actually stops a suspected individual currently trying to sneak in, marking them as intercepted and pending screening; this does not automatically change other people or the handover location.",
+  "id": "r2_stop_suspect",
+  "kind": "logic",
+  "name": "Checkpoint intercepts suspected individual",
+  "trigger_inputs": {
+    "patient": {
+      "description": "The person stopped this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "The patrol officer conducting the check",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "post": {
+      "description": "An already operational checkpoint",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "held_for_screening"
+  }
+}

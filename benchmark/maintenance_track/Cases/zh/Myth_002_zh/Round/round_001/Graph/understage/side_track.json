@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_track",
+  "parent_id": "understage",
+  "name": "侧送轨道段",
+  "description": "后滚台共用首段向前台侧口转出的水平支线，旁留人员安全带；不通货梯或库区",
+  "q": -1,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "front_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

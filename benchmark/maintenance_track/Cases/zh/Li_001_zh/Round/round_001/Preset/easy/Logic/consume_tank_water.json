@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "consume_tank_water",
+  "name": "计量消耗水箱水",
+  "description": "一条水枪实际使用一批水后扣减水箱余量；共享水箱的不同批次必须分别提交",
+  "asset_path": null,
+  "trigger_inputs": {
+    "tank": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际供水的水箱"
+    },
+    "hose": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次用水水枪"
+    },
+    "used": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次实际消耗的桶数"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "扣除此批后的实际余量"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$tank",
+    "path": "state.remaining",
+    "value": "$remaining"
+  }
+}

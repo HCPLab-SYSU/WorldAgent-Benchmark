@@ -1,0 +1,13 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "place_in_compartment",
+  "name": "在柜内独立格位放妥文献",
+  "description": "在同场柜内将已经交入的这一件文献放妥在指定格位，记录其实际格位；不把柜格字段代替真实入柜，不移动其他文献。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际放置者"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "已经在该柜内的文献"},
+    "cabinet": {"value_type": "item_ref", "nullable": false, "description": "同场的实际档案柜"},
+    "compartment": {"value_type": "string", "nullable": false, "description": "该柜中的实际独立格位"}
+  },
+  "write": {"target_kind": "item", "target_id": "$target", "path": "state.compartment", "value": "$compartment"}
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lava_edge",
+  "parent_id": "station",
+  "name": "东侧熔岩断坎",
+  "description": "园区外的断坎，不可进入",
+  "q": 3,
+  "r": 1,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_ash",
+  "name": "现场观察并确认灰云现象",
+  "description": "观察者在现场确认本次灰云现象，仅留下观察与结论的触发，不写警报记录、不自动传达消息，也不代替下一次观察。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "本次实际观察者"},
+    "finding": {"value_type": "string", "nullable": false, "description": "本次观察实际确认的现象"}
+  },
+  "write": null
+}

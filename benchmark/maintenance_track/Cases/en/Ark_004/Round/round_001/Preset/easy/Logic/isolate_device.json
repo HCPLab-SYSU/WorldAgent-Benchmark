@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor cuts power to a device or aerial, only marking that object as isolated from power.",
+  "id": "isolate_device",
+  "kind": "logic",
+  "name": "Isolate Device Power",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.isolated",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

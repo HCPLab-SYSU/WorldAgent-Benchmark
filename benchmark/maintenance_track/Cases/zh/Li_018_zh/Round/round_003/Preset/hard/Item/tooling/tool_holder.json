@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "机床区工装台的刀柄，初未装夹、未找正",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lathe_bay"
+  },
+  "id": "tool_holder",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "刀柄",
+  "properties": {
+    "name": "刀柄"
+  },
+  "state": {
+    "life": 0,
+    "mounted": false,
+    "aligned": false
+  },
+  "type": "item_instance"
+}

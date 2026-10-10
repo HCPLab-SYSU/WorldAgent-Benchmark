@@ -1,0 +1,1008 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "siege_city_graph",
+  "connections": {
+    "main_camp__camp_lane": {
+      "id": "main_camp__camp_lane",
+      "a_id": "main_camp",
+      "b_id": "camp_lane",
+      "form": "road",
+      "name": "中军大营至中军营道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_lane__camp_gate": {
+      "id": "camp_lane__camp_gate",
+      "a_id": "camp_lane",
+      "b_id": "camp_gate",
+      "form": "road",
+      "name": "中军营道至戒严营门",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_gate__approach_road": {
+      "id": "camp_gate__approach_road",
+      "a_id": "camp_gate",
+      "b_id": "approach_road",
+      "form": "road",
+      "name": "戒严营门至阵前进军道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "approach_road__parley_field": {
+      "id": "approach_road__parley_field",
+      "a_id": "approach_road",
+      "b_id": "parley_field",
+      "form": "road",
+      "name": "阵前进军道至阵前交涉射书位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "parley_field__moat_outer": {
+      "id": "parley_field__moat_outer",
+      "a_id": "parley_field",
+      "b_id": "moat_outer",
+      "form": "road",
+      "name": "阵前交涉射书位至外壕外侧备料工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "moat_bridge__moat_inner": {
+      "id": "moat_bridge__moat_inner",
+      "a_id": "moat_bridge",
+      "b_id": "moat_inner",
+      "form": "road",
+      "name": "壕桥跨壕段至外壕城侧道路",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "moat_inner__ram_lane": {
+      "id": "moat_inner__ram_lane",
+      "a_id": "moat_inner",
+      "b_id": "ram_lane",
+      "form": "road",
+      "name": "外壕城侧道路至冲车道及撞击工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ram_lane__north_gate_outer": {
+      "id": "ram_lane__north_gate_outer",
+      "a_id": "ram_lane",
+      "b_id": "north_gate_outer",
+      "form": "road",
+      "name": "冲车道及撞击工位至北门外门扇破口工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gate_pass__gate_yard": {
+      "id": "north_gate_pass__gate_yard",
+      "a_id": "north_gate_pass",
+      "b_id": "gate_yard",
+      "form": "road",
+      "name": "北门门道至瓮城巷口",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_yard__first_street_west": {
+      "id": "gate_yard__first_street_west",
+      "a_id": "gate_yard",
+      "b_id": "first_street_west",
+      "form": "road",
+      "name": "瓮城巷口至头街西段",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_west__first_street_mid": {
+      "id": "first_street_west__first_street_mid",
+      "a_id": "first_street_west",
+      "b_id": "first_street_mid",
+      "form": "road",
+      "name": "头街西段至头街中段",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_mid__first_street_end": {
+      "id": "first_street_mid__first_street_end",
+      "a_id": "first_street_mid",
+      "b_id": "first_street_end",
+      "form": "road",
+      "name": "头街中段至头街末段",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_end__official_lane": {
+      "id": "first_street_end__official_lane",
+      "a_id": "first_street_end",
+      "b_id": "official_lane",
+      "form": "road",
+      "name": "头街末段至府衙前街",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "official_lane__prefect_gate": {
+      "id": "official_lane__prefect_gate",
+      "a_id": "official_lane",
+      "b_id": "prefect_gate",
+      "form": "road",
+      "name": "府衙前街至府衙门前",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "prefect_gate__mustering_court": {
+      "id": "prefect_gate__mustering_court",
+      "a_id": "prefect_gate",
+      "b_id": "mustering_court",
+      "form": "road",
+      "name": "府衙门前至校场及城防交接台",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "mustering_court__guard_barracks": {
+      "id": "mustering_court__guard_barracks",
+      "a_id": "mustering_court",
+      "b_id": "guard_barracks",
+      "form": "road",
+      "name": "校场及城防交接台至接防营房",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "supply_entry__camp_granary": {
+      "id": "supply_entry__camp_granary",
+      "a_id": "supply_entry",
+      "b_id": "camp_granary",
+      "form": "road",
+      "name": "粮草补给入口至营粮仓",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_granary__staff_desk": {
+      "id": "camp_granary__staff_desk",
+      "a_id": "camp_granary",
+      "b_id": "staff_desk",
+      "form": "road",
+      "name": "营粮仓至军中文书案",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "staff_desk__ladder_shop": {
+      "id": "staff_desk__ladder_shop",
+      "a_id": "staff_desk",
+      "b_id": "ladder_shop",
+      "form": "road",
+      "name": "军中文书案至独立造梯坊",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ladder_shop__ram_shop": {
+      "id": "ladder_shop__ram_shop",
+      "a_id": "ladder_shop",
+      "b_id": "ram_shop",
+      "form": "road",
+      "name": "独立造梯坊至独立造车坊",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ram_shop__workshop_yard": {
+      "id": "ram_shop__workshop_yard",
+      "a_id": "ram_shop",
+      "b_id": "workshop_yard",
+      "form": "road",
+      "name": "独立造车坊至工坊外料道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "workshop_yard__wood_yard": {
+      "id": "workshop_yard__wood_yard",
+      "a_id": "workshop_yard",
+      "b_id": "wood_yard",
+      "form": "road",
+      "name": "工坊外料道至桥料木场",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_camp__staff_desk": {
+      "id": "main_camp__staff_desk",
+      "a_id": "main_camp",
+      "b_id": "staff_desk",
+      "form": "road",
+      "name": "中军大营至军中文书案",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_camp__west_camp": {
+      "id": "main_camp__west_camp",
+      "a_id": "main_camp",
+      "b_id": "west_camp",
+      "form": "road",
+      "name": "中军大营至西营营盘",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "main_camp__infirmary": {
+      "id": "main_camp__infirmary",
+      "a_id": "main_camp",
+      "b_id": "infirmary",
+      "form": "road",
+      "name": "中军大营至后方伤兵营",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "infirmary__east_camp": {
+      "id": "infirmary__east_camp",
+      "a_id": "infirmary",
+      "b_id": "east_camp",
+      "form": "road",
+      "name": "后方伤兵营至东营营盘",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_camp__camp_lane": {
+      "id": "east_camp__camp_lane",
+      "a_id": "east_camp",
+      "b_id": "camp_lane",
+      "form": "road",
+      "name": "东营营盘至中军营道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_camp__camp_pasture": {
+      "id": "west_camp__camp_pasture",
+      "a_id": "west_camp",
+      "b_id": "camp_pasture",
+      "form": "road",
+      "name": "西营营盘至营后牧地",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "approach_road__north_bypass": {
+      "id": "approach_road__north_bypass",
+      "a_id": "approach_road",
+      "b_id": "north_bypass",
+      "form": "road",
+      "name": "阵前进军道至城外北侧驿道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_bypass__homeward_gather": {
+      "id": "north_bypass__homeward_gather",
+      "a_id": "north_bypass",
+      "b_id": "homeward_gather",
+      "form": "road",
+      "name": "城外北侧驿道至愿归集合处",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "homeward_gather__north_road_out": {
+      "id": "homeward_gather__north_road_out",
+      "a_id": "homeward_gather",
+      "b_id": "north_road_out",
+      "form": "road",
+      "name": "愿归集合处至班师北路出口",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_bypass__spy_post": {
+      "id": "north_bypass__spy_post",
+      "a_id": "north_bypass",
+      "b_id": "spy_post",
+      "form": "road",
+      "name": "城外北侧驿道至城外哨探位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "spy_post__trebuchet_position": {
+      "id": "spy_post__trebuchet_position",
+      "a_id": "spy_post",
+      "b_id": "trebuchet_position",
+      "form": "road",
+      "name": "城外哨探位至投石机部署位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "trebuchet_position__moat_outer": {
+      "id": "trebuchet_position__moat_outer",
+      "a_id": "trebuchet_position",
+      "b_id": "moat_outer",
+      "form": "road",
+      "name": "投石机部署位至外壕外侧备料工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wood_yard__moat_outer": {
+      "id": "wood_yard__moat_outer",
+      "a_id": "wood_yard",
+      "b_id": "moat_outer",
+      "form": "road",
+      "name": "桥料木场至外壕外侧备料工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ram_shop__camp_gate": {
+      "id": "ram_shop__camp_gate",
+      "a_id": "ram_shop",
+      "b_id": "camp_gate",
+      "form": "road",
+      "name": "独立造车坊至戒严营门",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "moat_inner__shield_line": {
+      "id": "moat_inner__shield_line",
+      "a_id": "moat_inner",
+      "b_id": "shield_line",
+      "form": "road",
+      "name": "外壕城侧道路至外壕城侧盾阵",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shield_line__ladder_c": {
+      "id": "shield_line__ladder_c",
+      "a_id": "shield_line",
+      "b_id": "ladder_c",
+      "form": "road",
+      "name": "外壕城侧盾阵至北门三号梯位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ram_lane__ladder_a": {
+      "id": "ram_lane__ladder_a",
+      "a_id": "ram_lane",
+      "b_id": "ladder_a",
+      "form": "road",
+      "name": "冲车道及撞击工位至北门一号梯位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ladder_a__ladder_b": {
+      "id": "ladder_a__ladder_b",
+      "a_id": "ladder_a",
+      "b_id": "ladder_b",
+      "form": "road",
+      "name": "北门一号梯位至北门二号梯位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ladder_b__north_gate_outer": {
+      "id": "ladder_b__north_gate_outer",
+      "a_id": "ladder_b",
+      "b_id": "north_gate_outer",
+      "form": "road",
+      "name": "北门二号梯位至北门外门扇破口工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_yard__wall_stair": {
+      "id": "gate_yard__wall_stair",
+      "a_id": "gate_yard",
+      "b_id": "wall_stair",
+      "form": "road",
+      "name": "瓮城巷口至内侧登城阶",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wall_stair__wall_parapet": {
+      "id": "wall_stair__wall_parapet",
+      "a_id": "wall_stair",
+      "b_id": "wall_parapet",
+      "form": "road",
+      "name": "内侧登城阶至城头接书及守御位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wall_stair__arrow_store": {
+      "id": "wall_stair__arrow_store",
+      "a_id": "wall_stair",
+      "b_id": "arrow_store",
+      "form": "road",
+      "name": "内侧登城阶至独立内城箭库",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "arrow_store__canal_stair": {
+      "id": "arrow_store__canal_stair",
+      "a_id": "arrow_store",
+      "b_id": "canal_stair",
+      "form": "road",
+      "name": "独立内城箭库至内城渠岸阶",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_mid__notice_wall": {
+      "id": "first_street_mid__notice_wall",
+      "a_id": "first_street_mid",
+      "b_id": "notice_wall",
+      "form": "road",
+      "name": "头街中段至城中告示墙",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "notice_wall__grain_shed": {
+      "id": "notice_wall__grain_shed",
+      "a_id": "notice_wall",
+      "b_id": "grain_shed",
+      "form": "road",
+      "name": "城中告示墙至城内平粜粮棚",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grain_shed__city_granary": {
+      "id": "grain_shed__city_granary",
+      "a_id": "grain_shed",
+      "b_id": "city_granary",
+      "form": "road",
+      "name": "城内平粜粮棚至独立城粮仓",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "city_granary__treasury_front": {
+      "id": "city_granary__treasury_front",
+      "a_id": "city_granary",
+      "b_id": "treasury_front",
+      "form": "road",
+      "name": "独立城粮仓至府库门前封验工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "treasury_front__mustering_court": {
+      "id": "treasury_front__mustering_court",
+      "a_id": "treasury_front",
+      "b_id": "mustering_court",
+      "form": "road",
+      "name": "府库门前封验工位至校场及城防交接台",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_end__city_granary": {
+      "id": "first_street_end__city_granary",
+      "a_id": "first_street_end",
+      "b_id": "city_granary",
+      "form": "road",
+      "name": "头街末段至独立城粮仓",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_end__lane_a": {
+      "id": "first_street_end__lane_a",
+      "a_id": "first_street_end",
+      "b_id": "lane_a",
+      "form": "road",
+      "name": "头街末段至甲巷院外公共入口",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_a__lane_b": {
+      "id": "lane_a__lane_b",
+      "a_id": "lane_a",
+      "b_id": "lane_b",
+      "form": "road",
+      "name": "甲巷院外公共入口至乙巷院外公共入口",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_b__official_lane": {
+      "id": "lane_b__official_lane",
+      "a_id": "lane_b",
+      "b_id": "official_lane",
+      "form": "road",
+      "name": "乙巷院外公共入口至府衙前街",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "first_street_west__barricade_view": {
+      "id": "first_street_west__barricade_view",
+      "a_id": "first_street_west",
+      "b_id": "barricade_view",
+      "form": "road",
+      "name": "头街西段至街垒外观察与拆破工位",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "barricade_corner__back_lane": {
+      "id": "barricade_corner__back_lane",
+      "a_id": "barricade_corner",
+      "b_id": "back_lane",
+      "form": "road",
+      "name": "街垒占据支巷至拒降残敌后巷",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wood_yard__shore_path": {
+      "id": "wood_yard__shore_path",
+      "a_id": "wood_yard",
+      "b_id": "shore_path",
+      "form": "road",
+      "name": "桥料木场至坞外陆上岸道",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shore_path__watch_path": {
+      "id": "shore_path__watch_path",
+      "a_id": "shore_path",
+      "b_id": "watch_path",
+      "form": "road",
+      "name": "坞外陆上岸道至观闸登台路",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "watch_path__watchtower_sluce": {
+      "id": "watch_path__watchtower_sluce",
+      "a_id": "watch_path",
+      "b_id": "watchtower_sluce",
+      "form": "road",
+      "name": "观闸登台路至陆上观闸高台",
+      "description": "公开邻接通道；每Step每主体最多跨一边",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "moat_outer__moat_bridge": {
+      "id": "moat_outer__moat_bridge",
+      "a_id": "moat_outer",
+      "b_id": "moat_bridge",
+      "form": "bridge",
+      "name": "外壕外侧备料工位至壕桥跨壕段",
+      "description": "仅外壕实际填平且壕桥.status为通路已成后可走；工兵此前只在外侧工位施工，不能提前过壕",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gate_outer__north_gate_pass": {
+      "id": "north_gate_outer__north_gate_pass",
+      "a_id": "north_gate_outer",
+      "b_id": "north_gate_pass",
+      "form": "gate",
+      "name": "北门外门扇破口工位至北门门道",
+      "description": "平叛人物、器械与载荷仅当北门.status为破开时可通过；原内城人员不借此替攻方开门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "barricade_view__barricade_corner": {
+      "id": "barricade_view__barricade_corner",
+      "a_id": "barricade_view",
+      "b_id": "barricade_corner",
+      "form": "gate",
+      "name": "街垒外观察与拆破工位至街垒占据支巷",
+      "description": "街垒.status为已破后才可进入其后支巷；拆破者在外侧工位操作",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_a__home_a": {
+      "id": "lane_a__home_a",
+      "a_id": "lane_a",
+      "b_id": "home_a",
+      "form": "door",
+      "name": "甲巷院外公共入口至甲居民院内",
+      "description": "原居民正常通行；平叛人员须甲院标已贴且是获准安民吏/随员，其他军队不得强闯",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lane_b__home_b": {
+      "id": "lane_b__home_b",
+      "a_id": "lane_b",
+      "b_id": "home_b",
+      "form": "door",
+      "name": "乙巷院外公共入口至乙居民院内",
+      "description": "原居民正常通行；平叛人员须乙院标已贴且是获准安民吏/随员，不能用甲院标替代",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "treasury_front__treasury_inside": {
+      "id": "treasury_front__treasury_inside",
+      "a_id": "treasury_front",
+      "b_id": "treasury_inside",
+      "form": "door",
+      "name": "府库门前封验工位至府库内库藏",
+      "description": "府库封禁时禁止携财物跨此门；只允许不改库存的原地点验与已验封后的启封工序",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "boat_berth__boat_slip": {
+      "id": "boat_berth__boat_slip",
+      "a_id": "boat_berth",
+      "b_id": "boat_slip",
+      "form": "water",
+      "name": "八船外泊位至船坞水泊及弃火把岸",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "boat_slip__outer_river_west": {
+      "id": "boat_slip__outer_river_west",
+      "a_id": "boat_slip",
+      "b_id": "outer_river_west",
+      "form": "water",
+      "name": "船坞水泊及弃火把岸至外河西航段",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_river_west__outer_river_mid": {
+      "id": "outer_river_west__outer_river_mid",
+      "a_id": "outer_river_west",
+      "b_id": "outer_river_mid",
+      "form": "water",
+      "name": "外河西航段至外河中航段",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outer_river_mid__water_gate_outer": {
+      "id": "outer_river_mid__water_gate_outer",
+      "a_id": "outer_river_mid",
+      "b_id": "water_gate_outer",
+      "form": "water",
+      "name": "外河中航段至水门外侧闸下",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "water_gate_outer__retreat_bay": {
+      "id": "water_gate_outer__retreat_bay",
+      "a_id": "water_gate_outer",
+      "b_id": "retreat_bay",
+      "form": "water",
+      "name": "水门外侧闸下至外侧回撤湾",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "retreat_bay__retreat_reach": {
+      "id": "retreat_bay__retreat_reach",
+      "a_id": "retreat_bay",
+      "b_id": "retreat_reach",
+      "form": "water",
+      "name": "外侧回撤湾至外侧回航段",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "retreat_reach__outer_river_mid": {
+      "id": "retreat_reach__outer_river_mid",
+      "a_id": "retreat_reach",
+      "b_id": "outer_river_mid",
+      "form": "water",
+      "name": "外侧回航段至外河中航段",
+      "description": "仅有人驾驶的船队及随船holder后代可航行；普通陆上人、队不可裸走水格",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shore_path__boat_slip": {
+      "id": "shore_path__boat_slip",
+      "a_id": "shore_path",
+      "b_id": "boat_slip",
+      "form": "dock",
+      "name": "坞外陆上岸道至船坞水泊及弃火把岸",
+      "description": "仅坞岸装卸或上下船作业；岸上人可在同格坞岸作业，不能由此裸身进入外河",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "water_gate_outer__water_gate_inner": {
+      "id": "water_gate_outer__water_gate_inner",
+      "a_id": "water_gate_outer",
+      "b_id": "water_gate_inner",
+      "form": "gate",
+      "name": "水门外侧闸下至水门内侧城渠",
+      "description": "即便铁闸悬启，水门未破时攻方人员、船队及载荷也不得进入；铁闸落闸更不得穿越",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "water_gate_inner__inner_canal": {
+      "id": "water_gate_inner__inner_canal",
+      "a_id": "water_gate_inner",
+      "b_id": "inner_canal",
+      "form": "water",
+      "name": "水门内侧城渠至内城水渠沿岸",
+      "description": "内城守方的渠内通行；不得当作未破水门的攻方入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_canal__canal_stair": {
+      "id": "inner_canal__canal_stair",
+      "a_id": "inner_canal",
+      "b_id": "canal_stair",
+      "form": "dock",
+      "name": "内城水渠沿岸至内城渠岸阶",
+      "description": "内城渠岸阶，无通向外河的绕闸路径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "parley_field__wall_parapet": {
+      "id": "parley_field__wall_parapet",
+      "a_id": "parley_field",
+      "b_id": "wall_parapet",
+      "form": "projectile",
+      "name": "阵前交涉射书位至城头接书及守御位",
+      "description": "公开递书射界：仅递书箭与绑箭文书可由阵前射达城头；不是人员、船只、器械或其他货物通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

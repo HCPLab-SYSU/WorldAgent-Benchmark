@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "boat_berth",
+  "parent_id": "siege_region",
+  "name": "八船外泊位",
+  "description": "八船外泊位；有限地图中的实际地块",
+  "q": -5,
+  "r": 3,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

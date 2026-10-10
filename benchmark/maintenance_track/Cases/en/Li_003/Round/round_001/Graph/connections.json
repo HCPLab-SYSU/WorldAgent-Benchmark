@@ -1,0 +1,819 @@
+{
+  "connections": {
+    "access_road__outroad_near": {
+      "a_id": "access_road",
+      "b_id": "outroad_near",
+      "description": "Outbound Road Near Section",
+      "form": "path",
+      "id": "access_road__outroad_near",
+      "name": "Mountain Access Road to Outbound Road Near Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "access_road__portal_gate": {
+      "a_id": "access_road",
+      "b_id": "portal_gate",
+      "description": "surface mountain access road to the portal",
+      "form": "path",
+      "id": "access_road__portal_gate",
+      "name": "Mountain Access Road to Portal Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "adit_bend__face_two_entry": {
+      "a_id": "adit_bend",
+      "b_id": "face_two_entry",
+      "description": "Face Two continuous entry passage",
+      "form": "path",
+      "id": "adit_bend__face_two_entry",
+      "name": "Adit Bend to Face Two Entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "adit_bend__relief_gallery": {
+      "a_id": "adit_bend",
+      "b_id": "relief_gallery",
+      "description": "adjacent underground zone boundary: the existing Face Two rear adit connects to the relief gallery",
+      "form": "path",
+      "id": "adit_bend__relief_gallery",
+      "name": "Adit Bend to Relief Gallery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "adit_track__adit_bend": {
+      "a_id": "adit_track",
+      "b_id": "adit_bend",
+      "description": "existing bypass side drift at the adjacent-zone boundary; connects only the rear of the two work faces and does not enter the trapped pocket",
+      "form": "path",
+      "id": "adit_track__adit_bend",
+      "name": "Adit Track to Adit Bend",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "adit_track__face_one_entry": {
+      "a_id": "adit_track",
+      "b_id": "face_one_entry",
+      "description": "Face One continuous entry passage",
+      "form": "path",
+      "id": "adit_track__face_one_entry",
+      "name": "Adit Track to Face One Entry",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ambulance_bay__decon_mat": {
+      "a_id": "ambulance_bay",
+      "b_id": "decon_mat",
+      "description": "decon mat passage north of the bay",
+      "form": "path",
+      "id": "ambulance_bay__decon_mat",
+      "name": "Ambulance Bay to Decon Mat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ambulance_bay__tool_return_shed": {
+      "a_id": "ambulance_bay",
+      "b_id": "tool_return_shed",
+      "description": "tool-return shed road",
+      "form": "path",
+      "id": "ambulance_bay__tool_return_shed",
+      "name": "Ambulance Bay to Tool Return Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "archive_cabinet__access_road": {
+      "a_id": "archive_cabinet",
+      "b_id": "access_road",
+      "description": "camp ring road outside the archive shed",
+      "form": "path",
+      "id": "archive_cabinet__access_road",
+      "name": "Archive Shed to Mountain Access Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "assess_lane__assess_office": {
+      "a_id": "assess_lane",
+      "b_id": "assess_office",
+      "description": "Office Front Lane",
+      "form": "path",
+      "id": "assess_lane__assess_office",
+      "name": "Office Front Lane to Assessment Office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breakthrough_point__final_lining_seg": {
+      "a_id": "breakthrough_point",
+      "b_id": "final_lining_seg",
+      "description": "lining segment after breakthrough",
+      "form": "path",
+      "id": "breakthrough_point__final_lining_seg",
+      "name": "Breakthrough Point to Final Lining Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breakthrough_point__trapped_pocket": {
+      "a_id": "breakthrough_point",
+      "b_id": "trapped_pocket",
+      "description": "reachable to the trapped pocket after the personnel passage is breached",
+      "form": "path",
+      "id": "breakthrough_point__trapped_pocket",
+      "name": "Breakthrough Point to Trapped Pocket",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breast_one__breakthrough_point": {
+      "a_id": "breast_one",
+      "b_id": "breakthrough_point",
+      "description": "not passable before the personnel passage is actually breached; work is performed only at the front boundary",
+      "form": "path",
+      "id": "breast_one__breakthrough_point",
+      "name": "Face One Collapse Face to Breakthrough Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breast_one__lining_bench": {
+      "a_id": "breast_one",
+      "b_id": "lining_bench",
+      "description": "short passage at the trolley support position",
+      "form": "path",
+      "id": "breast_one__lining_bench",
+      "name": "Face One Collapse Face to Lining Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breast_one__trapped_pocket": {
+      "a_id": "breast_one",
+      "b_id": "trapped_pocket",
+      "description": "interface for delivering small supplies only after the probe hole is breached; people, stretchers and machinery are forbidden from passing through the narrow hole",
+      "form": "path",
+      "id": "breast_one__trapped_pocket",
+      "name": "Face One Collapse Face to Trapped Pocket",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "small_supply_only"
+      ]
+    },
+    "breast_two__steel_rack": {
+      "a_id": "breast_two",
+      "b_id": "steel_rack",
+      "description": "steel-arch side branch",
+      "form": "path",
+      "id": "breast_two__steel_rack",
+      "name": "Face Two Collapse Face to Steel Rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "breast_two__upper_bench": {
+      "a_id": "breast_two",
+      "b_id": "upper_bench",
+      "description": "Face Two upper-bench boundary section",
+      "form": "path",
+      "id": "breast_two__upper_bench",
+      "name": "Face Two Collapse Face to Upper Bench",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cage_landing__shaft_mid": {
+      "a_id": "cage_landing",
+      "b_id": "shaft_mid",
+      "description": "upper shaft section; only the lifting cage may move; people and equipment must be descendants inside the cage",
+      "form": "path",
+      "id": "cage_landing__shaft_mid",
+      "name": "Cage Landing to Shaft Mid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "cage_only"
+      ]
+    },
+    "cage_landing__vent_bore": {
+      "a_id": "cage_landing",
+      "b_id": "vent_bore",
+      "description": "road beside the surface vent bore",
+      "form": "path",
+      "id": "cage_landing__vent_bore",
+      "name": "Cage Landing to Vent Bore",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_crossway__camp_tent": {
+      "a_id": "camp_crossway",
+      "b_id": "camp_tent",
+      "description": "crossway connects to the first-aid shed",
+      "form": "path",
+      "id": "camp_crossway__camp_tent",
+      "name": "Camp Crossway to Rescue Tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_east_lane__assess_office": {
+      "a_id": "camp_east_lane",
+      "b_id": "assess_office",
+      "description": "passage east of the office shed",
+      "form": "path",
+      "id": "camp_east_lane__assess_office",
+      "name": "Camp East Lane to Assessment Office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_east_lane__layby_nook": {
+      "a_id": "camp_east_lane",
+      "b_id": "layby_nook",
+      "description": "ordinary layby chamber branch",
+      "form": "path",
+      "id": "camp_east_lane__layby_nook",
+      "name": "Camp East Lane to Layby Nook",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_tent__assess_lane": {
+      "a_id": "camp_tent",
+      "b_id": "assess_lane",
+      "description": "office area entrance",
+      "form": "path",
+      "id": "camp_tent__assess_lane",
+      "name": "Rescue Tent to Office Front Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_tent__camp_east_lane": {
+      "a_id": "camp_tent",
+      "b_id": "camp_east_lane",
+      "description": "continuous road outside the first-aid shed",
+      "form": "path",
+      "id": "camp_tent__camp_east_lane",
+      "name": "Rescue Tent to Camp East Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "face_one_entry__breast_one": {
+      "a_id": "face_one_entry",
+      "b_id": "breast_one",
+      "description": "working section in front of Face One",
+      "form": "path",
+      "id": "face_one_entry__breast_one",
+      "name": "Face One Entry to Face One Collapse Face",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "face_one_entry__muck_heap_one": {
+      "a_id": "face_one_entry",
+      "b_id": "muck_heap_one",
+      "description": "branch to Muck Heap One behind the adit",
+      "form": "path",
+      "id": "face_one_entry__muck_heap_one",
+      "name": "Face One Entry to Muck Heap One",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "face_two_entry__breast_two": {
+      "a_id": "face_two_entry",
+      "b_id": "breast_two",
+      "description": "working section in front of Face Two",
+      "form": "path",
+      "id": "face_two_entry__breast_two",
+      "name": "Face Two Entry to Face Two Collapse Face",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "face_two_entry__muck_heap_two": {
+      "a_id": "face_two_entry",
+      "b_id": "muck_heap_two",
+      "description": "branch to Muck Heap Two behind the adit",
+      "form": "path",
+      "id": "face_two_entry__muck_heap_two",
+      "name": "Face Two Entry to Muck Heap Two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grout_shed__archive_cabinet": {
+      "a_id": "grout_shed",
+      "b_id": "archive_cabinet",
+      "description": "archive shed short path",
+      "form": "path",
+      "id": "grout_shed__archive_cabinet",
+      "name": "Grout Shed to Archive Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "grout_shed__camp_crossway": {
+      "a_id": "grout_shed",
+      "b_id": "camp_crossway",
+      "description": "camp cross road",
+      "form": "path",
+      "id": "grout_shed__camp_crossway",
+      "name": "Grout Shed to Camp Crossway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "guard_post__muster_yard": {
+      "a_id": "guard_post",
+      "b_id": "muster_yard",
+      "description": "camp muster road",
+      "form": "path",
+      "id": "guard_post__muster_yard",
+      "name": "Guard Post to Muster Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "guard_post__shaft_collar": {
+      "a_id": "guard_post",
+      "b_id": "shaft_collar",
+      "description": "surface adjacent-zone boundary leading to the shaft collar; while the guard is up only rescue tasks are allowed",
+      "form": "path",
+      "id": "guard_post__shaft_collar",
+      "name": "Guard Post to Shaft Collar",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "medical_lane__decon_mat": {
+      "a_id": "medical_lane",
+      "b_id": "decon_mat",
+      "description": "decon crossing; before the barrier is cleared only the clearance worker may reach the barrier, and patient transfer may not pass",
+      "form": "path",
+      "id": "medical_lane__decon_mat",
+      "name": "Med Lane to Decon Mat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "medical_lane__first_aid_room": {
+      "a_id": "medical_lane",
+      "b_id": "first_aid_room",
+      "description": "first aid room entrance",
+      "form": "path",
+      "id": "medical_lane__first_aid_room",
+      "name": "Med Lane to First Aid Room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "muster_yard__camp_tent": {
+      "a_id": "muster_yard",
+      "b_id": "camp_tent",
+      "description": "first-aid shed and muster yard",
+      "form": "path",
+      "id": "muster_yard__camp_tent",
+      "name": "Muster Yard to Rescue Tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "muster_yard__power_skid": {
+      "a_id": "muster_yard",
+      "b_id": "power_skid",
+      "description": "power skid road",
+      "form": "path",
+      "id": "muster_yard__power_skid",
+      "name": "Muster Yard to Power Skid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "muster_yard__register_shed": {
+      "a_id": "muster_yard",
+      "b_id": "register_shed",
+      "description": "register shed entrance",
+      "form": "path",
+      "id": "muster_yard__register_shed",
+      "name": "Muster Yard to Register Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outroad_far__hospital_gate": {
+      "a_id": "outroad_far",
+      "b_id": "hospital_gate",
+      "description": "road-end hospital receiving point",
+      "form": "path",
+      "id": "outroad_far__hospital_gate",
+      "name": "Outbound Road Far Section to Hospital Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outroad_near__outroad_far": {
+      "a_id": "outroad_near",
+      "b_id": "outroad_far",
+      "description": "continuous outbound road section",
+      "form": "path",
+      "id": "outroad_near__outroad_far",
+      "name": "Outbound Road Near Section to Outbound Road Far Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "outroad_near__spoil_yard": {
+      "a_id": "outroad_near",
+      "b_id": "spoil_yard",
+      "description": "roadside spoil yard branch",
+      "form": "path",
+      "id": "outroad_near__spoil_yard",
+      "name": "Outbound Road Near Section to Spoil Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "portal_gate__adit_track": {
+      "a_id": "portal_gate",
+      "b_id": "adit_track",
+      "description": "portal doorway at the adjacent-zone boundary; while the guard is up only named rescue personnel and explicitly exempted wet-drill/duct personnel may enter",
+      "form": "path",
+      "id": "portal_gate__adit_track",
+      "name": "Portal Gate to Adit Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "portal_gate__grout_shed": {
+      "a_id": "portal_gate",
+      "b_id": "grout_shed",
+      "description": "surface access to the grout shed",
+      "form": "path",
+      "id": "portal_gate__grout_shed",
+      "name": "Portal Gate to Grout Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "portal_gate__guard_post": {
+      "a_id": "portal_gate",
+      "b_id": "guard_post",
+      "description": "passage beside the surface guard post",
+      "form": "path",
+      "id": "portal_gate__guard_post",
+      "name": "Portal Gate to Guard Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "portal_gate__pipe_yard": {
+      "a_id": "portal_gate",
+      "b_id": "pipe_yard",
+      "description": "surface access to the yard",
+      "form": "path",
+      "id": "portal_gate__pipe_yard",
+      "name": "Portal Gate to Pipe Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "portal_gate__vent_pad": {
+      "a_id": "portal_gate",
+      "b_id": "vent_pad",
+      "description": "fan pad passage",
+      "form": "path",
+      "id": "portal_gate__vent_pad",
+      "name": "Portal Gate to Fan Pad",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "power_skid__ambulance_bay": {
+      "a_id": "power_skid",
+      "b_id": "ambulance_bay",
+      "description": "ambulance bay passage",
+      "form": "path",
+      "id": "power_skid__ambulance_bay",
+      "name": "Power Skid to Ambulance Bay",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "power_skid__camp_east_lane": {
+      "a_id": "power_skid",
+      "b_id": "camp_east_lane",
+      "description": "Camp East Lane",
+      "form": "path",
+      "id": "power_skid__camp_east_lane",
+      "name": "Power Skid to Camp East Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "power_skid__medical_lane": {
+      "a_id": "power_skid",
+      "b_id": "medical_lane",
+      "description": "road north of the power skid",
+      "form": "path",
+      "id": "power_skid__medical_lane",
+      "name": "Power Skid to Med Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "register_shed__medical_lane": {
+      "a_id": "register_shed",
+      "b_id": "medical_lane",
+      "description": "continuous north camp road",
+      "form": "path",
+      "id": "register_shed__medical_lane",
+      "name": "Register Shed to Med Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "relief_gallery__stretcher_lane": {
+      "a_id": "relief_gallery",
+      "b_id": "stretcher_lane",
+      "description": "underground gallery to the stretcher lane",
+      "form": "path",
+      "id": "relief_gallery__stretcher_lane",
+      "name": "Relief Gallery to Stretcher Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_bottom__cage_lower_landing": {
+      "a_id": "shaft_bottom",
+      "b_id": "cage_lower_landing",
+      "description": "lower-landing loading entrance; during a lift only the cage crew and the equipment of this chain may use it",
+      "form": "path",
+      "id": "shaft_bottom__cage_lower_landing",
+      "name": "Shaft Bottom to Cage Lower Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_bottom__shaft_bottom_exit": {
+      "a_id": "shaft_bottom",
+      "b_id": "shaft_bottom_exit",
+      "description": "entrance to the waiting bay beside the shaft bottom; the waiting bay is not part of the connecting gallery",
+      "form": "path",
+      "id": "shaft_bottom__shaft_bottom_exit",
+      "name": "Shaft Bottom to Shaft Bottom Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_collar__cage_landing": {
+      "a_id": "shaft_collar",
+      "b_id": "cage_landing",
+      "description": "surface shaft collar to the upper landing",
+      "form": "path",
+      "id": "shaft_collar__cage_landing",
+      "name": "Shaft Collar to Cage Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_collar__decon_mat": {
+      "a_id": "shaft_collar",
+      "b_id": "decon_mat",
+      "description": "adjacent surface zone boundary: return from the shaft collar to camp passes the decon crossing; patient transfer requires clearance to be complete",
+      "form": "path",
+      "id": "shaft_collar__decon_mat",
+      "name": "Shaft Collar to Decon Mat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_collar__winch_house": {
+      "a_id": "shaft_collar",
+      "b_id": "winch_house",
+      "description": "winch house entrance",
+      "form": "path",
+      "id": "shaft_collar__winch_house",
+      "name": "Shaft Collar to Winch House",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shaft_mid__cage_lower_landing": {
+      "a_id": "shaft_mid",
+      "b_id": "cage_lower_landing",
+      "description": "lower shaft section; only the lifting cage may move; people and equipment must be descendants inside the cage",
+      "form": "path",
+      "id": "shaft_mid__cage_lower_landing",
+      "name": "Shaft Mid to Cage Lower Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "cage_only"
+      ]
+    },
+    "stretcher_lane__shaft_bottom": {
+      "a_id": "stretcher_lane",
+      "b_id": "shaft_bottom",
+      "description": "stretcher route at the shaft bottom",
+      "form": "path",
+      "id": "stretcher_lane__shaft_bottom",
+      "name": "Stretcher Lane to Shaft Bottom",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_bench__breakthrough_point": {
+      "a_id": "upper_bench",
+      "b_id": "breakthrough_point",
+      "description": "adjacent collapse boundaries on both sides; open only after the personnel passage is actually breached",
+      "form": "path",
+      "id": "upper_bench__breakthrough_point",
+      "name": "Upper Bench to Breakthrough Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_bench__invert_arc": {
+      "a_id": "upper_bench",
+      "b_id": "invert_arc",
+      "description": "Face Two invert arc section",
+      "form": "path",
+      "id": "upper_bench__invert_arc",
+      "name": "Upper Bench to Invert Arc",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vent_bore__vent_silencer": {
+      "a_id": "vent_bore",
+      "b_id": "vent_silencer",
+      "description": "branch to the surface silencer position",
+      "form": "path",
+      "id": "vent_bore__vent_silencer",
+      "name": "Vent Bore to Silencer Seat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vent_pad__observation_post": {
+      "a_id": "vent_pad",
+      "b_id": "observation_post",
+      "description": "short uphill observation path",
+      "form": "path",
+      "id": "vent_pad__observation_post",
+      "name": "Fan Pad to Observation Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vent_pad__register_shed": {
+      "a_id": "vent_pad",
+      "b_id": "register_shed",
+      "description": "camp road north of the fan pad",
+      "form": "path",
+      "id": "vent_pad__register_shed",
+      "name": "Fan Pad to Register Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "tunnel_rescue_graph",
+  "type": "graph_connections"
+}

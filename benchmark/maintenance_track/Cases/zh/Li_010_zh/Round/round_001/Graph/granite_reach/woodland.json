@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "woodland",
+  "parent_id": "granite_reach",
+  "name": "砍拾山林",
+  "description": "窑柴实际砍拾的林地",
+  "q": 4,
+  "r": 1,
+  "terrain": "woodland",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

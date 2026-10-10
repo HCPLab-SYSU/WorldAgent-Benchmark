@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "hand_exhibit",
+  "name": "当面交付物证",
+  "description": "把本人持有的一件独立物证当面交给同地接收者，只改变物证持有者；不从容器取物，不作身份鉴定。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "当前持有者"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同地接收者"
+    },
+    "exhibit": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同一物证"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$exhibit",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  }
+}

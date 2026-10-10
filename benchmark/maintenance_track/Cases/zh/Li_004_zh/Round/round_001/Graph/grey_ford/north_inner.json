@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_inner",
+  "parent_id": "grey_ford",
+  "name": "北门内巷",
+  "description": "由北门进入城内街市的一段巷道",
+  "q": 4,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

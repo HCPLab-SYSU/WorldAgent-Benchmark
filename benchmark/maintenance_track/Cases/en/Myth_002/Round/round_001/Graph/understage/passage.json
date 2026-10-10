@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "working corridor through which the rear-transfer track passes; the rear camera is initially placed here; the rear-transfer line has a local jog control point where the operator can move the box/cart section by section",
+  "id": "passage",
+  "kind": "graph",
+  "name": "rear corridor",
+  "parent_id": "understage",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

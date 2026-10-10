@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "humidity_bay",
+  "parent_id": "cultivation",
+  "name": "调湿设备凹间",
+  "description": "育苗后廊旁既有的调湿设备空间",
+  "q": 4,
+  "r": 4,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

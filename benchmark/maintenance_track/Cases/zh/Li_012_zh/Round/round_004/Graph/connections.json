@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "storm_inn_graph",
+  "connections": {
+    "storehouse__cargo_lane": {
+      "id": "storehouse__cargo_lane",
+      "a_id": "storehouse",
+      "b_id": "cargo_lane",
+      "form": "path",
+      "name": "storehouse 至 cargo_lane",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cargo_lane__rear_yard": {
+      "id": "cargo_lane__rear_yard",
+      "a_id": "cargo_lane",
+      "b_id": "rear_yard",
+      "form": "path",
+      "name": "cargo_lane 至 rear_yard",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rear_yard__stable": {
+      "id": "rear_yard__stable",
+      "a_id": "rear_yard",
+      "b_id": "stable",
+      "form": "path",
+      "name": "rear_yard 至 stable",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

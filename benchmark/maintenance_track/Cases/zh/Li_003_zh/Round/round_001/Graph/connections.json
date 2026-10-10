@@ -1,0 +1,819 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "tunnel_rescue_graph",
+  "connections": {
+    "access_road__portal_gate": {
+      "id": "access_road__portal_gate",
+      "a_id": "access_road",
+      "b_id": "portal_gate",
+      "form": "path",
+      "name": "进山便道至洞口",
+      "description": "洞外进山便道到洞口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "portal_gate__guard_post": {
+      "id": "portal_gate__guard_post",
+      "a_id": "portal_gate",
+      "b_id": "guard_post",
+      "form": "path",
+      "name": "洞口至警戒哨",
+      "description": "洞外警戒哨旁通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "guard_post__muster_yard": {
+      "id": "guard_post__muster_yard",
+      "a_id": "guard_post",
+      "b_id": "muster_yard",
+      "form": "path",
+      "name": "警戒哨至集结场",
+      "description": "营区集结道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "muster_yard__register_shed": {
+      "id": "muster_yard__register_shed",
+      "a_id": "muster_yard",
+      "b_id": "register_shed",
+      "form": "path",
+      "name": "集结场至登记棚",
+      "description": "登记棚入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "muster_yard__camp_tent": {
+      "id": "muster_yard__camp_tent",
+      "a_id": "muster_yard",
+      "b_id": "camp_tent",
+      "form": "path",
+      "name": "集结场至救援帐篷",
+      "description": "急救棚与集结场",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "muster_yard__power_skid": {
+      "id": "muster_yard__power_skid",
+      "a_id": "muster_yard",
+      "b_id": "power_skid",
+      "form": "path",
+      "name": "集结场至电源滑台",
+      "description": "电源台道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "portal_gate__pipe_yard": {
+      "id": "portal_gate__pipe_yard",
+      "a_id": "portal_gate",
+      "b_id": "pipe_yard",
+      "form": "path",
+      "name": "洞口至管棚料场",
+      "description": "料场洞外通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "portal_gate__vent_pad": {
+      "id": "portal_gate__vent_pad",
+      "a_id": "portal_gate",
+      "b_id": "vent_pad",
+      "form": "path",
+      "name": "洞口至通风机位",
+      "description": "通风机位通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "portal_gate__grout_shed": {
+      "id": "portal_gate__grout_shed",
+      "a_id": "portal_gate",
+      "b_id": "grout_shed",
+      "form": "path",
+      "name": "洞口至注浆料棚",
+      "description": "注浆棚洞外通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grout_shed__camp_crossway": {
+      "id": "grout_shed__camp_crossway",
+      "a_id": "grout_shed",
+      "b_id": "camp_crossway",
+      "form": "path",
+      "name": "注浆料棚至营区南横道",
+      "description": "营区横向道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_crossway__camp_tent": {
+      "id": "camp_crossway__camp_tent",
+      "a_id": "camp_crossway",
+      "b_id": "camp_tent",
+      "form": "path",
+      "name": "营区南横道至救援帐篷",
+      "description": "横道接急救棚",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vent_pad__observation_post": {
+      "id": "vent_pad__observation_post",
+      "a_id": "vent_pad",
+      "b_id": "observation_post",
+      "form": "path",
+      "name": "通风机位至洞口上方观测位",
+      "description": "上坡观测短道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vent_pad__register_shed": {
+      "id": "vent_pad__register_shed",
+      "a_id": "vent_pad",
+      "b_id": "register_shed",
+      "form": "path",
+      "name": "通风机位至登记棚",
+      "description": "机位北侧营道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "register_shed__medical_lane": {
+      "id": "register_shed__medical_lane",
+      "a_id": "register_shed",
+      "b_id": "medical_lane",
+      "form": "path",
+      "name": "登记棚至急救室门前道",
+      "description": "连续北营道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "power_skid__medical_lane": {
+      "id": "power_skid__medical_lane",
+      "a_id": "power_skid",
+      "b_id": "medical_lane",
+      "form": "path",
+      "name": "电源滑台至急救室门前道",
+      "description": "电源台北侧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "medical_lane__first_aid_room": {
+      "id": "medical_lane__first_aid_room",
+      "a_id": "medical_lane",
+      "b_id": "first_aid_room",
+      "form": "path",
+      "name": "急救室门前道至急救室",
+      "description": "急救室入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "medical_lane__decon_mat": {
+      "id": "medical_lane__decon_mat",
+      "a_id": "medical_lane",
+      "b_id": "decon_mat",
+      "form": "path",
+      "name": "急救室门前道至洗消垫",
+      "description": "洗消道口；路障清除前仅清障员可到路障旁，伤员转运不得通过",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "power_skid__ambulance_bay": {
+      "id": "power_skid__ambulance_bay",
+      "a_id": "power_skid",
+      "b_id": "ambulance_bay",
+      "form": "path",
+      "name": "电源滑台至救护车泊位",
+      "description": "救护车泊位通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ambulance_bay__decon_mat": {
+      "id": "ambulance_bay__decon_mat",
+      "a_id": "ambulance_bay",
+      "b_id": "decon_mat",
+      "form": "path",
+      "name": "救护车泊位至洗消垫",
+      "description": "泊位北侧洗消垫通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ambulance_bay__tool_return_shed": {
+      "id": "ambulance_bay__tool_return_shed",
+      "a_id": "ambulance_bay",
+      "b_id": "tool_return_shed",
+      "form": "path",
+      "name": "救护车泊位至器材回库棚",
+      "description": "回库棚道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "power_skid__camp_east_lane": {
+      "id": "power_skid__camp_east_lane",
+      "a_id": "power_skid",
+      "b_id": "camp_east_lane",
+      "form": "path",
+      "name": "电源滑台至营区东道",
+      "description": "营区东道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_tent__camp_east_lane": {
+      "id": "camp_tent__camp_east_lane",
+      "a_id": "camp_tent",
+      "b_id": "camp_east_lane",
+      "form": "path",
+      "name": "救援帐篷至营区东道",
+      "description": "急救棚外连续道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_tent__assess_lane": {
+      "id": "camp_tent__assess_lane",
+      "a_id": "camp_tent",
+      "b_id": "assess_lane",
+      "form": "path",
+      "name": "救援帐篷至办公棚前道",
+      "description": "办公区入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "assess_lane__assess_office": {
+      "id": "assess_lane__assess_office",
+      "a_id": "assess_lane",
+      "b_id": "assess_office",
+      "form": "path",
+      "name": "办公棚前道至评估办公棚",
+      "description": "办公棚前道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_east_lane__assess_office": {
+      "id": "camp_east_lane__assess_office",
+      "a_id": "camp_east_lane",
+      "b_id": "assess_office",
+      "form": "path",
+      "name": "营区东道至评估办公棚",
+      "description": "办公棚东侧通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_east_lane__layby_nook": {
+      "id": "camp_east_lane__layby_nook",
+      "a_id": "camp_east_lane",
+      "b_id": "layby_nook",
+      "form": "path",
+      "name": "营区东道至洞内避车洞",
+      "description": "普通避车洞室支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "grout_shed__archive_cabinet": {
+      "id": "grout_shed__archive_cabinet",
+      "a_id": "grout_shed",
+      "b_id": "archive_cabinet",
+      "form": "path",
+      "name": "注浆料棚至资料柜棚",
+      "description": "资料柜棚短道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_cabinet__access_road": {
+      "id": "archive_cabinet__access_road",
+      "a_id": "archive_cabinet",
+      "b_id": "access_road",
+      "form": "path",
+      "name": "资料柜棚至进山便道",
+      "description": "资料棚外环营道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "access_road__outroad_near": {
+      "id": "access_road__outroad_near",
+      "a_id": "access_road",
+      "b_id": "outroad_near",
+      "form": "path",
+      "name": "进山便道至出山公路近段",
+      "description": "出山公路近段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outroad_near__outroad_far": {
+      "id": "outroad_near__outroad_far",
+      "a_id": "outroad_near",
+      "b_id": "outroad_far",
+      "form": "path",
+      "name": "出山公路近段至出山公路远段",
+      "description": "出山公路连续段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outroad_far__hospital_gate": {
+      "id": "outroad_far__hospital_gate",
+      "a_id": "outroad_far",
+      "b_id": "hospital_gate",
+      "form": "path",
+      "name": "出山公路远段至医院接收口",
+      "description": "公路医院接收端",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outroad_near__spoil_yard": {
+      "id": "outroad_near__spoil_yard",
+      "a_id": "outroad_near",
+      "b_id": "spoil_yard",
+      "form": "path",
+      "name": "出山公路近段至洞外弃渣区",
+      "description": "道路边弃渣场支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "portal_gate__adit_track": {
+      "id": "portal_gate__adit_track",
+      "a_id": "portal_gate",
+      "b_id": "adit_track",
+      "form": "path",
+      "name": "洞口至洞内轨道段",
+      "description": "相邻区界洞口门道；警戒时仅已点名救援及明确豁免的湿钻接风人员可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "adit_track__face_one_entry": {
+      "id": "adit_track__face_one_entry",
+      "a_id": "adit_track",
+      "b_id": "face_one_entry",
+      "form": "path",
+      "name": "洞内轨道段至一号支洞进场段",
+      "description": "一号支洞连续进场道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "face_one_entry__breast_one": {
+      "id": "face_one_entry__breast_one",
+      "a_id": "face_one_entry",
+      "b_id": "breast_one",
+      "form": "path",
+      "name": "一号支洞进场段至一号塌体面",
+      "description": "一号面前工作段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "face_one_entry__muck_heap_one": {
+      "id": "face_one_entry__muck_heap_one",
+      "a_id": "face_one_entry",
+      "b_id": "muck_heap_one",
+      "form": "path",
+      "name": "一号支洞进场段至一号渣场",
+      "description": "支洞后方一号渣场岔道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breast_one__lining_bench": {
+      "id": "breast_one__lining_bench",
+      "a_id": "breast_one",
+      "b_id": "lining_bench",
+      "form": "path",
+      "name": "一号塌体面至支护台车位",
+      "description": "台车支护位短道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breast_one__breakthrough_point": {
+      "id": "breast_one__breakthrough_point",
+      "a_id": "breast_one",
+      "b_id": "breakthrough_point",
+      "form": "path",
+      "name": "一号塌体面至贯通点",
+      "description": "人员通道实际贯通之前不可通过，施工只在前端边界实施",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breakthrough_point__trapped_pocket": {
+      "id": "breakthrough_point__trapped_pocket",
+      "a_id": "breakthrough_point",
+      "b_id": "trapped_pocket",
+      "form": "path",
+      "name": "贯通点至被困空腔",
+      "description": "人员通道贯通后可到被困空腔",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breakthrough_point__final_lining_seg": {
+      "id": "breakthrough_point__final_lining_seg",
+      "a_id": "breakthrough_point",
+      "b_id": "final_lining_seg",
+      "form": "path",
+      "name": "贯通点至二次衬砌段",
+      "description": "贯通后的衬砌段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "adit_track__adit_bend": {
+      "id": "adit_track__adit_bend",
+      "a_id": "adit_track",
+      "b_id": "adit_bend",
+      "form": "path",
+      "name": "洞内轨道段至洞内弯道段",
+      "description": "相邻区界的既有绕行侧洞，只连两工作面的后方，不进入被困空腔",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "adit_bend__face_two_entry": {
+      "id": "adit_bend__face_two_entry",
+      "a_id": "adit_bend",
+      "b_id": "face_two_entry",
+      "form": "path",
+      "name": "洞内弯道段至二号支洞进场段",
+      "description": "二号支洞连续进场道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "face_two_entry__breast_two": {
+      "id": "face_two_entry__breast_two",
+      "a_id": "face_two_entry",
+      "b_id": "breast_two",
+      "form": "path",
+      "name": "二号支洞进场段至二号塌体面",
+      "description": "二号面前工作段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "face_two_entry__muck_heap_two": {
+      "id": "face_two_entry__muck_heap_two",
+      "a_id": "face_two_entry",
+      "b_id": "muck_heap_two",
+      "form": "path",
+      "name": "二号支洞进场段至二号渣场",
+      "description": "支洞后方二号渣场岔道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breast_two__steel_rack": {
+      "id": "breast_two__steel_rack",
+      "a_id": "breast_two",
+      "b_id": "steel_rack",
+      "form": "path",
+      "name": "二号塌体面至钢拱架堆位",
+      "description": "钢架侧支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breast_two__upper_bench": {
+      "id": "breast_two__upper_bench",
+      "a_id": "breast_two",
+      "b_id": "upper_bench",
+      "form": "path",
+      "name": "二号塌体面至上台阶作业面",
+      "description": "二号上台阶边界段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_bench__breakthrough_point": {
+      "id": "upper_bench__breakthrough_point",
+      "a_id": "upper_bench",
+      "b_id": "breakthrough_point",
+      "form": "path",
+      "name": "上台阶作业面至贯通点",
+      "description": "两侧相邻塌体边界；仅人员通道实际贯通后开放",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_bench__invert_arc": {
+      "id": "upper_bench__invert_arc",
+      "a_id": "upper_bench",
+      "b_id": "invert_arc",
+      "form": "path",
+      "name": "上台阶作业面至仰拱段",
+      "description": "二号仰拱段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "adit_bend__relief_gallery": {
+      "id": "adit_bend__relief_gallery",
+      "a_id": "adit_bend",
+      "b_id": "relief_gallery",
+      "form": "path",
+      "name": "洞内弯道段至救援横洞",
+      "description": "相邻地下区界：既有二号后方支洞连救援横洞",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "relief_gallery__stretcher_lane": {
+      "id": "relief_gallery__stretcher_lane",
+      "a_id": "relief_gallery",
+      "b_id": "stretcher_lane",
+      "form": "path",
+      "name": "救援横洞至担架通道",
+      "description": "地下横洞到担架通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stretcher_lane__shaft_bottom": {
+      "id": "stretcher_lane__shaft_bottom",
+      "a_id": "stretcher_lane",
+      "b_id": "shaft_bottom",
+      "form": "path",
+      "name": "担架通道至井底联络道",
+      "description": "井底担架运送路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_bottom__shaft_bottom_exit": {
+      "id": "shaft_bottom__shaft_bottom_exit",
+      "a_id": "shaft_bottom",
+      "b_id": "shaft_bottom_exit",
+      "form": "path",
+      "name": "井底联络道至井底候笼避让位",
+      "description": "井底旁避让位入口，避让位不属于联络道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_bottom__cage_lower_landing": {
+      "id": "shaft_bottom__cage_lower_landing",
+      "a_id": "shaft_bottom",
+      "b_id": "cage_lower_landing",
+      "form": "path",
+      "name": "井底联络道至井底罐笼下平台",
+      "description": "下平台装卸入口；提升中只有随笼队伍和本链器材可使用",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "guard_post__shaft_collar": {
+      "id": "guard_post__shaft_collar",
+      "a_id": "guard_post",
+      "b_id": "shaft_collar",
+      "form": "path",
+      "name": "警戒哨至井口",
+      "description": "洞外相邻区界通向井口；警戒未撤只限救援任务",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_collar__cage_landing": {
+      "id": "shaft_collar__cage_landing",
+      "a_id": "shaft_collar",
+      "b_id": "cage_landing",
+      "form": "path",
+      "name": "井口至罐笼平台",
+      "description": "地面井口到上平台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_collar__winch_house": {
+      "id": "shaft_collar__winch_house",
+      "a_id": "shaft_collar",
+      "b_id": "winch_house",
+      "form": "path",
+      "name": "井口至卷扬房",
+      "description": "卷扬房入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cage_landing__vent_bore": {
+      "id": "cage_landing__vent_bore",
+      "a_id": "cage_landing",
+      "b_id": "vent_bore",
+      "form": "path",
+      "name": "罐笼平台至通风钻孔",
+      "description": "地面通风孔旁道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "vent_bore__vent_silencer": {
+      "id": "vent_bore__vent_silencer",
+      "a_id": "vent_bore",
+      "b_id": "vent_silencer",
+      "form": "path",
+      "name": "通风钻孔至消声器座",
+      "description": "地面消声器位支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_collar__decon_mat": {
+      "id": "shaft_collar__decon_mat",
+      "a_id": "shaft_collar",
+      "b_id": "decon_mat",
+      "form": "path",
+      "name": "井口至洗消垫",
+      "description": "相邻地面区界：井口返营经洗消道口，伤员转运要求清障完成",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "breast_one__trapped_pocket": {
+      "id": "breast_one__trapped_pocket",
+      "a_id": "breast_one",
+      "b_id": "trapped_pocket",
+      "form": "path",
+      "name": "一号塌体面至被困空腔",
+      "description": "仅探孔贯通后的小补给投送接口；禁止人员、担架、机械由细孔穿过",
+      "tags": [
+        "small_supply_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "cage_landing__shaft_mid": {
+      "id": "cage_landing__shaft_mid",
+      "a_id": "cage_landing",
+      "b_id": "shaft_mid",
+      "form": "path",
+      "name": "罐笼平台至井筒中段",
+      "description": "井筒上段，仅提升中的罐笼可移动；人和器材必须是笼内后代",
+      "tags": [
+        "cage_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shaft_mid__cage_lower_landing": {
+      "id": "shaft_mid__cage_lower_landing",
+      "a_id": "shaft_mid",
+      "b_id": "cage_lower_landing",
+      "form": "path",
+      "name": "井筒中段至井底罐笼下平台",
+      "description": "井筒下段，仅提升中的罐笼可移动；人和器材必须是笼内后代",
+      "tags": [
+        "cage_only"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

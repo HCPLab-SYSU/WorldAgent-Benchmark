@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "冷却设施以外的管线检修地坪。",
+  "id": "industry_pipe_yard",
+  "kind": "graph",
+  "name": "冷却管线场",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

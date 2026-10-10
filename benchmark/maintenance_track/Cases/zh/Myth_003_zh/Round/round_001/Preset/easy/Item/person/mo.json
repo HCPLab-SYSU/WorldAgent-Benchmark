@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mo",
+  "item_type_id": "person",
+  "name": "莫岑",
+  "description": "管理员，十八点二十分从红夹取出争议页，初始在阅览台待询",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {},
+  "state": {
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "comparing": false,
+    "statement": null,
+    "verification": null,
+    "archiving": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

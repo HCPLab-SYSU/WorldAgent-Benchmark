@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "medical_lane",
+  "parent_id": "portal_camp",
+  "name": "急救室门前道",
+  "description": "电源滑台、洗消点和急救室之间的道路",
+  "q": 3,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

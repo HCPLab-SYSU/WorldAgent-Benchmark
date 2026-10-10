@@ -1,0 +1,46 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "保留同一个人的身份、症状、筛查结果和照护处置；位置只由 holder 表达。未知不等于阴性，好转不自动等于获准解除隔离。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "patient",
+  "kind": "item",
+  "name": "具有独立医疗状态的人员",
+  "properties": {
+    "name": {
+      "description": "人物称呼",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "人物身份，不能代替当前病情或位置",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "care": {
+      "description": "当前照护安排，如待处置、常规观察、隔离观察；不是位置副本",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "condition": {
+      "description": "当前可观察病情；未知、发热、体温下降等由真实操作改变，不虚构数值",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "screening": {
+      "description": "当前筛查结果，未检查不等于阴性",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

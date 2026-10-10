@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "bai",
+  "item_type_id": "person",
+  "name": "白珂",
+  "description": "光学员，初始在西检验桌",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west"
+  }
+}

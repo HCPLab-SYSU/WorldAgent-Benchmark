@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "enable_mine_entry",
+  "name": "洞门开启使唯一内道边可通行",
+  "description": "洞门开启使唯一内道边可通行；仅实施本项单路径写入，不代替到达或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "connection",
+    "target_id": "mine_entry",
+    "path": "state.enterable",
+    "value": true
+  }
+}

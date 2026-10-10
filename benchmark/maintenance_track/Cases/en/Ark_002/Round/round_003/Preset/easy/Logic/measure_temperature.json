@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "measure_temperature",
+  "name": "Re-measure Temperature",
+  "description": "A person physically measures a medicine batch's temperature and records this reading; an identical reading still counts as a fresh measurement.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "batch": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "batch measured this time"
+    },
+    "reading": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "measured temperature in Celsius"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$batch",
+    "path": "state.temperature",
+    "value": "$reading"
+  }
+}

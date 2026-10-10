@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "夜间抢险的照明灯组",
+  "holder": {
+    "id": "levee_head",
+    "kind": "second_level_graph"
+  },
+  "id": "light_bank",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "照明灯组",
+  "properties": {
+    "category": "照明",
+    "name": "照明灯组"
+  },
+  "state": {
+    "status": "未架设"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fleet",
+  "item_type_id": "fleet",
+  "name": "含船员的八条快船编队",
+  "description": "含船员的八条快船编队；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "properties": {
+    "name": "含船员的八条快船编队"
+  },
+  "state": {
+    "status": "未夜集"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "boat_berth"
+  }
+}

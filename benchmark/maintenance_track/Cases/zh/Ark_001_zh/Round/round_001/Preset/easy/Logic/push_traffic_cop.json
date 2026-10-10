@@ -1,0 +1,15 @@
+{
+  "description": "冲击队员把试图拦截车队的路口交警推倒在地。",
+  "id": "push_traffic_cop",
+  "kind": "logic",
+  "name": "推倒拦车交警",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "traffic_cop",
+    "target_kind": "item",
+    "value": "fallen"
+  },
+  "asset_path": null
+}

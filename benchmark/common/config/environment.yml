@@ -1,0 +1,10 @@
+name: worldagent
+channels:
+  - defaults
+dependencies:
+  # The Runner's official MCP SDK needs Python 3.11+; the main line pins a 3.11 minor version.
+  - python=3.11
+  - pip
+  - pip:
+      # Single source of Runner dependencies, kept identical to requirements-runner.txt.
+      - -r requirements-runner.txt

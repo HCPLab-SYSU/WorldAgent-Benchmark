@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "spare_joint",
+  "item_type_id": "cargo",
+  "name": "备用接头",
+  "description": "维修台未用的独立接头，不是替换电容",
+  "asset_path": "Assets/objects/Ark/relay_station_component.json",
+  "properties": {},
+  "state": {
+    "released": true
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "bench"
+  }
+}

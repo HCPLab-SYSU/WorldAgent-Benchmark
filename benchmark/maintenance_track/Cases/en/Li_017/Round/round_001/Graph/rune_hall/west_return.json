@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Maintenance loop from the purification room to the west pillar",
+  "id": "west_return",
+  "kind": "graph",
+  "name": "West Pillar Return",
+  "parent_id": "rune_hall",
+  "q": 8,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_release",
+  "name": "Formally lift the fire alarm",
+  "description": "Formally lift the fire alarm and register it after the recheck is complete; includes no cordon removal, resident movement, or gear return",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The book that receives this registration"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "Registration content containing existing valid records plus this newly added fact"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

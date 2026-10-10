@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_pump_ledger",
+  "name": "逐台追加泵机水账",
+  "description": "一台已运行机组的条目追加至既有水账；三次提交必须保留前面的有效条目",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一行为的直接对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次操作实际产生的字段值，不包含其他阶段"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

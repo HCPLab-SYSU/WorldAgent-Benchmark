@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The engineer actually inspects at the discovery site the working condition and signal performance of the same radio, recording the completion of this physical inspection; do not automatically judge its military implications, and do not retransmit the signal.",
+  "id": "inspect_beacon_radio",
+  "kind": "logic",
+  "name": "The engineer actually inspects the discovered radio",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "The engineer carrying out the inspection on site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The same radio already found by the search team and available for inspection",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "beacon_inspection",
+    "target_kind": "item",
+    "value": true
+  }
+}

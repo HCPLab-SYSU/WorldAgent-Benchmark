@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "临时哨和扣车场之间的外侧接近道路。",
+  "id": "lg_outer_west_approach",
+  "kind": "graph",
+  "name": "临时哨西侧接近路",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "arrow",
+  "item_type_id": "cargo",
+  "name": "递书箭",
+  "description": "递书箭；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "递书箭"
+  },
+  "state": {
+    "status": "完好"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "staff_desk"
+  }
+}

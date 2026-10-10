@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Co-located item handover or member joining a transport unit; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "join",
+  "kind": "logic",
+  "name": "Co-located item handover or member joining a transport unit",
+  "trigger_inputs": {
+    "actor": {
+      "description": "On-site person responsible for this handover",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "holder": {
+      "description": "Co-located receiving entity",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single entity delivered or added",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$holder",
+      "kind": "item"
+    }
+  }
+}

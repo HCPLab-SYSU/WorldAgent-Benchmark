@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The passage point outside the railing leading to the main road; the source text requires having climbed over the railing and fled toward the main road, but does not require reaching another endpoint on the city's main road.",
+  "id": "square_arterial",
+  "kind": "graph",
+  "name": "Main road connection point outside the railing",
+  "parent_id": "square_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

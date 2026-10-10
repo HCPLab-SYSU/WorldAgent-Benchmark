@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "车队停车、交警拦截及横车封堵发生的路口。",
+  "id": "street_junction",
+  "kind": "graph",
+  "name": "大道与检查站路口",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "junction",
+  "type": "second_level_graph_meta"
+}

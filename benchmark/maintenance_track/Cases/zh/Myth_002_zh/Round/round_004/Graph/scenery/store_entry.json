@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store_entry",
+  "parent_id": "scenery",
+  "name": "景片转运廊",
+  "description": "货梯间和库门之间的直线道路，库门与取证台沿线可见",
+  "q": 2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

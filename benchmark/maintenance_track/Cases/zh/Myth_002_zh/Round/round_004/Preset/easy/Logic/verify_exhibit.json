@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_exhibit",
+  "name": "核对一件原物身份",
+  "description": "对照已有原始载体核对一件物证的身份特征，只写实际鉴别记载，不制作或更换原物。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "鉴别者"
+    },
+    "exhibit": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次物证"
+    },
+    "reference": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有对照载体"
+    },
+    "observation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次鉴别的实际特征与结果"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$exhibit",
+    "path": "state.examination",
+    "value": "$observation"
+  }
+}

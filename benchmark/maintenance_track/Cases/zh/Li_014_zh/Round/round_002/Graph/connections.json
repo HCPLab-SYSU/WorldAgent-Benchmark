@@ -1,0 +1,280 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "dune_caravan_graph",
+  "connections": {
+    "dune_gate_dune_entry_lane": {
+      "id": "dune_gate_dune_entry_lane",
+      "a_id": "dune_gate",
+      "b_id": "dune_entry_lane",
+      "form": "road",
+      "name": "dune_gate 至 dune_entry_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dune_entry_lane_noon_rest": {
+      "id": "dune_entry_lane_noon_rest",
+      "a_id": "dune_entry_lane",
+      "b_id": "noon_rest",
+      "form": "road",
+      "name": "dune_entry_lane 至 noon_rest",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "noon_rest_night_approach": {
+      "id": "noon_rest_night_approach",
+      "a_id": "noon_rest",
+      "b_id": "night_approach",
+      "form": "road",
+      "name": "noon_rest 至 night_approach",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_approach_night_lane_a": {
+      "id": "night_approach_night_lane_a",
+      "a_id": "night_approach",
+      "b_id": "night_lane_a",
+      "form": "road",
+      "name": "night_approach 至 night_lane_a",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_lane_a_night_mid": {
+      "id": "night_lane_a_night_mid",
+      "a_id": "night_lane_a",
+      "b_id": "night_mid",
+      "form": "road",
+      "name": "night_lane_a 至 night_mid",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_mid_night_lane_b": {
+      "id": "night_mid_night_lane_b",
+      "a_id": "night_mid",
+      "b_id": "night_lane_b",
+      "form": "road",
+      "name": "night_mid 至 night_lane_b",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_lane_b_camel_lane": {
+      "id": "night_lane_b_camel_lane",
+      "a_id": "night_lane_b",
+      "b_id": "camel_lane",
+      "form": "road",
+      "name": "night_lane_b 至 camel_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_lane_b_tank_lane": {
+      "id": "night_lane_b_tank_lane",
+      "a_id": "night_lane_b",
+      "b_id": "tank_lane",
+      "form": "road",
+      "name": "night_lane_b 至 tank_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tank_lane_tank_yi": {
+      "id": "tank_lane_tank_yi",
+      "a_id": "tank_lane",
+      "b_id": "tank_yi",
+      "form": "road",
+      "name": "tank_lane 至 tank_yi",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_lane_a_ruin_lane": {
+      "id": "night_lane_a_ruin_lane",
+      "a_id": "night_lane_a",
+      "b_id": "ruin_lane",
+      "form": "road",
+      "name": "night_lane_a 至 ruin_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ruin_lane_lookout_ruin": {
+      "id": "ruin_lane_lookout_ruin",
+      "a_id": "ruin_lane",
+      "b_id": "lookout_ruin",
+      "form": "road",
+      "name": "ruin_lane 至 lookout_ruin",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_approach_crest_lane": {
+      "id": "night_approach_crest_lane",
+      "a_id": "night_approach",
+      "b_id": "crest_lane",
+      "form": "road",
+      "name": "night_approach 至 crest_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crest_lane_dune_crest": {
+      "id": "crest_lane_dune_crest",
+      "a_id": "crest_lane",
+      "b_id": "dune_crest",
+      "form": "road",
+      "name": "crest_lane 至 dune_crest",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dune_crest_lookout_ruin": {
+      "id": "dune_crest_lookout_ruin",
+      "a_id": "dune_crest",
+      "b_id": "lookout_ruin",
+      "form": "road",
+      "name": "dune_crest 至 lookout_ruin",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dune_gate_star_path": {
+      "id": "dune_gate_star_path",
+      "a_id": "dune_gate",
+      "b_id": "star_path",
+      "form": "road",
+      "name": "dune_gate 至 star_path",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "star_path_star_flat": {
+      "id": "star_path_star_flat",
+      "a_id": "star_path",
+      "b_id": "star_flat",
+      "form": "road",
+      "name": "star_path 至 star_flat",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "noon_rest_south_lane": {
+      "id": "noon_rest_south_lane",
+      "a_id": "noon_rest",
+      "b_id": "south_lane",
+      "form": "road",
+      "name": "noon_rest 至 south_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_lane_dune_south": {
+      "id": "south_lane_dune_south",
+      "a_id": "south_lane",
+      "b_id": "dune_south",
+      "form": "road",
+      "name": "south_lane 至 dune_south",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dune_south_south_link": {
+      "id": "dune_south_south_link",
+      "a_id": "dune_south",
+      "b_id": "south_link",
+      "form": "road",
+      "name": "dune_south 至 south_link",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_link_tank_yi": {
+      "id": "south_link_tank_yi",
+      "a_id": "south_link",
+      "b_id": "tank_yi",
+      "form": "road",
+      "name": "south_link 至 tank_yi",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "marker_first_dune_gate": {
+      "id": "marker_first_dune_gate",
+      "a_id": "marker_first",
+      "b_id": "dune_gate",
+      "form": "road",
+      "name": "marker_first 至 dune_gate",
+      "description": "营地外缘与沙丘口的唯一跨区域边界接合；先走到首标地，不从营地腹地跳到沙丘深处",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "annotate_record",
+  "name": "追加文献处理记录",
+  "description": "在同场文献的封套或独立记录区追加一条清单、处理完成或本次扫描内容记录；保留旧条目，不改原文身份，不代替实际清点、稳定过程或扫描。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际记录人"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "本次实际记录的文献载体"},
+    "notes": {"value_type": "string_list", "nullable": false, "description": "保留此前条目后，仅追加本次一条实际记录"}
+  },
+  "write": {"target_kind": "item", "target_id": "$target", "path": "state.notes", "value": "$notes"}
+}

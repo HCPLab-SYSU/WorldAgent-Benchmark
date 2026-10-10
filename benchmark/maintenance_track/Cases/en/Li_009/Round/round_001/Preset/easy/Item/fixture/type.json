@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Study Furniture and Flower House Door Lock",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "Study Furniture and Flower House Door Lock",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "Actual physical state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

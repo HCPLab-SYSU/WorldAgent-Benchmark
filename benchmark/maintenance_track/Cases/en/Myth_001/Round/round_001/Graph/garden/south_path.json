@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the junction of the walks beside the clock, the southeast turn and the west loop",
+  "id": "south_path",
+  "kind": "graph",
+  "name": "south walkway",
+  "parent_id": "garden",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

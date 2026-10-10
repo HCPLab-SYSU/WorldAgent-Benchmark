@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wolf_wounded",
+  "item_type_id": "casualty",
+  "name": "青狼随军士卒子队",
+  "description": "青狼随军士卒子队；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "item",
+    "id": "wolf_force"
+  },
+  "properties": {
+    "name": "青狼随军士卒子队"
+  },
+  "state": {
+    "status": "健康"
+  }
+}

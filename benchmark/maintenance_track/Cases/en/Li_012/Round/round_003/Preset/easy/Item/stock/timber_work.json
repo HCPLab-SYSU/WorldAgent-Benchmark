@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "claimed timber batch; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "timber_work",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "claimed timber batch",
+  "properties": {
+    "name": "claimed timber batch"
+  },
+  "state": {
+    "phase": "empty",
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

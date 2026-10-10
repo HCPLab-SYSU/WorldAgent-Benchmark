@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Steep cliff wall that does not lead to the sea",
+  "id": "south_cliff",
+  "kind": "graph",
+  "name": "Southwest Cliff",
+  "parent_id": "harbor",
+  "q": -4,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "A long-idle demolition site; does not pre-place destruction results from this round of attack.",
+  "id": "slum_rubble_yard",
+  "kind": "graph",
+  "name": "Old demolition open ground, western side",
+  "parent_id": "slum_detail",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

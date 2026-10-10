@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "符工考核故事中的学徒",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gate"
+  },
+  "id": "apprentice",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "学徒",
+  "properties": {
+    "name": "学徒",
+    "role": "参考学徒"
+  },
+  "state": {
+    "ready": false,
+    "rank": "apprentice",
+    "review_phase": "idle"
+  },
+  "type": "item_instance"
+}

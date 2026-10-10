@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "水塔下接收整合运动伤员的地窖内部，区别于塔下阵地。",
+  "id": "water_cellar_interior",
+  "kind": "graph",
+  "name": "水塔地窖",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cellar",
+  "type": "second_level_graph_meta"
+}

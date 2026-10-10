@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+  "description": "The original east seedling tray",
+  "holder": {
+    "id": "nursery",
+    "kind": "second_level_graph"
+  },
+  "id": "east_tray",
+  "item_type_id": "tray",
+  "kind": "item",
+  "name": "East Tray",
+  "properties": {},
+  "state": {
+    "moist": false,
+    "phase": "idle",
+    "planted": false
+  },
+  "type": "item_instance"
+}

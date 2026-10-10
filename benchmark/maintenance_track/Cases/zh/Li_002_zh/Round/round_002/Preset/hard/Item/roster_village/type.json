@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Li_002 案例中的村民名册类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "roster_village",
+  "kind": "item",
+  "name": "roster_village",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "名册内容",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

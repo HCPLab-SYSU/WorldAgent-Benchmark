@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Cargo Owner; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "stack_front",
+    "kind": "second_level_graph"
+  },
+  "id": "cargo_owner",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Cargo Owner",
+  "properties": {
+    "name": "Cargo Owner"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Performs one verification against the actual document custody relations and the handover record, leaving a trigger with the verified objects and the conclusion; no persistent write, and it does not register the result or change physical locations automatically.",
+  "id": "inspect_handover",
+  "kind": "logic",
+  "name": "Verify the actual document custody relations",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The verifier this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "documents": {
+      "description": "The actual document identities verified this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "finding": {
+      "description": "Verification conclusion obtained from the actual custody relations",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The terminal holding the handover record to verify",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

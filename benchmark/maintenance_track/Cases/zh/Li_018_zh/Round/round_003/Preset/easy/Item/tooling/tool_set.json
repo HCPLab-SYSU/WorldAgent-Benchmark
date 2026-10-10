@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "装卸台料架上的刀具组，寿命计数为零",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "tool_set",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "刀具组",
+  "properties": {
+    "name": "刀具组"
+  },
+  "state": {
+    "life": 0,
+    "mounted": false,
+    "aligned": false
+  },
+  "type": "item_instance"
+}

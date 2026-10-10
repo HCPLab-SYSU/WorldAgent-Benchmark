@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "description": "independent clerk, and the person who witnessed the signing that night",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "ludeng",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lu Deng",
+  "properties": {
+    "role": "clerk"
+  },
+  "state": {
+    "conclusion": null,
+    "condition": "ready",
+    "statement": null
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "description": "指定接收者实际收到该报告所载的信息，标记报告已送达并知悉；Data查询不代替本行为，报告也不补写其中描述但未发生的世界过程。",
+  "id": "r2_receive_report",
+  "kind": "logic",
+  "name": "接收世界内报告",
+  "trigger_inputs": {
+    "recipient": {
+      "description": "实际接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "report": {
+      "description": "收到的报告",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "源命令或源报告",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$report",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Fire reinforcement team in the Old Granary Lane story",
+  "holder": {
+    "id": "fire_station",
+    "kind": "second_level_graph"
+  },
+  "id": "reinforce_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Fire reinforcement team",
+  "properties": {
+    "name": "Fire reinforcement team",
+    "role": "Fire reinforcement team"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

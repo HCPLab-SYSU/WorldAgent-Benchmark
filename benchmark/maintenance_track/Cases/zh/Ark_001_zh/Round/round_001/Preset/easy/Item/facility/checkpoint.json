@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "北门入城检查站",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "checkpoint",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北门检查站",
+  "properties": {
+    "name": "北门检查站",
+    "purpose": "入城检查"
+  },
+  "state": {
+    "operational": true,
+    "status": "open"
+  },
+  "type": "item_instance"
+}

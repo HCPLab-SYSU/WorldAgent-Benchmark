@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "两处窗口邻近的上部储物空间；不把储物间本身作为射击窗口。",
+  "id": "clock_upper_store",
+  "kind": "graph",
+  "name": "钟楼上部储物间",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

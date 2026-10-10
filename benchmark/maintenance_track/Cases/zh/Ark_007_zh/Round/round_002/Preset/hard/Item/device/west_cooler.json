@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_cooler",
+  "item_type_id": "device",
+  "name": "西冷却机",
+  "description": "散热翅片松脱，初始停止未维修的独立设备",
+  "asset_path": "Assets/objects/Ark/archive_cooler.json",
+  "properties": {
+    "purpose": "散热翅片松脱，初始停止未维修的独立设备"
+  },
+  "state": {
+    "power": "off",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "coldroom"
+  }
+}

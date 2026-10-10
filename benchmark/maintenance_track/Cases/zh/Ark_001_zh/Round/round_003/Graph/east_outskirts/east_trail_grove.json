@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "原文林间小路以东的林地。",
+  "id": "east_trail_grove",
+  "kind": "graph",
+  "name": "小路东侧林地",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Surface walk between the medical corner and the seedling station",
+  "id": "medical_walk",
+  "kind": "graph",
+  "name": "Medical-Seedling Walk",
+  "parent_id": "service",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

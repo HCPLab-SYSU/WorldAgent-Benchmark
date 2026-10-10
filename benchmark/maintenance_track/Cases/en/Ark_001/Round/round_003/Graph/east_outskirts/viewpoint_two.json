@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "The second marked observation vantage point, with a direct line of sight to heat_tower; this round's search team is not required to visit it.",
+  "id": "viewpoint_two",
+  "kind": "graph",
+  "name": "Second outskirts vantage point",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sightline:heat_tower"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

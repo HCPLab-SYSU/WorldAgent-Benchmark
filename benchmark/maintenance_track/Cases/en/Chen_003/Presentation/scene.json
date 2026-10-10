@@ -1,0 +1,194 @@
+{
+  "format_version": 1,
+  "fallback_asset": "Assets/objects/Chen/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "bridge": {
+          "asset_path": "Assets/objects/Chen/bridge.json",
+          "availability_id": "A016",
+          "description": "North Bridge facility"
+        },
+        "courier": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A021",
+          "description": "Medicine Courier Ino"
+        },
+        "culvert": {
+          "asset_path": "Assets/objects/Chen/culvert.json",
+          "availability_id": "A019",
+          "description": "North Culvert facility"
+        },
+        "doctor": {
+          "asset_path": "Assets/objects/Chen/medic.json",
+          "availability_id": "A022",
+          "description": "Dr. Cen"
+        },
+        "drain_worker": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A027",
+          "description": "Drainage Worker Olwen"
+        },
+        "east_winch": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A018",
+          "description": "East Winch"
+        },
+        "east_operator": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A031",
+          "description": "East Operator"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A024",
+          "description": "Engineer Luo'an"
+        },
+        "keeper": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A023",
+          "description": "Warehouse Keeper"
+        },
+        "mayor": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A025",
+          "description": "Mayor"
+        },
+        "medicine": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A029",
+          "description": "Antitoxin"
+        },
+        "patient": {
+          "asset_path": "Assets/objects/Chen/patient.json",
+          "availability_id": "A020",
+          "description": "Patient Nara"
+        },
+        "watcher": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A026",
+          "description": "Watcher Mira"
+        },
+        "west_winch": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A017",
+          "description": "West Winch"
+        },
+        "west_operator": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A030",
+          "description": "West Operator"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "chemist": {
+          "asset_path": "Assets/objects/Chen/medic.json",
+          "availability_id": "A048",
+          "description": "Water Quality Inspector Ada"
+        },
+        "well_filter": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A057",
+          "description": "Well Water Filter"
+        },
+        "main_pipe": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A055",
+          "description": "Main Water Pipe"
+        },
+        "technician": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A051",
+          "description": "Waterworks Technician"
+        },
+        "main_valve": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A056",
+          "description": "Waterworks Main Valve"
+        },
+        "clinic_sampler": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A049",
+          "description": "Clinic Sampler"
+        },
+        "market_sampler": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A050",
+          "description": "Market Sampler"
+        },
+        "clinic_sample": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A053",
+          "description": "Clinic Water Sample"
+        },
+        "market_sample": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A054",
+          "description": "Market Water Sample"
+        },
+        "water_outcome": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A052",
+          "description": "Water Supply Safety Conclusion"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "bridge": {
+          "asset_path": "Assets/objects/Chen/bridge.json",
+          "availability_id": "A016",
+          "description": "the same North Bridge facility under final certification"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A024",
+          "description": "Engineer Luo'an"
+        },
+        "emergency_plan": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A077",
+          "description": "Post-Earthquake Emergency Plan"
+        },
+        "support_worker": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A073",
+          "description": "East Abutment Support Worker"
+        },
+        "east_support": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A072",
+          "description": "East Abutment Support"
+        },
+        "anchor_operator_a": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A074",
+          "description": "East Windlass Operator A"
+        },
+        "anchor_operator_b": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A075",
+          "description": "East Windlass Operator B"
+        },
+        "east_anchor_a": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A070",
+          "description": "East Anchor A"
+        },
+        "east_anchor_b": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A071",
+          "description": "East Anchor B"
+        },
+        "bridge_outcome": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A076",
+          "description": "North Bridge Final Certification Record"
+        }
+      }
+    }
+  },
+  "title": "Copper Valley / Three-Day Crisis"
+}

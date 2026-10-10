@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Sunny-Slope Native Herbs; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "sunny_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "sun_herbs",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Sunny-Slope Native Herbs",
+  "properties": {
+    "name": "Sunny-Slope Native Herbs"
+  },
+  "state": {
+    "amount": 2,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

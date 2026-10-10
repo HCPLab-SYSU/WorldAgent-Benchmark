@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "river_reach",
+  "parent_id": "ashford_town",
+  "name": "灰河水面",
+  "description": "岸外河面，步行者不能直接进入",
+  "q": 1,
+  "r": 2,
+  "terrain": "river",
+  "tags": [
+    "water_barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

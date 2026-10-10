@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "灰岩驿站案例中的 shed_works 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "shed_works",
+  "kind": "item",
+  "name": "shed_works",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "iron_status": {
+      "description": "iron_status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "stone_status": {
+      "description": "stone_status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "wall_status": {
+      "description": "wall_status 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Power repair team in the Old Granary Lane story",
+  "holder": {
+    "id": "lane_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Power repair team",
+  "properties": {
+    "name": "Power repair team",
+    "role": "Power repair team"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

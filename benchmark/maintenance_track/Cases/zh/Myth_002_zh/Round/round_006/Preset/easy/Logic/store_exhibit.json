@@ -1,0 +1,39 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "store_exhibit",
+  "name": "把物证放入保管柜",
+  "description": "把本人保管的同一物证交存到同地证物柜的指定独立柜格，仅改变物证 holder；柜格由本次操作说明保留，物证身份不与柜体合并，不代替登记交接。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "交存者"
+    },
+    "exhibit": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同一独立物证"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收保管柜"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该柜中本次独立使用的柜格说明"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$exhibit",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$cabinet"
+    }
+  }
+}

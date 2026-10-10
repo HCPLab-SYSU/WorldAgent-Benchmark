@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "another lodging space on the same floor; it does not automatically become a witness source for last night",
+  "id": "other_room",
+  "kind": "graph",
+  "name": "the other guest room",
+  "parent_id": "guest_floor",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

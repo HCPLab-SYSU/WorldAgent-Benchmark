@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fixed_vent_duct",
+  "item_type_id": "fixture",
+  "name": "常设通风道",
+  "description": "常设通风道；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vent_pad"
+  },
+  "properties": {
+    "name": "常设通风道",
+    "category": "常设通风道"
+  },
+  "state": {
+    "status": "完好待接通"
+  }
+}

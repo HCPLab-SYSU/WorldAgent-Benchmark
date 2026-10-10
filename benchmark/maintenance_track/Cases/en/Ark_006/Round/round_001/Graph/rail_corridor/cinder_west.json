@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "personnel inspection stop beside the rail corridor entrance",
+  "id": "cinder_west",
+  "kind": "graph",
+  "name": "West Track-Bed Clearing",
+  "parent_id": "rail_corridor",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

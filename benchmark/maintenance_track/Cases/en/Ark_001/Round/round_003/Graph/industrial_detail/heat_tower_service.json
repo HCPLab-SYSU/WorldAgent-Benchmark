@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The maintenance ground beside the heat exhaust tower, without presetting any future survey operations.",
+  "id": "heat_tower_service",
+  "kind": "graph",
+  "name": "Heat exhaust tower maintenance side ground",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "城郊行动可通过的出城接近地坪，不预置队伍集结完成。",
+  "id": "city_east_staging",
+  "kind": "graph",
+  "name": "东侧出城接近坪",
+  "parent_id": "chernobog",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

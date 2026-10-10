@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Back door original seal; corresponds to entrance connection back_search_entry, not yet applied initially",
+  "holder": {
+    "id": "back_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "back_seal",
+  "item_type_id": "seal",
+  "kind": "item",
+  "name": "Back Door Original Seal",
+  "properties": {
+    "door": "back_gate",
+    "name": "Back Door Original Seal"
+  },
+  "state": {
+    "phase": "not_sealed"
+  },
+  "type": "item_instance"
+}

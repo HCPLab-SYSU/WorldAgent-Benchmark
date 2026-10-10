@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "the rooftop of Building B among the two dilapidated buildings, not yet occupied by a sniper or shelled",
+  "holder": {
+    "id": "ruin_b_roof",
+    "kind": "second_level_graph"
+  },
+  "id": "ruin_roof_b",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "rooftop of Building B, the dilapidated building in the south alley",
+  "properties": {
+    "name": "rooftop of Building B, the dilapidated building in the south alley",
+    "purpose": "rooftop firing position"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

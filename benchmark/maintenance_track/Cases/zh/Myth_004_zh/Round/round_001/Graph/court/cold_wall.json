@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cold_wall",
+  "parent_id": "court",
+  "name": "冷光翼北墙",
+  "description": "不向室外开放的实体工作翼边界",
+  "q": 2,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

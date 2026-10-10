@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "description": "The gate from the lock chamber to the outer bay; it cannot be reopened until the water pressure is equalized",
+  "holder": {
+    "id": "east_gate_cell",
+    "kind": "second_level_graph"
+  },
+  "id": "east_gate",
+  "item_type_id": "gate",
+  "kind": "item",
+  "name": "East Gate",
+  "properties": {
+    "role": "The gate from the lock chamber to the outer bay; it cannot be reopened until the water pressure is equalized"
+  },
+  "state": {
+    "open": true
+  },
+  "type": "item_instance"
+}

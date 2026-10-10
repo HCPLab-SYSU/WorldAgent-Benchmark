@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Calibrate the formation core; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "calibrate_core",
+  "kind": "logic",
+  "name": "Calibrate the formation core",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.calibrated",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

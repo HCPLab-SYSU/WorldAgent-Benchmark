@@ -1,0 +1,15 @@
+{
+  "description": "受损中继使军警加密频道与罗德岛联络实际中断。",
+  "id": "interrupt_radio_link",
+  "kind": "logic",
+  "name": "军警与罗德岛联络中断",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "radio_link",
+    "target_kind": "item",
+    "value": "disconnected"
+  },
+  "asset_path": null
+}

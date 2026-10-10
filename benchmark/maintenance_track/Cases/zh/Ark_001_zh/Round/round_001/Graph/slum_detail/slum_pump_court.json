@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "水塔北侧的泵房外地坪，不增加供水故障事件。",
+  "id": "slum_pump_court",
+  "kind": "graph",
+  "name": "水塔北侧泵坪",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

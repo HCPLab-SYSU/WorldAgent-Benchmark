@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An auxiliary passage before entering the operating room from the medical corridor.",
+  "id": "surgical_corridor",
+  "kind": "graph",
+  "name": "Pre-Surgery Area Passage",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

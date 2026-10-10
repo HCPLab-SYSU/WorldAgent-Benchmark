@@ -1,0 +1,65 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "description": "织坊大单中已由GT声明的原单据与记录",
+  "asset_path": "Assets/objects/Li/document.json",
+  "name": "原单据与记录",
+  "holder": {
+    "mode": "optional",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    },
+    "source_text": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "初始原文或本批契约说明，不等于后续已经登记"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已经发生事实的累计登记正文"
+    },
+    "owner_signed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "坊主本人是否在本原件署押"
+    },
+    "merchant_signed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "管家本人是否在本原件署押"
+    },
+    "accepted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本雇约是否已实际被接受"
+    },
+    "paid": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本条对应支付是否已实际完成"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本原件是否已正式归档"
+    }
+  }
+}

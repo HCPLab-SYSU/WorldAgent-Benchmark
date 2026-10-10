@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "give_testimony",
+  "name": "一位见证人独立陈述",
+  "description": "只表示该位见证人的实际陈述，不代表他人发言，不自动写成证词册。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际陈述者"
+    },
+    "account": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该位见证人的陈述"
+    },
+    "listener": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同在阅览室实际听取本次陈述的眠"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "A dry covered transport segment behind the custody wing lobby",
+  "id": "secure_passage",
+  "kind": "graph",
+  "name": "Secure storage buffer gallery",
+  "parent_id": "hall",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

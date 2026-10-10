@@ -1,0 +1,21 @@
+{
+  "description": "博士收到通报后独自站在地图前长时间思考；该无写入动作记录实际驻足过程，不要求没有给出的分钟数，也不代替形成研判。",
+  "id": "ark3_stand_before_map",
+  "kind": "logic",
+  "name": "博士独自在地图前驻足",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

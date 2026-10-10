@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the command post's establishment in the task assignment book; single-item write to state.content",
+  "id": "register_command_post",
+  "kind": "logic",
+  "name": "register command post establishment",
+  "trigger_inputs": {
+    "book": {
+      "description": "the book provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

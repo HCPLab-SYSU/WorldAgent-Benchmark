@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "进阶料库旁登记纹晶领用与成符的账册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inscribing_desk"
+  },
+  "id": "crystal_ledger",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "晶料账",
+  "properties": {
+    "category": "晶料账",
+    "name": "晶料账"
+  },
+  "state": {
+    "content": "未开账",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

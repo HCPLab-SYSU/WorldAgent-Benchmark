@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Re-inspect main tool wear and append a judgment; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "judge_tool_wear",
+  "kind": "logic",
+  "name": "Re-inspect main tool wear and append a judgment",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "tool_ledger",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

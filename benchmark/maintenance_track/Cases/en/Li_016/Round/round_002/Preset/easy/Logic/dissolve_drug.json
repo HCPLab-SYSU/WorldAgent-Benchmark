@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "first stage: the medicinal power dissolves; implements only this single-path write and does not replace arrival or other stages",
+  "id": "dissolve_drug",
+  "kind": "logic",
+  "name": "first stage: the medicinal power dissolves",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.drug_phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "dissolved"
+  }
+}

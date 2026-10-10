@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "one of the police officers at the sentry box, responsible for order in the plaza",
+  "holder": {
+    "id": "square_police_booth",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_cop_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Plaza Police Officer A",
+  "properties": {
+    "name": "Plaza Police Officer A",
+    "role": "police officer"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Alchemy Room Cashbox; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "alchemy_room",
+    "kind": "second_level_graph"
+  },
+  "id": "alchemy_cash",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Alchemy Room Cashbox",
+  "properties": {
+    "name": "Alchemy Room Cashbox"
+  },
+  "state": {
+    "amount": 0,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

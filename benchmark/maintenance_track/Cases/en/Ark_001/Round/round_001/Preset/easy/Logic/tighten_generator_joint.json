@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The technician tightens the bolts of Generator Unit 3's cooling pipe joint, stopping the leak.",
+  "id": "tighten_generator_joint",
+  "kind": "logic",
+  "name": "Tighten the Generator Unit 3 joint",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.joint_leaking",
+    "target_id": "generator_3",
+    "target_kind": "item",
+    "value": false
+  }
+}

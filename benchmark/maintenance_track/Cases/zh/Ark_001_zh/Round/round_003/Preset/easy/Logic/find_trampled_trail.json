@@ -1,0 +1,21 @@
+{
+  "description": "侦察员在农业站东北林间发现频繁踩踏、通向谷仓的小路；实际把本次内容写入记录。",
+  "id": "find_trampled_trail",
+  "kind": "logic",
+  "name": "发现频繁踩踏的小路",
+  "trigger_inputs": {
+    "actor": {
+      "description": "侦察干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "trail_notes",
+    "target_kind": "item",
+    "value": "发现农业站东北林间频繁踩踏的小路"
+  },
+  "asset_path": null
+}

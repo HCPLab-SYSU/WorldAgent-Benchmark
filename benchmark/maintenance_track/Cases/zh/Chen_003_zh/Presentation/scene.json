@@ -1,0 +1,194 @@
+{
+  "format_version": 1,
+  "fallback_asset": "Assets/objects/Chen/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "bridge": {
+          "asset_path": "Assets/objects/Chen/bridge.json",
+          "availability_id": "A016",
+          "description": "北桥设施"
+        },
+        "courier": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A021",
+          "description": "药品运送员伊诺"
+        },
+        "culvert": {
+          "asset_path": "Assets/objects/Chen/culvert.json",
+          "availability_id": "A019",
+          "description": "北侧涵洞设施"
+        },
+        "doctor": {
+          "asset_path": "Assets/objects/Chen/medic.json",
+          "availability_id": "A022",
+          "description": "岑医生"
+        },
+        "drain_worker": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A027",
+          "description": "排水工欧文"
+        },
+        "east_winch": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A018",
+          "description": "东侧卷扬机"
+        },
+        "east_operator": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A031",
+          "description": "东机手"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A024",
+          "description": "工程师洛安"
+        },
+        "keeper": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A023",
+          "description": "仓库管理员"
+        },
+        "mayor": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A025",
+          "description": "镇长"
+        },
+        "medicine": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A029",
+          "description": "抗毒血清"
+        },
+        "patient": {
+          "asset_path": "Assets/objects/Chen/patient.json",
+          "availability_id": "A020",
+          "description": "患者娜拉"
+        },
+        "watcher": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A026",
+          "description": "瞭望员米拉"
+        },
+        "west_winch": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A017",
+          "description": "西侧卷扬机"
+        },
+        "west_operator": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A030",
+          "description": "西机手"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "chemist": {
+          "asset_path": "Assets/objects/Chen/medic.json",
+          "availability_id": "A048",
+          "description": "水质检验员艾达"
+        },
+        "well_filter": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A057",
+          "description": "井水滤芯"
+        },
+        "main_pipe": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A055",
+          "description": "主输水管"
+        },
+        "technician": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A051",
+          "description": "净水站技师"
+        },
+        "main_valve": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A056",
+          "description": "净水站总阀"
+        },
+        "clinic_sampler": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A049",
+          "description": "诊所采样员"
+        },
+        "market_sampler": {
+          "asset_path": "Assets/objects/Chen/scout.json",
+          "availability_id": "A050",
+          "description": "集市采样员"
+        },
+        "clinic_sample": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A053",
+          "description": "诊所水样"
+        },
+        "market_sample": {
+          "asset_path": "Assets/objects/Chen/medicine.json",
+          "availability_id": "A054",
+          "description": "集市水样"
+        },
+        "water_outcome": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A052",
+          "description": "供水安全结论"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "bridge": {
+          "asset_path": "Assets/objects/Chen/bridge.json",
+          "availability_id": "A016",
+          "description": "最终认证的北桥设施"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A024",
+          "description": "工程师洛安"
+        },
+        "emergency_plan": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A077",
+          "description": "震后应急方案"
+        },
+        "support_worker": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A073",
+          "description": "东桥台支护员"
+        },
+        "east_support": {
+          "asset_path": "Assets/objects/Chen/generic.json",
+          "availability_id": "A072",
+          "description": "东桥台支撑"
+        },
+        "anchor_operator_a": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A074",
+          "description": "东锚机手甲"
+        },
+        "anchor_operator_b": {
+          "asset_path": "Assets/objects/Chen/engineer.json",
+          "availability_id": "A075",
+          "description": "东锚机手乙"
+        },
+        "east_anchor_a": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A070",
+          "description": "东锚机甲"
+        },
+        "east_anchor_b": {
+          "asset_path": "Assets/objects/Chen/winch.json",
+          "availability_id": "A071",
+          "description": "东锚机乙"
+        },
+        "bridge_outcome": {
+          "asset_path": "Assets/objects/Chen/record.json",
+          "availability_id": "A076",
+          "description": "北桥最终认证记录"
+        }
+      }
+    }
+  },
+  "title": "铜谷 / 三日危机"
+}

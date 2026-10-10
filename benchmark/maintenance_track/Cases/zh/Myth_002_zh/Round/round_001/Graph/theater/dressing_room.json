@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dressing_room",
+  "parent_id": "theater",
+  "name": "化妆间",
+  "description": "内部演员准备空间，外墙没有出入口",
+  "q": -2,
+  "r": 1,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

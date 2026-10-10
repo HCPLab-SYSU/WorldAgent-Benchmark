@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Move one item by one adjacent cell while the operator is actually on the spot; writes only the item holder and changes no quantity",
+  "id": "move_object_once",
+  "kind": "logic",
+  "name": "Move an item one step",
+  "trigger_inputs": {
+    "actor": {
+      "description": "actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "captives",
+  "item_type_id": "person",
+  "name": "两名独立敌卒",
+  "description": "固定两名敌卒；与伏兵群分开，投降后仍为同一两人，不得改变成员数。",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "两名独立敌卒"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ambush_bluff"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "assistant",
+  "item_type_id": "person",
+  "name": "取证副手",
+  "description": "取证副手；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "取证副手"
+  },
+  "state": {
+    "case_status": "not_suspect",
+    "penalty": "none"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "manor_hall"
+  },
+  "asset_path": "Assets/objects/Li/investigator.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Cliff with no path below the lighthouse",
+  "id": "wind_cliff",
+  "kind": "graph",
+  "name": "Lighthouse South Cliff",
+  "parent_id": "harbor",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

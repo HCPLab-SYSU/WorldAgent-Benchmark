@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "总部内用于日常调度的房间。",
+  "id": "lg_hq_dispatch",
+  "kind": "graph",
+  "name": "近卫局调度室",
+  "parent_id": "lg_hq_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

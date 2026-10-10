@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "med_lane",
+  "parent_id": "front_camp",
+  "name": "营内医送道",
+  "description": "营内医送道的实际空间地块",
+  "q": 8,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "one portion of pure water prepared per the isolation protocol",
+  "holder": {
+    "id": "seal_room",
+    "kind": "second_level_graph"
+  },
+  "id": "pure_water",
+  "item_type_id": "crystal",
+  "kind": "item",
+  "name": "Pure Water",
+  "properties": {
+    "name": "Pure Water"
+  },
+  "state": {
+    "amount": 1,
+    "washed": false
+  },
+  "type": "item_instance"
+}

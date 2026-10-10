@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Old cultivation plot on the east side, free of spores",
+  "id": "east_bed",
+  "kind": "graph",
+  "name": "East Old Bed",
+  "parent_id": "cultivation",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

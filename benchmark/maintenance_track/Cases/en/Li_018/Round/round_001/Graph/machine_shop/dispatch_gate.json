@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Delivery position inside the gate and outside the store; the boundary of in-plant transport",
+  "id": "dispatch_gate",
+  "kind": "graph",
+  "name": "Dispatch gate",
+  "parent_id": "machine_shop",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

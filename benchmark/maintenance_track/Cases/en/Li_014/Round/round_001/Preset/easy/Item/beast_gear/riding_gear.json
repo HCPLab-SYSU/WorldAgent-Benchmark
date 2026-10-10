@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Riding Gear; the same real identity as described in every Round",
+  "holder": {
+    "id": "camel_train",
+    "kind": "item"
+  },
+  "id": "riding_gear",
+  "item_type_id": "beast_gear",
+  "kind": "item",
+  "name": "Riding Gear",
+  "properties": {
+    "name": "Riding Gear",
+    "role": "Riding Gear"
+  },
+  "state": {
+    "phase": "fitted",
+    "ready": true,
+    "secured": false
+  },
+  "type": "item_instance"
+}

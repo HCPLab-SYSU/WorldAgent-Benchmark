@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete warming treatment for the specified survivor; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "warm_survivor",
+  "kind": "logic",
+  "name": "Complete warming treatment for the specified survivor",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The executor of this action; environmental changes use the defined storm entity",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single object changed this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.warm",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

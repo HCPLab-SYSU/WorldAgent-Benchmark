@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Car wall outside the duty room cannot be crossed",
+  "id": "snow_baggage_right",
+  "kind": "graph",
+  "name": "Snow right of the baggage car",
+  "parent_id": "train",
+  "q": 15,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,215 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "dune_caravan_graph",
+  "connections": {
+    "marker_end_oasis_approach": {
+      "id": "marker_end_oasis_approach",
+      "a_id": "marker_end",
+      "b_id": "oasis_approach",
+      "form": "road",
+      "name": "marker_end 至 oasis_approach",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "oasis_approach_oasis_gate": {
+      "id": "oasis_approach_oasis_gate",
+      "a_id": "oasis_approach",
+      "b_id": "oasis_gate",
+      "form": "road",
+      "name": "oasis_approach 至 oasis_gate",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "oasis_gate_palm_rows": {
+      "id": "oasis_gate_palm_rows",
+      "a_id": "oasis_gate",
+      "b_id": "palm_rows",
+      "form": "road",
+      "name": "oasis_gate 至 palm_rows",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "palm_rows_yard_lane": {
+      "id": "palm_rows_yard_lane",
+      "a_id": "palm_rows",
+      "b_id": "yard_lane",
+      "form": "road",
+      "name": "palm_rows 至 yard_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_lane_trade_yard": {
+      "id": "yard_lane_trade_yard",
+      "a_id": "yard_lane",
+      "b_id": "trade_yard",
+      "form": "road",
+      "name": "yard_lane 至 trade_yard",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "oasis_gate_weigh_dune": {
+      "id": "oasis_gate_weigh_dune",
+      "a_id": "oasis_gate",
+      "b_id": "weigh_dune",
+      "form": "road",
+      "name": "oasis_gate 至 weigh_dune",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "weigh_dune_yard_lane": {
+      "id": "weigh_dune_yard_lane",
+      "a_id": "weigh_dune",
+      "b_id": "yard_lane",
+      "form": "road",
+      "name": "weigh_dune 至 yard_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "trade_yard_storage_lane": {
+      "id": "trade_yard_storage_lane",
+      "a_id": "trade_yard",
+      "b_id": "storage_lane",
+      "form": "road",
+      "name": "trade_yard 至 storage_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "storage_lane_stash_row": {
+      "id": "storage_lane_stash_row",
+      "a_id": "storage_lane",
+      "b_id": "stash_row",
+      "form": "road",
+      "name": "storage_lane 至 stash_row",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "palm_rows_tax_lane": {
+      "id": "palm_rows_tax_lane",
+      "a_id": "palm_rows",
+      "b_id": "tax_lane",
+      "form": "road",
+      "name": "palm_rows 至 tax_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tax_lane_tax_desk": {
+      "id": "tax_lane_tax_desk",
+      "a_id": "tax_lane",
+      "b_id": "tax_desk",
+      "form": "road",
+      "name": "tax_lane 至 tax_desk",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_lane_archive_lane": {
+      "id": "yard_lane_archive_lane",
+      "a_id": "yard_lane",
+      "b_id": "archive_lane",
+      "form": "road",
+      "name": "yard_lane 至 archive_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_lane_archive_box": {
+      "id": "archive_lane_archive_box",
+      "a_id": "archive_lane",
+      "b_id": "archive_box",
+      "form": "road",
+      "name": "archive_lane 至 archive_box",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "trade_yard_guild_lane": {
+      "id": "trade_yard_guild_lane",
+      "a_id": "trade_yard",
+      "b_id": "guild_lane",
+      "form": "road",
+      "name": "trade_yard 至 guild_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "guild_lane_guild_hall": {
+      "id": "guild_lane_guild_hall",
+      "a_id": "guild_lane",
+      "b_id": "guild_hall",
+      "form": "road",
+      "name": "guild_lane 至 guild_hall",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "canyon_exit_marker_end": {
+      "id": "canyon_exit_marker_end",
+      "a_id": "canyon_exit",
+      "b_id": "marker_end",
+      "form": "road",
+      "name": "canyon_exit 至 marker_end",
+      "description": "干谷外岔与绿洲末标的跨区边界接合；末标之后还须走接近道才到城门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

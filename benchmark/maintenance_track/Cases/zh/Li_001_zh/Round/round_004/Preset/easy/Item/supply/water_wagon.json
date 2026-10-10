@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "旧仓巷故事中的水车",
+  "holder": {
+    "id": "second_water",
+    "kind": "second_level_graph"
+  },
+  "id": "water_wagon",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "水车",
+  "properties": {
+    "category": "supply",
+    "name": "水车"
+  },
+  "state": {
+    "quantity": 20,
+    "unit": "桶"
+  },
+  "type": "item_instance"
+}

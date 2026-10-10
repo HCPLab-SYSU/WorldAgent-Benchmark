@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "发言者实际向文档内容所指的接收方发送该报告。只记录本次发送，不自动产生接收、执行或报告提及的世界事实。",
+  "id": "send_report",
+  "kind": "logic",
+  "name": "发出明确报告或通信",
+  "trigger_inputs": {
+    "record": {
+      "description": "具有明确内容和来源的本次行为记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "实际执行本能力的行为者；接报时为接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

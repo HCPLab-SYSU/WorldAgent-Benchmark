@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quay_water",
+  "parent_id": "wharf_quay",
+  "name": "潮尺外深水",
+  "description": "潮尺外深水的实际空间格位",
+  "q": 4,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

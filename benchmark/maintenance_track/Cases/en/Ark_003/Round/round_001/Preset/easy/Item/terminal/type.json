@@ -1,0 +1,52 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_terminal.json",
+  "description": "Communication messages, navigation arrangements and archive state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "terminal",
+  "kind": "item",
+  "name": "Harbor radio terminal",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "archived": {
+      "description": "Whether this rescue archive is filed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "arrival_report": {
+      "description": "Vessel arrival-position code",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "hospital_reply": {
+      "description": "Initially null, meaning no usable hospital acceptance record exists yet; after the reply is actually received and archived, it stores a non-empty reply containing the reception information",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "navigation": {
+      "description": "Current navigation arrangement",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "safe_report": {
+      "description": "Reception report for people and supplies",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "tide_report": {
+      "description": "Actually recorded tide conditions",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

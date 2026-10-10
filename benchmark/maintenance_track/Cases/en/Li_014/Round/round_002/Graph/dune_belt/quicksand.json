@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/sand.json",
+  "description": "Quicksand's real spatial cell",
+  "id": "quicksand",
+  "kind": "graph",
+  "name": "Quicksand",
+  "parent_id": "dune_belt",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sand",
+  "type": "second_level_graph_meta"
+}

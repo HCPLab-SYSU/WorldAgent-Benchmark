@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "description": "The case board at the reading desk that records investigation inferences, the standard timeline, and handover facts; initially no judgement is recorded",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "board",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Case board",
+  "properties": {},
+  "state": {
+    "comparison": null,
+    "compartment": null,
+    "completed": false,
+    "copy_text": null,
+    "finding": null,
+    "identity": "Case board",
+    "inference": null,
+    "playing": false,
+    "sealed": false,
+    "timeline": null,
+    "verification": null
+  },
+  "type": "item_instance"
+}

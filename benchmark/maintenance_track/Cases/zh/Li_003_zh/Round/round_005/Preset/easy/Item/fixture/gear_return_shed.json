@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "救援器材回库棚",
+  "holder": {
+    "id": "tool_return_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "gear_return_shed",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "器材回库棚",
+  "properties": {
+    "category": "fixture",
+    "name": "器材回库棚"
+  },
+  "state": {
+    "status": "待归位"
+  },
+  "type": "item_instance"
+}

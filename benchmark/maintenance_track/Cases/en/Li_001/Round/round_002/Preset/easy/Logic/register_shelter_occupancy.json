@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Write the shelter latest roll-call snapshot count into the capacity ledger; single-item write to state.counted_snapshot",
+  "id": "register_shelter_occupancy",
+  "kind": "logic",
+  "name": "Register shelter headcount",
+  "trigger_inputs": {
+    "counted_snapshot": {
+      "description": "Independent snapshot count obtained by a roll call after arrival this time; does not update automatically with holder movement",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "shelter": {
+      "description": "shelter provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.counted_snapshot",
+    "target_id": "$shelter",
+    "target_kind": "item",
+    "value": "$counted_snapshot"
+  }
+}

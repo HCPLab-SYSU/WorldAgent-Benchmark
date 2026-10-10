@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_burial",
+  "name": "实际安葬结果登记",
+  "description": "仅写单件记录的一项事实；不代替移动、施工、开关、交接或资源消耗",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一写入对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一行为产生的实际状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

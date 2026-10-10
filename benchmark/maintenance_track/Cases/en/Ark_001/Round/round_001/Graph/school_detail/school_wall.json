@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The wall where the two missing students climbed over to the slum.",
+  "id": "school_wall",
+  "kind": "graph",
+  "name": "School Wall-Climbing Spot",
+  "parent_id": "school_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

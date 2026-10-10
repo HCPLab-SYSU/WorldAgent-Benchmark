@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The staff officer photographs the already-compared map fragment and saves the image; actually write this content into the record.",
+  "id": "photograph_observation_map",
+  "kind": "logic",
+  "name": "Map photographed for the record",
+  "trigger_inputs": {
+    "actor": {
+      "description": "staff officer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "Map pending photography",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "map_photo",
+    "target_kind": "item",
+    "value": "Map photos archived: three vantage points and observation markings clearly visible"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lathe",
+  "name": "车床本体",
+  "description": "固定在机床区的实际车床，非配电室回路",
+  "item_type_id": "machine",
+  "asset_path": "Assets/objects/Li/lathe.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lathe_bay"
+  },
+  "properties": {
+    "name": "车床本体"
+  },
+  "state": {
+    "cooling": false,
+    "offset": "未设定",
+    "spin_tested": false
+  }
+}

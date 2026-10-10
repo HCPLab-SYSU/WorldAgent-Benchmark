@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "storage",
+  "name": "医院药柜",
+  "description": "接收药品的固定储存设施",
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

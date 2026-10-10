@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fuel_pack",
+  "item_type_id": "stock",
+  "name": "备用火把补燃料包",
+  "description": "备用火把补燃料包；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "备用火把补燃料包"
+  },
+  "state": {
+    "quantity": 1
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

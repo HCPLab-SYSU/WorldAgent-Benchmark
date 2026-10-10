@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "罗德岛联络处可授权调拨的备用筛查试剂",
+  "holder": {
+    "id": "lg_liaison",
+    "kind": "second_level_graph"
+  },
+  "id": "reserve_reagent",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "备用试剂库存",
+  "properties": {
+    "name": "备用试剂库存",
+    "purpose": "罗德岛联络处可授权调拨的备用筛查试剂"
+  },
+  "state": {
+    "status": "reserve"
+  },
+  "type": "item_instance"
+}

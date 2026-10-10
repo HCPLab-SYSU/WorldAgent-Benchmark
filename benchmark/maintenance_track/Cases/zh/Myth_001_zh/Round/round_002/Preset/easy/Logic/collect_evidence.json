@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_evidence",
+  "name": "一名人员领取一件现存证物，只改变该物 holder 为领取人",
+  "description": "一名人员领取一件现存证物，只改变该物 holder 为领取人。仅改变目标 holder；携带物沿既有 holder 链随行，不复制，不自动走完后续路径。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次移动的人员或交接的证物"
+    },
+    "destination": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次直接抵达或交接目的地"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$destination"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "year-end sold brick batch, whose amount and position are independent of other batches",
+  "holder": {
+    "id": "stock_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "sold_brick",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "year-end sold brick batch",
+  "properties": {
+    "name": "year-end sold brick batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

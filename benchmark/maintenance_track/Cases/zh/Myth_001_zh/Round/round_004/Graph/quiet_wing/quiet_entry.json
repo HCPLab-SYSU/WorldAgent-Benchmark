@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quiet_entry",
+  "parent_id": "quiet_wing",
+  "name": "静区入口",
+  "description": "主楼服务走廊接入的分流门厅",
+  "q": 0,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

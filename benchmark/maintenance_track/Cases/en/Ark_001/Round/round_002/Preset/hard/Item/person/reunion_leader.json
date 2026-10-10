@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "Squad leader in charge of the remaining forces at the water tower position",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "reunion_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Reunion squad leader",
+  "properties": {
+    "name": "Reunion squad leader",
+    "role": "Reunion squad leader"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

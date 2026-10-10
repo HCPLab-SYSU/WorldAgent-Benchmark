@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The loading crane halts operation and stops in mid-air, changing only that object's state.status; it does not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_crane_stops",
+  "kind": "logic",
+  "name": "The loading crane halts operation and stops in mid-air",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_loading_crane",
+    "target_kind": "item",
+    "value": "stopped_suspended"
+  }
+}

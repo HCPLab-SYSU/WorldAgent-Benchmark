@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "The warehouse building is fixed in the inner area; custody procedures are handled outside the front door, and a custodian change does not move the building",
+  "holder": {
+    "id": "stack_inner",
+    "kind": "second_level_graph"
+  },
+  "id": "warehouse",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Warehouse Custody Facility",
+  "properties": {
+    "capacity": 12,
+    "name": "Warehouse Custody Facility"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": "cargo_owner",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

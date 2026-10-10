@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "The towable cart declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "cart",
+  "kind": "item",
+  "name": "Towable cart",
+  "properties": {
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

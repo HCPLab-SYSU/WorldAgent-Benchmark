@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Append this round's actual stable reading or reading description to the temperature record, keeping earlier observations and alarms; it does not automatically confirm stability or produce seedlings.",
+  "id": "append_temperature_reading",
+  "kind": "logic",
+  "name": "Append Actual Temperature Reading",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual recorder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "readings": {
+      "description": "keep all earlier entries and append this round's actual reading; the temperature number is not fixed",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "target": {
+      "description": "the temperature record in the same place",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.readings",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$readings"
+  }
+}

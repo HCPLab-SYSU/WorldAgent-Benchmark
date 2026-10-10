@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ticket_shelter",
+  "parent_id": "court",
+  "name": "避雨候场区",
+  "description": "开幕延期后访客使用的有顶空场",
+  "q": -1,
+  "r": 3,
+  "terrain": "floor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

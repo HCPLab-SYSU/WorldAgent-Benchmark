@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The advancing military police crush the resistance on the north side of the slum, changing the corresponding remnant force's combat state from resistance to collapse; no automatic southward retreat.",
+  "id": "r2_north_defeated",
+  "kind": "logic",
+  "name": "Clearance operation crushes the northern resistance",
+  "trigger_inputs": {
+    "attacker": {
+      "description": "Military police advancing in the clearance",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "force": {
+      "description": "Remnant force on the north side",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$force",
+    "target_kind": "item",
+    "value": "defeated"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "apprentice": {
+          "availability_id": "A012",
+          "description": "学徒",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "examiner": {
+          "availability_id": "A013",
+          "description": "考官",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "exam_token": {
+          "availability_id": "A014",
+          "description": "考核令",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "stone_stock": {
+          "availability_id": "A015",
+          "description": "纹石库存",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "fire_rune_1": {
+          "availability_id": "A016",
+          "description": "火符一",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "fire_rune_2": {
+          "availability_id": "A017",
+          "description": "火符二",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "water_rune": {
+          "availability_id": "A018",
+          "description": "水符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "wind_rune": {
+          "availability_id": "A019",
+          "description": "风符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "steam_rune": {
+          "availability_id": "A020",
+          "description": "蒸汽符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "flame_wind_rune": {
+          "availability_id": "A021",
+          "description": "风火符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "stone_ledger": {
+          "availability_id": "A022",
+          "description": "符料账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "assessment_note": {
+          "availability_id": "A023",
+          "description": "评定记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "artisan_roll": {
+          "availability_id": "A024",
+          "description": "匠籍",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "rune_manual": {
+          "availability_id": "A044",
+          "description": "合成图谱",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crystal_stock": {
+          "availability_id": "A045",
+          "description": "纹晶库存",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "mist_rune": {
+          "availability_id": "A046",
+          "description": "雾晶符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "blaze_rune": {
+          "availability_id": "A047",
+          "description": "焰风符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "crystal_ledger": {
+          "availability_id": "A048",
+          "description": "晶料账",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "formation_map": {
+          "availability_id": "A063",
+          "description": "符阵图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "formation_altar": {
+          "availability_id": "A064",
+          "description": "符阵台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "thunder_stone_stock": {
+          "availability_id": "A065",
+          "description": "雷纹石库存",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "thunder_rune": {
+          "availability_id": "A066",
+          "description": "雷符",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "triple_seal": {
+          "availability_id": "A067",
+          "description": "雾焰雷印",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "circuit_record": {
+          "availability_id": "A068",
+          "description": "回路记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "advanced_roll": {
+          "availability_id": "A075",
+          "description": "进阶册及印匣",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "foul_rune": {
+          "availability_id": "A096",
+          "description": "污染来源符坯及其封存净符阶段",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "pure_water": {
+          "availability_id": "A097",
+          "description": "净化水",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "seal_cabinet": {
+          "availability_id": "A098",
+          "description": "封存柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "seal_record": {
+          "availability_id": "A099",
+          "description": "封存记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ward_pillar_east": {
+          "availability_id": "A100",
+          "description": "东结界柱",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "ward_pillar_west": {
+          "availability_id": "A101",
+          "description": "西结界柱",
+          "asset_path": "Assets/objects/Li/rune_stone.json"
+        },
+        "isolation_protocol": {
+          "availability_id": "A102",
+          "description": "隔离规程",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "isolation_barrier": {
+          "availability_id": "A103",
+          "description": "隔离结界",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "vault_record": {
+          "availability_id": "A107",
+          "description": "库房清点记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "review_badge": {
+          "availability_id": "A120",
+          "description": "终评课牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "course_roster": {
+          "availability_id": "A121",
+          "description": "课业名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "verdict_record": {
+          "availability_id": "A122",
+          "description": "终评结论记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "official_roll": {
+          "availability_id": "A123",
+          "description": "正式符工籍册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "judging_table": {
+          "availability_id": "A129",
+          "description": "评审台桌体",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "deputy_a": {
+          "availability_id": "A131",
+          "description": "副考甲",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        },
+        "deputy_b": {
+          "availability_id": "A132",
+          "description": "副考乙",
+          "asset_path": "Assets/objects/Li/cultivator.json"
+        }
+      }
+    }
+  },
+  "title": "符工 / 考核"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "storehouse facility; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "storehouse",
+    "kind": "second_level_graph"
+  },
+  "id": "warehouse",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "storehouse facility",
+  "properties": {
+    "name": "storehouse facility"
+  },
+  "state": {
+    "capacity": 30,
+    "phase": "unfinished"
+  },
+  "type": "item_instance"
+}

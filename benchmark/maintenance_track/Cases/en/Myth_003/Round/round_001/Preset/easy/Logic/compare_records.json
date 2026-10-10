@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Compare a set of related features among explicit sources and record this comparison conclusion; it does not automatically collect sources or form an attribution inference",
+  "id": "compare_records",
+  "kind": "logic",
+  "name": "Compare evidence features",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The comparer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "comparison": {
+      "description": "The feature comparison result this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "record": {
+      "description": "Evidence or case board that stores the comparison understanding",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The existing sources actually compared",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.comparison",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": "$comparison"
+  }
+}

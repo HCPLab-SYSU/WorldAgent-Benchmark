@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "ration batch; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "ration batch",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "Usable ration days for the whole party",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "正在北门区域外侧集结、尚未到达北门战位的军警增援；ready表示已到位",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "police_reinforce",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "军警增援队",
+  "properties": {
+    "name": "军警增援队",
+    "role": "军警"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "北门爆炸中塌落的侧闸；status表示闸体完整性",
+  "holder": {
+    "id": "north_side_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "north_side_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "北门侧闸",
+  "properties": {
+    "name": "北门侧闸",
+    "purpose": "北门爆炸中塌落的侧闸；status表示闸体完整性"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

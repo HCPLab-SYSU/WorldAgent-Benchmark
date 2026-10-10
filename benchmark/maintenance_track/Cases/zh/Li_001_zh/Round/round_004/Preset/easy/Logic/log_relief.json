@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_relief",
+  "name": "发放饮水食物",
+  "description": "从安置点物资库存实际发出一批饮水食物，扣减剩余库存",
+  "asset_path": null,
+  "trigger_inputs": {
+    "supply": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "待配发库存"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "扣除实际发出部分后的库存"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$supply",
+    "path": "state.quantity",
+    "value": "$remaining"
+  }
+}

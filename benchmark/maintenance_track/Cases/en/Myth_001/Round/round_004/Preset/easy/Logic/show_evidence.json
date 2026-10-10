@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The holder shows this original item to a specified reader at the scene where the original is; the item's identity, content and holding relation do not change. This is an actual showing; it does not replace the reader's later examination, nor automatically form an observation or conclusion.",
+  "id": "show_evidence",
+  "kind": "logic",
+  "name": "A holder shows an original item to a reader present",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the holder who actually shows the original item",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reader": {
+      "description": "a reader at the same scene who is shown the original item",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the same original item actually shown",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

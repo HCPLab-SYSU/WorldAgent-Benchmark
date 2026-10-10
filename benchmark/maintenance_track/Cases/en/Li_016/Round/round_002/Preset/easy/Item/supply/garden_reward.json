@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Keeper's Reward Money Box; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "herb_garden",
+    "kind": "second_level_graph"
+  },
+  "id": "garden_reward",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Keeper's Reward Money Box",
+  "properties": {
+    "name": "Keeper's Reward Money Box"
+  },
+  "state": {
+    "amount": 3,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

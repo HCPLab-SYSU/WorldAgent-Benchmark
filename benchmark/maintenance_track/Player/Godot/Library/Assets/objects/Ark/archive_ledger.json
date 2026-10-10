@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#D0B787",
+  "priority": 72,
+  "state_overlays": [
+    {
+      "field": "received",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "catalogued",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    }
+  ]
+}

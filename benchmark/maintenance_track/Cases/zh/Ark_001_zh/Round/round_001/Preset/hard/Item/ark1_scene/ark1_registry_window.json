@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "朝街窗户真实完整性",
+  "holder": {
+    "id": "north_registry",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_registry_window",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "登记处临街窗",
+  "properties": {
+    "name": "登记处临街窗",
+    "purpose": "朝街窗户真实完整性"
+  },
+  "state": {
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

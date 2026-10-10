@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "crane_lane",
+  "parent_id": "wharf_quay",
+  "name": "吊台接近道",
+  "description": "吊台接近道的实际空间格位",
+  "q": 4,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

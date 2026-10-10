@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Chen/scout.png",
+  "tint": "#b5efde",
+  "priority": 20,
+  "state_overlays": [
+    {
+      "field": "ready",
+      "equals": true,
+      "icon": "Assets/icons/Chen/ready.svg"
+    }
+  ]
+}

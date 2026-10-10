@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "军警搜索部署的实际生效范围；尚未执行向东侧城郊的扩展，结构存在不代表范围已经改变，也不是再次下令的记录。",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_search_deployment",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "军警搜索部署",
+  "properties": {
+    "name": "军警搜索部署",
+    "purpose": "维持本轮军警搜索的实际生效范围"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_expanded_to_eastern_suburbs"
+  },
+  "type": "item_instance"
+}

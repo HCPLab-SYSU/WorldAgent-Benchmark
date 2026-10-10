@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Li_003 案例中的 person 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle",
+      "cage",
+      "stretcher"
+    ],
+    "mode": "optional"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "姓名",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "身份",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "count": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "该身份代表的实际人数"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

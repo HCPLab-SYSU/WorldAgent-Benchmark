@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sod_slope",
+  "parent_id": "levee_line",
+  "name": "植草护坡",
+  "description": "既有待植草背水坡，不表示提前完成植草",
+  "q": 5,
+  "r": -1,
+  "terrain": "grass",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "scrap_bay",
+  "parent_id": "yard",
+  "name": "旧轨料堆场",
+  "description": "收存废轨的装卸空地，与作业侧线分开",
+  "q": 0,
+  "r": -2,
+  "terrain": "warehouse",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

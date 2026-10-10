@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The scout on watch at the watchtower independently reports both gates besieged, without moving himself or the gates",
+  "id": "report_battle",
+  "kind": "logic",
+  "name": "Watchtower Eyewitness Battle Report",
+  "trigger_inputs": {
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.battle_report",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "reported_both_gates_besieged"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Tally Clerk; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "tally_office",
+    "kind": "second_level_graph"
+  },
+  "id": "clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Tally Clerk",
+  "properties": {
+    "name": "Tally Clerk"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

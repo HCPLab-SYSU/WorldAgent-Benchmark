@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Send the agreed start bell through the non-voice cue line shared by the two rooms to recipients who are ready; closing the door does not block the electric-bell cue, and the line carries no voices or testimony. The actual signal log is retained and does not replace each room's independent opening record.",
+  "id": "shared_start_signal",
+  "kind": "logic",
+  "name": "Send the shared start signal",
+  "trigger_inputs": {
+    "message": {
+      "description": "A shared start signal containing no testimony content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "Recipients who receive the same signal",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

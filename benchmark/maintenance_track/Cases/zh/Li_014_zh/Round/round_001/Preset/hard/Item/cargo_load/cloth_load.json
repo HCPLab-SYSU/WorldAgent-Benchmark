@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cloth_load",
+  "item_type_id": "cargo_load",
+  "name": "布驮",
+  "description": "布驮；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "布驮",
+    "goods": "布驮",
+    "count": 25
+  },
+  "state": {
+    "status": "unchecked"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_court"
+  }
+}

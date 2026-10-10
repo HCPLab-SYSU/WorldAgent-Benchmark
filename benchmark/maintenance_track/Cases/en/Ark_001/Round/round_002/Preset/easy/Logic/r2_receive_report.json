@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The designated recipient actually receives the information contained in the report, marking the report as delivered and known; a Data query does not replace this action, and the report does not backfill world processes described but not actually occurring.",
+  "id": "r2_receive_report",
+  "kind": "logic",
+  "name": "Receive an in-world report",
+  "trigger_inputs": {
+    "recipient": {
+      "description": "Actual recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "report": {
+      "description": "Report received",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "Source order or source report",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$report",
+    "target_kind": "item",
+    "value": true
+  }
+}

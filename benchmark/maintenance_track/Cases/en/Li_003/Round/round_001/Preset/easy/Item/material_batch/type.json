@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "muck/requisition batch with its own position and actual quantity",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "material_batch",
+  "kind": "item",
+  "name": "physical material batch",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "remaining": {
+      "description": "current actual quantity of this batch",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "unit": {
+      "description": "unit of measure",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

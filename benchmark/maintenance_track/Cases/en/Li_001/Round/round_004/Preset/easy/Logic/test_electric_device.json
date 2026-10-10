@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The electrician remotely tests one device from the power box and writes that the device runs normally",
+  "id": "test_electric_device",
+  "kind": "logic",
+  "name": "Enable and test powered device",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$device",
+    "target_kind": "item",
+    "value": "operating normally"
+  }
+}

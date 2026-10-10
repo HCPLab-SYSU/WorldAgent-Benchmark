@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_turn",
+  "parent_id": "quiet_wing",
+  "name": "后勤转角",
+  "description": "修复间与厨房间的外侧服务通道",
+  "q": 2,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

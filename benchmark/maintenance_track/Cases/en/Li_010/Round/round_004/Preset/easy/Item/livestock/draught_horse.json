@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/horse.json",
+  "description": "first draught horse, with its own position and identity",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "draught_horse",
+  "item_type_id": "livestock",
+  "kind": "item",
+  "name": "draught horse A",
+  "properties": {
+    "name": "draught horse A"
+  },
+  "state": {
+    "status": "available for hauling"
+  },
+  "type": "item_instance"
+}

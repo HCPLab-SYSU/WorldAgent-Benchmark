@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Arrange verified time materials onto the same standard timeline, retaining the original readings without rewriting clocks or historical records",
+  "id": "build_timeline",
+  "kind": "logic",
+  "name": "Draw the unified timeline",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The organizer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "board": {
+      "description": "The case board that records the timeline",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "timeline": {
+      "description": "The timeline arranged this time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.timeline",
+    "target_id": "$board",
+    "target_kind": "item",
+    "value": "$timeline"
+  }
+}

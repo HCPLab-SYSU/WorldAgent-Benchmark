@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The breach tools carried by the student team",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "breach_tools",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Breach tools",
+  "properties": {
+    "function": "Breach operation",
+    "name": "Breach tools"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

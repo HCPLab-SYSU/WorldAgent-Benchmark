@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Continuous leg between the outer bay and the hospital harbor-approach leg",
+  "id": "sea_lane",
+  "kind": "graph",
+  "name": "Hospital Nearshore Channel",
+  "parent_id": "harbor",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

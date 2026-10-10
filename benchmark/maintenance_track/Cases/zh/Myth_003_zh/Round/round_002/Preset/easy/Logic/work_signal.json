@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "work_signal",
+  "name": "传达现场工作信号",
+  "description": "发话者向同地接收者实际传达开机口令或检查报毕消息，信号留在日志中；不替接收人开停任何设备，也不代替检查。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场发话者"
+    },
+    "recipients": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "现场实际接收者"
+    },
+    "message": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际口令或消息"
+    }
+  },
+  "write": null
+}

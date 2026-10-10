@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把一轮结论通报给伯爵并记入通报录；单项写入 state.content",
+  "id": "brief_earl",
+  "kind": "logic",
+  "name": "向伯爵通报",
+  "trigger_inputs": {
+    "briefing": {
+      "description": "触发时提供的 briefing",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$briefing",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

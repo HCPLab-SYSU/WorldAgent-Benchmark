@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_cabinet",
+  "item_type_id": "container",
+  "name": "证物柜",
+  "description": "资料间现有的空证物柜，备有独立柜格；银面具尚未交入",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {
+    "mark": "调查用空证物柜"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "open"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

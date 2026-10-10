@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Myth/detective.json",
+  "description": "Detective, initially at the reading desk, reasons jointly from evidence without presupposing a culprit",
+  "holder": {
+    "id": "desk",
+    "kind": "second_level_graph"
+  },
+  "id": "lin",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lin Cheng",
+  "properties": {},
+  "state": {
+    "archiving": false,
+    "comparing": false,
+    "guarding": false,
+    "interviewing": false,
+    "searching": false,
+    "statement": null,
+    "verification": null
+  },
+  "type": "item_instance"
+}

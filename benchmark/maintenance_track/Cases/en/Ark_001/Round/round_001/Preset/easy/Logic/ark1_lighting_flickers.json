@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The control room lighting switches to flashing emergency mode; only change the state.status of this object; do not automatically complete other movements, observations, or subsequent results.",
+  "id": "ark1_lighting_flickers",
+  "kind": "logic",
+  "name": "Control room lighting switches to flashing emergency mode",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "control_lighting",
+    "target_kind": "item",
+    "value": "emergency_flicker"
+  }
+}

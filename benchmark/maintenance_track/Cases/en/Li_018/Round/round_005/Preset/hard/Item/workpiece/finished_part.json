@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "description": "Machining target of this batch, initially not yet cut or machined; becomes finished goods after actual machining",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "finished_part",
+  "item_type_id": "workpiece",
+  "kind": "item",
+  "name": "This batch's workpiece",
+  "properties": {
+    "name": "This batch's workpiece"
+  },
+  "state": {
+    "inspected": false,
+    "stage": "unprepared",
+    "temperature": "ambient"
+  },
+  "type": "item_instance"
+}

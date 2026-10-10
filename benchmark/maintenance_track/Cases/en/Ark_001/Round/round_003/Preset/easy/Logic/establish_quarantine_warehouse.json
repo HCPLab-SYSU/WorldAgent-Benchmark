@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The old warehouse next to the screening point is arranged into a temporary isolation facility, actually changing the facility's use status; moving personnel in is written separately by holder",
+  "id": "establish_quarantine_warehouse",
+  "kind": "logic",
+  "name": "Old warehouse isolation area activated",
+  "trigger_inputs": {
+    "medic": {
+      "description": "The medical operator organizing the isolation handling",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "quarantine_warehouse",
+    "target_kind": "item",
+    "value": "isolation_active"
+  }
+}

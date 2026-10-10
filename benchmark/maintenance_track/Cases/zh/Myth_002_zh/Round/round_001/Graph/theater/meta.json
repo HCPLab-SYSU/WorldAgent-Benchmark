@@ -1,0 +1,31 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "theater",
+  "parent_id": "double_stage",
+  "name": "前台与观众层",
+  "description": "舞台、侧翼、观众通道及控制间，格边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "upper",
+    "front",
+    "side",
+    "console",
+    "rigging_room",
+    "service_gallery",
+    "control_entry",
+    "wing_storage",
+    "sound_wall",
+    "backstage_wall",
+    "left_wing",
+    "proscenium",
+    "dressing_room",
+    "curtain_store",
+    "front_aisle",
+    "audience_exit",
+    "loading_balcony",
+    "side_aisle",
+    "foyer"
+  ]
+}

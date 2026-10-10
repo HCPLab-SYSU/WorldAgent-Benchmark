@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Solid wall separating the east room from the north archive work wing",
+  "id": "rear_wall",
+  "kind": "graph",
+  "name": "Archive wing partition wall",
+  "parent_id": "hall",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The crowd squeeze deforms the plaza railing; only changes that object's state.status; does not automatically complete other movement, observation, or subsequent results.",
+  "id": "ark1_rail_deforms",
+  "kind": "logic",
+  "name": "The crowd squeeze deforms the plaza railing",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_square_rail",
+    "target_kind": "item",
+    "value": "deformed"
+  }
+}

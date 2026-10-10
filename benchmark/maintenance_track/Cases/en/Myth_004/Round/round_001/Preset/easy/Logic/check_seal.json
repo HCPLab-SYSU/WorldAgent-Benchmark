@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Verify one box's seal line against the exhibition identification note and record the seal-line continuity; it does not open the box or determine a recipe",
+  "id": "check_seal",
+  "kind": "logic",
+  "name": "Verify the sample seal line",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual verifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "One box under examination",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.seal_checked",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": true
+  }
+}

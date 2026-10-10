@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The alley entrance on the south side of the slum, used for the southward breakout and the military police's attempted passage through the resistance area.",
+  "id": "slum_south",
+  "kind": "graph",
+  "name": "Alley entrance on the south side of the slum",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

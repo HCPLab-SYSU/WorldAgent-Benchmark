@@ -1,0 +1,215 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "frostbelt_graph",
+  "connections": {
+    "base_camp_camp_lane": {
+      "id": "base_camp_camp_lane",
+      "a_id": "base_camp",
+      "b_id": "camp_lane",
+      "form": "road",
+      "name": "base_camp 至 camp_lane",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_lane_forward_camp": {
+      "id": "camp_lane_forward_camp",
+      "a_id": "camp_lane",
+      "b_id": "forward_camp",
+      "form": "road",
+      "name": "camp_lane 至 forward_camp",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forward_camp_valley_lane": {
+      "id": "forward_camp_valley_lane",
+      "a_id": "forward_camp",
+      "b_id": "valley_lane",
+      "form": "road",
+      "name": "forward_camp 至 valley_lane",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "valley_lane_valley_mouth": {
+      "id": "valley_lane_valley_mouth",
+      "a_id": "valley_lane",
+      "b_id": "valley_mouth",
+      "form": "road",
+      "name": "valley_lane 至 valley_mouth",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forward_camp_wall_site": {
+      "id": "forward_camp_wall_site",
+      "a_id": "forward_camp",
+      "b_id": "wall_site",
+      "form": "road",
+      "name": "forward_camp 至 wall_site",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_lane_tent_pad": {
+      "id": "camp_lane_tent_pad",
+      "a_id": "camp_lane",
+      "b_id": "tent_pad",
+      "form": "road",
+      "name": "camp_lane 至 tent_pad",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tent_pad_weather_post": {
+      "id": "tent_pad_weather_post",
+      "a_id": "tent_pad",
+      "b_id": "weather_post",
+      "form": "road",
+      "name": "tent_pad 至 weather_post",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "weather_post_base_camp": {
+      "id": "weather_post_base_camp",
+      "a_id": "weather_post",
+      "b_id": "base_camp",
+      "form": "road",
+      "name": "weather_post 至 base_camp",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "forward_camp_snow_pit": {
+      "id": "forward_camp_snow_pit",
+      "a_id": "forward_camp",
+      "b_id": "snow_pit",
+      "form": "road",
+      "name": "forward_camp 至 snow_pit",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "snow_pit_slope_path": {
+      "id": "snow_pit_slope_path",
+      "a_id": "snow_pit",
+      "b_id": "slope_path",
+      "form": "road",
+      "name": "snow_pit 至 slope_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "slope_path_south_slope": {
+      "id": "slope_path_south_slope",
+      "a_id": "slope_path",
+      "b_id": "south_slope",
+      "form": "road",
+      "name": "slope_path 至 south_slope",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_slope_valley_mouth": {
+      "id": "south_slope_valley_mouth",
+      "a_id": "south_slope",
+      "b_id": "valley_mouth",
+      "form": "road",
+      "name": "south_slope 至 valley_mouth",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_lane_creek_path": {
+      "id": "camp_lane_creek_path",
+      "a_id": "camp_lane",
+      "b_id": "creek_path",
+      "form": "road",
+      "name": "camp_lane 至 creek_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "creek_path_creek_side": {
+      "id": "creek_path_creek_side",
+      "a_id": "creek_path",
+      "b_id": "creek_side",
+      "form": "road",
+      "name": "creek_path 至 creek_side",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "base_camp_store_pad": {
+      "id": "base_camp_store_pad",
+      "a_id": "base_camp",
+      "b_id": "store_pad",
+      "form": "road",
+      "name": "base_camp 至 store_pad",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tent_pad_snow_pit": {
+      "id": "tent_pad_snow_pit",
+      "a_id": "tent_pad",
+      "b_id": "snow_pit",
+      "form": "road",
+      "name": "tent_pad 至 snow_pit",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

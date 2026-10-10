@@ -1,0 +1,23 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "upper surface facilities, the dedicated hoist shaft and the lower underground connecting gallery",
+  "id": "shaft_vent",
+  "kind": "graph",
+  "name": "Shaft Ventilation Area",
+  "parent_id": "tunnel_rescue_graph",
+  "second_level_graph_ids": [
+    "shaft_collar",
+    "cage_landing",
+    "winch_house",
+    "vent_bore",
+    "shaft_bottom",
+    "stretcher_lane",
+    "relief_gallery",
+    "vent_silencer",
+    "shaft_mid",
+    "cage_lower_landing",
+    "shaft_bottom_exit"
+  ],
+  "type": "first_level_graph_meta"
+}

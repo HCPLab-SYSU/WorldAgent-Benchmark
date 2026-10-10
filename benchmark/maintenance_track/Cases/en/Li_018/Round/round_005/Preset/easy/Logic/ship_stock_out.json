@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Deduct the in-stock quantity when the shipment order has been issued and delivery actually leaves the plant; it does not sign the order or stock goods",
+  "id": "ship_stock_out",
+  "kind": "logic",
+  "name": "Stock-ledger reduction for actual shipment",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

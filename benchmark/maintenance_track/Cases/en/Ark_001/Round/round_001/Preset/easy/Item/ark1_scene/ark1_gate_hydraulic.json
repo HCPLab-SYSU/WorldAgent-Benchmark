@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Hydraulic rod integrity, separate from the gate's position",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_gate_hydraulic",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Hydraulic rod of the North Gate main gate",
+  "properties": {
+    "name": "Hydraulic rod of the North Gate main gate",
+    "purpose": "Hydraulic rod integrity, separate from the gate's position"
+  },
+  "state": {
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

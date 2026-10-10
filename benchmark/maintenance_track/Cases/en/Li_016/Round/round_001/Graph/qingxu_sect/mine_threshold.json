@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "inner end of the only mine-entry edge; unreachable until the door is opened",
+  "id": "mine_threshold",
+  "kind": "graph",
+  "name": "Mine Threshold",
+  "parent_id": "qingxu_sect",
+  "q": 10,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The freight truck driver argues to the sentry that he was only giving people a lift along the way, recorded as an actual dialogue; does not change the detention or personnel status",
+  "id": "driver_explains",
+  "kind": "logic",
+  "name": "Driver claims he was only giving people a lift along the way",
+  "trigger_inputs": {
+    "driver": {
+      "description": "The stopped freight truck driver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "The on-duty sentry",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

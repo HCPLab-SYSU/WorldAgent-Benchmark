@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "receive the depot stock and register the total count; a single write to state.count",
+  "id": "stock_depot",
+  "kind": "logic",
+  "name": "receive and book goods into the freight depot",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "book": {
+      "description": "book provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "count": {
+      "description": "count provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.count",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$count"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "eighteen-bag grout requisition batch; independent identity and actual state",
+  "holder": {
+    "id": "grout_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "grout_batch",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "eighteen-bag grout requisition batch",
+  "properties": {
+    "category": "eighteen-bag grout requisition batch",
+    "name": "eighteen-bag grout requisition batch"
+  },
+  "state": {
+    "remaining": 0,
+    "unit": "bag"
+  },
+  "type": "item_instance"
+}

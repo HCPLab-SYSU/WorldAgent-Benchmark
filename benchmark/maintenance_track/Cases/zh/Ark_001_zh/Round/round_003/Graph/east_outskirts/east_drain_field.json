@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "废弃田块间可行走的沟沿，不是发现对讲机的站内排水沟。",
+  "id": "east_drain_field",
+  "kind": "graph",
+  "name": "东南排水田沟沿",
+  "parent_id": "east_outskirts",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

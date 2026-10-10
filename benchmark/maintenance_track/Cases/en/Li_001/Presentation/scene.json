@@ -1,0 +1,347 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "watchman": {
+          "availability_id": "A015",
+          "description": "Watchman",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "electrician": {
+          "availability_id": "A016",
+          "description": "Electrician",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "fire_brigade": {
+          "availability_id": "A017",
+          "description": "Fire brigade",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "alarm_book": {
+          "availability_id": "A018",
+          "description": "Alarm book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "main_switch": {
+          "availability_id": "A019",
+          "description": "Main switch",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "east_door": {
+          "availability_id": "A020",
+          "description": "East warehouse door",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_door": {
+          "availability_id": "A021",
+          "description": "West warehouse door",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "pump_mount": {
+          "availability_id": "A022",
+          "description": "Pump mount",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "water_tank": {
+          "availability_id": "A023",
+          "description": "Pump and water tank",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "east_hose": {
+          "availability_id": "A024",
+          "description": "East hose line",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_hose": {
+          "availability_id": "A025",
+          "description": "West hose line",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "hall_fire": {
+          "availability_id": "A026",
+          "description": "East open fire",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "recheck_book": {
+          "availability_id": "A027",
+          "description": "Recheck book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_hall": {
+          "availability_id": "A028",
+          "description": "Old warehouse east hall",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_fire": {
+          "availability_id": "A035",
+          "description": "West open fire",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "night_guard": {
+          "availability_id": "A036",
+          "description": "Night guard",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "east_operator": {
+          "availability_id": "A037",
+          "description": "East-line operator",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "west_operator": {
+          "availability_id": "A038",
+          "description": "West-line operator",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "east_door_keeper": {
+          "availability_id": "A039",
+          "description": "East door keeper",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "west_door_keeper": {
+          "availability_id": "A040",
+          "description": "West door keeper",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "reinforce_team": {
+          "availability_id": "A049",
+          "description": "Fire reinforcement team",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "south_residence": {
+          "availability_id": "A050",
+          "description": "South lane residence",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "shelter": {
+          "availability_id": "A051",
+          "description": "Temporary shelter",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "second_water": {
+          "availability_id": "A052",
+          "description": "Manual pump and second water supply line",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        },
+        "grain_bags": {
+          "availability_id": "A053",
+          "description": "Grain depot sacks",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "refire_book": {
+          "availability_id": "A055",
+          "description": "Secondary fire record book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "wind_note": {
+          "availability_id": "A054",
+          "description": "Wind observation record",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evac_book": {
+          "availability_id": "A056",
+          "description": "Evacuation and shelter roster",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "reinforce_book": {
+          "availability_id": "A059",
+          "description": "Reinforcement register",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "roof_fire": {
+          "availability_id": "A057",
+          "description": "Grain depot roof open fire",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "house_fire": {
+          "availability_id": "A058",
+          "description": "South lane residence open fire",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "resident_group_28": {
+          "availability_id": "A060",
+          "description": "Group of 28 residents",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "resident_group_8": {
+          "availability_id": "A063",
+          "description": "Group of 8 residents",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "warehouse_embers": {
+          "availability_id": "A065",
+          "description": "Old warehouse roof embers",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "grain_porter": {
+          "availability_id": "A067",
+          "description": "Grain porter",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "hazard_note": {
+          "availability_id": "A077",
+          "description": "Hazard register",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "east_wall": {
+          "availability_id": "A078",
+          "description": "East hall gable wall",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cordon": {
+          "availability_id": "A079",
+          "description": "Isolation cordon",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gas_tanks": {
+          "availability_id": "A080",
+          "description": "Three gas cylinders in the grain-and-oil shop",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "safety_zone": {
+          "availability_id": "A081",
+          "description": "Lane-mouth safety storage zone",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wood_oil_barrels": {
+          "availability_id": "A082",
+          "description": "Tung oil barrel",
+          "asset_path": "Assets/objects/Li/barrel.json"
+        },
+        "power_line": {
+          "availability_id": "A083",
+          "description": "Main switch line",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "repair_material": {
+          "availability_id": "A084",
+          "description": "Repair material",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "injured_a": {
+          "availability_id": "A100",
+          "description": "Trapped injured A",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "injured_b": {
+          "availability_id": "A101",
+          "description": "Trapped injured B",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "stretcher_kit": {
+          "availability_id": "A102",
+          "description": "Stretcher and first-aid kit",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "clinic_point": {
+          "availability_id": "A103",
+          "description": "Temporary treatment point",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "repair_team": {
+          "availability_id": "A104",
+          "description": "Power repair team",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "water_ledger": {
+          "availability_id": "A105",
+          "description": "Water final settlement ledger",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_wagon": {
+          "availability_id": "A106",
+          "description": "Water wagon",
+          "asset_path": "Assets/objects/Li/handcart.json"
+        },
+        "relief_supply": {
+          "availability_id": "A107",
+          "description": "Shelter drinking water and food",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "ember_note": {
+          "availability_id": "A108",
+          "description": "Remaining ember sweep record",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gear_point": {
+          "availability_id": "A109",
+          "description": "Fire gear staging point",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "victim_note": {
+          "availability_id": "A099",
+          "description": "Injured and transport register",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "medic_a": {
+          "availability_id": "A112",
+          "description": "Medic A",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "medic_b": {
+          "availability_id": "A113",
+          "description": "Medic B",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "lighting": {
+          "availability_id": "A115",
+          "description": "Lane lighting",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "electric_pump": {
+          "availability_id": "A116",
+          "description": "Electric pump",
+          "asset_path": "Assets/objects/Li/water_pump.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "overhaul_book": {
+          "availability_id": "A131",
+          "description": "Full-lane recheck book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "guard_post": {
+          "availability_id": "A132",
+          "description": "On-site guard post",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cause_note": {
+          "availability_id": "A133",
+          "description": "Fire cause investigation record",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "loss_note": {
+          "availability_id": "A134",
+          "description": "Loss tally book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "debrief_book": {
+          "availability_id": "A135",
+          "description": "Debrief minutes book",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_note": {
+          "availability_id": "A136",
+          "description": "Case closure register",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "Old Granary Lane / Fire Alarm"
+}

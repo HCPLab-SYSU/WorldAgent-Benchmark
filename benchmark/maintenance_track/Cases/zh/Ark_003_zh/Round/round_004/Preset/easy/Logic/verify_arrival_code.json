@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_arrival_code",
+  "name": "核对外湾报码身份",
+  "description": "确认收到的外湾报码确实属于本次避难艇；只留下核对触发，不移动避难艇",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "执行核对的港务调度人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存外湾报码的港务电台"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "与报码相符的避难艇"
+    }
+  },
+  "write": null
+}

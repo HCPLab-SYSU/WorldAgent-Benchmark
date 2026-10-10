@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tower_approach",
+  "parent_id": "garden",
+  "name": "塔前步道",
+  "description": "绕水池西沿通往钟楼门，塔内后轮开放",
+  "q": 1,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

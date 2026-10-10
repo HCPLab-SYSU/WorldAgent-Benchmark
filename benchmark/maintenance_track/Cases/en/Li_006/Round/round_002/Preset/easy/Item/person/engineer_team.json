@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Independent Engineer Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "ridge_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "engineer_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Independent Engineer Team",
+  "properties": {
+    "name": "Independent Engineer Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "hired worker A; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "notice_board",
+    "kind": "second_level_graph"
+  },
+  "id": "helper_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "hired worker A",
+  "properties": {
+    "name": "hired worker A"
+  },
+  "state": {
+    "phase": "unhired"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Granary Grain Store in the Grey River Ford story",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "granary_grain",
+  "item_type_id": "grain",
+  "kind": "item",
+  "name": "Granary Grain Store",
+  "properties": {
+    "name": "Granary Grain Store"
+  },
+  "state": {
+    "amount": 350
+  },
+  "type": "item_instance"
+}

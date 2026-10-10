@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "rune entity type in the rune artisan exam case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "register",
+      "formation",
+      "ward"
+    ],
+    "mode": "required"
+  },
+  "id": "rune",
+  "kind": "item",
+  "name": "rune",
+  "properties": {
+    "element": {
+      "description": "fixed description field of element ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "inspected": {
+      "description": "actual state of inspected ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "slot": {
+      "description": "actual state of slot ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "status": {
+      "description": "current state of status ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

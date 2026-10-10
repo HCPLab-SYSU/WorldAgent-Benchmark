@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "West Camp Construction Crew; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "west_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "west_builder",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "West Camp Construction Crew",
+  "properties": {
+    "name": "West Camp Construction Crew"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

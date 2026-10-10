@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Set this calibration's validity period; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "set_calibration_validity",
+  "kind": "logic",
+  "name": "Set this calibration's validity period",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.valid_until",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

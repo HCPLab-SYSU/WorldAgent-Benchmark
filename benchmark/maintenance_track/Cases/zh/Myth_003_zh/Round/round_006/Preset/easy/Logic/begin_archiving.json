@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "begin_archiving",
+  "name": "开始本路材料归档",
+  "description": "一名归档人着手按明确材料范围准备本路归档，记录其持续归档工作；不取得、搬送或放置任何载体，不改变原纸看护。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本路归档人员"
+    },
+    "records": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本路实际待归档的独立载体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.archiving",
+    "value": true
+  }
+}

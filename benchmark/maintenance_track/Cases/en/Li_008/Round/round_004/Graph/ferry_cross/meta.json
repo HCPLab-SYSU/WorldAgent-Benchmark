@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited adjacent roads and functional rooms of the Ferry Crossing and Evidence Offices",
+  "id": "ferry_cross",
+  "kind": "graph",
+  "name": "Ferry Crossing and Evidence Offices",
+  "parent_id": "tide_wharf_graph",
+  "second_level_graph_ids": [
+    "quay_justice_lane",
+    "ferry_steps",
+    "ferry_slip",
+    "return_lane",
+    "return_wharf",
+    "merchant_lane1",
+    "merchant_lane2",
+    "merchant_house",
+    "evidence_side",
+    "justice_lane",
+    "gaol_gate",
+    "gaol_inner",
+    "archive_steps",
+    "archive_hall",
+    "archive_loft",
+    "gaol_wall",
+    "ferry_water"
+  ],
+  "type": "first_level_graph_meta"
+}

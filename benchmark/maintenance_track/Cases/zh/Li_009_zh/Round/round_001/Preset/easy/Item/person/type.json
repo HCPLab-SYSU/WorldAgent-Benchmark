@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "庄园人员",
+  "description": "庄园人员",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "case_status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "未列嫌疑、排除或涉案"
+    },
+    "penalty": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际处罚状态；议定尚不等于执行"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

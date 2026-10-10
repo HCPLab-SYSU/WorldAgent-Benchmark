@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "courtyard",
+  "parent_id": "hall",
+  "name": "东庭院有顶段",
+  "description": "室内通行的庭院回廊，不需冒雨携纸",
+  "q": 1,
+  "r": 1,
+  "terrain": "courtyard",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

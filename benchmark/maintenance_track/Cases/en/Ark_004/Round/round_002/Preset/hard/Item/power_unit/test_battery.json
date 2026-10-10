@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_test_battery.json",
+  "description": "Battery that has not yet undergone a load test for this aerial",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "test_battery",
+  "item_type_id": "power_unit",
+  "kind": "item",
+  "name": "Test Battery",
+  "properties": {},
+  "state": {
+    "isolated": false,
+    "main_supply": false,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

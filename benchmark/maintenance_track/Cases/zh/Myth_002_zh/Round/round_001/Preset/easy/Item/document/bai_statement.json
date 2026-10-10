@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "bai_statement",
+  "item_type_id": "document",
+  "name": "白翎首轮证词纸",
+  "description": "供白翎独立讲述正面所见，初始空白",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "白翎首轮独立询问载体"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "front"
+  }
+}

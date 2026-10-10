@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "front_aisle",
+  "parent_id": "theater",
+  "name": "前过道",
+  "description": "前厅通往舞台与观众区的人员道路",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

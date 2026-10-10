@@ -1,0 +1,25 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/seedlings.png",
+  "tint": "#FFFFFF",
+  "priority": 38,
+  "state_overlays": [
+    {
+      "field": "emerged",
+      "equals": false,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "health",
+      "equals": "healthy_without_spores",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "emerged",
+      "equals": true,
+      "icon": "Assets/icons/Ark/growing.svg"
+    }
+  ]
+}
+

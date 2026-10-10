@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把返家后的安置院在册人数清零记账；单项写入 state.registered_count",
+  "id": "register_return_home",
+  "kind": "logic",
+  "name": "登记村民返家",
+  "trigger_inputs": {
+    "registered_count": {
+      "description": "当前核对完成的安置登记人数快照，不是实时 holder 占用缓存",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "shelter": {
+      "description": "触发时提供的 shelter",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.registered_count",
+    "target_id": "$shelter",
+    "target_kind": "item",
+    "value": "$registered_count"
+  }
+}

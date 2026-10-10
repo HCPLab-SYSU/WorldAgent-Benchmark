@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "actual space cell of the Return Berth",
+  "id": "return_wharf",
+  "kind": "graph",
+  "name": "Return Berth",
+  "parent_id": "ferry_cross",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

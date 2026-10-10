@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ford_stack_stock",
+  "item_type_id": "store",
+  "name": "北岸军粮堆场",
+  "description": "北岸军粮堆场；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "properties": {
+    "name": "北岸军粮堆场",
+    "capacity": 300
+  },
+  "state": {
+    "quantity": 0,
+    "checked": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ford_stack"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sample_tickets",
+  "item_type_id": "record",
+  "name": "商号原持样票",
+  "description": "商号原持样票",
+  "holder": {
+    "kind": "item",
+    "id": "merchant_steward"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "商号原持样票",
+    "category": "record",
+    "source_text": "商号本单原样票，尚未署押交换。"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "South camp logistics staging space, not connected to the far bank",
+  "id": "south_pasture",
+  "kind": "graph",
+  "name": "South Camp Rear Pasture",
+  "parent_id": "grey_ford",
+  "q": -3,
+  "r": 5,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

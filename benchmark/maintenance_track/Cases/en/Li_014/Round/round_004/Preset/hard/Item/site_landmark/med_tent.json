@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Medical Tent; the same real identity as described in every Round",
+  "holder": {
+    "id": "med_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "med_tent",
+  "item_type_id": "site_landmark",
+  "kind": "item",
+  "name": "Medical Tent",
+  "properties": {
+    "kind": "Medical Tent",
+    "name": "Medical Tent"
+  },
+  "state": {
+    "note": "unset",
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "connections": {
+    "court_den_lane": {
+      "a_id": "shop_court",
+      "b_id": "den_lane",
+      "description": "actually reach the observation spot outside the window",
+      "form": "road",
+      "id": "court_den_lane",
+      "name": "Narrow Back-Court Alley",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "moor_graph",
+  "type": "graph_connections"
+}

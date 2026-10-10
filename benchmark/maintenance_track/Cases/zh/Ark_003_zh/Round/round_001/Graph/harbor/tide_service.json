@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tide_service",
+  "parent_id": "harbor",
+  "name": "潮尺检修台",
+  "description": "东泵房北侧的岸上维护台，与水面隔栏",
+  "q": -1,
+  "r": -2,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

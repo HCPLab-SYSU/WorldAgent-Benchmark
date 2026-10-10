@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "the riprap stone batch carried by the stone barge",
+  "holder": {
+    "id": "stone_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_lot_barge",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "barge-transported stone batch",
+  "properties": {
+    "category": "stone batch",
+    "name": "barge-transported stone batch"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "cubic meters"
+  },
+  "type": "item_instance"
+}

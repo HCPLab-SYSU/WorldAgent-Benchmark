@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "judging_table",
+  "item_type_id": "ward",
+  "name": "评审台桌体",
+  "description": "评审台桌体；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "评审台桌体"
+  },
+  "state": {
+    "status": "awaiting_display"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  }
+}

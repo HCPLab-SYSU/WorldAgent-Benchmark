@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Actual road segment from the side gate to the dye-yard west lane",
+  "id": "south_lane",
+  "kind": "graph",
+  "name": "Workshop South Cargo Lane",
+  "parent_id": "weaving_hall",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

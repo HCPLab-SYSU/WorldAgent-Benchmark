@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sang",
+  "item_type_id": "person",
+  "name": "列车长桑宁",
+  "description": "列车长桑宁，初在隔间门前，尚未开始此次看守",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {
+    "source": "列车长桑宁，初在隔间门前，尚未开始此次看守"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "analyzing": false,
+    "testimony": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "compartment"
+  }
+}

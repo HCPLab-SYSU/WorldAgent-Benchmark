@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Martial Ground; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "martial_ground",
+    "kind": "second_level_graph"
+  },
+  "id": "martial_arena",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Martial Ground",
+  "properties": {
+    "name": "Martial Ground"
+  },
+  "state": {
+    "phase": "uncleared",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "control_yard",
+  "parent_id": "yard",
+  "name": "调度前坪",
+  "description": "控制塔与检修线之间的人员集散地",
+  "q": 0,
+  "r": -1,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

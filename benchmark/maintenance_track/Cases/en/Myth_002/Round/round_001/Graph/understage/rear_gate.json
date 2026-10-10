@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "door-side floor at the end of the rear corridor; the storage area is not yet open",
+  "id": "rear_gate",
+  "kind": "graph",
+  "name": "rear-transfer door front section",
+  "parent_id": "understage",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

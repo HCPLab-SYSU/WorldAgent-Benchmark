@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Camp Granary Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "front_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "front_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Camp Granary Clerk",
+  "properties": {
+    "name": "Camp Granary Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

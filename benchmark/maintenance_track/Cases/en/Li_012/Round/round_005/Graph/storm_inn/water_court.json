@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/courtyard.json",
+  "description": "water tank courtyard; the physical object is located in this cell",
+  "id": "water_court",
+  "kind": "graph",
+  "name": "water tank courtyard",
+  "parent_id": "storm_inn",
+  "q": 5,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

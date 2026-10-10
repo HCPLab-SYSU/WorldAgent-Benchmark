@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "corridor",
+  "parent_id": "hotel",
+  "name": "检验走廊",
+  "description": "档案侧门外走廊，东端检验翼后轮开放",
+  "q": 2,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

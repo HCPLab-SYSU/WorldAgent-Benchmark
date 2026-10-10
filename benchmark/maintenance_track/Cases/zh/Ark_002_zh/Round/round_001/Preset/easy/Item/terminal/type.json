@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "terminal",
+  "name": "接力通信台",
+  "description": "存放天气、通信、交通安排与接力档案的通信设施",
+  "asset_path": "Assets/objects/Ark/relay_terminal.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设施职责"
+    }
+  },
+  "state": {
+    "weather": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "最新已登记天气报告"
+    },
+    "plan": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "医疗接力计划状态"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "医院接收回执"
+    },
+    "convoy": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "接力通行通知是否有效"
+    },
+    "traffic_paused": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "药仓装卸车流是否暂停"
+    },
+    "summary": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "正式接力回执汇总"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

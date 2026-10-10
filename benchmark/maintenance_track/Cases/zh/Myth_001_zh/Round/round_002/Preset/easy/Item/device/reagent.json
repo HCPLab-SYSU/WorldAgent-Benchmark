@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "reagent",
+  "item_type_id": "device",
+  "name": "检验室显色对照装置",
+  "description": "检验室显色对照装置",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": "检验室显色对照装置"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

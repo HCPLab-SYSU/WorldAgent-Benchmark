@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The back alley between the old residences and the water tower perimeter.",
+  "id": "slum_north_passage",
+  "kind": "graph",
+  "name": "Northern Residential Back Alley",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

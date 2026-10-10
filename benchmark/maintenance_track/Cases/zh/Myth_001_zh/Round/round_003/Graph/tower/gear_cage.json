@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gear_cage",
+  "parent_id": "tower",
+  "name": "齿轮护笼",
+  "description": "入口旁的封闭机械保护空间",
+  "q": -1,
+  "r": 1,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Main Hall Torch Socket; keeps the same identity, and recorded content does not replace physical change",
+  "holder": {
+    "id": "main_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "hall_socket",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Main Hall Torch Socket",
+  "properties": {
+    "name": "Main Hall Torch Socket"
+  },
+  "state": {
+    "phase": "present"
+  },
+  "type": "item_instance"
+}

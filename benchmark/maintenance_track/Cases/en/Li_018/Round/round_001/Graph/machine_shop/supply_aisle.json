@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Personnel branch road from the material yard to the lighting service bay",
+  "id": "supply_aisle",
+  "kind": "graph",
+  "name": "South stock side road",
+  "parent_id": "machine_shop",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

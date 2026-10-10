@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "连接南部住宅门前的横巷。",
+  "id": "slum_south_lane",
+  "kind": "graph",
+  "name": "南部住宅横巷",
+  "parent_id": "slum_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

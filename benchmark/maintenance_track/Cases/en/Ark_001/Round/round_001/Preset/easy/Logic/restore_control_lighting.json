@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The control room switches from flickering emergency lighting to formal lighting, and the emergency lights go out as the mode changes.",
+  "id": "restore_control_lighting",
+  "kind": "logic",
+  "name": "Switch back to formal lighting in the control room",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "control_lighting",
+    "target_kind": "item",
+    "value": "normal_lighting"
+  }
+}

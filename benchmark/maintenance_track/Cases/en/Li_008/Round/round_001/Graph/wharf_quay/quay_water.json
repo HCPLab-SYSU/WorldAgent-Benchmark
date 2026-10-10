@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "actual space cell of the Deep Water Beyond Tide Gauge",
+  "id": "quay_water",
+  "kind": "graph",
+  "name": "Deep Water Beyond Tide Gauge",
+  "parent_id": "wharf_quay",
+  "q": 4,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

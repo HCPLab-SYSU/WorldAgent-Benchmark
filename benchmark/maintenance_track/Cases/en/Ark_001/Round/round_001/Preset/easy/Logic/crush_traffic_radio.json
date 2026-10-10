@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "An assault squad member crushes the traffic police officer's walkie-talkie at the intersection, leaving the device no longer intact.",
+  "id": "crush_traffic_radio",
+  "kind": "logic",
+  "name": "Crush the traffic officer's walkie-talkie",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "traffic_radio",
+    "target_kind": "item",
+    "value": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "门房行踪往来记录类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  },
+  "id": "gatekeeper_trail_record",
+  "kind": "item",
+  "name": "gatekeeper_trail_record",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "content 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本份记录是否封存"
+    }
+  },
+  "type": "item_type"
+}

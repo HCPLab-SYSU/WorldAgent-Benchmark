@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Operator in the workshop resumption, initially at the control room",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "operator_zhou",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Operator Zhou",
+  "properties": {
+    "name": "Operator Zhou",
+    "role": "operator"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

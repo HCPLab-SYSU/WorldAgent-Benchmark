@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#79BBD5",
+  "priority": 65,
+  "state_overlays": [
+    {
+      "field": "equalized",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "water_level",
+      "equals": 1,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "water_level",
+      "equals": 0,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    },
+    {
+      "field": "water_level",
+      "equals": 2,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

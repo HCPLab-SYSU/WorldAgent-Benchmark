@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Life Detector; independent identity and actual state",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "life_detector",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Life Detector",
+  "properties": {
+    "category": "Life Detector",
+    "name": "Life Detector"
+  },
+  "state": {
+    "status": "ready"
+  },
+  "type": "item_instance"
+}

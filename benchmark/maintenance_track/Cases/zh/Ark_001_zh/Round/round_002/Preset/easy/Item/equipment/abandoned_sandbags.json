@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "水塔阵地留下的沙袋，是否被军警发现需要实际观察",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "abandoned_sandbags",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "水塔遗弃沙袋",
+  "properties": {
+    "function": "遗弃工事",
+    "name": "水塔遗弃沙袋"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

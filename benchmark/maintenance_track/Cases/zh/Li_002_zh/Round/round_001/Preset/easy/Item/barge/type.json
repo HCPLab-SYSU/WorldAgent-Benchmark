@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "具有独立位置及航行状态的船舶类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "optional"
+  },
+  "id": "barge",
+  "kind": "item",
+  "name": "barge",
+  "properties": {
+    "category": {
+      "description": "类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "靠泊与作业状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

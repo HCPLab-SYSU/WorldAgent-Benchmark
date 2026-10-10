@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stock",
+  "name": "随身独立物资批次",
+  "description": "随身独立物资批次",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "剩余可用份数"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

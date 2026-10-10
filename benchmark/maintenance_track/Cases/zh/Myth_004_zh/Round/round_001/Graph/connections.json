@@ -1,0 +1,852 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "glass_court",
+  "connections": {
+    "gate_entrance": {
+      "id": "gate_entrance",
+      "a_id": "gate",
+      "b_id": "entrance",
+      "form": "road",
+      "name": "正门内段",
+      "description": "进入有顶前厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entrance_reception": {
+      "id": "entrance_reception",
+      "a_id": "entrance",
+      "b_id": "reception",
+      "form": "door",
+      "name": "接收厅门",
+      "description": "前厅与接收台相邻",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception_south_gallery": {
+      "id": "reception_south_gallery",
+      "a_id": "reception",
+      "b_id": "south_gallery",
+      "form": "road",
+      "name": "南展廊入口",
+      "description": "有顶运输通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_gallery_passage": {
+      "id": "south_gallery_passage",
+      "a_id": "south_gallery",
+      "b_id": "passage",
+      "form": "road",
+      "name": "南展廊内段",
+      "description": "逐段抵达主廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "passage_west_approach": {
+      "id": "passage_west_approach",
+      "a_id": "passage",
+      "b_id": "west_approach",
+      "form": "road",
+      "name": "西展廊入口",
+      "description": "有顶运输通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_approach_west_lobby": {
+      "id": "west_approach_west_lobby",
+      "a_id": "west_approach",
+      "b_id": "west_lobby",
+      "form": "road",
+      "name": "西检验翼前段",
+      "description": "逐段抵达前室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_lobby_west": {
+      "id": "west_lobby_west",
+      "a_id": "west_lobby",
+      "b_id": "west",
+      "form": "door",
+      "name": "透射工作间门",
+      "description": "四盒同批通过前室进屋",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "passage_east_gallery": {
+      "id": "passage_east_gallery",
+      "a_id": "passage",
+      "b_id": "east_gallery",
+      "form": "road",
+      "name": "东展廊入口",
+      "description": "有顶运输通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_gallery_east": {
+      "id": "east_gallery_east",
+      "a_id": "east_gallery",
+      "b_id": "east",
+      "form": "door",
+      "name": "东工作间门",
+      "description": "抵达东翼准备桌",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "passage_north_gallery": {
+      "id": "passage_north_gallery",
+      "a_id": "passage",
+      "b_id": "north_gallery",
+      "form": "road",
+      "name": "北展廊入口",
+      "description": "主廊备选通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_gallery_north_walk": {
+      "id": "north_gallery_north_walk",
+      "a_id": "north_gallery",
+      "b_id": "north_walk",
+      "form": "road",
+      "name": "北回廊段",
+      "description": "有顶备选通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "north_walk_west_lobby": {
+      "id": "north_walk_west_lobby",
+      "a_id": "north_walk",
+      "b_id": "west_lobby",
+      "form": "road",
+      "name": "西前室北接段",
+      "description": "可绕过西展廊抵达同一前室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_lobby_optics_store": {
+      "id": "west_lobby_optics_store",
+      "a_id": "west_lobby",
+      "b_id": "optics_store",
+      "form": "door",
+      "name": "光学备件门",
+      "description": "前室旁功能区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception_southwest_gallery": {
+      "id": "reception_southwest_gallery",
+      "a_id": "reception",
+      "b_id": "southwest_gallery",
+      "form": "road",
+      "name": "西南展廊入口",
+      "description": "有顶庭院路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "southwest_gallery_courtyard_path": {
+      "id": "southwest_gallery_courtyard_path",
+      "a_id": "southwest_gallery",
+      "b_id": "courtyard_path",
+      "form": "road",
+      "name": "西庭院南段",
+      "description": "不踏入蓄水池",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courtyard_path_west_approach": {
+      "id": "courtyard_path_west_approach",
+      "a_id": "courtyard_path",
+      "b_id": "west_approach",
+      "form": "road",
+      "name": "西庭院回馆段",
+      "description": "有顶运输通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courtyard_path_west_courtyard": {
+      "id": "courtyard_path_west_courtyard",
+      "a_id": "courtyard_path",
+      "b_id": "west_courtyard",
+      "form": "road",
+      "name": "西庭院横段",
+      "description": "可绕过中央人流",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_courtyard_west_lobby": {
+      "id": "west_courtyard_west_lobby",
+      "a_id": "west_courtyard",
+      "b_id": "west_lobby",
+      "form": "road",
+      "name": "西庭院前室段",
+      "description": "庭院路线的检验入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entrance_ticket_shelter": {
+      "id": "entrance_ticket_shelter",
+      "a_id": "entrance",
+      "b_id": "ticket_shelter",
+      "form": "road",
+      "name": "候场入口",
+      "description": "有顶候场区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ticket_shelter_southwest_gallery": {
+      "id": "ticket_shelter_southwest_gallery",
+      "a_id": "ticket_shelter",
+      "b_id": "southwest_gallery",
+      "form": "road",
+      "name": "候场回馆段",
+      "description": "通回接收区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ticket_shelter_garden_walk": {
+      "id": "ticket_shelter_garden_walk",
+      "a_id": "ticket_shelter",
+      "b_id": "garden_walk",
+      "form": "road",
+      "name": "维护步道入口",
+      "description": "沿池外侧步行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_walk_garden_corner": {
+      "id": "garden_walk_garden_corner",
+      "a_id": "garden_walk",
+      "b_id": "garden_corner",
+      "form": "road",
+      "name": "维护步道末段",
+      "description": "到排水维护台止步",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "reception_southeast_gallery": {
+      "id": "reception_southeast_gallery",
+      "a_id": "reception",
+      "b_id": "southeast_gallery",
+      "form": "road",
+      "name": "东南雨廊入口",
+      "description": "有顶材料运输通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "southeast_gallery_east_courtyard": {
+      "id": "southeast_gallery_east_courtyard",
+      "a_id": "southeast_gallery",
+      "b_id": "east_courtyard",
+      "form": "road",
+      "name": "东庭院南段",
+      "description": "全程有顶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_courtyard_east_gallery": {
+      "id": "east_courtyard_east_gallery",
+      "a_id": "east_courtyard",
+      "b_id": "east_gallery",
+      "form": "road",
+      "name": "东庭院回馆段",
+      "description": "可选的东翼入口路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_courtyard_loading_bay": {
+      "id": "east_courtyard_loading_bay",
+      "a_id": "east_courtyard",
+      "b_id": "loading_bay",
+      "form": "road",
+      "name": "收货回廊",
+      "description": "馆内交接路线",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "loading_bay_store": {
+      "id": "loading_bay_store",
+      "a_id": "loading_bay",
+      "b_id": "store",
+      "form": "door",
+      "name": "包材库入口",
+      "description": "从收货区进入包材库",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_packing": {
+      "id": "store_packing",
+      "a_id": "store",
+      "b_id": "packing",
+      "form": "door",
+      "name": "包装准备门",
+      "description": "功能区之间的实际入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "packing_east": {
+      "id": "packing_east",
+      "a_id": "packing",
+      "b_id": "east",
+      "form": "door",
+      "name": "东桌包装侧门",
+      "description": "包装与整理之间的清洁通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "east_loading_bay": {
+      "id": "east_loading_bay",
+      "a_id": "east",
+      "b_id": "loading_bay",
+      "form": "door",
+      "name": "东桌收货侧门",
+      "description": "收货区另一馆内入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "west_glass_boundary": {
+      "id": "west_glass_boundary",
+      "a_id": "west",
+      "b_id": "west_wall",
+      "form": "border",
+      "name": "西桌玻璃边界",
+      "description": "接壤而不可穿越",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "west_drain_boundary": {
+      "id": "west_drain_boundary",
+      "a_id": "west_wall",
+      "b_id": "drain",
+      "form": "border",
+      "name": "西墙沟岸",
+      "description": "沟槽不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "drain_waterbed_boundary": {
+      "id": "drain_waterbed_boundary",
+      "a_id": "drain",
+      "b_id": "waterbed",
+      "form": "border",
+      "name": "中庭排水边",
+      "description": "池沟接壤而不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "waterbed_courtyard_boundary": {
+      "id": "waterbed_courtyard_boundary",
+      "a_id": "waterbed",
+      "b_id": "west_courtyard",
+      "form": "border",
+      "name": "西庭院池岸",
+      "description": "不得抄近道入池",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "optics_partition_boundary": {
+      "id": "optics_partition_boundary",
+      "a_id": "optics_store",
+      "b_id": "dark_partition",
+      "form": "border",
+      "name": "遮光墙西侧",
+      "description": "不可穿过实体隔断",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "partition_archive_boundary": {
+      "id": "partition_archive_boundary",
+      "a_id": "dark_partition",
+      "b_id": "archive_shelf",
+      "form": "border",
+      "name": "北工作翼柜墙",
+      "description": "实体边界接续",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "archive_north_boundary": {
+      "id": "archive_north_boundary",
+      "a_id": "archive_shelf",
+      "b_id": "north_wall",
+      "form": "border",
+      "name": "北柜墙接续",
+      "description": "实体边界接续",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "north_cold_boundary": {
+      "id": "north_cold_boundary",
+      "a_id": "north_wall",
+      "b_id": "cold_wall",
+      "form": "border",
+      "name": "冷光翼北界",
+      "description": "实体边界接续",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "cold_corner_boundary": {
+      "id": "cold_corner_boundary",
+      "a_id": "cold_wall",
+      "b_id": "glass_corner",
+      "form": "border",
+      "name": "东北墙角",
+      "description": "实体边界接续",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "corner_vent_boundary": {
+      "id": "corner_vent_boundary",
+      "a_id": "glass_corner",
+      "b_id": "ventilation",
+      "form": "border",
+      "name": "通风基座北侧",
+      "description": "固定设备不可穿越",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "vent_packing_boundary": {
+      "id": "vent_packing_boundary",
+      "a_id": "ventilation",
+      "b_id": "packing",
+      "form": "border",
+      "name": "通风基座南侧",
+      "description": "包装区不可向北穿越基座",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_ab": {
+      "id": "perimeter_ab",
+      "a_id": "wall_a",
+      "b_id": "wall_b",
+      "form": "border",
+      "name": "西围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_bc": {
+      "id": "perimeter_bc",
+      "a_id": "wall_b",
+      "b_id": "wall_c",
+      "form": "border",
+      "name": "西围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_cd": {
+      "id": "perimeter_cd",
+      "a_id": "wall_c",
+      "b_id": "wall_d",
+      "form": "border",
+      "name": "西围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_de": {
+      "id": "perimeter_de",
+      "a_id": "wall_d",
+      "b_id": "wall_e",
+      "form": "border",
+      "name": "西南围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_ef": {
+      "id": "perimeter_ef",
+      "a_id": "wall_e",
+      "b_id": "wall_f",
+      "form": "border",
+      "name": "南围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_fg": {
+      "id": "perimeter_fg",
+      "a_id": "wall_f",
+      "b_id": "wall_g",
+      "form": "border",
+      "name": "南围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_gh": {
+      "id": "perimeter_gh",
+      "a_id": "wall_g",
+      "b_id": "wall_h",
+      "form": "border",
+      "name": "南围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_hgate": {
+      "id": "perimeter_hgate",
+      "a_id": "wall_h",
+      "b_id": "gate",
+      "form": "border",
+      "name": "正门西界",
+      "description": "只能沿正门道路出入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_gatei": {
+      "id": "perimeter_gatei",
+      "a_id": "gate",
+      "b_id": "wall_i",
+      "form": "border",
+      "name": "正门东界",
+      "description": "只能沿正门道路出入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_ij": {
+      "id": "perimeter_ij",
+      "a_id": "wall_i",
+      "b_id": "wall_j",
+      "form": "border",
+      "name": "东南围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_jk": {
+      "id": "perimeter_jk",
+      "a_id": "wall_j",
+      "b_id": "wall_k",
+      "form": "border",
+      "name": "东围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_kl": {
+      "id": "perimeter_kl",
+      "a_id": "wall_k",
+      "b_id": "wall_l",
+      "form": "border",
+      "name": "东围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_lm": {
+      "id": "perimeter_lm",
+      "a_id": "wall_l",
+      "b_id": "wall_m",
+      "form": "border",
+      "name": "东围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_mn": {
+      "id": "perimeter_mn",
+      "a_id": "wall_m",
+      "b_id": "wall_n",
+      "form": "border",
+      "name": "东围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_no": {
+      "id": "perimeter_no",
+      "a_id": "wall_n",
+      "b_id": "wall_o",
+      "form": "border",
+      "name": "东围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_op": {
+      "id": "perimeter_op",
+      "a_id": "wall_o",
+      "b_id": "wall_p",
+      "form": "border",
+      "name": "东北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_pq": {
+      "id": "perimeter_pq",
+      "a_id": "wall_p",
+      "b_id": "wall_q",
+      "form": "border",
+      "name": "北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_qr": {
+      "id": "perimeter_qr",
+      "a_id": "wall_q",
+      "b_id": "wall_r",
+      "form": "border",
+      "name": "北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_rs": {
+      "id": "perimeter_rs",
+      "a_id": "wall_r",
+      "b_id": "wall_s",
+      "form": "border",
+      "name": "北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_st": {
+      "id": "perimeter_st",
+      "a_id": "wall_s",
+      "b_id": "wall_t",
+      "form": "border",
+      "name": "西北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_tu": {
+      "id": "perimeter_tu",
+      "a_id": "wall_t",
+      "b_id": "wall_u",
+      "form": "border",
+      "name": "西北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_uv": {
+      "id": "perimeter_uv",
+      "a_id": "wall_u",
+      "b_id": "wall_v",
+      "form": "border",
+      "name": "西北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_vw": {
+      "id": "perimeter_vw",
+      "a_id": "wall_v",
+      "b_id": "wall_w",
+      "form": "border",
+      "name": "西北围界接续",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "perimeter_wa": {
+      "id": "perimeter_wa",
+      "a_id": "wall_w",
+      "b_id": "wall_a",
+      "form": "border",
+      "name": "西围界闭合",
+      "description": "边界接壤，不是道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

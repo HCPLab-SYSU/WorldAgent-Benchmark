@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "按花名册支付定银或尾银并核减银钱账；单项写入 state.amount",
+  "id": "pay_wage",
+  "kind": "logic",
+  "name": "按花名册支付工钱",
+  "trigger_inputs": {
+    "amount": {
+      "description": "触发时提供的 amount",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "silver": {
+      "description": "触发时提供的 silver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "名册中已雇定且在场的本次受薪新帮工"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$silver",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

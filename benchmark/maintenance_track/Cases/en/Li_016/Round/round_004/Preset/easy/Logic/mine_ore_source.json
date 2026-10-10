@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the corresponding ore-wall source is actually depleted; implements only this single-path write and does not replace arrival or other stages",
+  "id": "mine_ore_source",
+  "kind": "logic",
+  "name": "the corresponding ore-wall source is actually depleted",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

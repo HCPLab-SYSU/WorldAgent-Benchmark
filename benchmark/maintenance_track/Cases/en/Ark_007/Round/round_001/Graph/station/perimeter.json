@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Personnel route around the equipment rear yard to the West Court",
+  "id": "perimeter",
+  "kind": "graph",
+  "name": "West Patrol Road",
+  "parent_id": "station",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

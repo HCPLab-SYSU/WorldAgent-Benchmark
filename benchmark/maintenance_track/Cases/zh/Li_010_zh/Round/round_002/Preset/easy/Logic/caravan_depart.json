@@ -1,0 +1,29 @@
+{
+  "id": "caravan_depart",
+  "name": "商队离站时沿一条驿道移动",
+  "description": "商队离站时沿一条驿道移动；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "caravan": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "当前相邻可通行的驿道地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$caravan",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

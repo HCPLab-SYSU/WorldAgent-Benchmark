@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "On-site guard post in the Old Granary Lane story",
+  "holder": {
+    "id": "lane_street",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_post",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "On-site guard post",
+  "properties": {
+    "category": "fixture",
+    "name": "On-site guard post"
+  },
+  "state": {
+    "status": "on duty"
+  },
+  "type": "item_instance"
+}

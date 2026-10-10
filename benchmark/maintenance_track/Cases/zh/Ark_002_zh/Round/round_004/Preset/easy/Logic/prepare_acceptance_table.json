@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "prepare_acceptance_table",
+  "name": "腾出验收台",
+  "description": "诊所工作人员腾出指定验收台，将其从未就绪改为已就绪；本次不交柜也不验收药品。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "worker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "腾出验收台的诊所工作人员"
+    },
+    "table": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被腾出并置为就绪的验收台"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$table",
+    "path": "state.ready",
+    "value": true
+  }
+}

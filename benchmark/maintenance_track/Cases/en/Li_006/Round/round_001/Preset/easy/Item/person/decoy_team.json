@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Official-Road Decoy Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "depot_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "decoy_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Official-Road Decoy Team",
+  "properties": {
+    "name": "Official-Road Decoy Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Camp Medic and Rescue Squad; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Camp Medic and Rescue Squad",
+  "properties": {
+    "name": "Camp Medic and Rescue Squad"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

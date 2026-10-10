@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An internal passage on the west side of the dormitory, not bypassing the front door into the school.",
+  "id": "school_dorm_annex",
+  "kind": "graph",
+  "name": "Dormitory annex corridor",
+  "parent_id": "school_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

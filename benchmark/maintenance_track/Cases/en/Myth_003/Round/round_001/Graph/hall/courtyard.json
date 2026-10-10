@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "An indoor-passable courtyard cloister, so paper need not be carried through the rain",
+  "id": "courtyard",
+  "kind": "graph",
+  "name": "Covered segment of the east courtyard",
+  "parent_id": "hall",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

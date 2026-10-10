@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "courier who collects and delivers spare parts and medical supplies",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "sola",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Sola",
+  "properties": {
+    "purpose": "courier who collects and delivers spare parts and medical supplies"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

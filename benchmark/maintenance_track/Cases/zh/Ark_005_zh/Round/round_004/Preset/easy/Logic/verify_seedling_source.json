@@ -1,0 +1,41 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_seedling_source",
+  "name": "核认一组苗的原来源",
+  "description": "接苗人在实际苗组旁核认其原来源盘与原种包，具体核认留在本次触发，仅设置本组来源核认标志，不代替交付或健康检验。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际核认者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同场的一组真实幼苗"
+    },
+    "source_tray": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "该组的原苗盘，作为来源引用，不要求搬到接苗站"
+    },
+    "seed_lot": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原种包身份引用"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本组具体来源核认结论"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.source_verified",
+    "value": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Truce Flag; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "parley_field",
+    "kind": "second_level_graph"
+  },
+  "id": "truce_flag",
+  "item_type_id": "cargo",
+  "kind": "item",
+  "name": "Truce Flag",
+  "properties": {
+    "name": "Truce Flag"
+  },
+  "state": {
+    "status": "Not Raised"
+  },
+  "type": "item_instance"
+}

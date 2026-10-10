@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vault",
+  "parent_id": "hall",
+  "name": "密存室",
+  "description": "分格归档和交班现场，原纸可同批携入",
+  "q": -2,
+  "r": 2,
+  "terrain": "archive",
+  "tags": [],
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

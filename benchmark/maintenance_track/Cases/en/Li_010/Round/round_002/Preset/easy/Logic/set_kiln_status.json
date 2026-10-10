@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "change the actual kiln operating state; one trigger writes only one target field",
+  "id": "set_kiln_status",
+  "kind": "logic",
+  "name": "change the actual kiln operating state",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "facility": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the idle state during firing or after drawing from the kiln",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$facility",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

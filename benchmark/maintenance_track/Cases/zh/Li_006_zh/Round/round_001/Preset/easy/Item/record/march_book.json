@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "march_book",
+  "item_type_id": "record",
+  "name": "行进册",
+  "description": "行进册；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "行进册"
+  },
+  "state": {
+    "content": "尚无登记",
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "scribe"
+  }
+}

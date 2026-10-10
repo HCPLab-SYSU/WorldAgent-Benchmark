@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把被困状态写入被困人员；单项写入 state.status",
+  "id": "mark_trapped_status",
+  "kind": "logic",
+  "name": "登记被困名单",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "worker": {
+      "description": "触发时提供的 worker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$worker",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

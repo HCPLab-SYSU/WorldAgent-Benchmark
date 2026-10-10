@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "任务单据类别，可记录任务内容与完成状态",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "id": "task",
+  "kind": "item",
+  "name": "task",
+  "properties": {
+    "name": {
+      "description": "单据名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "任务状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "One archivist ends this route's archiving that has actually placed items into the designated compartment, without making up obtaining, movement, or placement that did not occur, and without ending original-page guard or locking the cabinet.",
+  "id": "end_archiving",
+  "kind": "logic",
+  "name": "Complete this route's material archiving",
+  "trigger_inputs": {
+    "person": {
+      "description": "This route's archiver",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.archiving",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

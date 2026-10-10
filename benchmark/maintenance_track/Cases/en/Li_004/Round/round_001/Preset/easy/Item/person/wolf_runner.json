@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Wolf Password Runner; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "north_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "wolf_runner",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Wolf Password Runner",
+  "properties": {
+    "name": "Wolf Password Runner",
+    "role": "Wolf Password Runner"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

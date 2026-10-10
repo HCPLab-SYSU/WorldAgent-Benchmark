@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "a newly opened entrance at the east end of the old examination corridor",
+  "id": "lab_entry",
+  "kind": "graph",
+  "name": "examination-wing vestibule",
+  "parent_id": "hotel",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

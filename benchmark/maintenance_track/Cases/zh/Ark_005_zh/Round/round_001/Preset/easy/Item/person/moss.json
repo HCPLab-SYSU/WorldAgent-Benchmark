@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "moss",
+  "item_type_id": "person",
+  "name": "苔",
+  "description": "运送员",
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "properties": {},
+  "state": {
+    "observing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "supply_room"
+  }
+}

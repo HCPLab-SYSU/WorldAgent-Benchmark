@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lock_rig",
+  "item_type_id": "device",
+  "name": "服务间门锁空载夹具",
+  "description": "服务间检修台上与报警夹具并排的门锁空载夹具，非隔间外原锁，初未按压，松手即解除",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": "服务间检修台上与报警夹具并排的门锁空载夹具，非隔间外原锁，初未按压，松手即解除"
+  },
+  "state": {
+    "sealed": false,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service_bench"
+  }
+}

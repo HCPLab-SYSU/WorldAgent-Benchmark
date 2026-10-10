@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "street_walk",
+  "parent_id": "hotel",
+  "name": "门前街沿",
+  "description": "旅馆正门外短路段，街外不属于调查地图",
+  "q": -2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

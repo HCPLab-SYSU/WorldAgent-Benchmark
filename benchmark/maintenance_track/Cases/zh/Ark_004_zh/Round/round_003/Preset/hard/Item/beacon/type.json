@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "beacon",
+  "name": "信标",
+  "description": "各自具有调谐与校验状态的信标",
+  "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+  "properties": {},
+  "state": {
+    "tuned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "调谐已完成"
+    },
+    "checked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "最终校验通过"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "West measurement pad between the power room and the repair area",
+  "id": "west_pad",
+  "kind": "graph",
+  "name": "West Measurement Pad",
+  "parent_id": "relay_yard",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

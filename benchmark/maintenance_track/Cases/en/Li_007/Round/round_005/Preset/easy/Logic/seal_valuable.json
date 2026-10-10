@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Seal a received valuable; one trigger expresses only this atomic action and does not automatically move or execute prerequisite or follow-up steps.",
+  "id": "seal_valuable",
+  "kind": "logic",
+  "name": "Seal a received valuable",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actor present on site",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "subject": {
+      "description": "the object this action directly applies to",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.sealed",
+    "target_id": "$subject",
+    "target_kind": "item",
+    "value": true
+  }
+}

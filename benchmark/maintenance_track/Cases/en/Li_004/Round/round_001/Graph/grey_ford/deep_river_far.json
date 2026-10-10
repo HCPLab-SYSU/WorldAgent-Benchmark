@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Impassable upstream river section within the map's limited extent",
+  "id": "deep_river_far",
+  "kind": "graph",
+  "name": "Upstream Deep Water",
+  "parent_id": "grey_ford",
+  "q": -4,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

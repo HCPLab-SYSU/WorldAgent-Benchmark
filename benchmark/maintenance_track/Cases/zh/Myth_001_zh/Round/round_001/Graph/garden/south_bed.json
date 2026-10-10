@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_bed",
+  "parent_id": "garden",
+  "name": "东南花坛",
+  "description": "环路外的不可进入种植格",
+  "q": 1,
+  "r": 1,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/courtyard.json"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "急诊医生给该批重伤员实际建立静脉通道。",
+  "id": "establish_iv",
+  "kind": "logic",
+  "name": "建立重伤员静脉通道",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.iv_access",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

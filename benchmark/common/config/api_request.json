@@ -1,0 +1,57 @@
+{
+  "paos": {
+    "provider": "custom",
+    "model": "deepseek-flash",
+    "reasoning_effort": "high",
+    "api_base": "https://api.deepseek.com/v1",
+    "api_key_env": "API_KEY",
+    "runner_url": "http://host.docker.internal:8000/mcp",
+    "version": "0.1.4.post4",
+    "commit": "local",
+    "limits": {
+      "max_output_tokens": 131226,
+      "context_window_tokens": 256000,
+      "max_tool_iterations": 1000,
+      "max_outer_turns": 8,
+      "mcp_tool_timeout_seconds": 60,
+      "runner_interaction_budget": 1000
+    }
+  },
+  "dsh": {
+    "provider": "custom",
+    "model": "deepseek-flash",
+    "api_base": "https://api.deepseek.com/v1",
+    "api_key_env": "API_KEY",
+    "runner_url": "http://host.docker.internal:8000/mcp",
+    "version": "0.1.1-rc.2",
+    "api_protocol": "openai-completions",
+    "request": {
+      "reasoning_effort": "high",
+      "max_output_tokens": 131226,
+      "context_window_tokens": 256000,
+      "stream_idle_timeout_seconds": 300
+    },
+    "limits": {
+      "max_tool_iterations": 1000,
+      "max_outer_turns": 8,
+      "mcp_tool_timeout_seconds": 60,
+      "runner_interaction_budget": 1000
+    }
+  },
+  "evaluator": {
+    "executable": "dsh",
+    "profile": "worldagent-judge",
+    "provider": "custom",
+    "model": "deepseek-flash",
+    "api_base": "https://api.deepseek.com/v1",
+    "api_key_env": "API_KEY",
+    "api_protocol": "openai-completions",
+    "request": {
+      "reasoning_effort": "max",
+      "max_output_tokens": 65536,
+      "context_window_tokens": 256000,
+      "stream_idle_timeout_seconds": 300
+    },
+    "timeout_seconds": 4800
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "depot_outer",
+  "parent_id": "grain_depot",
+  "name": "出仓接道",
+  "description": "出仓接道的实际空间地块",
+  "q": 4,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After hearing the driver's explanation, the sentry, following procedure, placed the same unregistered passenger into detention pending recheck; the freight truck remains impounded, and the vehicle and personnel are subsequently handed over separately.",
+  "id": "detain_truck_passenger",
+  "kind": "logic",
+  "name": "Detain the freight truck passenger pending recheck",
+  "trigger_inputs": {
+    "patient": {
+      "description": "Passengers of the freight truck seized this round",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "Sentry carrying out the detention",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "Detained pending recheck"
+  }
+}

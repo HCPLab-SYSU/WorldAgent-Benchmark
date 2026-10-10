@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A single team arrives at the shelter and hides safely; writes only this path and does not replace arrival or other phases",
+  "id": "settle_in_shelter",
+  "kind": "logic",
+  "name": "A single team arrives at the shelter and hides safely",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "sheltered"
+  }
+}

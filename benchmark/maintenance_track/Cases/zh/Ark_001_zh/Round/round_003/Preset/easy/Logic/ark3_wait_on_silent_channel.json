@@ -1,0 +1,21 @@
+{
+  "description": "博士发出材料后保持收听，通讯器对端一段时间保持静默；记录实际等待过程，不臆造等待秒数或本舰行动。",
+  "id": "ark3_wait_on_silent_channel",
+  "kind": "logic",
+  "name": "在静默频道等待回复",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

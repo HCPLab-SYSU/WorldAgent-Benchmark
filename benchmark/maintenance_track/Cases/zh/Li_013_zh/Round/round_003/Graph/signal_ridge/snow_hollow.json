@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_hollow",
+  "parent_id": "signal_ridge",
+  "name": "雪洞内部",
+  "description": "雪洞内部安全容量为4人；与洞口分开，大队不得整体进入",
+  "q": 4,
+  "r": 1,
+  "terrain": "cave",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/cave.json"
+}

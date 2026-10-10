@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "insurance_box",
+  "item_type_id": "device",
+  "name": "大厅保险匣",
+  "description": "大厅原有保险匣，原借用簿仍保管在内；昨夜闭店后未再取用，本轮允许陶宁取出原簿。",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {
+    "source": "大厅原有保险匣，原借用簿仍保管在内；昨夜闭店后未再取用，本轮允许陶宁取出原簿。"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lobby"
+  }
+}

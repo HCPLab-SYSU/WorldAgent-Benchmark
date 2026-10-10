@@ -1,0 +1,26 @@
+{
+  "description": "医疗干员对已移入隔离区的本轮发热感染者安排隔离观察；位置以 holder 为准",
+  "id": "assign_isolation_care",
+  "kind": "logic",
+  "name": "安排隔离观察",
+  "trigger_inputs": {
+    "medic": {
+      "description": "医疗干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "本轮发热者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "隔离观察"
+  },
+  "asset_path": null
+}

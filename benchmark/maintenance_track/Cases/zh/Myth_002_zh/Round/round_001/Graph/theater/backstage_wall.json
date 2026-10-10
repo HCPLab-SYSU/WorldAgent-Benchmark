@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "backstage_wall",
+  "parent_id": "theater",
+  "name": "舞台西墙",
+  "description": "侧翼外边界，不提供额外外来入口",
+  "q": -2,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

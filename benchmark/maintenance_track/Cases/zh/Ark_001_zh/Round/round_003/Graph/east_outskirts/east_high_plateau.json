@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "城郊林缘的荒坡，不以高度自动推导视线。",
+  "id": "east_high_plateau",
+  "kind": "graph",
+  "name": "北部荒坡",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

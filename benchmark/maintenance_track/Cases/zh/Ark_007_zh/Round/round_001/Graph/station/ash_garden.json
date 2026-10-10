@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ash_garden",
+  "parent_id": "station",
+  "name": "东侧岩园",
+  "description": "围护范围内可通行的非任务空地",
+  "q": 4,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Sealed Reserve Water at Yi; the same real identity as described in every Round",
+  "holder": {
+    "id": "tank_yi",
+    "kind": "second_level_graph"
+  },
+  "id": "yi_reserve",
+  "item_type_id": "water_tank",
+  "kind": "item",
+  "name": "Sealed Reserve Water at Yi",
+  "properties": {
+    "capacity": 20,
+    "name": "Sealed Reserve Water at Yi",
+    "site": "Sealed Reserve Water at Yi"
+  },
+  "state": {
+    "checked_stock": 0,
+    "status": "sealed",
+    "stock": 20
+  },
+  "type": "item_instance"
+}

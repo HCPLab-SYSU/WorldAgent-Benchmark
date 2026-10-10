@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "actual space cell of the Merchant House Outer Road",
+  "id": "merchant_lane1",
+  "kind": "graph",
+  "name": "Merchant House Outer Road",
+  "parent_id": "ferry_cross",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

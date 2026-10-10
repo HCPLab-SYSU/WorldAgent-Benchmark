@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "asleep 或 awake 表示清醒状态",
+  "holder": {
+    "id": "anesthesia_duty_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_anesthetist",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "麻醉科医生",
+  "properties": {
+    "name": "麻醉科医生",
+    "purpose": "asleep 或 awake 表示清醒状态"
+  },
+  "state": {
+    "status": "asleep"
+  },
+  "type": "item_instance"
+}

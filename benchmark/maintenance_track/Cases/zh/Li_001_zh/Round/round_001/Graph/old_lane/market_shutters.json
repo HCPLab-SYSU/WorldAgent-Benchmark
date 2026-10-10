@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "market_shutters",
+  "parent_id": "old_lane",
+  "name": "歇业小铺",
+  "description": "支巷旁非任务商铺，门前可停留",
+  "q": -3,
+  "r": -2,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

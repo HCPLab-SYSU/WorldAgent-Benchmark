@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Logistics loop between the locker room and the southern corridor",
+  "id": "service_return",
+  "kind": "graph",
+  "name": "Storage Return Corridor",
+  "parent_id": "cultivation",
+  "q": 2,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

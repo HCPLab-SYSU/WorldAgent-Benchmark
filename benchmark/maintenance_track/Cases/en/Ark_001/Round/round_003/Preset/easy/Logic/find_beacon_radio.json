@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The search team finds a still-usable radio in the shrubs east of the explosion site; do not prematurely claim the signal has already been analyzed",
+  "id": "find_beacon_radio",
+  "kind": "logic",
+  "name": "Found a usable radio",
+  "trigger_inputs": {
+    "team": {
+      "description": "Search team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "beacon_radio",
+    "target_kind": "item",
+    "value": "operational_found"
+  }
+}

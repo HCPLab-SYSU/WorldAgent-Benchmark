@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "Power supply status provided by the Industrial Zone generator units to city facilities",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "power_grid",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Chernobog power supply network",
+  "properties": {
+    "name": "Chernobog power supply network",
+    "purpose": "Power supply status provided by the Industrial Zone generator units to city facilities"
+  },
+  "state": {
+    "operational": true,
+    "status": "stable"
+  },
+  "type": "item_instance"
+}

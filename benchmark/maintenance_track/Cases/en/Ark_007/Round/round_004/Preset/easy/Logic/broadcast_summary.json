@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Actually completes the copy-summary send that had already begun; saves only the completion flag, keeps the specific summary actually sent in the trigger log, and does not stand in for earlier receipt, copy authorization or Mian's key release.",
+  "id": "broadcast_summary",
+  "kind": "logic",
+  "name": "Publish the approved copy summary from the terminal",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "The approved scanned copy received by the terminal",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "summary": {
+      "description": "The approved copy summary fully sent this time, kept in the actual send log",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.published",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

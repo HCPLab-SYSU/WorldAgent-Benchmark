@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cofferdam_site",
+  "parent_id": "levee_line",
+  "name": "围井桩位",
+  "description": "管涌点围井的桩位",
+  "q": 2,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

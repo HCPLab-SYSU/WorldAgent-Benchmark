@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the repair segment for levee crest repair work",
+  "holder": {
+    "id": "repair_seg",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_seg_item",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "repair segment",
+  "properties": {
+    "category": "repair segment",
+    "name": "repair segment"
+  },
+  "state": {
+    "content": "none",
+    "status": "not repaired"
+  },
+  "type": "item_instance"
+}

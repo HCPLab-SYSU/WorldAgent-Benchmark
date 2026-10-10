@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "与北部环路接壤的住宅院落。",
+  "id": "city_northwest_housing",
+  "kind": "graph",
+  "name": "西北住宅院落",
+  "parent_id": "chernobog",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

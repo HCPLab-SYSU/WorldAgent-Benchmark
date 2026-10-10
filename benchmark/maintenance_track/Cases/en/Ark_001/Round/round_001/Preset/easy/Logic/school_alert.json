@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The principal uses the school emergency frequency to contact the outpost; this operation only establishes the actual communication connection state; it does not claim that the door locks have been written as completed via radio.",
+  "id": "school_alert",
+  "kind": "logic",
+  "name": "School radio emergency contact",
+  "trigger_inputs": {
+    "radio": {
+      "description": "school radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": true
+  }
+}

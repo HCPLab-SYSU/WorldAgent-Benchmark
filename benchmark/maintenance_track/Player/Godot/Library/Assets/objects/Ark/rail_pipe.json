@@ -1,0 +1,29 @@
+{
+  "kind": "object",
+  "render": "culvert",
+  "sprite": null,
+  "tint": "#89AAB4",
+  "priority": 54,
+  "state_overlays": [
+    {
+      "field": "pressure",
+      "equals": 1,
+      "icon": "Assets/icons/Ark/blocked.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "working",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "complete",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "pressure",
+      "equals": 0,
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

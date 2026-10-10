@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the second set of mud casts lifted again on the garden lane",
+  "holder": {
+    "id": "garden_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "garden_cast",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "Garden-Lane Mud Cast",
+  "properties": {
+    "name": "Garden-Lane Mud Cast"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "not yet inspected",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

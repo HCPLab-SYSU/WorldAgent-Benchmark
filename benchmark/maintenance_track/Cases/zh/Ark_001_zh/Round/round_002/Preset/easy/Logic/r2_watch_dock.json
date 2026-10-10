@@ -1,0 +1,26 @@
+{
+  "description": "便衣实际到达东码头后执行盯守，将本次观察行为记录下来；不规定有异常发现或查封仓库。",
+  "id": "r2_watch_dock",
+  "kind": "logic",
+  "name": "东码头盯守",
+  "trigger_inputs": {
+    "plainclothes": {
+      "description": "在东码头的便衣",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "本次盯守记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

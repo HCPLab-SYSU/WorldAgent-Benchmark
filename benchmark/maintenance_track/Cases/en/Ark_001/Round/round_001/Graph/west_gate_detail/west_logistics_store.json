@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The tool room beside the office area, with no pre-placed obtainable tool objects.",
+  "id": "west_logistics_store",
+  "kind": "graph",
+  "name": "freight yard tool room",
+  "parent_id": "west_gate_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

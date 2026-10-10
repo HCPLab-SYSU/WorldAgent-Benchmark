@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Narrow Life Probe Hole; independent identity and actual state",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "life_hole",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Narrow Life Probe Hole",
+  "properties": {
+    "category": "Narrow Life Probe Hole",
+    "name": "Narrow Life Probe Hole"
+  },
+  "state": {
+    "status": "not drilled"
+  },
+  "type": "item_instance"
+}

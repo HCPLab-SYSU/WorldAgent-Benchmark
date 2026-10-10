@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Point where the west and central passages meet",
+  "id": "crossing",
+  "kind": "graph",
+  "name": "Fort Crossing",
+  "parent_id": "relay_inner",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

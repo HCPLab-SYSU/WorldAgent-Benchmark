@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "catalogue_document",
+  "name": "逐页或逐片清点一份文献",
+  "description": "实际清点一份原文献，仅保存清点完成标志；清单内容须另由同场记录操作写到该物封套，不代替登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次动作对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.catalogued",
+    "value": true
+  }
+}

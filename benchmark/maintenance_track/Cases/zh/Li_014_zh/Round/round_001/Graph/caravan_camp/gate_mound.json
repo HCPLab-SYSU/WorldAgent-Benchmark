@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate_mound",
+  "parent_id": "caravan_camp",
+  "name": "出发土丘",
+  "description": "出发土丘的真实空间地块",
+  "q": 2,
+  "r": 0,
+  "terrain": "sand",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/sand.json"
+}

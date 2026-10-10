@@ -1,0 +1,15 @@
+{
+  "description": "校方锁闭大门时同步关闭由校门外进入宿舍侧的通路，不关闭校内通路或墙边翻越场景。",
+  "id": "ark1_close_school_dormitory_entrance",
+  "kind": "logic",
+  "name": "锁闭学校宿舍入口通路",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "school_front__school_dormitory",
+    "target_kind": "connection",
+    "value": false
+  },
+  "asset_path": null
+}

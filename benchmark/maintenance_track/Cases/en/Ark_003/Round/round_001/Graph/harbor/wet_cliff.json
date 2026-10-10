@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Slippery cliff wall; cannot be climbed",
+  "id": "wet_cliff",
+  "kind": "graph",
+  "name": "South Wet Cliff",
+  "parent_id": "harbor",
+  "q": -2,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

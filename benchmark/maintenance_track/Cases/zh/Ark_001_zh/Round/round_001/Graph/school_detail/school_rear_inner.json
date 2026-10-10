@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "自治团成员靠近锁闭铁门交谈和递纸的位置；门外学生组在独立的 school_rear，角色不能把穿栏递纸当作穿门移动。",
+  "id": "school_rear_inner",
+  "kind": "graph",
+  "name": "学校后门内侧",
+  "parent_id": "school_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "school_rear_gate",
+    "inside"
+  ],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

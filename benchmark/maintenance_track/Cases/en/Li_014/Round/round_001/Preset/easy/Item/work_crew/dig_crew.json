@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Cistern Burial Crew; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "dig_crew",
+  "item_type_id": "work_crew",
+  "kind": "item",
+  "name": "Cistern Burial Crew",
+  "properties": {
+    "name": "Cistern Burial Crew",
+    "task": "Cistern Burial Crew"
+  },
+  "state": {
+    "phase": "idle",
+    "ready": true
+  },
+  "type": "item_instance"
+}

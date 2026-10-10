@@ -1,0 +1,21 @@
+{
+  "description": "切城清剿交火产生的枪声实际传到龙门；这是听觉事件，不等同警司收到情报，不建立跨城空间通行连接。",
+  "id": "r2_gunfire_reaches_lungmen",
+  "kind": "logic",
+  "name": "清剿枪声传到龙门",
+  "trigger_inputs": {
+    "heard_area": {
+      "description": "龙门听见枪声的场景地点",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "source_force": {
+      "description": "产生清剿交火声的实际作战单位",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

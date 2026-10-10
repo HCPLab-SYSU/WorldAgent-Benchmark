@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Supply-outage letter",
+  "holder": {
+    "id": "courier_alley",
+    "kind": "second_level_graph"
+  },
+  "id": "outage_letter",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Supply-outage letter",
+  "properties": {
+    "category": "record",
+    "name": "Supply-outage letter",
+    "source_text": "Shop A runs out of raw silk after the first eight-dan supply of this order."
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

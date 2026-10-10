@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_reserve.json",
+  "description": "A depleted battery distinct from the west group",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "east_reserve",
+  "item_type_id": "power_unit",
+  "kind": "item",
+  "name": "East Reserve Battery",
+  "properties": {},
+  "state": {
+    "isolated": false,
+    "main_supply": false,
+    "phase": "empty"
+  },
+  "type": "item_instance"
+}

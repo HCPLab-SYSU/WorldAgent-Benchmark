@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Employment Contract; the same real identity as described in every Round",
+  "holder": {
+    "id": "quartermaster",
+    "kind": "item"
+  },
+  "id": "guide_contract",
+  "item_type_id": "caravan_record",
+  "kind": "item",
+  "name": "Employment Contract",
+  "properties": {
+    "category": "Employment Contract",
+    "name": "Employment Contract"
+  },
+  "state": {
+    "archived": false,
+    "content": "empty",
+    "phase": "blank",
+    "signed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "end_listening",
+  "name": "松开监听键",
+  "description": "人员在摘要全部发完后实际松开监听键，仅结束自己的持续监听忙碌，不代替广播完成。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际松键者"},
+    "terminal": {"value_type": "item_ref", "nullable": false, "description": "同场广播终端"}
+  },
+  "write": {"target_kind": "item", "target_id": "$actor", "path": "state.condition", "value": "ready"}
+}

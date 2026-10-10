@@ -1,0 +1,254 @@
+{
+  "connections": {
+    "buried_path_buried_row": {
+      "a_id": "buried_path",
+      "b_id": "buried_row",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "buried_path_buried_row",
+      "name": "buried_path to buried_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "canyon_gather_med_path": {
+      "a_id": "canyon_gather",
+      "b_id": "med_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "canyon_gather_med_path",
+      "name": "canyon_gather to med_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "canyon_mouth_buried_path": {
+      "a_id": "canyon_mouth",
+      "b_id": "buried_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "canyon_mouth_buried_path",
+      "name": "canyon_mouth to buried_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "canyon_mouth_shelter_fork": {
+      "a_id": "canyon_mouth",
+      "b_id": "shelter_fork",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "canyon_mouth_shelter_fork",
+      "name": "canyon_mouth to shelter_fork",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "canyon_mouth_wind_record": {
+      "a_id": "canyon_mouth",
+      "b_id": "wind_record",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "canyon_mouth_wind_record",
+      "name": "canyon_mouth to wind_record",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "culvert_hole_vein_path": {
+      "a_id": "culvert_hole",
+      "b_id": "vein_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "culvert_hole_vein_path",
+      "name": "culvert_hole to vein_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "culvert_path_culvert_hole": {
+      "a_id": "culvert_path",
+      "b_id": "culvert_hole",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "culvert_path_culvert_hole",
+      "name": "culvert_path to culvert_hole",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lost_track_canyon_exit": {
+      "a_id": "lost_track",
+      "b_id": "canyon_exit",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "lost_track_canyon_exit",
+      "name": "lost_track to canyon_exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "med_camp_canyon_exit": {
+      "a_id": "med_camp",
+      "b_id": "canyon_exit",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "med_camp_canyon_exit",
+      "name": "med_camp to canyon_exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "med_path_med_camp": {
+      "a_id": "med_path",
+      "b_id": "med_camp",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "med_path_med_camp",
+      "name": "med_path to med_camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_lane_b_canyon_mouth": {
+      "a_id": "night_lane_b",
+      "b_id": "canyon_mouth",
+      "description": "Cross-region boundary joint between the end of Night Lane B and the dry-canyon entrance; after entering the canyon mouth you must still follow the fork to Rock Niche or Culvert Hole",
+      "form": "road",
+      "id": "night_lane_b_canyon_mouth",
+      "name": "night_lane_b to canyon_mouth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rock_path_rock_niche": {
+      "a_id": "rock_path",
+      "b_id": "rock_niche",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "rock_path_rock_niche",
+      "name": "rock_path to rock_niche",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rock_path_trace_path": {
+      "a_id": "rock_path",
+      "b_id": "trace_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "rock_path_trace_path",
+      "name": "rock_path to trace_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shelter_fork_canyon_gather": {
+      "a_id": "shelter_fork",
+      "b_id": "canyon_gather",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "shelter_fork_canyon_gather",
+      "name": "shelter_fork to canyon_gather",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shelter_fork_culvert_path": {
+      "a_id": "shelter_fork",
+      "b_id": "culvert_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "shelter_fork_culvert_path",
+      "name": "shelter_fork to culvert_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shelter_fork_rock_path": {
+      "a_id": "shelter_fork",
+      "b_id": "rock_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "shelter_fork_rock_path",
+      "name": "shelter_fork to rock_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trace_path_lost_track": {
+      "a_id": "trace_path",
+      "b_id": "lost_track",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "trace_path_lost_track",
+      "name": "trace_path to lost_track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vein_bend_tank_bing": {
+      "a_id": "vein_bend",
+      "b_id": "tank_bing",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "vein_bend_tank_bing",
+      "name": "vein_bend to tank_bing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vein_path_vein_bend": {
+      "a_id": "vein_path",
+      "b_id": "vein_bend",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "vein_path_vein_bend",
+      "name": "vein_path to vein_bend",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "dune_caravan_graph",
+  "type": "graph_connections"
+}

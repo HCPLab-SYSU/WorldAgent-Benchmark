@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Cumulative cooling-water fill ledger, initially zero; only actual fills are accumulated, and leaks are not deducted from this cumulative fill ledger",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_ledger",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Cooling water ledger",
+  "properties": {
+    "name": "Cooling water ledger"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

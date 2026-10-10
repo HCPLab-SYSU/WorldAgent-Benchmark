@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Moves only one direct subject once along one adjacent Connection open to it; each subject crosses at most one edge per Step; cargo travels with the holder chain.",
+  "id": "move",
+  "kind": "logic",
+  "name": "Per-Edge Movement",
+  "trigger_inputs": {
+    "destination": {
+      "description": "A single-edge destination cell or a legal in-place unload cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "target": {
+      "description": "The sole object modified this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

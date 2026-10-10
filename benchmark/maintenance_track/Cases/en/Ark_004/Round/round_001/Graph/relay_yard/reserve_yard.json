@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Spare-supply transit ground on the storehouse rear route, with independent charging spots for the east and west reserve batteries on the power-room side",
+  "id": "reserve_yard",
+  "kind": "graph",
+  "name": "Reserve Yard",
+  "parent_id": "relay_yard",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

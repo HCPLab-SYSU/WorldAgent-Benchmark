@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_head",
+  "parent_id": "train",
+  "name": "车头雪坡",
+  "description": "首端车体外不可活动边界",
+  "q": -26,
+  "r": 0,
+  "terrain": "snow",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/snow.json"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The sniper force already in position on the dilapidated building's rooftop begins crossfire to blockade the military police route; the other rooftop must participate independently via its corresponding trigger.",
+  "id": "r2_start_crossfire",
+  "kind": "logic",
+  "name": "Dilapidated building sniper fire blockade",
+  "trigger_inputs": {
+    "partner": {
+      "description": "The other rooftop sniper force providing support",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sniper": {
+      "description": "The rooftop sniper force",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$sniper",
+    "target_kind": "item",
+    "value": "crossfire"
+  }
+}

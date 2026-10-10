@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "film_bag",
+  "item_type_id": "container",
+  "name": "原底片资料袋",
+  "description": "检验间备好的资料袋，原片核验后封装归入；照片保留为另一独立载体",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": "验装档案资料袋"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "open"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

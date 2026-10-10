@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Start the coolant pump; completes only this independent state change",
+  "id": "start_coolant_pump",
+  "kind": "logic",
+  "name": "Start the coolant pump",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.running",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

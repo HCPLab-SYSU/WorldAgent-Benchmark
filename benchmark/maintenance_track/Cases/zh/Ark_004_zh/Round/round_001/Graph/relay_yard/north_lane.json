@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_lane",
+  "parent_id": "relay_yard",
+  "name": "北巡检路",
+  "description": "仓储前场北侧可步行巡检路",
+  "q": 2,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

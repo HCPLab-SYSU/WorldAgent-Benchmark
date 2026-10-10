@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "description": "First blank awaiting issue at the material yard; its identity corresponds to one of the ten initial unused-stock pieces on site, no extra quantity is created, and after issue it must be physically taken and carried to the machine; not yet machined and without residual heat",
+  "holder": {
+    "id": "material_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "first_piece",
+  "item_type_id": "workpiece",
+  "kind": "item",
+  "name": "First trial-cut workpiece",
+  "properties": {
+    "name": "First trial-cut workpiece"
+  },
+  "state": {
+    "inspected": false,
+    "stage": "raw",
+    "temperature": "ambient"
+  },
+  "type": "item_instance"
+}

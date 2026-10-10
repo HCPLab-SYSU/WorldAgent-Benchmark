@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "行为者实际拿取现场实物，只有物品 holder 改为该行为者；必须已能在现场接触该物。不代替运输、交付或进入房间。",
+  "id": "acquire_item",
+  "kind": "logic",
+  "name": "拿取现场实物",
+  "trigger_inputs": {
+    "object": {
+      "description": "被拿取的实物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "拿取该物并成为持有者的实际行为者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

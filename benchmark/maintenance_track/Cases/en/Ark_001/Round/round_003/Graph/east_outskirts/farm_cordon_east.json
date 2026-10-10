@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "An eastern expression of the two-kilometer alert range around the blast point.",
+  "id": "farm_cordon_east",
+  "kind": "graph",
+  "name": "Alert zone east of the blast point perimeter",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "scope:two_km"
+  ],
+  "terrain": "perimeter",
+  "type": "second_level_graph_meta"
+}

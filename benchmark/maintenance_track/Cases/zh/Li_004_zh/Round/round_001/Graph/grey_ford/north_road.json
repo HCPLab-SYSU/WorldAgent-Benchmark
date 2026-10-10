@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_road",
+  "parent_id": "grey_ford",
+  "name": "北岸号火位",
+  "description": "独立号火堆位置，与粮库分隔",
+  "q": -2,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

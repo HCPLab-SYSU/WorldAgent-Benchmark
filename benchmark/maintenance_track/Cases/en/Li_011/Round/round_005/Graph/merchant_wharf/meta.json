@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Wharf where delivery is loaded",
+  "id": "merchant_wharf",
+  "kind": "graph",
+  "name": "Merchant wharf",
+  "parent_id": "weaving_order_graph",
+  "second_level_graph_ids": [
+    "final_shed",
+    "berth_two",
+    "north_channel",
+    "berth_three"
+  ],
+  "type": "first_level_graph_meta"
+}

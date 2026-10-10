@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_deputy_review",
+  "name": "单名副考完成实物检查",
+  "description": "单名副考完成实物检查；仅实施本项单路径写入，不代替到达或其他阶段",
+  "asset_path": null,
+  "trigger_inputs": {
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际作用对象 的实际状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "state.review_phase",
+    "value": "done"
+  }
+}

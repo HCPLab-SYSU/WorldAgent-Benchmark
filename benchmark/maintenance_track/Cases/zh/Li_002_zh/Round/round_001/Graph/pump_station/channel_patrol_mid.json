@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_patrol_mid",
+  "parent_id": "pump_station",
+  "name": "渠外岸道中段",
+  "description": "与渠水隔离的连续岸上道路",
+  "q": -1,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

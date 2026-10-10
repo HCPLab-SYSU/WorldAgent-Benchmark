@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "登记处和仓库外的检查地坪。",
+  "id": "north_east_inspection",
+  "kind": "graph",
+  "name": "东侧检查坪",
+  "parent_id": "north_gate_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

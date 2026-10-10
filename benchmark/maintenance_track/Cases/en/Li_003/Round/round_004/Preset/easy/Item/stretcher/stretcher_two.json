@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/stretcher.json",
+  "description": "Stretcher B; independent identity and actual state",
+  "holder": {
+    "id": "camp_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "stretcher_two",
+  "item_type_id": "stretcher",
+  "kind": "item",
+  "name": "Stretcher B",
+  "properties": {
+    "capacity": 1,
+    "category": "Stretcher B",
+    "name": "Stretcher B"
+  },
+  "state": {
+    "status": "available"
+  },
+  "type": "item_instance"
+}

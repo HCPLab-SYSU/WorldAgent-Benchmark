@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Military police responsible for house-to-house searches and recovery of leftover items after the clearance",
+  "holder": {
+    "id": "slum_south",
+    "kind": "second_level_graph"
+  },
+  "id": "police_searcher",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Military police search team",
+  "properties": {
+    "name": "Military police search team",
+    "role": "Military police search team"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

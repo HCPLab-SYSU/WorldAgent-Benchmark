@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The actor inspects the working condition of a filter on site, leaving only the inspection trigger; it does not persistently write an inspection result, nor at the same time register or start air exchange.",
+  "id": "inspect_filter",
+  "kind": "logic",
+  "name": "Inspect Filter",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

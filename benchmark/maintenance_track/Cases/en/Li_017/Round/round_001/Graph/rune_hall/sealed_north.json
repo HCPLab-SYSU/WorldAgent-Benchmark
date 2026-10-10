@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "Closed boundary; cannot enter the isolation annex from here",
+  "id": "sealed_north",
+  "kind": "graph",
+  "name": "Formation Yard North Wall",
+  "parent_id": "rune_hall",
+  "q": 6,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "boundary"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cliff_rise",
+  "parent_id": "harbor",
+  "name": "灯塔坡段",
+  "description": "崖侧栈道向灯塔攀升的步行段，不与闸内水面连通",
+  "q": 1,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

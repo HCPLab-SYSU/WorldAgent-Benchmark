@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_room",
+  "parent_id": "train",
+  "name": "东侧单间",
+  "description": "隔音单间门内区，唯一入口为 salon_east，与西室无通门；门闭后墙体及门隔绝谈话",
+  "q": 2,
+  "r": 1,
+  "terrain": "study",
+  "tags": [
+    "sound_insulated"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

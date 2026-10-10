@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "候诊区域与停车地坪、分诊室相接。",
+  "id": "hospital_waiting",
+  "kind": "graph",
+  "name": "急诊候诊区",
+  "parent_id": "hospital_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

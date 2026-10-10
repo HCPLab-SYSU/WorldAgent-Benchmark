@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "pickles",
+  "item_type_id": "stock",
+  "name": "已装菜待封腌菜坛",
+  "description": "已装菜待封腌菜坛；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "已装菜待封腌菜坛"
+  },
+  "state": {
+    "quantity": 1,
+    "phase": "unsealed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kitchen"
+  },
+  "asset_path": "Assets/objects/Li/barrel.json"
+}

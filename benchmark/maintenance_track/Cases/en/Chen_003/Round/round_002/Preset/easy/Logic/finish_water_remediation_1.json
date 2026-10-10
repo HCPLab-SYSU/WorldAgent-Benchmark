@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Complete filter treatment and confirm the water source is safe; single-field write to state.remediation",
+  "id": "finish_water_remediation_1",
+  "kind": "logic",
+  "name": "Complete filter treatment and confirm the water source is safe",
+  "trigger_inputs": {
+    "source": {
+      "description": "the source provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remediation",
+    "target_id": "$source",
+    "target_kind": "item",
+    "value": "complete"
+  }
+}

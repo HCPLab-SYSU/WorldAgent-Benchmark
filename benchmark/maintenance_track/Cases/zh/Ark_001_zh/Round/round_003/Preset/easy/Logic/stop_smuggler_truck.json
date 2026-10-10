@@ -1,0 +1,26 @@
+{
+  "description": "哨兵在已建临时哨拦停沿小路绕行的货车；实际将该车由行驶变为停止，不声称已经正式扣押、拖车或转移人员",
+  "id": "stop_smuggler_truck",
+  "kind": "logic",
+  "name": "拦停绕行货车",
+  "trigger_inputs": {
+    "patrol": {
+      "description": "执勤哨兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck": {
+      "description": "绕行货车",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "$truck",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Workshop storehouse",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "store_stock",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Workshop storehouse",
+  "properties": {
+    "capacity": 20,
+    "capacity_unit": "dan",
+    "category": "fixture",
+    "name": "Workshop storehouse"
+  },
+  "state": {
+    "note": "Not yet recorded",
+    "status": "Available"
+  },
+  "type": "item_instance"
+}

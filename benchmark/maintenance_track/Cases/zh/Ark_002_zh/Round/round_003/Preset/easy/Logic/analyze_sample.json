@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "analyze_sample",
+  "name": "检验样本",
+  "description": "医护实际检验指定样本管中的样本；本次不同时登记患者诊断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "tube": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已采样的样本管"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接受检疫的患者"
+    }
+  },
+  "write": null
+}

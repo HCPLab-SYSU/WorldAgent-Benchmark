@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "the material batch Type in case Li_002",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "barge"
+    ],
+    "mode": "required"
+  },
+  "id": "material_batch",
+  "kind": "item",
+  "name": "material_batch",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "quantity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "unit": {
+      "description": "unit",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

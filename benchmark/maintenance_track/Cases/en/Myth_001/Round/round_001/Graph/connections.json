@@ -1,0 +1,501 @@
+{
+  "connections": {
+    "archive_corridor": {
+      "a_id": "archive",
+      "b_id": "corridor",
+      "description": "examination passage",
+      "form": "door",
+      "id": "archive_corridor",
+      "name": "archive side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "bench_gate": {
+      "a_id": "southwest_bench",
+      "b_id": "south_gate",
+      "description": "reaches only the closed outer door, not the street outside",
+      "form": "road",
+      "id": "bench_gate",
+      "name": "road before the south gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "desk_archive": {
+      "a_id": "desk",
+      "b_id": "archive",
+      "description": "evidence-collection passage",
+      "form": "door",
+      "id": "desk_archive",
+      "name": "archive-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_curve": {
+      "a_id": "east_path",
+      "b_id": "east_turn",
+      "description": "turns inside the wall",
+      "form": "road",
+      "id": "east_curve",
+      "name": "second west-pond segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_south": {
+      "a_id": "east_turn",
+      "b_id": "south_path",
+      "description": "the southeast corner joins the south walkway",
+      "form": "road",
+      "id": "east_south",
+      "name": "south-loop east segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_tower": {
+      "a_id": "north_entry",
+      "b_id": "tower_approach",
+      "description": "walks along the pond edge toward the clock-tower entrance",
+      "form": "road",
+      "id": "entry_tower",
+      "name": "outer tower-approach road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_north_segment": {
+      "a_id": "north_entry",
+      "b_id": "north_path",
+      "description": "enters the Clock Court cell by cell along the paved surface",
+      "form": "road",
+      "id": "garden_north_segment",
+      "name": "first north-court segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "garden_service_exit": {
+      "a_id": "garden_door",
+      "b_id": "service_exit",
+      "description": "the covered segment between the two courtyard-door vestibules",
+      "form": "road",
+      "id": "garden_service_exit",
+      "name": "courtyard-door link corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lobby_desk": {
+      "a_id": "lobby",
+      "b_id": "desk",
+      "description": "personnel passage",
+      "form": "door",
+      "id": "lobby_desk",
+      "name": "front-desk doorway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lobby_north": {
+      "a_id": "lobby",
+      "b_id": "north_hall",
+      "description": "connects to the north corridor",
+      "form": "road",
+      "id": "lobby_north",
+      "name": "lobby north opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lobby_south": {
+      "a_id": "lobby",
+      "b_id": "south_hall",
+      "description": "the lobby joins the south corridor",
+      "form": "road",
+      "id": "lobby_south",
+      "name": "lobby south opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lounge_garden": {
+      "a_id": "lounge",
+      "b_id": "garden_door",
+      "description": "seating area to the courtyard-door vestibule",
+      "form": "door",
+      "id": "lounge_garden",
+      "name": "main courtyard inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lounge_service": {
+      "a_id": "lounge",
+      "b_id": "service_hall",
+      "description": "lounge to the rear of the front desk",
+      "form": "road",
+      "id": "lounge_service",
+      "name": "service cross-corridor",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "main_garden_entry": {
+      "a_id": "garden_door",
+      "b_id": "north_entry",
+      "description": "switch from indoor scale to the courtyard north entrance",
+      "form": "detail",
+      "id": "main_garden_entry",
+      "name": "main courtyard door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_archive": {
+      "a_id": "north_hall",
+      "b_id": "archive",
+      "description": "the archive-room door facing the lobby's north corridor",
+      "form": "door",
+      "id": "north_archive",
+      "name": "archive west door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_clock": {
+      "a_id": "north_path",
+      "b_id": "courtyard",
+      "description": "the north walkway reaches beside the great clock",
+      "form": "road",
+      "id": "north_clock",
+      "name": "north road before the clock",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_guest": {
+      "a_id": "north_hall",
+      "b_id": "guest_stair",
+      "description": "reaches only the closed upper-stair vestibule",
+      "form": "road",
+      "id": "north_guest",
+      "name": "pre-stair passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_northwest": {
+      "a_id": "north_path",
+      "b_id": "northwest_path",
+      "description": "the westward segment around the flowerbed",
+      "form": "road",
+      "id": "north_northwest",
+      "name": "north-loop west segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_upper": {
+      "a_id": "north_hall",
+      "b_id": "upper_hall",
+      "description": "a single-cell walking segment",
+      "form": "road",
+      "id": "north_upper",
+      "name": "north corridor bend",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "northwest_west": {
+      "a_id": "northwest_path",
+      "b_id": "west_path",
+      "description": "walks along the inner side of the flowerbed",
+      "form": "road",
+      "id": "northwest_west",
+      "name": "west-loop first segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rain_south": {
+      "a_id": "rain_shelter",
+      "b_id": "south_hall",
+      "description": "the covered walkway enters the south corridor",
+      "form": "door",
+      "id": "rain_south",
+      "name": "south entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_desk": {
+      "a_id": "service_hall",
+      "b_id": "desk",
+      "description": "passage between the reception and service spaces",
+      "form": "door",
+      "id": "service_desk",
+      "name": "front desk back door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_exit_hall": {
+      "a_id": "service_exit",
+      "b_id": "service_hall",
+      "description": "the service corridor meets the side-court vestibule",
+      "form": "door",
+      "id": "service_exit_hall",
+      "name": "side-court inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_garden_entry": {
+      "a_id": "service_exit",
+      "b_id": "west_gate",
+      "description": "switch from indoor scale to the courtyard west entrance",
+      "form": "detail",
+      "id": "side_garden_entry",
+      "name": "side-court door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_bench": {
+      "a_id": "south_path",
+      "b_id": "southwest_bench",
+      "description": "leads to the south-court paving",
+      "form": "road",
+      "id": "south_bench",
+      "name": "bench front path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_clock": {
+      "a_id": "south_path",
+      "b_id": "courtyard",
+      "description": "the south walkway reaches beside the great clock",
+      "form": "road",
+      "id": "south_clock",
+      "name": "south road before the clock",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_lounge": {
+      "a_id": "south_hall",
+      "b_id": "lounge",
+      "description": "south corridor to public seating",
+      "form": "road",
+      "id": "south_lounge",
+      "name": "lounge passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_rain": {
+      "a_id": "street_walk",
+      "b_id": "rain_shelter",
+      "description": "the alternative walking segment outside the front door",
+      "form": "road",
+      "id": "street_rain",
+      "name": "rain-shelter street edge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "street_vestibule": {
+      "a_id": "street_walk",
+      "b_id": "vestibule",
+      "description": "the street edge enters the vestibule",
+      "form": "door",
+      "id": "street_vestibule",
+      "name": "inn front door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tower_east": {
+      "a_id": "tower_approach",
+      "b_id": "east_path",
+      "description": "goes around the pond",
+      "form": "road",
+      "id": "tower_east",
+      "name": "first west-pond segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_archive": {
+      "a_id": "upper_hall",
+      "b_id": "archive",
+      "description": "an alternative passage to the archive room via the north corridor",
+      "form": "door",
+      "id": "upper_archive",
+      "name": "archive north door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_storage": {
+      "a_id": "upper_hall",
+      "b_id": "storage",
+      "description": "luggage-custody personnel passage",
+      "form": "door",
+      "id": "upper_storage",
+      "name": "luggage-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vestibule_lobby": {
+      "a_id": "vestibule",
+      "b_id": "lobby",
+      "description": "the vestibule enters the lobby",
+      "form": "door",
+      "id": "vestibule_lobby",
+      "name": "inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_bench": {
+      "a_id": "west_turn",
+      "b_id": "southwest_bench",
+      "description": "another access segment to the south-court paving",
+      "form": "road",
+      "id": "west_bench",
+      "name": "bench side path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_clock": {
+      "a_id": "west_path",
+      "b_id": "courtyard",
+      "description": "the west walkway reaches beside the great clock",
+      "form": "road",
+      "id": "west_clock",
+      "name": "west road before the clock",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_curve": {
+      "a_id": "west_path",
+      "b_id": "west_turn",
+      "description": "the west walkway to the side-door branching point",
+      "form": "road",
+      "id": "west_curve",
+      "name": "west-loop second segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_gate_path": {
+      "a_id": "west_gate",
+      "b_id": "west_turn",
+      "description": "the side entrance joins the courtyard loop",
+      "form": "road",
+      "id": "west_gate_path",
+      "name": "first side-court segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "west_south": {
+      "a_id": "west_turn",
+      "b_id": "south_path",
+      "description": "the southwest corner joins the south walkway",
+      "form": "road",
+      "id": "west_south",
+      "name": "south-loop west segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "thirteenth_chime",
+  "type": "graph_connections"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upstream_reach",
+  "parent_id": "grey_ford",
+  "name": "上游集结处",
+  "description": "北岸高地，不可误作可横渡水格",
+  "q": -5,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

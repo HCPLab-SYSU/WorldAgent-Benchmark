@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "A combat unit whose position, current combat posture, and actual count of blocked attempts can be tracked; position is represented only by holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "combat_force",
+  "kind": "item",
+  "name": "Combat unit",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "Faction and role",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "attempts": {
+      "description": "Number of attempts actually made, not preset event completions",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "posture": {
+      "description": "Current combat stance, such as standby, resistance, routed, crossfire, or silent",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

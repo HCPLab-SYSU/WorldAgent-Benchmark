@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "编组区附近的临时休息空间。",
+  "id": "outpost_staff_shelter",
+  "kind": "graph",
+  "name": "人员休息棚",
+  "parent_id": "outpost_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cooling_return",
+  "parent_id": "machine_shop",
+  "name": "管路回廊",
+  "description": "冷却通廊至机床开间的连续检修路线",
+  "q": 3,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "set_work_activity",
+  "name": "开始或结束人物采备作业",
+  "description": "开始或结束人物采备作业；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "activity": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "开始或结束后的实际作业状态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.activity",
+    "value": "$activity"
+  }
+}

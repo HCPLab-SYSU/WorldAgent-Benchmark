@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_gate",
+  "parent_id": "understage",
+  "name": "后送门前段",
+  "description": "后廊尽头的门前地坪，库区尚未开放",
+  "q": 2,
+  "r": 2,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

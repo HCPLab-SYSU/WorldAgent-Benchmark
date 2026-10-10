@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "warp_charge_a",
+  "item_type_id": "material",
+  "name": "首批甲组经绞",
+  "description": "首批甲组经绞",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "loom_row"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "首批甲组经绞",
+    "category": "material",
+    "unit": "担"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "牵经完成",
+    "quality": "原料",
+    "finish": "生丝",
+    "covered": false
+  }
+}

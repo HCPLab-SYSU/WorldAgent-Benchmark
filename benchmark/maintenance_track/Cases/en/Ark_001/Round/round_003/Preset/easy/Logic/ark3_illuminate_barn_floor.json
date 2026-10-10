@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The reconnaissance operator shines a flashlight over the ground in the barn and turns on actual lighting; this write-in only changes the flashlight's glowing state and does not count as discovering the oil-stained tire tracks.",
+  "id": "ark3_illuminate_barn_floor",
+  "kind": "logic",
+  "name": "Flashlight illuminates the barn floor",
+  "trigger_inputs": {
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "torch": {
+      "description": "torch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$torch",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "Localized backup lighting at the hospital, not the city's backup generator",
+  "holder": {
+    "id": "operating_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_operating_lamp",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Operating room lamp",
+  "properties": {
+    "name": "Operating room lamp",
+    "purpose": "Localized backup lighting at the hospital, not the city's backup generator"
+  },
+  "state": {
+    "status": "off"
+  },
+  "type": "item_instance"
+}

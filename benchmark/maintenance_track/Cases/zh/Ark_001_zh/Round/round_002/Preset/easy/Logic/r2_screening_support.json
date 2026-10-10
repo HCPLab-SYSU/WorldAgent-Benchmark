@@ -1,0 +1,31 @@
+{
+  "description": "两名持临时通行证且已到筛查点的医护实际开始感染者识别与医疗支援，记录支援到位；不自动产生任意患者的检测结果。",
+  "id": "r2_screening_support",
+  "kind": "logic",
+  "name": "医护开始筛查支援",
+  "trigger_inputs": {
+    "medics": {
+      "description": "实际在筛查点的两名医护",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "passes": {
+      "description": "实际持有的两份通行证",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "record": {
+      "description": "筛查支援记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

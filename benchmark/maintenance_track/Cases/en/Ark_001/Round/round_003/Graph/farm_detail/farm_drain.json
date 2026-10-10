@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Location where the trampled, crushed walkie-talkie was found; not to be confused with the intact radio in the eastern shrub.",
+  "id": "farm_drain",
+  "kind": "graph",
+  "name": "farm station drainage ditch",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "drain",
+  "type": "second_level_graph_meta"
+}

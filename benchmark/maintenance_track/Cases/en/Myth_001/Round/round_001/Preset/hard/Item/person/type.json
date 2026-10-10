@@ -1,0 +1,52 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "the independent person type, keeping observation processes and testimony",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "the independent person type, keeping observation processes and testimony",
+  "properties": {
+    "source": {
+      "description": "Declares the background identity and the original physical facts; it does not mean the investigation has taken place",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "analyzing": {
+      "description": "independent evidence analysis in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "conclusion": {
+      "description": "history of personal inferences, kept separate from the person's testimony; earlier entries are retained",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "displaying": {
+      "description": "continuous display of the original physical item in progress",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "interviewing": {
+      "description": "independent interview in progress, separate from the custody watch",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "observing": {
+      "description": "currently maintaining sustained observation of the specified object",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "testimony": {
+      "description": "past independent testimonies; earlier entries are retained",
+      "nullable": false,
+      "value_type": "string_list"
+    }
+  },
+  "type": "item_type"
+}

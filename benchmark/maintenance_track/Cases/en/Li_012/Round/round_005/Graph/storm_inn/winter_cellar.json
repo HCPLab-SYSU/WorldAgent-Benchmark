@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "winter storage cellar; the physical object is located in this cell",
+  "id": "winter_cellar",
+  "kind": "graph",
+  "name": "winter storage cellar",
+  "parent_id": "storm_inn",
+  "q": 3,
+  "r": 5,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

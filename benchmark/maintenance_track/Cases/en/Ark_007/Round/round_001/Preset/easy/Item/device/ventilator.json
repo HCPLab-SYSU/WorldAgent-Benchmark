@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_ventilator.json",
+  "description": "Ventilator filter seat, initially running with the old filter frame still inside",
+  "holder": {
+    "id": "workshop",
+    "kind": "second_level_graph"
+  },
+  "id": "ventilator",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Ventilator",
+  "properties": {
+    "purpose": "Ventilator filter seat, initially running with the old filter frame still inside"
+  },
+  "state": {
+    "alarm": null,
+    "broadcast_started": false,
+    "closed": false,
+    "handover": null,
+    "inspection": null,
+    "locked": false,
+    "power": "on",
+    "published": false,
+    "repair": "pending"
+  },
+  "type": "item_instance"
+}

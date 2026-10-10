@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "the middle segment from the north entrance to beside the clock",
+  "id": "north_path",
+  "kind": "graph",
+  "name": "north walkway",
+  "parent_id": "garden",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

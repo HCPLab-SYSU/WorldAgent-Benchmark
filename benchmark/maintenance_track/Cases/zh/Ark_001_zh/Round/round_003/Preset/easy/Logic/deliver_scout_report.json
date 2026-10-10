@@ -1,0 +1,26 @@
+{
+  "description": "侦察组撤回后将小路、无人谷仓、油渍车辙、螺栓和徽章留证报告送达博士；实际把本次内容写入记录。",
+  "id": "deliver_scout_report",
+  "kind": "logic",
+  "name": "侦察报告送达博士",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "报告接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "侦察报告提交者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "scout_report",
+    "target_kind": "item",
+    "value": "博士已收到侦察报告：小路、谷仓、油渍车辙、新拧痕螺栓和徽章照片"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "receive_reception_reply",
+  "name": "Receive Clinic Reception Reply",
+  "description": "The dispatcher actually receives the suburban clinic's reply agreeing to receive the two batches via radio; this does not simultaneously archive a receipt.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person receiving the reply"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio used to receive the reply"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "clinic's actual reply reception content"
+    }
+  },
+  "write": null
+}

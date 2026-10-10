@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "mountain access road leading to the portal",
+  "id": "access_road",
+  "kind": "graph",
+  "name": "Mountain Access Road",
+  "parent_id": "portal_camp",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

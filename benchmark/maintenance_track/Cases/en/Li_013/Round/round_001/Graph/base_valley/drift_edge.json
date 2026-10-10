@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "wind-drift slope; a real cell in this bounded region",
+  "id": "drift_edge",
+  "kind": "graph",
+  "name": "wind-drift slope",
+  "parent_id": "base_valley",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

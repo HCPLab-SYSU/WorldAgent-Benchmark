@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_exit",
+  "name": "清石透光后开放出口通道",
+  "description": "清石透光后开放出口通道；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在指定岸边或风口作业的实施者"
+    }
+  },
+  "write": {
+    "target_kind": "second_level_graph",
+    "target_id": "rubble_gap",
+    "path": "state.enterable",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person moves one step along an adjacent passable road; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "move_actor",
+  "kind": "logic",
+  "name": "A person moves one step along an adjacent passable road",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The cell actually involved in this action",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

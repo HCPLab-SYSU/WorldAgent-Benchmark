@@ -1,0 +1,15 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "站务人员",
+  "description": "具有独立身份与直接位置的人员",
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "properties": {},
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

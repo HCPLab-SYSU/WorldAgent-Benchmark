@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "status仅表示西门本次冲突是否已经结束",
+  "holder": {
+    "id": "west_containers",
+    "kind": "second_level_graph"
+  },
+  "id": "west_conflict",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "西门交火态势",
+  "properties": {
+    "name": "西门交火态势",
+    "purpose": "status仅表示西门本次冲突是否已经结束"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_started"
+  },
+  "type": "item_instance"
+}

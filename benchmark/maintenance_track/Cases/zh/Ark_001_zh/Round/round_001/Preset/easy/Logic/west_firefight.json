@@ -1,0 +1,21 @@
+{
+  "description": "西门保安与赶来的军警在集装箱间交火，使本次西门冲突进入实际交火进行状态；不改写人物准备状态或虚构战果。",
+  "id": "west_firefight",
+  "kind": "logic",
+  "name": "西门保安与军警交火",
+  "trigger_inputs": {
+    "guard": {
+      "description": "西门保安",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_conflict",
+    "target_kind": "item",
+    "value": "ongoing"
+  },
+  "asset_path": null
+}

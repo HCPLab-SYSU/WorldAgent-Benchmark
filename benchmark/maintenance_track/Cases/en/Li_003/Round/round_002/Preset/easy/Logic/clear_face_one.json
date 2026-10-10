@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the corresponding rescue team already on site only begins muck clearing on its own face",
+  "id": "clear_face_one",
+  "kind": "logic",
+  "name": "begin muck clearing at Face One",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "clearing"
+  }
+}

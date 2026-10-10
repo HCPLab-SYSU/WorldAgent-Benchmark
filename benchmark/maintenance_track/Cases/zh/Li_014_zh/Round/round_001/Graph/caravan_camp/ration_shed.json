@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ration_shed",
+  "parent_id": "caravan_camp",
+  "name": "配给棚",
+  "description": "配给棚的真实空间地块",
+  "q": 1,
+  "r": 1,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

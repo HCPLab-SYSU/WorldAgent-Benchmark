@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "主持测灵仪轨并登记灵根的长者",
+  "holder": {
+    "id": "root_stone_platform",
+    "kind": "second_level_graph"
+  },
+  "id": "platform_master",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "测灵台台主",
+  "properties": {
+    "name": "测灵台台主",
+    "role": "测灵台台主"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

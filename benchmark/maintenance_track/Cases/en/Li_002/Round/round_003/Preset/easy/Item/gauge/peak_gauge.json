@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the gauge for observing the peak level",
+  "holder": {
+    "id": "peak_gauge",
+    "kind": "second_level_graph"
+  },
+  "id": "peak_gauge",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "peak gauge",
+  "properties": {
+    "category": "water gauge",
+    "name": "peak gauge"
+  },
+  "state": {
+    "note": "none",
+    "reading": "not observed"
+  },
+  "type": "item_instance"
+}

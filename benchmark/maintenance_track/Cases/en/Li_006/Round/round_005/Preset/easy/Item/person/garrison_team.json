@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Original Camp Garrison Team; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "muster_field",
+    "kind": "second_level_graph"
+  },
+  "id": "garrison_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Original Camp Garrison Team",
+  "properties": {
+    "name": "Original Camp Garrison Team"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "The on-site medical staff at the containment point, with permission granted, actually uses bandaging instruments to bandage the specified wounded soldier under interrogation, changing only his care status, without moving the wounded soldier or releasing him from interrogation.",
+  "id": "r2_bandage_patient",
+  "kind": "logic",
+  "name": "Bandage the contained wounded soldier",
+  "trigger_inputs": {
+    "kit": {
+      "description": "Bandaging instruments",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medic": {
+      "description": "On-site medical staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "Wounded soldier under treatment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "permission": {
+      "description": "Permission with a no-taking-away restriction attached",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "bandaged"
+  }
+}

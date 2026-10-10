@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "灰岩驿站故事中的帮工甲",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "helper_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "帮工甲",
+  "properties": {
+    "name": "帮工甲",
+    "role": "帮工"
+  },
+  "state": {
+    "ready": false,
+    "activity": "空闲",
+    "employment": "未雇定"
+  },
+  "type": "item_instance"
+}

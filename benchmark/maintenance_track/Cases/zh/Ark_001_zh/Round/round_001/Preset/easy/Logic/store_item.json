@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "原持有人把一件实物放到现场容器或支撑物，实际改变归属；不等同向另一责任主体交付，不用于人物进入设施。",
+  "id": "store_item",
+  "kind": "logic",
+  "name": "放置或装入实物",
+  "trigger_inputs": {
+    "object": {
+      "description": "被放置或装入的实物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "现场容器或支撑物",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

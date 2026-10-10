@@ -1,0 +1,41 @@
+{
+  "asset_path": null,
+  "description": "The seedling receiver verifies beside the actual seedling group its original source tray and original seed lot; the specific verification stays in this trigger, which only sets this group's source-verified flag and does not replace delivery or health inspection.",
+  "id": "verify_seedling_source",
+  "kind": "logic",
+  "name": "Verify Seedling Source",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual verifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the specific source-verification conclusion for this group",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "seed_lot": {
+      "description": "a reference to the original seed lot's identity",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source_tray": {
+      "description": "this group's original tray, used as a source reference; it need not be moved to the seedling station",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the real seedling group in the same place",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.source_verified",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

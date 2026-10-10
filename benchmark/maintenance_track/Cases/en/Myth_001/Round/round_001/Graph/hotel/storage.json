@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "luggage custody for the reception area; one cannot pass through here into the guest rooms",
+  "id": "storage",
+  "kind": "graph",
+  "name": "luggage room",
+  "parent_id": "hotel",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

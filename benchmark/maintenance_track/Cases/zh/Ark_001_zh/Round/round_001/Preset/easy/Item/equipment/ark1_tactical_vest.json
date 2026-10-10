@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "组长穿戴，用于实际收存姓名纸条",
+  "holder": {
+    "id": "ri_student_leader",
+    "kind": "item"
+  },
+  "id": "ark1_tactical_vest",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "学生组长战术背心",
+  "properties": {
+    "function": "组长穿戴，用于实际收存姓名纸条",
+    "name": "学生组长战术背心"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

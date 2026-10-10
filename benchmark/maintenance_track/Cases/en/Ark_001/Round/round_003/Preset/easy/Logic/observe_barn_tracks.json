@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The scout observes the oil stain and tire tracks on the already-illuminated floor of the empty barn, and concludes from this that vehicles have come and gone recently; actually write the observations into the record, without substituting for the flashlight illumination action or reenacting past vehicle movement.",
+  "id": "observe_barn_tracks",
+  "kind": "logic",
+  "name": "Observe vehicle traces in the barn",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Reconnaissance operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "torch": {
+      "description": "Illuminate with flashlight",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "scout_notes",
+    "target_kind": "item",
+    "value": "The barn is empty, and the floor has oil stains and tire tracks, indicating vehicles have come and gone recently"
+  }
+}

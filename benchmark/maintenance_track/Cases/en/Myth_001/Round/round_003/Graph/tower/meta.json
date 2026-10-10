@@ -1,0 +1,19 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "maintenance stairways and a platform laid out in actual walking order; cell size 1.6 m",
+  "id": "tower",
+  "kind": "graph",
+  "name": "clock tower",
+  "parent_id": "thirteenth_chime",
+  "second_level_graph_ids": [
+    "workshop",
+    "stair_lower",
+    "stair_turn",
+    "stair_upper",
+    "platform",
+    "bell_shaft",
+    "gear_cage"
+  ],
+  "type": "first_level_graph_meta"
+}

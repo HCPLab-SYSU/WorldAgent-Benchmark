@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generator.json",
+  "description": "切城移动引擎的既有物理运行状态；本轮开场已经连续三天满负荷，不以一份报告创造该事实，也不代表城市此刻已发生新位移。",
+  "holder": {
+    "id": "industrial",
+    "kind": "second_level_graph"
+  },
+  "id": "ark2_city_engine",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "切城移动引擎",
+  "properties": {
+    "name": "切城移动引擎",
+    "purpose": "驱动移动城市"
+  },
+  "state": {
+    "operational": true,
+    "status": "full_load_for_three_days"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "ring_alarm",
+  "name": "敲锣报警",
+  "description": "更夫或夜巡看守在值守处敲锣发出一次警报，不代替册簿登记",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "发出警报的值守人员"
+    }
+  },
+  "write": null
+}

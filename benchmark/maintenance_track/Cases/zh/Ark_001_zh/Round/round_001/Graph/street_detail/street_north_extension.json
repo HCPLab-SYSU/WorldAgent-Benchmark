@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "北向人行道的接近路段，不另通进封闭仓库。",
+  "id": "street_north_extension",
+  "kind": "graph",
+  "name": "大道北段接近路",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

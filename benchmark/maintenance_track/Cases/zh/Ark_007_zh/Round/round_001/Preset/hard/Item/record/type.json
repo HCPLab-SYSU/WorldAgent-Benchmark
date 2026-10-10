@@ -1,0 +1,80 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "可保管载体",
+  "description": "可保管载体；每个实例保留独立身份，各语义状态仅用于适用的对象",
+  "asset_path": "Assets/objects/Ark/archive_record.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "固定职责、原件身份或载体来源"
+    }
+  },
+  "state": {
+    "catalogued": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已清点并记录清单"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "文献封套是否关闭"
+    },
+    "inspection": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际检查或查阅结论"
+    },
+    "stabilization": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "底片稳定阶段：pending、active或complete"
+    },
+    "text": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "证词或扫描内容"
+    },
+    "scanned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "副本是否已扫描成形"
+    },
+    "verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "副本页序与摘要是否校验通过"
+    },
+    "received": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原件是否已签收"
+    },
+    "public_allowed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "副本是否已获公开许可"
+    },
+    "notes": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "封套清单、处理及扫描记录；保留旧条目逐项追加"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "实际入柜并放妥后的独立柜格；不能代替 holder"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ]
+  }
+}

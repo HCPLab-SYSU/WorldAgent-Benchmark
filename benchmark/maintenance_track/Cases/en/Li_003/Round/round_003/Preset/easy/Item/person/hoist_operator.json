@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Winch Operator; independent identity and actual state",
+  "holder": {
+    "id": "winch_house",
+    "kind": "second_level_graph"
+  },
+  "id": "hoist_operator",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Winch Operator",
+  "properties": {
+    "count": 1,
+    "name": "Winch Operator",
+    "role": "Winch Operator"
+  },
+  "state": {
+    "status": "on duty"
+  },
+  "type": "item_instance"
+}

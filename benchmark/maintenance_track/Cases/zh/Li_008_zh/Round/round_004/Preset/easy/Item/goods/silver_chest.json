@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silver_chest",
+  "item_type_id": "goods",
+  "name": "原失踪官银箱",
+  "description": "原失踪的一箱官银，原箱封完好；与栈内留存九箱、原封痕样袋分别保持身份",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "原失踪官银箱",
+    "unit": "箱"
+  },
+  "state": {
+    "amount": 1,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "hidden_shed"
+  }
+}

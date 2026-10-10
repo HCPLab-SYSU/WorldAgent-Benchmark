@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Inspection apron outside the registration office and warehouse.",
+  "id": "north_east_inspection",
+  "kind": "graph",
+  "name": "East inspection apron",
+  "parent_id": "north_gate_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

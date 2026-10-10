@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "flour_spring",
+  "item_type_id": "stock",
+  "name": "补货面粉二十份",
+  "description": "补货面粉二十份；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "补货面粉二十份"
+  },
+  "state": {
+    "quantity": 20,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_shop"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

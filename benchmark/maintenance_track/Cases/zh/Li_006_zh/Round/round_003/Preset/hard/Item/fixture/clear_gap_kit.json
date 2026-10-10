@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clear_gap_kit",
+  "item_type_id": "fixture",
+  "name": "南岸通道障碍",
+  "description": "南岸通道障碍；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "南岸通道障碍"
+  },
+  "state": {
+    "phase": "clear"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clear_gap"
+  }
+}

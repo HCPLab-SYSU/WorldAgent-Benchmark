@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Clock tower occupied by a sniper; status records its current control status",
+  "holder": {
+    "id": "clock_window_a",
+    "kind": "second_level_graph"
+  },
+  "id": "clocktower",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Central Avenue clock tower",
+  "properties": {
+    "name": "Central Avenue clock tower",
+    "purpose": "Clock tower occupied by a sniper; status records its current control status"
+  },
+  "state": {
+    "operational": true,
+    "status": "unoccupied"
+  },
+  "type": "item_instance"
+}

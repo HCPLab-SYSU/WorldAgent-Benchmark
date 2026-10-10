@@ -1,0 +1,65 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "The original documents and records declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "optional"
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "Original documents and records",
+  "properties": {
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source_text": {
+      "description": "Initial original text or this batch's contract statement; does not equal later registration",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "accepted": {
+      "description": "Whether this hiring contract has actually been accepted",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "archived": {
+      "description": "Whether this original has been formally archived",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "Cumulative registration body of already-occurred facts",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "merchant_signed": {
+      "description": "Whether the Steward personally signs this original",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "owner_signed": {
+      "description": "Whether the Owner personally signs this original",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "paid": {
+      "description": "Whether the payment corresponding to this entry has actually been completed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

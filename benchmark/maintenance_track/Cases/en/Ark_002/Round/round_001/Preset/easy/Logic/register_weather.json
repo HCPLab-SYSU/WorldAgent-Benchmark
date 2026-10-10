@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_weather",
+  "name": "Record Weather Report",
+  "description": "The dispatcher records the latest received weather report with the radio.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio receiving the report"
+    },
+    "report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "received weather message"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.weather",
+    "value": "$report"
+  }
+}

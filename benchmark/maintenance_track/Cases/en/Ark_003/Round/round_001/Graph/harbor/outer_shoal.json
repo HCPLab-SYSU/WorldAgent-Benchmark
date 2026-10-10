@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Shoal water that even small boats cannot enter",
+  "id": "outer_shoal",
+  "kind": "graph",
+  "name": "Outer Bay Shoal",
+  "parent_id": "harbor",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

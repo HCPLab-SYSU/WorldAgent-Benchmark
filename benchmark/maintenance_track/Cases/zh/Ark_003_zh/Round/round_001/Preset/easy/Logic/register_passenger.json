@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_passenger",
+  "name": "登记乘客",
+  "description": "为一名独立乘客登记登船信息，不完成登船",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被登记的乘客"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.registered",
+    "value": true
+  }
+}

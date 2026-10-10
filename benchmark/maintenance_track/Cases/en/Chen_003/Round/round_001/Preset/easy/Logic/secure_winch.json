@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "After closure, one winch operator locks the bridge-cable winch they are responsible for; single-field write to state.secured",
+  "id": "secure_winch",
+  "kind": "logic",
+  "name": "The winch operator locks the bridge-cable winch they are responsible for",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "operator": {
+      "description": "the operator provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "winch": {
+      "description": "the winch provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$winch",
+    "target_kind": "item",
+    "value": true
+  }
+}

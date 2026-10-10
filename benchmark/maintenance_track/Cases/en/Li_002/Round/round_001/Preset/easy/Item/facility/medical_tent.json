@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "the medical tent at the emergency site",
+  "holder": {
+    "id": "patrol_post",
+    "kind": "second_level_graph"
+  },
+  "id": "medical_tent",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "medical tent",
+  "properties": {
+    "category": "medical",
+    "name": "medical tent"
+  },
+  "state": {
+    "status": "folded, awaiting transport"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化学校整体：前后门及校外接近巷、走廊与教室、办公室和图书室、操场、宿舍食堂与翻墙位置；校内支路不绕过锁闭前门形成新入口。",
+  "id": "school_detail",
+  "kind": "graph",
+  "name": "乌萨斯学校详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "school_front",
+    "school_corridor",
+    "school_classroom",
+    "school_yard",
+    "school_rear",
+    "school_dormitory",
+    "school_wall",
+    "school_back_lane",
+    "school_hospital_lane",
+    "school_classroom_east",
+    "school_staff_room",
+    "school_headmaster_room",
+    "school_library",
+    "school_garden",
+    "school_canteen",
+    "school_dorm_annex",
+    "school_playing_field",
+    "school_bike_stand",
+    "school_front_facade",
+    "school_rear_inner"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Portable Caver's Tool",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "tool",
+  "kind": "item",
+  "name": "Portable Caver's Tool",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "carried, ready or installed phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "可独立检查进气阀、风扇皮带与冷却接头的发电机组；检查状态是实际巡检获得的世界知识。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "ark_generator",
+  "kind": "item",
+  "name": "发电机组",
+  "properties": {
+    "function": {
+      "description": "设备用途",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "设备名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "active": {
+      "description": "机组当前是否运行",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "belt_ok": {
+      "description": "风扇皮带是否正确安装",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "inspected": {
+      "description": "维护班是否实际检查过该机组",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "joint_leaking": {
+      "description": "冷却接头是否渗漏",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "已确认的机组整体保全状态，不代替各故障字段",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "valve_open": {
+      "description": "进气阀是否打开",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

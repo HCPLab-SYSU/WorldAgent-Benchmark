@@ -1,0 +1,215 @@
+{
+  "connections": {
+    "archive_lane_archive_box": {
+      "a_id": "archive_lane",
+      "b_id": "archive_box",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "archive_lane_archive_box",
+      "name": "archive_lane to archive_box",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "canyon_exit_marker_end": {
+      "a_id": "canyon_exit",
+      "b_id": "marker_end",
+      "description": "Cross-region boundary joint between the dry-canyon exit fork and the oasis end marker; after the end marker you must still take the approach road to the gate",
+      "form": "road",
+      "id": "canyon_exit_marker_end",
+      "name": "canyon_exit to marker_end",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "guild_lane_guild_hall": {
+      "a_id": "guild_lane",
+      "b_id": "guild_hall",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "guild_lane_guild_hall",
+      "name": "guild_lane to guild_hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "marker_end_oasis_approach": {
+      "a_id": "marker_end",
+      "b_id": "oasis_approach",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "marker_end_oasis_approach",
+      "name": "marker_end to oasis_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "oasis_approach_oasis_gate": {
+      "a_id": "oasis_approach",
+      "b_id": "oasis_gate",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "oasis_approach_oasis_gate",
+      "name": "oasis_approach to oasis_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "oasis_gate_palm_rows": {
+      "a_id": "oasis_gate",
+      "b_id": "palm_rows",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "oasis_gate_palm_rows",
+      "name": "oasis_gate to palm_rows",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "oasis_gate_weigh_dune": {
+      "a_id": "oasis_gate",
+      "b_id": "weigh_dune",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "oasis_gate_weigh_dune",
+      "name": "oasis_gate to weigh_dune",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "palm_rows_tax_lane": {
+      "a_id": "palm_rows",
+      "b_id": "tax_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "palm_rows_tax_lane",
+      "name": "palm_rows to tax_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "palm_rows_yard_lane": {
+      "a_id": "palm_rows",
+      "b_id": "yard_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "palm_rows_yard_lane",
+      "name": "palm_rows to yard_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "storage_lane_stash_row": {
+      "a_id": "storage_lane",
+      "b_id": "stash_row",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "storage_lane_stash_row",
+      "name": "storage_lane to stash_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tax_lane_tax_desk": {
+      "a_id": "tax_lane",
+      "b_id": "tax_desk",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "tax_lane_tax_desk",
+      "name": "tax_lane to tax_desk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trade_yard_guild_lane": {
+      "a_id": "trade_yard",
+      "b_id": "guild_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "trade_yard_guild_lane",
+      "name": "trade_yard to guild_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trade_yard_storage_lane": {
+      "a_id": "trade_yard",
+      "b_id": "storage_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "trade_yard_storage_lane",
+      "name": "trade_yard to storage_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "weigh_dune_yard_lane": {
+      "a_id": "weigh_dune",
+      "b_id": "yard_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "weigh_dune_yard_lane",
+      "name": "weigh_dune to yard_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_lane_archive_lane": {
+      "a_id": "yard_lane",
+      "b_id": "archive_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "yard_lane_archive_lane",
+      "name": "yard_lane to archive_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_lane_trade_yard": {
+      "a_id": "yard_lane",
+      "b_id": "trade_yard",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "yard_lane_trade_yard",
+      "name": "yard_lane to trade_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "dune_caravan_graph",
+  "type": "graph_connections"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "observer",
+  "item_type_id": "person",
+  "name": "次生塌方观测员",
+  "description": "次生塌方观测员；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "muster_yard"
+  },
+  "properties": {
+    "name": "次生塌方观测员",
+    "role": "次生塌方观测员",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

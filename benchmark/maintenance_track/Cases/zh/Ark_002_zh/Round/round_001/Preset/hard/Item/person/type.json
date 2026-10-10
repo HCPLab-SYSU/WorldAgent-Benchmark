@@ -1,0 +1,47 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "支队人员",
+  "description": "具有独立身份、健康与记录状态的人员",
+  "asset_path": "Assets/objects/Ark/relay_operator.json",
+  "properties": {
+    "duty": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "人员职责"
+    }
+  },
+  "state": {
+    "health": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "当前实际健康状况"
+    },
+    "symptoms_record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已观察并登记的症状"
+    },
+    "diagnosis": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "检疫结论"
+    },
+    "isolation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "隔离许可状态"
+    },
+    "treatment_source": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "本次已完成治疗使用的药品批次"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

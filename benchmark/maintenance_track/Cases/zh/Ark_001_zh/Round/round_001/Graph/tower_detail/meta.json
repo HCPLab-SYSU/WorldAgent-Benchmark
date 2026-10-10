@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化指挥塔整体：正门与门卫、指挥会议、参谋档案、后勤通道、供电配线、中继机房及上部维护平台。",
+  "id": "tower_detail",
+  "kind": "graph",
+  "name": "指挥塔详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "tower_entry",
+    "tower_command",
+    "tower_corridor",
+    "tower_relay",
+    "tower_security",
+    "tower_service",
+    "tower_power_room",
+    "tower_switching",
+    "tower_records",
+    "tower_staff_office",
+    "tower_stairs",
+    "tower_landing",
+    "tower_roof",
+    "tower_antenna"
+  ],
+  "type": "first_level_graph_meta"
+}

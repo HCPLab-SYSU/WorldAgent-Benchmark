@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "decrease Lin Han's money pouch for the deposit; implements only this single-path write and does not replace arrival or other stages",
+  "id": "pay_deposit",
+  "kind": "logic",
+  "name": "decrease Lin Han's money pouch for the deposit",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

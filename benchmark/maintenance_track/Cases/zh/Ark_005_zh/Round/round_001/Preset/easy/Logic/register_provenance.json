@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "register_provenance",
+  "name": "登记种源核实结果",
+  "description": "行动者将此前已核实的原种包来源登记为完成，沿用并保留种包原有来源信息，只改变登记状态，不同时执行核实、放行或扣减种量。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际登记的人员"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次登记所对应的原种包"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.provenance_confirmed",
+    "value": true
+  }
+}

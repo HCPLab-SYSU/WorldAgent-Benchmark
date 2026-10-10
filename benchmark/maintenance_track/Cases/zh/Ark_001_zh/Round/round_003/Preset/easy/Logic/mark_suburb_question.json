@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "id": "mark_suburb_question",
+  "kind": "logic",
+  "type": "logic_definition",
+  "name": "在同一切城地图城郊处画问号",
+  "description": "博士在前轮展开并持续使用的实际切城地图上给城郊位置画问号；只新增地图的持久注记，不自动完成关于移动引擎的推理。",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "实际标注地图的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "持续使用并已展开的同一切城地图",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "write": {
+    "path": "state.annotation",
+    "target_id": "$map",
+    "target_kind": "item",
+    "value": "城郊区域：？"
+  }
+}

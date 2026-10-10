@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mian",
+  "item_type_id": "person",
+  "name": "眠",
+  "description": "负责记录、东冷却机和副本的记录员",
+  "asset_path": "Assets/objects/Ark/archive_crew.json",
+  "properties": {
+    "purpose": "负责记录、东冷却机和副本的记录员"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "reading"
+  }
+}

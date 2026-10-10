@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_hatch",
+  "parent_id": "hall",
+  "name": "停用外投递口",
+  "description": "已封死的旧投递口，不能进出内室",
+  "q": 3,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "sealed_boundary"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

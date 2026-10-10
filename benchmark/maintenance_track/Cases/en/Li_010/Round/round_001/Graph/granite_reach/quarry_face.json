@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "stone is quarried here and does not appear at the stock yard from nothing",
+  "id": "quarry_face",
+  "kind": "graph",
+  "name": "Quarry Face",
+  "parent_id": "granite_reach",
+  "q": 5,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "quarry",
+  "type": "second_level_graph_meta"
+}

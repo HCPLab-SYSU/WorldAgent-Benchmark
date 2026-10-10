@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "forward_line",
+  "parent_id": "front_camp",
+  "name": "敌前接战线",
+  "description": "敌前接战线的实际空间地块",
+  "q": 11,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

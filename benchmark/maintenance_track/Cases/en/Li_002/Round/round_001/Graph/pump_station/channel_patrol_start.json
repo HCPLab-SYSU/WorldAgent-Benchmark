@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "located outside the channel; normal patrol is allowed while the units run",
+  "id": "channel_patrol_start",
+  "kind": "graph",
+  "name": "onshore road start",
+  "parent_id": "pump_station",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

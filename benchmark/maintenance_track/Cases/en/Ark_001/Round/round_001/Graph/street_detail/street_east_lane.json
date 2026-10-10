@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The street continuing eastward from the shelter alley; entering here is not the same as reaching the hospital.",
+  "id": "street_east_lane",
+  "kind": "graph",
+  "name": "Back alley behind the eastern shops",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

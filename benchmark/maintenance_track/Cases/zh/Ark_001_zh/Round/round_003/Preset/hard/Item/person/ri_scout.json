@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "本轮可执行行动的人物；初始位置仅是预置实现起点，未代表 Input 中后续行动已经发生",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_scout",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "罗德岛侦察组",
+  "properties": {
+    "name": "罗德岛侦察组",
+    "role": "城郊侦察小组"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

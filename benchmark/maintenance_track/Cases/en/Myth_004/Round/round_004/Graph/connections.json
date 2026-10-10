@@ -1,0 +1,46 @@
+{
+  "connections": {
+    "catalogue_passage_catalogue": {
+      "a_id": "catalogue_passage",
+      "b_id": "catalogue",
+      "description": "Enter the cataloguing room through the passage",
+      "form": "door",
+      "id": "catalogue_passage_catalogue",
+      "name": "Cataloguing room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cold_catalogue_passage": {
+      "a_id": "cold",
+      "b_id": "catalogue_passage",
+      "description": "First leave the workshop and enter the passage",
+      "form": "door",
+      "id": "cold_catalogue_passage",
+      "name": "Cold-light room cataloguing side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gallery_catalogue": {
+      "a_id": "north_gallery",
+      "b_id": "catalogue",
+      "description": "Documents can be brought in from the north gallery without passing the examined samples",
+      "form": "door",
+      "id": "north_gallery_catalogue",
+      "name": "Cataloguing room south door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "glass_court",
+  "type": "graph_connections"
+}

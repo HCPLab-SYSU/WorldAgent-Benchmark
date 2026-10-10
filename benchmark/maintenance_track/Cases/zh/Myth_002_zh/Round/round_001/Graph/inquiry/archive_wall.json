@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_wall",
+  "parent_id": "inquiry",
+  "name": "附楼外墙",
+  "description": "无门洞的边界，不通后台库房",
+  "q": 2,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

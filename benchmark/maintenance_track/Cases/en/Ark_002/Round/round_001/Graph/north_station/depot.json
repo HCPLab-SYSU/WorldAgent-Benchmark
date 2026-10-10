@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "depot",
+  "parent_id": "north_station",
+  "name": "Depot",
+  "description": "Equipment storage corridor north of the clinic",
+  "q": 3,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

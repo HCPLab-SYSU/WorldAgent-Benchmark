@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "能够被检查、运输并用于供血的血袋批次，位置由holder唯一确定。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "equipment",
+      "person",
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark_blood_batch",
+  "kind": "item",
+  "name": "血液制品批次",
+  "properties": {
+    "name": {
+      "description": "血袋批次名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source": {
+      "description": "血液来源",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "compatibility_checked": {
+      "description": "护士是否已核对本批血型标签",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "temperature_checked": {
+      "description": "血库技工是否实际检查温度",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "viable": {
+      "description": "血液制品是否仍可用；检查不会凭空恢复失效血液",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

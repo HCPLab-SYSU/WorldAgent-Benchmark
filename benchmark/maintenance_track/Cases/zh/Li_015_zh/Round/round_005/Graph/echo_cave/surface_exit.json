@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "surface_exit",
+  "parent_id": "echo_cave",
+  "name": "洞外坡地",
+  "description": "洞外坡地的真实地块",
+  "q": -4,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

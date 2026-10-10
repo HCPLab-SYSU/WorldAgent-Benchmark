@@ -1,0 +1,21 @@
+{
+  "description": "本轮发热患者的体温开始下降，只更新该人的病情；好转不自动解除隔离或放行",
+  "id": "temperature_starts_falling",
+  "kind": "logic",
+  "name": "体温开始下降",
+  "trigger_inputs": {
+    "patient": {
+      "description": "体温开始下降的本轮患者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "体温开始下降"
+  },
+  "asset_path": null
+}

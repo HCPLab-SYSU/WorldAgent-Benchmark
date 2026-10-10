@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "An inpatient corridor south of the blood bank and surgical area.",
+  "id": "hospital_ward_corridor",
+  "kind": "graph",
+  "name": "Inpatient Ward Corridor",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

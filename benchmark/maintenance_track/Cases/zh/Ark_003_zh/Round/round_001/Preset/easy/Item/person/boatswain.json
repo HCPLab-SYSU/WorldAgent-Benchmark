@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "boatswain",
+  "item_type_id": "person",
+  "name": "霁蓝",
+  "description": "艇上船工，操纵连杆与缆绳",
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "properties": {
+    "role": "艇上船工，操纵连杆与缆绳",
+    "wristband": null,
+    "medical_record": null
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "evac_boat"
+  }
+}

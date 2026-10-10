@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "连接西部住宅与公共服务区的街面。",
+  "id": "lg_commuter_street",
+  "kind": "graph",
+  "name": "西侧通勤街",
+  "parent_id": "lungmen",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

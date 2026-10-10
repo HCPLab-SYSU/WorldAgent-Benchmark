@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "fix_danger_wall",
+  "name": "开始危墙加固",
+  "description": "值守员在山墙旁开始安装支撑，仅写加固中",
+  "asset_path": null,
+  "trigger_inputs": {
+    "wall": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$wall",
+    "path": "state.status",
+    "value": "加固中"
+  }
+}

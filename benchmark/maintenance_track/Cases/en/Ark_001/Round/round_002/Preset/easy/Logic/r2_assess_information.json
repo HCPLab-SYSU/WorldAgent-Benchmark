@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The assessor actually uses the listed sources to form and record the judgment described in assessment; it cannot cause source facts that are not yet established to occur automatically.",
+  "id": "r2_assess_information",
+  "kind": "logic",
+  "name": "Assessment based on available information",
+  "trigger_inputs": {
+    "analyst": {
+      "description": "The assessor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "assessment": {
+      "description": "The record of this assessment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The prior information actually adopted",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$assessment",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Non-walkable water surface at the waterfront berths, adding no transport ships.",
+  "id": "lg_dock_basin",
+  "kind": "graph",
+  "name": "Dock berth water surface",
+  "parent_id": "lg_dock_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "water",
+  "type": "second_level_graph_meta"
+}

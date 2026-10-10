@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The two police officers already at the isolation area begin actual guarding, observing entries and exits and holding their posts; this is a guarding action that has occurred, not replaced by a dispatch message or arrival.",
+  "id": "ark3_guard_quarantine",
+  "kind": "logic",
+  "name": "Two police officers conduct isolation guard duty",
+  "trigger_inputs": {
+    "first": {
+      "description": "first",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "second": {
+      "description": "second",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

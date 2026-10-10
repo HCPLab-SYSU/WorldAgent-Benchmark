@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "maintain_pump",
+  "name": "干燥保养水泵",
+  "description": "为指定一台已停稳水泵完成干燥保养，并把对应保养签留在其机壳旁",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次保养的水泵"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$pump",
+    "path": "state.maintenance",
+    "value": "completed_with_tag"
+  }
+}

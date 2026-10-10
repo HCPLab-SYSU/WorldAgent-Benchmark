@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "count or inspect one target on site; independent atomic action; does not complete movement, verification, registration, or other actions at the same time",
+  "id": "observe",
+  "kind": "logic",
+  "name": "count or inspect one target on site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "performer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "place": {
+      "description": "current site",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "subject": {
+      "description": "explicit scope checked this time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

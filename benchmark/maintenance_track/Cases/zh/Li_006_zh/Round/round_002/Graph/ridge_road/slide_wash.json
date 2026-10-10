@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "slide_wash",
+  "parent_id": "ridge_road",
+  "name": "塌方阻塞路段",
+  "description": "塌方阻塞路段的实际空间地块",
+  "q": 6,
+  "r": 0,
+  "terrain": "rubble",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/rubble.json"
+}

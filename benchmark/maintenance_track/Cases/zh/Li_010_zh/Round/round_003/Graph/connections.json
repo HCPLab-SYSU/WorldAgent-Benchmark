@@ -1,0 +1,98 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "granite_reach_graph",
+  "connections": {
+    "stablepath_stable": {
+      "id": "stablepath_stable",
+      "a_id": "stable_path",
+      "b_id": "stable",
+      "form": "road",
+      "name": "厩前院道至马厩",
+      "description": "牵马入厩道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_pasture": {
+      "id": "stable_pasture",
+      "a_id": "stable",
+      "b_id": "pasture",
+      "form": "road",
+      "name": "马厩至放牧地",
+      "description": "放牧道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_wellcourt": {
+      "id": "stable_wellcourt",
+      "a_id": "stable",
+      "b_id": "well_court",
+      "form": "road",
+      "name": "马厩至井西院",
+      "description": "厩舍院道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stablepath_hall": {
+      "id": "stablepath_hall",
+      "a_id": "stable_path",
+      "b_id": "hall_front",
+      "form": "road",
+      "name": "厩前院道至正堂",
+      "description": "绕西墙南端进入正堂",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_pasture": {
+      "id": "hall_pasture",
+      "a_id": "hall_front",
+      "b_id": "pasture",
+      "form": "road",
+      "name": "正堂至放牧地",
+      "description": "西院通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_eastlane": {
+      "id": "stable_eastlane",
+      "a_id": "stable",
+      "b_id": "east_stable_lane",
+      "form": "road",
+      "name": "马厩至厩东料道",
+      "description": "建材道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "eastlane_well": {
+      "id": "eastlane_well",
+      "a_id": "east_stable_lane",
+      "b_id": "well_point",
+      "form": "road",
+      "name": "厩东料道至井台",
+      "description": "建材道路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_compartment",
+  "name": "登记实际归档柜格",
+  "description": "在一份已归档载体上记录其实际柜格，不改变其持有关系或替代放置",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记者"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已归档载体"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该载体的实际柜格"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.compartment",
+    "value": "$compartment"
+  }
+}

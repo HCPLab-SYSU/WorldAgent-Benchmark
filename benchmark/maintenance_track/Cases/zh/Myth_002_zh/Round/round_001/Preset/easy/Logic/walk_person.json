@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "walk_person",
+  "name": "人员移动一段",
+  "description": "一名人员沿当前开放的人员通路移动到相邻地块，只改变其直接位置；器具专用升降口不是人员步行通路。携带物沿原holder链随行，不自动补写后续路段。道路若由隔声门组控制，还须门组在操作前已经 open；同一 Step 内开门不能补足操作前关闭的通路。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "行走者"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次到达地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

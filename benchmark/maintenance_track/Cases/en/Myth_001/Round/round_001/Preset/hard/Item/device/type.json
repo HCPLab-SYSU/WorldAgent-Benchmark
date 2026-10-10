@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "the independent device type, storing running states and measurement readings and allowed to hold exhibits",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "exhibit"
+    ],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "the independent device type, storing running states and measurement readings and allowed to hold exhibits",
+  "properties": {
+    "source": {
+      "description": "Declares the background identity and the original physical facts; it does not mean the investigation has taken place",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "measurement": {
+      "description": "past actual readings and collection contents",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "running": {
+      "description": "whether a test or collection is running",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

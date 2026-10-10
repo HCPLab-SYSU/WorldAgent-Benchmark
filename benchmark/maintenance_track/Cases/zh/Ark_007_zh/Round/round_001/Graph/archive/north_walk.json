@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_walk",
+  "parent_id": "archive",
+  "name": "干燥北廊",
+  "description": "干燥室北侧可步行维护的内廊",
+  "q": 0,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

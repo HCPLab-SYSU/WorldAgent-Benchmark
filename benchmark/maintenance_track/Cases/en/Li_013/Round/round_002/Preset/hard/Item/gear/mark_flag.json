@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "wreck marker flag; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "rescue_team",
+    "kind": "item"
+  },
+  "id": "mark_flag",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "wreck marker flag",
+  "properties": {
+    "name": "wreck marker flag"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

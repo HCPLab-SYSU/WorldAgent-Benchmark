@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_mud_wall",
+  "parent_id": "echo_cave",
+  "name": "封死泥壁",
+  "description": "封死泥壁的真实地块",
+  "q": 10,
+  "r": 0,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

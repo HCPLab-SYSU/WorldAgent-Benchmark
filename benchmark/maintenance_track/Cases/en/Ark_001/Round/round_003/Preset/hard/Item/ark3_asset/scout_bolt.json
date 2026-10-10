@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Bolt fallen on the barn floor with fresh wrench marks",
+  "holder": {
+    "id": "barn_floor",
+    "kind": "second_level_graph"
+  },
+  "id": "scout_bolt",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Barn bolt",
+  "properties": {
+    "name": "Barn bolt",
+    "purpose": "Bolt fallen on the barn floor with fresh wrench marks"
+  },
+  "state": {
+    "status": "loose_with_fresh_marks"
+  },
+  "type": "item_instance"
+}

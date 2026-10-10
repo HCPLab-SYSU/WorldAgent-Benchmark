@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "injured_riveter",
+  "item_type_id": "person",
+  "name": "受伤铆工",
+  "description": "手臂受伤且尚未治疗的车内伤员",
+  "asset_path": "Assets/objects/Ark/rail_patient.json",
+  "properties": {
+    "purpose": "手臂受伤且尚未治疗的车内伤员"
+  },
+  "state": {
+    "condition": "injured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "clinic_car"
+  }
+}

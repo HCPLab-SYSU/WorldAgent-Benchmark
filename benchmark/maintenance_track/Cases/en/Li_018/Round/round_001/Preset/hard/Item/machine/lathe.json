@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/lathe.json",
+  "description": "Actual lathe fixed in the machine bay, not the control-room circuit",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "lathe",
+  "item_type_id": "machine",
+  "kind": "item",
+  "name": "Lathe body",
+  "properties": {
+    "name": "Lathe body"
+  },
+  "state": {
+    "cooling": false,
+    "offset": "unset",
+    "spin_tested": false
+  },
+  "type": "item_instance"
+}

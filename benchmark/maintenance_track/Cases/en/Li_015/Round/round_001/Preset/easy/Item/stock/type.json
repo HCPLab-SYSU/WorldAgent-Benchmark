@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Carried Independent Supply Batch",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "stock",
+  "kind": "item",
+  "name": "Carried Independent Supply Batch",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "remaining usable quantity",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "other_sleeper",
+  "parent_id": "train",
+  "name": "其他乘客包厢",
+  "description": "私人包厢未获准进入，不作为绕路",
+  "q": -5,
+  "r": -1,
+  "terrain": "study",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/study.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+  "description": "Independent East Power Switch",
+  "holder": {
+    "id": "power_room",
+    "kind": "second_level_graph"
+  },
+  "id": "east_switch",
+  "item_type_id": "switch",
+  "kind": "item",
+  "name": "East Switch",
+  "properties": {},
+  "state": {
+    "engaged": false
+  },
+  "type": "item_instance"
+}

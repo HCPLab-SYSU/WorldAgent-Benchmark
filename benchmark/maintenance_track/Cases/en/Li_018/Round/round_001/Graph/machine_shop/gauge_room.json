@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Enclosed room for temperature stabilization and gauge-block comparison",
+  "id": "gauge_room",
+  "kind": "graph",
+  "name": "Gauge room",
+  "parent_id": "machine_shop",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

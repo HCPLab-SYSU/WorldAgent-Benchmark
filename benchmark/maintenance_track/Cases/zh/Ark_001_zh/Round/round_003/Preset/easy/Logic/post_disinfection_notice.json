@@ -1,0 +1,21 @@
+{
+  "description": "在旧货仓隔离区门口张贴消毒流程；告示的实际位置由其 holder 表达",
+  "id": "post_disinfection_notice",
+  "kind": "logic",
+  "name": "张贴消毒流程",
+  "trigger_inputs": {
+    "medic": {
+      "description": "张贴告示的医疗干员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "disinfection_poster",
+    "target_kind": "item",
+    "value": "posted_at_quarantine_door"
+  },
+  "asset_path": null
+}

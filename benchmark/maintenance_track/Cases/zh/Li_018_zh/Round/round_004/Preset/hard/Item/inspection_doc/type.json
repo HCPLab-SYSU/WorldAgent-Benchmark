@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "可承载尺寸与公差结论的检验单据类别",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "inspection_doc",
+  "kind": "item",
+  "name": "检验单据",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "conclusion": {
+      "description": "判定结论",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "diameter": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "diameter 的实际世界状态"
+    },
+    "length": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "length 的实际世界状态"
+    },
+    "recheck": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "recheck 的实际世界状态"
+    },
+    "signed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "signed 的实际世界状态"
+    }
+  },
+  "type": "item_type"
+}

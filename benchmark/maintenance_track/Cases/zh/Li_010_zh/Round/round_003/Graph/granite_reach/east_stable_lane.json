@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_stable_lane",
+  "parent_id": "granite_reach",
+  "name": "厩东料道",
+  "description": "马厩向料场与后续棚址的运输道路",
+  "q": 1,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

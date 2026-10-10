@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inner_archive",
+  "parent_id": "hall",
+  "name": "契据保管内室",
+  "description": "待核历史换页地点；调查时正后门均封闭，北侧固定玻璃窗对应 wall_r；从门廊看正门、从值勤间检视后门原封，不进入内室",
+  "q": 1,
+  "r": -3,
+  "terrain": "archive",
+  "tags": [
+    "sealed_scene"
+  ],
+  "asset_path": "Assets/terrain/Myth/archive.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

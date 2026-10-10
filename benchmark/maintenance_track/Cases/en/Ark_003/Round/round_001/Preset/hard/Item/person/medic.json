@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_medic.json",
+  "description": "Team medic, reaching the hospital by land",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "medic",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Cen Deng",
+  "properties": {
+    "medical_record": null,
+    "role": "Team medic, reaching the hospital by land",
+    "wristband": null
+  },
+  "state": {
+    "registered": false
+  },
+  "type": "item_instance"
+}

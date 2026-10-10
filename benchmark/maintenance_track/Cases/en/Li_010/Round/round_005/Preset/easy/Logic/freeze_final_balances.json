@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "fill the general ledger's independent year-end balance column; one trigger writes only one target field",
+  "id": "freeze_final_balances",
+  "kind": "logic",
+  "name": "fill the general ledger's independent year-end balance column",
+  "trigger_inputs": {
+    "balances": {
+      "description": "settle all actual year-end balances; later agreements do not overwrite this column",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.final_balances",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$balances"
+  }
+}

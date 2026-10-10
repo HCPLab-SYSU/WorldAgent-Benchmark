@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Check an exhibit's identity features against an existing original carrier, writing only the actual identification record, without making or replacing the original.",
+  "id": "verify_exhibit",
+  "kind": "logic",
+  "name": "Check one original's identity",
+  "trigger_inputs": {
+    "actor": {
+      "description": "identifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "exhibit": {
+      "description": "this round's exhibit",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation": {
+      "description": "the actual features and result of this identification",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "reference": {
+      "description": "existing reference carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.examination",
+    "target_id": "$exhibit",
+    "target_kind": "item",
+    "value": "$observation"
+  }
+}

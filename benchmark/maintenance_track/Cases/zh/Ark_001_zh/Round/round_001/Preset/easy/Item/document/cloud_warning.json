@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "指挥塔传达天灾信使在城郊观测到异常云层的消息",
+  "holder": {
+    "id": "command_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "cloud_warning",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "异常云层通报",
+  "properties": {
+    "content": "指挥塔传达天灾信使在城郊观测到异常云层的消息",
+    "name": "异常云层通报"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

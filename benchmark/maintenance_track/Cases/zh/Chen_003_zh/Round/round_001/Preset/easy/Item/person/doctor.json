@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Chen/medic.json",
+  "description": "铜谷故事中的岑医生",
+  "holder": {
+    "id": "clinic",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "岑医生",
+  "properties": {
+    "name": "岑医生",
+    "role": "医生"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

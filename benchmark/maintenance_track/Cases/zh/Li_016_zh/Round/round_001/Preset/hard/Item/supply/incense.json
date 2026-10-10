@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "打坐行功用的静室灵香",
+  "holder": {
+    "id": "scripture_pavilion",
+    "kind": "second_level_graph"
+  },
+  "id": "incense",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "静室灵香",
+  "properties": {
+    "name": "静室灵香"
+  },
+  "state": {
+    "amount": 3,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_door",
+  "name": "关上一扇实际在场的门",
+  "description": "人物在门的一侧关上这一扇门，仅令对应门连接暂不可通行；不自动开始询问或关闭其他门。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "关门的人物"},
+    "target": {"value_type": "connection_ref", "nullable": false, "description": "本扇门对应的 Connection"}
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$target",
+    "path": "state.enterable",
+    "value": false
+  }
+}

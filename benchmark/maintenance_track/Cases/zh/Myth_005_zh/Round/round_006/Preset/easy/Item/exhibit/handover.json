@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "handover",
+  "item_type_id": "exhibit",
+  "name": "餐车交接簿",
+  "description": "餐车交接簿，初无本次接收登记",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "餐车交接簿，初无本次接收登记"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dining"
+  }
+}

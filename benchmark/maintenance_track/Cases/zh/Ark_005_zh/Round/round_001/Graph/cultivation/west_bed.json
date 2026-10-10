@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_bed",
+  "parent_id": "cultivation",
+  "name": "西旧床",
+  "description": "正门接主廊、侧道接废物线的孢子污染源地块",
+  "q": 1,
+  "r": 2,
+  "terrain": "farmland",
+  "tags": [
+    "contaminated_source"
+  ],
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

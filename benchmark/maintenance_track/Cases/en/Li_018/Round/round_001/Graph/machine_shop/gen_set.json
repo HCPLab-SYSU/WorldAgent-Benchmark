@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Service platform for the generator tank, water tank and the pump's local switch",
+  "id": "gen_set",
+  "kind": "graph",
+  "name": "Generator bay",
+  "parent_id": "machine_shop",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

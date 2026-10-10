@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "count and open the chest and register the base ledger; a single write to state.content",
+  "id": "open_inventory",
+  "kind": "logic",
+  "name": "count and register the base ledger",
+  "trigger_inputs": {
+    "content": {
+      "description": "content provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "log provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

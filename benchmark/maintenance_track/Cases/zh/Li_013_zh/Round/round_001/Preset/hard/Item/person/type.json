@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "可离队作业或随大队同行的人物及专职小组",
+  "description": "可离队作业或随大队同行的人物及专职小组；字段只表示本类别的物理状态或记录内容",
+  "asset_path": "Assets/objects/Li/winter_explorer.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定的对象名称"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "party"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Finished-goods in-stock quantity ledger, initially zero; one piece is stocked this batch and one is deducted on shipment delivery",
+  "holder": {
+    "id": "finished_store",
+    "kind": "second_level_graph"
+  },
+  "id": "finished_ledger",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Finished-goods ledger",
+  "properties": {
+    "name": "Finished-goods ledger"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

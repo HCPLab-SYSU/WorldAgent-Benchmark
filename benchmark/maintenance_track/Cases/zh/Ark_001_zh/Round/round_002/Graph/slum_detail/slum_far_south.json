@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "南部住宅区继续延伸的支巷。",
+  "id": "slum_far_south",
+  "kind": "graph",
+  "name": "南端居民支巷",
+  "parent_id": "slum_detail",
+  "q": 0,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

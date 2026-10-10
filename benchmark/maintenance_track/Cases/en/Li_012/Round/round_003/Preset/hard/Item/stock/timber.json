@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "twelve pieces of timber; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "timber_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "timber",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "twelve pieces of timber",
+  "properties": {
+    "name": "twelve pieces of timber"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 12
+  },
+  "type": "item_instance"
+}

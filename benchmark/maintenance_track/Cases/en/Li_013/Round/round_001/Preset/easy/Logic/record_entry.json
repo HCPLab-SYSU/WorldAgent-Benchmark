@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Record an independent fact or conclusion; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "record_entry",
+  "kind": "logic",
+  "name": "Record an independent fact or conclusion",
+  "trigger_inputs": {
+    "book": {
+      "description": "The single target register",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "Cumulative recorded content retaining existing valid entries",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recorder": {
+      "description": "Recording person or crew",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

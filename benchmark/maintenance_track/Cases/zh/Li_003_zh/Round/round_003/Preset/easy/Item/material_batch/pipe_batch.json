@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "pipe_batch",
+  "item_type_id": "material_batch",
+  "name": "十二根管棚领取批次",
+  "description": "十二根管棚领取批次；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pipe_yard"
+  },
+  "properties": {
+    "name": "十二根管棚领取批次",
+    "category": "十二根管棚领取批次"
+  },
+  "state": {
+    "remaining": 0,
+    "unit": "根"
+  }
+}

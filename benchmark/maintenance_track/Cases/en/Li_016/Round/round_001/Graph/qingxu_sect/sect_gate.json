@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "gate-verification spot; Lin Han starts here",
+  "id": "sect_gate",
+  "kind": "graph",
+  "name": "Sect Gate",
+  "parent_id": "qingxu_sect",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "entrance"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The location of the fence knocked over by Reunion members.",
+  "id": "west_fence",
+  "kind": "graph",
+  "name": "Freight Gate Fence",
+  "parent_id": "west_gate_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "barrier",
+  "type": "second_level_graph_meta"
+}

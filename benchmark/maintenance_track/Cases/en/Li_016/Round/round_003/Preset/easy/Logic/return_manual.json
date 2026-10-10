@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "actually return the Wind-Riding Art without refunding the money at the same time; implements only this single-path write and does not replace arrival or other stages",
+  "id": "return_manual",
+  "kind": "logic",
+  "name": "actually return the Wind-Riding Art without refunding the money at the same time",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the actual state of destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "bundled sleeper storage area, not a route",
+  "id": "buffer_heap",
+  "kind": "graph",
+  "name": "Old Sleeper Storage Stack",
+  "parent_id": "yard",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

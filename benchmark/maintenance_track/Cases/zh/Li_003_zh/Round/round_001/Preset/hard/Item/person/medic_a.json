@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medic_a",
+  "item_type_id": "person",
+  "name": "甲医护",
+  "description": "甲医护；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/medic.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "camp_tent"
+  },
+  "properties": {
+    "name": "甲医护",
+    "role": "甲医护",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

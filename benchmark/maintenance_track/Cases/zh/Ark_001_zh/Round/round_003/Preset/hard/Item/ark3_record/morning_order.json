@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "供实际观察、判断或收发写入的记录载体；初值尚未记录不代表事件已发生",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "morning_order",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "晨会地形勘察命令",
+  "properties": {
+    "name": "晨会地形勘察命令",
+    "purpose": "向医疗、学生、工程三组传达方向并要求白天勘察"
+  },
+  "state": {
+    "text": "尚未记录"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Kite Grain Transport Officer and Team; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "guard_barracks",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_quartermaster",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Kite Grain Transport Officer and Team",
+  "properties": {
+    "name": "Kite Grain Transport Officer and Team",
+    "role": "Transport team; it is not one person carrying 120 shi"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

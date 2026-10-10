@@ -1,0 +1,21 @@
+{
+  "description": "两名已到隔离区的警员开始实际看守，观察出入并保持岗位；这是已发生的看守动作，不以派遣消息或到达代替。",
+  "id": "ark3_guard_quarantine",
+  "kind": "logic",
+  "name": "两名警员执行隔离看守",
+  "trigger_inputs": {
+    "first": {
+      "description": "first",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "second": {
+      "description": "second",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

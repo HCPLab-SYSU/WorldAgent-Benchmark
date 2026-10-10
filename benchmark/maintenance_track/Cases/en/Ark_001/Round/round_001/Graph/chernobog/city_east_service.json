@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "A road connecting the area outside the control tower to the city boundary equipment strip.",
+  "id": "city_east_service",
+  "kind": "graph",
+  "name": "Eastern equipment road",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "学生组携带的破拆工具",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "breach_tools",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "破拆工具",
+  "properties": {
+    "function": "破拆作业",
+    "name": "破拆工具"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

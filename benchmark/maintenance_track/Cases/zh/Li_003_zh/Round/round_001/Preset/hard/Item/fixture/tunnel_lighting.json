@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tunnel_lighting",
+  "item_type_id": "fixture",
+  "name": "洞内照明灯组",
+  "description": "洞内照明灯组；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/lantern.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "adit_track"
+  },
+  "properties": {
+    "name": "洞内照明灯组",
+    "category": "洞内照明灯组"
+  },
+  "state": {
+    "status": "停用"
+  }
+}

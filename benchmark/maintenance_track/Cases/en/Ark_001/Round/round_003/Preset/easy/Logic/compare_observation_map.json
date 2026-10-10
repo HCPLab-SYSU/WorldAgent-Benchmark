@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The staff officer compares the discovered map and confirms that three vantage points have a direct line of sight to Chernobog's mobile engine heat exhaust tower, concluding that Reunion is observing the engine; actually write this event into the record.",
+  "id": "compare_observation_map",
+  "kind": "logic",
+  "name": "Compare the observation direction of the heat exhaust tower",
+  "trigger_inputs": {
+    "actor": {
+      "description": "staff officer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "the discovered half of a map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_map_analysis",
+    "target_kind": "item",
+    "value": "All three vantage points on the map have a direct line of sight to the engine's heat exhaust tower; Reunion is observing the engine's status"
+  }
+}

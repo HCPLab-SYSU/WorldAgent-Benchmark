@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "deep_ore",
+  "item_type_id": "supply",
+  "name": "深处矿藏",
+  "description": "深处矿藏；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "properties": {
+    "name": "深处矿藏"
+  },
+  "state": {
+    "amount": 3,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mine_chamber"
+  }
+}

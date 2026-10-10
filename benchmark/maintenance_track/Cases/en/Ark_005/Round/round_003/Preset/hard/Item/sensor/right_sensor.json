@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+  "description": "Independent right sensor of the nursery",
+  "holder": {
+    "id": "nursery",
+    "kind": "second_level_graph"
+  },
+  "id": "right_sensor",
+  "item_type_id": "sensor",
+  "kind": "item",
+  "name": "Right Temperature Sensor",
+  "properties": {},
+  "state": {
+    "calibrated": false
+  },
+  "type": "item_instance"
+}

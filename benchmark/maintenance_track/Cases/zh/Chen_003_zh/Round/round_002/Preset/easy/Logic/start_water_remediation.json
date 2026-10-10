@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "总阀关闭后开始处理井水滤芯；单项写入 state.remediation",
+  "id": "start_water_remediation",
+  "kind": "logic",
+  "name": "总阀关闭后开始处理井水滤芯",
+  "trigger_inputs": {
+    "source": {
+      "description": "触发时提供的 source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "valve": {
+      "description": "触发时提供的 valve",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remediation",
+    "target_id": "$source",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

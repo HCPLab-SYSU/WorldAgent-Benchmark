@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_seawall",
+  "parent_id": "harbor",
+  "name": "分水长堤",
+  "description": "来水湾与外海支湾之间不可穿越的堤身",
+  "q": 1,
+  "r": -2,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "description": "操场自治团成员实际透过铁栅栏看见校外火光；人物保持校内位置，不虚构火光来源。",
+  "id": "ark1_students_observe_fire",
+  "kind": "logic",
+  "name": "操场学生目睹校外火光",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "ark1_fire_observation",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

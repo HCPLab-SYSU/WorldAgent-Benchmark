@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把洪峰过境确认记入洪峰记录册；单项写入 state.content",
+  "id": "confirm_peak_passed",
+  "kind": "logic",
+  "name": "登记洪峰过境确认",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "note": {
+      "description": "触发时提供的 note",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$note",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

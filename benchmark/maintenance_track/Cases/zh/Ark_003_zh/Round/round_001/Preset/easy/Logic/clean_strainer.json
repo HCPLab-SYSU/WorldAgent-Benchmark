@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "clean_strainer",
+  "name": "清理滤网",
+  "description": "清掉指定水泵滤网上的淤泥",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被清理水泵"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$pump",
+    "path": "state.clean",
+    "value": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "description": "两辆末尾卡车实际横在中央大道，阻断南北向机动车流；行人可沿人行道移动。",
+  "id": "block_street_traffic",
+  "kind": "logic",
+  "name": "末尾两辆卡车横停堵路",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "road_barrier",
+    "target_kind": "item",
+    "value": "motor_traffic_blocked"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pharmacy_storage",
+  "parent_id": "hospital_region",
+  "name": "药房备用间",
+  "description": "与门厅和药柜区相邻的空置室内工作空间",
+  "q": 1,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

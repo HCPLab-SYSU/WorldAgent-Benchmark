@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/warehouse.json",
+  "description": "the fuel shed where the pump station stores fuel",
+  "id": "fuel_dump",
+  "kind": "graph",
+  "name": "fuel shed",
+  "parent_id": "pump_station",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

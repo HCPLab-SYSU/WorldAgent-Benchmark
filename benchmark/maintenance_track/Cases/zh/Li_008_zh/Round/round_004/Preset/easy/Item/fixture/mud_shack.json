@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mud_shack",
+  "item_type_id": "fixture",
+  "name": "泥滩暗棚",
+  "description": "实际暗棚设施；原箱起获退出后可在棚外入口实施查封，入口连接另行封闭",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "泥滩暗棚",
+    "capacity": null
+  },
+  "state": {
+    "custodian": null,
+    "sealed": false,
+    "curfew_hour": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "hidden_shed"
+  }
+}

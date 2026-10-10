@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_entry",
+  "name": "登记一个独立事实或结论",
+  "description": "登记一个独立事实或结论；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "recorder": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记人或小组"
+    },
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一目标登记册"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保留既有有效条目的累计记录内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_field",
+  "parent_id": "village_east",
+  "name": "村东田",
+  "description": "村东侧的田地",
+  "q": 1,
+  "r": 0,
+  "terrain": "farmland",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

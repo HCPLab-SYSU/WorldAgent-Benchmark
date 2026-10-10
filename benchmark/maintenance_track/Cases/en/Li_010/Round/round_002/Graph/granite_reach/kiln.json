@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "source of actual fuel consumption and fired bricks",
+  "id": "kiln",
+  "kind": "graph",
+  "name": "Kiln",
+  "parent_id": "granite_reach",
+  "q": 4,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "kiln",
+  "type": "second_level_graph_meta"
+}

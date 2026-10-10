@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "buffer rail connecting from the open rail corridor into the wind-shelter platform",
+  "id": "entry_rail",
+  "kind": "graph",
+  "name": "Wind-Shelter Entrance Track",
+  "parent_id": "refuge",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

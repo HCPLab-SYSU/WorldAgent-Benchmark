@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "博士跨轮使用的同一切城地图；折叠状态与城郊手写注记分别持久保存，holder 为实际所在位置。",
+  "holder": {
+    "id": "doctor",
+    "kind": "item"
+  },
+  "id": "city_map",
+  "item_type_id": "ark_city_map",
+  "kind": "item",
+  "name": "切城地图",
+  "properties": {
+    "name": "切城地图",
+    "purpose": "博士跨轮使用的同一切城地图；折叠状态与城郊手写注记分别持久保存，holder 为实际所在位置。"
+  },
+  "state": {
+    "unfolded": false,
+    "annotation": "未标注"
+  },
+  "type": "item_instance"
+}

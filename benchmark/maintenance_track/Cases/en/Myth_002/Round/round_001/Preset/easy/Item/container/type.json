@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "boxes, carts and evidence cabinets each keep their identity; contents are represented through a real holder chain",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ],
+    "mode": "required"
+  },
+  "id": "container",
+  "kind": "item",
+  "name": "independent boxes and custody containers",
+  "properties": {
+    "mark": {
+      "description": "original appearance and identity marks",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "closure": {
+      "description": "container closure phase open/closed/sealed; a lidless cart is open",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "examination": {
+      "description": "actual record of this round's box inspection; null means not inspected",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "mass": {
+      "description": "this round's measured kilograms; null means not yet measured; earlier measurements remain in the Log",
+      "nullable": true,
+      "value_type": "number"
+    }
+  },
+  "type": "item_type"
+}

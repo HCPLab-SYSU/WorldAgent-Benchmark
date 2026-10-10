@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Document storage space in the command area, with no future intelligence additionally injected.",
+  "id": "tower_records",
+  "kind": "graph",
+  "name": "Command archive room",
+  "parent_id": "tower_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "装卸区后侧的服务通道，可供场景内移动。",
+  "id": "lg_dock_service",
+  "kind": "graph",
+  "name": "码头后勤支路",
+  "parent_id": "lg_dock_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

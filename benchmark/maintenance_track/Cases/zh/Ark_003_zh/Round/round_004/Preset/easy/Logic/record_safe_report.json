@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_safe_report",
+  "name": "登记接收回报",
+  "description": "在电台保存人员到岸与药品已被接收的实际回报",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "通信电台"
+    },
+    "report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "收到的人员物资回报"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$radio",
+    "path": "state.safe_report",
+    "value": "$report"
+  }
+}

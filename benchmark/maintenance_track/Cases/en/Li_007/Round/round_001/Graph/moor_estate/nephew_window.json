@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "ledge outside another window, where the half pawn ticket fell",
+  "id": "nephew_window",
+  "kind": "graph",
+  "name": "Outside the Nephew's Window",
+  "parent_id": "moor_estate",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "window_exterior"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

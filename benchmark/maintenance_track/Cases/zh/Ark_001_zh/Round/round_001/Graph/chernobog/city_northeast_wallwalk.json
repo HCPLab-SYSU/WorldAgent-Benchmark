@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "北部城界设备的内沿通路。",
+  "id": "city_northeast_wallwalk",
+  "kind": "graph",
+  "name": "东北城墙内沿",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

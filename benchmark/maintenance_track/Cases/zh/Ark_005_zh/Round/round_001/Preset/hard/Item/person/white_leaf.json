@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "white_leaf",
+  "item_type_id": "person",
+  "name": "白叶",
+  "description": "医护与东样检验人员",
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "properties": {},
+  "state": {
+    "observing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_bed"
+  }
+}

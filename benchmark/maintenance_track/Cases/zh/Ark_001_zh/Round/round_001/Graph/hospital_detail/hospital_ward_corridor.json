@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "血库与手术区以南的住院通道。",
+  "id": "hospital_ward_corridor",
+  "kind": "graph",
+  "name": "住院病区走廊",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

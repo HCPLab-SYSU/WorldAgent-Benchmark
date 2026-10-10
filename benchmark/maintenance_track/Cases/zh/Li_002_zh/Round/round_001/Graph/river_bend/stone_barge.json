@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stone_barge",
+  "parent_id": "river_bend",
+  "name": "卸石驳位",
+  "description": "卸石驳靠泊水域，只允许船舶航行；通过装卸边搬运货物",
+  "q": 0,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

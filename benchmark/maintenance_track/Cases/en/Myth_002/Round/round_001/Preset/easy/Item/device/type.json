@@ -1,0 +1,44 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "cameras, scales, lamps and the control selector each keep their identity; recording phase and lamp running are recorded separately and do not automatically drive other objects",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "independent investigation and stage equipment",
+  "properties": {
+    "purpose": {
+      "description": "equipment purpose and fixed mechanical properties",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "recording": {
+      "description": "recording phase idle/recording/preserved; a finished continuous process can be traced from the Log",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "running": {
+      "description": "whether lighting or equipment is running; does not stand in for other equipment states",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "setting": {
+      "description": "equipment's current setting or zeroed state",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "test_record": {
+      "description": "observation of an actual test of this equipment; a setting value does not replace the test process",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

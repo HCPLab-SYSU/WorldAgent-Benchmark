@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The parking apron beside the shunting apron, with no pre-placed vehicle movement.",
+  "id": "west_staff_parking",
+  "kind": "graph",
+  "name": "freight yard staff parking apron",
+  "parent_id": "west_gate_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

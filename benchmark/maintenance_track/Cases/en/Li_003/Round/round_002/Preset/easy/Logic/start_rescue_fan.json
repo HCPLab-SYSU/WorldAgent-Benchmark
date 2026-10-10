@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the electrician remotely controls the in-place fan from the public power skid; the temporary duct must already be connected, and this does not replace actual gas measurement.",
+  "id": "start_rescue_fan",
+  "kind": "logic",
+  "name": "actually start rescue ventilation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "electrician at the power skid",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "fan": {
+      "description": "the actual fan",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$fan",
+    "target_kind": "item",
+    "value": "rescue ventilation"
+  }
+}

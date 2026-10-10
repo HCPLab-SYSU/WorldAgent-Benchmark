@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silver_ink_box",
+  "item_type_id": "ink_box_type",
+  "name": "失窃的银墨水盒",
+  "description": "失窃的银墨水盒；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "失窃的银墨水盒"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "flower_dark"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

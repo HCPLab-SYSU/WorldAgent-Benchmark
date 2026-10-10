@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fuel_dump",
+  "parent_id": "pump_station",
+  "name": "油料棚",
+  "description": "泵站燃油存放的油料棚",
+  "q": 1,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

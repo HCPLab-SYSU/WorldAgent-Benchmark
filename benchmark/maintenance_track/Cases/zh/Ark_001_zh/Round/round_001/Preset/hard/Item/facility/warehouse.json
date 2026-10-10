@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "检查站物资仓库",
+  "holder": {
+    "id": "north_warehouse",
+    "kind": "second_level_graph"
+  },
+  "id": "warehouse",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "物资仓库",
+  "properties": {
+    "name": "物资仓库",
+    "purpose": "储存军粮与急救包"
+  },
+  "state": {
+    "operational": true,
+    "status": "locked"
+  },
+  "type": "item_instance"
+}

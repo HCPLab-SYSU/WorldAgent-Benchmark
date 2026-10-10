@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "brace_rope",
+  "item_type_id": "stock",
+  "name": "加固草棚绳料",
+  "description": "加固草棚绳料；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "加固草棚绳料"
+  },
+  "state": {
+    "quantity": 1,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stable"
+  },
+  "asset_path": "Assets/objects/Li/rope.json"
+}

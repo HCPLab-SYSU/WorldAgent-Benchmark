@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Plank bridge connecting the south landing to the riverside market; repairs do not create another cell",
+  "id": "dock_plank",
+  "kind": "graph",
+  "name": "Dock Plank Bridge",
+  "parent_id": "grey_ford",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

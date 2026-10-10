@@ -1,0 +1,29 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "board_person",
+  "name": "人员登艇",
+  "description": "一名岸上人员经跳板登上指定避难艇，只将该人员的直接 holder 改为所登的艇",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登艇人员"
+    },
+    "boat": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "所登的艇"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$boat"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "City Granary Grain; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "city_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "city_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "City Granary Grain",
+  "properties": {
+    "name": "City Granary Grain"
+  },
+  "state": {
+    "amount": 1200
+  },
+  "type": "item_instance"
+}

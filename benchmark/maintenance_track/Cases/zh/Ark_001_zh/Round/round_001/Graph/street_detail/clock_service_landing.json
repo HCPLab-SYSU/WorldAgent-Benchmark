@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "钟楼上部的外沿维护平台，与地面街巷不直接相通。",
+  "id": "clock_service_landing",
+  "kind": "graph",
+  "name": "钟楼侧维护平台",
+  "parent_id": "street_detail",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

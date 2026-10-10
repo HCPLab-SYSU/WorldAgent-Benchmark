@@ -1,0 +1,24 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/industrial_pump.png",
+  "tint": "#FFFFFF",
+  "priority": 42,
+  "state_overlays": [
+    {
+      "field": "power",
+      "equals": "on",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "power",
+      "equals": "isolated",
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "power",
+      "equals": "off",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

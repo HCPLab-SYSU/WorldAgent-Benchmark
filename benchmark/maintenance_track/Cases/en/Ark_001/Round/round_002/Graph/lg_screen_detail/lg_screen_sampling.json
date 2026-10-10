@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Sampling room beside the observation space; it does not automatically complete any testing.",
+  "id": "lg_screen_sampling",
+  "kind": "graph",
+  "name": "Sampling side room",
+  "parent_id": "lg_screen_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

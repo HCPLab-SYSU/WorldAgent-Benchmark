@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "test_battery",
+  "item_type_id": "power_unit",
+  "name": "试验电池",
+  "description": "尚未为本副天线做负载试验的电池",
+  "asset_path": "Assets/objects/Ark/relay_station_test_battery.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "isolated": false,
+    "main_supply": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  }
+}

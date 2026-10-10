@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Flank Guard Post; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "guard_post_r",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_post_b",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Flank Guard Post",
+  "properties": {
+    "name": "Flank Guard Post"
+  },
+  "state": {
+    "phase": "unset"
+  },
+  "type": "item_instance"
+}

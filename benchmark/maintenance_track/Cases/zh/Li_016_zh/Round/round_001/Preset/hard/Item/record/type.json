@@ -1,0 +1,52 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "记录册类别，可记录文字与整数层级",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "id": "record",
+  "kind": "item",
+  "name": "record",
+  "properties": {
+    "category": {
+      "description": "册簿类别",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "册簿名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "在册内容",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "level": {
+      "description": "在册层级",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "verified_level": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "verified_level 的实际状态"
+    },
+    "balance": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "balance 的实际状态"
+    },
+    "verified_amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "verified_amount 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

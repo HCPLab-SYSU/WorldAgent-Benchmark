@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "The order issuer actually issues the order or permission as recorded in the specified order record and marks it as issued; movement, protection, or treatment within the order is not automatically executed. source is the information actually used in this decision; when there is no direct source, null is allowed.",
+  "id": "r2_issue_order",
+  "kind": "logic",
+  "name": "Issue an order or conditional permission",
+  "trigger_inputs": {
+    "issuer": {
+      "description": "The actual order issuer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "order": {
+      "description": "The order record issued this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "prior_commitments": {
+      "description": "Records of already-effective commitments explicitly continued by this order issuance; an empty list if none",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "source": {
+      "description": "Antecedent information actually used",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$order",
+    "target_kind": "item",
+    "value": true
+  }
+}

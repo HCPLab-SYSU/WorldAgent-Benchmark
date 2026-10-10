@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sand_stock",
+  "parent_id": "levee_line",
+  "name": "沙袋堆场",
+  "description": "沙袋集中堆存的堆场",
+  "q": 0,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

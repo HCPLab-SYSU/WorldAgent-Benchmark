@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "Independent interview room with a single vestibule entrance and solid sound-isolation walls; the shared cue line inside carries only the agreed bell, not voices",
+  "id": "west",
+  "kind": "graph",
+  "name": "West records room",
+  "parent_id": "hall",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sound_isolated"
+  ],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rain_lane",
+  "parent_id": "dye_yard",
+  "name": "避雨巷",
+  "description": "避雨的巷道",
+  "q": -1,
+  "r": 0,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

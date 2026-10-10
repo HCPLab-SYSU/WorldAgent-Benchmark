@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Raft Master; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "raft_kit",
+    "kind": "item"
+  },
+  "id": "raft_master",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Raft Master",
+  "properties": {
+    "name": "Raft Master"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

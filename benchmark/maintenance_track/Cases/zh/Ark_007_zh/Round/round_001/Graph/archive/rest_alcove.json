@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rest_alcove",
+  "parent_id": "archive",
+  "name": "值守休息间",
+  "description": "保管人员日常值守与短暂休息的房间",
+  "q": 1,
+  "r": 2,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

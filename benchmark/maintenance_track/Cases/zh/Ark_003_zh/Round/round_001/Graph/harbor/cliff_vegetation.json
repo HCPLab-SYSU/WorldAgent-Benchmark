@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cliff_vegetation",
+  "parent_id": "harbor",
+  "name": "崖缘灌木",
+  "description": "植被遮着断崖，不能作为栈道",
+  "q": -3,
+  "r": 4,
+  "terrain": "forest",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Open ground beside the granary; usable only after the tent is actually pitched",
+  "id": "parley_tent",
+  "kind": "graph",
+  "name": "Parley Tent Ground",
+  "parent_id": "grey_ford",
+  "q": 6,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

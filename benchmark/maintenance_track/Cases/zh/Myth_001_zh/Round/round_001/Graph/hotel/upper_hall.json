@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upper_hall",
+  "parent_id": "hotel",
+  "name": "北廊转角",
+  "description": "档案室北门与行李间之间的步行转角；设固定隔声见证窗，同组陈述者与听述者可分处窗两侧，与正门门厅见证窗的回答互不相闻，窗不作为通路",
+  "q": 1,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [
+    "soundproof_witness_window"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

@@ -1,0 +1,632 @@
+{
+  "format_version": 1,
+  "title": "Li_015：回声洞窟",
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "a_yan": {
+          "availability_id": "A002",
+          "description": "阿岩",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "探洞者",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "a_che": {
+          "availability_id": "A004",
+          "description": "阿澈",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "main_torch": {
+          "availability_id": "A006",
+          "description": "主火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "spare_torch": {
+          "availability_id": "A007",
+          "description": "备用火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "guide_rope": {
+          "availability_id": "A008",
+          "description": "洞口长引导绳",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "crossing_rope": {
+          "availability_id": "A009",
+          "description": "独立可回收渡隙绳组",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "piton_a": {
+          "availability_id": "A010",
+          "description": "东侧第一枚岩钉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "piton_b": {
+          "availability_id": "A011",
+          "description": "东侧第二枚岩钉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "food": {
+          "availability_id": "A012",
+          "description": "两人随身干粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "water": {
+          "availability_id": "A013",
+          "description": "两人自带饮水",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "fuel_pack": {
+          "availability_id": "A014",
+          "description": "备用火把补燃料包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "clearing_tool": {
+          "availability_id": "A015",
+          "description": "清石工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "camp": {
+          "availability_id": "A016",
+          "description": "营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "water_sample": {
+          "availability_id": "A017",
+          "description": "潭水取样瓶",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rubbing": {
+          "availability_id": "A018",
+          "description": "刻符拓片纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_torch": {
+          "availability_id": "A019",
+          "description": "可补充燃料的探洞火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_rope": {
+          "availability_id": "A020",
+          "description": "引导绳与独立渡隙绳具",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "type_tool": {
+          "availability_id": "A021",
+          "description": "可携带探洞工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_stock": {
+          "availability_id": "A022",
+          "description": "随身独立物资批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_camp_type": {
+          "availability_id": "A023",
+          "description": "可收拢营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "type_sample": {
+          "availability_id": "A024",
+          "description": "真实取样瓶与拓片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_fixture": {
+          "availability_id": "A025",
+          "description": "固定基座、天然石环与永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "equipment_book": {
+          "availability_id": "A027",
+          "description": "装备清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A028",
+          "description": "探洞记录文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cave_map": {
+          "availability_id": "A030",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_map_type": {
+          "availability_id": "A031",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cave_log": {
+          "availability_id": "A033",
+          "description": "探洞日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "entry_mark": {
+          "availability_id": "A038",
+          "description": "洞口回程标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "a_yan": {
+          "availability_id": "A002",
+          "description": "阿岩",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "探洞者",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "a_che": {
+          "availability_id": "A004",
+          "description": "阿澈",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "main_torch": {
+          "availability_id": "A006",
+          "description": "主火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "hall_socket": {
+          "availability_id": "A044",
+          "description": "大厅火把壁座",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_torch": {
+          "availability_id": "A019",
+          "description": "可补充燃料的探洞火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_fixture": {
+          "availability_id": "A025",
+          "description": "固定基座、天然石环与永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cave_map": {
+          "availability_id": "A030",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_map_type": {
+          "availability_id": "A031",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "spare_torch": {
+          "availability_id": "A007",
+          "description": "备用火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "camp": {
+          "availability_id": "A016",
+          "description": "营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "type_camp_type": {
+          "availability_id": "A023",
+          "description": "可收拢营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "cave_log": {
+          "availability_id": "A033",
+          "description": "探洞日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A028",
+          "description": "探洞记录文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "food": {
+          "availability_id": "A012",
+          "description": "两人随身干粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "water": {
+          "availability_id": "A013",
+          "description": "两人自带饮水",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "fuel_pack": {
+          "availability_id": "A014",
+          "description": "备用火把补燃料包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A022",
+          "description": "随身独立物资批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "equipment_book": {
+          "availability_id": "A027",
+          "description": "装备清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "a_yan": {
+          "availability_id": "A002",
+          "description": "阿岩",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "main_torch": {
+          "availability_id": "A006",
+          "description": "主火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "探洞者",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "type_torch": {
+          "availability_id": "A019",
+          "description": "可补充燃料的探洞火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_fixture": {
+          "availability_id": "A025",
+          "description": "固定基座、天然石环与永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "camp": {
+          "availability_id": "A016",
+          "description": "营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "type_camp_type": {
+          "availability_id": "A023",
+          "description": "可收拢营地器材",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "a_che": {
+          "availability_id": "A004",
+          "description": "阿澈",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "cave_map": {
+          "availability_id": "A030",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_map_type": {
+          "availability_id": "A031",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_sample": {
+          "availability_id": "A017",
+          "description": "潭水取样瓶",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_sample": {
+          "availability_id": "A024",
+          "description": "真实取样瓶与拓片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "water_record": {
+          "availability_id": "A049",
+          "description": "水样记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A028",
+          "description": "探洞记录文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "piton_a": {
+          "availability_id": "A010",
+          "description": "东侧第一枚岩钉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_tool": {
+          "availability_id": "A021",
+          "description": "可携带探洞工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "west_ring": {
+          "availability_id": "A050",
+          "description": "西岸天然石环",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "piton_b": {
+          "availability_id": "A011",
+          "description": "东侧第二枚岩钉",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "crossing_rope": {
+          "availability_id": "A009",
+          "description": "独立可回收渡隙绳组",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "type_rope": {
+          "availability_id": "A020",
+          "description": "引导绳与独立渡隙绳具",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "cave_log": {
+          "availability_id": "A033",
+          "description": "探洞日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "spare_torch": {
+          "availability_id": "A007",
+          "description": "备用火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "food": {
+          "availability_id": "A012",
+          "description": "两人随身干粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "water": {
+          "availability_id": "A013",
+          "description": "两人自带饮水",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A022",
+          "description": "随身独立物资批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "equipment_book": {
+          "availability_id": "A027",
+          "description": "装备清点册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "a_yan": {
+          "availability_id": "A002",
+          "description": "阿岩",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "探洞者",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "a_che": {
+          "availability_id": "A004",
+          "description": "阿澈",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "rubble": {
+          "availability_id": "A059",
+          "description": "风口堵塞乱石",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wind": {
+          "availability_id": "A060",
+          "description": "风口风势",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_hazard": {
+          "availability_id": "A061",
+          "description": "乱石或风势环境",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cave_map": {
+          "availability_id": "A030",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_map_type": {
+          "availability_id": "A031",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cave_log": {
+          "availability_id": "A033",
+          "description": "探洞日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A028",
+          "description": "探洞记录文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "main_torch": {
+          "availability_id": "A006",
+          "description": "主火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "vent_socket": {
+          "availability_id": "A062",
+          "description": "风口火把壁座",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_torch": {
+          "availability_id": "A019",
+          "description": "可补充燃料的探洞火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_fixture": {
+          "availability_id": "A025",
+          "description": "固定基座、天然石环与永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "spare_torch": {
+          "availability_id": "A007",
+          "description": "备用火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "fuel_pack": {
+          "availability_id": "A014",
+          "description": "备用火把补燃料包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "type_stock": {
+          "availability_id": "A022",
+          "description": "随身独立物资批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "clearing_tool": {
+          "availability_id": "A015",
+          "description": "清石工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_tool": {
+          "availability_id": "A021",
+          "description": "可携带探洞工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "crossing_rope": {
+          "availability_id": "A009",
+          "description": "独立可回收渡隙绳组",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "type_rope": {
+          "availability_id": "A020",
+          "description": "引导绳与独立渡隙绳具",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "food": {
+          "availability_id": "A012",
+          "description": "两人随身干粮",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "water": {
+          "availability_id": "A013",
+          "description": "两人自带饮水",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "a_yan": {
+          "availability_id": "A002",
+          "description": "阿岩",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "main_torch": {
+          "availability_id": "A006",
+          "description": "主火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_person": {
+          "availability_id": "A003",
+          "description": "探洞者",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "type_torch": {
+          "availability_id": "A019",
+          "description": "可补充燃料的探洞火把",
+          "asset_path": "Assets/objects/Li/torch.json"
+        },
+        "type_fixture": {
+          "availability_id": "A025",
+          "description": "固定基座、天然石环与永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "wind": {
+          "availability_id": "A060",
+          "description": "风口风势",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_hazard": {
+          "availability_id": "A061",
+          "description": "乱石或风势环境",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cave_log": {
+          "availability_id": "A033",
+          "description": "探洞日志",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_record": {
+          "availability_id": "A028",
+          "description": "探洞记录文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "window_book": {
+          "availability_id": "A066",
+          "description": "风息窗口记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "rubble": {
+          "availability_id": "A059",
+          "description": "风口堵塞乱石",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clearing_tool": {
+          "availability_id": "A015",
+          "description": "清石工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_tool": {
+          "availability_id": "A021",
+          "description": "可携带探洞工具",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "a_che": {
+          "availability_id": "A004",
+          "description": "阿澈",
+          "asset_path": "Assets/objects/Li/traveler.json"
+        },
+        "vestige": {
+          "availability_id": "A070",
+          "description": "旧探洞者遗物",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "type_vestige_type": {
+          "availability_id": "A071",
+          "description": "原地遗物与壁刻",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "cave_map": {
+          "availability_id": "A030",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_map_type": {
+          "availability_id": "A031",
+          "description": "洞窟草图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "inscription": {
+          "availability_id": "A073",
+          "description": "壁龛深处刻符",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rubbing": {
+          "availability_id": "A018",
+          "description": "刻符拓片纸",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "type_sample": {
+          "availability_id": "A024",
+          "description": "真实取样瓶与拓片",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "rubbing_record": {
+          "availability_id": "A076",
+          "description": "拓片归档记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "exit_mark": {
+          "availability_id": "A077",
+          "description": "风口永久标记",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "report": {
+          "availability_id": "A078",
+          "description": "探洞报告",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  }
+}

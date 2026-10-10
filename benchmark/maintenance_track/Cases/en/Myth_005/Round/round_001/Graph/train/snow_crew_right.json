@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Impassable snow belt outside the car wall",
+  "id": "snow_crew_right",
+  "kind": "graph",
+  "name": "Snow right of the crew car",
+  "parent_id": "train",
+  "q": -9,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

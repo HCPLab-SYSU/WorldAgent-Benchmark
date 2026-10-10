@@ -1,0 +1,32 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_reception",
+  "name": "登记收讯",
+  "description": "行动者接收一项通信内容，写入独立收讯记录的正文。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际收到的通信内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$content"
+  }
+}
+

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "finished_part",
+  "item_type_id": "workpiece",
+  "name": "本批工件",
+  "description": "本批加工对象，初始尚未下料与加工，实际加工之后成为成品",
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "properties": {
+    "name": "本批工件"
+  },
+  "state": {
+    "stage": "unprepared",
+    "temperature": "ambient",
+    "inspected": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lathe_bay"
+  }
+}

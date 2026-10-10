@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "receive_hospital_reply",
+  "name": "收到医院接收回电",
+  "description": "梢声经港务电台实际收到医院称浮码头和药柜已经空出、同意接收的回复；只表示收到回电，不同时把答复存入电台",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收回电的港务调度人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收回电的港务电台"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "医院实际回电内容，应说明浮码头和药柜已空出、同意接收"
+    }
+  },
+  "write": null
+}

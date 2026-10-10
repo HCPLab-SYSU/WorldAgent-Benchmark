@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "selector",
+  "item_type_id": "device",
+  "name": "控制选择器",
+  "description": "检修断开的实际选择器；钥匙选后线目的地，双联启动驱动独立前升降线和后滚台线；试转本身不移动箱体",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "purpose": "前台档：lower → rear_track → side_track → front_side_port；后送档：lower → rear_track → rear_turn → passage → rear_gate → freight_entry → freight → store_entry → store。前线独立沿 stage_lift 在 lower、upper 之间升降；档位不自行跳变。检修独立点动不等于启动双联。"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "front",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "console"
+  }
+}

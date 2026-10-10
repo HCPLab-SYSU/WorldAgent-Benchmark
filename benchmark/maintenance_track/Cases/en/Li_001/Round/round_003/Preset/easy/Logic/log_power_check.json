@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Write the line inspection conclusion into the object; single-item write to state.status",
+  "id": "log_power_check",
+  "kind": "logic",
+  "name": "Register line inspection",
+  "trigger_inputs": {
+    "status": {
+      "description": "status provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "target provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

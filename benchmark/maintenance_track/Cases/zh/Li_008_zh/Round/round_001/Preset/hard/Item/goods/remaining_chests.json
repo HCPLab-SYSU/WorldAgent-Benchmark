@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "remaining_chests",
+  "item_type_id": "goods",
+  "name": "栈内原有九箱官银",
+  "description": "盘库时真实留存的九箱；与后来起获的失踪一箱分别保持身份",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "栈内原有九箱官银",
+    "unit": "箱"
+  },
+  "state": {
+    "amount": 9,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stack_store"
+  }
+}

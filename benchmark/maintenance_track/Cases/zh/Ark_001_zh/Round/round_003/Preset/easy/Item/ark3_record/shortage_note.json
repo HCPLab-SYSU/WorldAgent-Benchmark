@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "供实际观察、判断或收发写入的记录载体；初值尚未记录不代表事件已发生",
+  "holder": {
+    "id": "lg_screening_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "shortage_note",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "试剂不足核查记录",
+  "properties": {
+    "name": "试剂不足核查记录",
+    "purpose": "本轮发现筛查点试剂不足"
+  },
+  "state": {
+    "text": "尚未记录"
+  },
+  "type": "item_instance"
+}

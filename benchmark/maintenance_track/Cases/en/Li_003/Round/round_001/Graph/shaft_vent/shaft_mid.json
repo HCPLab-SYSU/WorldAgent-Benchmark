@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "vertical hoist track section; only the lifting cage may pass, and people may not walk it bare",
+  "id": "shaft_mid",
+  "kind": "graph",
+  "name": "Shaft Mid",
+  "parent_id": "shaft_vent",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

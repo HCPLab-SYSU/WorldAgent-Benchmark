@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actually conveys the same message to the specified recipients, not substituting for their subsequent actions and producing no persistent write.",
+  "id": "communicate",
+  "kind": "logic",
+  "name": "Convey a shared password or instruction once",
+  "trigger_inputs": {
+    "message": {
+      "description": "the content actually conveyed this time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipients": {
+      "description": "the people who actually receive this order",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "speaker": {
+      "description": "an already specified order-giver; may be empty when unspecified",
+      "nullable": true,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

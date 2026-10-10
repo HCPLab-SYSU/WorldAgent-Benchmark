@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "角色或未规定人数的同位置群体；status 为队列、生理或行动状态。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark1_actor",
+  "kind": "item",
+  "name": "场景行动者",
+  "properties": {
+    "name": {
+      "description": "对象名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "身份与状态含义",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "对象当前可检查状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,191 @@
+{
+  "format_version": 1,
+  "title": "雨夜档案馆的倒置水印",
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "people": {
+          "availability_id": "A001",
+          "description": "人员类别",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "records": {
+          "availability_id": "A002",
+          "description": "证据载体类别",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "detective": {
+          "availability_id": "A004",
+          "description": "侦探林澄",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "custodian": {
+          "availability_id": "A005",
+          "description": "保管员苏禾",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "board": {
+          "availability_id": "A014",
+          "description": "案卷板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "registrar": {
+          "availability_id": "A006",
+          "description": "登记员温稚",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "collator": {
+          "availability_id": "A007",
+          "description": "校勘员高原",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "administrator": {
+          "availability_id": "A008",
+          "description": "管理员莫岑",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "disputed": {
+          "availability_id": "A009",
+          "description": "始终同一实体的扣存争议页",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "red_folder": {
+          "availability_id": "A010",
+          "description": "二十分扣存的红夹",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "receipt": {
+          "availability_id": "A011",
+          "description": "独立收件回执",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "tracing": {
+          "availability_id": "A012",
+          "description": "方向工作摹本载体",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "transcript": {
+          "availability_id": "A013",
+          "description": "文字工作抄本载体",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "devices": {
+          "availability_id": "A003",
+          "description": "独立仪器及柜具类别",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "lamp": {
+          "availability_id": "A024",
+          "description": "透射灯",
+          "asset_path": "Assets/objects/Myth/lamp.json"
+        },
+        "viewer": {
+          "availability_id": "A025",
+          "description": "独立阅片器",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "photograph": {
+          "availability_id": "A026",
+          "description": "十八点接触照片",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "paper_sample": {
+          "availability_id": "A027",
+          "description": "纸厂方向样页",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "restorer": {
+          "availability_id": "A032",
+          "description": "修复师唐仪",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "courier": {
+          "availability_id": "A033",
+          "description": "递件人叶松",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "furnace_stub": {
+          "availability_id": "A034",
+          "description": "唐仪炉边原存根",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "gate_receipt": {
+          "availability_id": "A035",
+          "description": "叶松门房原收条",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "calibration": {
+          "availability_id": "A039",
+          "description": "校时与独立门房签收记录夹",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "film": {
+          "availability_id": "A041",
+          "description": "正门连续影像载体",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "key_register": {
+          "availability_id": "A038",
+          "description": "独立钥匙借还簿",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "furnace_log": {
+          "availability_id": "A040",
+          "description": "独立炉边连续监测册",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "rear_seal": {
+          "availability_id": "A042",
+          "description": "固定于内室后门值勤间侧的原封条",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "catalogue": {
+          "availability_id": "A047",
+          "description": "旧目录夹",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "folded_page": {
+          "availability_id": "A048",
+          "description": "目录夹折页",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "scrap_bag": {
+          "availability_id": "A049",
+          "description": "独立废纸封袋",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "cabinet": {
+          "availability_id": "A053",
+          "description": "密存室分格档案柜",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        },
+        "summary": {
+          "availability_id": "A054",
+          "description": "独立公开摘要纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    }
+  }
+}

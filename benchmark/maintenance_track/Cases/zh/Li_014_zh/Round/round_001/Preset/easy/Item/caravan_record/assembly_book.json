@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "assembly_book",
+  "item_type_id": "caravan_record",
+  "name": "编组册",
+  "description": "编组册；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "编组册",
+    "category": "编组册"
+  },
+  "state": {
+    "content": "empty",
+    "phase": "blank",
+    "signed": false,
+    "archived": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "quartermaster"
+  }
+}

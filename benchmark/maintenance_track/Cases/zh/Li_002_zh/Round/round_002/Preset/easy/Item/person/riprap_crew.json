@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "riprap_crew",
+  "item_type_id": "person",
+  "name": "抛石施工组",
+  "description": "抛石施工组，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "levee_head"
+  },
+  "properties": {
+    "name": "抛石施工组",
+    "role": "抛石施工组"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

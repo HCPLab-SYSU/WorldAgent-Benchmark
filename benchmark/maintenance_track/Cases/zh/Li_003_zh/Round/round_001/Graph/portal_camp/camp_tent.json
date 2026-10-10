@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "camp_tent",
+  "parent_id": "portal_camp",
+  "name": "救援帐篷",
+  "description": "救援帐篷与急救棚",
+  "q": 2,
+  "r": 1,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

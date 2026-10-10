@@ -1,0 +1,246 @@
+{
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "bai_statement": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A014",
+          "description": "Bai Ling's Round-1 original testimony"
+        },
+        "bailing": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A008",
+          "description": "Actor Bai Ling"
+        },
+        "board": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A016",
+          "description": "case board"
+        },
+        "boxes": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A002",
+          "description": "independent box category"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A006",
+          "description": "Clerk Lu Deng"
+        },
+        "detective": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A005",
+          "description": "Detective Shen Kui"
+        },
+        "devices": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A004",
+          "description": "independent equipment category"
+        },
+        "documents": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A003",
+          "description": "document-carrier category"
+        },
+        "front_inquiry_door": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A073",
+          "description": "soundproof entrance of the audience-side evidence area"
+        },
+        "inquiry_door": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A074",
+          "description": "inquiry-room soundproof door"
+        },
+        "people": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A001",
+          "description": "person category"
+        },
+        "qiao_statement": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A015",
+          "description": "Qiao Mai's Round-1 original testimony"
+        },
+        "qiaomai": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A007",
+          "description": "Carpenter Qiao Mai"
+        },
+        "rear_camera": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A013",
+          "description": "relocatable rear camera"
+        },
+        "shixian": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A010",
+          "description": "Gatekeeper Shi Xian"
+        },
+        "show_box": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A011",
+          "description": "star-rivet evidence box"
+        },
+        "upper_camera": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A012",
+          "description": "upper camera"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "control_box": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A025",
+          "description": "round-rivet control box"
+        },
+        "film_bag": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A070",
+          "description": "original-film document bag"
+        },
+        "left_scale": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A026",
+          "description": "left scale"
+        },
+        "mark_photo": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A028",
+          "description": "star-rivet box feature photograph"
+        },
+        "old_film": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A024",
+          "description": "inspection original film"
+        },
+        "right_scale": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A027",
+          "description": "right scale"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "front_observation": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A035",
+          "description": "first front observation sheet"
+        },
+        "gauze_lamp": {
+          "asset_path": "Assets/objects/Myth/lamp.json",
+          "availability_id": "A037",
+          "description": "gauze lamp"
+        },
+        "rear_observation": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A036",
+          "description": "first rear-edge observation sheet"
+        },
+        "test_cart": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A034",
+          "description": "empty test cart"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "original_box": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A043",
+          "description": "No. 17 triangular-rivet original box"
+        },
+        "silver_mask": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A044",
+          "description": "independent silver mask with an old repair notch"
+        },
+        "small_evidence": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A042",
+          "description": "independent small-exhibit category"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "actor_film": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A051",
+          "description": "original film of Bai Ling on duty"
+        },
+        "carpenter_film": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A052",
+          "description": "original film of Qiao Mai on duty"
+        },
+        "control_key": {
+          "asset_path": "Assets/objects/Myth/key.json",
+          "availability_id": "A053",
+          "description": "control-room work key"
+        },
+        "control_order": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A050",
+          "description": "rear-transfer control original order"
+        },
+        "hanjun": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A009",
+          "description": "Stage Manager Han Jun"
+        },
+        "key_register": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A049",
+          "description": "key-register original page"
+        },
+        "lu_signature_statement": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A055",
+          "description": "Lu Deng's original testimony witnessing the signing"
+        },
+        "selector": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A054",
+          "description": "control selector disconnected for maintenance"
+        },
+        "shi_door_statement": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A056",
+          "description": "Shi Xian's original testimony witnessing at the door"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "evidence_cabinet": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A058",
+          "description": "final evidence cabinet"
+        },
+        "final_front_observation": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A059",
+          "description": "final front observation sheet"
+        },
+        "final_rear_observation": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A060",
+          "description": "final rear-route observation sheet"
+        },
+        "final_report": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A061",
+          "description": "independent closing report"
+        }
+      }
+    }
+  },
+  "title": "The Empty Box on the Two-Tier Stage"
+}

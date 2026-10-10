@@ -1,0 +1,27 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Detailing the Rhodes Island outpost as a whole: external approach, entrance, temporary command, communications, supplies loading and unloading, medical and engineering preparation, grouping and rest spaces.",
+  "id": "outpost_detail",
+  "kind": "graph",
+  "name": "Rhodes Island outpost details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "outpost_entry",
+    "command_table",
+    "supply_room",
+    "assembly_yard",
+    "outpost_approach",
+    "outpost_medical",
+    "outpost_workbench",
+    "outpost_dispatch",
+    "outpost_comms",
+    "outpost_garage",
+    "outpost_supply_loading",
+    "outpost_staff_shelter",
+    "outpost_briefing",
+    "outpost_archive",
+    "outpost_perimeter"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,31 @@
+{
+  "description": "联络处主任收到近卫局实际求援后立即联系切城前哨，向博士转达本轮绕行货车查获的六名未登记感染者中两人发热、筛查点试剂不足的消息；实际形成已传达的联络内容，不提前断言研判结论。",
+  "id": "contact_front_immediately",
+  "kind": "logic",
+  "name": "主任紧急联系切城前哨",
+  "trigger_inputs": {
+    "director": {
+      "description": "联络处主任",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "doctor": {
+      "description": "前哨博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "request": {
+      "description": "主任已经收到的近卫局本轮货车乘客求援消息",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "front_contact",
+    "target_kind": "item",
+    "value": "主任已接通切城前哨并向博士报告：本轮绕行货车查获六名未登记感染者，其中两人发热，筛查点试剂不足"
+  },
+  "asset_path": null
+}

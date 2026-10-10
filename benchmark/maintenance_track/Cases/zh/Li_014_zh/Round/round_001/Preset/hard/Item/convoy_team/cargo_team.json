@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cargo_team",
+  "item_type_id": "convoy_team",
+  "name": "驮货队",
+  "description": "驮货队；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "properties": {
+    "name": "驮货队",
+    "role": "驮货队"
+  },
+  "state": {
+    "ready": true,
+    "phase": "camped"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "convoy"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "After the fighting in the southern side subsided, the military police searched households in the slum they actually reached for remaining resistance members; checking multiple households one by one can be done through multiple triggers. This operation only records the search of that household, does not fabricate additional captures or supplies, and does not replace the holder change of entering the household.",
+  "id": "r2_house_search",
+  "kind": "logic",
+  "name": "Military police house-by-house search",
+  "trigger_inputs": {
+    "house": {
+      "description": "Household plot actually entered and checked this time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "searcher": {
+      "description": "Military police conducting the search",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "Back apron south of the supply room for staging and passage",
+  "id": "cargo_apron",
+  "kind": "graph",
+  "name": "Supply Back Apron",
+  "parent_id": "service",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

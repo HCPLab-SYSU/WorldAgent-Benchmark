@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_medic.json",
+  "description": "quarantine gate isolation officer",
+  "holder": {
+    "id": "quarantine",
+    "kind": "second_level_graph"
+  },
+  "id": "suke",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Suke",
+  "properties": {
+    "duty": "observe, sample, quarantine and release from isolation"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "healthy",
+    "isolation": "not applicable",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

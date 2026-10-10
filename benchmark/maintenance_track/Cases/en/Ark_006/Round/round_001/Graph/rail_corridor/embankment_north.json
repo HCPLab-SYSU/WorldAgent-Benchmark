@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "fixed wall base separating the rail from the off-site area to the north",
+  "id": "embankment_north",
+  "kind": "graph",
+  "name": "Mid-Section Windbreak Base",
+  "parent_id": "rail_corridor",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

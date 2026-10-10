@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_tray",
+  "item_type_id": "tray",
+  "name": "西苗盘",
+  "description": "原西侧育苗盘，与东盘分立",
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+  "properties": {},
+  "state": {
+    "moist": false,
+    "planted": false,
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "nursery"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "the place between the vestibule and the examination bench where the examination sleeve is prepared",
+  "id": "preparation",
+  "kind": "graph",
+  "name": "examination preparation room",
+  "parent_id": "hotel",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

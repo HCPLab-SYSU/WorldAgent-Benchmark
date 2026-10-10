@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_fire",
+  "item_type_id": "hazard",
+  "name": "西侧明火",
+  "description": "西侧明火；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_inside"
+  },
+  "properties": {
+    "name": "西侧明火",
+    "category": "hazard"
+  },
+  "state": {
+    "count": 1,
+    "status": "燃烧中"
+  }
+}

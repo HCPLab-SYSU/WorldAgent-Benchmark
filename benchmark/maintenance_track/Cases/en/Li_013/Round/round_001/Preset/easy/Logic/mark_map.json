@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Add cells with on-site observation basis to the map; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "mark_map",
+  "kind": "logic",
+  "name": "Add cells with on-site observation basis to the map",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Map-maker",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "known": {
+      "description": "Complete known-cell set retaining existing entries",
+      "nullable": false,
+      "value_type": "second_level_graph_ref_list"
+    },
+    "map": {
+      "description": "survey map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.known",
+    "target_id": "$map",
+    "target_kind": "item",
+    "value": "$known"
+  }
+}

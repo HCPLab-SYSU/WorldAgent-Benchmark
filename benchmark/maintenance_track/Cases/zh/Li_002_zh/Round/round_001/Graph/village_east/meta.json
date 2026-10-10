@@ -1,0 +1,22 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "village_east",
+  "parent_id": "flood_levee_graph",
+  "name": "东岸村",
+  "description": "住区、井巷、安置医疗与田间旁路",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "village_gate",
+    "east_field",
+    "shelter_yard",
+    "clinic_tent",
+    "well_lane",
+    "return_lane",
+    "granary_check",
+    "village_houses",
+    "west_lane",
+    "west_field"
+  ]
+}

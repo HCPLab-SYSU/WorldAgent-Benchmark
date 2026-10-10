@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Reunion remnants begin resistance against the clearance operation in their current street or alley; write their current resistance posture.",
+  "id": "r2_resistance_start",
+  "kind": "logic",
+  "name": "Street resistance begins",
+  "trigger_inputs": {
+    "force": {
+      "description": "Resisting Reunion remnants",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$force",
+    "target_kind": "item",
+    "value": "resisting"
+  }
+}

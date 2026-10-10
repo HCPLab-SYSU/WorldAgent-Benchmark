@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "临时哨外围的路肩，不新建入城通道。",
+  "id": "lg_outer_west_shoulder",
+  "kind": "graph",
+  "name": "城外西侧路肩",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

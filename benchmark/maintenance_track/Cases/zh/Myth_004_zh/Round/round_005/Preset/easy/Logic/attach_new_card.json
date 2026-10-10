@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "attach_new_card",
+  "name": "插入已写新卡",
+  "description": "把一张已写好且位于现场的新卡插进其对应盒的空槽，只改变新卡持有关系，不自动移走旧卡",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "插卡者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "对应的空槽盒"
+    },
+    "card": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被插入的新卡"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$card",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$box"
+    }
+  }
+}

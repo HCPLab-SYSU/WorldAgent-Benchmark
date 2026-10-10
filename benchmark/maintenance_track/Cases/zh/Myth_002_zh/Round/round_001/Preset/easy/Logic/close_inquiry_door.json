@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_inquiry_door",
+  "name": "现场开闭隔声出入口",
+  "description": "现场参与者实际开闭一处固定取证区的联动隔声门组，只写统一的 state.setting；门组说明及 Graph 标出的两个受控出入口依此同时隔声并决定通行，不另写 Connection 状态。本组口述及落纸完成后可开门离场，不移动参与者或门组。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场关门者"
+    },
+    "door": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本组隔声出入口"
+    },
+    "setting": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际开闭结果 open 或 closed"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$door",
+    "path": "state.setting",
+    "value": "$setting"
+  }
+}

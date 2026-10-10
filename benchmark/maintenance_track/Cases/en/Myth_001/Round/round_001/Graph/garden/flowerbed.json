@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "a planting bed blocking the space between walkways",
+  "id": "flowerbed",
+  "kind": "graph",
+  "name": "west flowerbed",
+  "parent_id": "garden",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

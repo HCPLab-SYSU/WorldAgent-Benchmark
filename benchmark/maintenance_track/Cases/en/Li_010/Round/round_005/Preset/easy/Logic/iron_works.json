@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "advance the fodder shed ironwork of forging and nailing the door bolt; a single write to state.iron_status",
+  "id": "iron_works",
+  "kind": "logic",
+  "name": "fodder shed ironwork",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "status provided at trigger time",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "works": {
+      "description": "works provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.iron_status",
+    "target_id": "$works",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor inspects one independent seedling group and records the health and spore inspection conclusion.",
+  "id": "inspect_seedling",
+  "kind": "logic",
+  "name": "Inspect Seedling",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.health",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "healthy_without_spores"
+  }
+}

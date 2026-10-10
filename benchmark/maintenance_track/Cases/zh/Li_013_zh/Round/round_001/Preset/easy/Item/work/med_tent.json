@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "med_tent",
+  "item_type_id": "work",
+  "name": "医疗帐篷",
+  "description": "医疗帐篷；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "医疗帐篷"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tent_pad"
+  },
+  "asset_path": "Assets/objects/Li/tent.json"
+}

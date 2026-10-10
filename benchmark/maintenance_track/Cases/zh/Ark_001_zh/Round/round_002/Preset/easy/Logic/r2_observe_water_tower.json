@@ -1,0 +1,31 @@
+{
+  "description": "军警到达水塔后实际检查阵地，只发现所列遗弃沙袋和空弹壳，将观察结果记录下来；不声称起获稍后才发现的文件。",
+  "id": "r2_observe_water_tower",
+  "kind": "logic",
+  "name": "检查水塔遗弃阵地",
+  "trigger_inputs": {
+    "objects": {
+      "description": "实际检查的沙袋和弹壳",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    },
+    "observer": {
+      "description": "已到水塔的军警或装甲车组",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "水塔现场观察记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "避险巷向东接续的街巷，不把进入此处等同到达医院。",
+  "id": "street_east_lane",
+  "kind": "graph",
+  "name": "东侧商铺后巷",
+  "parent_id": "street_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

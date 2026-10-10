@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Change a batch of original cloth's quality judgement based on real inspection results; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "set_cloth_quality",
+  "kind": "logic",
+  "name": "Change a batch of original cloth's quality judgement based on real inspection results",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "quality": {
+      "description": "The direct result of this action; for registration types, previously occurred entries must be kept",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quality",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$quality"
+  }
+}

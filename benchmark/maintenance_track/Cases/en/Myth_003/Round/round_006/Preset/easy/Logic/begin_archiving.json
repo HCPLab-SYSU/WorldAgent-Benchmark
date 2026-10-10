@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "One archivist starts preparing this route's archiving within an explicit material scope and records the sustained archiving work; no carrier is obtained, carried, or placed, and original-page guard is not changed.",
+  "id": "begin_archiving",
+  "kind": "logic",
+  "name": "Begin this route's material archiving",
+  "trigger_inputs": {
+    "person": {
+      "description": "This route's archiver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "records": {
+      "description": "The independent carriers actually to be archived on this route",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.archiving",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": true
+  }
+}

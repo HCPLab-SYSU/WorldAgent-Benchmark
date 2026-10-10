@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "prepare_acceptance_table",
+  "name": "Clear Acceptance Table",
+  "description": "A clinic worker clears the specified acceptance table, changing it from not ready to ready; this neither deposits medicine nor accepts it.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "worker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "clinic worker who clears the acceptance table"
+    },
+    "table": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "acceptance table cleared and set ready"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$table",
+    "path": "state.ready",
+    "value": true
+  }
+}

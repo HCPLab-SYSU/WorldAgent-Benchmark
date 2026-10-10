@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Lobby after entering the archive building from the Reading Room; cannot skip the inner corridor to reach the stacks",
+  "id": "archive_entry",
+  "kind": "graph",
+  "name": "Archive Lobby",
+  "parent_id": "archive",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

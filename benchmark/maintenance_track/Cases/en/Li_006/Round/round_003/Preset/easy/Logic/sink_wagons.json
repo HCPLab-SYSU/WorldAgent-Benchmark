@@ -1,0 +1,18 @@
+{
+  "asset_path": null,
+  "description": "Two heavy wagons sink into the adjacent sunken spot midstream; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "sink_wagons",
+  "kind": "logic",
+  "name": "Two heavy wagons sink into the adjacent sunken spot midstream",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "heavy_wagons",
+    "target_kind": "item",
+    "value": {
+      "id": "river_sink",
+      "kind": "second_level_graph"
+    }
+  }
+}

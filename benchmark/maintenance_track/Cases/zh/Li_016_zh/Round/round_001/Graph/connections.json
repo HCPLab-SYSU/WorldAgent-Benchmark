@@ -1,0 +1,555 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "qingxu_graph",
+  "connections": {
+    "s01": {
+      "id": "s01",
+      "a_id": "sect_gate",
+      "b_id": "gate_steps",
+      "form": "path",
+      "name": "山门阶路",
+      "description": "邻格石阶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s02": {
+      "id": "s02",
+      "a_id": "gate_steps",
+      "b_id": "root_stone_platform",
+      "form": "path",
+      "name": "测灵台阶",
+      "description": "邻格石阶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s03": {
+      "id": "s03",
+      "a_id": "gate_steps",
+      "b_id": "forecourt",
+      "form": "path",
+      "name": "门庭岔路",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s04": {
+      "id": "s04",
+      "a_id": "forecourt",
+      "b_id": "inner_affairs_hall",
+      "form": "path",
+      "name": "主堂入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s05": {
+      "id": "s05",
+      "a_id": "inner_affairs_hall",
+      "b_id": "root_stone_platform",
+      "form": "path",
+      "name": "主堂北门",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s06": {
+      "id": "s06",
+      "a_id": "root_stone_platform",
+      "b_id": "scripture_pavilion",
+      "form": "path",
+      "name": "藏经阁前路",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s07": {
+      "id": "s07",
+      "a_id": "inner_affairs_hall",
+      "b_id": "sect_store",
+      "form": "path",
+      "name": "宗门库门",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s08": {
+      "id": "s08",
+      "a_id": "sect_store",
+      "b_id": "scripture_pavilion",
+      "form": "path",
+      "name": "经阁侧门",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s09": {
+      "id": "s09",
+      "a_id": "sect_store",
+      "b_id": "east_court",
+      "form": "path",
+      "name": "东院西段",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s10": {
+      "id": "s10",
+      "a_id": "scripture_pavilion",
+      "b_id": "quiet_path",
+      "form": "path",
+      "name": "静室支路入口",
+      "description": "邻格山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s11": {
+      "id": "s11",
+      "a_id": "quiet_path",
+      "b_id": "quiet_porch",
+      "form": "path",
+      "name": "静室支路后段",
+      "description": "邻格山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s12": {
+      "id": "s12",
+      "a_id": "quiet_porch",
+      "b_id": "cave_dwelling",
+      "form": "path",
+      "name": "静室门",
+      "description": "邻格门道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s13": {
+      "id": "s13",
+      "a_id": "east_court",
+      "b_id": "quiet_path",
+      "form": "path",
+      "name": "东院静室岔路",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s14": {
+      "id": "s14",
+      "a_id": "quiet_path",
+      "b_id": "rest_garden",
+      "form": "path",
+      "name": "松庭支路",
+      "description": "邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s15": {
+      "id": "s15",
+      "a_id": "rest_garden",
+      "b_id": "well_corner",
+      "form": "path",
+      "name": "井台支路",
+      "description": "邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s16": {
+      "id": "s16",
+      "a_id": "inner_affairs_hall",
+      "b_id": "south_walk",
+      "form": "path",
+      "name": "南廊入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s17": {
+      "id": "s17",
+      "a_id": "south_walk",
+      "b_id": "garden_entry",
+      "form": "path",
+      "name": "药圃前道",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s18": {
+      "id": "s18",
+      "a_id": "garden_entry",
+      "b_id": "herb_garden",
+      "form": "path",
+      "name": "管事院入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s19": {
+      "id": "s19",
+      "a_id": "herb_garden",
+      "b_id": "sun_path",
+      "form": "path",
+      "name": "阳坡支路前段",
+      "description": "邻格坡道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s20": {
+      "id": "s20",
+      "a_id": "sun_path",
+      "b_id": "sunny_slope",
+      "form": "path",
+      "name": "阳坡支路后段",
+      "description": "邻格坡道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s21": {
+      "id": "s21",
+      "a_id": "sunny_slope",
+      "b_id": "valley_bridge",
+      "form": "path",
+      "name": "阳坡下谷道",
+      "description": "邻格坡道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s22": {
+      "id": "s22",
+      "a_id": "herb_garden",
+      "b_id": "valley_bridge",
+      "form": "path",
+      "name": "阴谷小桥西端",
+      "description": "邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s23": {
+      "id": "s23",
+      "a_id": "valley_bridge",
+      "b_id": "shaded_valley",
+      "form": "path",
+      "name": "阴谷小桥东端",
+      "description": "邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s24": {
+      "id": "s24",
+      "a_id": "east_court",
+      "b_id": "alchemy_room",
+      "form": "path",
+      "name": "丹房院门",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s25": {
+      "id": "s25",
+      "a_id": "alchemy_room",
+      "b_id": "valley_bridge",
+      "form": "path",
+      "name": "丹房药圃小径",
+      "description": "邻格步道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s26": {
+      "id": "s26",
+      "a_id": "south_walk",
+      "b_id": "manual_corridor",
+      "form": "path",
+      "name": "功法阁前廊北段",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s27": {
+      "id": "s27",
+      "a_id": "manual_corridor",
+      "b_id": "manual_vault",
+      "form": "path",
+      "name": "功法阁入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s28": {
+      "id": "s28",
+      "a_id": "manual_vault",
+      "b_id": "martial_approach",
+      "form": "path",
+      "name": "演武院前道入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s29": {
+      "id": "s29",
+      "a_id": "martial_approach",
+      "b_id": "martial_ground",
+      "form": "path",
+      "name": "演武场入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s30": {
+      "id": "s30",
+      "a_id": "martial_ground",
+      "b_id": "rear_steps",
+      "form": "path",
+      "name": "后山石阶前段",
+      "description": "邻格石阶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s31": {
+      "id": "s31",
+      "a_id": "rear_steps",
+      "b_id": "rear_mountain_gate",
+      "form": "path",
+      "name": "后山石阶后段",
+      "description": "邻格石阶",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s32": {
+      "id": "s32",
+      "a_id": "rear_mountain_gate",
+      "b_id": "pine_path",
+      "form": "path",
+      "name": "松林山径入口",
+      "description": "邻格山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s33": {
+      "id": "s33",
+      "a_id": "pine_path",
+      "b_id": "rock_turn",
+      "form": "path",
+      "name": "松林至岩弯",
+      "description": "邻格山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s34": {
+      "id": "s34",
+      "a_id": "rock_turn",
+      "b_id": "spirit_mine_mouth",
+      "form": "path",
+      "name": "洞外前径",
+      "description": "邻格山路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "mine_entry": {
+      "id": "mine_entry",
+      "a_id": "spirit_mine_mouth",
+      "b_id": "mine_threshold",
+      "form": "path",
+      "name": "矿洞唯一门道",
+      "description": "初受门体与石障封锁，破障后开门才可通行",
+      "tags": [
+        "gated"
+      ],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "s35": {
+      "id": "s35",
+      "a_id": "mine_threshold",
+      "b_id": "ore_passage",
+      "form": "path",
+      "name": "矿道前段",
+      "description": "邻格内道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s36": {
+      "id": "s36",
+      "a_id": "ore_passage",
+      "b_id": "east_ore_wall",
+      "form": "path",
+      "name": "东壁采区入口",
+      "description": "邻格内道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s37": {
+      "id": "s37",
+      "a_id": "east_ore_wall",
+      "b_id": "mine_bend",
+      "form": "path",
+      "name": "深处弯道前段",
+      "description": "邻格内道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s38": {
+      "id": "s38",
+      "a_id": "mine_bend",
+      "b_id": "mine_chamber",
+      "form": "path",
+      "name": "深处弯道后段",
+      "description": "邻格内道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s39": {
+      "id": "s39",
+      "a_id": "mine_threshold",
+      "b_id": "guard_niche",
+      "form": "path",
+      "name": "避让龛支路",
+      "description": "邻格短支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s40": {
+      "id": "s40",
+      "a_id": "forecourt",
+      "b_id": "true_approach",
+      "form": "path",
+      "name": "真传院前路",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "s41": {
+      "id": "s41",
+      "a_id": "true_approach",
+      "b_id": "true_hall",
+      "form": "path",
+      "name": "真传堂入口",
+      "description": "邻格院路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

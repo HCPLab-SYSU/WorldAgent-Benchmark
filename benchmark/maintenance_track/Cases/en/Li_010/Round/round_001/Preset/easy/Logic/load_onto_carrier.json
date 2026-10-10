@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "load cargo onto the carrier draft animal and deliver it into its holding; one trigger records only one holder delivery",
+  "id": "load_onto_carrier",
+  "kind": "logic",
+  "name": "load onto the carrier and deliver",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "carrier": {
+      "description": "carrier provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "goods": {
+      "description": "goods provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$goods",
+    "target_kind": "item",
+    "value": {
+      "id": "$carrier",
+      "kind": "item"
+    }
+  }
+}

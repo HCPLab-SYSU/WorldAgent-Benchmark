@@ -1,0 +1,21 @@
+{
+  "description": "指挥塔决定次日一早派工程兵清理废墟、回收未引爆装置与残留文件；本触发是命令，不是实际清理或回收；实际把本次内容写入记录。",
+  "id": "order_next_day_recovery",
+  "kind": "logic",
+  "name": "下达次日清理回收令",
+  "trigger_inputs": {
+    "staff": {
+      "description": "代表指挥塔下令的参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "recovery_order",
+    "target_kind": "item",
+    "value": "次日一早派工程兵清理废墟，回收未引爆装置与残留文件"
+  },
+  "asset_path": null
+}

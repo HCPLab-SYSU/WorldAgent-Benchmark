@@ -1,0 +1,21 @@
+{
+  "description": "搜索队在农业站爆炸废墟找到带整合运动标记的未引爆装置，确认其仍未引爆；发现不等于已经回收",
+  "id": "find_marked_uxo",
+  "kind": "logic",
+  "name": "发现整合标记未爆装置",
+  "trigger_inputs": {
+    "actor": {
+      "description": "现场搜索队",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "uxo_device",
+    "target_kind": "item",
+    "value": "unexploded_found_reunion_mark"
+  },
+  "asset_path": null
+}

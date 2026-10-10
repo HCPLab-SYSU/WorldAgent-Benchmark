@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ridge.json",
+  "description": "Dune Crest's real spatial cell",
+  "id": "dune_crest",
+  "kind": "graph",
+  "name": "Dune Crest",
+  "parent_id": "dune_belt",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ridge",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "description": "Initially blank classification case board that records the inference boundary, correction approval and handover",
+  "holder": {
+    "id": "reception",
+    "kind": "second_level_graph"
+  },
+  "id": "board",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Case board",
+  "properties": {},
+  "state": {
+    "approved": false,
+    "colour": null,
+    "comparison": null,
+    "compartment": null,
+    "completed": false,
+    "content": null,
+    "finding": null,
+    "inference": null,
+    "known_kind": null,
+    "pattern": null,
+    "seal_checked": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

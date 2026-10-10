@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/torch.json",
+  "description": "Fleet Torch Bundle; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "fleet",
+    "kind": "item"
+  },
+  "id": "fleet_torches",
+  "item_type_id": "cargo",
+  "kind": "item",
+  "name": "Fleet Torch Bundle",
+  "properties": {
+    "name": "Fleet Torch Bundle"
+  },
+  "state": {
+    "status": "Lit"
+  },
+  "type": "item_instance"
+}

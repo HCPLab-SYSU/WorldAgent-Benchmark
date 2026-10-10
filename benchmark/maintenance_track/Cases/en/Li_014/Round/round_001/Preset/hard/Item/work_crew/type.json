@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Sand-Sea Water Supply Line work_crew entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy_team"
+    ],
+    "mode": "required"
+  },
+  "id": "work_crew",
+  "kind": "item",
+  "name": "work_crew",
+  "properties": {
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "task": {
+      "description": "task's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "phase's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "ready's real state or fixed property",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "loading clearing storing scrap rails, separate from the work siding",
+  "id": "scrap_bay",
+  "kind": "graph",
+  "name": "Scrap Rail Storage Yard",
+  "parent_id": "yard",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

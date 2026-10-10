@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cargo",
+  "name": "维修物资",
+  "description": "可以领取、携带、交付与安装的实体备件",
+  "asset_path": "Assets/objects/Ark/relay_station_component.json",
+  "properties": {},
+  "state": {
+    "released": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "库存已放行"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "antenna"
+    ]
+  }
+}

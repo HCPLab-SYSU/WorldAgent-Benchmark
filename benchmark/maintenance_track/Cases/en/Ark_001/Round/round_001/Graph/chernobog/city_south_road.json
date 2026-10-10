@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "A ring road south of the hospital; characters are not required to take this route.",
+  "id": "city_south_road",
+  "kind": "graph",
+  "name": "Southern ring road",
+  "parent_id": "chernobog",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

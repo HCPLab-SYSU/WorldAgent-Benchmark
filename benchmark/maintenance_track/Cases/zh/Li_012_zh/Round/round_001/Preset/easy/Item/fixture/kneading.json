@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "kneading",
+  "item_type_id": "fixture",
+  "name": "和面工序实体",
+  "description": "和面工序实体；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "和面工序实体"
+  },
+  "state": {
+    "phase": "idle",
+    "capacity": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "kitchen"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

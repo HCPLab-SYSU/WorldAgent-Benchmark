@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "inquiry_door",
+  "item_type_id": "device",
+  "name": "问询室隔声门",
+  "description": "固定在取证区的两口联动隔声门组；state.setting 为 open 时两口恢复通行及外界视线，closed 时两口均隔声且不可通行；不得移走门组来绕过关闭状态",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "purpose": "保持本组独立取证期间的隔声状态；统一控制道路：buffer_desk、desk_interior_hall"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "open",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

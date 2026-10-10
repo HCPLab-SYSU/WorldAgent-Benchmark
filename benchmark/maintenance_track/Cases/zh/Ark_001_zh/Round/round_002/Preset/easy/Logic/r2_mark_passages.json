@@ -1,0 +1,26 @@
+{
+  "description": "陈在龙门地图上实际标注北入口、东码头和地下管道三处通道；本次只做标注，不自动发布或执行三条部署令。",
+  "id": "r2_mark_passages",
+  "kind": "logic",
+  "name": "标注龙门三通道",
+  "trigger_inputs": {
+    "chen": {
+      "description": "陈督察",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "三通道地图",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$map",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

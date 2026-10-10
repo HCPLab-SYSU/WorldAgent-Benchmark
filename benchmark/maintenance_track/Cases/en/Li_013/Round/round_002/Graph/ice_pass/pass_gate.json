@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "pass gate; a real cell in this bounded region",
+  "id": "pass_gate",
+  "kind": "graph",
+  "name": "pass gate",
+  "parent_id": "ice_pass",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

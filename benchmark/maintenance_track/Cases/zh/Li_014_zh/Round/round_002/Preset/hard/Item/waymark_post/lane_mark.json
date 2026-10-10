@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lane_mark",
+  "item_type_id": "waymark_post",
+  "name": "夜行一段路标",
+  "description": "夜行一段路标；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "夜行一段路标"
+  },
+  "state": {
+    "phase": "unset",
+    "owner": "caravan"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "night_lane_a"
+  }
+}

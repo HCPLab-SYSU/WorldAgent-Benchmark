@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "show_box",
+  "item_type_id": "container",
+  "name": "台上星钉空箱",
+  "description": "演出取消时已打开的红色箱体，空腔，无暗袋；尚未做本次调查检查",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": "红色正面，底部星形铆钉"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "open"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upper"
+  }
+}

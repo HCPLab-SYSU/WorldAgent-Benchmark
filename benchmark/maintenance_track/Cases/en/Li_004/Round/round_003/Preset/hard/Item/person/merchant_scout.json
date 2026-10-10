@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Caravan Pathfinder; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "upstream_outer",
+    "kind": "second_level_graph"
+  },
+  "id": "merchant_scout",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Caravan Pathfinder",
+  "properties": {
+    "name": "Caravan Pathfinder",
+    "role": "Caravan Pathfinder"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

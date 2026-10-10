@@ -1,0 +1,207 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "aerial": {
+          "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+          "availability_id": "A009",
+          "description": "Failed Relay Aerial"
+        },
+        "capacitor": {
+          "asset_path": "Assets/objects/Ark/relay_station_component.json",
+          "availability_id": "A013",
+          "description": "Replacement Capacitor"
+        },
+        "courier": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A019",
+          "description": "Courier Stack"
+        },
+        "east_meter": {
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+          "availability_id": "A010",
+          "description": "East Grounding Meter"
+        },
+        "east_worker": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A015",
+          "description": "East Operator Gravel"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A014",
+          "description": "Engineer Reed"
+        },
+        "keeper": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A018",
+          "description": "Warehouse Keeper Haze"
+        },
+        "ledger": {
+          "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+          "availability_id": "A012",
+          "description": "Station Ledger"
+        },
+        "signal_worker": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A017",
+          "description": "Radio Operator String"
+        },
+        "type_antenna": {
+          "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+          "availability_id": "A021",
+          "description": "Communication aerial type that can be diagnosed, isolated, grounded, powered and aligned separately"
+        },
+        "type_cargo": {
+          "asset_path": "Assets/objects/Ark/relay_station_component.json",
+          "availability_id": "A024",
+          "description": "Repair-supply type that personnel can carry, collect, hand over and install"
+        },
+        "type_ledger": {
+          "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+          "availability_id": "A023",
+          "description": "Ledger type that stores different station facts"
+        },
+        "type_meter": {
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+          "availability_id": "A022",
+          "description": "Meter type that can each store its own measurement"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A020",
+          "description": "Neutral appearance for the station-staff type; individual personnel appearance is overridden by the Item-A appearance"
+        },
+        "west_meter": {
+          "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+          "availability_id": "A011",
+          "description": "West Grounding Meter"
+        },
+        "west_worker": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A016",
+          "description": "West Operator Moon"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "east_switch": {
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+          "availability_id": "A034",
+          "description": "East Switch"
+        },
+        "pulse": {
+          "asset_path": "Assets/objects/Ark/relay_station_reception.json",
+          "availability_id": "A036",
+          "description": "Local Pulse Record"
+        },
+        "test_battery": {
+          "asset_path": "Assets/objects/Ark/relay_station_test_battery.json",
+          "availability_id": "A033",
+          "description": "Test Battery"
+        },
+        "type_document": {
+          "asset_path": "Assets/objects/Ark/relay_station_document.json",
+          "availability_id": "A039",
+          "description": "Communication-record type that can retain body-text, sealing, sending, verification and archiving facts"
+        },
+        "type_power_unit": {
+          "asset_path": "Assets/objects/Ark/relay_station_power_device.json",
+          "availability_id": "A037",
+          "description": "Power or cooling device type with working-phase, isolation and main-supply flags, each flag independent"
+        },
+        "type_switch": {
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+          "availability_id": "A038",
+          "description": "Power switch type with an independent connected state"
+        },
+        "west_switch": {
+          "asset_path": "Assets/objects/Ark/relay_station_switch.json",
+          "availability_id": "A035",
+          "description": "West Switch"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "east_beacon": {
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+          "availability_id": "A049",
+          "description": "East Beacon"
+        },
+        "radiator": {
+          "asset_path": "Assets/objects/Ark/relay_station_cooling.json",
+          "availability_id": "A051",
+          "description": "Radiator"
+        },
+        "request": {
+          "asset_path": "Assets/objects/Ark/relay_station_reception.json",
+          "availability_id": "A052",
+          "description": "Northern Convoy Request Record"
+        },
+        "sealed_order": {
+          "asset_path": "Assets/objects/Ark/relay_station_order.json",
+          "availability_id": "A048",
+          "description": "This round's original sealed order"
+        },
+        "type_beacon": {
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+          "availability_id": "A053",
+          "description": "Beacon type that can each be tuned and finally checked"
+        },
+        "west_beacon": {
+          "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+          "availability_id": "A050",
+          "description": "West Beacon"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "east_reserve": {
+          "asset_path": "Assets/objects/Ark/relay_station_reserve.json",
+          "availability_id": "A063",
+          "description": "East Reserve Battery"
+        },
+        "fresh_receipt": {
+          "asset_path": "Assets/objects/Ark/relay_station_receipt.json",
+          "availability_id": "A062",
+          "description": "This round's new receipt"
+        },
+        "old_receipt": {
+          "asset_path": "Assets/objects/Ark/relay_station_old_receipt.json",
+          "availability_id": "A061",
+          "description": "Previous Shipment Old Receipt"
+        },
+        "west_reserve": {
+          "asset_path": "Assets/objects/Ark/relay_station_reserve.json",
+          "availability_id": "A064",
+          "description": "West Reserve Battery"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "main_power": {
+          "asset_path": "Assets/objects/Ark/relay_station_main_power.json",
+          "availability_id": "A070",
+          "description": "Official Main Power"
+        },
+        "temporary_feeder": {
+          "asset_path": "Assets/objects/Ark/relay_station_feeder.json",
+          "availability_id": "A069",
+          "description": "Temporary Feeder"
+        },
+        "unused_joint": {
+          "asset_path": "Assets/objects/Ark/relay_station_component.json",
+          "availability_id": "A071",
+          "description": "Unused Spare Joint"
+        }
+      }
+    }
+  },
+  "title": "Sandsea Echo Station"
+}

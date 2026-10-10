@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A filter ends this round's air exchange and returns to standby.",
+  "id": "finish_filtering",
+  "kind": "logic",
+  "name": "Finish Filtering",
+  "trigger_inputs": {
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "idle"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "material_batch",
+  "name": "实体材料批次",
+  "description": "具有独立位置和实际数量的渣土/领用批次",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "类别"
+    }
+  },
+  "state": {
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本批次当前实际数量"
+    },
+    "unit": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "计量单位"
+    }
+  }
+}

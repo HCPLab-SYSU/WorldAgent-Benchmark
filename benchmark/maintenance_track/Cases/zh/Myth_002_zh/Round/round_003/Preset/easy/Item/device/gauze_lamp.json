@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gauze_lamp",
+  "item_type_id": "device",
+  "name": "纱幕灯",
+  "description": "照亮纱幕时会遮蔽正面观察者对下层后沿的视线；初始关闭，不自动点亮",
+  "asset_path": "Assets/objects/Myth/lamp.json",
+  "properties": {
+    "purpose": "持续照亮前纱幕"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "gauze",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upper"
+  }
+}

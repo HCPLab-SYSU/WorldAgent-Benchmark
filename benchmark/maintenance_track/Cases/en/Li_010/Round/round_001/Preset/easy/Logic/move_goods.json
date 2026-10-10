@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "change the position of cargo or a draft animal to the target cell specified this time; one trigger records only one holder state transition",
+  "id": "move_goods",
+  "kind": "logic",
+  "name": "move cargo or a draft animal once",
+  "trigger_inputs": {
+    "destination": {
+      "description": "destination provided at trigger time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "mover provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

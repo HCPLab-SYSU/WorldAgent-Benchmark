@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The Doctor actually receives the notice of the farm station explosion, the unexploded device, and the emergency meeting's assessment and orders; actually write this content into the record.",
+  "id": "receive_tower_dispatch",
+  "kind": "logic",
+  "name": "The Doctor receives the control tower's early-morning notice",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "Recipient of the notice",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_dispatch",
+    "target_kind": "item",
+    "value": "The Doctor receives the notice of the farm station explosion, the Reunion-marked unexploded device, the evidence-destruction assessment, and the clearing and alert order"
+  }
+}

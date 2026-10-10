@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write",
+  "name": "撰写实物文书",
+  "description": "作者与实物文书同地，写入一项文字，不移动或装载文书。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一字段的实际新值"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在公开工作岗位实际到位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

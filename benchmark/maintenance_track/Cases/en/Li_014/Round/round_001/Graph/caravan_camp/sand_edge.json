@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/sand.json",
+  "description": "Sand Edge's real spatial cell",
+  "id": "sand_edge",
+  "kind": "graph",
+  "name": "Sand Edge",
+  "parent_id": "caravan_camp",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sand",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Stores repair spares and connects to the loading apron and the storehouse rear road",
+  "id": "store",
+  "kind": "graph",
+  "name": "Storehouse",
+  "parent_id": "relay_yard",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

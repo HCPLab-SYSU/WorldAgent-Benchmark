@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading",
+  "parent_id": "yard",
+  "name": "装卸线",
+  "description": "西道岔另一岔向的装卸钢轨，不通向避风台",
+  "q": 2,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "yard_corner",
+  "parent_id": "refuge",
+  "name": "东侧站坪",
+  "description": "末端轨旁的人员集散空地",
+  "q": 2,
+  "r": 0,
+  "terrain": "plaza",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

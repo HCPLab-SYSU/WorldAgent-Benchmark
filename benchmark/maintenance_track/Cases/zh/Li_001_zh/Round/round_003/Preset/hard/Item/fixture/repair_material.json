@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的抢修物料",
+  "holder": {
+    "id": "lane_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_material",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "抢修物料",
+  "properties": {
+    "category": "fixture",
+    "name": "抢修物料"
+  },
+  "state": {
+    "status": "未到场"
+  },
+  "type": "item_instance"
+}

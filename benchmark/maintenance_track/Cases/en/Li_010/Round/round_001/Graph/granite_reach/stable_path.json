@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "road branching from the station front toward the main hall and stable",
+  "id": "stable_path",
+  "kind": "graph",
+  "name": "Stable Path",
+  "parent_id": "granite_reach",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

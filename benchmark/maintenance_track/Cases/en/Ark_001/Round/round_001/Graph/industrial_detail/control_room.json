@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The actual control space corresponding to the emergency light, normal lighting, and no-response states.",
+  "id": "control_room",
+  "kind": "graph",
+  "name": "Central Control Room",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "control",
+  "type": "second_level_graph_meta"
+}

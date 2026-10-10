@@ -1,0 +1,267 @@
+{
+  "connections": {
+    "archive_hall__archive_loft": {
+      "a_id": "archive_hall",
+      "b_id": "archive_loft",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "archive_hall__archive_loft",
+      "name": "archive_hall to archive_loft",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "archive_steps__archive_hall": {
+      "a_id": "archive_steps",
+      "b_id": "archive_hall",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "archive_steps__archive_hall",
+      "name": "archive_steps to archive_hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "berth_row__return_wharf": {
+      "a_id": "berth_row",
+      "b_id": "return_wharf",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "berth_row__return_wharf",
+      "name": "berth_row to return_wharf",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "evidence_room__archive_steps": {
+      "a_id": "evidence_room",
+      "b_id": "archive_steps",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "evidence_room__archive_steps",
+      "name": "evidence_room to archive_steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "evidence_room__quay_justice_lane": {
+      "a_id": "evidence_room",
+      "b_id": "quay_justice_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "evidence_room__quay_justice_lane",
+      "name": "evidence_room to quay_justice_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "evidence_side__evidence_room": {
+      "a_id": "evidence_side",
+      "b_id": "evidence_room",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "evidence_side__evidence_room",
+      "name": "evidence_side to evidence_room",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ferry_slip__return_lane": {
+      "a_id": "ferry_slip",
+      "b_id": "return_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "ferry_slip__return_lane",
+      "name": "ferry_slip to return_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ferry_steps__ferry_slip": {
+      "a_id": "ferry_steps",
+      "b_id": "ferry_slip",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "ferry_steps__ferry_slip",
+      "name": "ferry_steps to ferry_slip",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gaol_gate__gaol_inner": {
+      "a_id": "gaol_gate",
+      "b_id": "gaol_inner",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "gaol_gate__gaol_inner",
+      "name": "gaol_gate to gaol_inner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "justice_entry__justice_lane": {
+      "a_id": "justice_entry",
+      "b_id": "justice_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "justice_entry__justice_lane",
+      "name": "justice_entry to justice_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "justice_lane__gaol_gate": {
+      "a_id": "justice_lane",
+      "b_id": "gaol_gate",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "justice_lane__gaol_gate",
+      "name": "justice_lane to gaol_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "merchant_house__evidence_side": {
+      "a_id": "merchant_house",
+      "b_id": "evidence_side",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "merchant_house__evidence_side",
+      "name": "merchant_house to evidence_side",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "merchant_lane1__merchant_lane2": {
+      "a_id": "merchant_lane1",
+      "b_id": "merchant_lane2",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "merchant_lane1__merchant_lane2",
+      "name": "merchant_lane1 to merchant_lane2",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "merchant_lane2__merchant_house": {
+      "a_id": "merchant_lane2",
+      "b_id": "merchant_house",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "merchant_lane2__merchant_house",
+      "name": "merchant_lane2 to merchant_house",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mud_flat__ferry_slip": {
+      "a_id": "mud_flat",
+      "b_id": "ferry_slip",
+      "description": "regional boundary road junction",
+      "form": "path",
+      "id": "mud_flat__ferry_slip",
+      "name": "mud_flat to ferry_slip",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mud_flat__shed_approach": {
+      "a_id": "mud_flat",
+      "b_id": "shed_approach",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "mud_flat__shed_approach",
+      "name": "mud_flat to shed_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "quay_justice_lane__ferry_steps": {
+      "a_id": "quay_justice_lane",
+      "b_id": "ferry_steps",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "quay_justice_lane__ferry_steps",
+      "name": "quay_justice_lane to ferry_steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_lane__return_wharf": {
+      "a_id": "return_lane",
+      "b_id": "return_wharf",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "return_lane__return_wharf",
+      "name": "return_lane to return_wharf",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_wharf__merchant_lane1": {
+      "a_id": "return_wharf",
+      "b_id": "merchant_lane1",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "return_wharf__merchant_lane1",
+      "name": "return_wharf to merchant_lane1",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "shed_approach__hidden_shed": {
+      "a_id": "shed_approach",
+      "b_id": "hidden_shed",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "shed_approach__hidden_shed",
+      "name": "shed_approach to hidden_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "tide_wharf_graph",
+  "type": "graph_connections"
+}

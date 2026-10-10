@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "办公区旁的工具间，不预置可取得的工具对象。",
+  "id": "west_logistics_store",
+  "kind": "graph",
+  "name": "货场工具间",
+  "parent_id": "west_gate_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

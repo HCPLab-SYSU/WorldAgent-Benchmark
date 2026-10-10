@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "受伯爵之邀勘查失窃案的侦探",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "detective",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "侦探",
+  "properties": {
+    "name": "侦探",
+    "role": "侦探"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

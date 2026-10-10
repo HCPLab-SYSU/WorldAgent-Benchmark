@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_wall",
+  "parent_id": "old_lane",
+  "name": "Old warehouse rear wall",
+  "description": "Solid perimeter wall; cannot form a back-door shortcut",
+  "q": 1,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

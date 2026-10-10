@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "waymark_post",
+  "name": "waymark_post",
+  "description": "沙海补水线 waymark_post 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "phase 的真实状态或固定属性"
+    },
+    "owner": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "owner 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "work_crew",
+      "person"
+    ]
+  }
+}

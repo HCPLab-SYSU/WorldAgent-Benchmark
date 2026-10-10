@@ -1,0 +1,12 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "tell_result",
+  "name": "当面告知已落实的结果",
+  "description": "一名人员向同场明确接收者实际告知一项已落实的结果或消息；不代替接收者的释放装置或结束看守，不产生持久写入。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际告知者"},
+    "recipients": {"value_type": "item_ref_list", "nullable": false, "description": "同场接收者"},
+    "message": {"value_type": "string", "nullable": false, "description": "实际告知的已落实结果"}
+  },
+  "write": null
+}

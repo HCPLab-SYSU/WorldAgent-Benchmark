@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Inner Wall-Ascent Stair; an actual plot in the limited map",
+  "id": "wall_stair",
+  "kind": "graph",
+  "name": "Inner Wall-Ascent Stair",
+  "parent_id": "siege_region",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "laish",
+  "item_type_id": "person",
+  "name": "莱什",
+  "description": "东机手，独立于帕恩",
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "properties": {
+    "purpose": "东机手，独立于帕恩"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "switch"
+  }
+}

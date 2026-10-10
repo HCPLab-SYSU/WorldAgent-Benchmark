@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "A stampede occurred at the east-side alley entrance; record the real injured states of the wounded at the plaza.",
+  "id": "stampede_injury",
+  "kind": "logic",
+  "name": "Injuries caused by the plaza stampede",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.injured",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  }
+}

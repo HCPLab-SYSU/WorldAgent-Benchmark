@@ -1,0 +1,21 @@
+{
+  "description": "军警在哨所询问室单独询问已经带到此处的货车司机；触发只记录询问行为，不能代替到达",
+  "id": "question_detained_driver",
+  "kind": "logic",
+  "name": "单独询问司机",
+  "trigger_inputs": {
+    "driver": {
+      "description": "被询问的货车司机",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "询问军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

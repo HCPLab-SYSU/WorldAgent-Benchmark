@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "left_scale",
+  "item_type_id": "device",
+  "name": "左秤",
+  "description": "已归零的独立称量器材",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "purpose": "左侧独立实测公斤数"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "zeroed",
+    "test_record": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

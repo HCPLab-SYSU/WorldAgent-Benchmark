@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A filter starts independent air exchange.",
+  "id": "start_filtering",
+  "kind": "logic",
+  "name": "Start Filtering",
+  "trigger_inputs": {
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "filtering"
+  }
+}

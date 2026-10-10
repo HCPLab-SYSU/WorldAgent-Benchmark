@@ -1,0 +1,280 @@
+{
+  "connections": {
+    "crest_lane_dune_crest": {
+      "a_id": "crest_lane",
+      "b_id": "dune_crest",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "crest_lane_dune_crest",
+      "name": "crest_lane to dune_crest",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dune_crest_lookout_ruin": {
+      "a_id": "dune_crest",
+      "b_id": "lookout_ruin",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "dune_crest_lookout_ruin",
+      "name": "dune_crest to lookout_ruin",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dune_entry_lane_noon_rest": {
+      "a_id": "dune_entry_lane",
+      "b_id": "noon_rest",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "dune_entry_lane_noon_rest",
+      "name": "dune_entry_lane to noon_rest",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dune_gate_dune_entry_lane": {
+      "a_id": "dune_gate",
+      "b_id": "dune_entry_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "dune_gate_dune_entry_lane",
+      "name": "dune_gate to dune_entry_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dune_gate_star_path": {
+      "a_id": "dune_gate",
+      "b_id": "star_path",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "dune_gate_star_path",
+      "name": "dune_gate to star_path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dune_south_south_link": {
+      "a_id": "dune_south",
+      "b_id": "south_link",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "dune_south_south_link",
+      "name": "dune_south to south_link",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "marker_first_dune_gate": {
+      "a_id": "marker_first",
+      "b_id": "dune_gate",
+      "description": "The only cross-region boundary joint between the camp outer edge and Dune Gate; first reach the first-marker ground, never jump from the camp interior into the deep dune",
+      "form": "road",
+      "id": "marker_first_dune_gate",
+      "name": "marker_first to dune_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_approach_crest_lane": {
+      "a_id": "night_approach",
+      "b_id": "crest_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_approach_crest_lane",
+      "name": "night_approach to crest_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_approach_night_lane_a": {
+      "a_id": "night_approach",
+      "b_id": "night_lane_a",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_approach_night_lane_a",
+      "name": "night_approach to night_lane_a",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_lane_a_night_mid": {
+      "a_id": "night_lane_a",
+      "b_id": "night_mid",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_lane_a_night_mid",
+      "name": "night_lane_a to night_mid",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_lane_a_ruin_lane": {
+      "a_id": "night_lane_a",
+      "b_id": "ruin_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_lane_a_ruin_lane",
+      "name": "night_lane_a to ruin_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_lane_b_camel_lane": {
+      "a_id": "night_lane_b",
+      "b_id": "camel_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_lane_b_camel_lane",
+      "name": "night_lane_b to camel_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_lane_b_tank_lane": {
+      "a_id": "night_lane_b",
+      "b_id": "tank_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_lane_b_tank_lane",
+      "name": "night_lane_b to tank_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "night_mid_night_lane_b": {
+      "a_id": "night_mid",
+      "b_id": "night_lane_b",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "night_mid_night_lane_b",
+      "name": "night_mid to night_lane_b",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "noon_rest_night_approach": {
+      "a_id": "noon_rest",
+      "b_id": "night_approach",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "noon_rest_night_approach",
+      "name": "noon_rest to night_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "noon_rest_south_lane": {
+      "a_id": "noon_rest",
+      "b_id": "south_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "noon_rest_south_lane",
+      "name": "noon_rest to south_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_lane_lookout_ruin": {
+      "a_id": "ruin_lane",
+      "b_id": "lookout_ruin",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "ruin_lane_lookout_ruin",
+      "name": "ruin_lane to lookout_ruin",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_lane_dune_south": {
+      "a_id": "south_lane",
+      "b_id": "dune_south",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "south_lane_dune_south",
+      "name": "south_lane to dune_south",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_link_tank_yi": {
+      "a_id": "south_link",
+      "b_id": "tank_yi",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "south_link_tank_yi",
+      "name": "south_link to tank_yi",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "star_path_star_flat": {
+      "a_id": "star_path",
+      "b_id": "star_flat",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "star_path_star_flat",
+      "name": "star_path to star_flat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tank_lane_tank_yi": {
+      "a_id": "tank_lane",
+      "b_id": "tank_yi",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "tank_lane_tank_yi",
+      "name": "tank_lane to tank_yi",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "dune_caravan_graph",
+  "type": "graph_connections"
+}

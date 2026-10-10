@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The corridor behind the routine observation area, distinguished from the old warehouse isolation area activated later.",
+  "id": "lg_observation_corridor",
+  "kind": "graph",
+  "name": "Routine observation rear corridor",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

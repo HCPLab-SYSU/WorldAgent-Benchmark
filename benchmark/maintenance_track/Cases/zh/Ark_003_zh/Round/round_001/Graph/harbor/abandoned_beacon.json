@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "abandoned_beacon",
+  "parent_id": "harbor",
+  "name": "废弃海标礁",
+  "description": "海标基座封闭，不能靠泊或步行",
+  "q": 4,
+  "r": -3,
+  "terrain": "tower",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

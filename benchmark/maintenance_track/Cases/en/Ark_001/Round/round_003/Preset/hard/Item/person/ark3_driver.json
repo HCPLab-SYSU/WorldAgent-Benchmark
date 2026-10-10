@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Characters whose actions can be performed in this round; the initial position is only a preset implementation starting point and does not imply subsequent actions have already occurred in Input",
+  "holder": {
+    "id": "smuggler_truck",
+    "kind": "item"
+  },
+  "id": "ark3_driver",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Detouring truck driver",
+  "properties": {
+    "name": "Detouring truck driver",
+    "role": "Driving a truck hiding six unregistered Infected"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

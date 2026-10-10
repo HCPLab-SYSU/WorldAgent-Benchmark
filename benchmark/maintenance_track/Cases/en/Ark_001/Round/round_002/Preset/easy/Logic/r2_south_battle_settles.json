@@ -1,0 +1,17 @@
+{
+  "asset_path": null,
+  "description": "By the end of the morning, the fighting on the south side of the slum has largely subsided overall; mark that battlefield tile as having subsided in battle, a world outcome of different scope from a single sniper position ceasing fire.",
+  "id": "r2_south_battle_settles",
+  "kind": "logic",
+  "name": "Fighting at the south alley entrance largely subsided",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "ruin_block",
+    "target_kind": "second_level_graph",
+    "value": [
+      "battle_subsided"
+    ]
+  }
+}

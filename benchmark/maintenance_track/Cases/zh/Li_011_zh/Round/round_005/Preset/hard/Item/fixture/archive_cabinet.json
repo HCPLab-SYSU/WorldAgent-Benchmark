@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "archive_cabinet",
+  "item_type_id": "fixture",
+  "name": "归档柜",
+  "description": "归档柜",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "ledger_room"
+  },
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "归档柜",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "silencer seat at the vent bore opening",
+  "holder": {
+    "id": "vent_silencer",
+    "kind": "second_level_graph"
+  },
+  "id": "silencer_seat",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Silencer Seat",
+  "properties": {
+    "category": "fixture",
+    "name": "Silencer Seat"
+  },
+  "state": {
+    "status": "not installed"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The connecting alley between the school gate and the hospital's back door; R2 only makes the tripwire order explicit and does not preset the completion of the alert line.",
+  "id": "school_hospital_lane",
+  "kind": "graph",
+  "name": "School–hospital connecting alley",
+  "parent_id": "school_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

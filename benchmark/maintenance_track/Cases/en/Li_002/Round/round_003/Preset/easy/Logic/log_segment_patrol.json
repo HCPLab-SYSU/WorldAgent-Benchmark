@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the zoned patrol conclusion into the corresponding segment patrol entry; a single write to state.content",
+  "id": "log_segment_patrol",
+  "kind": "logic",
+  "name": "register zoned patrol",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "patrol": {
+      "description": "the patrol provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$patrol",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

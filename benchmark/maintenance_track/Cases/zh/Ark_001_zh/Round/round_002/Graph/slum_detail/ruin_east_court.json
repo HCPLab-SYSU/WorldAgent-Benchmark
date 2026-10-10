@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "危楼外侧既有的空院，不代表本轮炮击已发生。",
+  "id": "ruin_east_court",
+  "kind": "graph",
+  "name": "危楼东侧空院",
+  "parent_id": "slum_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the rescue team's entry in the team status; single-item write to state.status",
+  "id": "register_team_entry",
+  "kind": "logic",
+  "name": "register team entry",
+  "trigger_inputs": {
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "team": {
+      "description": "the team provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$team",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

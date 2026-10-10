@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的临时救治点",
+  "holder": {
+    "id": "clinic_point",
+    "kind": "second_level_graph"
+  },
+  "id": "clinic_point",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "临时救治点",
+  "properties": {
+    "category": "site",
+    "name": "临时救治点"
+  },
+  "state": {
+    "capacity": 6,
+    "counted_snapshot": 0
+  },
+  "type": "item_instance"
+}

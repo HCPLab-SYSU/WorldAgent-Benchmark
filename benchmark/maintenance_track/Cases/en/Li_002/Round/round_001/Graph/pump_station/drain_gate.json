@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "drain gate onshore operating platform",
+  "id": "drain_gate",
+  "kind": "graph",
+  "name": "drain gate",
+  "parent_id": "pump_station",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

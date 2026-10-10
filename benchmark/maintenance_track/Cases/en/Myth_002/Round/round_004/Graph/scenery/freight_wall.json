@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "prevents maintenance personnel from bypassing the recording convergence point into the storage area",
+  "id": "freight_wall",
+  "kind": "graph",
+  "name": "freight-lift side partition wall",
+  "parent_id": "scenery",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

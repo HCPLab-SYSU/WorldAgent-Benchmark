@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "年终已售砖批次，数量和位置独立于其他批次",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stock_yard"
+  },
+  "id": "sold_brick",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "年终已售砖批次",
+  "properties": {
+    "name": "年终已售砖批次"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

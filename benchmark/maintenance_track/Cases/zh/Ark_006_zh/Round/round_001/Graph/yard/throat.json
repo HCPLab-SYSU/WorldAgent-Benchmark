@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "throat",
+  "parent_id": "yard",
+  "name": "出站轨段",
+  "description": "西道岔避风岔向之后的钢轨，入口由主线闸门控制",
+  "q": 2,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

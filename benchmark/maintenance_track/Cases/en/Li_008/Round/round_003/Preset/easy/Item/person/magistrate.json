@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Case Approving Magistrate; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "court_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "magistrate",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Case Approving Magistrate",
+  "properties": {
+    "name": "Case Approving Magistrate"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

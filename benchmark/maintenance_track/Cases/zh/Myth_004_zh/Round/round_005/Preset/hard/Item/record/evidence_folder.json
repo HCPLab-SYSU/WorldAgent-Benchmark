@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_folder",
+  "item_type_id": "record",
+  "name": "原卡证据夹",
+  "description": "编目室备好的空证据夹，四袋位分别对应星月桥叶，尚未携入冷光室或封口",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "content": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "catalogue"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "a fixed two-opening linked soundproof door set in the evidence area; when state.setting is open both openings restore passage and outside sightlines, when closed both are soundproof and impassable; the door set must not be removed to bypass the closed state",
+  "holder": {
+    "id": "front",
+    "kind": "second_level_graph"
+  },
+  "id": "front_inquiry_door",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "soundproof entrance of the audience-side evidence area",
+  "properties": {
+    "purpose": "maintains soundproofing during this group's independent evidence collection; uniformly controls the roads: proscenium_front, front_exit"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "open",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

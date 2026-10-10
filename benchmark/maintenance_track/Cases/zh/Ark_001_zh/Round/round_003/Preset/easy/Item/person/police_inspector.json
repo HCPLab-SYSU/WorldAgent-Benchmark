@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "本轮可执行行动的人物；初始位置仅是预置实现起点，未代表 Input 中后续行动已经发生",
+  "holder": {
+    "id": "east_exit",
+    "kind": "second_level_graph"
+  },
+  "id": "police_inspector",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "军警现场勘查员",
+  "properties": {
+    "name": "军警现场勘查员",
+    "role": "协助爆炸勘查的军警"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

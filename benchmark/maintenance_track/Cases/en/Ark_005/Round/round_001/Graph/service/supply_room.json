@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Room south of the clean seed storehouse storing respirators",
+  "id": "supply_room",
+  "kind": "graph",
+  "name": "Supply Room",
+  "parent_id": "service",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

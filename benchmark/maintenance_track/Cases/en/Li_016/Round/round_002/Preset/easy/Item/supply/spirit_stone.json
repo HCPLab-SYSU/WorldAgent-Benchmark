@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "spirit stones used in the sect, counted by piece",
+  "holder": {
+    "id": "lin_han",
+    "kind": "item"
+  },
+  "id": "spirit_stone",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Spirit Stone",
+  "properties": {
+    "name": "Spirit Stone"
+  },
+  "state": {
+    "amount": 0,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,46 @@
+{
+  "asset_path": null,
+  "description": "桥面、东锚机与应急方案全部就绪后确认故事结局；单项写入 state.status",
+  "id": "certify_bridge_3",
+  "kind": "logic",
+  "name": "桥面、东锚机与应急方案全部就绪后确认故事结局",
+  "trigger_inputs": {
+    "anchor_a": {
+      "description": "触发时提供的 anchor_a",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "anchor_b": {
+      "description": "触发时提供的 anchor_b",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "bridge_outcome": {
+      "description": "触发时提供的 bridge_outcome",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "plan": {
+      "description": "触发时提供的 plan",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "town_outcome": {
+      "description": "触发时提供的 town_outcome",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$town_outcome",
+    "target_kind": "item",
+    "value": "story_complete"
+  }
+}

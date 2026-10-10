@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "desk_drawer",
+  "item_type_id": "fixture",
+  "name": "书桌抽屉",
+  "description": "书桌抽屉；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "书桌抽屉"
+  },
+  "state": {
+    "phase": "closed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "study"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

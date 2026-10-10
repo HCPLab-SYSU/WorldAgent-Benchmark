@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "记明拓本押金出入的册簿",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "manual_vault"
+  },
+  "id": "deposit_ledger",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "押金册",
+  "properties": {
+    "category": "押金册",
+    "name": "押金册"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

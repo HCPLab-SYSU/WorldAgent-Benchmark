@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "lighting bank for night emergency work",
+  "holder": {
+    "id": "levee_head",
+    "kind": "second_level_graph"
+  },
+  "id": "light_bank",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "light bank",
+  "properties": {
+    "category": "lighting",
+    "name": "light bank"
+  },
+  "state": {
+    "status": "not set up"
+  },
+  "type": "item_instance"
+}

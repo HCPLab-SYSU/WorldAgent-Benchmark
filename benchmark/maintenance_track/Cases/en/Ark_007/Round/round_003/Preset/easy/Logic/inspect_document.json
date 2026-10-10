@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Inspect a document and record the integrity conclusion; this only completes the direct result for that object and does not automatically complete other prerequisites or follow-up actions.",
+  "id": "inspect_document",
+  "kind": "logic",
+  "name": "Inspect a document and record the integrity conclusion",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "Conclusion obtained from inspecting the actual original",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.inspection",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Dry buffer in front of the transmission workshop entrance",
+  "id": "west_lobby",
+  "kind": "graph",
+  "name": "West Examination Lobby",
+  "parent_id": "court",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

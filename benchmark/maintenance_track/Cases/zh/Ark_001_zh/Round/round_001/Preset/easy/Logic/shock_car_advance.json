@@ -1,0 +1,24 @@
+{
+  "description": "整合冲击队从北门方向逐段前行，本次从北侧人行道邻接处驶到检查站与中央大道路口；此前路线须另有实际 holder 触发，不瞬移越过区块。",
+  "id": "shock_car_advance",
+  "kind": "logic",
+  "name": "冲击队卡车驶向路口",
+  "trigger_inputs": {
+    "car": {
+      "description": "实际移动的改装卡车",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$car",
+    "target_kind": "item",
+    "value": {
+      "id": "street_junction",
+      "kind": "second_level_graph"
+    }
+  },
+  "asset_path": null
+}

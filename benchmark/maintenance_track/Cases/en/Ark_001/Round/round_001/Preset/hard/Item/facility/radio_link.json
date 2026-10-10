@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "Encrypted communication status of both sides supported by the relay in the tower",
+  "holder": {
+    "id": "tower_relay",
+    "kind": "second_level_graph"
+  },
+  "id": "radio_link",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Military police and Rhodes Island liaison",
+  "properties": {
+    "name": "Military police and Rhodes Island liaison",
+    "purpose": "Encrypted communication status of both sides supported by the relay in the tower"
+  },
+  "state": {
+    "operational": true,
+    "status": "connected"
+  },
+  "type": "item_instance"
+}

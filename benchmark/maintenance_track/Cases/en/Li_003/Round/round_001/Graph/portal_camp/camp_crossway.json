@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "ordinary camp road linking the material shed and first-aid shed",
+  "id": "camp_crossway",
+  "kind": "graph",
+  "name": "Camp Crossway",
+  "parent_id": "portal_camp",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

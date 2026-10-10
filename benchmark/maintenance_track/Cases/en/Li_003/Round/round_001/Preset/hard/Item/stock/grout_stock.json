@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "grout shed ledger (intake quota 40 bags)",
+  "holder": {
+    "id": "grout_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "grout_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Grout Shed",
+  "properties": {
+    "category": "stock",
+    "name": "Grout Shed"
+  },
+  "state": {
+    "capacity": 40,
+    "note": "not registered",
+    "remaining": 40
+  },
+  "type": "item_instance"
+}

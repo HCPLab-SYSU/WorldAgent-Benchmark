@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "grain merchant's receiving purse; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "flourseller",
+    "kind": "item"
+  },
+  "id": "flour_receipts",
+  "item_type_id": "money",
+  "kind": "item",
+  "name": "grain merchant's receiving purse",
+  "properties": {
+    "name": "grain merchant's receiving purse"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "type": "item_instance"
+}

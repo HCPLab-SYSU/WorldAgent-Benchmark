@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "gathered charcoal increases only that batch amount at the source",
+  "id": "gather_charcoal",
+  "kind": "logic",
+  "name": "gather a batch of charcoal",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "stock provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

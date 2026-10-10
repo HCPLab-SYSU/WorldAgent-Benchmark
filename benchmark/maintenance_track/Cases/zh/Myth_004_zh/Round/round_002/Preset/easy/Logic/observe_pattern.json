@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_pattern",
+  "name": "观察稳定透射形态",
+  "description": "在对应透射架照明下隔密封窗实际观察一盒的树脂纹理，只取得该盒本次透射形态，不自动鉴定配方",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际操作者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际受检盒"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "对应透射架"
+    },
+    "pattern": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际看见的条纹或均匀形态"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$box",
+    "path": "state.pattern",
+    "value": "$pattern"
+  }
+}

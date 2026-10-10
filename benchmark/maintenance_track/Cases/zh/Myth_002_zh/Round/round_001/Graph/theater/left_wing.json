@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "left_wing",
+  "parent_id": "theater",
+  "name": "左侧翼",
+  "description": "上层台到侧台与幕布间的分流地",
+  "q": -1,
+  "r": 0,
+  "terrain": "stage",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/stage.json"
+}

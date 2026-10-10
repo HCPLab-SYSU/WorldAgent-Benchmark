@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The armored vehicle gunner actually adjusts the field of fire of the vehicle-mounted cannon, aiming at the rooftops of the two designated dilapidated buildings; this only records the aiming, without bombarding or stopping sniper fire.",
+  "id": "r2_aim_gun",
+  "kind": "logic",
+  "name": "Gunner adjusts field of fire on dilapidated buildings",
+  "trigger_inputs": {
+    "gun": {
+      "description": "The vehicle-mounted cannon actually adjusted",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "roofs": {
+      "description": "The dilapidated building rooftops actually aimed at this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.aimed_roofs",
+    "target_id": "$gun",
+    "target_kind": "item",
+    "value": "$roofs"
+  }
+}

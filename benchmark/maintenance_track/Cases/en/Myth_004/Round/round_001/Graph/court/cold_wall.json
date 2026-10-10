@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Boundary of a solid working wing not open to the outdoors",
+  "id": "cold_wall",
+  "kind": "graph",
+  "name": "Cold-Light Wing North Wall",
+  "parent_id": "court",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "surveillance point outside the window, where the people inside the den and the pocket watch are visible",
+  "id": "den_lane",
+  "kind": "graph",
+  "name": "Gambling-Den Back Alley",
+  "parent_id": "ashford_town",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "observation_point"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

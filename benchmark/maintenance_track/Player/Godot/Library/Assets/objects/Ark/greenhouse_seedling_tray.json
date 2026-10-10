@@ -1,0 +1,34 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/seedling_tray.png",
+  "tint": "#FFFFFF",
+  "priority": 48,
+  "state_overlays": [
+    {
+      "field": "phase",
+      "equals": "completed",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "germinating",
+      "icon": "Assets/icons/Ark/growing.svg"
+    },
+    {
+      "field": "planted",
+      "equals": true,
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "moist",
+      "equals": true,
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "moist",
+      "equals": false,
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

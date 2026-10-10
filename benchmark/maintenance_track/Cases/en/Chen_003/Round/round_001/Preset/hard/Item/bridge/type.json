@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Chen/bridge.json",
+  "description": "bridge entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "bridge",
+  "kind": "item",
+  "name": "bridge",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "assessment": {
+      "description": "current state of assessment ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "certified": {
+      "description": "current state of certified ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "closed": {
+      "description": "current state of closed ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stable": {
+      "description": "current state of stable ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "work_phase": {
+      "description": "current state of work_phase ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

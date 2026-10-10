@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "waterbed",
+  "parent_id": "court",
+  "name": "中庭蓄水花池",
+  "description": "分隔两侧道路，不能抄近道踏入",
+  "q": -2,
+  "r": 2,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

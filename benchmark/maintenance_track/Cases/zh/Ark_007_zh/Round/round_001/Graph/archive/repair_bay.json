@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "repair_bay",
+  "parent_id": "archive",
+  "name": "文献修复间",
+  "description": "档案楼日常修复文献的工作间，可供人员通行和停留",
+  "q": 2,
+  "r": -1,
+  "terrain": "interior",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

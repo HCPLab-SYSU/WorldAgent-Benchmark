@@ -1,0 +1,47 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "Squad Member",
+  "description": "A person with independent identity, health and record state",
+  "asset_path": "Assets/objects/Ark/relay_operator.json",
+  "properties": {
+    "duty": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "personnel duty"
+    }
+  },
+  "state": {
+    "health": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "current actual health condition"
+    },
+    "symptoms_record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "observed and recorded symptoms"
+    },
+    "diagnosis": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "quarantine conclusion"
+    },
+    "isolation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "isolation clearance status"
+    },
+    "treatment_source": {
+      "value_type": "item_ref",
+      "nullable": true,
+      "description": "medicine batch used to complete treatment this time"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

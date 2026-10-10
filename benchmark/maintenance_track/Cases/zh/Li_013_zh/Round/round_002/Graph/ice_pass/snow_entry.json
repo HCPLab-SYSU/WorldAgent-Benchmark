@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_entry",
+  "parent_id": "ice_pass",
+  "name": "跨谷雪径入口",
+  "description": "跨谷雪径入口；本有限区域中的真实地块",
+  "q": 0,
+  "r": 0,
+  "terrain": "snow_road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow_road.json"
+}

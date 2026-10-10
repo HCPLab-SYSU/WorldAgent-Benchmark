@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Junction where the side gate and the storehouse join the power rear road",
+  "id": "store_lane",
+  "kind": "graph",
+  "name": "Store Rear Junction",
+  "parent_id": "relay_yard",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

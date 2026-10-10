@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "A post-operative observation space next to the operating room, does not indicate that surgery has been completed.",
+  "id": "hospital_recovery",
+  "kind": "graph",
+  "name": "Post-Operative Observation Room",
+  "parent_id": "hospital_detail",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

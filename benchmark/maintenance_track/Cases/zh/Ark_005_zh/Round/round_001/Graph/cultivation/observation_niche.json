@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "observation_niche",
+  "parent_id": "cultivation",
+  "name": "隔墙观察间",
+  "description": "仅接北巡检廊，与西床隔墙相邻而不互通",
+  "q": 1,
+  "r": 1,
+  "terrain": "interior",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "The ground of the pump house on the north side of the water tower; does not add water supply fault events.",
+  "id": "slum_pump_court",
+  "kind": "graph",
+  "name": "Pump apron, north side of the water tower",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "Sealed vestibule passage between two cars",
+  "id": "link_workshop_dispatch",
+  "kind": "graph",
+  "name": "Workshop – dispatch vestibule",
+  "parent_id": "train",
+  "q": -19,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

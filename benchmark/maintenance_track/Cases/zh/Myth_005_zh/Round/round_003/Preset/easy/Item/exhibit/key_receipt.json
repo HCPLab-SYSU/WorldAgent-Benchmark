@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_receipt",
+  "item_type_id": "exhibit",
+  "name": "原钥匙收条",
+  "description": "服务间备件架原钥匙收条，乙当夜登记在闻舟名下",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "服务间备件架原钥匙收条，乙当夜登记在闻舟名下"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service_parts"
+  }
+}

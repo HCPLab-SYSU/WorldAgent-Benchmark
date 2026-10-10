@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "light_grid",
+  "parent_id": "machine_shop",
+  "name": "照明区",
+  "description": "照明检修开间与南侧步行廊入口",
+  "q": 0,
+  "r": 1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

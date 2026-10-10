@@ -1,0 +1,11 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "close_door",
+  "name": "关闭一扇询问室门",
+  "description": "人在对应 Connection 端点一侧实际关门，只关闭该门通行；不自动移动到门边或开始询问。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "门边操作者"},
+    "target": {"value_type": "connection_ref", "nullable": false, "description": "该门的真实 Connection"}
+  },
+  "write": {"target_kind": "connection", "target_id": "$target", "path": "state.enterable", "value": false}
+}

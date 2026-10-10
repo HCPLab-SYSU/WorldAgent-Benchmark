@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Cargo passage between the color verification shed and the berth",
+  "id": "quay_walk",
+  "kind": "graph",
+  "name": "Bank-Side Cargo Lane",
+  "parent_id": "merchant_wharf",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "quay",
+    "road"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

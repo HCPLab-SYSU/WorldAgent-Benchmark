@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Independent water-ration recheck, not written into the quota book; writes only this path and does not replace arrival or other phases",
+  "id": "recheck_intro",
+  "kind": "logic",
+  "name": "Independent water-ration recheck, not written into the quota book",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual direct result's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

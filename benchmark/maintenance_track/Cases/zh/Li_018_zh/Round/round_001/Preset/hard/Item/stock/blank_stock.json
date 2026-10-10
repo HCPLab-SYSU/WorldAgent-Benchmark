@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "料区原料库存初有十件；首件、第二件各耗一件，本批领两件后退一件",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "material_yard"
+  },
+  "id": "blank_stock",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "坯料库存",
+  "properties": {
+    "name": "坯料库存"
+  },
+  "state": {
+    "amount": 10
+  },
+  "type": "item_instance"
+}

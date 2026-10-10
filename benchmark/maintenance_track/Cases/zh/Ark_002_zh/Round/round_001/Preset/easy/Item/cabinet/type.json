@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cabinet",
+  "name": "医疗冷柜",
+  "description": "具备冷藏条件并可持有药品批次的固定柜子",
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "properties": {
+    "service": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "柜子服务地点"
+    }
+  },
+  "state": {},
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

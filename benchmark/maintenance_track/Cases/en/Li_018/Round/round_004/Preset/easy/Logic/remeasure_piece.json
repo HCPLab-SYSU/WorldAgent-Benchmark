@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Re-measure the reworked workpiece; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "remeasure_piece",
+  "kind": "logic",
+  "name": "Re-measure the reworked workpiece",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recheck",
+    "target_id": "inspection_sheet",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

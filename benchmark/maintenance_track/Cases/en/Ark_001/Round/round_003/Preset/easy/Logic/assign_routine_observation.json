@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The medical operator arranges routine observation for the other four truck passengers of this round at the screening point, without making unfounded negative or release judgments",
+  "id": "assign_routine_observation",
+  "kind": "logic",
+  "name": "Arrange routine observation",
+  "trigger_inputs": {
+    "medic": {
+      "description": "medical operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "This round's non-feverish truck passengers",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "Routine observation"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sleeper_rear",
+  "parent_id": "train",
+  "name": "卧铺车后端台",
+  "description": "通往休息车连接台",
+  "q": -2,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

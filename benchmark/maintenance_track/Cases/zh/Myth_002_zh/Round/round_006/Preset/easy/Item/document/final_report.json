@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "final_report",
+  "item_type_id": "document",
+  "name": "结案报告",
+  "description": "尚未写成的独立结案文书，必须引用已核验的历史证据和独立实验结果",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "最终调查结论载体"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wounded1",
+  "item_type_id": "casualty",
+  "name": "攻城轻伤子队",
+  "description": "攻城轻伤子队；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "properties": {
+    "name": "攻城轻伤子队"
+  },
+  "state": {
+    "status": "健康"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "vanguard"
+  }
+}

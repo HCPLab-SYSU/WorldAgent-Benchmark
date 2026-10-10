@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Monthly-Allowance Money Box; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "allowance_stock",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Monthly-Allowance Money Box",
+  "properties": {
+    "name": "Monthly-Allowance Money Box"
+  },
+  "state": {
+    "amount": 2,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Bounded entrance/exit from Market Street to the weaving workshop",
+  "id": "market_gate",
+  "kind": "graph",
+  "name": "East Market Gate",
+  "parent_id": "silk_market",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

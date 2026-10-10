@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drain_cover",
+  "parent_id": "yard",
+  "name": "盖沟便道",
+  "description": "人员从作业坪绕至东检修步道的盖沟路",
+  "q": 1,
+  "r": 2,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

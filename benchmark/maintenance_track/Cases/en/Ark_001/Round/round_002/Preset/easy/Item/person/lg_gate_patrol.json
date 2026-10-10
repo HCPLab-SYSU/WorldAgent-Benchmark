@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Patrol officer ordered to set up checkpoints, verify, and hand over suspected individuals",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_gate_patrol",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "North entrance patrol officer",
+  "properties": {
+    "name": "North entrance patrol officer",
+    "role": "Patrol officer"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

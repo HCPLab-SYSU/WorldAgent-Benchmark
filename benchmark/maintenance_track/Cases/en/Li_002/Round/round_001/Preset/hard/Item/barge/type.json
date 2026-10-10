@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "vessel Type with an independent position and sailing state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "optional"
+  },
+  "id": "barge",
+  "kind": "item",
+  "name": "barge",
+  "properties": {
+    "category": {
+      "description": "category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "berthing and working state",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

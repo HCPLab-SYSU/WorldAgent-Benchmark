@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "meter",
+  "name": "地线表",
+  "description": "保存各自读数的测量仪表",
+  "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+  "properties": {},
+  "state": {
+    "reading": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "本次实际留存的地线测量结果；未读数时为 null，不规定唯一数值"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

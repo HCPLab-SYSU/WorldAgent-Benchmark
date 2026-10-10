@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Plaza police post, where two police officers were on duty before being scattered in the stampede",
+  "holder": {
+    "id": "square_police_booth",
+    "kind": "second_level_graph"
+  },
+  "id": "police_kiosk",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Plaza police booth",
+  "properties": {
+    "name": "Plaza police booth",
+    "purpose": "Plaza security duty"
+  },
+  "state": {
+    "operational": true,
+    "status": "On duty"
+  },
+  "type": "item_instance"
+}

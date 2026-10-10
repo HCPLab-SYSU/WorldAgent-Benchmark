@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wall_arrows",
+  "item_type_id": "stock",
+  "name": "城头箭库存",
+  "description": "城头箭库存；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "城头箭库存"
+  },
+  "state": {
+    "amount": 1000
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wall_parapet"
+  }
+}

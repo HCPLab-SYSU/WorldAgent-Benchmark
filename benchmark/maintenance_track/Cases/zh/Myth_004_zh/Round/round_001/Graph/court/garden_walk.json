@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_walk",
+  "parent_id": "court",
+  "name": "庭院维护步道",
+  "description": "候场区外沿的有顶步行路",
+  "q": -2,
+  "r": 3,
+  "terrain": "courtyard",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

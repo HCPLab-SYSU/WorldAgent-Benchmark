@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "supply-transfer clearing not involved in this round's task",
+  "id": "supply_court",
+  "kind": "graph",
+  "name": "Spare Supply Court",
+  "parent_id": "yard",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

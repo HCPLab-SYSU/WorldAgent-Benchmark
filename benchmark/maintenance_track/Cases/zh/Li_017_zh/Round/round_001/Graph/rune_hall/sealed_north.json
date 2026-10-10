@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "sealed_north",
+  "parent_id": "rune_hall",
+  "name": "阵场北墙",
+  "description": "封闭边界，不能由此跨入隔离支院",
+  "q": 6,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

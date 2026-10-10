@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Middle passage running through the crew car",
+  "id": "crew_passage",
+  "kind": "graph",
+  "name": "Crew middle aisle",
+  "parent_id": "train",
+  "q": -10,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

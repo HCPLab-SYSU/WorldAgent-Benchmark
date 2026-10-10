@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "supplement_cloth",
+  "item_type_id": "material",
+  "name": "四匹补染新坯",
+  "description": "四匹补染新坯",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store_room"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "四匹补染新坯",
+    "category": "material",
+    "unit": "匹"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "尚未加工",
+    "quality": "合格",
+    "finish": "白坯",
+    "covered": false
+  }
+}

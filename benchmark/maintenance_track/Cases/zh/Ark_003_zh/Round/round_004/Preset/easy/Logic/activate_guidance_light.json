@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "activate_guidance_light",
+  "name": "点亮浮码头引航灯",
+  "description": "在接船准备已经开始后点亮医院浮码头引航灯；不自动移动或系泊避难艇",
+  "asset_path": null,
+  "trigger_inputs": {
+    "signal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "医院浮码头引航信号设施"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$signal",
+    "path": "state.guidance_light",
+    "value": true
+  }
+}

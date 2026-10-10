@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Original Sealed Trace Sample Bag; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "evidence_bag",
+  "kind": "item",
+  "name": "Original Sealed Trace Sample Bag",
+  "properties": {
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "packed": {
+      "description": "whether the original bag has actually been packed with a sample",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "whether the original bag has actually been sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

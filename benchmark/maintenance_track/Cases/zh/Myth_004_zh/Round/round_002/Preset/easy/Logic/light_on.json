@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "light_on",
+  "name": "开启光学照明",
+  "description": "开启一件光学设备，只开始这件设备的照明",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "开启者"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "光学设备"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "state.powered",
+    "value": true
+  }
+}

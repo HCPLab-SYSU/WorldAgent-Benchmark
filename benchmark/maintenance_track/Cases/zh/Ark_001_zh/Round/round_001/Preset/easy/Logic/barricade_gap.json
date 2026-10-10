@@ -1,0 +1,15 @@
+{
+  "description": "军警用拒马和沙袋实际封堵北门侧闸形成的缺口。",
+  "id": "barricade_gap",
+  "kind": "logic",
+  "name": "拒马沙袋封口",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "north_barricade",
+    "target_kind": "item",
+    "value": "gap_blocked"
+  },
+  "asset_path": null
+}

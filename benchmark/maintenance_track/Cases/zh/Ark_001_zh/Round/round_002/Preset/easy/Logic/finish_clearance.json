@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "id": "finish_clearance",
+  "kind": "logic",
+  "type": "logic_definition",
+  "name": "清剿行动转入尾声",
+  "description": "依据当前实际战况使同一清剿行动转入收尾；不代替单个战场的结束，不作为新的执行开始。",
+  "trigger_inputs": {
+    "operation": {
+      "description": "同一清剿行动的实际阶段载体",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "使本次阶段变更成立的已发生来源",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "write": {
+    "path": "state.status",
+    "target_id": "$operation",
+    "target_kind": "item",
+    "value": "winding_down"
+  }
+}

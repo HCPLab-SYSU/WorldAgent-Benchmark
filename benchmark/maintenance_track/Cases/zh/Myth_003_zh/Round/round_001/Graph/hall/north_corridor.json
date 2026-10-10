@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_corridor",
+  "parent_id": "hall",
+  "name": "北档案廊",
+  "description": "前往独立记录工作翼的走廊",
+  "q": 0,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

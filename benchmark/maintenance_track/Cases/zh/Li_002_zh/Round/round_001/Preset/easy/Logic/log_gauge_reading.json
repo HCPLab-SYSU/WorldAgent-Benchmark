@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把水尺读数记入水位尺；单项写入 state.reading",
+  "id": "log_gauge_reading",
+  "kind": "logic",
+  "name": "登记水位观测",
+  "trigger_inputs": {
+    "gauge": {
+      "description": "触发时提供的 gauge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reading": {
+      "description": "触发时提供的 reading",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.reading",
+    "target_id": "$gauge",
+    "target_kind": "item",
+    "value": "$reading"
+  }
+}

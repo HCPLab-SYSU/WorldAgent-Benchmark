@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "ten portions of well water available this time; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "well",
+    "kind": "second_level_graph"
+  },
+  "id": "well_water",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "ten portions of well water available this time",
+  "properties": {
+    "name": "ten portions of well water available this time"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 10
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "A collection of checkpoint facilities available for the clearance military police to activate along the route of advance; not being activated does not mean a post has been set in the story",
+  "holder": {
+    "id": "main_street",
+    "kind": "second_level_graph"
+  },
+  "id": "clearance_posts",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "checkpoints along the avenue",
+  "properties": {
+    "name": "checkpoints along the avenue",
+    "purpose": "clearance inspection"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

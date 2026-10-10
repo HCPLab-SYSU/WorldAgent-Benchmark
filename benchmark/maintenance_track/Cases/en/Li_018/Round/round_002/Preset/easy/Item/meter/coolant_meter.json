@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Water temperature gauge in the machine bay, no reading yet",
+  "holder": {
+    "id": "lathe_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_meter",
+  "item_type_id": "meter",
+  "kind": "item",
+  "name": "Water temperature gauge",
+  "properties": {
+    "name": "Water temperature gauge"
+  },
+  "state": {
+    "reading": "no reading"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_document",
+  "name": "核验一份原始载体",
+  "description": "实际核验一份已存在的原页或原片的连续性、身份与内容，登记其本次核验完成；不创作原内容，不把本次复演当作历史。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "核验者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立原始载体"
+    },
+    "checked": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际核验的特征"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.verified",
+    "value": true
+  }
+}

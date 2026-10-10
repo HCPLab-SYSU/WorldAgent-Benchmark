@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the seepage-affected weak segment found in the levee mid segment",
+  "holder": {
+    "id": "levee_mid",
+    "kind": "second_level_graph"
+  },
+  "id": "weak_segment",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "levee mid weak segment",
+  "properties": {
+    "category": "weak segment",
+    "name": "levee mid weak segment"
+  },
+  "state": {
+    "content": "none",
+    "status": "no hazard found"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "ledger",
+  "name": "站务簿",
+  "description": "独立保存站务事实而非答案进度",
+  "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+  "properties": {},
+  "state": {
+    "weather_warning": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已登记天气警报"
+    },
+    "repair_authorized": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "维修许可已签署"
+    },
+    "convoy_ack": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已登记车队接受调度"
+    },
+    "recovered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "已登记中继恢复"
+    },
+    "handed_over": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "站务移交已签署"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

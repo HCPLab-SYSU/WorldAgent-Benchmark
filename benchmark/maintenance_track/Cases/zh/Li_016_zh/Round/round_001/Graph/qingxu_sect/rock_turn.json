@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rock_turn",
+  "parent_id": "qingxu_sect",
+  "name": "岩壁转弯",
+  "description": "通向洞外的最后山径",
+  "q": 8,
+  "r": 4,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

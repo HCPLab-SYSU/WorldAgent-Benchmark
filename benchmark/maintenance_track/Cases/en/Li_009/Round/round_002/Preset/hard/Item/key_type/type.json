@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/keys.json",
+  "description": "Flower House Physical Key",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "key_type",
+  "kind": "item",
+  "name": "Flower House Physical Key",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {},
+  "type": "item_type"
+}

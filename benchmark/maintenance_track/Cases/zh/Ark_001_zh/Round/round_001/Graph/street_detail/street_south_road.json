@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "南段向外延伸的路面，不自动证明撤离走廊已经安全。",
+  "id": "street_south_road",
+  "kind": "graph",
+  "name": "大道南口延伸路",
+  "parent_id": "street_detail",
+  "q": 0,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

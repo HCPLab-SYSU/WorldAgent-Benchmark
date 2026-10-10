@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "team leader of the student team responsible for receiving and storing slips of paper with names; moves with the student team as a member.",
+  "holder": {
+    "id": "ri_student_team",
+    "kind": "item"
+  },
+  "id": "ri_student_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Rhodes Island student team leader",
+  "properties": {
+    "name": "Rhodes Island student team leader",
+    "role": "student team leader"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

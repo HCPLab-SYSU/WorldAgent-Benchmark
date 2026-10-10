@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "End walk between the southeast outer court and the seedling outer veranda",
+  "id": "south_walk",
+  "kind": "graph",
+  "name": "South End Walk",
+  "parent_id": "service",
+  "q": 4,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

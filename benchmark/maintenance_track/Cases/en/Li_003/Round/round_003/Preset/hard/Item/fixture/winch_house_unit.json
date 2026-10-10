@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/winch.json",
+  "description": "shaft winch house",
+  "holder": {
+    "id": "winch_house",
+    "kind": "second_level_graph"
+  },
+  "id": "winch_house_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Winch House",
+  "properties": {
+    "category": "fixture",
+    "name": "Winch House"
+  },
+  "state": {
+    "status": "not in place"
+  },
+  "type": "item_instance"
+}

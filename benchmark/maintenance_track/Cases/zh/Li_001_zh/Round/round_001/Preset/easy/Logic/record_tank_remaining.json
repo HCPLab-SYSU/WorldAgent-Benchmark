@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把清点后的水箱余量记账；单项写入 state.remaining",
+  "id": "record_tank_remaining",
+  "kind": "logic",
+  "name": "清点水箱余量",
+  "trigger_inputs": {
+    "remaining": {
+      "description": "触发时提供的 remaining",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "tank": {
+      "description": "触发时提供的 tank",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.remaining",
+    "target_id": "$tank",
+    "target_kind": "item",
+    "value": "$remaining"
+  }
+}

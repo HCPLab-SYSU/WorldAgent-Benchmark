@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "bend_observation",
+  "parent_id": "river_bend",
+  "name": "湾口水尺岸台",
+  "description": "可在岸上读取旁侧湾口水尺",
+  "q": -1,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

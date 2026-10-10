@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "can read the adjacent bend gauge from the bank",
+  "id": "bend_observation",
+  "kind": "graph",
+  "name": "bend gauge bank platform",
+  "parent_id": "river_bend",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

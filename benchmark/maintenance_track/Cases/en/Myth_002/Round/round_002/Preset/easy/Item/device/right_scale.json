@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "weighing equipment independent of the left scale and already zeroed",
+  "holder": {
+    "id": "lab",
+    "kind": "second_level_graph"
+  },
+  "id": "right_scale",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "right scale",
+  "properties": {
+    "purpose": "right-side independently measured kilograms"
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "zeroed",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "south_river_boom",
+  "item_type_id": "boom",
+  "name": "南线河栅",
+  "description": "南线河栅；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "south_boom"
+  },
+  "properties": {
+    "name": "南线河栅"
+  },
+  "state": {
+    "status": "未设"
+  }
+}

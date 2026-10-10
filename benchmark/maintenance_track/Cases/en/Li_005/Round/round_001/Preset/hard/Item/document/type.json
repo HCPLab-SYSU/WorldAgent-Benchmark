@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Physical Document; single identity, the holder is the only location fact, no duplicate headcount-position index is stored",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "cargo"
+    ],
+    "mode": "required"
+  },
+  "id": "document",
+  "kind": "item",
+  "name": "Physical Document",
+  "properties": {
+    "name": {
+      "description": "Independent entity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "This object's current actual state or physical text",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

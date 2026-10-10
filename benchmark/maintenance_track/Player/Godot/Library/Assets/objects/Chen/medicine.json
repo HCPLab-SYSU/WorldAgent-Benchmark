@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#a6dbc2",
+  "priority": 30,
+  "state_overlays": [
+    {
+      "field": "released",
+      "equals": true,
+      "icon": "Assets/icons/Chen/medicine.svg"
+    },
+    {
+      "field": "consumed",
+      "equals": true,
+      "icon": "Assets/icons/Chen/healed.svg"
+    }
+  ]
+}

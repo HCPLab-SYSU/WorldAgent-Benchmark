@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "receiving_apron",
+  "parent_id": "service",
+  "name": "接苗外场",
+  "description": "接苗站南侧可会合的外围场地",
+  "q": 5,
+  "r": 2,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

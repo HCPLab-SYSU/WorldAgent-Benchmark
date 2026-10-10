@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Switch off one optical device, ending only that device's illumination",
+  "id": "light_off",
+  "kind": "logic",
+  "name": "Stop optical illumination",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The one who switches off",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "Optical device",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.powered",
+    "target_id": "$device",
+    "target_kind": "item",
+    "value": false
+  }
+}

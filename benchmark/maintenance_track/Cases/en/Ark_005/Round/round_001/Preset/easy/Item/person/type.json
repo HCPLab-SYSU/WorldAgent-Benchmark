@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Greenhouse worker with an independent identity and position",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Greenhouse Personnel",
+  "properties": {},
+  "state": {
+    "observing": {
+      "description": "Whether still staying beside the original west bed for observation",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

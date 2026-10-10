@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Put the same already-sealed original document back into the on-site document bag, changing only the document's holder, without sealing or replacing content.",
+  "id": "return_document",
+  "kind": "logic",
+  "name": "Return the original document to the document bag",
+  "trigger_inputs": {
+    "actor": {
+      "description": "returner",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "bag": {
+      "description": "on-site document bag",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "document": {
+      "description": "sealed original document",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$document",
+    "target_kind": "item",
+    "value": {
+      "id": "$bag",
+      "kind": "item"
+    }
+  }
+}

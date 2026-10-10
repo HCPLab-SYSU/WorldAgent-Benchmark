@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "track section extending toward both work faces",
+  "holder": {
+    "id": "adit_track",
+    "kind": "second_level_graph"
+  },
+  "id": "track_extension",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Track Extension",
+  "properties": {
+    "category": "fixture",
+    "name": "Track Extension"
+  },
+  "state": {
+    "status": "not extended"
+  },
+  "type": "item_instance"
+}

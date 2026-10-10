@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "已售木料批次，数量和位置独立于其他批次",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stock_yard"
+  },
+  "id": "sold_timber",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "已售木料批次",
+  "properties": {
+    "name": "已售木料批次"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

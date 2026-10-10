@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "infer_case",
+  "name": "形成案情推断",
+  "description": "根据已经取得的证据形成一次明确的阶段案情判断，只记推断，不自动调查前提",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "推理者"
+    },
+    "board": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "记录推断的案卷板"
+    },
+    "inference": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "推断及其证据边界"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$board",
+    "path": "state.inference",
+    "value": "$inference"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Chen/winch.json",
+  "description": "equipment entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "equipment",
+  "kind": "item",
+  "name": "equipment",
+  "properties": {
+    "function": {
+      "description": "fixed description field of function ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "active": {
+      "description": "current state of active ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "current state of secured ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

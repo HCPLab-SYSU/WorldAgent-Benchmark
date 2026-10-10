@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Complete the opening of the remaining passages on the already partially opened evacuation corridor, making the actual corridor passable state fully open; this does not automatically write a meeting confirmation.",
+  "id": "r2_complete_corridor",
+  "kind": "logic",
+  "name": "Open the remaining passages of the evacuation corridor",
+  "trigger_inputs": {
+    "corridor": {
+      "description": "The corridor partially opened in the previous round",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$corridor",
+    "target_kind": "item",
+    "value": "fully_open"
+  }
+}

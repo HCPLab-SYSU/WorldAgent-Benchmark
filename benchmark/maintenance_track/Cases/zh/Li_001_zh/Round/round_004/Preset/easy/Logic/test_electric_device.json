@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "test_electric_device",
+  "name": "启用测试电力设备",
+  "description": "电工从配电箱远端试开一台设备，写入该设备正常运转状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "state.status",
+    "value": "正常运转"
+  }
+}

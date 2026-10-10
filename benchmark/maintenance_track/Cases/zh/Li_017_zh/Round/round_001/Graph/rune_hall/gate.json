@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate",
+  "parent_id": "rune_hall",
+  "name": "门庭",
+  "description": "本案西边界入口，学徒起点",
+  "q": -1,
+  "r": 0,
+  "terrain": "road",
+  "tags": [
+    "entrance"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

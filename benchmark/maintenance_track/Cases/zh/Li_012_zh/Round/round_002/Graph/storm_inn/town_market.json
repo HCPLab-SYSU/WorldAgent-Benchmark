@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "town_market",
+  "parent_id": "storm_inn",
+  "name": "柴米市集",
+  "description": "柴米市集；实物在本格定位",
+  "q": -6,
+  "r": 0,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

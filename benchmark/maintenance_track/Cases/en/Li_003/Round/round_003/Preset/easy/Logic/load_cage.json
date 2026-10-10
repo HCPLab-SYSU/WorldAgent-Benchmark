@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "load one object only at the platform where the cage is stopped; when nested patients are included, check the six-person limit by total headcount",
+  "id": "load_cage",
+  "kind": "logic",
+  "name": "load into the cage at the same platform",
+  "trigger_inputs": {
+    "container": {
+      "description": "the corresponding carrying container at the same place as the object and currently usable",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "entity": {
+      "description": "the people/stretchers/goods loaded this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

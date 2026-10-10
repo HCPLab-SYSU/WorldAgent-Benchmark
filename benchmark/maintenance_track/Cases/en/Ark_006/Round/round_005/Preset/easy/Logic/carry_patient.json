@@ -1,0 +1,39 @@
+{
+  "asset_path": null,
+  "description": "Pan uses a co-located stretcher to carry a casualty to an adjacent cell, changing only the casualty's position; the carrier and stretcher must each have actual accompanying records, and this does not automatically treat the casualty.",
+  "id": "carry_patient",
+  "kind": "logic",
+  "name": "Carry a casualty on a stretcher",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "the location the casualty reaches this time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "stretcher": {
+      "description": "the stretcher actually co-located with Pan and the casualty and accompanying them",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

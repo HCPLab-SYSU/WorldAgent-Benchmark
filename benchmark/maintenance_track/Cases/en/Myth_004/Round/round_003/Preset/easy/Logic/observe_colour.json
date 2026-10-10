@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Under the illumination of the corresponding cold-light instrument, actually observe the colour emitted by one box through the sealed window; this only obtains that box's colour this time and does not borrow the transmission report to fabricate a reading",
+  "id": "observe_colour",
+  "kind": "logic",
+  "name": "Observe the actual cold-light colour",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The box actually examined",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "colour": {
+      "description": "The blue or amber colour actually seen",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "device": {
+      "description": "The corresponding cold-light instrument",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.colour",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "$colour"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/stage.json",
+  "description": "stepped section between the upper stage and the front observation spot",
+  "id": "proscenium",
+  "kind": "graph",
+  "name": "proscenium front",
+  "parent_id": "theater",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "stage",
+  "type": "second_level_graph_meta"
+}

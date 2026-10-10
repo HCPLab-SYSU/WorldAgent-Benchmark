@@ -1,0 +1,7 @@
+# Round 5: Running a Full Batch
+
+Now that dimensions are trustworthy, the workshop can ship by batch. The master technician sets this batch's production plan from the signed-off inspection sheet and opens a production batch routing card; Zhou draws blanks from the material yard to cut, and when cutting is done the blank stock is reduced and the remainder recorded. The machine machines the batch's first piece, which is a finished workpiece once it comes off. The inspector spot-checks the finished goods and Zhou signs the process routing card over; only after both pass are the finished goods sent into the finished-goods store and entered in the finished-goods ledger.
+
+With the finished goods not in place and the shipment order unsigned, no one may release them for shipment. After the finished goods are stocked and the ledger entry is made, the master technician releases them using the workpiece inspection sheet and the ledger entry; the shipment order is issued and the finished goods are delivered out of the plant. The blanks left over from machining are returned to the material yard by Zhou, and the batch routing card is closed and registered accordingly; only then is this batch complete.
+
+This round ends on the night when the finished goods have shipped, the surplus material is back in place, the batch closure is on record, and the workshop has gone from three years idle to delivering by batch.

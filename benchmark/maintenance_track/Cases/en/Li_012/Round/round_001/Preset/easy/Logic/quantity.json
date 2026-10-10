@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "change one balance item of one material batch or money purse; independent atomic action; does not complete movement, verification, registration, or other actions at the same time",
+  "id": "quantity",
+  "kind": "logic",
+  "name": "change one balance item of one material batch or money purse",
+  "trigger_inputs": {
+    "actor": {
+      "description": "current performer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "unique target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "new value of the single field this time",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

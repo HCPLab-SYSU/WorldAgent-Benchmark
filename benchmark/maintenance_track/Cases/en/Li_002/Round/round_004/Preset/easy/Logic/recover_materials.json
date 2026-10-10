@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the 300 unused sandbags and 15 cubic meters of stone that have remained on site; once the old cofferdam bags and timber piles are returned they are listed separately as recovered old material; do not modify quantity or holder",
+  "id": "recover_materials",
+  "kind": "logic",
+  "name": "count, seal and record the material accounts",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the field value actually produced by this operation, not including other stages",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

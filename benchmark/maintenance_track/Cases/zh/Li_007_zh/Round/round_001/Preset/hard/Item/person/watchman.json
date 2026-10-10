@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "案发夜的值夜人",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "watchman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "值夜人",
+  "properties": {
+    "name": "值夜人",
+    "role": "值夜人"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

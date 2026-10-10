@@ -1,0 +1,26 @@
+{
+  "description": "自治团团长把失踪学生姓名写在纸条上，只改变该对象的 state.recorded；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_write_missing_names",
+  "kind": "logic",
+  "name": "自治团团长把失踪学生姓名写在纸条上",
+  "trigger_inputs": {
+    "author": {
+      "description": "实际书写姓名纸条的自治团团长",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "list": {
+      "description": "仍由书写者持有的姓名纸条",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$list",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "keeper who handles herb weighing and spirit-stone exchange",
+  "holder": {
+    "id": "herb_garden",
+    "kind": "second_level_graph"
+  },
+  "id": "garden_keeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Garden Keeper",
+  "properties": {
+    "name": "Garden Keeper",
+    "role": "Garden Keeper"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

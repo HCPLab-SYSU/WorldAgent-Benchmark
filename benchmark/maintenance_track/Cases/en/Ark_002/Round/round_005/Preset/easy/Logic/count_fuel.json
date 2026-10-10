@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "count_fuel",
+  "name": "Count Remaining Fuel",
+  "description": "An engineer physically counts the specified generator's remaining fuel; this does not change the generator's operating mode.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "generator whose fuel is counted"
+    }
+  },
+  "write": null
+}

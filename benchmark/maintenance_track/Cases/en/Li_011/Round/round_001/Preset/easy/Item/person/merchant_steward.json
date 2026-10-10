@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "Merchant Steward",
+  "holder": {
+    "id": "sample_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "merchant_steward",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Merchant Steward",
+  "properties": {
+    "category": "person",
+    "name": "Merchant Steward"
+  },
+  "state": {
+    "activity": "Idle"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Issue a rework order; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "order_rework",
+  "kind": "logic",
+  "name": "Issue a rework order",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "rework_order",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

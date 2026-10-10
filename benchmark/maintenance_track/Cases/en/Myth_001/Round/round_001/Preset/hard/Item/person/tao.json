@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "description": "Innkeeper Tao Ning, initially in the courtyard",
+  "holder": {
+    "id": "courtyard",
+    "kind": "second_level_graph"
+  },
+  "id": "tao",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Innkeeper Tao Ning",
+  "properties": {
+    "source": "Innkeeper Tao Ning, initially in the courtyard"
+  },
+  "state": {
+    "analyzing": false,
+    "conclusion": [],
+    "displaying": false,
+    "interviewing": false,
+    "observing": false,
+    "testimony": []
+  },
+  "type": "item_instance"
+}

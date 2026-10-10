@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The edge route along which the student team passed and missing students entered the slum.",
+  "id": "slum_school_lane",
+  "kind": "graph",
+  "name": "Slum edge near the school",
+  "parent_id": "slum_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

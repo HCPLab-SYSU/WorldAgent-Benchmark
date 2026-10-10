@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "危楼街坊北侧的接近通路，不通入水塔地窖。",
+  "id": "ruin_back_lane",
+  "kind": "graph",
+  "name": "危楼北侧接近巷",
+  "parent_id": "slum_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

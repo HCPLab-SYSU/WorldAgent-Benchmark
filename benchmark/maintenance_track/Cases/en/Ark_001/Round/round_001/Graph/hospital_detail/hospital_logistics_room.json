@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The routine logistics receiving space beside the hospital's back door; reaching the emergency room still requires actual indoor movement.",
+  "id": "hospital_logistics_room",
+  "kind": "graph",
+  "name": "Logistics Receiving Room",
+  "parent_id": "hospital_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

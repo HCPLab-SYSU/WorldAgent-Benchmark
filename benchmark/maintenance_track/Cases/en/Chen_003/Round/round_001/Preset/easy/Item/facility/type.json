@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Chen/culvert.json",
+  "description": "facility entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "facility",
+  "kind": "item",
+  "name": "facility",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "fixed description field of purpose ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "operational": {
+      "description": "current state of operational ",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "status": {
+      "description": "current state of status ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

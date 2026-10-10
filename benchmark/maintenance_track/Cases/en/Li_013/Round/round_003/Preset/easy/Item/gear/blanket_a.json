@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "survivor A blanket; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "rescue_team",
+    "kind": "item"
+  },
+  "id": "blanket_a",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "survivor A blanket",
+  "properties": {
+    "name": "survivor A blanket"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

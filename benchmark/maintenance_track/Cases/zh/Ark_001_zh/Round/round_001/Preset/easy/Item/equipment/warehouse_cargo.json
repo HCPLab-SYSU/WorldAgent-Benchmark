@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/crate.json",
+  "description": "仓库中被整体装上冲击车的军粮与急救包货批",
+  "holder": {
+    "id": "warehouse",
+    "kind": "item"
+  },
+  "id": "warehouse_cargo",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "军粮与急救包货批",
+  "properties": {
+    "function": "仓库中被整体装上冲击车的军粮与急救包货批",
+    "name": "军粮与急救包货批"
+  },
+  "state": {
+    "active": false,
+    "secured": true
+  },
+  "type": "item_instance"
+}

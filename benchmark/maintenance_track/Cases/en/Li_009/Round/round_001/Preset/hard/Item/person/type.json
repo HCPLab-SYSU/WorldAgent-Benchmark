@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Manor Personnel",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Manor Personnel",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "case_status": {
+      "description": "Not listed as suspect, excluded, or implicated",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "penalty": {
+      "description": "Actual penalty state; a decision does not yet equal execution",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

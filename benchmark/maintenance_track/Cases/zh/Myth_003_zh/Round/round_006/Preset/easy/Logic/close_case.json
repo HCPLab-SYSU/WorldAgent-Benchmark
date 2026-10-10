@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_case",
+  "name": "登记调查交班完成",
+  "description": "在既有案卷板登记调查交班完成，不自动补办未发生的签收或保管行为",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记者"
+    },
+    "board": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "既有案卷板"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$board",
+    "path": "state.completed",
+    "value": true
+  }
+}

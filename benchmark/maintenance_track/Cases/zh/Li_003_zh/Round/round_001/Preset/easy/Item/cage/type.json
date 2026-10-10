@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cage",
+  "name": "限载罐笼",
+  "description": "六人限载的实际提升容器，计入所有holder后代中的人员",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "类别"
+    },
+    "capacity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "固定人员限载"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "停止/提升中状态"
+    }
+  }
+}

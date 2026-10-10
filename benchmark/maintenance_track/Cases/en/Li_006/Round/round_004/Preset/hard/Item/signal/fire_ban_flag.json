@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Fire-Ban Command Flag; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "scribe",
+    "kind": "item"
+  },
+  "id": "fire_ban_flag",
+  "item_type_id": "signal",
+  "kind": "item",
+  "name": "Fire-Ban Command Flag",
+  "properties": {
+    "name": "Fire-Ban Command Flag"
+  },
+  "state": {
+    "phase": "lifted"
+  },
+  "type": "item_instance"
+}

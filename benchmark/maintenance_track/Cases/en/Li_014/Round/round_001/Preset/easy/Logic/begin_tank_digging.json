@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Start digging the tank pit; writes only this path and does not replace arrival or other phases",
+  "id": "begin_tank_digging",
+  "kind": "logic",
+  "name": "Start digging the tank pit",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "digging"
+  }
+}

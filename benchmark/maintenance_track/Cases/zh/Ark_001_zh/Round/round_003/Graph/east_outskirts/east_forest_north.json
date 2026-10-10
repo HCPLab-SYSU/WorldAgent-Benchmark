@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "东北方向的林地背景，具体通路仍以 Connection 为准。",
+  "id": "east_forest_north",
+  "kind": "graph",
+  "name": "东北密林边缘",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

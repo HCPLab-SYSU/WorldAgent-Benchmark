@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "At the point where the same original note actually is, show the specified original signature field to the person present; visible through the clear outer sleeve; the showing log does not replace the person's answer, does not change the original or the sleeve, and produces no persistent write.",
+  "id": "show_signature",
+  "kind": "logic",
+  "name": "Show the original signature field to the person",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual person showing it",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "section": {
+      "description": "This time's visible original signature field of the person",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The same original plan note",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "viewer": {
+      "description": "The person present who views their own signature field",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

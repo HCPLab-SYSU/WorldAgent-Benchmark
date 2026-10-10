@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "the red box already opened when the performance was cancelled; hollow, no hidden pocket; this investigation has not yet inspected it",
+  "holder": {
+    "id": "upper",
+    "kind": "second_level_graph"
+  },
+  "id": "show_box",
+  "item_type_id": "container",
+  "kind": "item",
+  "name": "on-stage star-rivet empty box",
+  "properties": {
+    "mark": "red front face, star-shaped rivets on the bottom"
+  },
+  "state": {
+    "closure": "open",
+    "examination": null,
+    "mass": null
+  },
+  "type": "item_instance"
+}

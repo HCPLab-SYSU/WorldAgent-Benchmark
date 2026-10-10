@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The diesel pour corresponding to this source drum's decrease actually increases the tank volume, without starting the generator or recording an entry",
+  "id": "pour_fuel_destination",
+  "kind": "logic",
+  "name": "Increase of the fuel tank when pouring diesel",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

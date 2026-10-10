@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "旧仓巷故事中的更夫",
+  "holder": {
+    "id": "night_watch",
+    "kind": "second_level_graph"
+  },
+  "id": "watchman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "更夫",
+  "properties": {
+    "name": "更夫",
+    "role": "更夫"
+  },
+  "state": {
+    "status": "值守中"
+  },
+  "type": "item_instance"
+}

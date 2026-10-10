@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "电动湿钻钻机与钻杆",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "drill_rig",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "钻机与钻杆",
+  "properties": {
+    "category": "fixture",
+    "name": "钻机与钻杆"
+  },
+  "state": {
+    "status": "待开钻"
+  },
+  "type": "item_instance"
+}

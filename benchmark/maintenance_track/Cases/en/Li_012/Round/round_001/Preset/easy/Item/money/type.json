@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "actual money box or carried purse",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "party"
+    ],
+    "mode": "required"
+  },
+  "id": "money",
+  "kind": "item",
+  "name": "actual money box or carried purse",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "quantity": {
+      "description": "actual number of silver pieces in the box/purse",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

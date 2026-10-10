@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store_corridor",
+  "parent_id": "old_lane",
+  "name": "In-hall corridor",
+  "description": "Connects the east and west work areas",
+  "q": 1,
+  "r": -2,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

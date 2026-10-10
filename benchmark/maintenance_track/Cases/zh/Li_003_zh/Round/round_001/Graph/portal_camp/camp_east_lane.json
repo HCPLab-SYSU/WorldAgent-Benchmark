@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "camp_east_lane",
+  "parent_id": "portal_camp",
+  "name": "营区东道",
+  "description": "救援营地与办公区之间的普通道路",
+  "q": 3,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

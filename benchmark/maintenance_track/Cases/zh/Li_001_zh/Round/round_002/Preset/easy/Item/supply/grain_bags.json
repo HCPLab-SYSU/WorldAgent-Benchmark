@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "旧仓巷粮栈的粮袋",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "grain_bags",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "粮栈粮袋",
+  "properties": {
+    "category": "supply",
+    "name": "粮栈粮袋"
+  },
+  "state": {
+    "quantity": 120,
+    "unit": "袋"
+  },
+  "type": "item_instance"
+}

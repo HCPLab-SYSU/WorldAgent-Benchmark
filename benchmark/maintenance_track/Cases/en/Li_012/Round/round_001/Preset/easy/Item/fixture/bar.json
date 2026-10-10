@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "inn's old door bar; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "inn_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "bar",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "inn's old door bar",
+  "properties": {
+    "name": "inn's old door bar"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "open"
+  },
+  "type": "item_instance"
+}

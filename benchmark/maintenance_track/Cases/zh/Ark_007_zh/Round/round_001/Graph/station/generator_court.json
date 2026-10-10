@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "generator_court",
+  "parent_id": "station",
+  "name": "设备后院",
+  "description": "机房之外的维护与周转空地",
+  "q": -1,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

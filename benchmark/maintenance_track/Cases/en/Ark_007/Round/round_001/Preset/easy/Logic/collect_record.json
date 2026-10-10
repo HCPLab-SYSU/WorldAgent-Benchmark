@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Collect a medium; this only changes this one direct location or holding relation of the operated object.",
+  "id": "collect_record",
+  "kind": "logic",
+  "name": "Collect a medium",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "The collector",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "item"
+    }
+  }
+}

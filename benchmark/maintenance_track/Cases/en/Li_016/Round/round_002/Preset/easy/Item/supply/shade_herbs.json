@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Shaded-Valley Native Herbs; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "shaded_valley",
+    "kind": "second_level_graph"
+  },
+  "id": "shade_herbs",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Shaded-Valley Native Herbs",
+  "properties": {
+    "name": "Shaded-Valley Native Herbs"
+  },
+  "state": {
+    "amount": 2,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outfall_channel",
+  "parent_id": "pump_station",
+  "name": "出水渠",
+  "description": "渠内检修水槽；任一机组运行时严禁人员进入或作业",
+  "q": 0,
+  "r": -1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

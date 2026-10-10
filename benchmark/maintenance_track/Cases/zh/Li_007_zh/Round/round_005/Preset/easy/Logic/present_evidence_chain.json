@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把当众出示证据链登记在册；单项写入 state.content",
+  "id": "present_evidence_chain",
+  "kind": "logic",
+  "name": "出示证据链",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "register": {
+      "description": "触发时提供的 register",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$register",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

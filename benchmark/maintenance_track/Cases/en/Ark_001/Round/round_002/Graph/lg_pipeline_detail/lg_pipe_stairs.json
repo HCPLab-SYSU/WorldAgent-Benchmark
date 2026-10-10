@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The stairway leading from the inspection hatch down into the pipeline walkway.",
+  "id": "lg_pipe_stairs",
+  "kind": "graph",
+  "name": "Inspection hatch descending stairway",
+  "parent_id": "lg_pipeline_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

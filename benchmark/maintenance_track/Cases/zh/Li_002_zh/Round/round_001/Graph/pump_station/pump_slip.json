@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pump_slip",
+  "parent_id": "pump_station",
+  "name": "泵机撤场滑道",
+  "description": "泵台外侧陆上检修滑道，不是出水渠",
+  "q": 1,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

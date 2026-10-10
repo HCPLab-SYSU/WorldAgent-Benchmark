@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_apron",
+  "parent_id": "relay_yard",
+  "name": "装卸前场",
+  "description": "库房外可以会合和转运物资的前场",
+  "q": 2,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "侦探登记案件结论的单一册簿",
+  "holder": {
+    "kind": "item",
+    "id": "detective"
+  },
+  "id": "case_register",
+  "item_type_id": "case_register",
+  "kind": "item",
+  "name": "案件卷宗册",
+  "properties": {
+    "name": "案件卷宗册"
+  },
+  "state": {
+    "content": "未开卷",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

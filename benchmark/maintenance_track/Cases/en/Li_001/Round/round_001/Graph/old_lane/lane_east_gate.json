@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lane_east_gate",
+  "parent_id": "old_lane",
+  "name": "East gate inner street",
+  "description": "Street from the power box to the lane mouth",
+  "q": 3,
+  "r": 0,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "seal_clerk",
+  "item_type_id": "person",
+  "name": "验封吏",
+  "description": "验封吏；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": "验封吏"
+  },
+  "state": {
+    "phase": "waiting",
+    "health": "fit",
+    "captive": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seal_shed"
+  }
+}

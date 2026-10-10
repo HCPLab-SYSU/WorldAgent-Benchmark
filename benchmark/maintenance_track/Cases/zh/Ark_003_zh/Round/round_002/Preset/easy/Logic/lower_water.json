@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "lower_water",
+  "name": "降低闸室水位",
+  "description": "通过排水使闸室水位降低为本次实际读数；泄水平衡阀可用岸上共控室的远接手轮操作，不要求人员进入水格，不记录平衡认证",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "basin": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "闸室水体"
+    },
+    "level": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "本次排水后的实际水位，米"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$basin",
+    "path": "state.water_level",
+    "value": "$level"
+  }
+}

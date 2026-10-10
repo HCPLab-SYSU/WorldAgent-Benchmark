@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "角色沿当前可通行道路走到由 Connection 直接连接的下一地块；一次触发只改变该角色的 holder。跨越多段道路需要在先后 Step 中重复触发。随身物品保持由角色持有，其位置通过 holder 链随角色变化；本动作不表示领取、卸下或交付物品",
+  "id": "move_item_once",
+  "kind": "logic",
+  "name": "角色沿道路移动一步",
+  "trigger_inputs": {
+    "destination": {
+      "description": "与角色当前所在地块直接相连、供本次步行到达的下一二级地块；最终目的地不直接相连时应填写中间地块",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "本次步行的角色 Item，不是其携带或待交付的物品",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

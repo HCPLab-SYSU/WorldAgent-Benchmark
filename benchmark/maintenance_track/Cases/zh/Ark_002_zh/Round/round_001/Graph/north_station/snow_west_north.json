@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "snow_west_north",
+  "parent_id": "north_station",
+  "name": "西侧雪崖",
+  "description": "驿站西北的陡雪崖，不能通行",
+  "q": -4,
+  "r": 0,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

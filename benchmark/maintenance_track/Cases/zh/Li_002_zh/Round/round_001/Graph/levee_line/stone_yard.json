@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stone_yard",
+  "parent_id": "levee_line",
+  "name": "石料场",
+  "description": "石料集中堆存的料场",
+  "q": 0,
+  "r": 2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

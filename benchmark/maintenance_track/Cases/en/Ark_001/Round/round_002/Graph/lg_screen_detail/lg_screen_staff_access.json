@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Internal passage leading from the medical staff area to the isolation observation room.",
+  "id": "lg_screen_staff_access",
+  "kind": "graph",
+  "name": "Medical staff internal passage",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

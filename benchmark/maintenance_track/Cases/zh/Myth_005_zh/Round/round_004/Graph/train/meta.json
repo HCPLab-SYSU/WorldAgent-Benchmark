@@ -1,0 +1,15 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "train",
+  "parent_id": "snowbound_testimony",
+  "name": "客运车组",
+  "description": "七节车厢、连接平台、封闭包厢与不可通行车外边界",
+  "cell_size": 1.2,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "baggage",
+    "baggage_table",
+    "baggage_racks"
+  ]
+}

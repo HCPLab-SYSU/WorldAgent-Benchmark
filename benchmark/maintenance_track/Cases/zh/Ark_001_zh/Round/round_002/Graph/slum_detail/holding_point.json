@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "伤兵集中、受审和罗德岛限制性医疗发生的收容区域。",
+  "id": "holding_point",
+  "kind": "graph",
+  "name": "临时收容点",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "holding",
+  "type": "second_level_graph_meta"
+}

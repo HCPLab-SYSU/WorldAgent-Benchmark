@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The passage inside the tower connecting the entrance hall to the two firing windows.",
+  "id": "clock_stairs",
+  "kind": "graph",
+  "name": "Interior stairway of the clock tower",
+  "parent_id": "street_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "stairs",
+  "type": "second_level_graph_meta"
+}

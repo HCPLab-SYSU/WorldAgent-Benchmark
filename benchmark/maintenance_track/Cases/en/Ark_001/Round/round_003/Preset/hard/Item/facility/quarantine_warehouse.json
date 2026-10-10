@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "A usable structure does not mean establishment, destruction, activation, or alert actions have been executed",
+  "holder": {
+    "id": "lg_quarantine",
+    "kind": "second_level_graph"
+  },
+  "id": "quarantine_warehouse",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Temporary isolation of the old warehouse",
+  "properties": {
+    "name": "Temporary isolation of the old warehouse",
+    "purpose": "Isolation facility pending activation next to the screening point"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_isolation"
+  },
+  "type": "item_instance"
+}

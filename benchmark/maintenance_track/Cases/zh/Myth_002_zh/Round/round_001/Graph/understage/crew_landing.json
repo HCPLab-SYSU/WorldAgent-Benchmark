@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "crew_landing",
+  "parent_id": "understage",
+  "name": "工班通道",
+  "description": "两组人员楼梯之间的替代内部路线",
+  "q": 1,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

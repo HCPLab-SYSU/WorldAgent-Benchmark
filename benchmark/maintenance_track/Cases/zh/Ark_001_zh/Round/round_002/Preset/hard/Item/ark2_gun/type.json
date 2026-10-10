@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "装甲车火炮的真实瞄准对象；调整射界只改变瞄准状态，不代替开火或炮击结果。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "ark2_gun",
+  "kind": "item",
+  "name": "具有射界状态的车载火炮",
+  "properties": {
+    "name": {
+      "description": "火炮名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "aimed_roofs": {
+      "description": "实际调整射界后瞄准的楼顶对象；空列表表示尚未为本轮危楼调整射界",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "item_type"
+}

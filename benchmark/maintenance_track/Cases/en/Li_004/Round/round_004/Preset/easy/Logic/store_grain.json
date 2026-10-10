@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The storekeeper and the 60 shi of real grain are both already at the reserve granary; only changes the physical granary's activation state",
+  "id": "store_grain",
+  "kind": "logic",
+  "name": "Actually Open the Reserve Granary",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "activated"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "grain_porter",
+  "item_type_id": "person",
+  "name": "粮袋搬运工",
+  "description": "粮袋搬运工；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "granary"
+  },
+  "properties": {
+    "name": "粮袋搬运工",
+    "role": "粮袋搬运工"
+  },
+  "state": {
+    "status": "守粮"
+  }
+}

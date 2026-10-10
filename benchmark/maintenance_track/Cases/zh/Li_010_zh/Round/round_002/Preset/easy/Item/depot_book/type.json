@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "灰岩驿站案例中的 depot_book 实体类型",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "depot_book",
+  "kind": "item",
+  "name": "depot_book",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "capacity": {
+      "description": "场地固定容量，不是可任意增大的状态",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "state": {
+    "count": {
+      "description": "count 的当前状态",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

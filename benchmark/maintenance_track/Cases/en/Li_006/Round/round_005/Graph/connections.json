@@ -1,0 +1,124 @@
+{
+  "connections": {
+    "attack_lane__forward_line": {
+      "a_id": "attack_lane",
+      "b_id": "forward_line",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "attack_lane__forward_line",
+      "name": "attack_lane to forward_line",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_entry__camp_square": {
+      "a_id": "camp_entry",
+      "b_id": "camp_square",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_entry__camp_square",
+      "name": "camp_entry to camp_square",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_entry__granary_lane": {
+      "a_id": "camp_entry",
+      "b_id": "granary_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_entry__granary_lane",
+      "name": "camp_entry to granary_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_entry__muster_field": {
+      "a_id": "camp_entry",
+      "b_id": "muster_field",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_entry__muster_field",
+      "name": "camp_entry to muster_field",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_square__report_yard": {
+      "a_id": "camp_square",
+      "b_id": "report_yard",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "camp_square__report_yard",
+      "name": "camp_square to report_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "forward_line__breach_zhai": {
+      "a_id": "forward_line",
+      "b_id": "breach_zhai",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "forward_line__breach_zhai",
+      "name": "forward_line to breach_zhai",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "granary_lane__front_granary": {
+      "a_id": "granary_lane",
+      "b_id": "front_granary",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "granary_lane__front_granary",
+      "name": "granary_lane to front_granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "muster_field__attack_lane": {
+      "a_id": "muster_field",
+      "b_id": "attack_lane",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "muster_field__attack_lane",
+      "name": "muster_field to attack_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "muster_field__watch_tower_f": {
+      "a_id": "muster_field",
+      "b_id": "watch_tower_f",
+      "description": "adjacent road segment within the same district",
+      "form": "path",
+      "id": "muster_field__watch_tower_f",
+      "name": "muster_field to watch_tower_f",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grain_route_graph",
+  "type": "graph_connections"
+}

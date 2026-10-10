@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rope.json",
+  "description": "Cave-Mouth Guide Rope; when deployment is complete the cave-mouth fixed end is its only holder, its long tail runs through the entrance mid passage to the antechamber for contact checks, it is permanently left in place, and it is not used as another retrievable crevasse-crossing rope.",
+  "holder": {
+    "id": "a_yan",
+    "kind": "item"
+  },
+  "id": "guide_rope",
+  "item_type_id": "rope",
+  "kind": "item",
+  "name": "Cave-Mouth Guide Rope",
+  "properties": {
+    "name": "Cave-Mouth Guide Rope"
+  },
+  "state": {
+    "phase": "packed",
+    "tested": false
+  },
+  "type": "item_instance"
+}

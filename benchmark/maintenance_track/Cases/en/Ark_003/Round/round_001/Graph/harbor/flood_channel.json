@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Waterway carrying the tide into the West Gate; only boats may stay there, people cannot wade through",
+  "id": "flood_channel",
+  "kind": "graph",
+  "name": "West Gate Inflow Channel",
+  "parent_id": "harbor",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

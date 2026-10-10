@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Members of the self-governance group at the schoolyard actually see firelight outside the school through the wire fence; the characters remain inside the school, and the source of the firelight is not fabricated.",
+  "id": "ark1_students_observe_fire",
+  "kind": "logic",
+  "name": "Students at the schoolyard witness firelight outside the school",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "ark1_fire_observation",
+    "target_kind": "item",
+    "value": true
+  }
+}

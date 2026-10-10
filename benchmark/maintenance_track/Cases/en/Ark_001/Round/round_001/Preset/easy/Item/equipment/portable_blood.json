@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "The portable blood bank carried by the medical team, connected to the emergency room to supply blood for surgery",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "portable_blood",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Portable blood bank",
+  "properties": {
+    "function": "Emergency blood supply",
+    "name": "Portable blood bank"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

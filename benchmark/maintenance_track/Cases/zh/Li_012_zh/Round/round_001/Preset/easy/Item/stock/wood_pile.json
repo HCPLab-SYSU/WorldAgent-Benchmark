@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wood_pile",
+  "item_type_id": "stock",
+  "name": "首夜柴八捆",
+  "description": "首夜柴八捆；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "首夜柴八捆"
+  },
+  "state": {
+    "quantity": 8,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "wood_shed"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

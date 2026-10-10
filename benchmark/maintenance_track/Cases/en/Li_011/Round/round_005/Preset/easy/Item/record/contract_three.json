@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Third-batch delivery contract",
+  "holder": {
+    "id": "sign_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "contract_three",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Third-batch delivery contract",
+  "properties": {
+    "category": "record",
+    "name": "Third-batch delivery contract",
+    "source_text": "The third-batch twenty-bolt delivery contract, not yet signed or delivered."
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

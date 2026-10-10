@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Characters present observe the scene described in the document and record their observations; they do not automatically relay it, take it, photograph it, or form additional inferences.",
+  "id": "observe_scene",
+  "kind": "logic",
+  "name": "Actually observe the scene on site",
+  "trigger_inputs": {
+    "record": {
+      "description": "A record of this act with explicit content and source",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "The actor who actually executes this ability; the recipient when receiving a report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

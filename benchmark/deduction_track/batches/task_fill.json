@@ -1,0 +1,41 @@
+{
+  "output_root": "../../../run/deduction/full",
+  "api_config": "../../common/config/api_request.json",
+  "dsh": {
+    "image": "worldagent-dsh:local",
+    "version": "0.1.1-rc.2"
+  },
+  "paos": {
+    "image": "worldagent-paos:local",
+    "version": "0.1.4.post4"
+  },
+  "concurrency": {
+    "max_active": 10,
+    "port_start": 8020
+  },
+  "episode": {
+    "folds": 5,
+    "max_steps": 400,
+    "server_startup_timeout_seconds": 60
+  },
+  "tasks": [
+    {"case": "maplebrook", "mode": "naming", "protocol": "m2"},
+    {"case": "maplebrook", "mode": "open", "protocol": "m1"},
+    {"case": "maplebrook", "mode": "naming", "protocol": "m1"},
+    {"case": "ashspring", "mode": "naming", "protocol": "m2"},
+    {"case": "ashspring", "mode": "open", "protocol": "m1"},
+    {"case": "ashspring", "mode": "naming", "protocol": "m1"},
+    {"case": "orbit", "mode": "naming", "protocol": "m2"},
+    {"case": "orbit", "mode": "open", "protocol": "m1"},
+    {"case": "orbit", "mode": "naming", "protocol": "m1"},
+    {"case": "manor", "mode": "naming", "protocol": "m2"},
+    {"case": "manor", "mode": "open", "protocol": "m1"},
+    {"case": "manor", "mode": "naming", "protocol": "m1"},
+    {"case": "siege", "mode": "naming", "protocol": "m2"},
+    {"case": "siege", "mode": "open", "protocol": "m1"},
+    {"case": "siege", "mode": "naming", "protocol": "m1"},
+    {"case": "spy", "mode": "naming", "protocol": "m2"},
+    {"case": "spy", "mode": "open", "protocol": "m1"},
+    {"case": "spy", "mode": "naming", "protocol": "m1"}
+  ]
+}

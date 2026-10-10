@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "连接原北入口与外移的临时检查哨，不让绕行货车直接跳入城内。",
+  "id": "lg_north_road",
+  "kind": "graph",
+  "name": "龙门北侧城外道路",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

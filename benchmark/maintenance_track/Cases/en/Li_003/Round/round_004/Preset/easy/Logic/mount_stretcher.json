@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "a patient is mounted only when an empty stretcher is at the same place and that patient's treatment is complete; one stretcher carries one patient",
+  "id": "mount_stretcher",
+  "kind": "logic",
+  "name": "patient mounted on the corresponding stretcher",
+  "trigger_inputs": {
+    "container": {
+      "description": "the corresponding carrying container at the same place as the object and currently usable",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "entity": {
+      "description": "the people/stretchers/goods loaded this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

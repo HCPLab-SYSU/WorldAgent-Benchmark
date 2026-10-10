@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Write a set of examination observations the person has already completed onto an independent report carrier, preserving the box identity and operator; it does not replace the observed examination",
+  "id": "write_report",
+  "kind": "logic",
+  "name": "Write an independent examination report",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual observer and writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The actual text of this report",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "report": {
+      "description": "Independent report sheet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The examined boxes recorded by this report",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$report",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

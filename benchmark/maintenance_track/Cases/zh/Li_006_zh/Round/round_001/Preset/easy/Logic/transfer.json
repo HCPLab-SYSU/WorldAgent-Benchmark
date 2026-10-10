@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "transfer",
+  "name": "在同地交付或载入一个实物对象",
+  "description": "在同地交付或载入一个实物对象；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已在同地的实施者"
+    },
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "唯一对象"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同地接收者或容器"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  },
+  "asset_path": null
+}

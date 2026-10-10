@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "主闸与液压杆所在位置；半落卡死不等于封闭成功。",
+  "id": "north_main_gate",
+  "kind": "graph",
+  "name": "北门主闸",
+  "parent_id": "north_gate_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

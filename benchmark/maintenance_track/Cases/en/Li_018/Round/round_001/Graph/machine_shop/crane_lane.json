@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Central hauling bay of the main workshop",
+  "id": "crane_lane",
+  "kind": "graph",
+  "name": "Crane lane",
+  "parent_id": "machine_shop",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

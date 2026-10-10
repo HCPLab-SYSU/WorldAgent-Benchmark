@@ -1,0 +1,137 @@
+{
+  "connections": {
+    "cell_p2_p0__waterworks": {
+      "a_id": "cell_p2_p0",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p0__waterworks",
+      "name": "Levee Road (2,0) to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p1__laboratory": {
+      "a_id": "cell_p2_p1",
+      "b_id": "laboratory",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p1__laboratory",
+      "name": "Levee Road (2,1) to Laboratory",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p1__waterworks": {
+      "a_id": "cell_p2_p1",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p1__waterworks",
+      "name": "Levee Road (2,1) to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p2_p2__laboratory": {
+      "a_id": "cell_p2_p2",
+      "b_id": "laboratory",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p2_p2__laboratory",
+      "name": "Wasteland (2,2) to Laboratory",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p3_m1__waterworks": {
+      "a_id": "cell_p3_m1",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p3_m1__waterworks",
+      "name": "Levee Road (3,-1) to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m1__market": {
+      "a_id": "cell_p4_m1",
+      "b_id": "market",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p4_m1__market",
+      "name": "Wasteland (4,-1) to Market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "cell_p4_m1__waterworks": {
+      "a_id": "cell_p4_m1",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "cell_p4_m1__waterworks",
+      "name": "Wasteland (4,-1) to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "laboratory__market": {
+      "a_id": "laboratory",
+      "b_id": "market",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "laboratory__market",
+      "name": "Laboratory to Market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "laboratory__waterworks": {
+      "a_id": "laboratory",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "laboratory__waterworks",
+      "name": "Laboratory to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market__waterworks": {
+      "a_id": "market",
+      "b_id": "waterworks",
+      "description": "road between adjacent cells",
+      "form": "road",
+      "id": "market__waterworks",
+      "name": "Market to Waterworks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

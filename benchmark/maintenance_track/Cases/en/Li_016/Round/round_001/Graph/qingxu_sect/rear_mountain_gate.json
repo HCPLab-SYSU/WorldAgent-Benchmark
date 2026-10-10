@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "mine-lamp borrow/return location, not the mine-cave door body",
+  "id": "rear_mountain_gate",
+  "kind": "graph",
+  "name": "Rear Mountain Gate",
+  "parent_id": "qingxu_sect",
+  "q": 6,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

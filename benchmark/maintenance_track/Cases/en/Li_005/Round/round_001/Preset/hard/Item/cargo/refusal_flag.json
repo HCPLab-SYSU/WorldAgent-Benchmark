@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Wall-Top Refusal Flag; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "wall_parapet",
+    "kind": "second_level_graph"
+  },
+  "id": "refusal_flag",
+  "item_type_id": "cargo",
+  "kind": "item",
+  "name": "Wall-Top Refusal Flag",
+  "properties": {
+    "name": "Wall-Top Refusal Flag"
+  },
+  "state": {
+    "status": "Not Hoisted"
+  },
+  "type": "item_instance"
+}

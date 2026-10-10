@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "description": "Original compartment seal door, located outside sealed_access reachable from the area before the compartment; its initial sealed state is true; the corresponding passage is closed for the whole case and it is not used for no-load tests",
+  "holder": {
+    "id": "compartment",
+    "kind": "second_level_graph"
+  },
+  "id": "scene_door",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Original compartment seal door",
+  "properties": {
+    "source": "Original compartment seal door, located outside sealed_access reachable from the area before the compartment; its initial sealed state is true; the corresponding passage is closed for the whole case and it is not used for no-load tests"
+  },
+  "state": {
+    "measurement": [],
+    "pressed": false,
+    "sealed": true
+  },
+  "type": "item_instance"
+}

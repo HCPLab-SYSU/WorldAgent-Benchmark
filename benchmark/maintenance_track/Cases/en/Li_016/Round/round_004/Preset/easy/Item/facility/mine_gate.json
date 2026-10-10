@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "mouth of the rear-mountain spirit-vein cave, openable and closable",
+  "holder": {
+    "id": "spirit_mine_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "mine_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Spirit Vein Cave Mouth",
+  "properties": {
+    "name": "Spirit Vein Cave Mouth"
+  },
+  "state": {
+    "phase": "closed",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "leads along the pond's west edge to the clock-tower door; the tower interior opens in a later round",
+  "id": "tower_approach",
+  "kind": "graph",
+  "name": "tower-approach walkway",
+  "parent_id": "garden",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

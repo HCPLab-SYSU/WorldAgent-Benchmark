@@ -1,0 +1,169 @@
+{
+  "connections": {
+    "approach_to_wharf": {
+      "a_id": "wharf_approach",
+      "b_id": "wharf_gate",
+      "description": "Regional boundary reached by the cargo road",
+      "form": "gate",
+      "id": "approach_to_wharf",
+      "name": "Riverside Cargo Road to the Wharf Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "channel_to_exit": {
+      "a_id": "river_channel",
+      "b_id": "river_exit",
+      "description": "Only for a ship to actually sail out of this region",
+      "form": "waterway",
+      "id": "channel_to_exit",
+      "name": "Channel to the river-section exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "ship_only"
+      ]
+    },
+    "first_berth_to_channel": {
+      "a_id": "berth_ship",
+      "b_id": "river_channel",
+      "description": "Only for a merchant ship's actual departure",
+      "form": "waterway",
+      "id": "first_berth_to_channel",
+      "name": "First ship berth to the channel",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "ship_only"
+      ]
+    },
+    "quay_to_berth": {
+      "a_id": "quay_walk",
+      "b_id": "berth_ship",
+      "description": "People and carts may reach the same-cell bank side but cannot continue into the channel",
+      "form": "path",
+      "id": "quay_to_berth",
+      "name": "Bank lane to the first ship berth",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "land"
+      ]
+    },
+    "ramp_to_quay": {
+      "a_id": "cargo_ramp",
+      "b_id": "quay_walk",
+      "description": "Branch road bypassing the color verification work shed",
+      "form": "path",
+      "id": "ramp_to_quay",
+      "name": "North slope to the bank lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_desk__verify_shed": {
+      "a_id": "return_desk",
+      "b_id": "verify_shed",
+      "description": "Wharf passage",
+      "form": "path",
+      "id": "return_desk__verify_shed",
+      "name": "return_desk to verify_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_to_quay": {
+      "a_id": "return_desk",
+      "b_id": "quay_walk",
+      "description": "Wharf south branch",
+      "form": "path",
+      "id": "return_to_quay",
+      "name": "Return Desk to the bank lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sign_desk__verify_shed": {
+      "a_id": "sign_desk",
+      "b_id": "verify_shed",
+      "description": "Wharf passage",
+      "form": "path",
+      "id": "sign_desk__verify_shed",
+      "name": "sign_desk to verify_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sign_to_ramp": {
+      "a_id": "sign_desk",
+      "b_id": "cargo_ramp",
+      "description": "Bank-side north branch",
+      "form": "path",
+      "id": "sign_to_ramp",
+      "name": "Signing desk to the north slope",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sub_wash__wharf_gate": {
+      "a_id": "sub_wash",
+      "b_id": "wharf_gate",
+      "description": "Wharf passage",
+      "form": "path",
+      "id": "sub_wash__wharf_gate",
+      "name": "sub_wash to wharf_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "verify_shed__wharf_gate": {
+      "a_id": "verify_shed",
+      "b_id": "wharf_gate",
+      "description": "Wharf passage",
+      "form": "path",
+      "id": "verify_shed__wharf_gate",
+      "name": "verify_shed to wharf_gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "verify_to_quay": {
+      "a_id": "verify_shed",
+      "b_id": "quay_walk",
+      "description": "Continuous hauling road outside the shed",
+      "form": "path",
+      "id": "verify_to_quay",
+      "name": "Color verification shed to the bank lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "weaving_order_graph",
+  "type": "graph_connections"
+}

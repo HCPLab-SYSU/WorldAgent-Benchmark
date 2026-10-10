@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "既有教室相邻的教学房间，不预置额外学生。",
+  "id": "school_classroom_east",
+  "kind": "graph",
+  "name": "东侧教室",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

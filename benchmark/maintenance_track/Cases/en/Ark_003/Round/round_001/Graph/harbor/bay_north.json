@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Branch bay on the open-sea side; it is not connected to the inner inflow bay across the seawall",
+  "id": "bay_north",
+  "kind": "graph",
+  "name": "Outer Bay North Branch",
+  "parent_id": "harbor",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

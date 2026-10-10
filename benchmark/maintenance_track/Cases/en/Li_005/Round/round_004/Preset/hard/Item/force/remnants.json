@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Small Refusing-Enemy Remnant; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "back_lane",
+    "kind": "second_level_graph"
+  },
+  "id": "remnants",
+  "item_type_id": "force",
+  "kind": "item",
+  "name": "Small Refusing-Enemy Remnant",
+  "properties": {
+    "name": "Small Refusing-Enemy Remnant"
+  },
+  "state": {
+    "status": "Cornered"
+  },
+  "type": "item_instance"
+}

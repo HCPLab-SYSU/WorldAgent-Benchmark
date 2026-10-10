@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "No-load alarm contact on the service room test bench; separate from the original alarm seat; initially unpressed; recovers when released",
+  "holder": {
+    "id": "service_bench",
+    "kind": "second_level_graph"
+  },
+  "id": "alarm_rig",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Service room test alarm contact",
+  "properties": {
+    "source": "No-load alarm contact on the service room test bench; separate from the original alarm seat; initially unpressed; recovers when released"
+  },
+  "state": {
+    "measurement": [],
+    "pressed": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "search_team",
+  "item_type_id": "convoy_team",
+  "name": "寻踪小队",
+  "description": "寻踪小队；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "properties": {
+    "name": "寻踪小队",
+    "role": "寻踪小队"
+  },
+  "state": {
+    "ready": true,
+    "phase": "camped"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "canyon_mouth"
+  }
+}

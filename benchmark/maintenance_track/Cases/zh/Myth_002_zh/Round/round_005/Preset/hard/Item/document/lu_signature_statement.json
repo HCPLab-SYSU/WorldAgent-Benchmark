@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lu_signature_statement",
+  "item_type_id": "document",
+  "name": "陆灯签单见证纸",
+  "description": "用于本轮独立见证陈述的空白纸",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "陆灯对当晚亲见签单的陈述"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

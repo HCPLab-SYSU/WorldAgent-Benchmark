@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "West Gate reinforcements, not the main force that has yet to reach the North Gate",
+  "holder": {
+    "id": "west_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_west_police",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Military police heading to the West Gate",
+  "properties": {
+    "name": "Military police heading to the West Gate",
+    "role": "West Gate reinforcements, not the main force that has yet to reach the North Gate"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

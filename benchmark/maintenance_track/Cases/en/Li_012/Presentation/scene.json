@@ -1,0 +1,972 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "bar": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "inn's old door bar"
+        },
+        "cash_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "money box"
+        },
+        "common_bed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A039",
+          "description": "common-room beds"
+        },
+        "door": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A020",
+          "description": "inn door leaf"
+        },
+        "dough_basin": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A026",
+          "description": "dough portion basin"
+        },
+        "flour_initial": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A025",
+          "description": "first-night thirty portions of flour"
+        },
+        "guest_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A008",
+          "description": "bed allocation book"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A007",
+          "description": "innkeeper"
+        },
+        "kneading": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "dough-kneading process entity"
+        },
+        "night_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A002",
+          "description": "two night guests at Table 1"
+        },
+        "night_2": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A004",
+          "description": "two night guests at Table 2"
+        },
+        "night_3": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A005",
+          "description": "two night guests at Table 3"
+        },
+        "night_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A041",
+          "description": "sealed night ledger"
+        },
+        "night_pay1": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A034",
+          "description": "joint meal-payment purse of the first two tables"
+        },
+        "night_pay3": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A037",
+          "description": "Table 3 meal-money purse"
+        },
+        "storm": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A009",
+          "description": "external wind force"
+        },
+        "stove": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A027",
+          "description": "stove"
+        },
+        "table_1": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A031",
+          "description": "Table 1"
+        },
+        "table_2": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Table 2"
+        },
+        "table_3": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A033",
+          "description": "Table 3"
+        },
+        "tray_1": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A028",
+          "description": "Table 1's separate plate"
+        },
+        "tray_2": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A029",
+          "description": "Table 2's separate plate"
+        },
+        "tray_3": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A030",
+          "description": "Table 3's separate plate"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "fixed facilities and process entities"
+        },
+        "type_money": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A036",
+          "description": "actual money box or carried purse"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "two-person guest group moving together"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "inn staff and craftsmen"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "independent historical ledger"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A016",
+          "description": "independent measurable material batch"
+        },
+        "type_weather": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A012",
+          "description": "external weather phase"
+        },
+        "waiter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "waiter"
+        },
+        "wood_pile": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A015",
+          "description": "first-night eight bundles of firewood"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "bar": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "inn's old door bar"
+        },
+        "booking": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A061",
+          "description": "booking slip and next-year contract record"
+        },
+        "booking_post": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A060",
+          "description": "physical booking slip brought by the messenger"
+        },
+        "breakfast_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A054",
+          "description": "two morning guests at Table 1"
+        },
+        "breakfast_2": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A055",
+          "description": "two morning guests at Table 2"
+        },
+        "breakfast_pay": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A056",
+          "description": "morning guests' joint payment purse"
+        },
+        "cash_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "money box"
+        },
+        "common_floor": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A058",
+          "description": "common-room floor slab"
+        },
+        "door": {
+          "asset_path": "Assets/objects/Li/gate.json",
+          "availability_id": "A020",
+          "description": "inn door leaf"
+        },
+        "dough_basin": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A026",
+          "description": "dough portion basin"
+        },
+        "flour_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A052",
+          "description": "grain merchant's receiving purse"
+        },
+        "flour_spring": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A053",
+          "description": "twenty portions of restock flour"
+        },
+        "flourseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A051",
+          "description": "grain merchant"
+        },
+        "hall_floor": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A057",
+          "description": "hall floor slab"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A007",
+          "description": "innkeeper"
+        },
+        "kneading": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "dough-kneading process entity"
+        },
+        "messenger": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A059",
+          "description": "caravan messenger"
+        },
+        "morning_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A045",
+          "description": "morning ledger"
+        },
+        "night_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A002",
+          "description": "two night guests at Table 1"
+        },
+        "night_2": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A004",
+          "description": "two night guests at Table 2"
+        },
+        "night_3": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A005",
+          "description": "two night guests at Table 3"
+        },
+        "noon_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A062",
+          "description": "pre-noon settlement"
+        },
+        "storm": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A009",
+          "description": "external wind force"
+        },
+        "stove": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A027",
+          "description": "stove"
+        },
+        "table_1": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A031",
+          "description": "Table 1"
+        },
+        "table_2": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Table 2"
+        },
+        "tray_1": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A028",
+          "description": "Table 1's separate plate"
+        },
+        "tray_2": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A029",
+          "description": "Table 2's separate plate"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "fixed facilities and process entities"
+        },
+        "type_money": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A036",
+          "description": "actual money box or carried purse"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "two-person guest group moving together"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "inn staff and craftsmen"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "independent historical ledger"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A016",
+          "description": "independent measurable material batch"
+        },
+        "type_weather": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A012",
+          "description": "external weather phase"
+        },
+        "waiter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "waiter"
+        },
+        "waiter_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A046",
+          "description": "waiter's purchasing purse"
+        },
+        "wood_pile": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A015",
+          "description": "first-night eight bundles of firewood"
+        },
+        "wood_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A049",
+          "description": "firewood merchant's receiving purse"
+        },
+        "wood_spring": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A050",
+          "description": "six bundles of restock firewood"
+        },
+        "woodseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A048",
+          "description": "firewood merchant"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A072",
+          "description": "one hundred twenty bricks"
+        },
+        "brick_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A071",
+          "description": "brick merchant's receiving purse"
+        },
+        "brick_work": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A080",
+          "description": "claimed brick batch"
+        },
+        "brickseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A070",
+          "description": "brick merchant"
+        },
+        "carpenter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A077",
+          "description": "carpenter"
+        },
+        "cash_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "money box"
+        },
+        "frame": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A081",
+          "description": "shared beam frame of the row of guest-and-cargo rooms"
+        },
+        "guest_room": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A086",
+          "description": "new guest-room beds"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A075",
+          "description": "hired worker A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A076",
+          "description": "hired worker B"
+        },
+        "hire_notice": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A073",
+          "description": "recruitment notice paper"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A007",
+          "description": "innkeeper"
+        },
+        "iron_blank": {
+          "asset_path": "Assets/objects/Li/workpiece.json",
+          "availability_id": "A084",
+          "description": "blacksmith's own door-bar iron blank"
+        },
+        "latch_new": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A085",
+          "description": "new door-bar iron piece"
+        },
+        "mason": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A079",
+          "description": "tiler"
+        },
+        "old_panel": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A065",
+          "description": "door leaf awaiting repair"
+        },
+        "old_roof": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A063",
+          "description": "wind-damaged roof ridge"
+        },
+        "old_window": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A064",
+          "description": "wind-damaged window lattice"
+        },
+        "repair_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "repair progress and settlement"
+        },
+        "roof": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A082",
+          "description": "shared wall and roof of the row of guest-and-cargo rooms"
+        },
+        "smith": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A083",
+          "description": "blacksmith"
+        },
+        "timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A069",
+          "description": "twelve pieces of timber"
+        },
+        "timber_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A068",
+          "description": "timber merchant's receiving purse"
+        },
+        "timber_work": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A078",
+          "description": "claimed timber batch"
+        },
+        "timberseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A067",
+          "description": "timber merchant"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "fixed facilities and process entities"
+        },
+        "type_money": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A036",
+          "description": "actual money box or carried purse"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "two-person guest group moving together"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "inn staff and craftsmen"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "independent historical ledger"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A016",
+          "description": "independent measurable material batch"
+        },
+        "waiter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "waiter"
+        },
+        "waiter_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A046",
+          "description": "waiter's purchasing purse"
+        },
+        "warehouse": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A087",
+          "description": "storehouse facility"
+        },
+        "worker_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "hired worker roster"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "booking": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A061",
+          "description": "booking slip and next-year contract record"
+        },
+        "caravan_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A088",
+          "description": "leader and one companion"
+        },
+        "caravan_2": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A089",
+          "description": "two people of the second caravan group"
+        },
+        "caravan_3": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A090",
+          "description": "two people of the third caravan group"
+        },
+        "caravan_pay": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A092",
+          "description": "leader's banquet/lodging and deposit purse"
+        },
+        "cargo_cart": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A096",
+          "description": "caravan cart parked in the rear yard"
+        },
+        "cargo_keep": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A095",
+          "description": "ten units of retained caravan cargo"
+        },
+        "cargo_out": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A097",
+          "description": "ten units of caravan cargo awaiting pickup"
+        },
+        "cash_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "money box"
+        },
+        "casual_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A091",
+          "description": "two casual guests"
+        },
+        "common_bed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A039",
+          "description": "common-room beds"
+        },
+        "dough_basin": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A026",
+          "description": "dough portion basin"
+        },
+        "flour_banquet": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A094",
+          "description": "thirty portions of banquet flour"
+        },
+        "flour_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A052",
+          "description": "grain merchant's receiving purse"
+        },
+        "flourseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A051",
+          "description": "grain merchant"
+        },
+        "guest_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A008",
+          "description": "bed allocation book"
+        },
+        "guest_room": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A086",
+          "description": "new guest-room beds"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A075",
+          "description": "hired worker A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A076",
+          "description": "hired worker B"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A007",
+          "description": "innkeeper"
+        },
+        "keeper_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A093",
+          "description": "innkeeper's purchasing purse"
+        },
+        "kneading": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "dough-kneading process entity"
+        },
+        "opening_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "opening settlement"
+        },
+        "stove": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A027",
+          "description": "stove"
+        },
+        "table_1": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A031",
+          "description": "Table 1"
+        },
+        "table_2": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Table 2"
+        },
+        "table_3": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A033",
+          "description": "Table 3"
+        },
+        "tray_1": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A028",
+          "description": "Table 1's separate plate"
+        },
+        "tray_2": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A029",
+          "description": "Table 2's separate plate"
+        },
+        "tray_3": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A030",
+          "description": "Table 3's separate plate"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "fixed facilities and process entities"
+        },
+        "type_money": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A036",
+          "description": "actual money box or carried purse"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "two-person guest group moving together"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "inn staff and craftsmen"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "independent historical ledger"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A016",
+          "description": "independent measurable material batch"
+        },
+        "wage_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A099",
+          "description": "shared wage purse of the two hired workers"
+        },
+        "waiter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "waiter"
+        },
+        "warehouse": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A087",
+          "description": "storehouse facility"
+        },
+        "wood_pile": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A015",
+          "description": "first-night eight bundles of firewood"
+        },
+        "wood_spring": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A050",
+          "description": "six bundles of restock firewood"
+        },
+        "worker_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "hired worker roster"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "annual_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A111",
+          "description": "year-end general ledger"
+        },
+        "booking": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A061",
+          "description": "booking slip and next-year contract record"
+        },
+        "brace_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A101",
+          "description": "rope material for reinforcing the thatch shed"
+        },
+        "brick": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A072",
+          "description": "one hundred twenty bricks"
+        },
+        "caravan_1": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A088",
+          "description": "leader and one companion"
+        },
+        "cargo_cart": {
+          "asset_path": "Assets/objects/Li/handcart.json",
+          "availability_id": "A096",
+          "description": "caravan cart parked in the rear yard"
+        },
+        "cargo_keep": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A095",
+          "description": "ten units of retained caravan cargo"
+        },
+        "carpenter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A077",
+          "description": "carpenter"
+        },
+        "cash_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "money box"
+        },
+        "flour_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A052",
+          "description": "grain merchant's receiving purse"
+        },
+        "flourseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A051",
+          "description": "grain merchant"
+        },
+        "fodder_shed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A100",
+          "description": "fodder shed"
+        },
+        "helper_a": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A075",
+          "description": "hired worker A"
+        },
+        "helper_b": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A076",
+          "description": "hired worker B"
+        },
+        "innkeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A007",
+          "description": "innkeeper"
+        },
+        "pickles": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A106",
+          "description": "pickle jar filled with vegetables awaiting sealing"
+        },
+        "season": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A103",
+          "description": "external winter weather"
+        },
+        "tank_water": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A110",
+          "description": "usable clean water in the tank"
+        },
+        "timber": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A069",
+          "description": "twelve pieces of timber"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "fixed facilities and process entities"
+        },
+        "type_money": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A036",
+          "description": "actual money box or carried purse"
+        },
+        "type_party": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "two-person guest group moving together"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A010",
+          "description": "inn staff and craftsmen"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "independent historical ledger"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A016",
+          "description": "independent measurable material batch"
+        },
+        "type_weather": {
+          "asset_path": "Assets/objects/Li/none.json",
+          "availability_id": "A012",
+          "description": "external weather phase"
+        },
+        "wage_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A099",
+          "description": "shared wage purse of the two hired workers"
+        },
+        "waiter": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A013",
+          "description": "waiter"
+        },
+        "waiter_purse": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A046",
+          "description": "waiter's purchasing purse"
+        },
+        "warehouse": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A087",
+          "description": "storehouse facility"
+        },
+        "water_bucket": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A109",
+          "description": "water bucket"
+        },
+        "water_tank": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A107",
+          "description": "water tank to be cleaned and winterproofed"
+        },
+        "well_water": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A108",
+          "description": "ten portions of well water available this time"
+        },
+        "winter_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A102",
+          "description": "winter-storage inventory"
+        },
+        "winter_rice": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A105",
+          "description": "twenty units of grain"
+        },
+        "wood_receipts": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A049",
+          "description": "firewood merchant's receiving purse"
+        },
+        "wood_winter": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A104",
+          "description": "twelve bundles of winter firewood"
+        },
+        "woodseller": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A048",
+          "description": "firewood merchant"
+        },
+        "worker_roster": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "hired worker roster"
+        }
+      }
+    }
+  },
+  "title": "Li_012: Stormy Night Inn"
+}

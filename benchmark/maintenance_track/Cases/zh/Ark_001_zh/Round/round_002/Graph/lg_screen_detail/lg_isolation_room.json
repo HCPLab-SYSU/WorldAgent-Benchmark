@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "R2阳性者隔离观察设施所在独立房间，不与R3四名常规观察者同室。",
+  "id": "lg_isolation_room",
+  "kind": "graph",
+  "name": "筛查点隔离观察室",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "isolation",
+  "type": "second_level_graph_meta"
+}

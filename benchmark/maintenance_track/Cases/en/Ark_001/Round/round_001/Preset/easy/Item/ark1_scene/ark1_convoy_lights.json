@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "A train of vehicle lights along the southern section of Central Avenue",
+  "holder": {
+    "id": "street_south",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_convoy_lights",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Convoy light group on the southern section",
+  "properties": {
+    "name": "Convoy light group on the southern section",
+    "purpose": "A train of vehicle lights along the southern section of Central Avenue"
+  },
+  "state": {
+    "status": "off"
+  },
+  "type": "item_instance"
+}

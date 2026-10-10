@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "the jewel box in the study that holds the heirloom pocket watch",
+  "holder": {
+    "id": "study",
+    "kind": "second_level_graph"
+  },
+  "id": "jewel_box",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Study Jewel Box",
+  "properties": {
+    "name": "Study Jewel Box"
+  },
+  "state": {
+    "sealed": false,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

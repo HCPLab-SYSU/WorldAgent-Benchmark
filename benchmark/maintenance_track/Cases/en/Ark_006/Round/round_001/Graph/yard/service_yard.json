@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "walkable work area between the maintenance shed and the siding",
+  "id": "service_yard",
+  "kind": "graph",
+  "name": "Service Work Apron",
+  "parent_id": "yard",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

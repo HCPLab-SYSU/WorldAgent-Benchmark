@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_path",
+  "parent_id": "garden",
+  "name": "南步道",
+  "description": "钟旁、东南转弯与西侧环路的汇合路段",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

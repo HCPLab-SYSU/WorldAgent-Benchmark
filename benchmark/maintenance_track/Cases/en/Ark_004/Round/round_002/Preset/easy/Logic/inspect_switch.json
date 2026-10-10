@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The actor inspects the specified power switch at its operating point; it only records the actual inspection and does not change the connected state or replace closing the switch.",
+  "id": "inspect_switch",
+  "kind": "logic",
+  "name": "Inspect Power Switch On Site",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually inspects beside the power switch",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The original power switch inspected this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

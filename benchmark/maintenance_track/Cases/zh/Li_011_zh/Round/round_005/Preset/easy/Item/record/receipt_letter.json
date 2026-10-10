@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "receipt_letter",
+  "item_type_id": "record",
+  "name": "商号回执",
+  "description": "商号回执",
+  "holder": {
+    "kind": "item",
+    "id": "merchant_steward"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "商号回执",
+    "category": "record",
+    "source_text": "无"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

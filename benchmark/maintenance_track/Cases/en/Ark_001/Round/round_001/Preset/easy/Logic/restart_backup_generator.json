@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The engineering team restarts the backup generator with the cooperation of the maintenance crew, recording only that the unit is running; does not specify a unique part replacement process.",
+  "id": "restart_backup_generator",
+  "kind": "logic",
+  "name": "Cooperatively restart the backup generator",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "backup_generator",
+    "target_kind": "item",
+    "value": true
+  }
+}

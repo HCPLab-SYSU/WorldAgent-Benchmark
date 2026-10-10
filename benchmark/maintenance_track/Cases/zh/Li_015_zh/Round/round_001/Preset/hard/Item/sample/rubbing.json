@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rubbing",
+  "item_type_id": "sample",
+  "name": "刻符拓片纸",
+  "description": "刻符拓片纸；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "刻符拓片纸"
+  },
+  "state": {
+    "phase": "blank"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_che"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "in-between stretch where the market street leads to the inn",
+  "id": "inn_lane",
+  "kind": "graph",
+  "name": "Inn Lane",
+  "parent_id": "ashford_town",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

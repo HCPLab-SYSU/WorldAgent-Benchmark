@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "culvert_reserve",
+  "item_type_id": "water_tank",
+  "name": "涵洞原存水",
+  "description": "涵洞原存水；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "涵洞原存水",
+    "site": "涵洞原存水",
+    "capacity": 20
+  },
+  "state": {
+    "status": "stored",
+    "stock": 6,
+    "checked_stock": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "culvert_hole"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "stock_yard",
+  "parent_id": "granite_reach",
+  "name": "料场",
+  "description": "已运达建材的集中保管处",
+  "q": 2,
+  "r": 0,
+  "terrain": "yard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

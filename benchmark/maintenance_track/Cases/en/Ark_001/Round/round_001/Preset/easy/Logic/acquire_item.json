@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The actor physically picks up the actual object on site; only the item holder is changed to that actor; the actor must already be able to touch the object on site. Does not substitute for transport, delivery, or entering a room.",
+  "id": "acquire_item",
+  "kind": "logic",
+  "name": "Pick up the actual object on site",
+  "trigger_inputs": {
+    "container": {
+      "description": "The actual actor who picks up the object and becomes its holder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The actual object picked up",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "登记等候者，人数未规定；尚未成队或已成长队",
+  "holder": {
+    "id": "north_approach",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_north_queue",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "北门等候人群",
+  "properties": {
+    "name": "北门等候人群",
+    "purpose": "登记等候者，人数未规定；尚未成队或已成长队"
+  },
+  "state": {
+    "status": "not_queued"
+  },
+  "type": "item_instance"
+}

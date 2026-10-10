@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clerk",
+  "item_type_id": "person",
+  "name": "账房先生",
+  "description": "账房先生",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "counting_room"
+  },
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": "账房先生",
+    "category": "person"
+  },
+  "state": {
+    "activity": "空闲"
+  }
+}

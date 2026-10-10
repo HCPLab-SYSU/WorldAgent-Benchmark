@@ -1,0 +1,59 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "符工考核案例中的 register 实体类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "id": "register",
+  "kind": "item",
+  "name": "register",
+  "properties": {
+    "category": {
+      "description": "category 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "content 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "review": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "review 的实际状态"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "archived 的实际状态"
+    },
+    "self_check": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "self_check 的实际状态"
+    },
+    "decision": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "decision 的实际状态"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "sealed 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

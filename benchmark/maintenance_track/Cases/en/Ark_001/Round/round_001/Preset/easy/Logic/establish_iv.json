@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The emergency room doctor actually establishes intravenous access for this batch of seriously wounded.",
+  "id": "establish_iv",
+  "kind": "logic",
+  "name": "Establish intravenous access for the seriously wounded",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.iv_access",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  }
+}

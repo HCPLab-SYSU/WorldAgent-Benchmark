@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "coolant_gallery",
+  "parent_id": "machine_shop",
+  "name": "冷却通廊",
+  "description": "阀组接头与压力表的实际操作点",
+  "q": 3,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

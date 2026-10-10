@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "When the school locks the main gate, it simultaneously closes the passage from outside the school gate into the teaching corridor, but does not close the passage for students inside the school to classrooms.",
+  "id": "ark1_close_school_classroom_entrance",
+  "kind": "logic",
+  "name": "Lock the school's teaching entrance passage",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "school_front__school_corridor",
+    "target_kind": "connection",
+    "value": false
+  }
+}

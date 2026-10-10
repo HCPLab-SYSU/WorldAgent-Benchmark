@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "一号面作业面（限员 8 人）",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "face_one_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "一号塌体工作面",
+  "properties": {
+    "category": "site",
+    "name": "一号塌体工作面"
+  },
+  "state": {
+    "capacity": 8,
+    "status": "未清渣",
+    "registered_count": 0,
+    "cycle_advance": 0
+  },
+  "type": "item_instance"
+}

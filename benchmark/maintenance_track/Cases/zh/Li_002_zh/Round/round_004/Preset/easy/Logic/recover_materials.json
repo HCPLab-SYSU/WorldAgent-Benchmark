@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "recover_materials",
+  "name": "清点封存并记录物资分账",
+  "description": "记录一直在原场的300只未用沙袋与15方石料，旧围袋桩木已运回后单列旧料，不修改数量或 holder",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次单一行为的直接对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次操作实际产生的字段值，不包含其他阶段"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

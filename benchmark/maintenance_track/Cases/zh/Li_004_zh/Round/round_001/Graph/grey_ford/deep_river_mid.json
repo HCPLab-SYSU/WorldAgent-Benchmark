@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "deep_river_mid",
+  "parent_id": "grey_ford",
+  "name": "深急河槽中段",
+  "description": "连续河道边界，隔断北南两岸",
+  "q": -3,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

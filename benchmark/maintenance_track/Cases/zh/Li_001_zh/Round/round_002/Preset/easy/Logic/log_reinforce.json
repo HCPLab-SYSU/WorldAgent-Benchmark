@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_reinforce",
+  "name": "消防增援出动",
+  "description": "增援队伍在消防站接到警报后转为出动；不包含到巷口的移动",
+  "asset_path": null,
+  "trigger_inputs": {
+    "team": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$team",
+    "path": "state.status",
+    "value": "出动"
+  }
+}

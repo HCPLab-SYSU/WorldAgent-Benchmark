@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The radiator in automatic mode enters its cooling phase on its own; no personnel presence is required, and it does not simultaneously draft, send or stop the order.",
+  "id": "start_cooling",
+  "kind": "logic",
+  "name": "Auto-start Cooling",
+  "trigger_inputs": {
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "cooling"
+  }
+}

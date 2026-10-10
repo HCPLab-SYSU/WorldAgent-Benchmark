@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/void.json",
+  "description": "an empty shaft beside the stair top, not standable floor",
+  "id": "guest_void",
+  "kind": "graph",
+  "name": "stairwell parapet",
+  "parent_id": "guest_floor",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "void",
+  "type": "second_level_graph_meta"
+}

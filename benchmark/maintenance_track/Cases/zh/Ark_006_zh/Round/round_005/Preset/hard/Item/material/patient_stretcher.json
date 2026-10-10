@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "patient_stretcher",
+  "item_type_id": "material",
+  "name": "转运担架",
+  "description": "帕恩已备在身边的担架，用于从诊疗车把受伤铆工送入诊所。",
+  "asset_path": "Assets/objects/Ark/rail_supply.json",
+  "properties": {
+    "purpose": "帕恩已备在身边的担架，用于从诊疗车把受伤铆工送入诊所。"
+  },
+  "state": {
+    "consumed": false,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "pan"
+  }
+}

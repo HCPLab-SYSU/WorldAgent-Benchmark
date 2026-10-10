@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "vent_socket",
+  "item_type_id": "fixture",
+  "name": "风口火把壁座",
+  "description": "风口火把壁座；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "风口火把壁座"
+  },
+  "state": {
+    "phase": "present"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "air_vent"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

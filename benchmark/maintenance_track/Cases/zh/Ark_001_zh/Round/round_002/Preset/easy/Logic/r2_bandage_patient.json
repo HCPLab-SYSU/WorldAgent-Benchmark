@@ -1,0 +1,36 @@
+{
+  "description": "已获许可且已在收容点的医护使用包扎器械实际给指定受审伤兵包扎，只改变其护理状态，不移动伤兵或解除受审。",
+  "id": "r2_bandage_patient",
+  "kind": "logic",
+  "name": "给收容伤兵包扎",
+  "trigger_inputs": {
+    "kit": {
+      "description": "包扎器械",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medic": {
+      "description": "现场医护",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "受治伤兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "permission": {
+      "description": "附不得带走限制的许可",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "bandaged"
+  },
+  "asset_path": null
+}

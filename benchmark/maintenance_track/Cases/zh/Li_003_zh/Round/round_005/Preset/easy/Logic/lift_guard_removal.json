@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把警戒解除撤卡记入警戒哨状态；单项写入 state.status",
+  "id": "lift_guard_removal",
+  "kind": "logic",
+  "name": "登记警戒解除",
+  "trigger_inputs": {
+    "barrier": {
+      "description": "触发时提供的 barrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$barrier",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

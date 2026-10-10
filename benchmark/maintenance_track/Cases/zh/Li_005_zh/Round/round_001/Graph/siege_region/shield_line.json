@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shield_line",
+  "parent_id": "siege_region",
+  "name": "外壕城侧盾阵",
+  "description": "外壕城侧盾阵；有限地图中的实际地块",
+  "q": -1,
+  "r": 1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

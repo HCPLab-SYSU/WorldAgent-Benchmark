@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "landing descended from the control vestibule",
+  "id": "control_landing",
+  "kind": "graph",
+  "name": "control stair bottom",
+  "parent_id": "understage",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "stairs"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

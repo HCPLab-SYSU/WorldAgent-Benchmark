@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "back_lane",
+  "parent_id": "moor_estate",
+  "name": "后院泥径",
+  "description": "仆舍后侧连续泥地，到侧门的弯道路段",
+  "q": -2,
+  "r": 4,
+  "terrain": "road",
+  "tags": [
+    "mud_path"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

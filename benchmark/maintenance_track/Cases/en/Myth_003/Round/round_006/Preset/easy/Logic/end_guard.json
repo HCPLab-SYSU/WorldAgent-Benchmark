@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A custodian ends sustained guard, stopping only the guard state, without automatically archiving or locking a cabinet",
+  "id": "end_guard",
+  "kind": "logic",
+  "name": "End original-page guard",
+  "trigger_inputs": {
+    "person": {
+      "description": "Handover custodian",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.guarding",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

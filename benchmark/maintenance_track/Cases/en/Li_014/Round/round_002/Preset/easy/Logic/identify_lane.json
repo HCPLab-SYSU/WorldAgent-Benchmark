@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Identify the dry lane or the starting footprint on site; writes only this path and does not replace arrival or other phases",
+  "id": "identify_lane",
+  "kind": "logic",
+  "name": "Identify the dry lane or the starting footprint on site",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "identified"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "guard_inlet",
+  "name": "值守西闸来水口",
+  "description": "港口值班员在岸上来水观察台守候西闸来水口；不进入水道、打开闸门或改变设备状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "执行值守的港口值班员"
+    },
+    "gate": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保持关闭且有人值守的西闸"
+    }
+  },
+  "write": null
+}

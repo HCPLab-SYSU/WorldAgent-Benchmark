@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_guard",
+  "name": "结束原纸看护",
+  "description": "一名保管员结束持续看护，只停止看护状态，不自动归档或锁柜",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "交班保管员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.guarding",
+    "value": false
+  }
+}

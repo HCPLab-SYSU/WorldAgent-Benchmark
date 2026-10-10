@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化近卫局整体：正门、门厅、值班、督察简报、调度、证件窗口、内院与后勤通道。",
+  "id": "lg_hq_detail",
+  "kind": "graph",
+  "name": "龙门近卫局详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_hq_entry",
+    "lg_hq_lobby",
+    "lg_hq_duty_room",
+    "lg_hq_briefing",
+    "lg_hq_dispatch",
+    "lg_hq_records",
+    "lg_hq_yard",
+    "lg_hq_service"
+  ],
+  "type": "first_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Solid partition between the north working wing and the optics spare-parts area",
+  "id": "dark_partition",
+  "kind": "graph",
+  "name": "Light-Blocking Partition",
+  "parent_id": "court",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "wall"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

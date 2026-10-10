@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "The north and south shallow reaches connect; other river sections are deep and rapid and cannot be crossed",
+  "id": "ford_crossing",
+  "kind": "graph",
+  "name": "Sole North-South Ford Crossing",
+  "parent_id": "grey_ford",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

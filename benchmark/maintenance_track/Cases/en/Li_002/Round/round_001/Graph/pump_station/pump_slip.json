@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "the onshore maintenance slipway outside the pump pad, not the outfall channel",
+  "id": "pump_slip",
+  "kind": "graph",
+  "name": "pump removal slipway",
+  "parent_id": "pump_station",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

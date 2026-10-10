@@ -1,0 +1,26 @@
+{
+  "description": "军警在农业站据点角落找到半张手绘地图；实际把本次内容写入记录。",
+  "id": "find_observation_map",
+  "kind": "logic",
+  "name": "发现半张观测地图",
+  "trigger_inputs": {
+    "actor": {
+      "description": "搜索军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "实际找到的地图原件",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "farm_map_discovery",
+    "target_kind": "item",
+    "value": "已在据点角落找到圈出三个制高点、标注观测的半张地图"
+  },
+  "asset_path": null
+}

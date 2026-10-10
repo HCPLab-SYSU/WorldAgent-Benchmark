@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "parley_tent_item",
+  "item_type_id": "operating_site",
+  "name": "共管谈判帐",
+  "description": "共管谈判帐；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/tent.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "parley_tent"
+  },
+  "properties": {
+    "name": "共管谈判帐"
+  },
+  "state": {
+    "status": "未搭建",
+    "channel_open": null
+  }
+}

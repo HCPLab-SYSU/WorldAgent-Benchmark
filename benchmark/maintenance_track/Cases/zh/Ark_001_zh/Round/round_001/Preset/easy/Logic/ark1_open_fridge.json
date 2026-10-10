@@ -1,0 +1,15 @@
+{
+  "description": "血库技工打开冷藏柜门，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_open_fridge",
+  "kind": "logic",
+  "name": "血库技工打开冷藏柜门",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_fridge_door",
+    "target_kind": "item",
+    "value": "open"
+  },
+  "asset_path": null
+}

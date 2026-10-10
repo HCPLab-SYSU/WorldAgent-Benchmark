@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "在贫民区北侧抵抗、随后奉令向南突围的整合残部",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "northern_remnants",
+  "item_type_id": "combat_force",
+  "kind": "item",
+  "name": "北侧整合残部",
+  "properties": {
+    "name": "北侧整合残部",
+    "role": "整合残部"
+  },
+  "state": {
+    "attempts": 0,
+    "posture": "waiting"
+  },
+  "type": "item_instance"
+}

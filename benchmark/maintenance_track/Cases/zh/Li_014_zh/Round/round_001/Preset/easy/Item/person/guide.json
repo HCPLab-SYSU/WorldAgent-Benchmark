@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guide",
+  "item_type_id": "person",
+  "name": "向导",
+  "description": "向导；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "properties": {
+    "name": "向导",
+    "role": "向导"
+  },
+  "state": {
+    "ready": false,
+    "hired": false,
+    "health": "walking",
+    "phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "guide_hut"
+  }
+}

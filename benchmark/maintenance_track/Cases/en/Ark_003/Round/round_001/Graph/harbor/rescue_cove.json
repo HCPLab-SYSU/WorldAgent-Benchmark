@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Small-boat shelter water at the end of the outer branch route",
+  "id": "rescue_cove",
+  "kind": "graph",
+  "name": "Outer Bay Shelter Branch",
+  "parent_id": "harbor",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

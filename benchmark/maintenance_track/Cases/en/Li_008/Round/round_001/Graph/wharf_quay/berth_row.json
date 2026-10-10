@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "actual space cell of the Berth Row",
+  "id": "berth_row",
+  "kind": "graph",
+  "name": "Berth Row",
+  "parent_id": "wharf_quay",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

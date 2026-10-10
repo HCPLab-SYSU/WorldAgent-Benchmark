@@ -1,0 +1,31 @@
+{
+  "description": "罗德岛医护实际将指定收容伤兵的基本身份登记在表中；登记不实施治疗，也不要求包扎已经完成。",
+  "id": "r2_register_patient",
+  "kind": "logic",
+  "name": "登记收容伤兵",
+  "trigger_inputs": {
+    "medic": {
+      "description": "登记医护",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "被登记伤兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "register": {
+      "description": "伤兵登记表",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$register",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

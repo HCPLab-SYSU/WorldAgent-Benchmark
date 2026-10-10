@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "med_corner",
+  "parent_id": "service",
+  "name": "医务角",
+  "description": "地面东北侧样本检验和温度记录地点",
+  "q": 4,
+  "r": 0,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

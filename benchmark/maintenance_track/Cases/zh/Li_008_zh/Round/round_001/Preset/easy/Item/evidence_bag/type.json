@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "evidence_bag",
+  "name": "原封痕样袋",
+  "description": "原封痕样袋；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    }
+  },
+  "state": {
+    "packed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原袋是否已实际装样"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原袋是否已实际封口"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  }
+}

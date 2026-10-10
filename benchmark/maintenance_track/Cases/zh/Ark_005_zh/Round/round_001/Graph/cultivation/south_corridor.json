@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_corridor",
+  "parent_id": "cultivation",
+  "name": "地下南廊",
+  "description": "收存后路与育苗设备区之间的南侧通廊",
+  "q": 3,
+  "r": 4,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

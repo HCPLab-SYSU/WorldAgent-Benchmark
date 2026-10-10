@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "供实际观察、判断或收发写入的记录载体；初值尚未记录不代表事件已发生",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "engine_direction_order",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "搜索方向调整令",
+  "properties": {
+    "name": "搜索方向调整令",
+    "purpose": "依据无线电信标将主攻方向改为引擎维护区"
+  },
+  "state": {
+    "text": "尚未记录"
+  },
+  "type": "item_instance"
+}

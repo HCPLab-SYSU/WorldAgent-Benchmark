@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_guard.json",
+  "description": "medical squad relay dispatcher",
+  "holder": {
+    "id": "radio",
+    "kind": "second_level_graph"
+  },
+  "id": "qiao",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Captain Qiao",
+  "properties": {
+    "duty": "weather communication, reception coordination and plan closure"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "healthy",
+    "isolation": "not applicable",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

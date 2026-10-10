@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "flowerbed",
+  "parent_id": "garden",
+  "name": "西侧花坛",
+  "description": "步道之间的种植阻挡",
+  "q": -2,
+  "r": 0,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/courtyard.json"
+}

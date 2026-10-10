@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Write the tool offset parameter corresponding to the tool setter's measured reading into the lathe body in the machine bay; this is not a ledger record",
+  "id": "write_tool_offset",
+  "kind": "logic",
+  "name": "Write the machine tool offset",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.offset",
+    "target_id": "lathe",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

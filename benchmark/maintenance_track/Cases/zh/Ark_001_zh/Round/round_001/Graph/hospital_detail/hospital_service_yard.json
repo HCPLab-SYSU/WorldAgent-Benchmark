@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "后门外侧的后勤地坪，不等于急诊室或手术室。",
+  "id": "hospital_service_yard",
+  "kind": "graph",
+  "name": "医院后勤外坪",
+  "parent_id": "hospital_detail",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

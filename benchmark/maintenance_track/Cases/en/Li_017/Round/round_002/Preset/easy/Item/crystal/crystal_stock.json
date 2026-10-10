@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "quota stock of rune crystals kept in the advanced vault",
+  "holder": {
+    "id": "advanced_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "crystal_stock",
+  "item_type_id": "crystal",
+  "kind": "item",
+  "name": "Rune Crystal Stock",
+  "properties": {
+    "name": "Rune Crystal Stock"
+  },
+  "state": {
+    "amount": 2,
+    "washed": false
+  },
+  "type": "item_instance"
+}

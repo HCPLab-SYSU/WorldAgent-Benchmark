@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "An on-site participant actually opens or closes one fixed evidence area's linked soundproof door set, writing only the unified state.setting; per the door set description and the two controlled entrances marked in the Graph, both become soundproof and determine passage accordingly, with no separate Connection state written. After this group's spoken testimony and writing are complete the door may be opened to leave, without moving participants or the door set.",
+  "id": "close_inquiry_door",
+  "kind": "logic",
+  "name": "Open/close the on-site soundproof entrance",
+  "trigger_inputs": {
+    "actor": {
+      "description": "on-site closer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "door": {
+      "description": "this group's soundproof entrance",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "setting": {
+      "description": "this round's actual open/close result, open or closed",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.setting",
+    "target_id": "$door",
+    "target_kind": "item",
+    "value": "$setting"
+  }
+}

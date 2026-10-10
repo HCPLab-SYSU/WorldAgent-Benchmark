@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.9,
+  "description": "龙门城区与北侧城界概览：北入口、近卫局、联络处、市场、筛查点、东码头和地下管道，辅以居民街坊、沿岸支路及逐轮显露的城外检查空间。",
+  "id": "lungmen",
+  "kind": "graph",
+  "name": "龙门",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_north_road",
+    "lg_outpost2",
+    "lg_bypass",
+    "lg_impound",
+    "lg_outer_west_approach",
+    "lg_outer_west_shoulder",
+    "lg_outer_north_approach",
+    "lg_bypass_outer",
+    "lg_impound_yard",
+    "lg_impound_office"
+  ],
+  "type": "first_level_graph_meta"
+}

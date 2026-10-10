@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "working floor in the store holding scenery; no outer door",
+  "id": "east_stack",
+  "kind": "graph",
+  "name": "east scenery position",
+  "parent_id": "scenery",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

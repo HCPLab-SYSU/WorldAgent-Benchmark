@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cave.json",
+  "description": "Actual cell of the entrance mid passage",
+  "id": "entrance_passage",
+  "kind": "graph",
+  "name": "Entrance Mid Passage",
+  "parent_id": "echo_cave",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cave",
+  "type": "second_level_graph_meta"
+}

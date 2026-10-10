@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/torch.json",
+  "description": "Refuelable Caver's Torch",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "torch",
+  "kind": "item",
+  "name": "Refuelable Caver's Torch",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "fuel": {
+      "description": "original or refilled fuel",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "lit": {
+      "description": "actually lit",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

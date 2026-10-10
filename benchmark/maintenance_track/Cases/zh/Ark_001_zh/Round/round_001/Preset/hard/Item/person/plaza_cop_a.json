@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "警务亭警员之一，负责广场秩序",
+  "holder": {
+    "id": "square_police_booth",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_cop_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "广场警员甲",
+  "properties": {
+    "name": "广场警员甲",
+    "role": "警员"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

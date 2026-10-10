@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_recording",
+  "name": "启动独立摄录",
+  "description": "启动一台摄录机的连续记录；仅改变该机摄录阶段，不替其他摄录机或观察人完成动作。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "操作者"
+    },
+    "camera": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次独立摄录机"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$camera",
+    "path": "state.recording",
+    "value": "recording"
+  }
+}

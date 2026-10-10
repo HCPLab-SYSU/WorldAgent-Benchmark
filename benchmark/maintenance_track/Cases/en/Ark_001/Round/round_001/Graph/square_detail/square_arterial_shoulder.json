@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The road shoulder beyond the main road connection point, still outside the railing.",
+  "id": "square_arterial_shoulder",
+  "kind": "graph",
+  "name": "Main road shoulder",
+  "parent_id": "square_detail",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

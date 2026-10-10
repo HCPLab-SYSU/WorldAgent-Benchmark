@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "buffered branch dead end; empty cars may stand idle but must not drive off the yard",
+  "id": "loading_end",
+  "kind": "graph",
+  "name": "Loading Track Dead End",
+  "parent_id": "yard",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

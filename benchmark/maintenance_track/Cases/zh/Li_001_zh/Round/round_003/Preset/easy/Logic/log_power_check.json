@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把线路检查结论写入器物；单项写入 state.status",
+  "id": "log_power_check",
+  "kind": "logic",
+  "name": "登记线路检查",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "触发时提供的 target",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

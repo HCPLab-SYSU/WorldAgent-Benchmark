@@ -1,0 +1,111 @@
+{
+  "connections": {
+    "approach_kilnpath": {
+      "a_id": "mill_approach",
+      "b_id": "kiln_path",
+      "description": "building-material transport road",
+      "form": "road",
+      "id": "approach_kilnpath",
+      "name": "Mill East Approach to Kiln Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "depot_court": {
+      "a_id": "freight_depot",
+      "b_id": "forecourt",
+      "description": "unloading transport road",
+      "form": "road",
+      "id": "depot_court",
+      "name": "Freight Depot to East Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "depot_gate": {
+      "a_id": "freight_depot",
+      "b_id": "gate_road",
+      "description": "unloading transport road",
+      "form": "road",
+      "id": "depot_gate",
+      "name": "Freight Depot to Station Front",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "depot_tools": {
+      "a_id": "freight_depot",
+      "b_id": "tool_shed",
+      "description": "logistics cross road",
+      "form": "road",
+      "id": "depot_tools",
+      "name": "Freight Depot to Tool Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kilnpath_kiln": {
+      "a_id": "kiln_path",
+      "b_id": "kiln",
+      "description": "road before the kiln",
+      "form": "road",
+      "id": "kilnpath_kiln",
+      "name": "Kiln Path to Kiln",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kilnpath_quarrypath": {
+      "a_id": "kiln_path",
+      "b_id": "quarry_approach",
+      "description": "slope connecting segment",
+      "form": "road",
+      "id": "kilnpath_quarrypath",
+      "name": "Kiln Path to Quarry Approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "mill_to_approach": {
+      "a_id": "sawmill",
+      "b_id": "mill_approach",
+      "description": "workshop road",
+      "form": "road",
+      "id": "mill_to_approach",
+      "name": "Sawmill to Mill East Approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tools_mill": {
+      "a_id": "tool_shed",
+      "b_id": "sawmill",
+      "description": "workshop road",
+      "form": "road",
+      "id": "tools_mill",
+      "name": "Tool Shed to Sawmill",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "granite_reach_graph",
+  "type": "graph_connections"
+}

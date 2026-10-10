@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_wall",
+  "parent_id": "granite_reach",
+  "name": "西侧旧墙",
+  "description": "站前西侧连续墙体，没有穿墙捷径",
+  "q": -1,
+  "r": 0,
+  "terrain": "wall",
+  "tags": [
+    "obstacle"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

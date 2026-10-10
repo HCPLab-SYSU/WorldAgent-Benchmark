@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "a character or caravan moves along a single path; one trigger writes only one target field",
+  "id": "move_actor",
+  "kind": "logic",
+  "name": "a character or caravan moves along a single path",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the currently adjacent passable cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

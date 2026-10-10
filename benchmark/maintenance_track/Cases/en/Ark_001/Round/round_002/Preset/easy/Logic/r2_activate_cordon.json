@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After the guard operators at the school gate and the hospital back door are actually in position, activate the guard markers at the designated endpoints; write at each end separately, together representing a protective line, without claiming any unmentioned civilians were stopped.",
+  "id": "r2_activate_cordon",
+  "kind": "logic",
+  "name": "Activate protective guard line endpoint",
+  "trigger_inputs": {
+    "sentinel": {
+      "description": "The operator actually in position at that end",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sign": {
+      "description": "Guard endpoint marker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "$sign",
+    "target_kind": "item",
+    "value": true
+  }
+}

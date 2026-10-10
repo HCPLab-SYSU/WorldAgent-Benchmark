@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_bed_observation",
+  "name": "结束留守观察",
+  "description": "一人在床旁结束持续留守，只改此人的观察状态，不代替去其他地点。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际结束留守者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "此前观察的同场床体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "state.observing",
+    "value": false
+  }
+}

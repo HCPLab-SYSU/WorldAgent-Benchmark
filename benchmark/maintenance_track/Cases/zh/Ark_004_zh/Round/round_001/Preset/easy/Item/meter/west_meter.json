@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_meter",
+  "item_type_id": "meter",
+  "name": "西地线表",
+  "description": "西坪独立地线测量表",
+  "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+  "properties": {},
+  "state": {
+    "reading": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_pad"
+  }
+}

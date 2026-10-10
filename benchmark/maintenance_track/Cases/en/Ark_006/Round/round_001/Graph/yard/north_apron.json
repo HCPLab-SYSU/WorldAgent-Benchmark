@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "compacted clearing behind the control tower, usable for temporary personnel assembly",
+  "id": "north_apron",
+  "kind": "graph",
+  "name": "North Compacted Yard",
+  "parent_id": "yard",
+  "q": -1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

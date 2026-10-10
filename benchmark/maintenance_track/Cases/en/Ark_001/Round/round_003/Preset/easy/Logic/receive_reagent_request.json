@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The liaison office director actually receives the emergency reagent request forwarded from the screening point, and retains this reception status; does not automatically contact the front line, authorize stock, or transport reagents.",
+  "id": "receive_reagent_request",
+  "kind": "logic",
+  "name": "The liaison office director receives the emergency reagent request",
+  "trigger_inputs": {
+    "director": {
+      "description": "The same Rhodes Island liaison office director across rounds",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "request": {
+      "description": "The emergency reagent request actually sent by the Lungmen Guard Department",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "reagent_request_receipt",
+    "target_kind": "item",
+    "value": true
+  }
+}

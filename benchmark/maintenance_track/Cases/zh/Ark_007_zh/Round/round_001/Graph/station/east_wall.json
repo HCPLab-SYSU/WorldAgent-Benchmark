@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_wall",
+  "parent_id": "station",
+  "name": "文书区外墙",
+  "description": "内室与场外之间的实体墙面，不构成捷径",
+  "q": 2,
+  "r": 1,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

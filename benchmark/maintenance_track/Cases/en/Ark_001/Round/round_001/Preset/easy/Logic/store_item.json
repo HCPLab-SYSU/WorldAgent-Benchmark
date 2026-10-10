@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The original holder places a physical object on a container or support at the scene, actually changing ownership; this is not equivalent to handing it over to another responsible party, and is not used for characters entering facilities.",
+  "id": "store_item",
+  "kind": "logic",
+  "name": "Place or load a physical object",
+  "trigger_inputs": {
+    "container": {
+      "description": "The container or support at the scene",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The physical object being placed or loaded",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

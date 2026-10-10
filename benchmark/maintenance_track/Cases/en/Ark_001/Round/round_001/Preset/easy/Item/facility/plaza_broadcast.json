@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Central Plaza broadcast station, where the duty officer repeatedly broadcast order instructions during the stampede",
+  "holder": {
+    "id": "square_radio_steps",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_broadcast",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Plaza broadcast station",
+  "properties": {
+    "name": "Plaza broadcast station",
+    "purpose": "Crowd dispersal broadcast"
+  },
+  "state": {
+    "operational": true,
+    "status": "Routine broadcast"
+  },
+  "type": "item_instance"
+}

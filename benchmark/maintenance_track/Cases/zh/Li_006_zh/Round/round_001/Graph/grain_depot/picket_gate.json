@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "picket_gate",
+  "parent_id": "grain_depot",
+  "name": "先遣哨门",
+  "description": "先遣哨门的实际空间地块",
+  "q": 2,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

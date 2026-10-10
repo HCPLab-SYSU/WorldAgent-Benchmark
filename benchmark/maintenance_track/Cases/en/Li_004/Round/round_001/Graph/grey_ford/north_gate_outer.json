@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Attack the north gate and own-side wounded aid position",
+  "id": "north_gate_outer",
+  "kind": "graph",
+  "name": "North Gate Outside Position",
+  "parent_id": "grey_ford",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

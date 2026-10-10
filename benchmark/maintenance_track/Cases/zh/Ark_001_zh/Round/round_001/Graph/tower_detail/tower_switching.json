@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "中继机房相邻的配线空间，不自动恢复链路。",
+  "id": "tower_switching",
+  "kind": "graph",
+  "name": "通讯配线间",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

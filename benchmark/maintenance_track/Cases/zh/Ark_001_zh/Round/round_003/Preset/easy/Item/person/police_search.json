@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "本轮可执行行动的人物；初始位置仅是预置实现起点，未代表 Input 中后续行动已经发生",
+  "holder": {
+    "id": "tower_command",
+    "kind": "second_level_graph"
+  },
+  "id": "police_search",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "军警搜索队",
+  "properties": {
+    "name": "军警搜索队",
+    "role": "城郊搜索军警"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

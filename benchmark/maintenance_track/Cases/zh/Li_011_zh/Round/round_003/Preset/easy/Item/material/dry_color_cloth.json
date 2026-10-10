@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dry_color_cloth",
+  "item_type_id": "material",
+  "name": "在架色布归并批次",
+  "description": "在架色布归并批次",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dry_rack_row"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": "在架色布归并批次",
+    "category": "material",
+    "unit": "匹"
+  },
+  "state": {
+    "amount": 0,
+    "purchased": false,
+    "process": "尚未加工",
+    "quality": "合格",
+    "finish": "染毕湿布",
+    "covered": false
+  }
+}

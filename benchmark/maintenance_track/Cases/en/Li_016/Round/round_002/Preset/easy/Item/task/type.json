@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "task-slip category; can record task content and completion state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "task",
+  "kind": "item",
+  "name": "task",
+  "properties": {
+    "name": {
+      "description": "slip name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "task status",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

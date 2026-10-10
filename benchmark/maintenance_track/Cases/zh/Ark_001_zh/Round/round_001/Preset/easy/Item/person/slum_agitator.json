@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "站在旧水塔下煽动聚集者的整合运动成员",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "slum_agitator",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "贫民区鼓动者",
+  "properties": {
+    "name": "贫民区鼓动者",
+    "role": "整合运动鼓动者"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

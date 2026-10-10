@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The burning ticket booth produces thick smoke that actually drifts with the wind toward the Industrial Zone; record the smoke flow direction as a state, but do not claim it has reached the Industrial Zone, let alone fabricate the smoke being transported along the road.",
+  "id": "ark1_emit_smoke",
+  "kind": "logic",
+  "name": "Thick smoke from the ticket booth drifts toward the Industrial Zone",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_ticket_smoke",
+    "target_kind": "item",
+    "value": "drifting_toward_industrial"
+  }
+}

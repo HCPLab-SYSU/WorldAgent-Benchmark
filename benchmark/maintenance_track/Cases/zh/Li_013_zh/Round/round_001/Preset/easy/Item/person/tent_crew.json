@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tent_crew",
+  "item_type_id": "person",
+  "name": "帐篷工组",
+  "description": "帐篷工组；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "帐篷工组"
+  },
+  "state": {},
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/winter_explorer.json"
+}

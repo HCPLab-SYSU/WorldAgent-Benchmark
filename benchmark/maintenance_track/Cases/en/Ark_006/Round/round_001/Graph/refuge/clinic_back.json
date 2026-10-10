@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "backup personnel route bypassing the front door",
+  "id": "clinic_back",
+  "kind": "graph",
+  "name": "Clinic Back Door Route",
+  "parent_id": "refuge",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

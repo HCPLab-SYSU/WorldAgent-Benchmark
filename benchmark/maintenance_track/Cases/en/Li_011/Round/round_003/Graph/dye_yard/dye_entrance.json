@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "After entering the dye yard from the workshop south cargo lane, one must still follow the lane to the distribution bench",
+  "id": "dye_entrance",
+  "kind": "graph",
+  "name": "Dye Yard West Lane Mouth",
+  "parent_id": "dye_yard",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

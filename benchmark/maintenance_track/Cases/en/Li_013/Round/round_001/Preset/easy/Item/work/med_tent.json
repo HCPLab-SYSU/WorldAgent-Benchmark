@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "medical tent; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "tent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "med_tent",
+  "item_type_id": "work",
+  "kind": "item",
+  "name": "medical tent",
+  "properties": {
+    "name": "medical tent"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

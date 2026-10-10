@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "tower_path",
+  "parent_id": "signal_ridge",
+  "name": "信号塔前路",
+  "description": "信号塔前路；本有限区域中的真实地块",
+  "q": 2,
+  "r": 2,
+  "terrain": "snow_road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/snow_road.json"
+}

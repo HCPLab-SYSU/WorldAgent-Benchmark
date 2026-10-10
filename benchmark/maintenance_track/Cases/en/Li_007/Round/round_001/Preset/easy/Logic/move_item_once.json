@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Move an object's location to the destination cell specified this time; single-field write to holder",
+  "id": "move_item_once",
+  "kind": "logic",
+  "name": "Move location once",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the destination provided at trigger time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "the mover provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "trapped_pocket",
+  "parent_id": "face_one",
+  "name": "被困空腔",
+  "description": "两名工人初始被困的位置。钻孔仅能送小补给，人员须等正常通道贯通",
+  "q": 3,
+  "r": 0,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

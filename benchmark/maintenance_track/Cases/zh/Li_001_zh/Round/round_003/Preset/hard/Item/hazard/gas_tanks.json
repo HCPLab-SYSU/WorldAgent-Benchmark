@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "粮油铺后间的三只煤气罐",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "gas_tanks",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "粮油铺三只煤气罐",
+  "properties": {
+    "category": "hazard",
+    "name": "粮油铺三只煤气罐"
+  },
+  "state": {
+    "count": 3,
+    "status": "受热待降温"
+  },
+  "type": "item_instance"
+}

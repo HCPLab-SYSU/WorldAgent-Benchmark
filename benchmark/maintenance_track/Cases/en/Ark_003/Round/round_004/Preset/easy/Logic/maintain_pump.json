@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete dry maintenance for one specified pump that has fully stopped, and leave the corresponding maintenance tag beside its casing",
+  "id": "maintain_pump",
+  "kind": "logic",
+  "name": "Dry-service the pump",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The pump maintained this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.maintenance",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": "completed_with_tag"
+  }
+}

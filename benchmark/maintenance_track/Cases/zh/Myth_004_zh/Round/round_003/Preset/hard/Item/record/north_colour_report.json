@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "north_colour_report",
+  "item_type_id": "record",
+  "name": "北台冷光报告纸",
+  "description": "陈砚记录星月实际冷光颜色的独立空白纸，不同于透射报告",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "content": null,
+    "known_kind": null,
+    "seal_checked": false,
+    "pattern": null,
+    "colour": null,
+    "inference": null,
+    "approved": false,
+    "sealed": false,
+    "completed": false,
+    "compartment": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cold"
+  }
+}

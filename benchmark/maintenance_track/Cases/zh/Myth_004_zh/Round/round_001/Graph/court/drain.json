@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drain",
+  "parent_id": "court",
+  "name": "西排水沟",
+  "description": "雨水排放沟槽，不可带盒涉越",
+  "q": -3,
+  "r": 2,
+  "terrain": "drain",
+  "tags": [
+    "barrier"
+  ],
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

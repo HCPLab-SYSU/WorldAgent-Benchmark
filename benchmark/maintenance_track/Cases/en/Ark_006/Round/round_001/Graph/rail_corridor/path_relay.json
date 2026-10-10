@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "personnel detour space south of the relay track platform",
+  "id": "path_relay",
+  "kind": "graph",
+  "name": "Relay Side Walkway",
+  "parent_id": "rail_corridor",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

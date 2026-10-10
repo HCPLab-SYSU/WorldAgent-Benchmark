@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "collapse_passage",
+  "item_type_id": "fixture",
+  "name": "塌体人员通道",
+  "description": "塌体人员通道；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "breakthrough_point"
+  },
+  "properties": {
+    "name": "塌体人员通道",
+    "category": "塌体人员通道"
+  },
+  "state": {
+    "status": "未贯通"
+  }
+}

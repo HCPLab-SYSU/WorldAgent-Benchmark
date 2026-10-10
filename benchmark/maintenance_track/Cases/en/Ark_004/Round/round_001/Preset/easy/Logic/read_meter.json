@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The actor reads the specified grounding meter and stores the actual reading; it does not replace the other meter, and the reading itself is the record, with no separate completed flag.",
+  "id": "read_meter",
+  "kind": "logic",
+  "name": "Read Grounding Meter",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reading": {
+      "description": "The measurement actually read this time; no fixed value is prescribed",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.reading",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$reading"
+  }
+}

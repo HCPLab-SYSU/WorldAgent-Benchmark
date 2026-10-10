@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_slope",
+  "parent_id": "refuge",
+  "name": "南侧外缘坡",
+  "description": "不可进入的场外边界",
+  "q": -1,
+  "r": 3,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

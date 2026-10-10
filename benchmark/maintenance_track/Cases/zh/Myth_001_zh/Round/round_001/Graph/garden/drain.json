@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "drain",
+  "parent_id": "garden",
+  "name": "围栏排水沟",
+  "description": "有围栏的沟槽，不能作为跨院捷径",
+  "q": -2,
+  "r": 2,
+  "terrain": "water",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/water.json"
+}

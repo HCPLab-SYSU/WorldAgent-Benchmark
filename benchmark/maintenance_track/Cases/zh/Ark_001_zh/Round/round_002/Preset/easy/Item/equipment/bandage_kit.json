@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "可用于收容点伤兵处理的包扎器械",
+  "holder": {
+    "id": "holding_point",
+    "kind": "second_level_graph"
+  },
+  "id": "bandage_kit",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "收容包扎器械",
+  "properties": {
+    "function": "包扎",
+    "name": "收容包扎器械"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

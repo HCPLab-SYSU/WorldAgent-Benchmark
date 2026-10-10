@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "河湾湾口的水位尺",
+  "holder": {
+    "id": "bend_gauge",
+    "kind": "second_level_graph"
+  },
+  "id": "bend_gauge",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "湾口水尺",
+  "properties": {
+    "category": "水位尺",
+    "name": "湾口水尺"
+  },
+  "state": {
+    "note": "无",
+    "reading": "未观测"
+  },
+  "type": "item_instance"
+}

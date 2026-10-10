@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The reinforcement team starts the taken-over manual water intake line and begins stable supply",
+  "id": "start_second_water",
+  "kind": "logic",
+  "name": "Start manual water supply",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": "supplying water"
+  }
+}

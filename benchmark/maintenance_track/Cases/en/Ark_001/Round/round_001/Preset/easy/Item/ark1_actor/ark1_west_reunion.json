@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "Reunion members in this West Gate firefight; status indicates their combat organizational state, not whether other factions' firefights have ended.",
+  "holder": {
+    "id": "west_containers",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_west_reunion",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "West Gate Reunion members",
+  "properties": {
+    "name": "West Gate Reunion members",
+    "purpose": "organized or dispersed indicates still maintaining organization or already effectively dispersed"
+  },
+  "state": {
+    "status": "organized"
+  },
+  "type": "item_instance"
+}

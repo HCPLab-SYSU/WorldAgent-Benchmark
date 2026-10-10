@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "Vat Two and the outer edge of the rain shed are an open drain; one must go around via Rack West Walk",
+  "id": "dye_drain",
+  "kind": "graph",
+  "name": "North Dye Drain",
+  "parent_id": "dye_yard",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier",
+    "drain"
+  ],
+  "terrain": "ditch",
+  "type": "second_level_graph_meta"
+}

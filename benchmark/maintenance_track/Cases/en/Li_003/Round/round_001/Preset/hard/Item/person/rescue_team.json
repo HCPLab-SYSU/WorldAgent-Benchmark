@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "named and registered rescue team",
+  "holder": {
+    "id": "access_road",
+    "kind": "second_level_graph"
+  },
+  "id": "rescue_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Rescue Team One (three members)",
+  "properties": {
+    "count": 3,
+    "name": "Rescue Team",
+    "role": "person"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

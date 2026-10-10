@@ -1,0 +1,16 @@
+{
+  "description": "龙门早市市民因封城记忆和当前设卡局势实际相互议论；不把记忆本身另算新事件，也不虚构暴动或恐慌逃离。",
+  "id": "r2_market_discussion",
+  "kind": "logic",
+  "name": "早市市民议论封城",
+  "trigger_inputs": {
+    "citizens": {
+      "description": "在早市场景交谈的市民",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

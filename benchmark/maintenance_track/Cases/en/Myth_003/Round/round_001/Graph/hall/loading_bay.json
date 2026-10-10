@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Temporary receiving surface after sealed materials are delivered into the institution",
+  "id": "loading_bay",
+  "kind": "graph",
+  "name": "In-house receiving bay",
+  "parent_id": "hall",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

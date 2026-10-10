@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Complete North Bridge reinforcement; single-field write to state.stable",
+  "id": "finish_bridge_reinforcement_2",
+  "kind": "logic",
+  "name": "Complete North Bridge reinforcement",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stable",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "snowbound_testimony",
+  "connections": {
+    "dispatch_service": {
+      "id": "dispatch_service",
+      "a_id": "service_passage",
+      "b_id": "service",
+      "form": "door",
+      "name": "服务间内门",
+      "description": "连接检修车中廊与原报警端前区",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_bench_access": {
+      "id": "service_bench_access",
+      "a_id": "service",
+      "b_id": "service_bench",
+      "form": "road",
+      "name": "检修台内道",
+      "description": "服务间前区到独立空载夹具",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_parts_access": {
+      "id": "service_parts_access",
+      "a_id": "service_bench",
+      "b_id": "service_parts",
+      "form": "road",
+      "name": "备件架内道",
+      "description": "室内尽端，没有第二出入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

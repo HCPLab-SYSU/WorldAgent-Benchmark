@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Street Barricade; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "barricade_corner",
+    "kind": "second_level_graph"
+  },
+  "id": "barricade",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Street Barricade",
+  "properties": {
+    "name": "Street Barricade"
+  },
+  "state": {
+    "status": "Not Activated"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_cargo",
+  "name": "核验药箱",
+  "description": "实际核验药箱封签与浸水情况，记录所见，不替代正式接收",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "cargo": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际检查的原药箱"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次检查所见"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cargo",
+    "path": "state.inspection",
+    "value": "$finding"
+  }
+}

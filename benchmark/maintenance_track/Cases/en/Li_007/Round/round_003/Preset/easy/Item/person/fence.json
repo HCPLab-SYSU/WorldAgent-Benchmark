@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/traveler.json",
+  "description": "the fence at the gambling den",
+  "holder": {
+    "id": "gambling_den",
+    "kind": "second_level_graph"
+  },
+  "id": "fence",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Gambling-Den Fence",
+  "properties": {
+    "name": "Gambling-Den Fence",
+    "role": "Fence"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The actual occupant dismounts from the currently ridden vehicle to the vehicle's location, changing only that occupant holder, and does not substitute for subsequent walking or transport; must not be used for unloading cargo.",
+  "id": "exit_vehicle",
+  "kind": "logic",
+  "name": "Occupant leaves the vehicle",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The vehicle's current location",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "The actual occupant currently riding in the vehicle",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

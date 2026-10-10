@@ -1,0 +1,11 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "begin_broadcast",
+  "name": "终端开始发送副本摘要",
+  "description": "终端实际开始发送已收到且获准的扫描副本摘要，只记录本次发送已开始，不代替交付、监听或发送完毕。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {"value_type": "item_ref", "nullable": false, "description": "实际发送的终端"},
+    "source": {"value_type": "item_ref", "nullable": false, "description": "已经由本终端持有的获准副本"}
+  },
+  "write": {"target_kind": "item", "target_id": "$target", "path": "state.broadcast_started", "value": true}
+}

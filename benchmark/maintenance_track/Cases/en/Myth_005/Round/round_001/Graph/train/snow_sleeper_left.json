@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Window outside private compartments is impassable",
+  "id": "snow_sleeper_left",
+  "kind": "graph",
+  "name": "Snow left of the sleeper car",
+  "parent_id": "train",
+  "q": -5,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "北入口以内的城墙接近空间，不通向城外绕行小路。",
+  "id": "lg_north_wallwalk",
+  "kind": "graph",
+  "name": "北入口城墙内沿",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

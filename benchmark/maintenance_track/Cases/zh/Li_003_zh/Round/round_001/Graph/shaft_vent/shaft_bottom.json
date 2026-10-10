@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shaft_bottom",
+  "parent_id": "shaft_vent",
+  "name": "井底联络道",
+  "description": "井底联络道；提升时不得有非随笼作业人员进入或滞留",
+  "q": 4,
+  "r": 0,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

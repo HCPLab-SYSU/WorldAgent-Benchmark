@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "timber merchant; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "timber_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "timberseller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "timber merchant",
+  "properties": {
+    "name": "timber merchant"
+  },
+  "state": {
+    "phase": "ready"
+  },
+  "type": "item_instance"
+}

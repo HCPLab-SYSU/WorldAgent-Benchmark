@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Face Two muck heap (capacity 20 carts)",
+  "holder": {
+    "id": "muck_heap_two",
+    "kind": "second_level_graph"
+  },
+  "id": "muck_heap_two_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Muck Heap Two",
+  "properties": {
+    "category": "site",
+    "name": "Muck Heap Two"
+  },
+  "state": {
+    "capacity": 20,
+    "cycle_advance": null,
+    "registered_count": 0,
+    "status": "empty"
+  },
+  "type": "item_instance"
+}

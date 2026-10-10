@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "kite_wounded",
+  "item_type_id": "casualty",
+  "name": "赤鸢随军士卒子队",
+  "description": "赤鸢随军士卒子队；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "item",
+    "id": "kite_force"
+  },
+  "properties": {
+    "name": "赤鸢随军士卒子队"
+  },
+  "state": {
+    "status": "健康"
+  }
+}

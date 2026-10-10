@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "receive_weather_update",
+  "name": "收到气象台续报",
+  "description": "调度员经电台实际收到气象台发来的风雪转弱续报；本次不同时登记报告。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "收到续报的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于接收续报的电台"
+    },
+    "report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "气象台实际发来的天气续报"
+    }
+  },
+  "write": null
+}

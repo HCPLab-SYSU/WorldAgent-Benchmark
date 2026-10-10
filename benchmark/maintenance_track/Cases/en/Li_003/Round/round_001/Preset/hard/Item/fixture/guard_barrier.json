@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "portal guard post and barrier",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "guard_barrier",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Portal Barrier",
+  "properties": {
+    "category": "fixture",
+    "name": "guard post and barrier"
+  },
+  "state": {
+    "status": "not set up"
+  },
+  "type": "item_instance"
+}

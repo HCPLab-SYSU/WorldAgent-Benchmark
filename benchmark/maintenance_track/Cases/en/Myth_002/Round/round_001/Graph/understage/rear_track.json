@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "shared first section and divergence of the rear-rolling-cart line: west through the side-transfer section to the front side port, east through the corner into the rear corridor; independent from the vertical lift line, with a personnel safety strip alongside",
+  "id": "rear_track",
+  "kind": "graph",
+  "name": "rear-transfer track first section",
+  "parent_id": "understage",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rear_track"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

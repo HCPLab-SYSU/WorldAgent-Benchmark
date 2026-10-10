@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rain_alarm",
+  "item_type_id": "fixture",
+  "name": "雨警牌",
+  "description": "雨警牌",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dye_office"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "雨警牌",
+    "category": "fixture",
+    "capacity": 0,
+    "capacity_unit": "无"
+  },
+  "state": {
+    "status": "晴",
+    "note": "尚无登记"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "tao",
+  "item_type_id": "person",
+  "name": "掌柜陶宁",
+  "description": "掌柜陶宁，初在庭院",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {
+    "source": "掌柜陶宁，初在庭院"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "displaying": false,
+    "analyzing": false,
+    "testimony": [],
+    "conclusion": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "courtyard"
+  }
+}

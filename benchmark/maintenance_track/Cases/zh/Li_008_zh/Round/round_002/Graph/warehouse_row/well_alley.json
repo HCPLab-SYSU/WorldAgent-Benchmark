@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "well_alley",
+  "parent_id": "warehouse_row",
+  "name": "水井巷",
+  "description": "水井巷的实际空间格位",
+  "q": -2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

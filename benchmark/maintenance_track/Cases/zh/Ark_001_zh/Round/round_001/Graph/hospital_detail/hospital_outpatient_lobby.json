@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "门诊楼前场对应的室内门厅。",
+  "id": "hospital_outpatient_lobby",
+  "kind": "graph",
+  "name": "门诊楼门厅",
+  "parent_id": "hospital_detail",
+  "q": -1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

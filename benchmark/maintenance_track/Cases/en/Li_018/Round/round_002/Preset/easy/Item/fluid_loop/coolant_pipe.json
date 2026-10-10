@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Piping and valve in the coolant gallery, not yet filled",
+  "holder": {
+    "id": "coolant_gallery",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_pipe",
+  "item_type_id": "fluid_loop",
+  "kind": "item",
+  "name": "Coolant piping and valve",
+  "properties": {
+    "name": "Coolant piping and valve"
+  },
+  "state": {
+    "amount": 0,
+    "fill_phase": "idle",
+    "flowing": false,
+    "powered": false,
+    "running": false
+  },
+  "type": "item_instance"
+}

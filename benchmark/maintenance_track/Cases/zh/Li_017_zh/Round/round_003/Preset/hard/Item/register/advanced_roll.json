@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "advanced_roll",
+  "item_type_id": "register",
+  "name": "进阶册及印匣",
+  "description": "进阶册及印匣；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "进阶册及印匣",
+    "category": "容器化进阶册"
+  },
+  "state": {
+    "content": "未登记",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  }
+}

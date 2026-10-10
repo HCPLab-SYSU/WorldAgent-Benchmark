@@ -1,0 +1,17 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Cave mouth, forks and exit",
+  "id": "echo_cave",
+  "kind": "graph",
+  "name": "Echo Cave",
+  "parent_id": "echo_cave_graph",
+  "second_level_graph_ids": [
+    "alcove_lane",
+    "relic_nook",
+    "carved_wall",
+    "exit_lane",
+    "surface_exit"
+  ],
+  "type": "first_level_graph_meta"
+}

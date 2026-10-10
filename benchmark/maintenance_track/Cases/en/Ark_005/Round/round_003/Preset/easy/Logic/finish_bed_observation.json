@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person ends continuous observation beside the bed, changing only that person's observation state; it does not replace going to another location.",
+  "id": "finish_bed_observation",
+  "kind": "logic",
+  "name": "Finish Bed Observation",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual person ending the stay behind",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the bed body observed earlier in the same place",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.observing",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": false
+  }
+}

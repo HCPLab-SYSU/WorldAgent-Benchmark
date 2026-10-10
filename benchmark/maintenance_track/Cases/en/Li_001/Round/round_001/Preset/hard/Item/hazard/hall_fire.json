@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Independent east fire source in the east hall work area",
+  "holder": {
+    "id": "east_inside",
+    "kind": "second_level_graph"
+  },
+  "id": "hall_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "East open fire",
+  "properties": {
+    "category": "hazard",
+    "name": "Open fire in the hall"
+  },
+  "state": {
+    "count": 1,
+    "status": "burning"
+  },
+  "type": "item_instance"
+}

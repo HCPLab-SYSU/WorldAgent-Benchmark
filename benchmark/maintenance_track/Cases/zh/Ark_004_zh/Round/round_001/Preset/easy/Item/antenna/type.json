@@ -1,0 +1,41 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "antenna",
+  "name": "通信天线",
+  "description": "可分别诊断、隔离、接地、供电和校准的通信设施",
+  "asset_path": "Assets/objects/Ark/relay_station_aerial.json",
+  "properties": {},
+  "state": {
+    "diagnosis": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "已登记的设备诊断，尚未写入记录时为 unknown；现场检查本身不改变此记录"
+    },
+    "isolated": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "与供电隔离"
+    },
+    "grounded": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "接地是否完成"
+    },
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "工作供电是否接通"
+    },
+    "aligned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "方向是否校准"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

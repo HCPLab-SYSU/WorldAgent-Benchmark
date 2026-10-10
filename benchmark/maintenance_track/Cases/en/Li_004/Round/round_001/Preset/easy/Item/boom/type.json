@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Single-Line River Boom and Its Remnant Timber; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force"
+    ],
+    "mode": "required"
+  },
+  "id": "boom",
+  "kind": "item",
+  "name": "Single-Line River Boom and Its Remnant Timber",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "not_set, blocked, broken, demolished, returned_to_store",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

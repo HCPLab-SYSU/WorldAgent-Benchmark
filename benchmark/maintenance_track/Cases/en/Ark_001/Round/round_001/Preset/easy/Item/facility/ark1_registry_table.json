@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "Desk where the Infected roster is placed",
+  "holder": {
+    "id": "north_registry_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_registry_table",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Registration desk",
+  "properties": {
+    "name": "Registration desk",
+    "purpose": "Desk where the Infected roster is placed"
+  },
+  "state": {
+    "operational": true,
+    "status": "available"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "符料柜旁登记用料成符的符料账",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inscribing_desk"
+  },
+  "id": "stone_ledger",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "符料账",
+  "properties": {
+    "category": "符料账",
+    "name": "符料账"
+  },
+  "state": {
+    "content": "未开账",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

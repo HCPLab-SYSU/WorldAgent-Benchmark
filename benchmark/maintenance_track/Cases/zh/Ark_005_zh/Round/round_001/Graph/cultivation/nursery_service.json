@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "nursery_service",
+  "parent_id": "cultivation",
+  "name": "育苗后廊",
+  "description": "育苗室后方连接南廊和设备凹间的通道",
+  "q": 4,
+  "r": 3,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

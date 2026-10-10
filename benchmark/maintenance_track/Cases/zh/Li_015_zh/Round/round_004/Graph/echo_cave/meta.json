@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "echo_cave",
+  "parent_id": "echo_cave_graph",
+  "name": "回声洞窟",
+  "description": "洞口、分岔和出口",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "vent_lane",
+    "air_vent",
+    "rubble_gap",
+    "alcove_entry",
+    "vent_wall"
+  ]
+}

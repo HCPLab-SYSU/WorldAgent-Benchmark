@@ -1,0 +1,31 @@
+{
+  "description": "医疗人员依据同两名发热者体温开始下降作出初步判断，不宣称痊愈、不解除隔离；实际把本次内容写入记录。",
+  "id": "assess_no_acute_spread",
+  "kind": "logic",
+  "name": "初步排除急性感染扩散",
+  "trigger_inputs": {
+    "first": {
+      "description": "第一名患者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medic": {
+      "description": "作出初步判断的医疗人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "second": {
+      "description": "第二名患者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "spread_assessment",
+    "target_kind": "item",
+    "value": "两名发热者体温均开始下降，初步排除急性感染扩散"
+  },
+  "asset_path": null
+}

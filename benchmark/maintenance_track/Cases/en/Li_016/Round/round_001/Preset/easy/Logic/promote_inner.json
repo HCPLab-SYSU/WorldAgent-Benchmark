@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "the person actually becomes an inner disciple; implements only this single-path write and does not replace arrival or other stages",
+  "id": "promote_inner",
+  "kind": "logic",
+  "name": "the person actually becomes an inner disciple",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.rank",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "inner"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_patient.json",
+  "description": "febrile patient under observation at the quarantine gate",
+  "holder": {
+    "id": "quarantine",
+    "kind": "second_level_graph"
+  },
+  "id": "yeye",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Yeye",
+  "properties": {
+    "duty": "awaiting quarantine and treatment"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "fever and cough",
+    "isolation": "not yet admitted",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

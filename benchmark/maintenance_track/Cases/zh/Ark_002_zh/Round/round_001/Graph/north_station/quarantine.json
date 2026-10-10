@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quarantine",
+  "parent_id": "north_station",
+  "name": "检疫门",
+  "description": "观察与检疫冷柜所在的室外检查点",
+  "q": -3,
+  "r": 3,
+  "terrain": "checkpoint",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

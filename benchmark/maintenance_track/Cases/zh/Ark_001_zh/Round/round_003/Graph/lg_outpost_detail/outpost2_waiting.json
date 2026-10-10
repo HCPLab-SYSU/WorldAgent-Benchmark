@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "哨位内的等候空间，不新增被扣人员数量。",
+  "id": "outpost2_waiting",
+  "kind": "graph",
+  "name": "临时哨等候区",
+  "parent_id": "lg_outpost_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

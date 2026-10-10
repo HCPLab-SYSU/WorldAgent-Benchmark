@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "twenty units of grain; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "grain_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "winter_rice",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "twenty units of grain",
+  "properties": {
+    "name": "twenty units of grain"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 20
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "bay_north",
+  "parent_id": "harbor",
+  "name": "外湾北汊",
+  "description": "外海侧的支湾，与内侧来水湾隔堤不通",
+  "q": 2,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

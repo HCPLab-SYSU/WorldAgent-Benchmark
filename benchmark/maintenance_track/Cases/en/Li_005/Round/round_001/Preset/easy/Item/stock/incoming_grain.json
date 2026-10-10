@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Camp Grain Incoming Shipment; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "supply_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "incoming_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Camp Grain Incoming Shipment",
+  "properties": {
+    "name": "Camp Grain Incoming Shipment"
+  },
+  "state": {
+    "amount": 1600
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "end the ritual after both spiritual lights have shone; writes only the spirit-testing stone's actual phase and does not replace archive registration",
+  "id": "finish_root_ritual",
+  "kind": "logic",
+  "name": "end the spirit-testing ritual",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "root_stone",
+    "target_kind": "item",
+    "value": "finished"
+  }
+}

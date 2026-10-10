@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "breakfast_pay",
+  "item_type_id": "money",
+  "name": "晨客合付钱袋",
+  "description": "晨客合付钱袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "晨客合付钱袋"
+  },
+  "state": {
+    "quantity": 6
+  },
+  "holder": {
+    "kind": "item",
+    "id": "breakfast_1"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "first_piece",
+  "item_type_id": "workpiece",
+  "name": "首件试切工件",
+  "description": "料区待领的首件坯件；身份对应当地初始十件未领用库存中的一件，不另增数量，领出后须实际拿取运到机床，尚未加工、无加工余温",
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "properties": {
+    "name": "首件试切工件"
+  },
+  "state": {
+    "stage": "raw",
+    "temperature": "ambient",
+    "inspected": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "material_yard"
+  }
+}

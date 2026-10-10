@@ -1,0 +1,45 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "goods",
+  "name": "可计数独立实物批",
+  "description": "可计数独立实物批；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    },
+    "unit": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本批原物的固定计数单位"
+    }
+  },
+  "state": {
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "真实实物数量，不是登记账数"
+    },
+    "assay_verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否完成官银成色复核"
+    },
+    "stamp_verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否完成箱底官印查验"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ]
+  }
+}

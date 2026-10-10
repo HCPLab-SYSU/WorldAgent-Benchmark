@@ -1,0 +1,67 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "material",
+  "description": "织坊大单中已由GT声明的原料及布匹批次",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "name": "原料及布匹批次",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture",
+      "cart",
+      "ship"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    },
+    "unit": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "生丝用担，布匹用匹"
+    }
+  },
+  "state": {
+    "amount": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "本批实际数量，拆并各端须守恒"
+    },
+    "purchased": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本供货包是否已被本坊买定"
+    },
+    "process": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际络丝、牵经或返工加工阶段"
+    },
+    "quality": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本批实际检验质量判定"
+    },
+    "finish": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "生丝、白坯、染毕湿布或干色布"
+    },
+    "covered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本批实物是否已被苫盖"
+    }
+  }
+}

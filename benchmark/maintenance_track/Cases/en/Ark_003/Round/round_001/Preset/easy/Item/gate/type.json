@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "description": "A gate that opens and closes independently; the mechanism receives open/close actions and does not infer water pressure",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "gate",
+  "kind": "item",
+  "name": "Gate",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "open": {
+      "description": "Whether the gate is currently open",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

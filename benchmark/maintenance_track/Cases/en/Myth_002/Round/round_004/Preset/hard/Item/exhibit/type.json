@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "the original keeps its identity features and actual holder, and is not merged with its container or a copy",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ],
+    "mode": "required"
+  },
+  "id": "exhibit",
+  "kind": "item",
+  "name": "independent small exhibit",
+  "properties": {
+    "signature": {
+      "description": "original identity marks",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "examination": {
+      "description": "this round's actual identity verification result; null means not verified",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

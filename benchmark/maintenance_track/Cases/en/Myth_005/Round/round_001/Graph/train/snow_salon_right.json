@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Window beside the window seat is sealed; does not connect to the snow",
+  "id": "snow_salon_right",
+  "kind": "graph",
+  "name": "Snow right of the salon car",
+  "parent_id": "train",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

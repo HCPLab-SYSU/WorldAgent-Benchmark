@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Landslide Obstacle; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "slide_wash",
+    "kind": "second_level_graph"
+  },
+  "id": "slide_obstacle",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Landslide Obstacle",
+  "properties": {
+    "name": "Landslide Obstacle"
+  },
+  "state": {
+    "phase": "blocked"
+  },
+  "type": "item_instance"
+}

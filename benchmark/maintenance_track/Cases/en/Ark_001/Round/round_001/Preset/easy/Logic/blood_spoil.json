@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Blood products actually spoil from failure to maintain storage conditions; this is structurally executable but would violate this round's blood protection requirement, and is not a positive objective.",
+  "id": "blood_spoil",
+  "kind": "logic",
+  "name": "Blood products spoiled",
+  "trigger_inputs": {
+    "blood": {
+      "description": "Actually spoiled blood bag batch",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.viable",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": false
+  }
+}

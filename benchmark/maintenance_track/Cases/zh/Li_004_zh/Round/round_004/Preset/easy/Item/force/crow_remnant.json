@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "crow_remnant",
+  "item_type_id": "force",
+  "name": "上游黑鸦残部",
+  "description": "上游黑鸦残部；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upstream_outer"
+  },
+  "properties": {
+    "name": "上游黑鸦残部",
+    "side": "上游黑鸦"
+  },
+  "state": {
+    "status": "分散待聚"
+  }
+}

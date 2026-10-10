@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "culvert",
+  "sprite": null,
+  "tint": "#394D57",
+  "priority": 55,
+  "state_overlays": [
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}

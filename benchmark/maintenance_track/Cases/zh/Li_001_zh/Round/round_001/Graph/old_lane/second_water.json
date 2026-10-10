@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "second_water",
+  "parent_id": "old_lane",
+  "name": "第二取水点",
+  "description": "岸侧操作台；水带通粮栈、民居和粮油铺",
+  "q": 2,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_wall",
+  "parent_id": "hall",
+  "name": "档案翼隔墙",
+  "description": "阻隔东室与北档案工作翼的实体墙",
+  "q": 2,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

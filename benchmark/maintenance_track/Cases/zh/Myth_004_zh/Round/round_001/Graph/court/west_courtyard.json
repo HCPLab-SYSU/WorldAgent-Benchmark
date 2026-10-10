@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_courtyard",
+  "parent_id": "court",
+  "name": "西庭院北段",
+  "description": "绕过中央人流的有顶通道",
+  "q": -2,
+  "r": 1,
+  "terrain": "courtyard",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

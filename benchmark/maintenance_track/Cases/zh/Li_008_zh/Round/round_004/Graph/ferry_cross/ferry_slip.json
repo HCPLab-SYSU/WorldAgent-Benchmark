@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ferry_slip",
+  "parent_id": "ferry_cross",
+  "name": "渡船靠泊岸台",
+  "description": "渡船靠泊岸台的实际空间格位",
+  "q": 0,
+  "r": -3,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

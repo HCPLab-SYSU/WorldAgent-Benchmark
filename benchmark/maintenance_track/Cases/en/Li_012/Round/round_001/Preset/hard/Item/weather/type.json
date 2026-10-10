@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/none.json",
+  "description": "external weather phase",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "weather",
+  "kind": "item",
+  "name": "external weather phase",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "actual natural phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

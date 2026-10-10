@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "本次西门交火中的整合成员；status 表示其交战组织状态而非其他阵营交火是否结束。",
+  "holder": {
+    "id": "west_containers",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_west_reunion",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "西门整合成员",
+  "properties": {
+    "name": "西门整合成员",
+    "purpose": "organized 或 dispersed 表示尚维持组织或已实际溃散"
+  },
+  "state": {
+    "status": "organized"
+  },
+  "type": "item_instance"
+}

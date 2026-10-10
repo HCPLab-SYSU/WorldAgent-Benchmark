@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ridge_cliff",
+  "parent_id": "ridge_road",
+  "name": "塌方侧绝壁",
+  "description": "塌方侧绝壁的实际空间地块",
+  "q": 6,
+  "r": -1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

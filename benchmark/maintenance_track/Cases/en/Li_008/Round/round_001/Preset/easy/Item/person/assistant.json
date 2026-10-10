@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Assistant Officer; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "yamen_post",
+    "kind": "second_level_graph"
+  },
+  "id": "assistant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Assistant Officer",
+  "properties": {
+    "name": "Assistant Officer"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

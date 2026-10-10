@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "Where citizens chat and the broadcast can be heard; hearing gunfire does not imply a walkable connection between cities.",
+  "id": "lg_market",
+  "kind": "graph",
+  "name": "Lungmen Morning Market",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "market",
+  "type": "second_level_graph_meta"
+}

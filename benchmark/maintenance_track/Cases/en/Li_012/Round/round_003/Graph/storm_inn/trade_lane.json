@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "material merchants' lane; the physical object is located in this cell",
+  "id": "trade_lane",
+  "kind": "graph",
+  "name": "material merchants' lane",
+  "parent_id": "storm_inn",
+  "q": -6,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

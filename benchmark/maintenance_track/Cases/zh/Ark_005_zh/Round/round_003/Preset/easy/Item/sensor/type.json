@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "sensor",
+  "name": "温度探头",
+  "description": "独立保存校准状态的探头",
+  "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+  "properties": {},
+  "state": {
+    "calibrated": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否已校准"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

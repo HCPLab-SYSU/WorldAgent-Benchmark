@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "request_reception",
+  "name": "Send Reception Request",
+  "description": "The dispatcher actually sends the suburban clinic a request to receive the two batches via radio; this does not generate a hospital receipt.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio used for communication"
+    }
+  },
+  "write": null
+}

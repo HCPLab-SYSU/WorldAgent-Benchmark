@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Camp Granary Grain; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "camp_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "camp_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Camp Granary Grain",
+  "properties": {
+    "name": "Camp Granary Grain"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

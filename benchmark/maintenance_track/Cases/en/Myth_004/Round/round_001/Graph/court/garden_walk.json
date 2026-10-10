@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "Covered walkway along the outer edge of the waiting area",
+  "id": "garden_walk",
+  "kind": "graph",
+  "name": "Courtyard Maintenance Walk",
+  "parent_id": "court",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outer_bay",
+  "parent_id": "harbor",
+  "name": "外湾",
+  "description": "避难艇出闸后的报位水域，医院仍在东侧航道尽头",
+  "q": 2,
+  "r": 0,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

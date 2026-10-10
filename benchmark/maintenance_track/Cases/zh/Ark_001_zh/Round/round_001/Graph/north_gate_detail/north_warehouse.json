@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "军粮与急救包存放的库房内部。",
+  "id": "north_warehouse",
+  "kind": "graph",
+  "name": "检查站物资仓库",
+  "parent_id": "north_gate_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "storage",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rift_wall",
+  "parent_id": "ice_pass",
+  "name": "两缝间断崖",
+  "description": "两缝间断崖；本有限区域中的真实地块",
+  "q": 4,
+  "r": 0,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "记录本轮实际清剿开始及转入尾声的行动状态，不以命令发布或会议记录自动替代世界进程。",
+  "holder": {
+    "id": "command_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "ark2_clearance_operation",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "切城清剿行动指挥状态",
+  "properties": {
+    "name": "切城清剿行动指挥状态",
+    "purpose": "清剿实际行动阶段"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_started"
+  },
+  "type": "item_instance"
+}

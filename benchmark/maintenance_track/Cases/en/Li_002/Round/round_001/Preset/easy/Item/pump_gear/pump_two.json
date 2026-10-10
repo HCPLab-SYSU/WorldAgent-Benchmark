@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "Pump Unit No. 2 with an independent position and state",
+  "holder": {
+    "id": "pump_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "pump_two",
+  "item_type_id": "pump_gear",
+  "kind": "item",
+  "name": "Pump Unit No. 2",
+  "properties": {
+    "category": "Pump Unit No. 2",
+    "name": "Pump Unit No. 2"
+  },
+  "state": {
+    "status": "state: not surveyed"
+  },
+  "type": "item_instance"
+}

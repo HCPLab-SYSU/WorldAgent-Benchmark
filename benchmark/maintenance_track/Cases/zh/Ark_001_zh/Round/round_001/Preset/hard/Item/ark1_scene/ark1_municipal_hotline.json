@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "原文给定已占线，发现忙线不造成线路占用",
+  "holder": {
+    "id": "west_office",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_municipal_hotline",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "市政热线",
+  "properties": {
+    "name": "市政热线",
+    "purpose": "原文给定已占线，发现忙线不造成线路占用"
+  },
+  "state": {
+    "status": "busy"
+  },
+  "type": "item_instance"
+}

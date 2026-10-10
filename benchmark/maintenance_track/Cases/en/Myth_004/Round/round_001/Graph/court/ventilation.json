@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Fixed equipment footprint; cannot be crossed from the packing area",
+  "id": "ventilation",
+  "kind": "graph",
+  "name": "Ventilation Equipment Base",
+  "parent_id": "court",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

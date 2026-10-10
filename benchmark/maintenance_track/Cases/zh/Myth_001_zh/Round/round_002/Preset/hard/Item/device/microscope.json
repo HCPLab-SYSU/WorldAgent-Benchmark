@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "microscope",
+  "item_type_id": "device",
+  "name": "检验室显微镜",
+  "description": "检验室显微镜",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": "检验室显微镜"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

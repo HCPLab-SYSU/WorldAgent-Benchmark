@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Real heavy cart ruts on the mudflat, pending on-site inspection by the officer",
+  "holder": {
+    "id": "mud_flat",
+    "kind": "second_level_graph"
+  },
+  "id": "cart_tracks",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Mudflat Heavy Cart Rut Site",
+  "properties": {
+    "capacity": null,
+    "name": "Mudflat Heavy Cart Rut Site"
+  },
+  "state": {
+    "curfew_hour": null,
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

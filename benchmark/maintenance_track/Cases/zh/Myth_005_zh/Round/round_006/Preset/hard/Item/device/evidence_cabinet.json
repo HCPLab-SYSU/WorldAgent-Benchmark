@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "evidence_cabinet",
+  "item_type_id": "device",
+  "name": "餐车交接保管柜",
+  "description": "餐车交接保管柜，初未接收本次三原物",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {
+    "source": "餐车交接保管柜，初未接收本次三原物"
+  },
+  "state": {
+    "sealed": false,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dining"
+  }
+}

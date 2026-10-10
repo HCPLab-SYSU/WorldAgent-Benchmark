@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_find_victim",
+  "name": "Find and register injured",
+  "description": "The search-and-rescue group actually finds one or more injured and registers their identities; includes no rescue or treatment",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "The book that receives this registration"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "Registration content containing existing valid records plus this newly added fact"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

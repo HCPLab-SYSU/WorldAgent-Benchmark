@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "燃烧后随风向工业区扩散，holder 为当前主要烟区",
+  "holder": {
+    "id": "west_ticket",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_ticket_smoke",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "验票亭烟区",
+  "properties": {
+    "name": "验票亭烟区",
+    "purpose": "燃烧后随风向工业区扩散，holder 为当前主要烟区"
+  },
+  "state": {
+    "status": "not_emitted"
+  },
+  "type": "item_instance"
+}

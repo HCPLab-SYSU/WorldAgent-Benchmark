@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+  "description": "Waste container that keeps the contamination origin and can be sealed",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "locker"
+    ],
+    "mode": "required"
+  },
+  "id": "waste_bag",
+  "kind": "item",
+  "name": "Contaminated Waste Bag",
+  "properties": {
+    "origin": {
+      "description": "The waste's origin, which cannot be erased by renaming",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "contaminated": {
+      "description": "The contamination identity of the waste it contains",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Whether the waste bag is sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

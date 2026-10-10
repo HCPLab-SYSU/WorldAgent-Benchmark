@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Move along an adjacent path or unload in place; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "step",
+  "kind": "logic",
+  "name": "Move along an adjacent path or unload in place",
+  "trigger_inputs": {
+    "destination": {
+      "description": "adjacent destination cell, or the same cell when unloading",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the sole mover",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

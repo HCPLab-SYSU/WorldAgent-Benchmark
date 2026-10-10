@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "heavy_wagons",
+  "item_type_id": "convoy",
+  "name": "两辆重车",
+  "description": "两辆重车；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "properties": {
+    "name": "两辆重车"
+  },
+  "state": {
+    "count": 2,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "grain_convoy"
+  }
+}

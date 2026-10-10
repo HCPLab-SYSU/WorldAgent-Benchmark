@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "reserve_grain_batch",
+  "item_type_id": "grain",
+  "name": "备荒粮批次",
+  "description": "备荒粮批次；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "granary"
+  },
+  "properties": {
+    "name": "备荒粮批次"
+  },
+  "state": {
+    "amount": 0
+  }
+}

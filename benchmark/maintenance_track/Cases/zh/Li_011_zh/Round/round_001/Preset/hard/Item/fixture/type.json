@@ -1,0 +1,47 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "fixture",
+  "description": "织坊大单中已由GT声明的固定设施",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "name": "固定设施",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    },
+    "capacity": {
+      "value_type": "number",
+      "nullable": false,
+      "description": "固定容量，0表示非容量设施"
+    },
+    "capacity_unit": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "容量单位，非容量设施为空"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设施真实状态或天气状态"
+    },
+    "note": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "设施公告或清点登记，不代替真实状态"
+    }
+  }
+}

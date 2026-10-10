@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "reed",
+  "item_type_id": "person",
+  "name": "芦",
+  "description": "西盘育苗员",
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "properties": {},
+  "state": {
+    "observing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "nursery"
+  }
+}

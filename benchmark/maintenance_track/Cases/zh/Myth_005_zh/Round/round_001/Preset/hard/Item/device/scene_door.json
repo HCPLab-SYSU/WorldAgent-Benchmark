@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "scene_door",
+  "item_type_id": "device",
+  "name": "隔间原封门",
+  "description": "隔间原封门，位于门前 compartment 可触及的 sealed_access 外侧，初态sealed为true，对应通路全案关闭，不用于空载试验",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {
+    "source": "隔间原封门，位于门前 compartment 可触及的 sealed_access 外侧，初态sealed为true，对应通路全案关闭，不用于空载试验"
+  },
+  "state": {
+    "sealed": true,
+    "pressed": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "compartment"
+  }
+}

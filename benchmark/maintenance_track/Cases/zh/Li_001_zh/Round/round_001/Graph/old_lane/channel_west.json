@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_west",
+  "parent_id": "old_lane",
+  "name": "西明渠",
+  "description": "连续水面无步道",
+  "q": 1,
+  "r": 2,
+  "terrain": "river",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

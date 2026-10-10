@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Register on the case board that the sample-label correction handover is complete; it does not make up for observations, card replacements or old-card sealing that have not been completed",
+  "id": "close_case",
+  "kind": "logic",
+  "name": "Register completion of the correction handover",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The handover registrar",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "board": {
+      "description": "The existing case board",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.completed",
+    "target_id": "$board",
+    "target_kind": "item",
+    "value": true
+  }
+}

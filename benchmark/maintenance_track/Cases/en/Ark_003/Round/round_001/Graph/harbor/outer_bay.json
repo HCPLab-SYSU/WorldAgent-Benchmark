@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Water where the evacuation boat reports its position after exiting the gate; the hospital is still at the end of the channel to the east",
+  "id": "outer_bay",
+  "kind": "graph",
+  "name": "Outer Bay",
+  "parent_id": "harbor",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

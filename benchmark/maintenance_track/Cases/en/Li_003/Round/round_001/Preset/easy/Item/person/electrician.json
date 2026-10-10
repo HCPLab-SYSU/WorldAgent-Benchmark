@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Electrician; independent identity and actual state",
+  "holder": {
+    "id": "power_skid",
+    "kind": "second_level_graph"
+  },
+  "id": "electrician",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Electrician",
+  "properties": {
+    "count": 1,
+    "name": "Electrician",
+    "role": "Electrician"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,33 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "Main road, noon rest, lookout and water-resupply branches",
+  "id": "dune_belt",
+  "kind": "graph",
+  "name": "Dune Belt",
+  "parent_id": "dune_caravan_graph",
+  "second_level_graph_ids": [
+    "dune_gate",
+    "dune_entry_lane",
+    "noon_rest",
+    "night_approach",
+    "night_lane_a",
+    "night_mid",
+    "night_lane_b",
+    "tank_lane",
+    "tank_yi",
+    "ruin_lane",
+    "lookout_ruin",
+    "crest_lane",
+    "dune_crest",
+    "camel_lane",
+    "star_path",
+    "star_flat",
+    "south_lane",
+    "dune_south",
+    "south_link",
+    "quicksand",
+    "dune_face"
+  ],
+  "type": "first_level_graph_meta"
+}

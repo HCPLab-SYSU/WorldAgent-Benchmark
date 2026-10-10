@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "Group of 8 residents; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "residence_south",
+    "kind": "second_level_graph"
+  },
+  "id": "resident_group_8",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Group of 8 residents",
+  "properties": {
+    "name": "Group of 8 residents",
+    "role": "Group of 8 residents"
+  },
+  "state": {
+    "status": "at home"
+  },
+  "type": "item_instance"
+}

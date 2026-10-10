@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "医院后门端尚未启用的警戒线标识",
+  "holder": {
+    "id": "hospital_rear",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_alert_sign",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "医院警戒标识",
+  "properties": {
+    "function": "医院警戒",
+    "name": "医院警戒标识"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

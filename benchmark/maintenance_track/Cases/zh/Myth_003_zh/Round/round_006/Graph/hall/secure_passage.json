@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "secure_passage",
+  "parent_id": "hall",
+  "name": "密存缓冲廊",
+  "description": "保管翼门厅后的干燥有顶运输段",
+  "q": -2,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

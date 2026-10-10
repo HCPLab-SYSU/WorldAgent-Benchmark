@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the household evacuation out of the houses into the village roster; a single write to state.content",
+  "id": "log_household_evac",
+  "kind": "logic",
+  "name": "register household evacuation",
+  "trigger_inputs": {
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "village": {
+      "description": "the village provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$village",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

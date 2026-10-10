@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "整合运动冲击队员",
+  "holder": {
+    "id": "shock_car",
+    "kind": "item"
+  },
+  "id": "shock_member",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "冲击队员",
+  "properties": {
+    "name": "冲击队员",
+    "role": "整合运动"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

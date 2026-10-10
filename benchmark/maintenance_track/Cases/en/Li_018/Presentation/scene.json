@@ -1,0 +1,287 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "blank_stock": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A017",
+          "description": "Blank stock"
+        },
+        "crane_feed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A016",
+          "description": "Crane circuit"
+        },
+        "drum_one": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A010",
+          "description": "First diesel drum"
+        },
+        "drum_two": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A012",
+          "description": "Second diesel drum"
+        },
+        "first_piece": {
+          "asset_path": "Assets/objects/Li/workpiece.json",
+          "availability_id": "A033",
+          "description": "First trial-cut workpiece"
+        },
+        "fuel": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "Diesel container kind"
+        },
+        "fuel_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Fuel ledger"
+        },
+        "fuel_tank": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A028",
+          "description": "Generator fuel tank"
+        },
+        "generator": {
+          "asset_path": "Assets/objects/Li/generator.json",
+          "availability_id": "A013",
+          "description": "Diesel generator set"
+        },
+        "lathe": {
+          "asset_path": "Assets/objects/Li/lathe.json",
+          "availability_id": "A035",
+          "description": "Lathe body in the machine bay"
+        },
+        "lighting": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A014",
+          "description": "Lighting circuit"
+        },
+        "machine": {
+          "asset_path": "Assets/objects/Li/lathe.json",
+          "availability_id": "A034",
+          "description": "Machine entity kind"
+        },
+        "machine_feed": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A015",
+          "description": "Machine circuit"
+        },
+        "main_panel": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A032",
+          "description": "Main distribution panel"
+        },
+        "master_tech": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A009",
+          "description": "Master technician"
+        },
+        "resume_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A019",
+          "description": "Resume order"
+        },
+        "stock": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A022",
+          "description": "Stock and numeric-ledger kind"
+        },
+        "trial_sheet": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A018",
+          "description": "Trial-cut sheet"
+        },
+        "work_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "Service order"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "coolant_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A051",
+          "description": "Cooling water ledger"
+        },
+        "coolant_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A052",
+          "description": "Coolant loop register"
+        },
+        "coolant_meter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A050",
+          "description": "Water temperature gauge"
+        },
+        "coolant_pipe": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A049",
+          "description": "Coolant piping and valve"
+        },
+        "coolant_pump": {
+          "asset_path": "Assets/objects/Li/water_pump.json",
+          "availability_id": "A048",
+          "description": "Coolant pump"
+        },
+        "operator_zhou": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A053",
+          "description": "Operator Zhou"
+        },
+        "pressure_meter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A062",
+          "description": "Pressure gauge in the coolant gallery"
+        },
+        "type_fluid_loop": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A054",
+          "description": "A kind of coolant-loop equipment that can be filled, metered and circulated"
+        },
+        "type_meter": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A055",
+          "description": "A kind of meter that can retain temperature and pressure readings"
+        },
+        "water_tank": {
+          "asset_path": "Assets/objects/Li/barrel.json",
+          "availability_id": "A047",
+          "description": "Cooling water tank"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "second_piece": {
+          "asset_path": "Assets/objects/Li/workpiece.json",
+          "availability_id": "A082",
+          "description": "Second trial-cut workpiece"
+        },
+        "spare_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A077",
+          "description": "Spare tool"
+        },
+        "tool_gauge": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A075",
+          "description": "Tool setter"
+        },
+        "tool_holder": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A074",
+          "description": "Tool holder"
+        },
+        "tool_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A076",
+          "description": "Tool life ledger"
+        },
+        "tool_set": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A073",
+          "description": "Tool set"
+        },
+        "type_gauge_instrument": {
+          "asset_path": "Assets/objects/Li/caliper.json",
+          "availability_id": "A079",
+          "description": "A kind of gauge instrument that can give a tool-tip position reading"
+        },
+        "type_tooling": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A078",
+          "description": "A kind of tooling that can be clamped, aligned and life-counted"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "calib_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A093",
+          "description": "Gauge calibration record"
+        },
+        "caliper": {
+          "asset_path": "Assets/objects/Li/caliper.json",
+          "availability_id": "A091",
+          "description": "Caliper"
+        },
+        "gauge_block": {
+          "asset_path": "Assets/objects/Li/workpiece.json",
+          "availability_id": "A092",
+          "description": "Gauge block"
+        },
+        "inspection_sheet": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A094",
+          "description": "Workpiece inspection sheet"
+        },
+        "inspector": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A095",
+          "description": "Inspector"
+        },
+        "rework_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A099",
+          "description": "Rework order"
+        },
+        "spare_caliper": {
+          "asset_path": "Assets/objects/Li/caliper.json",
+          "availability_id": "A096",
+          "description": "Second spare caliper"
+        },
+        "type_gauge": {
+          "asset_path": "Assets/objects/Li/caliper.json",
+          "availability_id": "A097",
+          "description": "A kind of gauge that can be calibrated and has a range and a verification validity period"
+        },
+        "type_inspection": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A098",
+          "description": "A kind of inspection document that can carry dimension and tolerance conclusions"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "batch_blanks": {
+          "asset_path": "Assets/objects/Li/crate.json",
+          "availability_id": "A119",
+          "description": "This batch's work-in-process material"
+        },
+        "batch_card": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A114",
+          "description": "Production batch routing card"
+        },
+        "finished_ledger": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A115",
+          "description": "Finished-goods ledger"
+        },
+        "finished_part": {
+          "asset_path": "Assets/objects/Li/workpiece.json",
+          "availability_id": "A117",
+          "description": "Finished workpiece"
+        },
+        "shipment_order": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A116",
+          "description": "Shipment order"
+        },
+        "type_batch": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A118",
+          "description": "A kind of routing document that can carry batch, process and release conclusions"
+        }
+      }
+    }
+  },
+  "title": "Workshop / Lighting"
+}

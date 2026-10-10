@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Chen actually marks three passages on the Lungmen map: the north entrance, the East Dock, and the underground pipeline; this action only marks them and does not automatically issue or execute the three deployment orders.",
+  "id": "r2_mark_passages",
+  "kind": "logic",
+  "name": "Mark the three Lungmen passages",
+  "trigger_inputs": {
+    "chen": {
+      "description": "Inspector Chen",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "Three-Passage Map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$map",
+    "target_kind": "item",
+    "value": true
+  }
+}

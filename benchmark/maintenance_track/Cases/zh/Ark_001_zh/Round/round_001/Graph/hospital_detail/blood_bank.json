@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "冷藏柜、血袋检查与转运箱处理的位置。",
+  "id": "blood_bank",
+  "kind": "graph",
+  "name": "血库",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "medical_storage",
+  "type": "second_level_graph_meta"
+}

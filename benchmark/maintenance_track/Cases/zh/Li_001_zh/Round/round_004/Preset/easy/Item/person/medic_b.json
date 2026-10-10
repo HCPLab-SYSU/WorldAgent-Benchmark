@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medic_b",
+  "item_type_id": "person",
+  "name": "乙医护人员",
+  "description": "乙医护人员；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/medic.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "aid_point"
+  },
+  "properties": {
+    "name": "乙医护人员",
+    "role": "乙医护人员"
+  },
+  "state": {
+    "status": "接应待命"
+  }
+}

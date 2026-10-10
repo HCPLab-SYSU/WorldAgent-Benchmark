@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "the night watchman on the night of the crime",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "watchman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Night Watchman",
+  "properties": {
+    "name": "Night Watchman",
+    "role": "Night Watchman"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

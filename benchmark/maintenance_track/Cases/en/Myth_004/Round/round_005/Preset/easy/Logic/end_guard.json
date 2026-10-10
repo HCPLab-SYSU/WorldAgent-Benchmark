@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A person ends continuous sample guarding; this only ends that state and does not automatically seal the original cards or correct labels",
+  "id": "end_guard",
+  "kind": "logic",
+  "name": "End continuous sample guarding",
+  "trigger_inputs": {
+    "person": {
+      "description": "The guard",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.guarding",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": false
+  }
+}

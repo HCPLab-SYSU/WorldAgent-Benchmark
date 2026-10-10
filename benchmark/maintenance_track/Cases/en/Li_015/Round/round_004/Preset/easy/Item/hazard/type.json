@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Rubble or Wind Environment",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "hazard",
+  "kind": "item",
+  "name": "Rubble or Wind Environment",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "actual phase of the environment",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "quantity": {
+      "description": "uncleared obstruction amount, used only for rubble",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

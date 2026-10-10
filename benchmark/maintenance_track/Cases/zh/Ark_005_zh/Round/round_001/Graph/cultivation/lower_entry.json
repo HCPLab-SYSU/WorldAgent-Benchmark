@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "lower_entry",
+  "parent_id": "cultivation",
+  "name": "下层入口厅",
+  "description": "地面交接厅通往地下的入口厅",
+  "q": 3,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

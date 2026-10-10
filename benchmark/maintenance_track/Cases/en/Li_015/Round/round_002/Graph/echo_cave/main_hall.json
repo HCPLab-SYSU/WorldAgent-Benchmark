@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Actual cell of the main hall",
+  "id": "main_hall",
+  "kind": "graph",
+  "name": "Main Hall",
+  "parent_id": "echo_cave",
+  "q": 6,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

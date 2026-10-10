@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "key_b",
+  "item_type_id": "exhibit",
+  "name": "服务间存放的乙钥匙原物",
+  "description": "服务间内侧备件架存放的乙钥匙原物",
+  "asset_path": "Assets/objects/Myth/key.json",
+  "properties": {
+    "source": "服务间内侧备件架存放的乙钥匙原物"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service_parts"
+  }
+}

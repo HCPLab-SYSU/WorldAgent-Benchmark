@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Sign a receiving record for materials already gathered in a cabinet, completing only the sign-off and not replacing carrying or locking",
+  "id": "sign_receipt",
+  "kind": "logic",
+  "name": "Sign for archived materials",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person signing for receipt",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cabinet": {
+      "description": "Receiving cabinet",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "receipt": {
+      "description": "Identity list of carriers actually received at the cabinet",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.receipt",
+    "target_id": "$cabinet",
+    "target_kind": "item",
+    "value": "$receipt"
+  }
+}

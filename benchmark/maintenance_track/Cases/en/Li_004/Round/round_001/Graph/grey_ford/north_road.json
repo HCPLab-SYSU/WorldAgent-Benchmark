@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Independent beacon pile position, separated from the granary",
+  "id": "north_road",
+  "kind": "graph",
+  "name": "North Bank Beacon Post",
+  "parent_id": "grey_ford",
+  "q": -2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

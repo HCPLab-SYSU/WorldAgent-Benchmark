@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "宿管实际清点后发现两名学生未归，尚未确认去向",
+  "holder": {
+    "id": "school_dormitory",
+    "kind": "second_level_graph"
+  },
+  "id": "missing_check",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "宿舍缺寝清点",
+  "properties": {
+    "content": "宿管实际清点后发现两名学生未归，尚未确认去向",
+    "name": "宿舍缺寝清点"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

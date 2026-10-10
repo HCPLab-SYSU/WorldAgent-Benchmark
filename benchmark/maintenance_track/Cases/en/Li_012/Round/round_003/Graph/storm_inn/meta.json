@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "continuous road and inn courtyard",
+  "id": "storm_inn",
+  "kind": "graph",
+  "name": "Windmouth Inn and the nearby town",
+  "parent_id": "storm_inn_graph",
+  "second_level_graph_ids": [
+    "trade_lane",
+    "timber_shop",
+    "brick_shop",
+    "yard_lane",
+    "material_yard",
+    "material_lane",
+    "build_site",
+    "guest_wing",
+    "storehouse",
+    "forge",
+    "notice_board",
+    "extension_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

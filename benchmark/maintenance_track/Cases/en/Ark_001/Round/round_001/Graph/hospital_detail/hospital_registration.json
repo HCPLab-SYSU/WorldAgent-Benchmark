@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "An outpatient registration space inside the hospital's main entrance.",
+  "id": "hospital_registration",
+  "kind": "graph",
+  "name": "Outpatient Registration Hall",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

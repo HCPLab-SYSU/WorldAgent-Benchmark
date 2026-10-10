@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "archive_reply",
+  "name": "archive reception receipt",
+  "description": "The dispatcher saves the already received hospital reception receipt to the radio archive.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "radio storing the receipt"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "hospital's actual reply reception content"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.reply",
+    "value": "$reply"
+  }
+}

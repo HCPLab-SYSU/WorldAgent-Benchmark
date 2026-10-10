@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_shutter.json",
+  "description": "Separate shutter on the west side of the Machine Room, initially open",
+  "holder": {
+    "id": "workshop",
+    "kind": "second_level_graph"
+  },
+  "id": "west_shutter",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "West Shutter",
+  "properties": {
+    "purpose": "Separate shutter on the west side of the Machine Room, initially open"
+  },
+  "state": {
+    "alarm": null,
+    "broadcast_started": false,
+    "closed": false,
+    "handover": null,
+    "inspection": null,
+    "locked": false,
+    "power": "off",
+    "published": false,
+    "repair": "pending"
+  },
+  "type": "item_instance"
+}

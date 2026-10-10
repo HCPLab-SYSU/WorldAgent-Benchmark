@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Helper A in the Granite Reach Station story",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "helper_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Helper A",
+  "properties": {
+    "name": "Helper A",
+    "role": "helper"
+  },
+  "state": {
+    "activity": "idle",
+    "employment": "not hired",
+    "ready": false
+  },
+  "type": "item_instance"
+}

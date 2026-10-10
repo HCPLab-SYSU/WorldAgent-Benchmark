@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The control tower actually extends the military police search deployment range to the eastern outskirts per the existing plan, updating the effective coverage of the deployment installations; it neither forces reissuing the order nor replaces the search team's section-by-section movement.",
+  "id": "ark3_expand_search",
+  "kind": "logic",
+  "name": "Actually expand the outskirts search deployment range",
+  "trigger_inputs": {
+    "staff": {
+      "description": "staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark3_search_deployment",
+    "target_kind": "item",
+    "value": "expanded_to_eastern_suburbs"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Work corridor from the cipher area to the archive room",
+  "id": "archive_corridor",
+  "kind": "graph",
+  "name": "Archive Corridor",
+  "parent_id": "relay_inner",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

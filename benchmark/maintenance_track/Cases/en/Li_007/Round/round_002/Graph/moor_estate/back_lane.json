@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "continuous mud behind the servant row, bending toward the side gate",
+  "id": "back_lane",
+  "kind": "graph",
+  "name": "Back Yard Mud Lane",
+  "parent_id": "moor_estate",
+  "q": -2,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "mud_path"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

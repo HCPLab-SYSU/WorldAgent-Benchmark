@@ -1,0 +1,57 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "character identity category; can record name, identity, and location",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "character name",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "identity or office",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "drug_phase": {
+      "description": "the actual state of drug_phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "practice_phase": {
+      "description": "the actual state of practice_phase",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "rank": {
+      "description": "the actual state of rank",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "whether already in position",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "realm": {
+      "description": "the actual state of realm",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "verified": {
+      "description": "the actual state of verified",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

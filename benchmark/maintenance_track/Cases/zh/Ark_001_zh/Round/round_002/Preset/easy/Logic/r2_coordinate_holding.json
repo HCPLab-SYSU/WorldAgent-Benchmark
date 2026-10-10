@@ -1,0 +1,26 @@
+{
+  "description": "已在收容点的近卫局联络官实际协调秩序，将协调情况记入记录；本行为不代替医护治疗或伤兵移动。",
+  "id": "r2_coordinate_holding",
+  "kind": "logic",
+  "name": "协调收容点秩序",
+  "trigger_inputs": {
+    "officer": {
+      "description": "现场近卫局联络官",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "秩序协调记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

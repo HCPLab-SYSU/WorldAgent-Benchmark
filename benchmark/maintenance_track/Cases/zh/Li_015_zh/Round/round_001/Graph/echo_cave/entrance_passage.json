@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "entrance_passage",
+  "parent_id": "echo_cave",
+  "name": "入口中段洞道",
+  "description": "入口中段洞道的真实地块",
+  "q": 3,
+  "r": 0,
+  "terrain": "cave",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/cave.json"
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Deduct a batch of silk material actually consumed by this weaving; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "consume_silk",
+  "kind": "logic",
+  "name": "Deduct a batch of silk material actually consumed by this weaving",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "The direct result of this batch's quantity, which must obey the actual consumption or split/merge source",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

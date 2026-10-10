@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "onshore riprap work with an independent position and state",
+  "holder": {
+    "id": "gravel_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "riprap_work",
+  "item_type_id": "works",
+  "kind": "item",
+  "name": "onshore riprap work",
+  "properties": {
+    "category": "onshore riprap work",
+    "name": "onshore riprap work"
+  },
+  "state": {
+    "content": "none",
+    "status": "not prepared"
+  },
+  "type": "item_instance"
+}

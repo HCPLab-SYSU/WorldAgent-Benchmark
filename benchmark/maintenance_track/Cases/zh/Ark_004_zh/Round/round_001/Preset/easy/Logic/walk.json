@@ -1,0 +1,30 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "walk",
+  "name": "人员行走",
+  "description": "一名人员实际行走并改变自己的直接位置；不隐含领取、交付或其他对象的位置写入。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次行走抵达的地点"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$actor",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}
+

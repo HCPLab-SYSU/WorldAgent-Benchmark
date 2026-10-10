@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Owner's original held sample ticket",
+  "holder": {
+    "id": "owner",
+    "kind": "item"
+  },
+  "id": "owner_sample",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Owner's original held sample ticket",
+  "properties": {
+    "category": "record",
+    "name": "Owner's original held sample ticket",
+    "source_text": "The workshop's original sample ticket for this order, not yet signed or exchanged."
+  },
+  "state": {
+    "accepted": false,
+    "archived": false,
+    "content": "Not yet recorded",
+    "merchant_signed": false,
+    "owner_signed": false,
+    "paid": false
+  },
+  "type": "item_instance"
+}

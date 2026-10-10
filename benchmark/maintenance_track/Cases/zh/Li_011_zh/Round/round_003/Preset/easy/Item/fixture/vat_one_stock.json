@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "vat_one_stock",
+  "item_type_id": "fixture",
+  "name": "一号染缸",
+  "description": "一号染缸",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "vat_one"
+  },
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "一号染缸",
+    "category": "fixture",
+    "capacity": 4,
+    "capacity_unit": "匹"
+  },
+  "state": {
+    "status": "空闲",
+    "note": "尚无登记"
+  }
+}

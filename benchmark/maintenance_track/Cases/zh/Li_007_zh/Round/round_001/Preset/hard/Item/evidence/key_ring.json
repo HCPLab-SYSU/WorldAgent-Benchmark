@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/keys.json",
+  "description": "书房的钥匙串，含备用钥匙",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "study"
+  },
+  "id": "key_ring",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "书房钥匙串",
+  "properties": {
+    "name": "书房钥匙串"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "尚未勘验",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

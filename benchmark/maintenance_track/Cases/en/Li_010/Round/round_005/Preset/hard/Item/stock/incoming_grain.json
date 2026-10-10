@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "year-end caravan grain, whose amount and position are independent of other batches",
+  "holder": {
+    "id": "caravan",
+    "kind": "item"
+  },
+  "id": "incoming_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "year-end caravan grain",
+  "properties": {
+    "name": "year-end caravan grain"
+  },
+  "state": {
+    "amount": 8
+  },
+  "type": "item_instance"
+}

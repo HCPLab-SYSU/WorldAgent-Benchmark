@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "围压管涌群的围井（桩与围袋）",
+  "holder": {
+    "id": "seepage_point",
+    "kind": "second_level_graph"
+  },
+  "id": "cofferdam_work",
+  "item_type_id": "cofferdam",
+  "kind": "item",
+  "name": "围井",
+  "properties": {
+    "category": "围井",
+    "name": "围井"
+  },
+  "state": {
+    "outflow": "无",
+    "status": "未备桩"
+  },
+  "type": "item_instance"
+}

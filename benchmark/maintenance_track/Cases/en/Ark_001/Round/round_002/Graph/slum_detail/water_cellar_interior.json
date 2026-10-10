@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The cellar interior beneath the water tower where Reunion's wounded are received, distinct from the position under the tower.",
+  "id": "water_cellar_interior",
+  "kind": "graph",
+  "name": "Water tower cellar",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cellar",
+  "type": "second_level_graph_meta"
+}

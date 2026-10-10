@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Myth/document.json",
+  "description": "Independent attendant records and continuous hot-press monitoring prove that Tang Yi stayed at the furnace from 18:08 to 18:22, with no unattended gap",
+  "holder": {
+    "id": "duty",
+    "kind": "second_level_graph"
+  },
+  "id": "furnace_log",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Furnace-side continuous monitoring log",
+  "properties": {},
+  "state": {
+    "comparison": null,
+    "compartment": null,
+    "completed": false,
+    "copy_text": null,
+    "finding": null,
+    "identity": "Independent furnace-side monitoring log",
+    "inference": null,
+    "playing": false,
+    "sealed": false,
+    "timeline": null,
+    "verification": null
+  },
+  "type": "item_instance"
+}

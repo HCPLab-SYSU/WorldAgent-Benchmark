@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record",
+  "name": "单份记录写入",
+  "description": "只记一份逻辑账册的一项事实；不代替实体移动、交战、收治、收支或交接。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一被修改对象"
+    },
+    "value": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单一字段的实际新值"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在公开工作岗位实际到位的主体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.content",
+    "value": "$value"
+  }
+}

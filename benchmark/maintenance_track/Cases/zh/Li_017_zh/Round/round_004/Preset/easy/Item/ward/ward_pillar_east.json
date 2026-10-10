@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "封存室东侧的结界立柱",
+  "holder": {
+    "id": "ward_east",
+    "kind": "second_level_graph"
+  },
+  "id": "ward_pillar_east",
+  "item_type_id": "ward",
+  "kind": "item",
+  "name": "东结界柱",
+  "properties": {
+    "name": "东结界柱"
+  },
+  "state": {
+    "status": "down"
+  },
+  "type": "item_instance"
+}

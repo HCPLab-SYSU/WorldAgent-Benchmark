@@ -1,0 +1,33 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_power_device.json",
+  "description": "The power or cooling device's own phase, isolation and main-supply states",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "power_unit",
+  "kind": "item",
+  "name": "Power or Cooling Device",
+  "properties": {},
+  "state": {
+    "isolated": {
+      "description": "Whether the current supply is disconnected and isolated; true means disconnected, false means not isolated; the temporary feeder is thereby shown as disconnected or connected",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "main_supply": {
+      "description": "Whether the official main supply has been connected",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "phase": {
+      "description": "The device's test, charging or cooling phase; none when there is no such process",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

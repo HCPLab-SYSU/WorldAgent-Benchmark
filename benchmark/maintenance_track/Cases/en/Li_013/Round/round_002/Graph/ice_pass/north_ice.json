@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "north broken ice; a real cell in this bounded region",
+  "id": "north_ice",
+  "kind": "graph",
+  "name": "north broken ice",
+  "parent_id": "ice_pass",
+  "q": 4,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

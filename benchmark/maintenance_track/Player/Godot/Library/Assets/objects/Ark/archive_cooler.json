@@ -1,0 +1,34 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/air_handling_unit.png",
+  "tint": "#B2D8E5",
+  "priority": 44,
+  "state_overlays": [
+    {
+      "field": "power",
+      "equals": "on",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "working",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "power",
+      "equals": "off",
+      "icon": "Assets/icons/Ark/idle.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "complete",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "power",
+      "equals": "isolated",
+      "icon": "Assets/icons/Ark/power_off.svg"
+    }
+  ]
+}

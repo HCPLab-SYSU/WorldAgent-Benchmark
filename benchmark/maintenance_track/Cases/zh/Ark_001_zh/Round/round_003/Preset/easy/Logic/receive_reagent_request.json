@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "联络处主任实际收到筛查点转来的应急试剂请求，保留本次接收状态；不自动联系前方、授权库存或运送试剂。",
+  "id": "receive_reagent_request",
+  "kind": "logic",
+  "name": "联络处主任收到应急试剂请求",
+  "trigger_inputs": {
+    "director": {
+      "description": "跨轮同一罗德岛联络处主任",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "request": {
+      "description": "近卫局实际发出的应急试剂请求",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "reagent_request_receipt",
+    "target_kind": "item",
+    "value": true
+  }
+}

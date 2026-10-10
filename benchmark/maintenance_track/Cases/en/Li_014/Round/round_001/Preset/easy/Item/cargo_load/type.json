@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Sand-Sea Water Supply Line cargo_load entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "beast_gear",
+      "site_landmark"
+    ],
+    "mode": "required"
+  },
+  "id": "cargo_load",
+  "kind": "item",
+  "name": "cargo_load",
+  "properties": {
+    "count": {
+      "description": "count's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "goods": {
+      "description": "goods's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "status's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

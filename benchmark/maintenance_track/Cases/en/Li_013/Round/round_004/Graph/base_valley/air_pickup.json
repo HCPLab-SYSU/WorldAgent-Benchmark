@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "An adjacent air cell only for helicopter departure; ground personnel may not enter on their own",
+  "id": "air_pickup",
+  "kind": "graph",
+  "name": "air pickup cell adjacent to the pad",
+  "parent_id": "base_valley",
+  "q": -3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

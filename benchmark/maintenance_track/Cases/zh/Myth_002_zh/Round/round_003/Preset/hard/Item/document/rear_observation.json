@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rear_observation",
+  "item_type_id": "document",
+  "name": "首次后沿视线记录",
+  "description": "首次纱幕实验的另一张空白观察纸",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "陆灯在下层后沿的独立观察"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "ludeng"
+  }
+}

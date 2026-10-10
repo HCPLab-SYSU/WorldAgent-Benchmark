@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "spoil_yard",
+  "parent_id": "portal_camp",
+  "name": "洞外弃渣区",
+  "description": "洞外二十车容量弃渣场",
+  "q": -2,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

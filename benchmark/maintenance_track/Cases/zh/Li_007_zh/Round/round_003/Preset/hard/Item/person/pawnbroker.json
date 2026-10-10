@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "灰阜镇当铺的掌柜",
+  "holder": {
+    "id": "pawn_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "pawnbroker",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "当铺掌柜",
+  "properties": {
+    "name": "当铺掌柜",
+    "role": "当铺掌柜"
+  },
+  "state": {
+    "ready": false,
+    "knowledge": "尚未收到案情消息",
+    "watching": false,
+    "restrained": "自由",
+    "summoned": false,
+    "ambush": false
+  },
+  "type": "item_instance"
+}

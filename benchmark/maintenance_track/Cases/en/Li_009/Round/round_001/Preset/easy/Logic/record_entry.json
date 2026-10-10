@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Write a fact into an independent record or document; an independent atomic action that does not simultaneously complete movement, verification, recording, or other actions",
+  "id": "record_entry",
+  "kind": "logic",
+  "name": "Write a fact into an independent record or document",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "book": {
+      "description": "The single document object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The new cumulative content retaining prior facts",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

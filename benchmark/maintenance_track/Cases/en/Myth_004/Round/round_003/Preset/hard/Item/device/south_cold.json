@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Independent instrument on the south station of the cold-light room; the low-intensity cold light does not change the resin; initially off",
+  "holder": {
+    "id": "cold",
+    "kind": "second_level_graph"
+  },
+  "id": "south_cold",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "South cold-light instrument",
+  "properties": {},
+  "state": {
+    "powered": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "first_aid_room",
+  "parent_id": "portal_camp",
+  "name": "急救室",
+  "description": "收治伤员的急救室",
+  "q": 3,
+  "r": -2,
+  "terrain": "camp",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/clinic.json"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "silver_mask",
+  "item_type_id": "exhibit",
+  "name": "银面具",
+  "description": "原来装在十七号箱中的贵重银面具，本次尚未取出核验",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "signature": "银制，内缘有验装底片可见的旧修补缺口"
+  },
+  "state": {
+    "examination": null
+  },
+  "holder": {
+    "kind": "item",
+    "id": "original_box"
+  }
+}

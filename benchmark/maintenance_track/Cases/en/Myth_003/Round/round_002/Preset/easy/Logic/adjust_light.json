@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Adjust the illumination direction for this occasion while the equipment remains powered, for later oblique-light observation; it does not switch off the light, move the paper, or produce an examination result.",
+  "id": "adjust_light",
+  "kind": "logic",
+  "name": "Adjust the existing illumination direction",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually adjusts the light",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "A currently switched-on lighting device",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "mode": {
+      "description": "The actual illumination mode this time",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.light_mode",
+    "target_id": "$device",
+    "target_kind": "item",
+    "value": "$mode"
+  }
+}

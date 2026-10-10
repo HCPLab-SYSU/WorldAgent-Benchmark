@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Cooling water tank at the generator bay, scale one hundred liters; initially empty, topped up to the mark after a five-liter joint leak this round",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "water_tank",
+  "item_type_id": "fluid_loop",
+  "kind": "item",
+  "name": "Cooling water tank",
+  "properties": {
+    "name": "Cooling water tank"
+  },
+  "state": {
+    "amount": 0,
+    "fill_phase": "idle",
+    "flowing": false,
+    "powered": false,
+    "running": false
+  },
+  "type": "item_instance"
+}

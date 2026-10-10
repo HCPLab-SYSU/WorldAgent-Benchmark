@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "ordinary continuously passable cell",
+  "id": "shore_walk",
+  "kind": "graph",
+  "name": "west bank continuous walkway",
+  "parent_id": "river_bend",
+  "q": -2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

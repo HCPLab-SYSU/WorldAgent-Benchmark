@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Fixed boundary between the Reception Room and the outside ash ditch",
+  "id": "south_wall",
+  "kind": "graph",
+  "name": "Reception Exterior Wall",
+  "parent_id": "station",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "seal",
+  "name": "原入口封条",
+  "description": "原入口封条；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    },
+    "door": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本封条所在并管制的门外位置；具体入口以原封描述为准"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "未贴、封存、授权开拆或撤封阶段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

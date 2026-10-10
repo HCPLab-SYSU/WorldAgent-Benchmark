@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Refines the Lungmen Guard Department as a whole: main gate, entrance hall, duty room, inspector briefing room, dispatch room, documents counter, inner courtyard, and logistics corridor.",
+  "id": "lg_hq_detail",
+  "kind": "graph",
+  "name": "Lungmen Guard Department Details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_hq_entry",
+    "lg_hq_lobby",
+    "lg_hq_duty_room",
+    "lg_hq_briefing",
+    "lg_hq_dispatch",
+    "lg_hq_records",
+    "lg_hq_yard",
+    "lg_hq_service"
+  ],
+  "type": "first_level_graph_meta"
+}

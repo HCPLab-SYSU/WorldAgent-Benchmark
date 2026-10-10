@@ -1,0 +1,27 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Detailing the farm station as a whole: entrance, main house and corner, storage and tool rooms, old greenhouse, outer yard, experimental field, drainage ditch, and eastern shrubs; the same location identity is retained before and after the explosion.",
+  "id": "farm_detail",
+  "kind": "graph",
+  "name": "Abandoned farm station details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "farm_entry",
+    "farm_room",
+    "farm_corner",
+    "farm_yard",
+    "farm_drain",
+    "farm_bush_east",
+    "farm_rear_yard",
+    "farm_tool_room",
+    "farm_store_room",
+    "farm_greenhouse_base",
+    "farm_pump_edge",
+    "farm_south_yard",
+    "farm_field_row",
+    "farm_east_hedge",
+    "farm_drain_crossing"
+  ],
+  "type": "first_level_graph_meta"
+}

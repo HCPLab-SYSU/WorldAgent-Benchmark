@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Mount the tool setter; completes only this independent state change",
+  "id": "mount_tool_gauge",
+  "kind": "logic",
+  "name": "Mount the tool setter",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.mounted",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

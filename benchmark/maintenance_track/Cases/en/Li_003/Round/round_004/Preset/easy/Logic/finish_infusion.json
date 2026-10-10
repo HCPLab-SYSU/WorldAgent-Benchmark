@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the on-site Medic B actually completes the infusion; does not write the treatment book",
+  "id": "finish_infusion",
+  "kind": "logic",
+  "name": "complete Patient B's warm infusion",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "warm infusion complete"
+  }
+}

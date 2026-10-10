@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Chen/bridge.json",
+  "description": "铜谷故事中的北桥",
+  "holder": {
+    "id": "north_bridge",
+    "kind": "second_level_graph"
+  },
+  "id": "north_bridge_asset",
+  "item_type_id": "bridge",
+  "kind": "item",
+  "name": "北桥",
+  "properties": {
+    "name": "北桥"
+  },
+  "state": {
+    "assessment": "unchecked",
+    "certified": false,
+    "closed": false,
+    "stable": false,
+    "work_phase": "idle"
+  },
+  "type": "item_instance"
+}

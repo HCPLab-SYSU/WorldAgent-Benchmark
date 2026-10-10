@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "channel_middle",
+  "parent_id": "old_lane",
+  "name": "Water intake channel section",
+  "description": "Water surface below the intake platform",
+  "q": 2,
+  "r": 2,
+  "terrain": "river",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

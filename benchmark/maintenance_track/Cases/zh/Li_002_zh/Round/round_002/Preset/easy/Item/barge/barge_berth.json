@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "可装卸和航行的独立驳船，不是水域泊位本身",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "stone_dock"
+  },
+  "id": "barge_berth",
+  "item_type_id": "barge",
+  "kind": "item",
+  "name": "卸石驳",
+  "properties": {
+    "category": "驳运",
+    "name": "卸石驳与驳位"
+  },
+  "state": {
+    "status": "系泊待装"
+  },
+  "type": "item_instance"
+}

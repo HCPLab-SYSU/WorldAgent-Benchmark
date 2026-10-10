@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "草料棚砌墙与苫顶的砖作推进；单项写入 state.wall_status",
+  "id": "wall_works",
+  "kind": "logic",
+  "name": "草料棚砖作施工",
+  "trigger_inputs": {
+    "status": {
+      "description": "触发时提供的 status",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "works": {
+      "description": "触发时提供的 works",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.wall_status",
+    "target_id": "$works",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

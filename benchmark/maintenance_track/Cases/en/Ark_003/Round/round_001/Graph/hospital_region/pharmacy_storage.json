@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Empty indoor work space adjacent to the entry hall and the cabinet area",
+  "id": "pharmacy_storage",
+  "kind": "graph",
+  "name": "Pharmacy Spare Room",
+  "parent_id": "hospital_region",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

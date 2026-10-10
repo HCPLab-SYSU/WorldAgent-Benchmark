@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.9,
+  "description": "Overview of the Lungmen city and the northern city boundary: the north entrance, Lungmen Guard Department, liaison office, market, screening point, East Dock, and underground pipeline, supplemented by residential blocks, waterfront side roads, and the outside-the-city checkpoint space revealed round by round.",
+  "id": "lungmen",
+  "kind": "graph",
+  "name": "Lungmen",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_north_road",
+    "lg_outpost2",
+    "lg_bypass",
+    "lg_impound",
+    "lg_outer_west_approach",
+    "lg_outer_west_shoulder",
+    "lg_outer_north_approach",
+    "lg_bypass_outer",
+    "lg_impound_yard",
+    "lg_impound_office"
+  ],
+  "type": "first_level_graph_meta"
+}

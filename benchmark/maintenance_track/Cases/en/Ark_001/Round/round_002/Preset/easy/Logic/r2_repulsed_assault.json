@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Record the cumulative count after a real attempt by military police infantry to pass through is suppressed by crossfire and withdrawn. Actual advance and withdrawal must still be accompanied by corresponding holder changes; writing this count cannot substitute for movement. attempt_number must match previous actual attempts, and a single trigger must not be passed off as two attempts.",
+  "id": "r2_repulsed_assault",
+  "kind": "logic",
+  "name": "Pass attempt suppressed and withdrawn",
+  "trigger_inputs": {
+    "attempt_number": {
+      "description": "Cumulative count of real attempts after this one",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "infantry": {
+      "description": "Infantry attempting to pass",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "snipers": {
+      "description": "Sniper force inflicting suppression",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.attempts",
+    "target_id": "$infantry",
+    "target_kind": "item",
+    "value": "$attempt_number"
+  }
+}

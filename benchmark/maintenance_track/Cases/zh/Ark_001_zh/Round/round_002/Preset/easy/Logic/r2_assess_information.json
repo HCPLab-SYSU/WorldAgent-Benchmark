@@ -1,0 +1,31 @@
+{
+  "description": "研判者真实使用所列来源形成assessment记载的判断并记录；不能使尚未成立的来源事实自动发生。",
+  "id": "r2_assess_information",
+  "kind": "logic",
+  "name": "依据现有信息研判",
+  "trigger_inputs": {
+    "analyst": {
+      "description": "研判者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "assessment": {
+      "description": "本次研判记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "实际采用的前因信息",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$assessment",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

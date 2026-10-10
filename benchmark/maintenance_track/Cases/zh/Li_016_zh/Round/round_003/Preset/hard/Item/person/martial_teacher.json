@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "martial_teacher",
+  "item_type_id": "person",
+  "name": "演武教习",
+  "description": "演武教习；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "properties": {
+    "name": "演武教习",
+    "role": "演武教习"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "teacher",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "martial_ground"
+  }
+}

@@ -1,0 +1,7 @@
+# Round 5: Confrontation, the Insider, Recovering the Loot and the Return
+
+The detective took the previously seized half pawn ticket and the figure record to the gambling den for negotiation; the fence handed over the pocket watch, which the detective signed for and sealed. Until the pocket watch is actually handed over, it must not be written in any record as recovered. The detective gathered the six pieces of physical evidence to the gallery evidence locker: the mud cast, the study key ring, the half pawn ticket, the figure record, the case register bearing the testimony, and the forged lodging note; he counted and received them one by one, then merged and sealed them.
+
+The gatekeeper was summoned for confrontation, and faced with the key's brass-oil mark, the gap in the duty log and the brass key tag, confessed to having been bribed by the nephew and having passed out the spare key. The earl summoned everyone at the manor to the hall; the detective publicly presented the evidence chain, and the nephew publicly confessed. The earl decided to hand them over to the authorities; the patrol escorted the nephew to the town lockup, with the gatekeeper escorted along.
+
+The earl first verified the pocket watch's identity, and the detective then publicly returned it; the earl locked the pocket watch back in the study box and changed the lock. With the return and disposal complete, the detective recorded the close of the case, and the story of Moorlight Manor ended there.

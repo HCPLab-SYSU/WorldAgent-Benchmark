@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "Location for observing the volcano and the bay and recording ash-cloud alarms",
+  "id": "tower",
+  "kind": "graph",
+  "name": "Tower",
+  "parent_id": "station",
+  "q": 3,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "tower",
+  "type": "second_level_graph_meta"
+}

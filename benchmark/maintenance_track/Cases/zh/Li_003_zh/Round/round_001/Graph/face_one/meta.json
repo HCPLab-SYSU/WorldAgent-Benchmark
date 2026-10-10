@@ -1,0 +1,21 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "face_one",
+  "parent_id": "tunnel_rescue_graph",
+  "name": "一号塌体工作面",
+  "description": "一号支洞、塌体边界和被困空腔",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "adit_track",
+    "breast_one",
+    "muck_heap_one",
+    "lining_bench",
+    "breakthrough_point",
+    "final_lining_seg",
+    "face_one_entry",
+    "trapped_pocket",
+    "one_wall"
+  ]
+}

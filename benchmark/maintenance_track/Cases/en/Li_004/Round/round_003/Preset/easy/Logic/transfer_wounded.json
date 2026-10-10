@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Own-side medic takes over the already-unloaded wounded at the medical tent; does not replace transport",
+  "id": "transfer_wounded",
+  "kind": "logic",
+  "name": "Own-Side Wounded Handover at the Medical Tent",
+  "trigger_inputs": {
+    "actor": {
+      "description": "A subject already actually on site or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "handed_over"
+  }
+}

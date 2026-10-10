@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "description": "the actor who stood at the proscenium during the performance",
+  "holder": {
+    "id": "front",
+    "kind": "second_level_graph"
+  },
+  "id": "bailing",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Bai Ling",
+  "properties": {
+    "role": "actor"
+  },
+  "state": {
+    "conclusion": null,
+    "condition": "ready",
+    "statement": null
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "博士在前哨的临时指挥台，摊开切城地图研判六处火情",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_command_desk",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "临时指挥台",
+  "properties": {
+    "name": "临时指挥台",
+    "purpose": "行动指挥"
+  },
+  "state": {
+    "operational": true,
+    "status": "就绪"
+  },
+  "type": "item_instance"
+}

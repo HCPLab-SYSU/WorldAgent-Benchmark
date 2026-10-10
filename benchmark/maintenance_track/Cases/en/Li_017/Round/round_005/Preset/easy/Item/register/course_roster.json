@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "course roster on which the apprentice states their coursework",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "course_roster",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Course Roster",
+  "properties": {
+    "category": "Course Roster",
+    "name": "Course Roster"
+  },
+  "state": {
+    "archived": false,
+    "content": "unwritten record",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

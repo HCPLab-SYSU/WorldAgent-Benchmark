@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+  "description": "Independently stores station facts rather than answer progress",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "ledger",
+  "kind": "item",
+  "name": "Station Ledger",
+  "properties": {},
+  "state": {
+    "convoy_ack": {
+      "description": "Convoy dispatch acceptance registered",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "handed_over": {
+      "description": "Station handover signed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "recovered": {
+      "description": "Relay recovery registered",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "repair_authorized": {
+      "description": "Repair authorized",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "weather_warning": {
+      "description": "Weather warning registered",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

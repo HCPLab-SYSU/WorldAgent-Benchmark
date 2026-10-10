@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rack_south",
+  "parent_id": "scenery",
+  "name": "南侧景架位",
+  "description": "景架通道末端的作业位置",
+  "q": 2,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/warehouse.json"
+}

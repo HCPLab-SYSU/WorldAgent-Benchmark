@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "旧仓巷故事中的电工",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "electrician",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "电工",
+  "properties": {
+    "name": "电工",
+    "role": "电工"
+  },
+  "state": {
+    "status": "值守中"
+  },
+  "type": "item_instance"
+}

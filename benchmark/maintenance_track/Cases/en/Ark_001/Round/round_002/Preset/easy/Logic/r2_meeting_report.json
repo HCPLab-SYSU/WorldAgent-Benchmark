@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "In the outpost night meeting, the Doctor actually reports, confirms, or verifies the specific contents recorded in record, using the existing states or information cited by sources, and records that it has been raised in the meeting. The report does not create processes or states that have not yet occurred in the sources.",
+  "id": "r2_meeting_report",
+  "kind": "logic",
+  "name": "Outpost night meeting reports and verification",
+  "trigger_inputs": {
+    "chair": {
+      "description": "Doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "places": {
+      "description": "The actual Graph locations involved in this confirmation; an empty list if there are no additional locations",
+      "nullable": false,
+      "value_type": "second_level_graph_ref_list"
+    },
+    "record": {
+      "description": "The specific records of this meeting",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The objects or information sources actually adopted",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

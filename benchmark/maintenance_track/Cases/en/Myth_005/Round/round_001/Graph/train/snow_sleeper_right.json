@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/snow.json",
+  "description": "Outer wall of the sealed compartment; window lock and seal remain; no entry or exit",
+  "id": "snow_sleeper_right",
+  "kind": "graph",
+  "name": "Snow outside the crime compartment window",
+  "parent_id": "train",
+  "q": -3,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

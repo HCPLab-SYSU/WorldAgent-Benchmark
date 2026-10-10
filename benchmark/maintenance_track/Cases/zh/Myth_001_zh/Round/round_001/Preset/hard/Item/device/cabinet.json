@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cabinet",
+  "item_type_id": "device",
+  "name": "档案室失窃柜",
+  "description": "档案室失窃柜，蓝封套原位置已空，能够容纳纸带",
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "properties": {
+    "source": "档案室失窃柜，蓝封套原位置已空，能够容纳纸带"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "archive"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cellar_room",
+  "parent_id": "moor_estate",
+  "name": "酒窖门口",
+  "description": "酒窖锁具的现场检查点，与库房不同处",
+  "q": 0,
+  "r": -2,
+  "terrain": "indoor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

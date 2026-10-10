@@ -1,0 +1,41 @@
+{
+  "description": "博士通过已经接通的本舰加密频道，把侦察报告、地图照片和指挥塔通报一并实际发出并留下发报记录；本触发不代替拿起通讯器或建立通联。",
+  "id": "send_intel_to_main_ship",
+  "kind": "logic",
+  "name": "向本舰加密发送情报",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "发报博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map_photo": {
+      "description": "发送的地图照片",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "前哨加密电台",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "发送的侦察报告",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tower_report": {
+      "description": "发送的指挥塔通报",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ship_dispatch",
+    "target_kind": "item",
+    "value": "已通过本舰加密频道发送侦察报告、地图照片与指挥塔通报"
+  },
+  "asset_path": null
+}

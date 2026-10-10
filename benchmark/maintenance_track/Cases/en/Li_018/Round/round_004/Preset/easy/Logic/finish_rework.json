@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Complete actual rework; completes only this independent state change",
+  "id": "finish_rework",
+  "kind": "logic",
+  "name": "Complete actual rework",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stage",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "reworked"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east",
+  "parent_id": "hall",
+  "name": "东校勘室",
+  "description": "单一前厅入口、实体隔音墙的独立访谈室；室内共用提示线路只传约定铃声，不传人声",
+  "q": 2,
+  "r": -1,
+  "terrain": "study",
+  "tags": [
+    "sound_isolated"
+  ],
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "after both lining and invert are complete, confirm the support members form a permanent system; does not write the acceptance book",
+  "id": "set_permanent_support",
+  "kind": "logic",
+  "name": "actual permanent support formed",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "permanent support"
+  }
+}

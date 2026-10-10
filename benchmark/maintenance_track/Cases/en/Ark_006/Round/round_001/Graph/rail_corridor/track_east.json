@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "rail segment from the relay track platform to the wind-shelter entrance",
+  "id": "track_east",
+  "kind": "graph",
+  "name": "Outer East Rail Segment",
+  "parent_id": "rail_corridor",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

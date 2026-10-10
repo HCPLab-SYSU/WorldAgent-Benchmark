@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "order_book",
+  "item_type_id": "record",
+  "name": "订单册",
+  "description": "订单册",
+  "holder": {
+    "kind": "item",
+    "id": "merchant_steward"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "订单册",
+    "category": "record",
+    "source_text": "本单绢六十匹，分三批交割，每批二十匹。"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ventilator",
+  "item_type_id": "device",
+  "name": "通风机",
+  "description": "初始运行，旧过滤架尚在机内的风机过滤座",
+  "asset_path": "Assets/objects/Ark/archive_ventilator.json",
+  "properties": {
+    "purpose": "初始运行，旧过滤架尚在机内的风机过滤座"
+  },
+  "state": {
+    "power": "on",
+    "inspection": null,
+    "repair": "pending",
+    "closed": false,
+    "locked": false,
+    "alarm": null,
+    "published": false,
+    "handover": null,
+    "broadcast_started": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "workshop"
+  }
+}

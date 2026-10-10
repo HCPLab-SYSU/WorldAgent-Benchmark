@@ -1,0 +1,18 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "collect_device",
+  "name": "领取便携器材",
+  "description": "操作者在器材所在现场领取一件便携器材，只将器材 holder 改为操作者；不移动操作者，不开始摄录或改写已有记录。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "领取者"},
+    "device": {"value_type": "item_ref", "nullable": false, "description": "本次领取的便携器材"}
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "holder",
+    "value": {"kind": "item", "id": "$actor"}
+  }
+}

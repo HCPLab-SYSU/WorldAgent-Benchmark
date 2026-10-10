@@ -1,0 +1,428 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "cargo_owner": {
+          "availability_id": "A023",
+          "description": "货主",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "officer": {
+          "availability_id": "A024",
+          "description": "主办官差",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "assistant": {
+          "availability_id": "A025",
+          "description": "帮办官差",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "clerk": {
+          "availability_id": "A026",
+          "description": "账房先生",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "patrol": {
+          "availability_id": "A027",
+          "description": "巡更证人",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "crane_worker": {
+          "availability_id": "A028",
+          "description": "桥吊工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "ferryman": {
+          "availability_id": "A029",
+          "description": "渡船家",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "watchman": {
+          "availability_id": "A030",
+          "description": "守夜人",
+          "asset_path": "Assets/objects/Li/guard.json"
+        },
+        "fish_vendor": {
+          "availability_id": "A031",
+          "description": "鱼市摊贩",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "warehouse": {
+          "availability_id": "A032",
+          "description": "货栈监管设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "remaining_chests": {
+          "availability_id": "A033",
+          "description": "栈内原有九箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "cargo_ledger": {
+          "availability_id": "A034",
+          "description": "货台账册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "report_register": {
+          "availability_id": "A035",
+          "description": "报案册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "seal_strip": {
+          "availability_id": "A036",
+          "description": "前门封条",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "back_seal": {
+          "availability_id": "A037",
+          "description": "后门封条",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "front_lock": {
+          "availability_id": "A038",
+          "description": "前门锁",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "back_lock": {
+          "availability_id": "A039",
+          "description": "后锁门闩",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "inspection_register": {
+          "availability_id": "A040",
+          "description": "累计勘验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "seal_notice": {
+          "availability_id": "A041",
+          "description": "原封告",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "bond_letter": {
+          "availability_id": "A042",
+          "description": "具结文书",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "patrol_testimony": {
+          "availability_id": "A043",
+          "description": "巡更首供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crane_testimony": {
+          "availability_id": "A044",
+          "description": "桥吊工首供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ferryman_testimony": {
+          "availability_id": "A045",
+          "description": "渡船家首供",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "verdict_register": {
+          "availability_id": "A046",
+          "description": "研判册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "evidence_bag": {
+          "availability_id": "A047",
+          "description": "原封痕样袋",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "evidence_cabinet": {
+          "availability_id": "A048",
+          "description": "证物柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "tide_original": {
+          "availability_id": "A049",
+          "description": "潮尺原录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tide_gauge": {
+          "availability_id": "A050",
+          "description": "潮录抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "assistant_roster_original": {
+          "availability_id": "A051",
+          "description": "帮办原名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "assistant_roster": {
+          "availability_id": "A052",
+          "description": "帮办名册抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "duty_roster_original": {
+          "availability_id": "A053",
+          "description": "桥吊原当值名录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "duty_roster_copy": {
+          "availability_id": "A054",
+          "description": "桥吊初核抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "ferry_original": {
+          "availability_id": "A056",
+          "description": "船班原簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "ferry_logbook": {
+          "availability_id": "A057",
+          "description": "船班抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crane_original": {
+          "availability_id": "A058",
+          "description": "桥吊原账",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crane_ledger": {
+          "availability_id": "A059",
+          "description": "桥吊抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "drum_original": {
+          "availability_id": "A060",
+          "description": "更鼓原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "drum_register": {
+          "availability_id": "A061",
+          "description": "更鼓抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_original": {
+          "availability_id": "A062",
+          "description": "街栅原录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gate_copy": {
+          "availability_id": "A063",
+          "description": "街栅抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cart_original": {
+          "availability_id": "A064",
+          "description": "货车原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cart_copy": {
+          "availability_id": "A065",
+          "description": "货车抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "patrol_identification": {
+          "availability_id": "A066",
+          "description": "巡更指认册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "crane_identification": {
+          "availability_id": "A067",
+          "description": "桥吊工指认册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "key_original": {
+          "availability_id": "A068",
+          "description": "钥匙原底册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "remaining_key": {
+          "availability_id": "A069",
+          "description": "留账房原钥",
+          "asset_path": "Assets/objects/Li/keys.json"
+        },
+        "key_register": {
+          "availability_id": "A070",
+          "description": "钥匙核对抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cart_tracks": {
+          "availability_id": "A071",
+          "description": "车辙现场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "riverbank_register": {
+          "availability_id": "A072",
+          "description": "河滩勘验册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "rope_sample": {
+          "availability_id": "A073",
+          "description": "纤绳样本",
+          "asset_path": "Assets/objects/Li/rope.json"
+        },
+        "rope_compare": {
+          "availability_id": "A074",
+          "description": "纤绳比对册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "suspect_roster": {
+          "availability_id": "A075",
+          "description": "嫌疑名册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "night_watch_log": {
+          "availability_id": "A076",
+          "description": "守夜岗簿",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "key_closet_original": {
+          "availability_id": "A084",
+          "description": "柜房出借原册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "key_closet_register": {
+          "availability_id": "A085",
+          "description": "柜房抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pawn_original": {
+          "availability_id": "A086",
+          "description": "出借铺原画押条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "pawn_pledge": {
+          "availability_id": "A087",
+          "description": "原画押调查抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "key_keeper": {
+          "availability_id": "A088",
+          "description": "管钥人",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "rewalk_timer": {
+          "availability_id": "A089",
+          "description": "复走计时册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "contradiction_register": {
+          "availability_id": "A090",
+          "description": "陈述矛盾册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "summons_ticket": {
+          "availability_id": "A091",
+          "description": "原传唤票",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "search_request": {
+          "availability_id": "A092",
+          "description": "原搜栈申请",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "authorization_decree": {
+          "availability_id": "A093",
+          "description": "原授权批文",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "magistrate": {
+          "availability_id": "A094",
+          "description": "核准官",
+          "asset_path": "Assets/objects/Li/investigator.json"
+        },
+        "search_register": {
+          "availability_id": "A095",
+          "description": "搜栈勘册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "water_trace": {
+          "availability_id": "A096",
+          "description": "内部水迹现场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "hiding_trace": {
+          "availability_id": "A097",
+          "description": "存箱位线索现场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "hideout_map": {
+          "availability_id": "A098",
+          "description": "藏匿线索图",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "watermark_register": {
+          "availability_id": "A099",
+          "description": "水迹比对册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "silver_chest": {
+          "availability_id": "A108",
+          "description": "原失踪官银箱",
+          "asset_path": "Assets/objects/Li/chest.json"
+        },
+        "chest_register": {
+          "availability_id": "A109",
+          "description": "原箱起获验封册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "mud_shack": {
+          "availability_id": "A110",
+          "description": "泥滩暗棚",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gaol": {
+          "availability_id": "A111",
+          "description": "押所内室设施",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "confession_register": {
+          "availability_id": "A112",
+          "description": "正式供述册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "fineness_register": {
+          "availability_id": "A113",
+          "description": "成色官印复核册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "handover_receipt": {
+          "availability_id": "A114",
+          "description": "原箱点交及货栈交还记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "aid_investigation": {
+          "availability_id": "A115",
+          "description": "从犯协查册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "curfew_board": {
+          "availability_id": "A116",
+          "description": "现行宵禁告示",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "curfew_register": {
+          "availability_id": "A117",
+          "description": "本次宵禁调整抄条",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "case_file": {
+          "availability_id": "A118",
+          "description": "原案卷正本",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "archive_cabinet": {
+          "availability_id": "A119",
+          "description": "案卷阁柜",
+          "asset_path": "Assets/objects/Li/chest.json"
+        }
+      }
+    }
+  },
+  "title": "Li_008：潮夜货栈疑案"
+}

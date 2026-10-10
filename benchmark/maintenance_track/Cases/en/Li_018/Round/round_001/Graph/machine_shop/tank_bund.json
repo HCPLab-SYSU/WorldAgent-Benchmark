@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Safety bund north of the generator set is not enterable",
+  "id": "tank_bund",
+  "kind": "graph",
+  "name": "Oil tank bund",
+  "parent_id": "machine_shop",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

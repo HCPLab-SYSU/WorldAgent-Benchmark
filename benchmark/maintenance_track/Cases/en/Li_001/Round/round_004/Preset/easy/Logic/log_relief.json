@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_relief",
+  "name": "Distribute drinking water and food",
+  "description": "Actually issue a batch of drinking water and food from the shelter supply stock and deduct the remaining stock",
+  "asset_path": null,
+  "trigger_inputs": {
+    "supply": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "Stock pending distribution"
+    },
+    "remaining": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "Stock after deducting the actually issued portion"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$supply",
+    "path": "state.quantity",
+    "value": "$remaining"
+  }
+}

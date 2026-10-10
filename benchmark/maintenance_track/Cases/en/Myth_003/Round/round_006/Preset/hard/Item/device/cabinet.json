@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "description": "An empty compartmented filing cabinet in the secure storage room, not yet signed for or locked, able to store the original deed, the substituted page, and auxiliary materials separately",
+  "holder": {
+    "id": "vault",
+    "kind": "second_level_graph"
+  },
+  "id": "cabinet",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "Compartmented filing cabinet",
+  "properties": {},
+  "state": {
+    "light_mode": null,
+    "locked": false,
+    "powered": false,
+    "receipt": null
+  },
+  "type": "item_instance"
+}

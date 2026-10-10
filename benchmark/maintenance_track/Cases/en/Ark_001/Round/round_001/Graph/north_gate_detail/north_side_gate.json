@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The location of the side gate collapsed by the explosion.",
+  "id": "north_side_gate",
+  "kind": "graph",
+  "name": "North Gate Side Gate",
+  "parent_id": "north_gate_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "gate",
+  "type": "second_level_graph_meta"
+}

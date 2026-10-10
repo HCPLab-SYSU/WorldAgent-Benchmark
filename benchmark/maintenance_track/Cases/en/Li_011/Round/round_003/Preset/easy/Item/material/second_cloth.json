@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Second-batch three new grey bolts",
+  "holder": {
+    "id": "loom_bay_a",
+    "kind": "second_level_graph"
+  },
+  "id": "second_cloth",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Second-batch three new grey bolts",
+  "properties": {
+    "category": "material",
+    "name": "Second-batch three new grey bolts",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Undetermined"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "可装夹、对刀并计寿命的刀具工装类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "tooling",
+  "kind": "item",
+  "name": "刀具工装",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "life": {
+      "description": "已累计的寿命计数",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "mounted": {
+      "description": "是否已装夹到位",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "aligned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "aligned 的实际世界状态"
+    }
+  },
+  "type": "item_type"
+}

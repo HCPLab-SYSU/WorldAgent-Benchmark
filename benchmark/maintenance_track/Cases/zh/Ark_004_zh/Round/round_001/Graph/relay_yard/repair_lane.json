@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "repair_lane",
+  "parent_id": "relay_yard",
+  "name": "物资横路",
+  "description": "连接装卸前场与维修区的横向道路",
+  "q": 2,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

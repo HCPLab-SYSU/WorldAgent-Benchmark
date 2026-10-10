@@ -1,0 +1,27 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited roads and functional areas of Front Camp",
+  "id": "front_camp",
+  "kind": "graph",
+  "name": "Front Camp",
+  "parent_id": "grain_route_graph",
+  "second_level_graph_ids": [
+    "branch_gully",
+    "gully_lane",
+    "night_camp_g",
+    "night_road",
+    "dawn_turn",
+    "outpost_pick",
+    "gate_approach",
+    "gate_pick",
+    "false_entry",
+    "false_trail",
+    "front_gate",
+    "camp_entry",
+    "med_lane",
+    "medic_front",
+    "camp_wall"
+  ],
+  "type": "first_level_graph_meta"
+}

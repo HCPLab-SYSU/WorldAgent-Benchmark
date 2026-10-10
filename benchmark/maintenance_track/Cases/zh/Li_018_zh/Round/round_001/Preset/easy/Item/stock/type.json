@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "车间点亮案例中的 stock 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "stock",
+  "kind": "item",
+  "name": "stock",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "amount 的当前状态",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

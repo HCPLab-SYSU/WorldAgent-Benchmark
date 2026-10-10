@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The Doctor authorizes the liaison office to use its stock of spare screening reagents, without replacing the actual retrieval and transport; actually write this event into the record.",
+  "id": "authorize_reserve_reagent",
+  "kind": "logic",
+  "name": "Authorize use of spare reagents",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The authorizing Doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "stock": {
+      "description": "The approved spare stock for allocation",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "supply_authorization",
+    "target_kind": "item",
+    "value": "The Doctor authorizes the liaison office to use its spare reagent stock to support the screening point"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "经手灵草称量与兑换灵石的管事",
+  "holder": {
+    "id": "herb_garden",
+    "kind": "second_level_graph"
+  },
+  "id": "garden_keeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "药圃管事",
+  "properties": {
+    "name": "药圃管事",
+    "role": "药圃管事"
+  },
+  "state": {
+    "ready": true,
+    "verified": false,
+    "rank": "outer",
+    "realm": 0,
+    "practice_phase": "idle",
+    "drug_phase": "none"
+  },
+  "type": "item_instance"
+}

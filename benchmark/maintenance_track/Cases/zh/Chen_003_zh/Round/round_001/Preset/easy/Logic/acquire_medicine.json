@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "运送员在药品所在地点从当前保管方取得药品；本次触发只将药品 holder 改为运送员，不改变运送员位置。此后药品作为随身物品沿 holder 链定位；本动作不表示运输或交付",
+  "id": "acquire_medicine",
+  "kind": "logic",
+  "name": "运送员取得药品",
+  "trigger_inputs": {
+    "courier": {
+      "description": "实际取得并携带药品的运送员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "本次取得的药品",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$medicine",
+    "target_kind": "item",
+    "value": {
+      "id": "$courier",
+      "kind": "item"
+    }
+  }
+}

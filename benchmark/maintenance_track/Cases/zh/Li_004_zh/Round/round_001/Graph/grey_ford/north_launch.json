@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "north_launch",
+  "parent_id": "grey_ford",
+  "name": "北线下水岸",
+  "description": "筏具可在岸上装兵，尚未下水",
+  "q": -1,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

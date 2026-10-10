@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_aisle",
+  "parent_id": "theater",
+  "name": "侧过道",
+  "description": "前厅到幕布间的另一内部人员路线",
+  "q": -1,
+  "r": 2,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

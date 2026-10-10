@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/document.json",
+  "description": "农业站据点角落的地图原件，三个制高点标注观测",
+  "holder": {
+    "id": "farm_corner",
+    "kind": "second_level_graph"
+  },
+  "id": "found_map",
+  "item_type_id": "document",
+  "kind": "item",
+  "name": "半张手绘地图",
+  "properties": {
+    "content": "半张城郊手绘地图，圈出三个制高点exhaust_view、viewpoint_two、viewpoint_three，标注“观测”；三个点都可直视引擎排热塔heat_tower",
+    "name": "半张手绘地图"
+  },
+  "state": {
+    "recorded": false
+  },
+  "type": "item_instance"
+}

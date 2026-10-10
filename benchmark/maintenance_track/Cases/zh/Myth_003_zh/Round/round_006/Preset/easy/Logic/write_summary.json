@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "write_summary",
+  "name": "撰写公开摘要",
+  "description": "根据已经确认的案情撰写一份不含原纸私人信息的摘要，只写稿而不核验或向外发送",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "撰稿者"
+    },
+    "source": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有结论的案卷板"
+    },
+    "summary": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立摘要载体"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际写入的摘要内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$summary",
+    "path": "state.copy_text",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "等待检查管道闸门任务的工程队",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_pipe_engineer",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "管道工程队",
+  "properties": {
+    "name": "管道工程队",
+    "role": "工程队"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

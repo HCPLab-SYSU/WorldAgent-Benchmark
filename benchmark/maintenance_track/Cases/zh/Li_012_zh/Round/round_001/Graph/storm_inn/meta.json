@@ -1,0 +1,32 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "storm_inn",
+  "parent_id": "storm_inn_graph",
+  "name": "风口客栈与附近市镇",
+  "description": "连续道路与客栈院落",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "road_outer",
+    "road_near",
+    "porch",
+    "inn_gate",
+    "entry_lane",
+    "dining_hall",
+    "table1",
+    "table2",
+    "table3",
+    "counter",
+    "room_lane",
+    "common_room",
+    "hall_east",
+    "kitchen_entry",
+    "kitchen",
+    "wood_lane",
+    "wood_shed",
+    "inn_wall",
+    "table_wall",
+    "kitchen_wall"
+  ]
+}

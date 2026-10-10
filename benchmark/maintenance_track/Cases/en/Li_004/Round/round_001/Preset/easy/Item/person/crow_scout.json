@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Crow Gang Scout in the Grey River Ford story",
+  "holder": {
+    "id": "watchtower",
+    "kind": "second_level_graph"
+  },
+  "id": "crow_scout",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Crow Gang Scout",
+  "properties": {
+    "name": "Crow Gang Scout",
+    "role": "scout"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

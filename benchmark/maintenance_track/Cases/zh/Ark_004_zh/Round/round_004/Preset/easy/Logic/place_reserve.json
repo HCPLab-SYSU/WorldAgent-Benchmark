@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_reserve",
+  "name": "放下储备物资",
+  "description": "行动者将手中的一件储备物资放到当前所在的充电位，只改变该物资的直接持有关系，不移动人员、不执行运送或充电。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "放下物资的人员"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "手中待放下的原物资"
+    },
+    "location": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "本次放置的充电位所在二级地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$location"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guest_landing",
+  "parent_id": "guest_floor",
+  "name": "客房梯顶",
+  "description": "主楼客房楼梯的上端着陆处",
+  "q": -1,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

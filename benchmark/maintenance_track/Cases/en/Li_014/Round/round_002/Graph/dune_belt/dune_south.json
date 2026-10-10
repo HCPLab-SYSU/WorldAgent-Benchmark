@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/sand.json",
+  "description": "Dune South's real spatial cell",
+  "id": "dune_south",
+  "kind": "graph",
+  "name": "Dune South",
+  "parent_id": "dune_belt",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "sand",
+  "type": "second_level_graph_meta"
+}

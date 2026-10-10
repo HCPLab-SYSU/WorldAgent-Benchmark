@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "Room holding the final archive cabinet, with clear access doors front and back",
+  "id": "vault",
+  "kind": "graph",
+  "name": "Vault",
+  "parent_id": "archive",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

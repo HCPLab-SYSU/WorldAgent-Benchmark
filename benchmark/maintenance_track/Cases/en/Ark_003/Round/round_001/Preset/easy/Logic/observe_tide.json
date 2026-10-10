@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Read the tide gauge and record the actual inflow-tide message on the radio; does not declare closure",
+  "id": "observe_tide",
+  "kind": "logic",
+  "name": "Observe and record tide conditions",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The radio used to record",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reading": {
+      "description": "The tide conditions read",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.tide_report",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "$reading"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Ridge-Top Stack Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "stack_hut",
+    "kind": "second_level_graph"
+  },
+  "id": "stack_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ridge-Top Stack Clerk",
+  "properties": {
+    "name": "Ridge-Top Stack Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

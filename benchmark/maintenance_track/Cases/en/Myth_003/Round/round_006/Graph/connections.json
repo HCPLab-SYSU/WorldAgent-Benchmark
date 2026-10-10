@@ -1,0 +1,33 @@
+{
+  "connections": {
+    "secure_passage_vault": {
+      "a_id": "secure_passage",
+      "b_id": "vault",
+      "description": "Archiving entrance at the end of the buffer gallery",
+      "form": "door",
+      "id": "secure_passage_vault",
+      "name": "Secure storage room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vault_lobby_secure_passage": {
+      "a_id": "vault_lobby",
+      "b_id": "secure_passage",
+      "description": "Enter the buffer gallery through the lobby",
+      "form": "door",
+      "id": "vault_lobby_secure_passage",
+      "name": "Custody wing inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "rain_archive",
+  "type": "graph_connections"
+}

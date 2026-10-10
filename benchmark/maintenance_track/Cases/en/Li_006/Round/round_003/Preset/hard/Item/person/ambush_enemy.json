@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Cliff-Mouth Ambushers; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "ambush_bluff",
+    "kind": "second_level_graph"
+  },
+  "id": "ambush_enemy",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Cliff-Mouth Ambushers",
+  "properties": {
+    "name": "Cliff-Mouth Ambushers"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "hidden"
+  },
+  "type": "item_instance"
+}

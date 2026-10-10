@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_operator.json",
+  "description": "workshop generator engineer",
+  "holder": {
+    "id": "workshop",
+    "kind": "second_level_graph"
+  },
+  "id": "beizhen",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Beizhen",
+  "properties": {
+    "duty": "inspect, service and maintain the generator"
+  },
+  "state": {
+    "diagnosis": "not tested",
+    "health": "healthy",
+    "isolation": "not applicable",
+    "symptoms_record": "not recorded",
+    "treatment_source": null
+  },
+  "type": "item_instance"
+}

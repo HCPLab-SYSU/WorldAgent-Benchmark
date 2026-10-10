@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "物件当前实物状态或使用状态；不保存事件ID、分数或答案进度",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle",
+      "equipment"
+    ],
+    "mode": "required"
+  },
+  "id": "ark3_asset",
+  "kind": "item",
+  "name": "可独立追踪的调查物件与防护物资",
+  "properties": {
+    "name": {
+      "description": "名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "purpose": {
+      "description": "用途与静态身份",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "物件当前实物状态或使用状态；不保存事件ID、分数或答案进度",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The holder unloads and delivers the object at the designated receiving location already reached, transferring its ownership to that location; does not automatically complete the prior journey, and is not used for ordinary disposal or self-directed movement.",
+  "id": "deliver_item_at_cell",
+  "kind": "logic",
+  "name": "Deliver object to the arrival receiving location",
+  "trigger_inputs": {
+    "destination": {
+      "description": "Actual receiving location",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "Object already brought to the receiving location",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

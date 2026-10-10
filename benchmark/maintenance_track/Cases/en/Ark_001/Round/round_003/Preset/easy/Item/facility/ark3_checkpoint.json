@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "A usable structure does not mean establishment, destruction, activation, or alert actions have been executed",
+  "holder": {
+    "id": "lg_outpost2",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_checkpoint",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Checkpoint outside the city",
+  "properties": {
+    "name": "Checkpoint outside the city",
+    "purpose": "Temporary checkpoint fortifications and checkpoint positions"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

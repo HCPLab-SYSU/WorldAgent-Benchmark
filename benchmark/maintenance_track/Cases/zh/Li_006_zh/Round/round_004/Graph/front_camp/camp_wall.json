@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "camp_wall",
+  "parent_id": "front_camp",
+  "name": "營墙不可穿越",
+  "description": "營墙不可穿越的实际空间地块",
+  "q": 7,
+  "r": -1,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

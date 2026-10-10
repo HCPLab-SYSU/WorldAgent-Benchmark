@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "clinic_cabinet",
+  "item_type_id": "cabinet",
+  "name": "诊所药柜",
+  "description": "城郊诊所既有冷藏药柜，尚未接收本次两批药",
+  "properties": {
+    "service": "诊所验收与冷藏"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "clinic"
+  },
+  "asset_path": "Assets/objects/Ark/crate.json"
+}

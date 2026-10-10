@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the muck transfer in the transfer book; single-item write to state.content",
+  "id": "log_muck_transfer",
+  "kind": "logic",
+  "name": "register muck transfer",
+  "trigger_inputs": {
+    "book": {
+      "description": "the book provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cofferdam_wood",
+  "item_type_id": "material_batch",
+  "name": "围井旧桩木批次",
+  "description": "围井旧桩木批次，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seepage_point"
+  },
+  "properties": {
+    "name": "围井旧桩木批次",
+    "category": "围井旧桩木批次"
+  },
+  "state": {
+    "quantity": 1,
+    "unit": "批"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Ram-Making Crew; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "ram_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "ram_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Ram-Making Crew",
+  "properties": {
+    "name": "Ram-Making Crew"
+  },
+  "state": {
+    "status": "Standby"
+  },
+  "type": "item_instance"
+}

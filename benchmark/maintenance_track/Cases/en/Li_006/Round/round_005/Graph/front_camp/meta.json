@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "limited roads and functional areas of Front Camp",
+  "id": "front_camp",
+  "kind": "graph",
+  "name": "Front Camp",
+  "parent_id": "grain_route_graph",
+  "second_level_graph_ids": [
+    "granary_lane",
+    "front_granary",
+    "muster_field",
+    "attack_lane",
+    "forward_line",
+    "breach_zhai",
+    "camp_square",
+    "report_yard",
+    "watch_tower_f",
+    "front_cliff"
+  ],
+  "type": "first_level_graph_meta"
+}

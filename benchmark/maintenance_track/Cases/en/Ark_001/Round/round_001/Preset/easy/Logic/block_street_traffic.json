@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The two tail trucks actually lie across Central Avenue, blocking north-south vehicle traffic; pedestrians may still move along the sidewalks.",
+  "id": "block_street_traffic",
+  "kind": "logic",
+  "name": "Tail trucks parked across the road",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "road_barrier",
+    "target_kind": "item",
+    "value": "motor_traffic_blocked"
+  }
+}

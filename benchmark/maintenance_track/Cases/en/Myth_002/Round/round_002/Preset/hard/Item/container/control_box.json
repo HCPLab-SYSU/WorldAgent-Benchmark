@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "an empty box originally in the tool room, for independent weighing and later experiments; not part of the stolen originals",
+  "holder": {
+    "id": "lab",
+    "kind": "second_level_graph"
+  },
+  "id": "control_box",
+  "item_type_id": "container",
+  "kind": "item",
+  "name": "round-rivet empty control box",
+  "properties": {
+    "mark": "red front face, round rivets on the bottom, control item"
+  },
+  "state": {
+    "closure": "open",
+    "examination": null,
+    "mass": null
+  },
+  "type": "item_instance"
+}

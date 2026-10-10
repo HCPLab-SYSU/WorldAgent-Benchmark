@@ -1,0 +1,11 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "begin_listening",
+  "name": "按住监听键",
+  "description": "人员在广播终端旁实际按住监听键，开始持续监听忙碌，只改变自己的状态，不自动开始广播。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际按键监听者"},
+    "terminal": {"value_type": "item_ref", "nullable": false, "description": "同场广播终端"}
+  },
+  "write": {"target_kind": "item", "target_id": "$actor", "path": "state.condition", "value": "listening"}
+}

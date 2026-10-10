@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The on-site actor completes this load test of the specified battery and confirms the reading, without any preset value or extra pass threshold.",
+  "id": "finish_load_test",
+  "kind": "logic",
+  "name": "Finish Load Test",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually operates that battery in the power room",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.phase",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "tested"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seal_record",
+  "name": "封好证据",
+  "description": "为一份载体封好保护套或封袋；只完成封口，不自动搬运或鉴真",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "封口人员"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "所封载体"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "state.sealed",
+    "value": true
+  }
+}

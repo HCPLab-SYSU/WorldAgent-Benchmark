@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "谷仓地面掉落、留有新拧痕的螺栓",
+  "holder": {
+    "id": "barn_floor",
+    "kind": "second_level_graph"
+  },
+  "id": "scout_bolt",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "谷仓螺栓",
+  "properties": {
+    "name": "谷仓螺栓",
+    "purpose": "谷仓地面掉落、留有新拧痕的螺栓"
+  },
+  "state": {
+    "status": "loose_with_fresh_marks"
+  },
+  "type": "item_instance"
+}

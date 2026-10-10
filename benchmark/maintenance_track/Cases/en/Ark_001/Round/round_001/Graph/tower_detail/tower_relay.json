@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Physical location of the damaged relay and the engineering team's repair.",
+  "id": "tower_relay",
+  "kind": "graph",
+  "name": "Communications relay room",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "communications",
+  "type": "second_level_graph_meta"
+}

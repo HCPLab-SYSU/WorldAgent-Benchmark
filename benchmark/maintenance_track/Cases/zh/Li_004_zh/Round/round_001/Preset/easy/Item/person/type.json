@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "人员或有人数不评分的专职班组",
+  "description": "人员或有人数不评分的专职班组；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "姓名或班组名"
+    },
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "职责；运粮吏包含所率整支搬运班"
+    }
+  },
+  "state": {
+    "ready": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "探报完成标识"
+    },
+    "battle_report": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立的战况报告"
+    }
+  }
+}

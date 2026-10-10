@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Chen/medicine.json",
+  "description": "铜谷案例中的 supply 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "supply",
+  "kind": "item",
+  "name": "supply",
+  "properties": {
+    "category": {
+      "description": "category 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "consumed": {
+      "description": "consumed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "released": {
+      "description": "released 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

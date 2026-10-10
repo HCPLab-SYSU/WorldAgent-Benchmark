@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "灶房备冬粮批次，数量和位置独立于其他批次",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "freight_depot"
+  },
+  "id": "winter_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "灶房备冬粮批次",
+  "properties": {
+    "name": "灶房备冬粮批次"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

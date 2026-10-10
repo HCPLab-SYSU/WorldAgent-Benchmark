@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "manual entity type that can transcribe recipes and be sealed",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "manual",
+  "kind": "item",
+  "name": "manual",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "current state of content ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "current state of sealed ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

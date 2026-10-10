@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "corridor connecting the store room, cellar and kitchen",
+  "id": "service_passage",
+  "kind": "graph",
+  "name": "Service Corridor",
+  "parent_id": "moor_estate",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "corridor"
+  ],
+  "terrain": "indoor",
+  "type": "second_level_graph_meta"
+}

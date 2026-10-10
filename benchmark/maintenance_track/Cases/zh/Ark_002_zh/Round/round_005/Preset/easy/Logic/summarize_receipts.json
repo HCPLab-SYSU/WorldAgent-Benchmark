@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "summarize_receipts",
+  "name": "汇总接力回执",
+  "description": "调度员把已经确认的药品验收、患者康复和机组交接结果汇总成正式回执。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存汇总的电台"
+    },
+    "summary": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次已确认结果的汇总正文"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.summary",
+    "value": "$summary"
+  }
+}

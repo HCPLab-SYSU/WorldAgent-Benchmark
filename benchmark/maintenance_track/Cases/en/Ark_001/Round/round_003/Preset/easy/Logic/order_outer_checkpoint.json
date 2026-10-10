@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "After the dispute proves fruitless, Inspector Chen preemptively orders patrol officers to set up a temporary checkpoint two kilometers outside the city; actually write this content into the record.",
+  "id": "order_outer_checkpoint",
+  "kind": "logic",
+  "name": "Inspector Chen preemptively issues the checkpoint order",
+  "trigger_inputs": {
+    "chen": {
+      "description": "Inspector Chen, who gives the order",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "checkpoint_order",
+    "target_kind": "item",
+    "value": "A temporary checkpoint is set up two kilometers outside the city; Inspector Chen gives the order preemptively when the dispute proves fruitless"
+  }
+}

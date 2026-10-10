@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Inner berth lane of the evacuation boat; the north inlet c30 is controlled by the West Gate, while c05 and c06 do not pass through that gate mouth",
+  "id": "west_gate_cell",
+  "kind": "graph",
+  "name": "West Gate Inner Berth Lane",
+  "parent_id": "harbor",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

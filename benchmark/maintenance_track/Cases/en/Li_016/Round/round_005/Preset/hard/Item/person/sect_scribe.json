@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "Scribe; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "true_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "sect_scribe",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Scribe",
+  "properties": {
+    "name": "Scribe",
+    "role": "cultivation-history record"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "scribe",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

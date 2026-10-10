@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "随装甲车推进的军警步兵，南巷两次尝试通过均被压制",
+  "holder": {
+    "id": "gate_north",
+    "kind": "second_level_graph"
+  },
+  "id": "infantry_squad",
+  "item_type_id": "combat_force",
+  "kind": "item",
+  "name": "军警步兵班",
+  "properties": {
+    "name": "军警步兵班",
+    "role": "军警步兵"
+  },
+  "state": {
+    "attempts": 0,
+    "posture": "waiting"
+  },
+  "type": "item_instance"
+}

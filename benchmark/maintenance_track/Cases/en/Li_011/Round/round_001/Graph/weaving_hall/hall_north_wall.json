@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Solid outer wall of the counting room and Loom Bay A",
+  "id": "hall_north_wall",
+  "kind": "graph",
+  "name": "North Hall Wall",
+  "parent_id": "weaving_hall",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

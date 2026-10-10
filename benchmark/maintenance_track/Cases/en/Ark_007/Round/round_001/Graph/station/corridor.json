@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Detour passage between the Machine Room, the Reading Room and the archive-area back door",
+  "id": "corridor",
+  "kind": "graph",
+  "name": "Central Service Corridor",
+  "parent_id": "station",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

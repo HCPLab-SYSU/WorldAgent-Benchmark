@@ -1,0 +1,28 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "ridge_road",
+  "parent_id": "grain_route_graph",
+  "name": "山脊粮道",
+  "description": "山脊粮道的有限道路与功能区域",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "ridge_rise",
+    "wind_gap",
+    "guard_post_r",
+    "stack_approach",
+    "stack_hut",
+    "guard_post_two",
+    "slide_work",
+    "slide_wash",
+    "slide_far",
+    "camp_ridge",
+    "marker_lane",
+    "marker_row",
+    "spring_lane",
+    "spring_catch",
+    "spring_water",
+    "ridge_cliff"
+  ]
+}

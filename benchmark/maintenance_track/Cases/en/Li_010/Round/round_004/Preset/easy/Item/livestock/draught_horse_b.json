@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/horse.json",
+  "description": "second draught horse, with its own position and identity",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "draught_horse_b",
+  "item_type_id": "livestock",
+  "kind": "item",
+  "name": "draught horse B",
+  "properties": {
+    "name": "draught horse B"
+  },
+  "state": {
+    "status": "available for hauling"
+  },
+  "type": "item_instance"
+}

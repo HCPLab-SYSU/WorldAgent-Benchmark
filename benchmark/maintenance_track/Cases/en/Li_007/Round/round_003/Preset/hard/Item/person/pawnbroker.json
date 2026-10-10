@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "the pawnbroker of the Ashford Town pawn shop",
+  "holder": {
+    "id": "pawn_shop",
+    "kind": "second_level_graph"
+  },
+  "id": "pawnbroker",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Pawnbroker",
+  "properties": {
+    "name": "Pawnbroker",
+    "role": "Pawnbroker"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

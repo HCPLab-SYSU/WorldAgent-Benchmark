@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "shelter_exit",
+  "parent_id": "refuge",
+  "name": "后院巡检口",
+  "description": "休息院通向本区巡检终点的出口",
+  "q": 0,
+  "r": 3,
+  "terrain": "checkpoint",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

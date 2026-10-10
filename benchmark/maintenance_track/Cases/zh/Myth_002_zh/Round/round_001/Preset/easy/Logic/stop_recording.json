@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "stop_recording",
+  "name": "结束并保留摄录",
+  "description": "结束一台摄录机的当前连续摄录，阶段变为已留存；此前启动与期间世界操作仍可由Log追溯，不删片。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "操作者"
+    },
+    "camera": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次独立摄录机"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$camera",
+    "path": "state.recording",
+    "value": "preserved"
+  }
+}

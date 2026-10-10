@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "液压杆完整性，与闸门位置分开",
+  "holder": {
+    "id": "north_main_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_gate_hydraulic",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "北门主闸液压杆",
+  "properties": {
+    "name": "北门主闸液压杆",
+    "purpose": "液压杆完整性，与闸门位置分开"
+  },
+  "state": {
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

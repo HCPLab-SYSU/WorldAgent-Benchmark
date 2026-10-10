@@ -1,0 +1,98 @@
+{
+  "connections": {
+    "borrow_lane__borrow_office": {
+      "a_id": "borrow_lane",
+      "b_id": "borrow_office",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "borrow_lane__borrow_office",
+      "name": "borrow_lane to borrow_office",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "borrow_office__pawn_lane": {
+      "a_id": "borrow_office",
+      "b_id": "pawn_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "borrow_office__pawn_lane",
+      "name": "borrow_office to pawn_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clock_tower__borrow_lane": {
+      "a_id": "clock_tower",
+      "b_id": "borrow_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "clock_tower__borrow_lane",
+      "name": "clock_tower to borrow_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "clock_tower__court_lane": {
+      "a_id": "clock_tower",
+      "b_id": "court_lane",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "clock_tower__court_lane",
+      "name": "clock_tower to court_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "court_lane__court_yard": {
+      "a_id": "court_lane",
+      "b_id": "court_yard",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "court_lane__court_yard",
+      "name": "court_lane to court_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pawn_lane__pawn_row": {
+      "a_id": "pawn_lane",
+      "b_id": "pawn_row",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "pawn_lane__pawn_row",
+      "name": "pawn_lane to pawn_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "pawn_row__mud_flat": {
+      "a_id": "pawn_row",
+      "b_id": "mud_flat",
+      "description": "adjacent passage within the region",
+      "form": "path",
+      "id": "pawn_row__mud_flat",
+      "name": "pawn_row to mud_flat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "tide_wharf_graph",
+  "type": "graph_connections"
+}

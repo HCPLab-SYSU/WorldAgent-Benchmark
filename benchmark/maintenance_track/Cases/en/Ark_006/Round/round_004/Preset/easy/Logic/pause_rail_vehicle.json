@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The driver actually pauses the consist once at the relay track platform, leaving an actual trigger; does not change position, does not substitute arrival for a pause, and does not force an extra brake application.",
+  "id": "pause_rail_vehicle",
+  "kind": "logic",
+  "name": "Pause the consist at the actual track platform",
+  "trigger_inputs": {
+    "actor": {
+      "description": "driver at the driving position",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the tractor currently actually paused",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

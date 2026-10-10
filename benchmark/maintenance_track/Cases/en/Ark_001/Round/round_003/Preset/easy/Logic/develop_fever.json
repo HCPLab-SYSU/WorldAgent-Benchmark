@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A detained passenger of this round's freight truck develops a fever, actually changing that person's observable condition; does not mean the transfer itself caused the fever",
+  "id": "develop_fever",
+  "kind": "logic",
+  "name": "Develops fever symptoms",
+  "trigger_inputs": {
+    "patient": {
+      "description": "Infected individuals this round who develop a fever",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "Fever"
+  }
+}

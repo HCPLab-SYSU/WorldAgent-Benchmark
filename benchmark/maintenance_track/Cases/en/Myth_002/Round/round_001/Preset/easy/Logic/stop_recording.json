@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "End one camera's current continuous recording, phase becomes preserved; the earlier start and world operations during it remain traceable from the Log, with no deletion of footage.",
+  "id": "stop_recording",
+  "kind": "logic",
+  "name": "End and preserve recording",
+  "trigger_inputs": {
+    "actor": {
+      "description": "operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "camera": {
+      "description": "this round's independent camera",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recording",
+    "target_id": "$camera",
+    "target_kind": "item",
+    "value": "preserved"
+  }
+}

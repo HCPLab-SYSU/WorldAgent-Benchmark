@@ -1,0 +1,75 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "独立证据载体",
+  "description": "记录实物身份、观察、复制、鉴别和保管；原始内容由具体描述保留",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "对载体的观察或阅读所见"
+    },
+    "comparison": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "与明确材料的比较结果"
+    },
+    "copy_text": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "工作摹本或新写摘要内容"
+    },
+    "identity": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "鉴别出的载体身份"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "保护套或封袋是否封口"
+    },
+    "inference": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "案卷板记录的阶段案情推断"
+    },
+    "timeline": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "案卷板记录的统一时间线"
+    },
+    "verification": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "内容获得外证核验的结论"
+    },
+    "completed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "案卷是否完成调查交班"
+    },
+    "compartment": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "该载体实际归档柜格"
+    },
+    "playing": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "影像载体的本次实际播放状态；普通纸本文献不启动此状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record",
+      "device"
+    ]
+  }
+}

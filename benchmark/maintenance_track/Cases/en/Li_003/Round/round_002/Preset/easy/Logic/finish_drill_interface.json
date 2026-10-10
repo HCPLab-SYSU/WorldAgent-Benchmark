@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "wet drilling advances to the interface; the narrow probe hole is not yet breached",
+  "id": "finish_drill_interface",
+  "kind": "logic",
+  "name": "drill to the collapse interface",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "drilled to the interface"
+  }
+}

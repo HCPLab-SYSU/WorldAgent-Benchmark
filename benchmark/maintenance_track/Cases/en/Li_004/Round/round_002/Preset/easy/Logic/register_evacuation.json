@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "After the independent wounded actually reach their own medical tent, records the arrived_at_tent status",
+  "id": "register_evacuation",
+  "kind": "logic",
+  "name": "Own-Side Wounded Evacuation Status",
+  "trigger_inputs": {
+    "target": {
+      "description": "The single write target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "arrived_at_tent"
+  }
+}

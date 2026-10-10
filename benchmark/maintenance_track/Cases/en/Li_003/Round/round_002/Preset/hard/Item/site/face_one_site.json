@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Face One work area (max 8 people)",
+  "holder": {
+    "id": "breast_one",
+    "kind": "second_level_graph"
+  },
+  "id": "face_one_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Face One Collapse Work Area",
+  "properties": {
+    "category": "site",
+    "name": "Face One Collapse Work Area"
+  },
+  "state": {
+    "capacity": 8,
+    "cycle_advance": 0,
+    "registered_count": 0,
+    "status": "not cleared"
+  },
+  "type": "item_instance"
+}

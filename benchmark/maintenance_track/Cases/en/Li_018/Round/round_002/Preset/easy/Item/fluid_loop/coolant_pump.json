@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/water_pump.json",
+  "description": "Coolant pump beside the generator bay, not yet powered",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "coolant_pump",
+  "item_type_id": "fluid_loop",
+  "kind": "item",
+  "name": "Coolant pump",
+  "properties": {
+    "name": "Coolant pump"
+  },
+  "state": {
+    "amount": 0,
+    "fill_phase": "idle",
+    "flowing": false,
+    "powered": false,
+    "running": false
+  },
+  "type": "item_instance"
+}

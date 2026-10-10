@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "handover",
+  "name": "同地拿起或交付一件原物给接收人物",
+  "description": "同地拿起或交付一件原物给接收人物；本次只完成所述一个动作，不自动补前置、移动、其他状态或后续登记",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际实施人物"
+    },
+    "object": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次唯一目标"
+    },
+    "recipient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "在场实际接收人物；本人拿起时与actor相同"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$object",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$recipient"
+    }
+  },
+  "asset_path": null
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "safety_zone",
+  "parent_id": "old_lane",
+  "name": "Lane-mouth safety storage zone",
+  "description": "Supply storage yard across the street from the treatment point",
+  "q": 4,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

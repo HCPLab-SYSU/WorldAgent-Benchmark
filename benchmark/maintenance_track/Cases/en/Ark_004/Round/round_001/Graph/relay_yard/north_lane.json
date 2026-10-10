@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Walkable patrol road north of the depot front",
+  "id": "north_lane",
+  "kind": "graph",
+  "name": "North Patrol Road",
+  "parent_id": "relay_yard",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "fuel_tank",
+  "item_type_id": "fuel",
+  "name": "发电机油箱",
+  "description": "发电机位的四十升油箱，初始实际油量零",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "发电机油箱"
+  },
+  "state": {
+    "amount": 0
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "gen_set"
+  }
+}

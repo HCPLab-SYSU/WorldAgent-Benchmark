@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_wall",
+  "parent_id": "hall",
+  "name": "检验翼西墙",
+  "description": "实体建筑侧墙，不可抄近道穿越",
+  "q": -3,
+  "r": 1,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

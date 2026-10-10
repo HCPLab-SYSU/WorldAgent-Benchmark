@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "Outer staging area south of the seedling station",
+  "id": "receiving_apron",
+  "kind": "graph",
+  "name": "Seedling Receiving Apron",
+  "parent_id": "service",
+  "q": 5,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

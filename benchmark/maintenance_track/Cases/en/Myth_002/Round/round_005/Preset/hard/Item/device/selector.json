@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "the actual selector disconnected for maintenance; the key selects the rear line's destination, and the paired start drives the independent front-lift line and rear-rolling-cart line; a test turn by itself does not move a box",
+  "holder": {
+    "id": "console",
+    "kind": "second_level_graph"
+  },
+  "id": "selector",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "control selector",
+  "properties": {
+    "purpose": "Front-of-house setting: lower → rear_track → side_track → front_side_port; rear-transfer setting: lower → rear_track → rear_turn → passage → rear_gate → freight_entry → freight → store_entry → store. The front line moves independently along stage_lift between lower and upper; the setting does not jump by itself. A maintenance independent jog is not the same as starting the paired drive."
+  },
+  "state": {
+    "recording": "idle",
+    "running": false,
+    "setting": "front",
+    "test_record": null
+  },
+  "type": "item_instance"
+}

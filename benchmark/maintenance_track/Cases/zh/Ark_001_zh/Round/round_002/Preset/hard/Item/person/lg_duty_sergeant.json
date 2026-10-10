@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "收到切城情报后召集特别督察组的警司",
+  "holder": {
+    "id": "lg_hq",
+    "kind": "second_level_graph"
+  },
+  "id": "lg_duty_sergeant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "值班警司",
+  "properties": {
+    "name": "值班警司",
+    "role": "警司"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

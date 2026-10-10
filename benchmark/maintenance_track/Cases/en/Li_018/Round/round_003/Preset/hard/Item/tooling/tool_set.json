@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Tool set on the loading-dock rack, life count zero",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "tool_set",
+  "item_type_id": "tooling",
+  "kind": "item",
+  "name": "Tool set",
+  "properties": {
+    "name": "Tool set"
+  },
+  "state": {
+    "aligned": false,
+    "life": 0,
+    "mounted": false
+  },
+  "type": "item_instance"
+}

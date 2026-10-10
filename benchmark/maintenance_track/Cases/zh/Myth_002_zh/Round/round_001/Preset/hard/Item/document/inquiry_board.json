@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "inquiry_board",
+  "item_type_id": "document",
+  "name": "调查板",
+  "description": "记录可随证据修正的案内判断与原物保管登记；原始证词留在独立载体",
+  "asset_path": "Assets/objects/Myth/case_board.json",
+  "properties": {
+    "source": "调查工作用文书"
+  },
+  "state": {
+    "content": null,
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

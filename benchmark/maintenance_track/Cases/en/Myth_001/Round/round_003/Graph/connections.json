@@ -1,0 +1,72 @@
+{
+  "connections": {
+    "approach_workshop": {
+      "a_id": "tower_approach",
+      "b_id": "workshop",
+      "description": "switch from the tower-approach walkway to the tower's interior scale",
+      "form": "detail",
+      "id": "approach_workshop",
+      "name": "clock-tower outer door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lower_turn": {
+      "a_id": "stair_lower",
+      "b_id": "stair_turn",
+      "description": "completes one stair flight per action",
+      "form": "stairs",
+      "id": "lower_turn",
+      "name": "lower stairs",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "turn_upper": {
+      "a_id": "stair_turn",
+      "b_id": "stair_upper",
+      "description": "turns and climbs around the outside of the shaft",
+      "form": "stairs",
+      "id": "turn_upper",
+      "name": "upper stairs",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upper_platform": {
+      "a_id": "stair_upper",
+      "b_id": "platform",
+      "description": "the final flight reaches the listening position",
+      "form": "door",
+      "id": "upper_platform",
+      "name": "platform door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "workshop_lower": {
+      "a_id": "workshop",
+      "b_id": "stair_lower",
+      "description": "equipment may be carried by hand as one goes upstairs",
+      "form": "stairs",
+      "id": "workshop_lower",
+      "name": "lower-stair entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "thirteenth_chime",
+  "type": "graph_connections"
+}

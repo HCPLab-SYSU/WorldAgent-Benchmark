@@ -1,0 +1,26 @@
+{
+  "description": "筛查点检查当前库存并确认不足，记录支持紧急请求的事实；实际把本次内容写入记录。",
+  "id": "confirm_reagent_shortage",
+  "kind": "logic",
+  "name": "确认筛查点试剂不足",
+  "trigger_inputs": {
+    "actor": {
+      "description": "核查人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "stock": {
+      "description": "实际不足的筛查点库存",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "shortage_note",
+    "target_kind": "item",
+    "value": "筛查点现有试剂不足，无法满足当前复查需求"
+  },
+  "asset_path": null
+}

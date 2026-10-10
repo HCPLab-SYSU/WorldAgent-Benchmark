@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_meeting",
+  "name": "在现场开始一次复盘会议",
+  "description": "在现场开始一次复盘会议；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "chair": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "会议主持者"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "会议现场"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_vestibule",
+  "parent_id": "archive",
+  "name": "密存南前室",
+  "description": "南检修廊接入密存缓冲间的空间",
+  "q": 2,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

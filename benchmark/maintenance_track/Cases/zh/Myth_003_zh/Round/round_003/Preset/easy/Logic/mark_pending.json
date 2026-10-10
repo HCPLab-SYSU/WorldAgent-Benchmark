@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "mark_pending",
+  "name": "逐条标注供述待核",
+  "description": "对已经实际取得的某人各段供述标记仍有待独立外证核对，不改变原话，不冒充外证已经支持或否定。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "标注者"
+    },
+    "speaker": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有供述的当事人"
+    },
+    "annotation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "待核标注及适用段落"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$speaker",
+    "path": "state.verification",
+    "value": "$annotation"
+  }
+}

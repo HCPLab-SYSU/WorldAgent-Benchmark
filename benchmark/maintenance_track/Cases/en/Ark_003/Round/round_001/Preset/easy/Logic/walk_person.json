@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A person makes one onshore position change; it does not hand over carried items or replace boarding or disembarking",
+  "id": "walk_person",
+  "kind": "logic",
+  "name": "Onshore position change",
+  "trigger_inputs": {
+    "destination": {
+      "description": "The destination reached this time",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "person": {
+      "description": "The person acting on shore",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$person",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

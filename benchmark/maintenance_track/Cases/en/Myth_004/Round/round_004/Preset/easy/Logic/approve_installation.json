@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Register installation approval for the four completed corresponding new cards; it only approves installation and does not automatically move or replace the cards",
+  "id": "approve_installation",
+  "kind": "logic",
+  "name": "Register new-card installation approval",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The approver",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "board": {
+      "description": "The case board that registers the approval",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "cards": {
+      "description": "The completed new cards approved this time",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.approved",
+    "target_id": "$board",
+    "target_kind": "item",
+    "value": true
+  }
+}

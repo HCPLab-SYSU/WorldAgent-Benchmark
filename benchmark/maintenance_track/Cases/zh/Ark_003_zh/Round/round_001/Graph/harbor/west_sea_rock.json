@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_sea_rock",
+  "parent_id": "harbor",
+  "name": "西北礁壁",
+  "description": "泵房外不能通行的礁壁",
+  "q": -3,
+  "r": -1,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

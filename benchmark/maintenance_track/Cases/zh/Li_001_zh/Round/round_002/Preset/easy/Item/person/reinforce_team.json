@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "旧仓巷故事中的消防增援队伍",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "fire_station"
+  },
+  "id": "reinforce_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "消防增援队伍",
+  "properties": {
+    "name": "消防增援队伍",
+    "role": "消防增援队伍"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

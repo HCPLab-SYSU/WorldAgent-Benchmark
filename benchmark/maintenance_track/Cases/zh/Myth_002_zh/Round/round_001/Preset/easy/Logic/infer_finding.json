@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "infer_finding",
+  "name": "依据证据形成一项推断",
+  "description": "依据明确引用的现有物证、文书或已核验日志特征，把一项推断写在可接触的调查文书或本人随身记录；只改变该承载者结论，不创造或认证原始证据。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "推断者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "可接触的文书或推断者本人的随身记录承载实体"
+    },
+    "sources": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "实际使用的现有来源"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次单项判断及理由"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.conclusion",
+    "value": "$finding"
+  }
+}

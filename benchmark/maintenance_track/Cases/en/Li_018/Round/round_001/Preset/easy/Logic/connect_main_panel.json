@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Connect incoming power to the main panel; completes only this independent state change",
+  "id": "connect_main_panel",
+  "kind": "logic",
+  "name": "Connect incoming power to the main panel",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual target object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "powered"
+  }
+}

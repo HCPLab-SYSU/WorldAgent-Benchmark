@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Sign off the workpiece inspection sheet; completes only this independent state change",
+  "id": "sign_inspection",
+  "kind": "logic",
+  "name": "Sign off the workpiece inspection sheet",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.signed",
+    "target_id": "inspection_sheet",
+    "target_kind": "item",
+    "value": true
+  }
+}

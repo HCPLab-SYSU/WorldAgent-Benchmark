@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "Central Army Main Camp; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "main_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "main_site",
+  "item_type_id": "site",
+  "kind": "item",
+  "name": "Central Army Main Camp",
+  "properties": {
+    "name": "Central Army Main Camp"
+  },
+  "state": {
+    "status": "Not Activated"
+  },
+  "type": "item_instance"
+}

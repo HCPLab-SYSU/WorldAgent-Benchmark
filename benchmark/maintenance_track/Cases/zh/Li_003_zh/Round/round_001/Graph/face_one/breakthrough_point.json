@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "breakthrough_point",
+  "parent_id": "face_one",
+  "name": "贯通点",
+  "description": "封堵体中汇合点，仅当人员通道实际贯通才可到达",
+  "q": 3,
+  "r": -1,
+  "terrain": "tunnel",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "装卸区旁的作业地坪，不预置吊装恢复。",
+  "id": "west_loading_apron",
+  "kind": "graph",
+  "name": "装卸作业坪",
+  "parent_id": "west_gate_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

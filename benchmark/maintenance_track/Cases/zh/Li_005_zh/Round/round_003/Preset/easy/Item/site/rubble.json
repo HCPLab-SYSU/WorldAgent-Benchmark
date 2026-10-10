@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rubble",
+  "item_type_id": "site",
+  "name": "北门残障",
+  "description": "北门残障；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "北门残障"
+  },
+  "state": {
+    "status": "未清"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "north_gate_outer"
+  }
+}

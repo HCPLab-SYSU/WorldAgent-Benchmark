@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_certificate.json",
+  "description": "The greenhouse restoration certificate, not yet signed",
+  "holder": {
+    "id": "seedling_station",
+    "kind": "second_level_graph"
+  },
+  "id": "restoration_certificate",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Greenhouse Restoration Certificate",
+  "properties": {},
+  "state": {
+    "alarm": false,
+    "certified": false,
+    "readings": [],
+    "stable": false
+  },
+  "type": "item_instance"
+}

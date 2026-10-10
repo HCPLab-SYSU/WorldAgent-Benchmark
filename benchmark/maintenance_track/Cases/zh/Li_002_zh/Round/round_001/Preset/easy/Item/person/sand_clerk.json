@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sand_clerk",
+  "item_type_id": "person",
+  "name": "沙袋清点员",
+  "description": "沙袋清点员，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sand_stock"
+  },
+  "properties": {
+    "name": "沙袋清点员",
+    "role": "沙袋清点员"
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

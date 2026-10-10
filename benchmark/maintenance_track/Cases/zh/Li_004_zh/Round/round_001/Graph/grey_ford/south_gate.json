@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_gate",
+  "parent_id": "grey_ford",
+  "name": "南门门道",
+  "description": "守方可通过；攻方需实破门户才能进城",
+  "q": 3,
+  "r": 2,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

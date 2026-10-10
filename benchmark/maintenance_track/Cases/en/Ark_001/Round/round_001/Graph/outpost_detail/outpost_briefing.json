@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Open ground south of the grouping area where one may stay.",
+  "id": "outpost_briefing",
+  "kind": "graph",
+  "name": "Open ground south of the grouping area",
+  "parent_id": "outpost_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

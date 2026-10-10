@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Gunfire from the Chernobog clearance firefight actually reached Lungmen; this is an auditory event, not equivalent to the inspector receiving intelligence, and does not establish a cross-city spatial travel connection.",
+  "id": "r2_gunfire_reaches_lungmen",
+  "kind": "logic",
+  "name": "Clearance gunfire reaching Lungmen",
+  "trigger_inputs": {
+    "heard_area": {
+      "description": "Scene location in Lungmen where the gunfire was heard",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "source_force": {
+      "description": "Actual combat unit that produced the clearance firefight sounds",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

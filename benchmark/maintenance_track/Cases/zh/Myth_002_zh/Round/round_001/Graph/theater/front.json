@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "front",
+  "parent_id": "theater",
+  "name": "观众席边",
+  "description": "正面观察视点；取证时由联动隔声门组关闭台口下段和观众区侧门两口，关门后与外界隔声，开门后恢复舞台视线",
+  "q": 2,
+  "r": 0,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

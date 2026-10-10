@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ridge.json",
+  "description": "climb anchor; a real cell in this bounded region",
+  "id": "rope_anchor",
+  "kind": "graph",
+  "name": "climb anchor",
+  "parent_id": "signal_ridge",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ridge",
+  "type": "second_level_graph_meta"
+}

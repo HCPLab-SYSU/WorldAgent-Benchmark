@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/recorder.json",
+  "description": "another portable recorder for courtyard collection, initially in the courtyard and not yet placed; it separately keeps the courtyard sound segment",
+  "holder": {
+    "id": "courtyard",
+    "kind": "second_level_graph"
+  },
+  "id": "court_recorder",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "courtyard recorder",
+  "properties": {
+    "source": "another portable recorder for courtyard collection, initially in the courtyard and not yet placed; it separately keeps the courtyard sound segment"
+  },
+  "state": {
+    "measurement": [],
+    "running": false
+  },
+  "type": "item_instance"
+}

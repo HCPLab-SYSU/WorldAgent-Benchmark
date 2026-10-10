@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "指挥区资料保存空间，不额外注入未来情报。",
+  "id": "tower_records",
+  "kind": "graph",
+  "name": "指挥档案室",
+  "parent_id": "tower_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

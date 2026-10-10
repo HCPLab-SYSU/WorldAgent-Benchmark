@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "photograph_mark",
+  "name": "拍摄物体可见特征",
+  "description": "把一件物体当前可见的特征拍到独立照片载体，只形成该次特征照片，不修改实物或原片。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "拍摄者"
+    },
+    "subject": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被拍摄物体"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立照片载体"
+    },
+    "image_record": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际图像特征"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.content",
+    "value": "$image_record"
+  }
+}

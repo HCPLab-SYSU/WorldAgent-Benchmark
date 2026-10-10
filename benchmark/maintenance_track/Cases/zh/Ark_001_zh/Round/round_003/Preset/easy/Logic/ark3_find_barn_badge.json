@@ -1,0 +1,26 @@
+{
+  "description": "侦察组在谷仓横梁发现整合运动徽章，原徽章保持横梁原位并进入已发现状态；本次不拍照或取走。",
+  "id": "ark3_find_barn_badge",
+  "kind": "logic",
+  "name": "发现横梁徽章",
+  "trigger_inputs": {
+    "badge": {
+      "description": "badge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$badge",
+    "target_kind": "item",
+    "value": "on_beam_found"
+  },
+  "asset_path": null
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/medic.json",
+  "description": "Medic A; independent identity and actual state",
+  "holder": {
+    "id": "camp_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "medic_a",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Medic A",
+  "properties": {
+    "count": 1,
+    "name": "Medic A",
+    "role": "Medic A"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

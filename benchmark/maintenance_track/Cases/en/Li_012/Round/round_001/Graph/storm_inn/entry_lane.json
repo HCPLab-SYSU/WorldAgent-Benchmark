@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "entry hall corridor; the physical object is located in this cell",
+  "id": "entry_lane",
+  "kind": "graph",
+  "name": "entry hall corridor",
+  "parent_id": "storm_inn",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

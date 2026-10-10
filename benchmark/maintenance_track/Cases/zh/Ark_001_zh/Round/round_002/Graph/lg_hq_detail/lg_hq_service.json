@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "简报室与证件窗口后方的内部走道。",
+  "id": "lg_hq_service",
+  "kind": "graph",
+  "name": "近卫局后勤通道",
+  "parent_id": "lg_hq_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

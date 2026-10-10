@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_corridor",
+  "parent_id": "relay_inner",
+  "name": "档案走廊",
+  "description": "从密写区通向档案室的工作走廊",
+  "q": 3,
+  "r": 2,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

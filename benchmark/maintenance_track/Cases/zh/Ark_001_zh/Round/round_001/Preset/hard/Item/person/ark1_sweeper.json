@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "弃帚入巷避险的环卫工",
+  "holder": {
+    "id": "street_mid",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_sweeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "早班环卫工",
+  "properties": {
+    "name": "早班环卫工",
+    "role": "弃帚入巷避险的环卫工"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

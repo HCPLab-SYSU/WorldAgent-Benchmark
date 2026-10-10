@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_patient_stable",
+  "name": "完成救治确认稳定",
+  "description": "现场医护完成已开始的救治，确认该伤者稳定",
+  "asset_path": null,
+  "trigger_inputs": {
+    "injured": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$injured",
+    "path": "state.condition",
+    "value": "稳定"
+  }
+}

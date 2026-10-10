@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "white",
+  "item_type_id": "medicine",
+  "name": "白签解毒剂",
+  "description": "批号北医白；独立于蓝签的诊所备用解毒剂",
+  "properties": {
+    "medicine": "诊所备用解毒剂"
+  },
+  "state": {
+    "counted": false,
+    "sealed": false,
+    "temperature": 4,
+    "acceptance": "未验收"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  },
+  "asset_path": "Assets/objects/Ark/relay_white.json"
+}

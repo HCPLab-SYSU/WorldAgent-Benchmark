@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/medical_supply.json",
+  "description": "由护士实际推行的担架床",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_stretcher",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "急诊担架床",
+  "properties": {
+    "function": "由护士实际推行的担架床",
+    "name": "急诊担架床"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

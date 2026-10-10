@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Emergency room staff actually receive plaza wounded already delivered to the emergency room; only record admission status here; movement must have a separate real holder change.",
+  "id": "admit_wounded",
+  "kind": "logic",
+  "name": "Emergency room receives plaza wounded",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.admitted",
+    "target_id": "plaza_wounded",
+    "target_kind": "item",
+    "value": true
+  }
+}

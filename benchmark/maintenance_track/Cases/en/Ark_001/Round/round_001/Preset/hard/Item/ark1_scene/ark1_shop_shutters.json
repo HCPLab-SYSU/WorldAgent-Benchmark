@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "Actual open/closed state of roller shutters on shops on both sides",
+  "holder": {
+    "id": "street_shopfront_west",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_shop_shutters",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Roller shutter group on shops along the avenue",
+  "properties": {
+    "name": "Roller shutter group on shops along the avenue",
+    "purpose": "Actual open/closed state of roller shutters on shops on both sides"
+  },
+  "state": {
+    "status": "open"
+  },
+  "type": "item_instance"
+}

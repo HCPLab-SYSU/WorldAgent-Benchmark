@@ -1,0 +1,427 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "portal_guard": {
+          "availability_id": "A034",
+          "description": "洞口警戒员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "fan_rigger": {
+          "availability_id": "A035",
+          "description": "吊装接风技师",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "electrician": {
+          "availability_id": "A036",
+          "description": "电工",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "observer": {
+          "availability_id": "A037",
+          "description": "次生塌方观测员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "rescue_team_two": {
+          "availability_id": "A038",
+          "description": "二号救援班三人",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "medic_a": {
+          "availability_id": "A039",
+          "description": "甲医护",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "medic_b": {
+          "availability_id": "A040",
+          "description": "乙医护",
+          "asset_path": "Assets/objects/Li/medic.json"
+        },
+        "alarm_book": {
+          "availability_id": "A043",
+          "description": "报警登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "tunnel_lighting": {
+          "availability_id": "A045",
+          "description": "洞内照明灯组",
+          "asset_path": "Assets/objects/Li/lantern.json"
+        },
+        "collapse_alarm": {
+          "availability_id": "A013",
+          "description": "塌方报警器",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "guard_barrier": {
+          "availability_id": "A014",
+          "description": "洞口拒马",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "access_register": {
+          "availability_id": "A015",
+          "description": "进出洞登记册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "worker_a": {
+          "availability_id": "A016",
+          "description": "被困掘进工甲",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "worker_b": {
+          "availability_id": "A017",
+          "description": "被困掘进工乙",
+          "asset_path": "Assets/objects/Li/civilian.json"
+        },
+        "command_book": {
+          "availability_id": "A018",
+          "description": "指挥部与任务分工册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "fan_unit": {
+          "availability_id": "A019",
+          "description": "通风机组",
+          "asset_path": "Assets/objects/Li/ventilation_fan.json"
+        },
+        "pipe_stock": {
+          "availability_id": "A020",
+          "description": "管棚料场",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "grout_stock": {
+          "availability_id": "A021",
+          "description": "注浆料棚",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "rescue_team": {
+          "availability_id": "A022",
+          "description": "一号救援班三人",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "power_skid_unit": {
+          "availability_id": "A023",
+          "description": "洞内供电电源滑台",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "observation_book": {
+          "availability_id": "A024",
+          "description": "次生塌方观测记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "watch_shed": {
+          "availability_id": "A025",
+          "description": "观测哨棚",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "backup_generator": {
+          "availability_id": "A027",
+          "description": "备用发电机组",
+          "asset_path": "Assets/objects/Li/generator.json"
+        },
+        "medical_shed": {
+          "availability_id": "A030",
+          "description": "急救棚",
+          "asset_path": "Assets/objects/Li/tent.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "wet_driller": {
+          "availability_id": "A070",
+          "description": "电动湿钻技师",
+          "asset_path": "Assets/objects/Li/artisan.json"
+        },
+        "life_detector": {
+          "availability_id": "A074",
+          "description": "生命探测仪",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "muck_batch_one": {
+          "availability_id": "A077",
+          "description": "一号六车渣土",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "muck_batch_two": {
+          "availability_id": "A078",
+          "description": "二号五车渣土",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "supply_kit": {
+          "availability_id": "A081",
+          "description": "独立补给包",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "life_hole": {
+          "availability_id": "A082",
+          "description": "细探孔",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "support_team": {
+          "availability_id": "A083",
+          "description": "支护班两人",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "drill_rig": {
+          "availability_id": "A056",
+          "description": "钻机与钻杆",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "vent_duct": {
+          "availability_id": "A057",
+          "description": "送风管路",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gas_meter_book": {
+          "availability_id": "A058",
+          "description": "浓度检测仪与检测册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "face_one_site": {
+          "availability_id": "A059",
+          "description": "一号塌体工作面",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "occupancy_board": {
+          "availability_id": "A060",
+          "description": "洞内作业限员牌",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "muck_heap_one_site": {
+          "availability_id": "A061",
+          "description": "一号渣场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "face_two_site": {
+          "availability_id": "A062",
+          "description": "二号塌体工作面",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "muck_heap_two_site": {
+          "availability_id": "A063",
+          "description": "二号渣场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "support_kit": {
+          "availability_id": "A064",
+          "description": "支护钢拱架与台车",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "support_book": {
+          "availability_id": "A065",
+          "description": "支护状态册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "track_check_book": {
+          "availability_id": "A066",
+          "description": "轨道检查册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "shift_book": {
+          "availability_id": "A067",
+          "description": "班次轮换册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "grout_batch": {
+          "availability_id": "A109",
+          "description": "十八袋浆料领取批次",
+          "asset_path": "Assets/objects/Li/supply_sack.json"
+        },
+        "pipe_batch": {
+          "availability_id": "A110",
+          "description": "十二根管棚领取批次",
+          "asset_path": "Assets/objects/Li/crate.json"
+        },
+        "hoist_operator": {
+          "availability_id": "A111",
+          "description": "卷扬房操作员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "gear_batch_two": {
+          "availability_id": "A119",
+          "description": "下放器材第二批",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gas_record_two": {
+          "availability_id": "A120",
+          "description": "二号面复测记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gas_record_one": {
+          "availability_id": "A121",
+          "description": "一号面复测记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "grout_machine": {
+          "availability_id": "A092",
+          "description": "注浆机与小导管",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "winch_house_unit": {
+          "availability_id": "A093",
+          "description": "卷扬房",
+          "asset_path": "Assets/objects/Li/winch.json"
+        },
+        "cage": {
+          "availability_id": "A094",
+          "description": "罐笼",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "gear_batch_one": {
+          "availability_id": "A095",
+          "description": "下放器材第一批",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "footage_book": {
+          "availability_id": "A096",
+          "description": "进尺收方册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "geology_book": {
+          "availability_id": "A097",
+          "description": "地质描摹册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "muck_transfer_book": {
+          "availability_id": "A098",
+          "description": "渣土倒运册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "track_extension": {
+          "availability_id": "A099",
+          "description": "轨道延伸段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "spoil_area": {
+          "availability_id": "A100",
+          "description": "洞外弃渣场",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "duct_check_book": {
+          "availability_id": "A101",
+          "description": "风管巡检记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "collapse_passage": {
+          "availability_id": "A140",
+          "description": "实际人员通道",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "stretcher_two": {
+          "availability_id": "A145",
+          "description": "乙单人担架",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "escort_a": {
+          "availability_id": "A147",
+          "description": "甲两人护送组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "escort_b": {
+          "availability_id": "A148",
+          "description": "乙两人护送组",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "rescue_road_barrier": {
+          "availability_id": "A153",
+          "description": "救护道路障碍",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "breakthrough_book": {
+          "availability_id": "A126",
+          "description": "贯通点记录",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "treatment_book_a": {
+          "availability_id": "A130",
+          "description": "甲处置条目册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "treatment_book_b": {
+          "availability_id": "A131",
+          "description": "乙处置条目册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "stretcher_set": {
+          "availability_id": "A133",
+          "description": "甲单人担架",
+          "asset_path": "Assets/objects/Li/stretcher.json"
+        },
+        "aid_room": {
+          "availability_id": "A135",
+          "description": "急救室",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "ambulance": {
+          "availability_id": "A137",
+          "description": "救护车",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "clearance_book": {
+          "availability_id": "A138",
+          "description": "清障记录册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "assessment_officer": {
+          "availability_id": "A172",
+          "description": "复工评估员",
+          "asset_path": "Assets/objects/Li/rescue_worker.json"
+        },
+        "fixed_vent_duct": {
+          "availability_id": "A176",
+          "description": "常设通风道",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "final_lining_seg": {
+          "availability_id": "A161",
+          "description": "二次衬砌段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "invert_arc_seg": {
+          "availability_id": "A162",
+          "description": "仰拱段",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "assessment_book": {
+          "availability_id": "A163",
+          "description": "复工评估册",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "gear_return_shed": {
+          "availability_id": "A164",
+          "description": "器材回库棚",
+          "asset_path": "Assets/objects/Li/tent.json"
+        },
+        "silencer_seat": {
+          "availability_id": "A165",
+          "description": "消声器座",
+          "asset_path": "Assets/objects/Li/marker.json"
+        },
+        "archive_cabinet_item": {
+          "availability_id": "A166",
+          "description": "结案报告柜",
+          "asset_path": "Assets/objects/Li/document.json"
+        },
+        "cause_book": {
+          "availability_id": "A167",
+          "description": "原因分析册",
+          "asset_path": "Assets/objects/Li/document.json"
+        }
+      }
+    }
+  },
+  "title": "隧线 / 塌方救援"
+}

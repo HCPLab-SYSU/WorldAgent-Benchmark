@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance floor outside the backup generator, with no preset resupply or successful power generation.",
+  "id": "industry_fuel_apron",
+  "kind": "graph",
+  "name": "Backup unit fuel approach floor",
+  "parent_id": "industrial_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

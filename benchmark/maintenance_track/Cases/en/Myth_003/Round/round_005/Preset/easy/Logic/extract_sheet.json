@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Take the same original sheet out of an already opened liner, held by the person who takes it out, without incidentally placing the paper with another holder and without copying or authenticating.",
+  "id": "extract_sheet",
+  "kind": "logic",
+  "name": "Take the original sheet out of the liner",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The one who actually takes it out and holds it",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "The already opened original liner carrier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sheet": {
+      "description": "Original sheet in the liner",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$sheet",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

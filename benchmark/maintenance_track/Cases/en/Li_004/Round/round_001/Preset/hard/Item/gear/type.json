@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/cargo_boat.json",
+  "description": "Raft or Boat (Whole Unit); a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "gear",
+  "kind": "item",
+  "name": "Raft or Boat (Whole Unit)",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "not_ready, under_construction, under_repair, ready",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

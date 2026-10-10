@@ -1,0 +1,62 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "可刻阵纹、可校准调谐的符阵实体类型",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "id": "formation",
+  "kind": "item",
+  "name": "formation",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "east_arm": {
+      "description": "east_arm 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "west_arm": {
+      "description": "west_arm 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "east_pattern": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "east_pattern 的实际状态"
+    },
+    "west_pattern": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "west_pattern 的实际状态"
+    },
+    "center_pattern": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "center_pattern 的实际状态"
+    },
+    "calibrated": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "calibrated 的实际状态"
+    },
+    "closed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "closed 的实际状态"
+    },
+    "running": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "running 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

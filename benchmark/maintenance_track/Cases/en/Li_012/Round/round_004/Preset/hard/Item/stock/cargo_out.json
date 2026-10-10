@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "ten units of caravan cargo awaiting pickup; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "cargo_cart",
+    "kind": "item"
+  },
+  "id": "cargo_out",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "ten units of caravan cargo awaiting pickup",
+  "properties": {
+    "name": "ten units of caravan cargo awaiting pickup"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 10
+  },
+  "type": "item_instance"
+}

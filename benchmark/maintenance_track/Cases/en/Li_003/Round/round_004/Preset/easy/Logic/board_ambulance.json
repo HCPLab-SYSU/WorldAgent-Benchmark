@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "transfer the patient holder to the ambulance; single-item write to holder",
+  "id": "board_ambulance",
+  "kind": "logic",
+  "name": "move onto the ambulance",
+  "trigger_inputs": {
+    "ambulance": {
+      "description": "the ambulance provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "worker": {
+      "description": "the worker provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$worker",
+    "target_kind": "item",
+    "value": {
+      "id": "$ambulance",
+      "kind": "item"
+    }
+  }
+}

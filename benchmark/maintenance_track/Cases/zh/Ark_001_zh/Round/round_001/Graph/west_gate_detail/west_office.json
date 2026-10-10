@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "经理躲入并拨打热线的位置。",
+  "id": "west_office",
+  "kind": "graph",
+  "name": "货场经理办公室",
+  "parent_id": "west_gate_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "office",
+  "type": "second_level_graph_meta"
+}

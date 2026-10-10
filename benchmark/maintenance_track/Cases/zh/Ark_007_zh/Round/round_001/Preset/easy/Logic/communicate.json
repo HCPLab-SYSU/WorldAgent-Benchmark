@@ -1,0 +1,12 @@
+{
+  "kind": "logic", "type": "logic_definition", "id": "communicate",
+  "name": "传达共同口令或实际消息",
+  "description": "向明确接收者传达一次口令或已取得的消息，保留实际传达日志，不自动执行接收者任务；未指定发令者时 speaker 可为空，消息允许远端送达。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "speaker": {"value_type": "item_ref", "nullable": true, "description": "原文明示的发令者，否则为空"},
+    "recipients": {"value_type": "item_ref_list", "nullable": false, "description": "本次实际接收者"},
+    "message": {"value_type": "string", "nullable": false, "description": "本次实际传达内容"}
+  },
+  "write": null
+}

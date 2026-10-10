@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "platform",
+  "parent_id": "tower",
+  "name": "听音平台",
+  "description": "平台录音位置",
+  "q": 1,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

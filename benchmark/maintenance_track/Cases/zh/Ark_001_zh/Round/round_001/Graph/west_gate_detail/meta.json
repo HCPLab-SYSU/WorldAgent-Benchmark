@@ -1,0 +1,32 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化西门货运区整体：闸口、栅栏、称重与调车空间、集装箱排、装卸与检修通道、货栈、验票亭及办公区。",
+  "id": "west_gate_detail",
+  "kind": "graph",
+  "name": "西门货运区详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "west_entry",
+    "west_gate",
+    "west_fence",
+    "west_yard",
+    "west_containers",
+    "west_loading",
+    "west_ticket",
+    "west_office",
+    "west_marshalling",
+    "west_loading_apron",
+    "west_warehouse_front",
+    "west_warehouse_bay",
+    "west_crane_lane",
+    "west_container_row",
+    "west_container_back",
+    "west_logistics_store",
+    "west_office_corridor",
+    "west_staff_parking",
+    "west_weighbridge",
+    "west_road_shoulder"
+  ],
+  "type": "first_level_graph_meta"
+}

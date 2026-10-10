@@ -1,0 +1,15 @@
+{
+  "description": "燃烧验票亭形成浓烟并实际随风向工业区飘散；写入烟流方向状态，不声称已到工业区，更不虚构沿道路运输浓烟。",
+  "id": "ark1_emit_smoke",
+  "kind": "logic",
+  "name": "验票亭浓烟向工业区飘散",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_ticket_smoke",
+    "target_kind": "item",
+    "value": "drifting_toward_industrial"
+  },
+  "asset_path": null
+}

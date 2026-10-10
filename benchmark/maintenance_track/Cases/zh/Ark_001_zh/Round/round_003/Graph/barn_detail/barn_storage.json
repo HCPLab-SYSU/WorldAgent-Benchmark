@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "谷仓侧面的旧储物间，未增加隐藏证物。",
+  "id": "barn_storage",
+  "kind": "graph",
+  "name": "谷仓旧储物间",
+  "parent_id": "barn_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

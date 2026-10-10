@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "Characters whose actions can be performed in this round; the initial position is only a preset implementation starting point and does not imply subsequent actions have already occurred in Input",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_scout",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Rhodes Island Reconnaissance Team",
+  "properties": {
+    "name": "Rhodes Island Reconnaissance Team",
+    "role": "Outskirts Reconnaissance Squad"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

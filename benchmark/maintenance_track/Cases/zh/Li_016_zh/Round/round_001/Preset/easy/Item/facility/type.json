@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "设施类别，可记录破障与开闭等阶段性状态",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  },
+  "id": "facility",
+  "kind": "item",
+  "name": "facility",
+  "properties": {
+    "name": {
+      "description": "设施名称",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "设施阶段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "water_light": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "water_light 的实际状态"
+    },
+    "wood_light": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "wood_light 的实际状态"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "winter_rice",
+  "item_type_id": "stock",
+  "name": "二十件米粮",
+  "description": "二十件米粮；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "二十件米粮"
+  },
+  "state": {
+    "quantity": 20,
+    "phase": "packed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_shop"
+  },
+  "asset_path": "Assets/objects/Li/supply_sack.json"
+}

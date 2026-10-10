@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "与女儿一同蜷缩在钟楼路灯下的母亲，有独立holder",
+  "holder": {
+    "id": "lamp_exposure",
+    "kind": "second_level_graph"
+  },
+  "id": "civilian_mother",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "路灯下的母亲",
+  "properties": {
+    "name": "路灯下的母亲",
+    "role": "平民"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

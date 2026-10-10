@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Spring's Limited Water This Time; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "spring_catch",
+    "kind": "second_level_graph"
+  },
+  "id": "spring_water",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Spring's Limited Water This Time",
+  "properties": {
+    "capacity": 20,
+    "name": "Spring's Limited Water This Time"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "stored",
+    "quantity": 20
+  },
+  "type": "item_instance"
+}

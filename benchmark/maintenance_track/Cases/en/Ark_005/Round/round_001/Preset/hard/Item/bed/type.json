@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+  "description": "Cultivation bed body that keeps contamination diagnosis and sterilization phases",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "bed",
+  "kind": "item",
+  "name": "Old Bed Body",
+  "properties": {},
+  "state": {
+    "diagnosis": {
+      "description": "Contamination diagnosis registered from this inspection; the inspection trigger itself does not change this field",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "Contamination treatment phase",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

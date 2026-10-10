@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Medical staff make a preliminary judgment based on the body temperatures of the same two feverish individuals beginning to drop, without claiming recovery or lifting isolation; this actually writes the content into the record.",
+  "id": "assess_no_acute_spread",
+  "kind": "logic",
+  "name": "Preliminary exclusion of acute infection spread",
+  "trigger_inputs": {
+    "first": {
+      "description": "The first patient",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medic": {
+      "description": "The medical personnel who made the preliminary judgment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "second": {
+      "description": "The second patient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "spread_assessment",
+    "target_kind": "item",
+    "value": "Both feverish individuals' body temperatures have begun to drop; acute infection spread is preliminarily excluded"
+  }
+}

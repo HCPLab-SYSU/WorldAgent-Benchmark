@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "driver responsible for the whole-consist brake test and driving",
+  "holder": {
+    "id": "tractor",
+    "kind": "item"
+  },
+  "id": "driver",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "tractor driver",
+  "properties": {
+    "purpose": "driver responsible for the whole-consist brake test and driving"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

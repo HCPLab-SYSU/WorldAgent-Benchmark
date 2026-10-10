@@ -1,0 +1,1146 @@
+{
+  "connections": {
+    "buffer_end__platform": {
+      "a_id": "platform",
+      "b_id": "buffer_end",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "buffer_end__platform",
+      "name": "Wind-Shelter Platform to Wind-Shelter Terminal Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "buffer_end__yard_corner": {
+      "a_id": "buffer_end",
+      "b_id": "yard_corner",
+      "description": "back-yard and backup clinic route of the wind-shelter area",
+      "form": "road",
+      "id": "buffer_end__yard_corner",
+      "name": "Wind-Shelter Terminal Track to East Station Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cable_lane__drain_cover": {
+      "a_id": "cable_lane",
+      "b_id": "drain_cover",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "cable_lane__drain_cover",
+      "name": "Cable Inspection Road to Covered-Drain Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cable_lane__fuel_pad": {
+      "a_id": "fuel_pad",
+      "b_id": "cable_lane",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "cable_lane__fuel_pad",
+      "name": "Genset Rear Apron to Cable Inspection Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cable_lane__service_yard": {
+      "a_id": "service_yard",
+      "b_id": "cable_lane",
+      "description": "southern covered-drain detour and connection to the east walkway",
+      "form": "road",
+      "id": "cable_lane__service_yard",
+      "name": "Service Work Apron to Cable Inspection Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "cinder_west__track_west": {
+      "a_id": "cinder_west",
+      "b_id": "track_west",
+      "description": "side route by which inspectors approach the west track segment",
+      "form": "road",
+      "id": "cinder_west__track_west",
+      "name": "West Track-Bed Clearing to Outer West Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "clinic__clinic_back": {
+      "a_id": "clinic",
+      "b_id": "clinic_back",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "clinic__clinic_back",
+      "name": "Wind-Shelter Clinic to Clinic Back Door Route",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "clinic__shelter_path": {
+      "a_id": "shelter_path",
+      "b_id": "clinic",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "clinic__shelter_path",
+      "name": "Clinic Walkway to Wind-Shelter Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "clinic__yard_corner": {
+      "a_id": "yard_corner",
+      "b_id": "clinic",
+      "description": "back-yard and backup clinic route of the wind-shelter area",
+      "form": "road",
+      "id": "clinic__yard_corner",
+      "name": "East Station Apron to Wind-Shelter Clinic",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "clinic_back__rest_yard": {
+      "a_id": "clinic_back",
+      "b_id": "rest_yard",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "clinic_back__rest_yard",
+      "name": "Clinic Back Door Route to Duty Rest Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "control_yard__loading_apron": {
+      "a_id": "control_yard",
+      "b_id": "loading_apron",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "control_yard__loading_apron",
+      "name": "Dispatch Forecourt to Loading Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "control_yard__rail_inlet": {
+      "a_id": "control_yard",
+      "b_id": "rail_inlet",
+      "description": "maintenance passage beside the turnout",
+      "form": "road",
+      "id": "control_yard__rail_inlet",
+      "name": "Dispatch Forecourt to Siding Throat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "control_yard__scrap_bay": {
+      "a_id": "scrap_bay",
+      "b_id": "control_yard",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "control_yard__scrap_bay",
+      "name": "Scrap Rail Storage Yard to Dispatch Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "control_yard__tower": {
+      "a_id": "tower",
+      "b_id": "control_yard",
+      "description": "maintenance passage beside the turnout",
+      "form": "road",
+      "id": "control_yard__tower",
+      "name": "Control Tower to Dispatch Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "drain_cover__walkway": {
+      "a_id": "drain_cover",
+      "b_id": "walkway",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "drain_cover__walkway",
+      "name": "Covered-Drain Path to East Inspection Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "east_exit__loading_end": {
+      "a_id": "loading_end",
+      "b_id": "east_exit",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "east_exit__loading_end",
+      "name": "Loading Track Dead End to Yard Rail Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "east_exit__throat": {
+      "a_id": "throat",
+      "b_id": "east_exit",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "east_exit__throat",
+      "name": "Outbound Rail Segment to Yard Rail Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "east_exit__track_west": {
+      "a_id": "east_exit",
+      "b_id": "track_west",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "east_exit__track_west",
+      "name": "Yard Rail Exit to Outer West Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "east_exit__yard_foot_east": {
+      "a_id": "east_exit",
+      "b_id": "yard_foot_east",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "east_exit__yard_foot_east",
+      "name": "Yard Rail Exit to Walkway Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "entry_rail__platform": {
+      "a_id": "entry_rail",
+      "b_id": "platform",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "entry_rail__platform",
+      "name": "Wind-Shelter Entrance Track to Wind-Shelter Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "entry_rail__refuge_approach": {
+      "a_id": "refuge_approach",
+      "b_id": "entry_rail",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "entry_rail__refuge_approach",
+      "name": "Wind-Shelter Approach Track to Wind-Shelter Entrance Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "entry_rail__unload": {
+      "a_id": "entry_rail",
+      "b_id": "unload",
+      "description": "ground passage from the parking track down into the receiving forecourt",
+      "form": "road",
+      "id": "entry_rail__unload",
+      "name": "Wind-Shelter Entrance Track to Unloading Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "entry_walk__forecourt": {
+      "a_id": "forecourt",
+      "b_id": "entry_walk",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "entry_walk__forecourt",
+      "name": "Receiving Outer Yard to Wind-Shelter Receiving Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "entry_walk__path_border": {
+      "a_id": "path_border",
+      "b_id": "entry_walk",
+      "description": "personnel walkway running through the outer rail corridor, not load-bearing for rail consists",
+      "form": "road",
+      "id": "entry_walk__path_border",
+      "name": "Wind-Shelter Area Pedestrian Entrance to Wind-Shelter Receiving Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "entry_walk__unload": {
+      "a_id": "entry_walk",
+      "b_id": "unload",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "entry_walk__unload",
+      "name": "Wind-Shelter Receiving Gate to Unloading Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "forecourt__water_store": {
+      "a_id": "water_store",
+      "b_id": "forecourt",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "forecourt__water_store",
+      "name": "Logistics Water-Supply Apron to Receiving Outer Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "fuel_pad__shed": {
+      "a_id": "shed",
+      "b_id": "fuel_pad",
+      "description": "ground route in front of and behind the control tower and the maintenance shed",
+      "form": "road",
+      "id": "fuel_pad__shed",
+      "name": "Maintenance Shed to Genset Rear Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "fuel_pad__supply_court": {
+      "a_id": "supply_court",
+      "b_id": "fuel_pad",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "fuel_pad__supply_court",
+      "name": "Spare Supply Court to Genset Rear Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "loading__loading_apron": {
+      "a_id": "loading_apron",
+      "b_id": "loading",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "loading__loading_apron",
+      "name": "Loading Apron to Loading Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "loading__loading_end": {
+      "a_id": "loading",
+      "b_id": "loading_end",
+      "description": "rail branch of the West Turnout's loading direction, ending at the loading dead end",
+      "form": "rail",
+      "id": "loading__loading_end",
+      "name": "Loading Track to Loading Track Dead End",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "loading__switch": {
+      "a_id": "switch",
+      "b_id": "loading",
+      "description": "a vehicle may pass only when the West Turnout's current direction is loading and this segment's enterable is true; it ends at the loading dead end and does not reach the wind-shelter platform; the trackside safety lane is not restricted by the turnout direction",
+      "form": "rail",
+      "id": "loading__switch",
+      "name": "West Turnout to Loading Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "main_gate": {
+      "a_id": "switch",
+      "b_id": "throat",
+      "description": "wind-shelter main-line entrance; a vehicle may pass only when the West Turnout's current direction is refuge and this gate's enterable is true. The on-site operating end is at switch or throat; closing blocks only this segment, and the independent personnel walkway and clinic route are unaffected",
+      "form": "rail",
+      "id": "main_gate",
+      "name": "Main-Line Gate: West Turnout to Outbound Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "north_apron__scrap_bay": {
+      "a_id": "north_apron",
+      "b_id": "scrap_bay",
+      "description": "personnel work road between the control tower and the loading apron",
+      "form": "road",
+      "id": "north_apron__scrap_bay",
+      "name": "North Compacted Yard to Scrap Rail Storage Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "north_apron__tower": {
+      "a_id": "north_apron",
+      "b_id": "tower",
+      "description": "ground route in front of and behind the control tower and the maintenance shed",
+      "form": "road",
+      "id": "north_apron__tower",
+      "name": "North Compacted Yard to Control Tower",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "observation_toe__signal_hut": {
+      "a_id": "signal_hut",
+      "b_id": "observation_toe",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "observation_toe__signal_hut",
+      "name": "Signal Maintenance Hut to East Observation Deck",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "observation_toe__track_east": {
+      "a_id": "observation_toe",
+      "b_id": "track_east",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "observation_toe__track_east",
+      "name": "East Observation Deck to Outer East Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_border__path_east": {
+      "a_id": "path_east",
+      "b_id": "path_border",
+      "description": "personnel walkway running through the outer rail corridor, not load-bearing for rail consists",
+      "form": "road",
+      "id": "path_border__path_east",
+      "name": "East Inspection Walkway to Wind-Shelter Area Pedestrian Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_border__refuge_approach": {
+      "a_id": "refuge_approach",
+      "b_id": "path_border",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "path_border__refuge_approach",
+      "name": "Wind-Shelter Approach Track to Wind-Shelter Area Pedestrian Entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_drain__path_relay": {
+      "a_id": "path_drain",
+      "b_id": "path_relay",
+      "description": "personnel walkway running through the outer rail corridor, not load-bearing for rail consists",
+      "form": "road",
+      "id": "path_drain__path_relay",
+      "name": "Culvert-Ditch Inspection Section to Relay Side Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_drain__path_west": {
+      "a_id": "path_west",
+      "b_id": "path_drain",
+      "description": "personnel walkway running through the outer rail corridor, not load-bearing for rail consists",
+      "form": "road",
+      "id": "path_drain__path_west",
+      "name": "West Inspection Walkway to Culvert-Ditch Inspection Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_drain__wind_cut": {
+      "a_id": "wind_cut",
+      "b_id": "path_drain",
+      "description": "side route by which inspectors approach the west track segment",
+      "form": "road",
+      "id": "path_drain__wind_cut",
+      "name": "Wind-Cut Rail Segment to Culvert-Ditch Inspection Section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_east__path_relay": {
+      "a_id": "path_relay",
+      "b_id": "path_east",
+      "description": "personnel walkway running through the outer rail corridor, not load-bearing for rail consists",
+      "form": "road",
+      "id": "path_east__path_relay",
+      "name": "Relay Side Walkway to East Inspection Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_east__refuge_approach": {
+      "a_id": "path_east",
+      "b_id": "refuge_approach",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "path_east__refuge_approach",
+      "name": "East Inspection Walkway to Wind-Shelter Approach Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_east__track_east": {
+      "a_id": "track_east",
+      "b_id": "path_east",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "path_east__track_east",
+      "name": "Outer East Rail Segment to East Inspection Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_relay__relay": {
+      "a_id": "path_relay",
+      "b_id": "relay",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "path_relay__relay",
+      "name": "Relay Side Walkway to Relay Track Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_west__track_west": {
+      "a_id": "track_west",
+      "b_id": "path_west",
+      "description": "side route by which inspectors approach the west track segment",
+      "form": "road",
+      "id": "path_west__track_west",
+      "name": "Outer West Rail Segment to West Inspection Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_west__wind_cut": {
+      "a_id": "path_west",
+      "b_id": "wind_cut",
+      "description": "side route by which inspectors approach the west track segment",
+      "form": "road",
+      "id": "path_west__wind_cut",
+      "name": "West Inspection Walkway to Wind-Cut Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "path_west__yard_foot_east": {
+      "a_id": "yard_foot_east",
+      "b_id": "path_west",
+      "description": "independent personnel entrance between the yard and the outer rail corridor",
+      "form": "road",
+      "id": "path_west__yard_foot_east",
+      "name": "Walkway Exit to West Inspection Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "perimeter_road__store": {
+      "a_id": "perimeter_road",
+      "b_id": "store",
+      "description": "personnel loading route inside and outside the warehouse",
+      "form": "road",
+      "id": "perimeter_road__store",
+      "name": "West Perimeter Road to Warehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "perimeter_road__west_gate": {
+      "a_id": "perimeter_road",
+      "b_id": "west_gate",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "perimeter_road__west_gate",
+      "name": "West Perimeter Road to West Personnel Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "platform__shelter_path": {
+      "a_id": "shelter_path",
+      "b_id": "platform",
+      "description": "back-yard and backup clinic route of the wind-shelter area",
+      "form": "road",
+      "id": "platform__shelter_path",
+      "name": "Clinic Walkway to Wind-Shelter Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "platform__unload": {
+      "a_id": "unload",
+      "b_id": "platform",
+      "description": "ground passage from the parking track down into the receiving forecourt",
+      "form": "road",
+      "id": "platform__unload",
+      "name": "Unloading Apron to Wind-Shelter Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "rail_inlet__service_yard": {
+      "a_id": "service_yard",
+      "b_id": "rail_inlet",
+      "description": "personnel loading route inside and outside the warehouse",
+      "form": "road",
+      "id": "rail_inlet__service_yard",
+      "name": "Service Work Apron to Siding Throat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "rail_inlet__siding": {
+      "a_id": "siding",
+      "b_id": "rail_inlet",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "rail_inlet__siding",
+      "name": "Medical Siding to Siding Throat",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "rail_inlet__switch": {
+      "a_id": "rail_inlet",
+      "b_id": "switch",
+      "description": "common route of the West Turnout; at switch a vehicle enters loading__switch or main_gate according to the current direction; the trackside safety lane is for personnel passage",
+      "form": "rail",
+      "id": "rail_inlet__switch",
+      "name": "Siding Throat to West Turnout",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "refuge_approach__track_east": {
+      "a_id": "track_east",
+      "b_id": "refuge_approach",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "refuge_approach__track_east",
+      "name": "Outer East Rail Segment to Wind-Shelter Approach Track",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "relay__signal_hut": {
+      "a_id": "relay",
+      "b_id": "signal_hut",
+      "description": "inspection side road for the relay signal and the east track segment",
+      "form": "road",
+      "id": "relay__signal_hut",
+      "name": "Relay Track Platform to Signal Maintenance Hut",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "relay__track_east": {
+      "a_id": "relay",
+      "b_id": "track_east",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "relay__track_east",
+      "name": "Relay Track Platform to Outer East Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "relay__wind_cut": {
+      "a_id": "wind_cut",
+      "b_id": "relay",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "relay__wind_cut",
+      "name": "Wind-Cut Rail Segment to Relay Track Platform",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "rest_yard__shelter_exit": {
+      "a_id": "rest_yard",
+      "b_id": "shelter_exit",
+      "description": "walkway from the rest yard to the rear inspection endpoint",
+      "form": "road",
+      "id": "rest_yard__shelter_exit",
+      "name": "Duty Rest Yard to Back-Yard Inspection Gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "rest_yard__shelter_path": {
+      "a_id": "rest_yard",
+      "b_id": "shelter_path",
+      "description": "back-yard and backup clinic route of the wind-shelter area",
+      "form": "road",
+      "id": "rest_yard__shelter_path",
+      "name": "Duty Rest Yard to Clinic Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "rest_yard__water_store": {
+      "a_id": "rest_yard",
+      "b_id": "water_store",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "rest_yard__water_store",
+      "name": "Duty Rest Yard to Logistics Water-Supply Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "service_yard__shed": {
+      "a_id": "shed",
+      "b_id": "service_yard",
+      "description": "personnel loading route inside and outside the warehouse",
+      "form": "road",
+      "id": "service_yard__shed",
+      "name": "Maintenance Shed to Service Work Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "shed__siding": {
+      "a_id": "siding",
+      "b_id": "shed",
+      "description": "ground route in front of and behind the control tower and the maintenance shed",
+      "form": "road",
+      "id": "shed__siding",
+      "name": "Medical Siding to Maintenance Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "shed__store_front": {
+      "a_id": "store_front",
+      "b_id": "shed",
+      "description": "personnel loading route inside and outside the warehouse",
+      "form": "road",
+      "id": "shed__store_front",
+      "name": "Warehouse Forecourt to Maintenance Shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "shelter_path__unload": {
+      "a_id": "unload",
+      "b_id": "shelter_path",
+      "description": "main pedestrian route between the wind-shelter receiving forecourt and the clinic",
+      "form": "road",
+      "id": "shelter_path__unload",
+      "name": "Unloading Apron to Clinic Walkway",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "siding__store": {
+      "a_id": "store",
+      "b_id": "siding",
+      "description": "personnel supply-intake route from the warehouse to the siding",
+      "form": "road",
+      "id": "siding__store",
+      "name": "Warehouse to Medical Siding",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "siding__tower": {
+      "a_id": "tower",
+      "b_id": "siding",
+      "description": "ground route in front of and behind the control tower and the maintenance shed",
+      "form": "road",
+      "id": "siding__tower",
+      "name": "Control Tower to Medical Siding",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "store__store_front": {
+      "a_id": "store",
+      "b_id": "store_front",
+      "description": "personnel loading route inside and outside the warehouse",
+      "form": "road",
+      "id": "store__store_front",
+      "name": "Warehouse to Warehouse Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "store_front__supply_court": {
+      "a_id": "store_front",
+      "b_id": "supply_court",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "store_front__supply_court",
+      "name": "Warehouse Forecourt to Spare Supply Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "store_front__west_gate": {
+      "a_id": "west_gate",
+      "b_id": "store_front",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "store_front__west_gate",
+      "name": "West Personnel Gate to Warehouse Forecourt",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "throat__walkway": {
+      "a_id": "walkway",
+      "b_id": "throat",
+      "description": "southern covered-drain detour and connection to the east walkway",
+      "form": "road",
+      "id": "throat__walkway",
+      "name": "East Inspection Walkway to Outbound Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "track_west__wind_cut": {
+      "a_id": "track_west",
+      "b_id": "wind_cut",
+      "description": "Continuous rail from the medical siding to the wind-shelter terminal, with a personnel safety lane alongside",
+      "form": "rail",
+      "id": "track_west__wind_cut",
+      "name": "Outer West Rail Segment to Wind-Cut Rail Segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "rail",
+        "foot"
+      ]
+    },
+    "unload__water_store": {
+      "a_id": "unload",
+      "b_id": "water_store",
+      "description": "back-yard and backup clinic route of the wind-shelter area",
+      "form": "road",
+      "id": "unload__water_store",
+      "name": "Unloading Apron to Logistics Water-Supply Apron",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    },
+    "walkway__yard_foot_east": {
+      "a_id": "walkway",
+      "b_id": "yard_foot_east",
+      "description": "patrol and supply-transfer road around the warehouse perimeter",
+      "form": "road",
+      "id": "walkway__yard_foot_east",
+      "name": "East Inspection Walkway to Walkway Exit",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "foot"
+      ]
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grey_ridge",
+  "type": "graph_connections"
+}

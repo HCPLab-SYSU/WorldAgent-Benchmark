@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "维护班休息空间，不预置人员撤离或返回。",
+  "id": "industry_crew_room",
+  "kind": "graph",
+  "name": "维护班休息间",
+  "parent_id": "industrial_detail",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

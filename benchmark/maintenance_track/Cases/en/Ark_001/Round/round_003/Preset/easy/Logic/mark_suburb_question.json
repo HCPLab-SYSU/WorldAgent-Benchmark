@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The Doctor draws a question mark at the outskirts location on the actual Chernobog map opened in the previous turn and in continuous use; only add a persistent annotation to the map, without automatically completing the inference about the mobile engine.",
+  "id": "mark_suburb_question",
+  "kind": "logic",
+  "name": "Draw a question mark at the outskirts on the same Chernobog map",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The Doctor who actually annotated the map",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "The same Chernobog map, already deployed and in continued use",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.annotation",
+    "target_id": "$map",
+    "target_kind": "item",
+    "value": "Outskirts area: ?"
+  }
+}

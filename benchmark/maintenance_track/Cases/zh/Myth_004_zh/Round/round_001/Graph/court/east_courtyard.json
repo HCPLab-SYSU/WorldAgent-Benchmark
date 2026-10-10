@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_courtyard",
+  "parent_id": "court",
+  "name": "东庭院回廊",
+  "description": "有顶庭院另一侧，连接接收与东展廊",
+  "q": 1,
+  "r": 1,
+  "terrain": "courtyard",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

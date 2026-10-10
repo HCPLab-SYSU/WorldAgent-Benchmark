@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_cordon",
+  "name": "设立隔离警戒",
+  "description": "在已发现风险处设立内外两层警戒",
+  "asset_path": null,
+  "trigger_inputs": {
+    "cordon": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cordon",
+    "path": "state.status",
+    "value": "内外警戒生效"
+  }
+}

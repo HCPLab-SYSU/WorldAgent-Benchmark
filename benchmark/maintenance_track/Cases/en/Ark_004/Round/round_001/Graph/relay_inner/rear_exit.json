@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Rear hall connected only to the indoor corridor with no outer opening",
+  "id": "rear_exit",
+  "kind": "graph",
+  "name": "Rear Hall",
+  "parent_id": "relay_inner",
+  "q": 3,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

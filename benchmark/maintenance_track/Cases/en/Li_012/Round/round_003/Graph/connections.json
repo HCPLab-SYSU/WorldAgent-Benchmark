@@ -1,0 +1,176 @@
+{
+  "connections": {
+    "build_site__guest_wing": {
+      "a_id": "build_site",
+      "b_id": "guest_wing",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "build_site__guest_wing",
+      "name": "build_site to guest_wing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "kitchen__yard_lane": {
+      "a_id": "kitchen",
+      "b_id": "yard_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "kitchen__yard_lane",
+      "name": "kitchen to yard_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_lane__build_site": {
+      "a_id": "material_lane",
+      "b_id": "build_site",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "material_lane__build_site",
+      "name": "material_lane to build_site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_lane__storehouse": {
+      "a_id": "material_lane",
+      "b_id": "storehouse",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "material_lane__storehouse",
+      "name": "material_lane to storehouse",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_yard__forge": {
+      "a_id": "material_yard",
+      "b_id": "forge",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "material_yard__forge",
+      "name": "material_yard to forge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_yard__material_lane": {
+      "a_id": "material_yard",
+      "b_id": "material_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "material_yard__material_lane",
+      "name": "material_yard to material_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "notice_board__build_site": {
+      "a_id": "notice_board",
+      "b_id": "build_site",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "notice_board__build_site",
+      "name": "notice_board to build_site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "notice_board__guest_wing": {
+      "a_id": "notice_board",
+      "b_id": "guest_wing",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "notice_board__guest_wing",
+      "name": "notice_board to guest_wing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_lane__notice_board": {
+      "a_id": "room_lane",
+      "b_id": "notice_board",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "room_lane__notice_board",
+      "name": "room_lane to notice_board",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "town_market__trade_lane": {
+      "a_id": "town_market",
+      "b_id": "trade_lane",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "town_market__trade_lane",
+      "name": "town_market to trade_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trade_lane__brick_shop": {
+      "a_id": "trade_lane",
+      "b_id": "brick_shop",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "trade_lane__brick_shop",
+      "name": "trade_lane to brick_shop",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "trade_lane__timber_shop": {
+      "a_id": "trade_lane",
+      "b_id": "timber_shop",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "trade_lane__timber_shop",
+      "name": "trade_lane to timber_shop",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_lane__material_yard": {
+      "a_id": "yard_lane",
+      "b_id": "material_yard",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "yard_lane__material_yard",
+      "name": "yard_lane to material_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "storm_inn_graph",
+  "type": "graph_connections"
+}

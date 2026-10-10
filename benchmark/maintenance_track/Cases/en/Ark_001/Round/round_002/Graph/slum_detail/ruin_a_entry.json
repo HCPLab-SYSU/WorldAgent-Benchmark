@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The approach position leading from Dilapidated Building A to its rooftop.",
+  "id": "ruin_a_entry",
+  "kind": "graph",
+  "name": "Dilapidated Building A Entrance",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

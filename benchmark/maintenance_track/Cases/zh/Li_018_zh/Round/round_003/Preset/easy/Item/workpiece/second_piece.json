@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "second_piece",
+  "item_type_id": "workpiece",
+  "name": "第二件试切工件",
+  "description": "料区待领的第二件坯件；身份对应当时尚余九件未领用库存中的一件，不另增数量，领出后须由老师傅实际拿取运输，此后返修测量均为同一件",
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "properties": {
+    "name": "第二件试切工件"
+  },
+  "state": {
+    "stage": "raw",
+    "temperature": "ambient",
+    "inspected": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "material_yard"
+  }
+}

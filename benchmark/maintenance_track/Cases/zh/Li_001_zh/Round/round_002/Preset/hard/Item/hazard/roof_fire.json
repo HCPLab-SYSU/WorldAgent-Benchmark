@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "粮栈屋顶的明火",
+  "holder": {
+    "id": "granary",
+    "kind": "second_level_graph"
+  },
+  "id": "roof_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "粮栈屋顶明火",
+  "properties": {
+    "category": "hazard",
+    "name": "粮栈屋顶明火"
+  },
+  "state": {
+    "count": 1,
+    "status": "未燃烧"
+  },
+  "type": "item_instance"
+}

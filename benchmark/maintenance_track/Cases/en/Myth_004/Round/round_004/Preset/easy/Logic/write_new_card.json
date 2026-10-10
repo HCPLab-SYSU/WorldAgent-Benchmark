@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Write the confirmed recipe and its fixed box identity on an independent new card; it does not install the card or alter the old card",
+  "id": "write_new_card",
+  "kind": "logic",
+  "name": "Write an independent correction card",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The card writer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The box corresponding to this card",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "card": {
+      "description": "Independent new-card paper",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The confirmed correspondence text",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$card",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

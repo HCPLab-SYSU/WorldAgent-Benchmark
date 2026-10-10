@@ -1,0 +1,774 @@
+{
+  "connections": {
+    "burial_path__cemetery": {
+      "a_id": "burial_path",
+      "b_id": "cemetery",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "burial_path__cemetery",
+      "name": "Outer Burial Path to Outside Cemetery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "central_shallow__ferry_dock": {
+      "a_id": "central_shallow",
+      "b_id": "ferry_dock",
+      "description": "Central landing requires neither the north nor south boom to be blocked; central landing must not be used to bypass any unbroken sealed boom",
+      "form": "water",
+      "id": "central_shallow__ferry_dock",
+      "name": "Central Shallow Confluence to Ford Landing Head",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "central_shallow__south_boom": {
+      "a_id": "central_shallow",
+      "b_id": "south_boom",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "central_shallow__south_boom",
+      "name": "Central Shallow Confluence to South Line Boom Work Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "co_manage_office__parley_tent": {
+      "a_id": "co_manage_office",
+      "b_id": "parley_tent",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "co_manage_office__parley_tent",
+      "name": "Joint-Administration Office Candidate Site to Parley Tent Ground",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dock_plank__riverside_market": {
+      "a_id": "dock_plank",
+      "b_id": "riverside_market",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "dock_plank__riverside_market",
+      "name": "Dock Plank Bridge to Riverside Market",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ferry_dock__south_landing": {
+      "a_id": "ferry_dock",
+      "b_id": "south_landing",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "ferry_dock__south_landing",
+      "name": "Ford Landing Head to South Line East Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_crossing__central_shallow": {
+      "a_id": "ford_crossing",
+      "b_id": "central_shallow",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "ford_crossing__central_shallow",
+      "name": "Sole North-South Ford Crossing to Central Shallow Confluence",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ford_crossing__south_shallow": {
+      "a_id": "ford_crossing",
+      "b_id": "south_shallow",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "ford_crossing__south_shallow",
+      "name": "Sole North-South Ford Crossing to South Line Shallow Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "granary__co_manage_office": {
+      "a_id": "granary",
+      "b_id": "co_manage_office",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "granary__co_manage_office",
+      "name": "Original Granary Yard to Joint-Administration Office Candidate Site",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "granary__parley_tent": {
+      "a_id": "granary",
+      "b_id": "parley_tent",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "granary__parley_tent",
+      "name": "Original Granary Yard to Parley Tent Ground",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "granary__warehouse_yard": {
+      "a_id": "granary",
+      "b_id": "warehouse_yard",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "granary__warehouse_yard",
+      "name": "Original Granary Yard to Granary Rear Yard Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_street__granary": {
+      "a_id": "market_street",
+      "b_id": "granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "market_street__granary",
+      "name": "Town Market Street to Original Granary Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "market_street__south_inner": {
+      "a_id": "market_street",
+      "b_id": "south_inner",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "market_street__south_inner",
+      "name": "Town Market Street to South Gate Inner Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_granary": {
+      "a_id": "north_bank",
+      "b_id": "north_granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_bank__north_granary",
+      "name": "North Bank Wolf Camp to North Bank Camp Granary and Grain Guard Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_lane": {
+      "a_id": "north_bank",
+      "b_id": "north_lane",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_bank__north_lane",
+      "name": "North Bank Wolf Camp to North Camp Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_med_tent": {
+      "a_id": "north_bank",
+      "b_id": "north_med_tent",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_bank__north_med_tent",
+      "name": "North Bank Wolf Camp to North Bank Rear Medical Tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_bank__north_timber": {
+      "a_id": "north_bank",
+      "b_id": "north_timber",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_bank__north_timber",
+      "name": "North Bank Wolf Camp to North Bank Timber Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_boom__central_shallow": {
+      "a_id": "north_boom",
+      "b_id": "central_shallow",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_boom__central_shallow",
+      "name": "North Line Boom Work Post to Central Shallow Confluence",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_boom__north_landing": {
+      "a_id": "north_boom",
+      "b_id": "north_landing",
+      "description": "Passable when the north boom is not_set, broken, demolished, or its timber has returned to store; a blocked state forbids crossing, but the north boom work post is still reachable",
+      "form": "water",
+      "id": "north_boom__north_landing",
+      "name": "North Line Boom Work Post to North Line East Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gate__north_inner": {
+      "a_id": "north_gate",
+      "b_id": "north_inner",
+      "description": "The original defenders' scout and artisans may pass with a gate permit; other units require the north gate to have actually been breached; bypassing through the wall is not allowed",
+      "form": "gate",
+      "id": "north_gate__north_inner",
+      "name": "North Gate Passage to North Gate Inner Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_gate_outer__north_gate": {
+      "a_id": "north_gate_outer",
+      "b_id": "north_gate",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_gate_outer__north_gate",
+      "name": "North Gate Outside Position to North Gate Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_inner__market_street": {
+      "a_id": "north_inner",
+      "b_id": "market_street",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_inner__market_street",
+      "name": "North Gate Inner Lane to Town Market Street",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_inner__watchtower": {
+      "a_id": "north_inner",
+      "b_id": "watchtower",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_inner__watchtower",
+      "name": "North Gate Inner Lane to Watchtower Hall",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_landing__ferry_dock": {
+      "a_id": "north_landing",
+      "b_id": "ferry_dock",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_landing__ferry_dock",
+      "name": "North Line East Landing to Ford Landing Head",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_landing__north_gate_outer": {
+      "a_id": "north_landing",
+      "b_id": "north_gate_outer",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_landing__north_gate_outer",
+      "name": "North Line East Landing to North Gate Outside Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_lane__north_road": {
+      "a_id": "north_lane",
+      "b_id": "north_road",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_lane__north_road",
+      "name": "North Camp Lane to North Bank Beacon Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_lane__north_woodlot": {
+      "a_id": "north_lane",
+      "b_id": "north_woodlot",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_lane__north_woodlot",
+      "name": "North Camp Lane to North Bank Woodlot",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_launch__north_shallow": {
+      "a_id": "north_launch",
+      "b_id": "north_shallow",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_launch__north_shallow",
+      "name": "North Line Launch Bank to North Line Shallow Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_road__north_shore": {
+      "a_id": "north_road",
+      "b_id": "north_shore",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_road__north_shore",
+      "name": "North Bank Beacon Post to North Bank Riverside Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_shallow__ford_crossing": {
+      "a_id": "north_shallow",
+      "b_id": "ford_crossing",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_shallow__ford_crossing",
+      "name": "North Line Shallow Reach to Sole North-South Ford Crossing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_shallow__north_boom": {
+      "a_id": "north_shallow",
+      "b_id": "north_boom",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_shallow__north_boom",
+      "name": "North Line Shallow Reach to North Line Boom Work Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_shallow__river_islet": {
+      "a_id": "north_shallow",
+      "b_id": "river_islet",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_shallow__river_islet",
+      "name": "North Line Shallow Reach to Mid-River Islet",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "north_shore__north_launch": {
+      "a_id": "north_shore",
+      "b_id": "north_launch",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "north_shore__north_launch",
+      "name": "North Bank Riverside Road to North Line Launch Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "parley_tent__relief_granary": {
+      "a_id": "parley_tent",
+      "b_id": "relief_granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "parley_tent__relief_granary",
+      "name": "Parley Tent Ground to Reserve Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "riverside_market__burial_path": {
+      "a_id": "riverside_market",
+      "b_id": "burial_path",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "riverside_market__burial_path",
+      "name": "Riverside Market to Outer Burial Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_bank__south_granary": {
+      "a_id": "south_bank",
+      "b_id": "south_granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_bank__south_granary",
+      "name": "South Bank Kite Camp to South Bank Camp Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_bank__south_lane": {
+      "a_id": "south_bank",
+      "b_id": "south_lane",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_bank__south_lane",
+      "name": "South Bank Kite Camp to South Camp Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_bank__south_med_tent": {
+      "a_id": "south_bank",
+      "b_id": "south_med_tent",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_bank__south_med_tent",
+      "name": "South Bank Kite Camp to South Bank Rear Medical Tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_bank__south_timber": {
+      "a_id": "south_bank",
+      "b_id": "south_timber",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_bank__south_timber",
+      "name": "South Bank Kite Camp to South Bank Timber Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_boom__south_landing": {
+      "a_id": "south_boom",
+      "b_id": "south_landing",
+      "description": "Passable when the south boom is not_set, broken, demolished, or its timber has returned to store; a blocked state forbids crossing, but the south boom work post is still reachable",
+      "form": "water",
+      "id": "south_boom__south_landing",
+      "name": "South Line Boom Work Post to South Line East Landing",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_gate__south_inner": {
+      "a_id": "south_gate",
+      "b_id": "south_inner",
+      "description": "The original defenders' scout and artisans may pass with a gate permit; other units require the south gate to have actually been breached; bypassing through the wall is not allowed",
+      "form": "gate",
+      "id": "south_gate__south_inner",
+      "name": "South Gate Passage to South Gate Inner Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_gate_outer__burial_path": {
+      "a_id": "south_gate_outer",
+      "b_id": "burial_path",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_gate_outer__burial_path",
+      "name": "South Gate Outside Position to Outer Burial Path",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_gate_outer__south_gate": {
+      "a_id": "south_gate_outer",
+      "b_id": "south_gate",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_gate_outer__south_gate",
+      "name": "South Gate Outside Position to South Gate Passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_inner__warehouse_yard": {
+      "a_id": "south_inner",
+      "b_id": "warehouse_yard",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_inner__warehouse_yard",
+      "name": "South Gate Inner Lane to Granary Rear Yard Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_landing__dock_plank": {
+      "a_id": "south_landing",
+      "b_id": "dock_plank",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_landing__dock_plank",
+      "name": "South Line East Landing to Dock Plank Bridge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_landing__south_gate_outer": {
+      "a_id": "south_landing",
+      "b_id": "south_gate_outer",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_landing__south_gate_outer",
+      "name": "South Line East Landing to South Gate Outside Position",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_lane__south_pasture": {
+      "a_id": "south_lane",
+      "b_id": "south_pasture",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_lane__south_pasture",
+      "name": "South Camp Lane to South Camp Rear Pasture",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_lane__south_road": {
+      "a_id": "south_lane",
+      "b_id": "south_road",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_lane__south_road",
+      "name": "South Camp Lane to South Bank Beacon Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_launch__south_shallow": {
+      "a_id": "south_launch",
+      "b_id": "south_shallow",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_launch__south_shallow",
+      "name": "South Line Launch Bank to South Line Shallow Reach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_road__south_shore": {
+      "a_id": "south_road",
+      "b_id": "south_shore",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_road__south_shore",
+      "name": "South Bank Beacon Post to South Bank Riverside Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_shallow__south_boom": {
+      "a_id": "south_shallow",
+      "b_id": "south_boom",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_shallow__south_boom",
+      "name": "South Line Shallow Reach to South Line Boom Work Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_shore__south_launch": {
+      "a_id": "south_shore",
+      "b_id": "south_launch",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "south_shore__south_launch",
+      "name": "South Bank Riverside Road to South Line Launch Bank",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upstream_lane__north_granary": {
+      "a_id": "upstream_lane",
+      "b_id": "north_granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "upstream_lane__north_granary",
+      "name": "Upstream North Bank Trail to North Bank Camp Granary and Grain Guard Post",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upstream_lane__north_timber": {
+      "a_id": "upstream_lane",
+      "b_id": "north_timber",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "upstream_lane__north_timber",
+      "name": "Upstream North Bank Trail to North Bank Timber Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upstream_outer__upstream_reach": {
+      "a_id": "upstream_outer",
+      "b_id": "upstream_reach",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "upstream_outer__upstream_reach",
+      "name": "Upstream Bank Road Outer Edge to Upstream Assembly Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "upstream_reach__upstream_lane": {
+      "a_id": "upstream_reach",
+      "b_id": "upstream_lane",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "upstream_reach__upstream_lane",
+      "name": "Upstream Assembly Point to Upstream North Bank Trail",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "warehouse_yard__guard_barracks": {
+      "a_id": "warehouse_yard",
+      "b_id": "guard_barracks",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "warehouse_yard__guard_barracks",
+      "name": "Granary Rear Yard Road to Guard Barracks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "warehouse_yard__relief_granary": {
+      "a_id": "warehouse_yard",
+      "b_id": "relief_granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "warehouse_yard__relief_granary",
+      "name": "Granary Rear Yard Road to Reserve Granary",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "watchtower__granary": {
+      "a_id": "watchtower",
+      "b_id": "granary",
+      "description": "Ordinary walking or physical transport passage; crosses only one adjacent edge at a time",
+      "form": "road",
+      "id": "watchtower__granary",
+      "name": "Watchtower Hall to Original Granary Yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "grey_river_graph",
+  "type": "graph_connections"
+}

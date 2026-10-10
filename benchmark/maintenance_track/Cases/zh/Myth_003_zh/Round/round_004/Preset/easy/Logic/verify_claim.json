@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "verify_claim",
+  "name": "用外证核验已有说法",
+  "description": "针对一个已记录说法，用明确材料核验支持或否定；只保存核验认识，不改写原说法",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "核验者"
+    },
+    "subject": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原说法的人员或载体"
+    },
+    "sources": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "核验所用独立来源"
+    },
+    "verification": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "支持或否定及证据范围"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$subject",
+    "path": "state.verification",
+    "value": "$verification"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Li/caliper.json",
+  "description": "可给出刀尖位置读数的量仪类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "gauge_instrument",
+  "kind": "item",
+  "name": "对刀量仪",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "reading": {
+      "description": "最近一次留存读数",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "mounted": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "mounted 的实际世界状态"
+    }
+  },
+  "type": "item_type"
+}

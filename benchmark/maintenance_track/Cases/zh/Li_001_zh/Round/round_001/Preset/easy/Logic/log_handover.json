@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把现场移交与看守交接写入警情册；单项写入 state.content",
+  "id": "log_handover",
+  "kind": "logic",
+  "name": "登记现场移交",
+  "trigger_inputs": {
+    "book": {
+      "description": "触发时提供的 book",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

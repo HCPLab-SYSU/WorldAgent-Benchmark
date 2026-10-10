@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Ferry Schedule Original Book; the fixed source text is preserved, and new investigation and business entries are appended to entry without overwriting source_text",
+  "holder": {
+    "id": "berth_row",
+    "kind": "second_level_graph"
+  },
+  "id": "ferry_original",
+  "item_type_id": "paper",
+  "kind": "item",
+  "name": "Ferry Schedule Original Book",
+  "properties": {
+    "name": "Ferry Schedule Original Book",
+    "source_text": "At the midnight hour of the tide night, the night ferry berthed once."
+  },
+  "state": {
+    "approved": false,
+    "archived": false,
+    "count": null,
+    "displayed": false,
+    "elapsed_steps": null,
+    "entry": null,
+    "signed": false,
+    "stamped": false
+  },
+  "type": "item_instance"
+}

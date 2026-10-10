@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "description": "Dead end behind the inspection table; no door outside the car",
+  "id": "baggage_racks",
+  "kind": "graph",
+  "name": "Baggage sealed rack",
+  "parent_id": "train",
+  "q": 15,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

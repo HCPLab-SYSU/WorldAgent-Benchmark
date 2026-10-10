@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "总部以东、码头以南的公共服务街区。",
+  "id": "lg_civic_east",
+  "kind": "graph",
+  "name": "东部公共服务街坊",
+  "parent_id": "lungmen",
+  "q": 2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

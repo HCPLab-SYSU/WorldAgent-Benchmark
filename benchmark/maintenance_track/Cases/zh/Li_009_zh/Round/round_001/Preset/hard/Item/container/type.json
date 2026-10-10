@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "container",
+  "name": "证物匣与档案柜",
+  "description": "证物匣与档案柜",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "封闭保管状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  }
+}

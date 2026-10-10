@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Sang Ning and Cheng Shuang's starting point; sealed_access is the only sealed door of the original compartment ahead, and the door seal is reachable from this side; the check-light repeater brightens and darkens in sync with the vestibule, and standing here does not mean entering the room",
+  "id": "compartment",
+  "kind": "graph",
+  "name": "Before the compartment door",
+  "parent_id": "train",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "check_signal_repeater"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

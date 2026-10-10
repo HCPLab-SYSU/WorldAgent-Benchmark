@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "common room; the physical object is located in this cell",
+  "id": "common_room",
+  "kind": "graph",
+  "name": "common room",
+  "parent_id": "storm_inn",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "hall",
+  "type": "second_level_graph_meta"
+}

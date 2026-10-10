@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "crane_lane",
+  "parent_id": "machine_shop",
+  "name": "天车道",
+  "description": "主车间中央搬运跨间",
+  "q": 2,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

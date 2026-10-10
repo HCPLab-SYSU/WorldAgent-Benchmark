@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "quota thunder stones kept in the advanced vault",
+  "holder": {
+    "id": "advanced_vault",
+    "kind": "second_level_graph"
+  },
+  "id": "thunder_stone_stock",
+  "item_type_id": "crystal",
+  "kind": "item",
+  "name": "Thunder Stone Stock",
+  "properties": {
+    "name": "Thunder Stone Stock"
+  },
+  "state": {
+    "amount": 1,
+    "washed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "consume one stick of spirit incense per completed heavenly cycle; implements only this single-path write and does not replace arrival or other stages",
+  "id": "burn_one_incense",
+  "kind": "logic",
+  "name": "consume one stick of spirit incense per completed heavenly cycle",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

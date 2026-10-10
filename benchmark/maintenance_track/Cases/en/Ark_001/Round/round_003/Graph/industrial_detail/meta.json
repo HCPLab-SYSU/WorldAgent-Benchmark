@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Detailed breakdown of the Industrial Zone engine maintenance space: maintenance workshop, tool storage, inspection corridor, three generator units, backup power, power distribution and cooling facilities, control zone, and the heat exhaust tower's outer perimeter revealed turn by turn.",
+  "id": "industrial_detail",
+  "kind": "graph",
+  "name": "Industrial Zone Engine Maintenance Space",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "heat_tower",
+    "heat_tower_service",
+    "heat_tower_frame",
+    "heat_tower_platform"
+  ],
+  "type": "first_level_graph_meta"
+}

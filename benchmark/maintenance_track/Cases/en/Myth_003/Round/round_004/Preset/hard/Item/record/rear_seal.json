@@ -1,0 +1,27 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "The original seal affixed at 17:00 and not replaced, fixed on the duty side of the inner room rear door inner_rear_sealed; it cannot be taken off and carried away while still being called an intact original seal; it can be inspected in place in the duty archive room without opening the door into inner_archive. The north side of the inner room, wall_r, is a non-openable fixed glass window.",
+  "holder": {
+    "id": "duty",
+    "kind": "second_level_graph"
+  },
+  "id": "rear_seal",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Rear door tamper-evident seal",
+  "properties": {},
+  "state": {
+    "comparison": null,
+    "compartment": null,
+    "completed": false,
+    "copy_text": null,
+    "finding": null,
+    "identity": "Rear door original seal",
+    "inference": null,
+    "playing": false,
+    "sealed": true,
+    "timeline": null,
+    "verification": null
+  },
+  "type": "item_instance"
+}

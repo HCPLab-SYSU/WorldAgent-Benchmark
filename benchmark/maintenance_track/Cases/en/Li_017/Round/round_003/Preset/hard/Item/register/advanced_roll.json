@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "advanced roll with its seal box; the same object described in the author's per-round GT",
+  "holder": {
+    "id": "judging_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "advanced_roll",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "Advanced Roll and Seal Box",
+  "properties": {
+    "category": "containerized advanced roll",
+    "name": "Advanced Roll and Seal Box"
+  },
+  "state": {
+    "archived": false,
+    "content": "unregistered",
+    "decision": "pending",
+    "review": "pending",
+    "sealed": false,
+    "self_check": "pending"
+  },
+  "type": "item_instance"
+}

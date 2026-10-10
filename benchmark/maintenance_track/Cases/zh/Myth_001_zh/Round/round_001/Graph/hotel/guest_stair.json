@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "guest_stair",
+  "parent_id": "hotel",
+  "name": "客房楼梯前厅",
+  "description": "可以停留的梯前空间，上层客房尚未开放",
+  "q": -1,
+  "r": -1,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

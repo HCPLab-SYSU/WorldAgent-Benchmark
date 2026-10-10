@@ -1,0 +1,17 @@
+{
+  "asset_path": null,
+  "description": "The explosion scatters the crowd in panic at the plaza morning market, changing the location's crowd state to panic.",
+  "id": "crowd_panic",
+  "kind": "logic",
+  "name": "Plaza crowd flees in panic",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "central_square",
+    "target_kind": "second_level_graph",
+    "value": [
+      "panicking_crowd"
+    ]
+  }
+}

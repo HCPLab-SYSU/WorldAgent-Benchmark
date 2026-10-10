@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Enter the boardwalk from the waiting shelter along dry shore",
+  "id": "coast_path",
+  "kind": "graph",
+  "name": "High-Boardwalk Entrance",
+  "parent_id": "harbor",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

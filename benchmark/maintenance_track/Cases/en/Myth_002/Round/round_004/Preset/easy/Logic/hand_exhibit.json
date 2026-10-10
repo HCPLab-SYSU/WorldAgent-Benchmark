@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Hand one independent exhibit the person holds to a recipient at the same location face to face, changing only the exhibit's holder; does not take from a container or identify it.",
+  "id": "hand_exhibit",
+  "kind": "logic",
+  "name": "Hand over an exhibit in person",
+  "trigger_inputs": {
+    "actor": {
+      "description": "current holder",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "exhibit": {
+      "description": "the same exhibit",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "on-site recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$exhibit",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

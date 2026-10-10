@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#ACB9BA",
+  "priority": 55,
+  "state_overlays": [
+    {
+      "field": "consumed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/consumed.svg"
+    },
+    {
+      "field": "consumed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/ready.svg"
+    }
+  ]
+}

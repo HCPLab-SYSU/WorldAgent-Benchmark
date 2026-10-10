@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "后山灵脉洞的洞口，可开可闭",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "spirit_mine_mouth"
+  },
+  "id": "mine_gate",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "灵脉洞口",
+  "properties": {
+    "name": "灵脉洞口"
+  },
+  "state": {
+    "phase": "封闭",
+    "water_light": false,
+    "wood_light": false
+  },
+  "type": "item_instance"
+}

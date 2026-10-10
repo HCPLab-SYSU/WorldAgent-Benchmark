@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_rubble",
+  "parent_id": "relay_yard",
+  "name": "东南墙墟",
+  "description": "场地东南边缘不可通行的墙体残段",
+  "q": 6,
+  "r": 4,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

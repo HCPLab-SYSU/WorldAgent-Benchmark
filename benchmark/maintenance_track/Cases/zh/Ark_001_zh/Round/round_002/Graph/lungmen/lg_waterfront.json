@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "沿码头水边的堤顶道路，不表示渡水通路。",
+  "id": "lg_waterfront",
+  "kind": "graph",
+  "name": "东岸堤顶道路",
+  "parent_id": "lungmen",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "injured entity type in case Li_001",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "injured",
+  "kind": "item",
+  "name": "injured",
+  "properties": {
+    "injury": {
+      "description": "Injury",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "condition": {
+      "description": "Condition",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

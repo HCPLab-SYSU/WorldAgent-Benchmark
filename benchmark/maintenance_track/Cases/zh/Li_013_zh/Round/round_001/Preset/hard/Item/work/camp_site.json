@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "camp_site",
+  "item_type_id": "work",
+  "name": "前进营地设施",
+  "description": "前进营地设施；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "前进营地设施"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "forward_camp"
+  },
+  "asset_path": "Assets/objects/Li/tent.json"
+}

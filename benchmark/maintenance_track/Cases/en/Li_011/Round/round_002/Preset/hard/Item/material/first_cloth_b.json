@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "First-batch Group B thirty grey bolts",
+  "holder": {
+    "id": "loom_bay_b",
+    "kind": "second_level_graph"
+  },
+  "id": "first_cloth_b",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "First-batch Group B thirty grey bolts",
+  "properties": {
+    "category": "material",
+    "name": "First-batch Group B thirty grey bolts",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Undetermined"
+  },
+  "type": "item_instance"
+}

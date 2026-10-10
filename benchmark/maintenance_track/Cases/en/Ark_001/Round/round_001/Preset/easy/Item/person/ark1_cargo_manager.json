@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "The manager who entered the office to call the hotline",
+  "holder": {
+    "id": "west_ticket",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_cargo_manager",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Freight yard manager",
+  "properties": {
+    "name": "Freight yard manager",
+    "role": "The manager who entered the office to call the hotline"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

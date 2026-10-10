@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "gate_cabinet",
+  "item_type_id": "cabinet",
+  "name": "Quarantine Cabinet",
+  "description": "Existing cabinet at the quarantine gate, currently empty",
+  "properties": {
+    "service": "quarantine gate refrigeration"
+  },
+  "state": {},
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "quarantine"
+  },
+  "asset_path": "Assets/objects/Ark/crate.json"
+}

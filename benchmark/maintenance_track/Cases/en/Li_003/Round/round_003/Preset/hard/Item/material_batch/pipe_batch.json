@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "twelve-rod pipe-roof requisition batch; independent identity and actual state",
+  "holder": {
+    "id": "pipe_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "pipe_batch",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "twelve-rod pipe-roof requisition batch",
+  "properties": {
+    "category": "twelve-rod pipe-roof requisition batch",
+    "name": "twelve-rod pipe-roof requisition batch"
+  },
+  "state": {
+    "remaining": 0,
+    "unit": "rod"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,107 @@
+{
+  "connections": {
+    "cell_p2_p0__waterworks": {
+      "a_id": "cell_p2_p0",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p0__waterworks",
+      "name": "堤路(2,0)至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p2_p1__laboratory": {
+      "a_id": "cell_p2_p1",
+      "b_id": "laboratory",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p1__laboratory",
+      "name": "堤路(2,1)至检验室",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p2_p1__waterworks": {
+      "a_id": "cell_p2_p1",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p1__waterworks",
+      "name": "堤路(2,1)至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p2_p2__laboratory": {
+      "a_id": "cell_p2_p2",
+      "b_id": "laboratory",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p2_p2__laboratory",
+      "name": "荒地(2,2)至检验室",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p3_m1__waterworks": {
+      "a_id": "cell_p3_m1",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p3_m1__waterworks",
+      "name": "堤路(3,-1)至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p4_m1__market": {
+      "a_id": "cell_p4_m1",
+      "b_id": "market",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p4_m1__market",
+      "name": "荒地(4,-1)至集市",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "cell_p4_m1__waterworks": {
+      "a_id": "cell_p4_m1",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "cell_p4_m1__waterworks",
+      "name": "荒地(4,-1)至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "laboratory__market": {
+      "a_id": "laboratory",
+      "b_id": "market",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "laboratory__market",
+      "name": "检验室至集市",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "laboratory__waterworks": {
+      "a_id": "laboratory",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "laboratory__waterworks",
+      "name": "检验室至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    },
+    "market__waterworks": {
+      "a_id": "market",
+      "b_id": "waterworks",
+      "description": "相邻地块之间的道路",
+      "form": "road",
+      "id": "market__waterworks",
+      "name": "集市至净水站",
+      "state": {"enterable": true, "visible": true},
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "copper_valley_graph",
+  "type": "graph_connections"
+}

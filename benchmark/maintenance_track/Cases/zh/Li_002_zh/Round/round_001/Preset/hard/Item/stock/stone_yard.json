@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "石料集中堆存的料场（存量 60 方）",
+  "holder": {
+    "id": "stone_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_yard",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "石料场",
+  "properties": {
+    "category": "石料",
+    "name": "石料场"
+  },
+  "state": {
+    "quantity": 60,
+    "unit": "方"
+  },
+  "type": "item_instance"
+}

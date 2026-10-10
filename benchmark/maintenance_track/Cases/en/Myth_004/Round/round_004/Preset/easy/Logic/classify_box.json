@@ -1,0 +1,46 @@
+{
+  "asset_path": null,
+  "description": "Intersect the two actual reports for the same brass-clasp box with the certificate and write the unique recipe together with the reasons for the intersection of the two conditions as a complete identification; it does not change the box contents or fabricate the original observations or reports",
+  "id": "classify_box",
+  "kind": "logic",
+  "name": "Identify the recipe by intersecting the two conditions",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual reasoner",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The fixed brass-clasp box to be identified",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "certificate": {
+      "description": "Manufacturer classification certificate",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "colour_report": {
+      "description": "The existing cold-light report",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "identification": {
+      "description": "The complete identification record to write, including the brass-clasp identity, the two measured conditions, the candidate intersection and the unique recipe; it must not fill in only the recipe name or omit this box's reasons by an elimination method",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "pattern_report": {
+      "description": "The existing transmission report",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.known_kind",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": "$identification"
+  }
+}

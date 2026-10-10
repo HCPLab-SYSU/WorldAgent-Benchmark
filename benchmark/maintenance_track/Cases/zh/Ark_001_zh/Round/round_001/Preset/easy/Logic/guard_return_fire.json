@@ -1,0 +1,16 @@
+{
+  "description": "北门军警依托检查站掩体向冲击方向还击，记录本次开火行为。",
+  "id": "guard_return_fire",
+  "kind": "logic",
+  "name": "北门军警依托掩体还击",
+  "trigger_inputs": {
+    "cop": {
+      "description": "触发的军警",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

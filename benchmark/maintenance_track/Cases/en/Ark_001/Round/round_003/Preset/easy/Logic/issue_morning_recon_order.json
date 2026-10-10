@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "After conveying the directional judgment at the morning meeting, the Doctor required the medical team, student team, and engineering team to survey the terrain around the engine maintenance area during the day, in preparation for a possible operation; convey the judgment without substituting for it, and do not claim the survey is already complete; record the actual order.",
+  "id": "issue_morning_recon_order",
+  "kind": "logic",
+  "name": "Terrain survey order issued at the morning meeting",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "The Doctor presiding over the morning meeting",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engineer": {
+      "description": "Engineering team",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medical": {
+      "description": "Medical team",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "student": {
+      "description": "Student team",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "morning_order",
+    "target_kind": "item",
+    "value": "All three teams have received the morning meeting order: complete the terrain survey around the engine maintenance area during the day, in preparation for a possible operation"
+  }
+}

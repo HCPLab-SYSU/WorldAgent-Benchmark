@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "south slope; a real cell in this bounded region",
+  "id": "south_slope",
+  "kind": "graph",
+  "name": "south slope",
+  "parent_id": "base_valley",
+  "q": 4,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

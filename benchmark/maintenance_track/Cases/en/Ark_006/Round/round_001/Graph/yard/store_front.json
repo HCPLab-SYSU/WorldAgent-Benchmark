@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "personnel and hand-carried supplies split here; not for consist travel",
+  "id": "store_front",
+  "kind": "graph",
+  "name": "Warehouse Forecourt",
+  "parent_id": "yard",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

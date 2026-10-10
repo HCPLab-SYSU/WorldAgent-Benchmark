@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#C3D8D7",
+  "priority": 73,
+  "state_overlays": [
+    {
+      "field": "content",
+      "equals": "未填写",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    },
+    {
+      "field": "content",
+      "equals": "not filled",
+      "icon": "Assets/icons/Ark/waiting.svg"
+    }
+  ]
+}

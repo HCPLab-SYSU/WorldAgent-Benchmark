@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ledger_transcript",
+  "item_type_id": "paper",
+  "name": "出入册誊本纸",
+  "description": "出入册誊本纸；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "出入册誊本纸"
+  },
+  "state": {
+    "content": "未填写",
+    "filed": false,
+    "sealed": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "gatekeeper"
+  },
+  "asset_path": "Assets/objects/Li/document.json"
+}

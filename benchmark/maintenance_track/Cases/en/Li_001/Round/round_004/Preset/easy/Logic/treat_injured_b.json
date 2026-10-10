@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Medic B begins burn dressing for the rescued injured at the aid point",
+  "id": "treat_injured_b",
+  "kind": "logic",
+  "name": "Begin burn dressing",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "injured": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.condition",
+    "target_id": "$injured",
+    "target_kind": "item",
+    "value": "bandaging"
+  }
+}

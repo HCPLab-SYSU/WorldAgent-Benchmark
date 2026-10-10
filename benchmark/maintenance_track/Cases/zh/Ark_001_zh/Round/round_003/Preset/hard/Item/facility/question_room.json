@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "结构可用不代表已执行设立、损毁、启用或警戒行动",
+  "holder": {
+    "id": "outpost2_question_room",
+    "kind": "second_level_graph"
+  },
+  "id": "question_room",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "哨所询问室",
+  "properties": {
+    "name": "哨所询问室",
+    "purpose": "单独询问司机的房间"
+  },
+  "state": {
+    "operational": true,
+    "status": "idle"
+  },
+  "type": "item_instance"
+}

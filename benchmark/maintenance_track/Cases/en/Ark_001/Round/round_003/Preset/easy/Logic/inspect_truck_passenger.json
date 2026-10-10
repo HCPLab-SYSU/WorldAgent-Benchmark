@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The sentry checks each passenger in this round of freight cars, confirming they have no registration documents; do not treat the seizure as an official detention or as completing infectious disease testing",
+  "id": "inspect_truck_passenger",
+  "kind": "logic",
+  "name": "Seized unregistered truck passengers",
+  "trigger_inputs": {
+    "patient": {
+      "description": "Passengers of this convoy in the truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "Sentry inspecting the truck",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "Unregistered passenger seized, pending recheck"
+  }
+}

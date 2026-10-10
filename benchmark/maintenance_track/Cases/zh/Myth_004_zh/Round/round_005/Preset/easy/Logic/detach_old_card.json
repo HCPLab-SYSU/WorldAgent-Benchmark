@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "detach_old_card",
+  "name": "取下旧插卡",
+  "description": "从一只盒的外插槽取下一张原卡，使拆卡者持有；只取卡，不改字、开样本盒或收存到证据夹",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "拆卡者"
+    },
+    "box": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原卡所插的盒"
+    },
+    "card": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被取下的原卡"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$card",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$actor"
+    }
+  }
+}

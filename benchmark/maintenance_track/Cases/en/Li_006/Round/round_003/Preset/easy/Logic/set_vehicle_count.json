@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Update only a wagon group's actual usable count; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "set_vehicle_count",
+  "kind": "logic",
+  "name": "Update only a wagon group's actual usable count",
+  "trigger_inputs": {
+    "target": {
+      "description": "the single target",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the new value of this single field",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.count",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

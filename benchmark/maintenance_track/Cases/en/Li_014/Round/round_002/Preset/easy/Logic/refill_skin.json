@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Actual increase of water drawn into the skin; writes only this path and does not replace arrival or other phases",
+  "id": "refill_skin",
+  "kind": "logic",
+  "name": "Actual increase of water drawn into the skin",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual direct result's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stock",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

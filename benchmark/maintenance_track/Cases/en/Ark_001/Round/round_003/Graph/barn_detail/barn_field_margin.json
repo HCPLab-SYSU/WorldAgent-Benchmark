@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "Fieldside outside the barn, not to be conflated with the farm station main house grounds.",
+  "id": "barn_field_margin",
+  "kind": "graph",
+  "name": "West fieldside of the barn",
+  "parent_id": "barn_detail",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

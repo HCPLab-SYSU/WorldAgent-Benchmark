@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Passage outside the storage area leading to the nursery service corridor",
+  "id": "clean_south",
+  "kind": "graph",
+  "name": "Nursery South Corridor",
+  "parent_id": "cultivation",
+  "q": 3,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

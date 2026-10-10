@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "the person actually breaks through to Layer Two; implements only this single-path write and does not replace arrival or other stages",
+  "id": "breakthrough_layer_two",
+  "kind": "logic",
+  "name": "the person actually breaks through to Layer Two",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.realm",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": 2
+  }
+}

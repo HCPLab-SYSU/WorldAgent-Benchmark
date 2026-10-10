@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wharf_approach",
+  "parent_id": "dye_yard",
+  "name": "沿河货路",
+  "description": "东货门外到码头的实际货运路段",
+  "q": 4,
+  "r": 0,
+  "terrain": "town",
+  "tags": [
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

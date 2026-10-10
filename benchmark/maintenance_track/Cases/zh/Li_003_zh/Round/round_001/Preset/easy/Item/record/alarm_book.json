@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "alarm_book",
+  "item_type_id": "record",
+  "name": "塌方报警登记册",
+  "description": "塌方报警登记册；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/document.json",
+  "holder": null,
+  "properties": {
+    "name": "塌方报警登记册",
+    "category": "塌方报警登记册"
+  },
+  "state": {
+    "content": "未报警"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "storage point for coupling pins and medical supplies, connecting to the ground work road after leaving the depot",
+  "id": "store",
+  "kind": "graph",
+  "name": "Warehouse",
+  "parent_id": "yard",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

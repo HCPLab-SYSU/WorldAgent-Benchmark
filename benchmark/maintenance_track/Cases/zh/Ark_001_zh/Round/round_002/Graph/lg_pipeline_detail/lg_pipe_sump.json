@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "检修走道旁的集水坑沿，不作为可涉水通路。",
+  "id": "lg_pipe_sump",
+  "kind": "graph",
+  "name": "管道集水坑沿",
+  "parent_id": "lg_pipeline_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "Current viewing point for the original reel viewer and the salon's continuous original film; the shared signal is visible in the same room; this table is not the film's historical camera position and is not a car-to-car passage",
+  "id": "dispatch_projection",
+  "kind": "graph",
+  "name": "Dispatch projection table",
+  "parent_id": "train",
+  "q": -16,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "projection_signal"
+  ],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

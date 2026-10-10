@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The actor archives the existing original sealed order, changing only the archive flag; it keeps the body, seal, send record and the link to the existing valid receipt, and does not replace archiving with resending or a new order.",
+  "id": "archive_order",
+  "kind": "logic",
+  "name": "Archive Original Sealed Order",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "receipt": {
+      "description": "The original valid receipt already verified against the original sealed order; it is not remade or re-verified at archiving",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.archived",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

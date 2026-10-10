@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Give one statement or conduct one interview exchange on site; an independent atomic action that does not simultaneously complete movement, verification, recording, or other actions",
+  "id": "speak",
+  "kind": "logic",
+  "name": "Give one statement or conduct one interview exchange on site",
+  "trigger_inputs": {
+    "listener": {
+      "description": "Same-location listener",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "Speaker",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "statement": {
+      "description": "The specific spoken content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

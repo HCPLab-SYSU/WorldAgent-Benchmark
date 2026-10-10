@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The Doctor instructed that if symptoms continue to worsen, establishing a temporary isolation area should be considered; this instruction does not claim the symptoms have worsened or that the facility has been built; actually write this content into the record.",
+  "id": "advise_conditional_isolation",
+  "kind": "logic",
+  "name": "propose a contingency plan for isolation area conditions",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "the Doctor who proposed the contingency plan",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "isolation_advice",
+    "target_kind": "item",
+    "value": "if symptoms continue to worsen, establishing a temporary isolation area should be considered"
+  }
+}

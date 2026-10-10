@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "link_dispatch_crew",
+  "parent_id": "train",
+  "name": "调度乘务连接台",
+  "description": "两节车厢间的封闭风挡通路",
+  "q": -13,
+  "r": 0,
+  "terrain": "platform",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/platform.json"
+}

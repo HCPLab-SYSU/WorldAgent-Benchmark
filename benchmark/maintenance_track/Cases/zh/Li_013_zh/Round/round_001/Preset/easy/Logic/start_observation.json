@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_observation",
+  "name": "在气象哨开始连续观测",
+  "description": "在气象哨开始连续观测；一次触发仅完成所述原子行为，其他阶段须另行触发",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "气象观察组"
+    },
+    "place": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "气象哨地块"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

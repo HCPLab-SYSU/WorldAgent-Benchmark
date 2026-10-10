@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Issue an invitation or notice face to face to a specific character in the same cell; this action performs only the single described step and does not automatically add prerequisites, movement, other states, or follow-up registration",
+  "id": "invite",
+  "kind": "logic",
+  "name": "Issue an invitation or notice face to face to a specific character in the same cell",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual acting character",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "The content conveyed face to face in this action",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "recipient": {
+      "description": "The character actually present to receive",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

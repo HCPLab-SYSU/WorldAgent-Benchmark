@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "personnel entrance where the inspection walkway connects into the wind-shelter area",
+  "id": "entry_walk",
+  "kind": "graph",
+  "name": "Wind-Shelter Receiving Gate",
+  "parent_id": "refuge",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

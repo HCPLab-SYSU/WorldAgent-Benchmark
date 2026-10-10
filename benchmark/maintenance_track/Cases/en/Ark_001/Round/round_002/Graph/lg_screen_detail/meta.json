@@ -1,0 +1,24 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Detail the overall screening point: waiting and registration, screening corridor, sampling and medical area, isolation observation and routine observation spaces, plus the old warehouse isolation area activated later; different patient destinations remain separate.",
+  "id": "lg_screen_detail",
+  "kind": "graph",
+  "name": "Lungmen screening point details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_screen_entry",
+    "lg_screening_lane",
+    "lg_observation_room",
+    "lg_isolation_room",
+    "lg_screen_registration",
+    "lg_screen_queue",
+    "lg_screen_medical_store",
+    "lg_screen_staff_access",
+    "lg_screen_sampling",
+    "lg_screen_wash",
+    "lg_observation_corridor",
+    "lg_observation_court"
+  ],
+  "type": "first_level_graph_meta"
+}

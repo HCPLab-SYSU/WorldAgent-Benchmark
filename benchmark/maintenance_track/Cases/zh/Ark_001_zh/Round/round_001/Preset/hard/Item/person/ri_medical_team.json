@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "携便携血库与急救物资抵达医院后门的医疗组",
+  "holder": {
+    "id": "assembly_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "ri_medical_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "罗德岛医疗组",
+  "properties": {
+    "name": "罗德岛医疗组",
+    "role": "医疗干员"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

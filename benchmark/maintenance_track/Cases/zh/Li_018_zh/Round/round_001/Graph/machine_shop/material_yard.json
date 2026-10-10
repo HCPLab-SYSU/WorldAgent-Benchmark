@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "material_yard",
+  "parent_id": "machine_shop",
+  "name": "料区",
+  "description": "西侧原料库存与退料点",
+  "q": -1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

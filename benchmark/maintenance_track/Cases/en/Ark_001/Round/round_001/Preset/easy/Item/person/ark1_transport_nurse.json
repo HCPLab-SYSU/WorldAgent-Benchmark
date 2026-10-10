@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "nurse pushing the bed through the corridor, separated from the head nurse",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_transport_nurse",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Stretcher transport nurse",
+  "properties": {
+    "name": "Stretcher transport nurse",
+    "role": "nurse pushing the bed through the corridor, separated from the head nurse"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "start_second_water",
+  "name": "启动人力供水",
+  "description": "增援队伍启动已接管的人力取水线，开始稳定供水",
+  "asset_path": null,
+  "trigger_inputs": {
+    "pump": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$pump",
+    "path": "state.status",
+    "value": "供水中"
+  }
+}

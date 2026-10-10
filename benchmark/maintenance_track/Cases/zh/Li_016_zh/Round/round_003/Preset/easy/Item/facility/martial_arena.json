@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "martial_arena",
+  "item_type_id": "facility",
+  "name": "演武场",
+  "description": "演武场；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "演武场"
+  },
+  "state": {
+    "phase": "uncleared",
+    "water_light": false,
+    "wood_light": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "martial_ground"
+  }
+}

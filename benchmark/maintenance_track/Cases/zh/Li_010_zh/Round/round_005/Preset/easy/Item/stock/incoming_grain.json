@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "年终商队新粮，数量和位置独立于其他批次",
+  "holder": {
+    "kind": "item",
+    "id": "caravan"
+  },
+  "id": "incoming_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "年终商队新粮",
+  "properties": {
+    "name": "年终商队新粮"
+  },
+  "state": {
+    "amount": 8
+  },
+  "type": "item_instance"
+}

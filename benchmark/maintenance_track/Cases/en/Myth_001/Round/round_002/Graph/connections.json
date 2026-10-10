@@ -1,0 +1,85 @@
+{
+  "connections": {
+    "corridor_lab_entry": {
+      "a_id": "corridor",
+      "b_id": "lab_entry",
+      "description": "enter the newly opened wing from the existing corridor",
+      "form": "door",
+      "id": "corridor_lab_entry",
+      "name": "examination-wing door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_materials": {
+      "a_id": "lab_entry",
+      "b_id": "materials",
+      "description": "an auxiliary functional passage within the wing",
+      "form": "door",
+      "id": "entry_materials",
+      "name": "consumables-room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "entry_preparation": {
+      "a_id": "lab_entry",
+      "b_id": "preparation",
+      "description": "the first inner segment taking the original to examination",
+      "form": "road",
+      "id": "entry_preparation",
+      "name": "preparation-room passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lab_washing": {
+      "a_id": "lab",
+      "b_id": "washing",
+      "description": "the examination bench leads to the washing side bench",
+      "form": "door",
+      "id": "lab_washing",
+      "name": "examination south door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "preparation_lab": {
+      "a_id": "preparation",
+      "b_id": "lab",
+      "description": "preparation room to examination bench",
+      "form": "door",
+      "id": "preparation_lab",
+      "name": "examination north door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "washing_entry": {
+      "a_id": "washing",
+      "b_id": "lab_entry",
+      "description": "the original item may travel this alternative segment under escort by the custodian",
+      "form": "road",
+      "id": "washing_entry",
+      "name": "cleaning gallery",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "thirteenth_chime",
+  "type": "graph_connections"
+}

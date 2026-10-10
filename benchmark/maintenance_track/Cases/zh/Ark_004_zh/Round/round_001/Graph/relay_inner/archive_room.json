@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_room",
+  "parent_id": "relay_inner",
+  "name": "档案室",
+  "description": "档案走廊末端保存原始密件的房间",
+  "q": 4,
+  "r": 2,
+  "terrain": "interior",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

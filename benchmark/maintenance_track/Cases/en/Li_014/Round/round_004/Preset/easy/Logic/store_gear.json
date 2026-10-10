@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Riding gear is truly unloaded into the storehouse in the same cell; writes only this path and does not replace arrival or other phases",
+  "id": "store_gear",
+  "kind": "logic",
+  "name": "Riding gear is truly unloaded into the storehouse in the same cell",
+  "trigger_inputs": {
+    "destination": {
+      "description": "destination's real state or fixed property",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

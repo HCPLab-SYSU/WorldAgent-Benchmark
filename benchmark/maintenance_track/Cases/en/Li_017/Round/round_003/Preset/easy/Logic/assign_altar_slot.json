@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Assign one rune to the east/west/center formation corner; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "assign_altar_slot",
+  "kind": "logic",
+  "name": "Assign one rune to the east/west/center formation corner",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.slot",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

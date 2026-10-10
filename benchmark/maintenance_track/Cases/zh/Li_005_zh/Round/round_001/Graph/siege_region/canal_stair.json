@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "canal_stair",
+  "parent_id": "siege_region",
+  "name": "内城渠岸阶",
+  "description": "内城渠岸阶；有限地图中的实际地块",
+  "q": 2,
+  "r": 3,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

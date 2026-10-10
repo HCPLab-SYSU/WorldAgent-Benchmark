@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Mark each segment of a person's actually obtained statements as still pending independent external-evidence verification, without changing the original words or pretending external evidence has supported or refuted them.",
+  "id": "mark_pending",
+  "kind": "logic",
+  "name": "Mark each statement entry as pending verification",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The annotator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "annotation": {
+      "description": "Pending-verification annotation and the paragraphs it applies to",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "speaker": {
+      "description": "The party whose statement already exists",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.verification",
+    "target_id": "$speaker",
+    "target_kind": "item",
+    "value": "$annotation"
+  }
+}

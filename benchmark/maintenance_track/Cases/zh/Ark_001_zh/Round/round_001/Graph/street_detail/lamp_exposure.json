@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "母女蜷缩的路灯下位置，邻接避险巷和钟楼门厅。",
+  "id": "lamp_exposure",
+  "kind": "graph",
+  "name": "钟楼下路灯暴露区",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

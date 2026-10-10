@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Third-batch twenty delivery bolts",
+  "holder": {
+    "id": "dry_rack_row",
+    "kind": "second_level_graph"
+  },
+  "id": "delivery_three",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Third-batch twenty delivery bolts",
+  "properties": {
+    "category": "material",
+    "name": "Third-batch twenty delivery bolts",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Dry dyed cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Conforming"
+  },
+  "type": "item_instance"
+}

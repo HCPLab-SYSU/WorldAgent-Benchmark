@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "one may stop before the closed outer door, but there is no opening to the street outside",
+  "id": "south_gate",
+  "kind": "graph",
+  "name": "apron before the south gate",
+  "parent_id": "garden",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

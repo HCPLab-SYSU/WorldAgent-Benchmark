@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "slide_obstacle",
+  "item_type_id": "fixture",
+  "name": "塌方障碍",
+  "description": "塌方障碍；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "塌方障碍"
+  },
+  "state": {
+    "phase": "blocked"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "slide_wash"
+  }
+}

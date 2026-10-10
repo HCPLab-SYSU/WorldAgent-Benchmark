@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "isolation_barrier",
+  "item_type_id": "ward",
+  "name": "隔离结界",
+  "description": "隔离结界；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "隔离结界"
+  },
+  "state": {
+    "status": "down"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seal_room"
+  }
+}

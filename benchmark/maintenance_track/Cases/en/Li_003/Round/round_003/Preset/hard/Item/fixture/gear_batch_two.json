@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Face Two equipment batch lowered by cage",
+  "holder": {
+    "id": "shaft_collar",
+    "kind": "second_level_graph"
+  },
+  "id": "gear_batch_two",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Lowered Equipment Batch Two",
+  "properties": {
+    "category": "fixture",
+    "name": "Lowered Equipment Batch Two"
+  },
+  "state": {
+    "status": "pending lowering"
+  },
+  "type": "item_instance"
+}

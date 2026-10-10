@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "only the supply pack, once the narrow probe hole is breached, is sent from Face One into the adjacent trapped pocket; people and stretchers may not pass through the hole",
+  "id": "send_supply_hole",
+  "kind": "logic",
+  "name": "supply passes through the narrow probe hole",
+  "trigger_inputs": {
+    "destination": {
+      "description": "an adjacent destination reachable via a Connection currently open to this kind of object",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the direct object of this move",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Mark an identity understanding on an existing carrier based on completed work or verification evidence, without creating or replacing the original entity",
+  "id": "identify_record",
+  "kind": "logic",
+  "name": "Identify the carrier's identity",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The identifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "identity": {
+      "description": "The carrier's identity identification",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "record": {
+      "description": "The carrier being identified",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.identity",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": "$identity"
+  }
+}

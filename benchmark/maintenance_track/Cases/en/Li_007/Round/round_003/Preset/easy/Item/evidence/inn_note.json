@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the town inn lodging note submitted by the nephew, which is forged",
+  "holder": {
+    "id": "nephew",
+    "kind": "item"
+  },
+  "id": "inn_note",
+  "item_type_id": "evidence",
+  "kind": "item",
+  "name": "Inn Lodging Note",
+  "properties": {
+    "name": "Inn Lodging Note"
+  },
+  "state": {
+    "cataloged": false,
+    "content": "not yet inspected",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

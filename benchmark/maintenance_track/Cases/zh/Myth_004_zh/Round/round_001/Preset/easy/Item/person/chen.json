@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "chen",
+  "item_type_id": "person",
+  "name": "陈砚",
+  "description": "色检员，初始在东检验桌",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east"
+  }
+}

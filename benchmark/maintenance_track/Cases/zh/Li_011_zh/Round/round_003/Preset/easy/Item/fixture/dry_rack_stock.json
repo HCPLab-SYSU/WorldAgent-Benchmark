@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "dry_rack_stock",
+  "item_type_id": "fixture",
+  "name": "晾架列",
+  "description": "晾架列",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dry_rack_row"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "晾架列",
+    "category": "fixture",
+    "capacity": 24,
+    "capacity_unit": "匹"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

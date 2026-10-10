@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cage",
+  "item_type_id": "cage",
+  "name": "六人限载罐笼",
+  "description": "六人限载罐笼；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cage_landing"
+  },
+  "properties": {
+    "name": "六人限载罐笼",
+    "category": "六人限载罐笼",
+    "capacity": 6
+  },
+  "state": {
+    "status": "待调试"
+  }
+}

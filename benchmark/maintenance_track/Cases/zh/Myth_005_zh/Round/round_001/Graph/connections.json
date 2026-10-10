@@ -1,0 +1,995 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "snowbound_testimony",
+  "connections": {
+    "walk_01": {
+      "id": "walk_01",
+      "a_id": "workshop_front",
+      "b_id": "workshop_aisle_front",
+      "form": "road",
+      "name": "检修前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_02": {
+      "id": "walk_02",
+      "a_id": "workshop_aisle_front",
+      "b_id": "service_passage",
+      "form": "road",
+      "name": "检修前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_03": {
+      "id": "walk_03",
+      "a_id": "service_passage",
+      "b_id": "workshop_aisle_rear",
+      "form": "road",
+      "name": "检修中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_04": {
+      "id": "walk_04",
+      "a_id": "workshop_aisle_rear",
+      "b_id": "workshop_rear",
+      "form": "road",
+      "name": "检修后端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_05": {
+      "id": "walk_05",
+      "a_id": "workshop_rear",
+      "b_id": "link_workshop_dispatch",
+      "form": "door",
+      "name": "检修后端内门",
+      "description": "只通封闭风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_06": {
+      "id": "walk_06",
+      "a_id": "link_workshop_dispatch",
+      "b_id": "dispatch_front",
+      "form": "door",
+      "name": "调度前端内门",
+      "description": "只通封闭风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_07": {
+      "id": "walk_07",
+      "a_id": "dispatch_front",
+      "b_id": "dispatch_aisle_front",
+      "form": "road",
+      "name": "调度前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_08": {
+      "id": "walk_08",
+      "a_id": "dispatch_aisle_front",
+      "b_id": "dispatch_passage",
+      "form": "road",
+      "name": "调度前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_09": {
+      "id": "walk_09",
+      "a_id": "dispatch_passage",
+      "b_id": "dispatch_aisle_rear",
+      "form": "road",
+      "name": "调度中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_10": {
+      "id": "walk_10",
+      "a_id": "dispatch_aisle_rear",
+      "b_id": "dispatch_rear",
+      "form": "road",
+      "name": "调度后端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_11": {
+      "id": "walk_11",
+      "a_id": "dispatch_rear",
+      "b_id": "link_dispatch_crew",
+      "form": "door",
+      "name": "调度后端内门",
+      "description": "只通封闭风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_12": {
+      "id": "walk_12",
+      "a_id": "link_dispatch_crew",
+      "b_id": "crew_front",
+      "form": "door",
+      "name": "乘务前端内门",
+      "description": "只通封闭风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_13": {
+      "id": "walk_13",
+      "a_id": "crew_front",
+      "b_id": "crew_aisle_front",
+      "form": "road",
+      "name": "乘务前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_14": {
+      "id": "walk_14",
+      "a_id": "crew_aisle_front",
+      "b_id": "crew_passage",
+      "form": "road",
+      "name": "乘务前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_15": {
+      "id": "walk_15",
+      "a_id": "crew_passage",
+      "b_id": "crew_aisle_rear",
+      "form": "road",
+      "name": "乘务中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_16": {
+      "id": "walk_16",
+      "a_id": "crew_aisle_rear",
+      "b_id": "crew_rear",
+      "form": "road",
+      "name": "乘务后端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_17": {
+      "id": "walk_17",
+      "a_id": "crew_rear",
+      "b_id": "vestibule",
+      "form": "door",
+      "name": "乘务后端内门",
+      "description": "只通连接平台内侧",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_vestibule": {
+      "id": "corridor_vestibule",
+      "a_id": "vestibule",
+      "b_id": "sleeper_front",
+      "form": "door",
+      "name": "卧铺前端内门",
+      "description": "不开放平台外门",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_19": {
+      "id": "walk_19",
+      "a_id": "sleeper_front",
+      "b_id": "sleeper_aisle_front",
+      "form": "road",
+      "name": "卧铺前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_20": {
+      "id": "walk_20",
+      "a_id": "sleeper_aisle_front",
+      "b_id": "corridor",
+      "form": "road",
+      "name": "卧铺前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_21": {
+      "id": "walk_21",
+      "a_id": "corridor",
+      "b_id": "sleeper_aisle_rear",
+      "form": "road",
+      "name": "卧铺中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_22": {
+      "id": "walk_22",
+      "a_id": "sleeper_aisle_rear",
+      "b_id": "sleeper_rear",
+      "form": "road",
+      "name": "卧铺后端段",
+      "description": "不经过封存包厢",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "corridor_salon": {
+      "id": "corridor_salon",
+      "a_id": "sleeper_rear",
+      "b_id": "link_sleeper_salon",
+      "form": "door",
+      "name": "卧铺后端内门",
+      "description": "通向休息车风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_24": {
+      "id": "walk_24",
+      "a_id": "link_sleeper_salon",
+      "b_id": "salon_front",
+      "form": "door",
+      "name": "休息前端内门",
+      "description": "原片前端通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_25": {
+      "id": "walk_25",
+      "a_id": "salon_front",
+      "b_id": "salon_aisle_front",
+      "form": "road",
+      "name": "休息前端段",
+      "description": "原片完整覆盖",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_26": {
+      "id": "walk_26",
+      "a_id": "salon_aisle_front",
+      "b_id": "salon",
+      "form": "road",
+      "name": "休息前中段",
+      "description": "原片完整覆盖",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_27": {
+      "id": "walk_27",
+      "a_id": "salon",
+      "b_id": "salon_aisle_rear",
+      "form": "road",
+      "name": "休息中后段",
+      "description": "原片完整覆盖",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_28": {
+      "id": "walk_28",
+      "a_id": "salon_aisle_rear",
+      "b_id": "salon_rear",
+      "form": "road",
+      "name": "休息后端段",
+      "description": "原片完整覆盖",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "salon_dining": {
+      "id": "salon_dining",
+      "a_id": "salon_rear",
+      "b_id": "link_salon_dining",
+      "form": "door",
+      "name": "休息后端内门",
+      "description": "通向餐车风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_30": {
+      "id": "walk_30",
+      "a_id": "link_salon_dining",
+      "b_id": "dining_front",
+      "form": "door",
+      "name": "餐车前端内门",
+      "description": "通向餐车内部",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_31": {
+      "id": "walk_31",
+      "a_id": "dining_front",
+      "b_id": "dining_aisle_front",
+      "form": "road",
+      "name": "餐车前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_32": {
+      "id": "walk_32",
+      "a_id": "dining_aisle_front",
+      "b_id": "dining",
+      "form": "road",
+      "name": "餐车前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_33": {
+      "id": "walk_33",
+      "a_id": "dining",
+      "b_id": "dining_aisle_rear",
+      "form": "road",
+      "name": "餐车中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_34": {
+      "id": "walk_34",
+      "a_id": "dining_aisle_rear",
+      "b_id": "dining_rear",
+      "form": "road",
+      "name": "餐车后端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_35": {
+      "id": "walk_35",
+      "a_id": "dining_rear",
+      "b_id": "link_dining_baggage",
+      "form": "door",
+      "name": "餐车后端内门",
+      "description": "通向行李车风挡",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_36": {
+      "id": "walk_36",
+      "a_id": "link_dining_baggage",
+      "b_id": "baggage_front",
+      "form": "door",
+      "name": "行李前端内门",
+      "description": "通向行李车内部",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_37": {
+      "id": "walk_37",
+      "a_id": "baggage_front",
+      "b_id": "baggage_aisle_front",
+      "form": "road",
+      "name": "行李前端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_38": {
+      "id": "walk_38",
+      "a_id": "baggage_aisle_front",
+      "b_id": "baggage_passage",
+      "form": "road",
+      "name": "行李前中段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_39": {
+      "id": "walk_39",
+      "a_id": "baggage_passage",
+      "b_id": "baggage_aisle_rear",
+      "form": "road",
+      "name": "行李中后段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_40": {
+      "id": "walk_40",
+      "a_id": "baggage_aisle_rear",
+      "b_id": "baggage_rear",
+      "form": "road",
+      "name": "行李后端段",
+      "description": "同车内相邻通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_01": {
+      "id": "room_01",
+      "a_id": "workshop_aisle_front",
+      "b_id": "workshop_locker",
+      "form": "door",
+      "name": "工具柜间门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_02": {
+      "id": "room_02",
+      "a_id": "workshop_aisle_rear",
+      "b_id": "workshop_wash",
+      "form": "door",
+      "name": "检修盥洗门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_03": {
+      "id": "room_03",
+      "a_id": "dispatch_aisle_front",
+      "b_id": "dispatch_equipment",
+      "form": "door",
+      "name": "设备区门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_04": {
+      "id": "room_04",
+      "a_id": "dispatch_aisle_rear",
+      "b_id": "dispatch_clerk",
+      "form": "door",
+      "name": "调度值台门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_05": {
+      "id": "room_05",
+      "a_id": "crew_aisle_front",
+      "b_id": "crew_duty",
+      "form": "door",
+      "name": "乘务值班门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_06": {
+      "id": "room_06",
+      "a_id": "crew_aisle_rear",
+      "b_id": "crew_pantry",
+      "form": "door",
+      "name": "茶水间门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_07": {
+      "id": "room_07",
+      "a_id": "sleeper_aisle_front",
+      "b_id": "other_sleeper",
+      "form": "door",
+      "name": "私人包厢门",
+      "description": "当前不获准进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "compartment_corridor": {
+      "id": "compartment_corridor",
+      "a_id": "sleeper_aisle_rear",
+      "b_id": "compartment",
+      "form": "road",
+      "name": "门前分岔",
+      "description": "只到门外，不穿原封",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_09": {
+      "id": "room_09",
+      "a_id": "salon_aisle_front",
+      "b_id": "salon_cabinet",
+      "form": "road",
+      "name": "开柜凹位通口",
+      "description": "无门隔，原片可见",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_10": {
+      "id": "room_10",
+      "a_id": "salon_aisle_rear",
+      "b_id": "salon_window",
+      "form": "road",
+      "name": "窗座凹位通口",
+      "description": "无门隔，原片可见",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_11": {
+      "id": "room_11",
+      "a_id": "dining_aisle_front",
+      "b_id": "dining_kitchen",
+      "form": "door",
+      "name": "厨房门",
+      "description": "旁间唯一入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_12": {
+      "id": "room_12",
+      "a_id": "dining_aisle_rear",
+      "b_id": "dining_pantry",
+      "form": "door",
+      "name": "食品间门",
+      "description": "旁间唯一入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_13": {
+      "id": "room_13",
+      "a_id": "baggage_aisle_front",
+      "b_id": "baggage_locker",
+      "form": "door",
+      "name": "私人锁柜区门",
+      "description": "当前不获准进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "room_14": {
+      "id": "room_14",
+      "a_id": "baggage_aisle_rear",
+      "b_id": "baggage_office",
+      "form": "door",
+      "name": "行李值班门",
+      "description": "旁间独立入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sealed_access": {
+      "id": "sealed_access",
+      "a_id": "compartment",
+      "b_id": "sealed_cabin",
+      "form": "door",
+      "name": "原案发包厢封门",
+      "description": "全案封闭，外侧由桑宁看守",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "sealed_wash_access": {
+      "id": "sealed_wash_access",
+      "a_id": "sealed_cabin",
+      "b_id": "sealed_wash",
+      "form": "door",
+      "name": "包厢内盥洗门",
+      "description": "位于封存室内，不准进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_01": {
+      "id": "wall_01",
+      "a_id": "workshop_locker",
+      "b_id": "snow_workshop_left",
+      "form": "border",
+      "name": "检修左车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_02": {
+      "id": "wall_02",
+      "a_id": "workshop_wash",
+      "b_id": "snow_workshop_right",
+      "form": "border",
+      "name": "检修右车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_03": {
+      "id": "wall_03",
+      "a_id": "dispatch_equipment",
+      "b_id": "snow_dispatch_left",
+      "form": "border",
+      "name": "调度左车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_04": {
+      "id": "wall_04",
+      "a_id": "dispatch_clerk",
+      "b_id": "snow_dispatch_right",
+      "form": "border",
+      "name": "调度右车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_05": {
+      "id": "wall_05",
+      "a_id": "crew_duty",
+      "b_id": "snow_crew_left",
+      "form": "border",
+      "name": "乘务左车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_06": {
+      "id": "wall_06",
+      "a_id": "crew_pantry",
+      "b_id": "snow_crew_right",
+      "form": "border",
+      "name": "乘务右车壁",
+      "description": "车壁车窗封闭，非通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_07": {
+      "id": "wall_07",
+      "a_id": "other_sleeper",
+      "b_id": "snow_sleeper_left",
+      "form": "border",
+      "name": "卧铺左车壁",
+      "description": "车窗不可出入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_08": {
+      "id": "wall_08",
+      "a_id": "sealed_cabin",
+      "b_id": "snow_sleeper_right",
+      "form": "border",
+      "name": "原包厢外窗",
+      "description": "原封与窗锁不准改动",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_09": {
+      "id": "wall_09",
+      "a_id": "salon_cabinet",
+      "b_id": "snow_salon_left",
+      "form": "border",
+      "name": "休息左车壁",
+      "description": "柜后没有出口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_10": {
+      "id": "wall_10",
+      "a_id": "salon_window",
+      "b_id": "snow_salon_right",
+      "form": "border",
+      "name": "休息右车壁",
+      "description": "窗户不作车外通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_11": {
+      "id": "wall_11",
+      "a_id": "dining_kitchen",
+      "b_id": "snow_dining_left",
+      "form": "border",
+      "name": "餐车左车壁",
+      "description": "厨房不通车外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_12": {
+      "id": "wall_12",
+      "a_id": "dining_pantry",
+      "b_id": "snow_dining_right",
+      "form": "border",
+      "name": "餐车右车壁",
+      "description": "储间不通车外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_13": {
+      "id": "wall_13",
+      "a_id": "baggage_locker",
+      "b_id": "snow_baggage_left",
+      "form": "border",
+      "name": "行李左车壁",
+      "description": "锁柜不通车外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "wall_14": {
+      "id": "wall_14",
+      "a_id": "baggage_office",
+      "b_id": "snow_baggage_right",
+      "form": "border",
+      "name": "行李右车壁",
+      "description": "值班间不通车外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "head_door": {
+      "id": "head_door",
+      "a_id": "workshop_front",
+      "b_id": "head_bulkhead",
+      "form": "door",
+      "name": "首端封门",
+      "description": "不准进入机车与车外",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "head_snow": {
+      "id": "head_snow",
+      "a_id": "head_bulkhead",
+      "b_id": "snow_head",
+      "form": "border",
+      "name": "车头外缘",
+      "description": "不可活动边界",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "tail_door": {
+      "id": "tail_door",
+      "a_id": "baggage_rear",
+      "b_id": "tail_bulkhead",
+      "form": "door",
+      "name": "尾端封门",
+      "description": "不准下车",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "tail_snow": {
+      "id": "tail_snow",
+      "a_id": "tail_bulkhead",
+      "b_id": "snow_tail",
+      "form": "border",
+      "name": "车尾外缘",
+      "description": "不可活动边界",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "platform_left_exit": {
+      "id": "platform_left_exit",
+      "a_id": "vestibule",
+      "b_id": "snow_platform_left",
+      "form": "door",
+      "name": "平台左外门",
+      "description": "原封车记录对应的关闭外门，不作车间通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    },
+    "platform_right_exit": {
+      "id": "platform_right_exit",
+      "a_id": "vestibule",
+      "b_id": "snow_platform_right",
+      "form": "door",
+      "name": "平台右外门",
+      "description": "原封车记录对应的关闭外门，不作车间通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": false
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "hospital_court",
+  "parent_id": "harbor",
+  "name": "医院等候区",
+  "description": "岸上院落，连接高栈道、浮码头与药房入口，父女可在这里候诊",
+  "q": 3,
+  "r": 0,
+  "terrain": "hospital",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/hospital.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

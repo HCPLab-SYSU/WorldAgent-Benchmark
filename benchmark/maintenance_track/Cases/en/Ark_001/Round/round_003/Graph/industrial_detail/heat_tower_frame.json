@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "The rig access area around the heat exhaust facility.",
+  "id": "heat_tower_frame",
+  "kind": "graph",
+  "name": "Outer rig area of the heat exhaust tower",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

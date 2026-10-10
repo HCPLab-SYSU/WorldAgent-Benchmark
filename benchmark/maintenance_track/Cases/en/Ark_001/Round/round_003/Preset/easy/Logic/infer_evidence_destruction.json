@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The emergency meeting already held in the control tower judges, based on the farm station explosion and the device with Reunion markings, that Reunion is destroying observation records; actually write in the assessment, without replacing the holding of the meeting.",
+  "id": "infer_evidence_destruction",
+  "kind": "logic",
+  "name": "Emergency meeting judges evidence destruction",
+  "trigger_inputs": {
+    "staff": {
+      "description": "The staff officers participating in the assessment",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_blast_analysis",
+    "target_kind": "item",
+    "value": "The emergency meeting judges that the farm station explosion is Reunion destroying observation point evidence"
+  }
+}

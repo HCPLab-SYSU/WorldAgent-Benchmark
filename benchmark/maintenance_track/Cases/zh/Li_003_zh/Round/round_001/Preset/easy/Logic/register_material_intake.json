@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把材料清点进场记入料场台账；单项写入 state.note",
+  "id": "register_material_intake",
+  "kind": "logic",
+  "name": "登记材料进场",
+  "trigger_inputs": {
+    "note": {
+      "description": "触发时提供的 note",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "yard": {
+      "description": "触发时提供的 yard",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.note",
+    "target_id": "$yard",
+    "target_kind": "item",
+    "value": "$note"
+  }
+}

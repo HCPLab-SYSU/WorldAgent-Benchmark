@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "south_landing",
+  "parent_id": "grey_ford",
+  "name": "南线东侧登岸位",
+  "description": "南线舟只停靠卸兵",
+  "q": 1,
+  "r": 2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

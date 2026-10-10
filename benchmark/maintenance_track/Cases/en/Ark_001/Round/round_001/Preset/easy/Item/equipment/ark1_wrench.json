@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "The tool originally held by the team leader, set down upon hearing the sound",
+  "holder": {
+    "id": "engineer_leader",
+    "kind": "item"
+  },
+  "id": "ark1_wrench",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Maintenance crew's wrench",
+  "properties": {
+    "function": "The tool originally held by the team leader, set down upon hearing the sound",
+    "name": "Maintenance crew's wrench"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

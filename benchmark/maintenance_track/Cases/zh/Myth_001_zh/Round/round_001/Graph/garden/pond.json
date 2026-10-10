@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pond",
+  "parent_id": "garden",
+  "name": "北池水面",
+  "description": "水池不能涉越，也不是人物停留位",
+  "q": 2,
+  "r": -2,
+  "terrain": "water",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/water.json"
+}

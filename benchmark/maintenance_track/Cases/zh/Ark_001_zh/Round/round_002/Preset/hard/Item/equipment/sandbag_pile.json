@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/barrier.json",
+  "description": "整合残部尚未完成布设的巷口沙袋；并非封地窖门",
+  "holder": {
+    "id": "slum_north",
+    "kind": "second_level_graph"
+  },
+  "id": "sandbag_pile",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "巷口沙袋",
+  "properties": {
+    "function": "巷口封堵",
+    "name": "巷口沙袋"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

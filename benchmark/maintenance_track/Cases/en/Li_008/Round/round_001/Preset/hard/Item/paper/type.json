@@ -1,0 +1,70 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Source Documents and Investigation Records; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "optional"
+  },
+  "id": "paper",
+  "kind": "item",
+  "name": "Source Documents and Investigation Records",
+  "properties": {
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "source_text": {
+      "description": "Fixed source text; null means no source text initially",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "approved": {
+      "description": "whether this case's decree has been formally approved",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "archived": {
+      "description": "whether this case's source document has been formally archived",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "count": {
+      "description": "Current registered chest count, applicable only to the cargo ledger; null for other registers",
+      "nullable": true,
+      "value_type": "integer"
+    },
+    "displayed": {
+      "description": "whether the original notice has actually been displayed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "elapsed_steps": {
+      "description": "Actual elapsed Step count, applicable only to the re-walk timing register; null for other registers",
+      "nullable": true,
+      "value_type": "integer"
+    },
+    "entry": {
+      "description": "Keep prior valid entries and add current investigation or business facts; null means no entry yet",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "signed": {
+      "description": "independent signature state of this case's source document",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stamped": {
+      "description": "whether this case's petition has actually been stamped",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

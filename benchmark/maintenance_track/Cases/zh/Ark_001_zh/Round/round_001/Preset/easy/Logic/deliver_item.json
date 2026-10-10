@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "将已运到现场的一件实物交给实际接收者。只改变该物 holder，不包办运输或接收者后续使用。若是隔着已锁铁门递纸，只允许明确小件通路所容纳的纸条等物件，人物仍在门两侧。",
+  "id": "deliver_item",
+  "kind": "logic",
+  "name": "向接收者交付实物",
+  "trigger_inputs": {
+    "object": {
+      "description": "已经运到现场的实物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "实际接收者或收货设施",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

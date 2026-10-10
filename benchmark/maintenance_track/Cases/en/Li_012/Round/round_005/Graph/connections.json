@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "cellar_steps__winter_cellar": {
+      "a_id": "cellar_steps",
+      "b_id": "winter_cellar",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "cellar_steps__winter_cellar",
+      "name": "cellar_steps to winter_cellar",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "storehouse__cellar_steps": {
+      "a_id": "storehouse",
+      "b_id": "cellar_steps",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "storehouse__cellar_steps",
+      "name": "storehouse to cellar_steps",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "water_court__well": {
+      "a_id": "water_court",
+      "b_id": "well",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "water_court__well",
+      "name": "water_court to well",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "yard_lane__water_court": {
+      "a_id": "yard_lane",
+      "b_id": "water_court",
+      "description": "actual adjacent passage",
+      "form": "path",
+      "id": "yard_lane__water_court",
+      "name": "yard_lane to water_court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "storm_inn_graph",
+  "type": "graph_connections"
+}

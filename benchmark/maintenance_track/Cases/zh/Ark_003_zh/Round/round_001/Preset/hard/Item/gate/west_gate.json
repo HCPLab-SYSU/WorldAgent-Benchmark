@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_gate",
+  "item_type_id": "gate",
+  "name": "西闸",
+  "description": "隔开西侧来潮；避难艇泊道在其内侧",
+  "asset_path": "Assets/objects/Ark/harbor_gate.json",
+  "properties": {
+    "role": "隔开西侧来潮；避难艇泊道在其内侧"
+  },
+  "state": {
+    "open": true
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_gate_cell"
+  }
+}

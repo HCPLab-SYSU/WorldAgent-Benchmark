@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Infected actually gather beneath the old water tower; changes the group from not yet assembled to assembled and ready. Occurs separately from, and is separately verifiable against, the agitator's shouting and the subsequent physical clash with military police.",
+  "id": "gather_slum_crowd",
+  "kind": "logic",
+  "name": "Infected form a gathering at the old water tower",
+  "trigger_inputs": {
+    "crowd": {
+      "description": "The same infected group participating in the gathering",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$crowd",
+    "target_kind": "item",
+    "value": true
+  }
+}

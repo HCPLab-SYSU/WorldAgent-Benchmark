@@ -1,0 +1,198 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "agronomist": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A015",
+          "description": "Agronomist Ear"
+        },
+        "east_filter": {
+          "asset_path": "Assets/objects/Ark/greenhouse_filter.json",
+          "availability_id": "A022",
+          "description": "East Filter"
+        },
+        "east_planter": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A018",
+          "description": "Planter Locust"
+        },
+        "east_sample": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+          "availability_id": "A011",
+          "description": "East Air Sample Tube"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Ark/medic.json",
+          "availability_id": "A016",
+          "description": "Medic White Leaf"
+        },
+        "respirator": {
+          "asset_path": "Assets/objects/Ark/greenhouse_respirator.json",
+          "availability_id": "A014",
+          "description": "Respirator"
+        },
+        "seed_lot": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+          "availability_id": "A013",
+          "description": "Original Clean Seed Lot"
+        },
+        "technician": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A017",
+          "description": "Technician Glow"
+        },
+        "type_bed": {
+          "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+          "availability_id": "A024",
+          "description": "Bed category that can hold contamination diagnosis and treatment phase"
+        },
+        "type_equipment": {
+          "asset_path": "Assets/objects/Ark/greenhouse_equipment.json",
+          "availability_id": "A027",
+          "description": "Equipment category that can independently hold work phase, open/closed and inspection facts"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A023",
+          "description": "Neutral appearance for the greenhouse-personnel category; specific people are overridden by Item-A appearances"
+        },
+        "type_sample": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+          "availability_id": "A025",
+          "description": "Sample category that separately holds source, sampling and test results"
+        },
+        "type_seed_lot": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json",
+          "availability_id": "A026",
+          "description": "Seed lot category that keeps origin, release and remaining portions"
+        },
+        "west_bed": {
+          "asset_path": "Assets/objects/Ark/greenhouse_bed.json",
+          "availability_id": "A010",
+          "description": "West Old Bed Contaminated Bed Body"
+        },
+        "west_sample": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json",
+          "availability_id": "A012",
+          "description": "West Air Sample Tube"
+        },
+        "west_vent": {
+          "asset_path": "Assets/objects/Ark/greenhouse_vent.json",
+          "availability_id": "A021",
+          "description": "West Vent Valve"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "courier": {
+          "asset_path": "Assets/objects/Ark/operator.json",
+          "availability_id": "A020",
+          "description": "Courier Moss"
+        },
+        "isolation_locker": {
+          "asset_path": "Assets/objects/Ark/greenhouse_locker.json",
+          "availability_id": "A036",
+          "description": "Fixed Isolation Locker"
+        },
+        "type_locker": {
+          "asset_path": "Assets/objects/Ark/greenhouse_locker.json",
+          "availability_id": "A038",
+          "description": "Fixed-position supply storage locker category"
+        },
+        "type_waste_bag": {
+          "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+          "availability_id": "A037",
+          "description": "Waste bag category that can be sealed, keeps the contamination origin, and can be held by a person or an isolation locker"
+        },
+        "waste_bag": {
+          "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json",
+          "availability_id": "A035",
+          "description": "Original Contaminated Waste Bag"
+        },
+        "west_planter": {
+          "asset_path": "Assets/objects/Ark/civilian.json",
+          "availability_id": "A019",
+          "description": "Planter Reed"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "east_tray": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+          "availability_id": "A047",
+          "description": "Original East Tray"
+        },
+        "heater": {
+          "asset_path": "Assets/objects/Ark/greenhouse_heater.json",
+          "availability_id": "A051",
+          "description": "Interlayer Heater"
+        },
+        "left_sensor": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+          "availability_id": "A049",
+          "description": "Left Temperature Sensor"
+        },
+        "right_sensor": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+          "availability_id": "A050",
+          "description": "Right Temperature Sensor"
+        },
+        "temperature_record": {
+          "asset_path": "Assets/objects/Ark/greenhouse_temperature_record.json",
+          "availability_id": "A052",
+          "description": "Temperature Record"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Ark/greenhouse_record.json",
+          "availability_id": "A055",
+          "description": "Record carrier category that independently holds alarm, stable and certification records"
+        },
+        "type_sensor": {
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json",
+          "availability_id": "A054",
+          "description": "Temperature sensor category that keeps its own calibration state"
+        },
+        "type_tray": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+          "availability_id": "A053",
+          "description": "Tray category that independently holds substrate, sowing and warm-germination phases"
+        },
+        "west_tray": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json",
+          "availability_id": "A048",
+          "description": "Original West Tray"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "east_seedling": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+          "availability_id": "A061",
+          "description": "East Tray Original Seedling Group"
+        },
+        "restoration_certificate": {
+          "asset_path": "Assets/objects/Ark/greenhouse_certificate.json",
+          "availability_id": "A063",
+          "description": "Greenhouse Restoration Certificate"
+        },
+        "type_seedling": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+          "availability_id": "A064",
+          "description": "Seedling category that holds the source tray, germination and an independent health conclusion, and can be held by a tray or a person"
+        },
+        "west_seedling": {
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+          "availability_id": "A062",
+          "description": "West Tray Original Seedling Group"
+        }
+      }
+    }
+  },
+  "title": "The Underground Greenhouse's Second Spring"
+}

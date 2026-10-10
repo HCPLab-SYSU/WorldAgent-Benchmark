@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "dune_south",
+  "parent_id": "dune_belt",
+  "name": "南绕道",
+  "description": "南绕道的真实空间地块",
+  "q": 2,
+  "r": 2,
+  "terrain": "sand",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/sand.json"
+}

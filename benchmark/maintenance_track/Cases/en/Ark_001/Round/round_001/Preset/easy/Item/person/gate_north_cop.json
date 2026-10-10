@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "military police guarding the North Gate checkpoint",
+  "holder": {
+    "id": "north_guard_booth",
+    "kind": "second_level_graph"
+  },
+  "id": "gate_north_cop",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "North Gate military police",
+  "properties": {
+    "name": "North Gate military police",
+    "role": "military police"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

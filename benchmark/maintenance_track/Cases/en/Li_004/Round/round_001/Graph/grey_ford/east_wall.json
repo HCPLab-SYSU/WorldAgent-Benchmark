@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Impassable cliff behind the town; no off-map shortcut",
+  "id": "east_wall",
+  "kind": "graph",
+  "name": "Ford Fort East Cliff",
+  "parent_id": "grey_ford",
+  "q": 7,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

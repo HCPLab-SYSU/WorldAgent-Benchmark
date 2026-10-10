@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "ledger recording the three-stage practice and merit at the Martial Ground",
+  "holder": {
+    "id": "martial_ground",
+    "kind": "second_level_graph"
+  },
+  "id": "martial_record",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Martial Record",
+  "properties": {
+    "category": "Martial Record",
+    "name": "Martial Record"
+  },
+  "state": {
+    "balance": 0,
+    "content": "empty",
+    "level": 0,
+    "verified_amount": 0,
+    "verified_level": 0
+  },
+  "type": "item_instance"
+}

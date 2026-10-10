@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Independent Statement Document",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "statement",
+  "kind": "item",
+  "name": "Independent Statement Document",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "Original statement and supplementary statement",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "verified": {
+      "description": "A verification conclusion backed by corresponding independent evidence",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

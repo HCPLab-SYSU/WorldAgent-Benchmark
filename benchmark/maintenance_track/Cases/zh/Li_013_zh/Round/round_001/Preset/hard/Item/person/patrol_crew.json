@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "patrol_crew",
+  "item_type_id": "person",
+  "name": "巡线组",
+  "description": "巡线组；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "巡线组"
+  },
+  "state": {},
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/winter_explorer.json"
+}

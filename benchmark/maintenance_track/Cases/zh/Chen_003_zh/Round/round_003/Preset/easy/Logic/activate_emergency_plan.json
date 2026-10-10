@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "启动震后应急方案；单项写入 state.status",
+  "id": "activate_emergency_plan",
+  "kind": "logic",
+  "name": "启动震后应急方案",
+  "trigger_inputs": {
+    "plan": {
+      "description": "触发时提供的 plan",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$plan",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

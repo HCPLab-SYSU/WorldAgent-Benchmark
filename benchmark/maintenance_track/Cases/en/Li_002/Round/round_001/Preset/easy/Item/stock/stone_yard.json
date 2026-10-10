@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "the yard where stone is stockpiled (stock 60 cubic meters)",
+  "holder": {
+    "id": "stone_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "stone_yard",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "stone yard",
+  "properties": {
+    "category": "stone",
+    "name": "stone yard"
+  },
+  "state": {
+    "quantity": 60,
+    "unit": "cubic meters"
+  },
+  "type": "item_instance"
+}

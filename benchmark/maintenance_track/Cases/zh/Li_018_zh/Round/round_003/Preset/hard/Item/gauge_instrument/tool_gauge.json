@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "机床区工装台的对刀仪，初未安装、未读数",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lathe_bay"
+  },
+  "id": "tool_gauge",
+  "item_type_id": "gauge_instrument",
+  "kind": "item",
+  "name": "对刀仪",
+  "properties": {
+    "name": "对刀仪"
+  },
+  "state": {
+    "reading": "未读数",
+    "mounted": false
+  },
+  "type": "item_instance"
+}

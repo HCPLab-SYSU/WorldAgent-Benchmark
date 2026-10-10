@@ -1,0 +1,172 @@
+{
+  "format_version": 1,
+  "title": "灰脊编组场的最后一列车",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "crew": {
+          "availability_id": "A001",
+          "description": "场站人员类别",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        },
+        "equipment": {
+          "availability_id": "A004",
+          "description": "场站设施类别",
+          "asset_path": "Assets/objects/Ark/rail_facility.json"
+        },
+        "dispatch": {
+          "availability_id": "A003",
+          "description": "控制塔调度台",
+          "asset_path": "Assets/objects/Ark/rail_dispatch.json"
+        },
+        "supplies": {
+          "availability_id": "A019",
+          "description": "可携带物资类别",
+          "asset_path": "Assets/objects/Ark/rail_supply.json"
+        },
+        "turnout": {
+          "availability_id": "A007",
+          "description": "西道岔驱动及锁舌设施",
+          "asset_path": "Assets/objects/Ark/rail_switch.json"
+        },
+        "west_clamp": {
+          "availability_id": "A011",
+          "description": "西轮轨夹",
+          "asset_path": "Assets/objects/Ark/rail_clamp.json"
+        },
+        "east_clamp": {
+          "availability_id": "A013",
+          "description": "东轮轨夹",
+          "asset_path": "Assets/objects/Ark/rail_clamp.json"
+        },
+        "certified_pin": {
+          "availability_id": "A018",
+          "description": "唯一已检定联结销",
+          "asset_path": "Assets/objects/Ark/rail_pin.json"
+        },
+        "disaster_telegram": {
+          "availability_id": "A062",
+          "description": "天灾信使电报",
+          "asset_path": "Assets/objects/Ark/rail_supply.json"
+        },
+        "dispatcher_kui": {
+          "availability_id": "A002",
+          "description": "调度员葵",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        },
+        "engineer_luke": {
+          "availability_id": "A006",
+          "description": "工程师露珂",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        },
+        "west_operator_pan": {
+          "availability_id": "A010",
+          "description": "西机手帕恩",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        },
+        "east_operator_laish": {
+          "availability_id": "A012",
+          "description": "东机手莱什",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        },
+        "courier_sola": {
+          "availability_id": "A017",
+          "description": "信使索拉",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "backup_power": {
+          "availability_id": "A024",
+          "description": "备用发电机",
+          "asset_path": "Assets/objects/Ark/rail_generator.json"
+        },
+        "coolant_pipe": {
+          "availability_id": "A025",
+          "description": "有裂口的冷却管",
+          "asset_path": "Assets/objects/Ark/rail_pipe.json"
+        },
+        "circulation_pump": {
+          "availability_id": "A027",
+          "description": "独立循环泵",
+          "asset_path": "Assets/objects/Ark/rail_pump.json"
+        },
+        "burn_medicine": {
+          "availability_id": "A029",
+          "description": "烧伤药",
+          "asset_path": "Assets/objects/Ark/rail_medicine.json"
+        },
+        "rail_cars": {
+          "availability_id": "A030",
+          "description": "可联挂车辆类别；具体车辆外观由各自 Item-A 覆盖",
+          "asset_path": "Assets/objects/Ark/rail_vehicle.json"
+        },
+        "medical_car": {
+          "availability_id": "A031",
+          "description": "独立诊疗车",
+          "asset_path": "Assets/objects/Ark/rail_medical_car.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "coupler": {
+          "availability_id": "A034",
+          "description": "牵引车联结器",
+          "asset_path": "Assets/objects/Ark/rail_coupler.json"
+        },
+        "engine": {
+          "availability_id": "A036",
+          "description": "独立牵引车",
+          "asset_path": "Assets/objects/Ark/rail_engine.json"
+        },
+        "west_hose": {
+          "availability_id": "A038",
+          "description": "西制动软管",
+          "asset_path": "Assets/objects/Ark/rail_hose.json"
+        },
+        "east_hose": {
+          "availability_id": "A039",
+          "description": "东制动软管",
+          "asset_path": "Assets/objects/Ark/rail_hose.json"
+        },
+        "engine_driver": {
+          "availability_id": "A041",
+          "description": "牵引车司机",
+          "asset_path": "Assets/objects/Ark/rail_crew.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "physician": {
+          "availability_id": "A046",
+          "description": "医师伊菈",
+          "asset_path": "Assets/objects/Ark/rail_medic.json"
+        },
+        "refuge_clamp": {
+          "availability_id": "A051",
+          "description": "避风台止轮夹",
+          "asset_path": "Assets/objects/Ark/rail_clamp.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "injured_worker": {
+          "availability_id": "A058",
+          "description": "受伤铆工",
+          "asset_path": "Assets/objects/Ark/rail_patient.json"
+        },
+        "patient_stretcher": {
+          "availability_id": "A070",
+          "description": "转运担架",
+          "asset_path": "Assets/objects/Ark/rail_supply.json"
+        }
+      }
+    }
+  }
+}

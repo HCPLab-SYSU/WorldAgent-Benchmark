@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Begin the whole-consist brake loading test; this action only completes this direct state change and does not automatically perform any other action.",
+  "id": "begin_brake_test",
+  "kind": "logic",
+  "name": "Begin the whole-consist brake loading test",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.brake_test",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "loading"
+  }
+}

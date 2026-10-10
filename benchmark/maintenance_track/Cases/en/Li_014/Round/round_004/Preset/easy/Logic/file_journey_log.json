@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "A single log is actually placed into the same-cell document case; writes only this path and does not replace arrival or other phases",
+  "id": "file_journey_log",
+  "kind": "logic",
+  "name": "A single log is actually placed into the same-cell document case",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "recipient's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

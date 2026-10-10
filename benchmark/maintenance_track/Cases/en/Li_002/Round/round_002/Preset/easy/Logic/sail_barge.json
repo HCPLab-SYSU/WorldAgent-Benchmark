@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "the barge moves only along one vessel waterway; the carried cargo's holder stays the vessel and is not unloaded at the same time",
+  "id": "sail_barge",
+  "kind": "logic",
+  "name": "the barge travels along one waterway segment",
+  "trigger_inputs": {
+    "destination": {
+      "description": "a pre-operation valid Connection to an adjacent cell",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the object moved this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Open the crevasse climbing cell after completing the rope route; an independent atomic behavior that does not simultaneously perform movement, verification, recording or other behaviors",
+  "id": "open_gap",
+  "kind": "logic",
+  "name": "Open the crevasse climbing cell after completing the rope route",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actor working at the specified bank or vent",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "crevasse_gap",
+    "target_kind": "second_level_graph",
+    "value": true
+  }
+}

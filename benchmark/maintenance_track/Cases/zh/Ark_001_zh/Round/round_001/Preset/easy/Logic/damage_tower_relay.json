@@ -1,0 +1,15 @@
+{
+  "description": "封城发令后塔内中继遭破坏，线路不再可用；不指定爆炸是破坏原因。",
+  "id": "damage_tower_relay",
+  "kind": "logic",
+  "name": "指挥塔中继遭破坏",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "tower_relay",
+    "target_kind": "item",
+    "value": false
+  },
+  "asset_path": null
+}

@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Reunion members disguised as loading workers cause trouble at the West Gate and topple the fence.",
+  "id": "west_attack",
+  "kind": "logic",
+  "name": "The freight gate suddenly erupts in trouble",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "west_fence",
+    "target_kind": "item",
+    "value": "overturned"
+  }
+}

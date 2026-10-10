@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "street_site",
+  "item_type_id": "site",
+  "name": "头街",
+  "description": "头街；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "头街"
+  },
+  "state": {
+    "status": "未启用"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "first_street_end"
+  }
+}

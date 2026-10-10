@@ -1,0 +1,29 @@
+{
+  "id": "move_actor",
+  "name": "人物或商队沿单条通路移动",
+  "description": "人物或商队沿单条通路移动；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "mover": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "destination": {
+      "value_type": "second_level_graph_ref",
+      "nullable": false,
+      "description": "当前相邻可通行地块"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$mover",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "$destination"
+    }
+  }
+}

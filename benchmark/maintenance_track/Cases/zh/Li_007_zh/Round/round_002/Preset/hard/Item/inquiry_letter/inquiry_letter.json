@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "去函客栈核对行踪的函件",
+  "holder": {
+    "kind": "item",
+    "id": "detective"
+  },
+  "id": "inquiry_letter",
+  "item_type_id": "inquiry_letter",
+  "kind": "item",
+  "name": "侄子行踪查询函",
+  "properties": {
+    "name": "侄子行踪查询函"
+  },
+  "state": {
+    "content": "未发出",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "six bundles of restock firewood; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "town_market",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_spring",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "six bundles of restock firewood",
+  "properties": {
+    "name": "six bundles of restock firewood"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 6
+  },
+  "type": "item_instance"
+}

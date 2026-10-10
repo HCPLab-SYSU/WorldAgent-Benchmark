@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "depart after both patients are loaded; does not replace delivering them along the road to the hospital",
+  "id": "dispatch_ambulance",
+  "kind": "logic",
+  "name": "ambulance actually departs",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "en route to hospital"
+  }
+}

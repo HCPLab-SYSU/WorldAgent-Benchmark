@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The intersection branching toward the farm station, also one of the return-trip markers.",
+  "id": "east_junction_2",
+  "kind": "graph",
+  "name": "Second intersection on the outskirts",
+  "parent_id": "east_outskirts",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "junction",
+  "type": "second_level_graph_meta"
+}

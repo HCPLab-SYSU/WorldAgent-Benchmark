@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Limited Source of Five Enemy Weapons; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "breach_zhai",
+    "kind": "second_level_graph"
+  },
+  "id": "spoils_stock",
+  "item_type_id": "store",
+  "kind": "item",
+  "name": "Limited Source of Five Enemy Weapons",
+  "properties": {
+    "capacity": 5,
+    "name": "Limited Source of Five Enemy Weapons"
+  },
+  "state": {
+    "checked": 0,
+    "phase": "enemy_owned",
+    "quantity": 5
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Collect one box at the scene so a designated person directly holds it; contents keep their original holder and are neither copied nor taken out.",
+  "id": "collect_box",
+  "kind": "logic",
+  "name": "Collect one box",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person collecting and holding the box",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "the box collected",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$box",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

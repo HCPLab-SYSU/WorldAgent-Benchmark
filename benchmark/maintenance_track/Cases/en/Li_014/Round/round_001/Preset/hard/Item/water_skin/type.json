@@ -1,0 +1,41 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Sand-Sea Water Supply Line water_skin entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "beast_gear",
+      "person",
+      "water_tank"
+    ],
+    "mode": "required"
+  },
+  "id": "water_skin",
+  "kind": "item",
+  "name": "water_skin",
+  "properties": {
+    "capacity": {
+      "description": "capacity's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "condition": {
+      "description": "condition's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "stock": {
+      "description": "stock's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

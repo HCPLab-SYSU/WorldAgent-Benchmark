@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "after the relief batch actually reaches the shelter, the inventory increment and the batch settlement are separate independent triggers; this does not replace delivery or distribution",
+  "id": "log_relief_stock",
+  "kind": "logic",
+  "name": "receive supplies into storage",
+  "trigger_inputs": {
+    "quantity": {
+      "description": "the balance after this actual receipt or payment, not an arbitrary number",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "target": {
+      "description": "inventory or batch written in a single operation",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.quantity",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$quantity"
+  }
+}

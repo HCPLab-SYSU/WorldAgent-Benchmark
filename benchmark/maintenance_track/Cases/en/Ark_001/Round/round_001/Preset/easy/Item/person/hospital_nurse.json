@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "emergency room head nurse, counting beds and calling the blood bank to prepare blood",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_nurse",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "emergency room head nurse",
+  "properties": {
+    "name": "emergency room head nurse",
+    "role": "head nurse"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

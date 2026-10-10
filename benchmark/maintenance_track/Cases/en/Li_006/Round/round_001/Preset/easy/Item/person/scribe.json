@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Army Scribe; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "dispatch_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "scribe",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Army Scribe",
+  "properties": {
+    "name": "Army Scribe"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

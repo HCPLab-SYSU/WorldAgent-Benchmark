@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "被整合成员掀翻的栅栏所在位置。",
+  "id": "west_fence",
+  "kind": "graph",
+  "name": "货运闸口栅栏",
+  "parent_id": "west_gate_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "barrier",
+  "type": "second_level_graph_meta"
+}

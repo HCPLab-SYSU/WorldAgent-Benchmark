@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "the silver money purse paid by the nephew, found in the gatekeeper's quarters",
+  "holder": {
+    "id": "lodge_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "bribe_purse",
+  "item_type_id": "valuable",
+  "kind": "item",
+  "name": "Bribe Purse",
+  "properties": {
+    "name": "Bribe Purse"
+  },
+  "state": {
+    "sealed": false,
+    "verified": false
+  },
+  "type": "item_instance"
+}

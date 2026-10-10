@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "archive_service_entry",
+  "parent_id": "archive",
+  "name": "档案楼检修前厅",
+  "description": "从观测站中央检修廊进入的另一入口",
+  "q": -2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

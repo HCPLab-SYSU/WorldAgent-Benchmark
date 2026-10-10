@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "学徒自述课业的课业名册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  },
+  "id": "course_roster",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "课业名册",
+  "properties": {
+    "category": "课业名册",
+    "name": "课业名册"
+  },
+  "state": {
+    "content": "未开记",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

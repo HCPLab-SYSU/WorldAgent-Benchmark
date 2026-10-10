@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "常规观察区附近的清洁空间。",
+  "id": "lg_screen_wash",
+  "kind": "graph",
+  "name": "筛查清洁间",
+  "parent_id": "lg_screen_detail",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

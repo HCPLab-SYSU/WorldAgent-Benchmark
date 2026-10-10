@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "handover_hall",
+  "parent_id": "service",
+  "name": "交接厅",
+  "description": "仓储前场与下层入口相接的交接大厅",
+  "q": 2,
+  "r": 1,
+  "terrain": "plaza",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gaol_gate",
+  "parent_id": "ferry_cross",
+  "name": "押所门外检查位",
+  "description": "押所门外检查位的实际空间格位",
+  "q": -2,
+  "r": -2,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

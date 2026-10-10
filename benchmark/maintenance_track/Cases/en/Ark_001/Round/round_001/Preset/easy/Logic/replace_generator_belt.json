@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The technician replaces the detached fan belt of Generator Unit 2, resolving only this fault.",
+  "id": "replace_generator_belt",
+  "kind": "logic",
+  "name": "Replace the Generator Unit 2 belt",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.belt_ok",
+    "target_id": "generator_2",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "Impassable duct-shaft enclosure south of the machine room",
+  "id": "machinery_fence",
+  "kind": "graph",
+  "name": "Duct Shaft Fence",
+  "parent_id": "service",
+  "q": 2,
+  "r": 4,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "control_box",
+  "item_type_id": "container",
+  "name": "圆钉对照空箱",
+  "description": "工具间原有的空箱，供独立称量与后续实验；不属于失窃原物",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": "红色正面，底部圆形铆钉，对照器具"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "open"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lab"
+  }
+}

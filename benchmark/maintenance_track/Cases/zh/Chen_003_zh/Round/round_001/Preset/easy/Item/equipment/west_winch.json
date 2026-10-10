@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/winch.json",
+  "description": "铜谷故事中的西侧卷扬机",
+  "holder": {
+    "id": "north_bridge",
+    "kind": "second_level_graph"
+  },
+  "id": "west_winch",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "西侧卷扬机",
+  "properties": {
+    "function": "固定桥索",
+    "name": "西侧卷扬机"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

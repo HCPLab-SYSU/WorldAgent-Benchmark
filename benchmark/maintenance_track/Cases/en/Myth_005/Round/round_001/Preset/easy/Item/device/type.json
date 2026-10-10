@@ -1,0 +1,39 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Device category; keeps seal state, pressing and readings; may hold evidence",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "Device category; keeps seal state, pressing and readings; may hold evidence",
+  "properties": {
+    "source": {
+      "description": "Publishes the original identity and physical background; does not mean this round has already investigated",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "measurement": {
+      "description": "History of actual measurement or direct inspection",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "pressed": {
+      "description": "Whether a test device is being continuously pressed by an operator",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Original scene device seal state",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

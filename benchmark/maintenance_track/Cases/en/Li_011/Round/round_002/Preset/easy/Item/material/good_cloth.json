@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "First-batch fifty-six conforming grey bolts",
+  "holder": {
+    "id": "inspect_bench",
+    "kind": "second_level_graph"
+  },
+  "id": "good_cloth",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "First-batch fifty-six conforming grey bolts",
+  "properties": {
+    "category": "material",
+    "name": "First-batch fifty-six conforming grey bolts",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Undetermined"
+  },
+  "type": "item_instance"
+}

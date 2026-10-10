@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Sand-Sea Water Supply Line waymark_post entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "work_crew",
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "waymark_post",
+  "kind": "item",
+  "name": "waymark_post",
+  "properties": {
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "owner": {
+      "description": "owner's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "phase": {
+      "description": "phase's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

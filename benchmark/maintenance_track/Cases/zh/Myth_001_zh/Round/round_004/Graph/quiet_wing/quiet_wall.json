@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quiet_wall",
+  "parent_id": "quiet_wing",
+  "name": "静区隔声实墙",
+  "description": "书房与餐厅之间没有直接门洞",
+  "q": 1,
+  "r": -1,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

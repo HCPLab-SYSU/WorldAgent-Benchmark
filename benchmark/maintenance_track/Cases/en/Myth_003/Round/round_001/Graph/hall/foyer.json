@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/floor.json",
+  "description": "A foyer for sheltering from the rain and handing over personal belongings",
+  "id": "foyer",
+  "kind": "graph",
+  "name": "Entry foyer",
+  "parent_id": "hall",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "floor",
+  "type": "second_level_graph_meta"
+}

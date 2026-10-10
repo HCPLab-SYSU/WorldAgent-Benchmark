@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Myth/cabinet.json",
+  "description": "the empty evidence cabinet already in the records room, with independent compartments; the silver mask has not yet been deposited",
+  "holder": {
+    "id": "records",
+    "kind": "second_level_graph"
+  },
+  "id": "evidence_cabinet",
+  "item_type_id": "container",
+  "kind": "item",
+  "name": "evidence cabinet",
+  "properties": {
+    "mark": "empty evidence cabinet for the investigation"
+  },
+  "state": {
+    "closure": "open",
+    "examination": null,
+    "mass": null
+  },
+  "type": "item_instance"
+}

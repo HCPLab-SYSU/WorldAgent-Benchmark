@@ -1,0 +1,36 @@
+{
+  "description": "医护使用筛查试剂对到场的疑似者进行检测，将实际结果写入该人screening。positive表示阳性；examined_unspecified只记录接受检测，不宣告阴性或放行。",
+  "id": "r2_test_patient",
+  "kind": "logic",
+  "name": "筛查一名疑似人员",
+  "trigger_inputs": {
+    "medic": {
+      "description": "现场医护",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "本次受检者",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reagent": {
+      "description": "实际使用的试剂",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "result": {
+      "description": "本次检测结论或不指定结论的已检状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "$result"
+  },
+  "asset_path": null
+}

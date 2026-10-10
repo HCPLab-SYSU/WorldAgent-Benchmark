@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Clerk; same identity persists, recorded content does not replace physical change",
+  "holder": {
+    "id": "manor_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Clerk",
+  "properties": {
+    "name": "Clerk"
+  },
+  "state": {
+    "case_status": "not_suspect",
+    "penalty": "none"
+  },
+  "type": "item_instance"
+}

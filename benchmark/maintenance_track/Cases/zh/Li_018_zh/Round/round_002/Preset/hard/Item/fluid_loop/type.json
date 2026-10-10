@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "可注液、计量与流通的冷却回路设备类别",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "fluid_loop",
+  "kind": "item",
+  "name": "冷却回路设备",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "flowing": {
+      "description": "回路内是否已通液",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "powered": {
+      "description": "是否已合闸带电",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "amount 的实际世界状态"
+    },
+    "fill_phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "fill_phase 的实际世界状态"
+    },
+    "running": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "running 的实际世界状态"
+    }
+  },
+  "type": "item_type"
+}

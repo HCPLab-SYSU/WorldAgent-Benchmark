@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Store the already received hospital acceptance reply in the harbor radio; it does not call the hospital or replace receiving the reply",
+  "id": "record_hospital_reply",
+  "kind": "logic",
+  "name": "Record the hospital's reply",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "Communication radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reply": {
+      "description": "The reception reply received",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.hospital_reply",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "$reply"
+  }
+}

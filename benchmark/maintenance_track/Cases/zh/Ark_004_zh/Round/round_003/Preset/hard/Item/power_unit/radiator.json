@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "radiator",
+  "item_type_id": "power_unit",
+  "name": "散热器",
+  "description": "冷却间自动启动、由现场人员停止的散热器，初始待机",
+  "asset_path": "Assets/objects/Ark/relay_station_cooling.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "isolated": false,
+    "main_supply": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "cooling_room"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "由有警员看守的门口进入的隔离前室，不另开绕过门口的入口。",
+  "id": "lg_quarantine_anteroom",
+  "kind": "graph",
+  "name": "旧货仓隔离前室",
+  "parent_id": "lg_screen_detail",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "examiner in the rune artisan exam story",
+  "holder": {
+    "id": "exam_lobby",
+    "kind": "second_level_graph"
+  },
+  "id": "examiner",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Examiner",
+  "properties": {
+    "name": "Examiner",
+    "role": "reviewing examiner"
+  },
+  "state": {
+    "rank": "apprentice",
+    "ready": true,
+    "review_phase": "idle"
+  },
+  "type": "item_instance"
+}

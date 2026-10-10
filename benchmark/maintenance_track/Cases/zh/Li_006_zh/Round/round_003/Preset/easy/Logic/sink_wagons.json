@@ -1,0 +1,18 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "sink_wagons",
+  "name": "中流两辆重车落入相邻沉没位",
+  "description": "中流两辆重车落入相邻沉没位；单一原子能力，只写所列一个字段，不代替移动、另项状态或记账",
+  "trigger_inputs": {},
+  "write": {
+    "target_kind": "item",
+    "target_id": "heavy_wagons",
+    "path": "holder",
+    "value": {
+      "kind": "second_level_graph",
+      "id": "river_sink"
+    }
+  },
+  "asset_path": null
+}

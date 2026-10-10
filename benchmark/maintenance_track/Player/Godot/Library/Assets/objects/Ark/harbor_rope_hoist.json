@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#7FA8B8",
+  "priority": 48,
+  "state_overlays": [
+    {
+      "field": "occupied",
+      "equals": true,
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "occupied",
+      "equals": false,
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

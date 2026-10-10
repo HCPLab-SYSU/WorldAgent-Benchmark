@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Patrol Witness; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "night_beat",
+    "kind": "second_level_graph"
+  },
+  "id": "patrol",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Patrol Witness",
+  "properties": {
+    "name": "Patrol Witness"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

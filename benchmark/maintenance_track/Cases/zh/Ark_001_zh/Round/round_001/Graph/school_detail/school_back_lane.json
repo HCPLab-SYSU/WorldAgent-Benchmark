@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "学生组由贫民区边缘接近后门的巷道。",
+  "id": "school_back_lane",
+  "kind": "graph",
+  "name": "学校后门外接近巷",
+  "parent_id": "school_detail",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

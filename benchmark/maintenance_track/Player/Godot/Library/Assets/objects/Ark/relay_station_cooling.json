@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/air_handling_unit.png",
+  "tint": "#ABD0D2",
+  "priority": 42,
+  "state_overlays": [
+    {
+      "field": "phase",
+      "equals": "cooling",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "phase",
+      "equals": "idle",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

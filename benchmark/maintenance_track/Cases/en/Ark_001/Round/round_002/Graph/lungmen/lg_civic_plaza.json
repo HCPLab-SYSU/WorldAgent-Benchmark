@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "A plaza south of the city's public service area, with no pre-set gatherings or unrest.",
+  "id": "lg_civic_plaza",
+  "kind": "graph",
+  "name": "Southern public plaza",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

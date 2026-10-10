@@ -1,0 +1,246 @@
+{
+  "format_version": 1,
+  "title": "双层舞台上的空箱",
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "people": {
+          "availability_id": "A001",
+          "description": "人员类别",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "boxes": {
+          "availability_id": "A002",
+          "description": "独立箱体类别",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "documents": {
+          "availability_id": "A003",
+          "description": "文献载体类别",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "devices": {
+          "availability_id": "A004",
+          "description": "独立器材类别",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "detective": {
+          "availability_id": "A005",
+          "description": "侦探沈葵",
+          "asset_path": "Assets/objects/Myth/detective.json"
+        },
+        "clerk": {
+          "availability_id": "A006",
+          "description": "记录员陆灯",
+          "asset_path": "Assets/objects/Myth/clerk.json"
+        },
+        "board": {
+          "availability_id": "A016",
+          "description": "调查板",
+          "asset_path": "Assets/objects/Myth/case_board.json"
+        },
+        "front_inquiry_door": {
+          "availability_id": "A073",
+          "description": "观众席边取证区隔声出入口",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "inquiry_door": {
+          "availability_id": "A074",
+          "description": "问询室隔声门",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "qiaomai": {
+          "availability_id": "A007",
+          "description": "木工乔麦",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "bailing": {
+          "availability_id": "A008",
+          "description": "演员白翎",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "shixian": {
+          "availability_id": "A010",
+          "description": "看门人石弦",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "show_box": {
+          "availability_id": "A011",
+          "description": "星钉证据箱",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "upper_camera": {
+          "availability_id": "A012",
+          "description": "上层摄录机",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "rear_camera": {
+          "availability_id": "A013",
+          "description": "可迁架的后部摄录机",
+          "asset_path": "Assets/objects/Myth/recorder.json"
+        },
+        "bai_statement": {
+          "availability_id": "A014",
+          "description": "白翎首轮原证词",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "qiao_statement": {
+          "availability_id": "A015",
+          "description": "乔麦首轮原证词",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "old_film": {
+          "availability_id": "A024",
+          "description": "验装原底片",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "control_box": {
+          "availability_id": "A025",
+          "description": "圆钉对照箱",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "film_bag": {
+          "availability_id": "A070",
+          "description": "原底片资料袋",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "left_scale": {
+          "availability_id": "A026",
+          "description": "左秤",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "right_scale": {
+          "availability_id": "A027",
+          "description": "右秤",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "mark_photo": {
+          "availability_id": "A028",
+          "description": "星钉箱特征照片",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "test_cart": {
+          "availability_id": "A034",
+          "description": "空试验台车",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "gauze_lamp": {
+          "availability_id": "A037",
+          "description": "纱幕灯",
+          "asset_path": "Assets/objects/Myth/lamp.json"
+        },
+        "front_observation": {
+          "availability_id": "A035",
+          "description": "首次正面观察纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "rear_observation": {
+          "availability_id": "A036",
+          "description": "首次后沿观察纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "small_evidence": {
+          "availability_id": "A042",
+          "description": "独立小件物证类别",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "original_box": {
+          "availability_id": "A043",
+          "description": "十七号三角钉原箱",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        },
+        "silver_mask": {
+          "availability_id": "A044",
+          "description": "具有旧修补缺口的独立银面具",
+          "asset_path": "Assets/objects/Myth/evidence.json"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "control_key": {
+          "availability_id": "A053",
+          "description": "控制间工作钥匙",
+          "asset_path": "Assets/objects/Myth/key.json"
+        },
+        "selector": {
+          "availability_id": "A054",
+          "description": "断开检修的控制选择器",
+          "asset_path": "Assets/objects/Myth/device.json"
+        },
+        "hanjun": {
+          "availability_id": "A009",
+          "description": "舞监韩隽",
+          "asset_path": "Assets/objects/Myth/witness.json"
+        },
+        "key_register": {
+          "availability_id": "A049",
+          "description": "钥匙登记原页",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "control_order": {
+          "availability_id": "A050",
+          "description": "后送控制原单",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "actor_film": {
+          "availability_id": "A051",
+          "description": "白翎在岗原片",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "carpenter_film": {
+          "availability_id": "A052",
+          "description": "乔麦在岗原片",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "lu_signature_statement": {
+          "availability_id": "A055",
+          "description": "陆灯签单见证原证词",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "shi_door_statement": {
+          "availability_id": "A056",
+          "description": "石弦门口见证原证词",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "evidence_cabinet": {
+          "availability_id": "A058",
+          "description": "最终证物柜",
+          "asset_path": "Assets/objects/Myth/cabinet.json"
+        },
+        "final_report": {
+          "availability_id": "A061",
+          "description": "独立结案报告",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "final_front_observation": {
+          "availability_id": "A059",
+          "description": "最终正面观察纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        },
+        "final_rear_observation": {
+          "availability_id": "A060",
+          "description": "最终后路观察纸",
+          "asset_path": "Assets/objects/Myth/document.json"
+        }
+      }
+    }
+  }
+}

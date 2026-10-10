@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Begin repair work at the cleared tower base; one trigger completes only the stated atomic behavior; other phases require separate triggers",
+  "id": "begin_tower_repair",
+  "kind": "logic",
+  "name": "Begin repair work at the cleared tower base",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actual repairer",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tower": {
+      "description": "Signal tower to be repaired",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

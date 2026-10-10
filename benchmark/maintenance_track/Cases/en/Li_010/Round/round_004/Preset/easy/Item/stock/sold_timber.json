@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "sold timber batch, whose amount and position are independent of other batches",
+  "holder": {
+    "id": "stock_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "sold_timber",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "sold timber batch",
+  "properties": {
+    "name": "sold timber batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

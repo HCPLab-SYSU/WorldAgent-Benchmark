@@ -1,0 +1,34 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "yard personnel; instances have independent identities; each state field is used according to the object's role, and inapplicable fields keep their defaults",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "yard personnel",
+  "properties": {
+    "purpose": {
+      "description": "the fixed role or origin of this object",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "condition": {
+      "description": "personnel injury state: uninjured, injured or stable",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "seat": {
+      "description": "most recently recorded in-car seat; whether still seated is judged together with the current vehicle holding relation, empty when not yet recorded",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

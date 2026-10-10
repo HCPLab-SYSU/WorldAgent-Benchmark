@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Support Team (two people); independent identity and actual state",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "support_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Support Team (two people)",
+  "properties": {
+    "count": 2,
+    "name": "Support Team (two people)",
+    "role": "Support Team (two people)"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

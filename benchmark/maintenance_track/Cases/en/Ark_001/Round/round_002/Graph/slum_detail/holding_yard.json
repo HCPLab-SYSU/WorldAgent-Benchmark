@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The yard extending inside the containment point; no additional prisoners are held here.",
+  "id": "holding_yard",
+  "kind": "graph",
+  "name": "South Yard of the Containment Point",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

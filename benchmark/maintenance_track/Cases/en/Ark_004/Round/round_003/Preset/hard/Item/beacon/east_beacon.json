@@ -1,0 +1,18 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+  "description": "Independent beacon on the east pad",
+  "holder": {
+    "id": "east_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "east_beacon",
+  "item_type_id": "beacon",
+  "kind": "item",
+  "name": "East Beacon",
+  "properties": {},
+  "state": {
+    "checked": false,
+    "tuned": false
+  },
+  "type": "item_instance"
+}

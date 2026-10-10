@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "evidence",
+  "name": "可携带实物和取样载体",
+  "description": "可携带实物和取样载体",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "未采集、已采集等真实阶段"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "物件独立封套的封存状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ]
+  }
+}

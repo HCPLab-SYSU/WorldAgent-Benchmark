@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_aerial",
+  "name": "现场检查天线",
+  "description": "行动者在天线旁检查该设备的线圈，只留下本次检查触发，不写入设备诊断记录，也不改变隔离或供电状态。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场检查的人员"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次检查的原天线"
+    }
+  },
+  "write": null
+}

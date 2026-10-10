@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "end_archiving",
+  "name": "完成本路材料归档",
+  "description": "一名归档人结束已经实际放入指定柜格的本路归档，不补办未发生的领取、移动或放置，不结束原纸看护或锁柜。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本路归档人员"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$person",
+    "path": "state.archiving",
+    "value": false
+  }
+}

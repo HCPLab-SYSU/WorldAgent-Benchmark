@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/workshop.json",
+  "description": "Workstation for cutting, rework, tool mounting and part measurement, including a workpiece table and a machine-side rack",
+  "id": "lathe_bay",
+  "kind": "graph",
+  "name": "Machine bay",
+  "parent_id": "machine_shop",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

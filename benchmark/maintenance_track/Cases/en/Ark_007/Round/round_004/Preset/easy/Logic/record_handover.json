@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Writes the conclusion previously obtained by actual verification into the handover record, completing only this registration; does not substitute writing the conclusion for verification and does not automatically change document custody relations.",
+  "id": "record_handover",
+  "kind": "logic",
+  "name": "Record the document handover conclusion",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "Handover conclusion derived from the actual document locations",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.handover",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$finding"
+  }
+}

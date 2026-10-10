@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "path_relay",
+  "parent_id": "rail_corridor",
+  "name": "中继旁步道",
+  "description": "中继轨台南侧的人员绕行空间",
+  "q": 2,
+  "r": 1,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "an inaccessible planting cell outside the loop",
+  "id": "south_bed",
+  "kind": "graph",
+  "name": "southeast flowerbed",
+  "parent_id": "garden",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

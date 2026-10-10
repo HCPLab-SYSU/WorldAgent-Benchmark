@@ -1,0 +1,26 @@
+{
+  "description": "哨兵听取司机辩解后按规程把同一名未登记乘客置于扣留待复查安排；货车继续处于被扣状态，随后车辆与人员分别移交。",
+  "id": "detain_truck_passenger",
+  "kind": "logic",
+  "name": "扣留货车乘客待复查",
+  "trigger_inputs": {
+    "patient": {
+      "description": "已查获的本轮货车乘客",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patrol": {
+      "description": "执行扣留的哨兵",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.care",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "扣留待复查"
+  },
+  "asset_path": null
+}

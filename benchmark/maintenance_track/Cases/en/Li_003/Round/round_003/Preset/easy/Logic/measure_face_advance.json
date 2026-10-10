@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "the corresponding rescue team measures the actual advance at the work face that has completed this cycle, writing only that face's numeric field, not the overall footage book",
+  "id": "measure_face_advance",
+  "kind": "logic",
+  "name": "measure actual cycle advance at the work face",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the rescue team on the corresponding face",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "advance": {
+      "description": "actual measured metres of advance this cycle",
+      "nullable": false,
+      "value_type": "number"
+    },
+    "face": {
+      "description": "the work face being measured",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.cycle_advance",
+    "target_id": "$face",
+    "target_kind": "item",
+    "value": "$advance"
+  }
+}

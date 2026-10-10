@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "station_ledger",
+  "item_type_id": "ledger",
+  "name": "站务簿",
+  "description": "保留不同站务事实的原始记录簿",
+  "asset_path": "Assets/objects/Ark/relay_station_ledger.json",
+  "properties": {},
+  "state": {
+    "weather_warning": false,
+    "repair_authorized": false,
+    "convoy_ack": false,
+    "recovered": false,
+    "handed_over": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "telegraph"
+  }
+}

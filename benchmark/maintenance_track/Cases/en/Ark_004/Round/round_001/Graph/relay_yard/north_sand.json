@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "Impassable sand covering the ground outside the wall",
+  "id": "north_sand",
+  "kind": "graph",
+  "name": "North Sand",
+  "parent_id": "relay_yard",
+  "q": 5,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

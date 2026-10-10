@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Four supplemental-dye new grey bolts",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "supplement_cloth",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Four supplemental-dye new grey bolts",
+  "properties": {
+    "category": "material",
+    "name": "Four supplemental-dye new grey bolts",
+    "unit": "bolt"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Grey cloth",
+    "process": "Not yet processed",
+    "purchased": false,
+    "quality": "Conforming"
+  },
+  "type": "item_instance"
+}

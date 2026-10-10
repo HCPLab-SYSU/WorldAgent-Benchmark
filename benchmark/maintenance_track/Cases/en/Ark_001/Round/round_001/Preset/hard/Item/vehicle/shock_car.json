@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/truck.json",
+  "description": "Reunion assault squad modified truck",
+  "holder": {
+    "id": "north_checkpoint",
+    "kind": "second_level_graph"
+  },
+  "id": "shock_car",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "Modified truck",
+  "properties": {
+    "kind": "Truck",
+    "name": "Modified truck"
+  },
+  "state": {
+    "blocked": false,
+    "moving": true
+  },
+  "type": "item_instance"
+}

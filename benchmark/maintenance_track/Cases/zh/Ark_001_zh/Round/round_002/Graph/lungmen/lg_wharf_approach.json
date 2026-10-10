@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "从城区接近码头的南侧道路，不代表便衣已执行盯守命令。",
+  "id": "lg_wharf_approach",
+  "kind": "graph",
+  "name": "码头南侧接近路",
+  "parent_id": "lungmen",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

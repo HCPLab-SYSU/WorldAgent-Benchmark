@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "门中通行的灵石，按枚计数",
+  "holder": {
+    "kind": "item",
+    "id": "lin_han"
+  },
+  "id": "spirit_stone",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "灵石",
+  "properties": {
+    "name": "灵石"
+  },
+  "state": {
+    "amount": 0,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

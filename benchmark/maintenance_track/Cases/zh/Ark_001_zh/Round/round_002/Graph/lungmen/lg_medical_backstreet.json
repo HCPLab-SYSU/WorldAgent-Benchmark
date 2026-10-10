@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/street.json",
+  "description": "近卫局和联络处之间的东侧街道。",
+  "id": "lg_medical_backstreet",
+  "kind": "graph",
+  "name": "联络处东侧街道",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "street",
+  "type": "second_level_graph_meta"
+}

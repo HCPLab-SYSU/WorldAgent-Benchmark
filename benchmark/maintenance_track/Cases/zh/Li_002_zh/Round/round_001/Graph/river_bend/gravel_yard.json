@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gravel_yard",
+  "parent_id": "river_bend",
+  "name": "砾料场",
+  "description": "湾滩上的砾料堆存场",
+  "q": 0,
+  "r": -1,
+  "terrain": "ground",
+  "tags": [
+    "mudflat",
+    "no_heavy_vehicle"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

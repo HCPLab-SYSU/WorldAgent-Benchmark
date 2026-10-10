@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "After the raft or boat arrives, unloads troops in the same cell",
+  "id": "north_landing",
+  "kind": "graph",
+  "name": "North Line East Landing",
+  "parent_id": "grey_ford",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

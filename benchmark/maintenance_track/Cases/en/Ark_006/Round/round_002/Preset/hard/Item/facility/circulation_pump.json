@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_pump.json",
+  "description": "independent device that establishes circulation for the coolant pipe",
+  "holder": {
+    "id": "shed",
+    "kind": "second_level_graph"
+  },
+  "id": "circulation_pump",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "circulation pump",
+  "properties": {
+    "purpose": "independent device that establishes circulation for the coolant pipe"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

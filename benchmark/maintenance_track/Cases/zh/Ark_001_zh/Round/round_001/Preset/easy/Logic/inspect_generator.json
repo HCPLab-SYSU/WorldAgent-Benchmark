@@ -1,0 +1,26 @@
+{
+  "description": "维护班查看指定机组的运行、皮带及接头当前状态，记下已经实际巡检；检查本身不修复故障。",
+  "id": "inspect_generator",
+  "kind": "logic",
+  "name": "维护班实际检查机组",
+  "trigger_inputs": {
+    "generator": {
+      "description": "本次实际检查的发电机组",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "leader": {
+      "description": "执行检查的维护班长",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.inspected",
+    "target_id": "$generator",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

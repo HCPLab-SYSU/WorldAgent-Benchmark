@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "west_gate_cell",
+  "parent_id": "harbor",
+  "name": "西闸内侧泊道",
+  "description": "避难艇的内侧泊道；北侧 c30 来水口由西闸控制，c05 与 c06 不穿该闸口",
+  "q": -2,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "结构可用不代表已执行设立、损毁、启用或警戒行动",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "farm_building",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "农业站建筑",
+  "properties": {
+    "name": "农业站建筑",
+    "purpose": "废弃农业站据点建筑"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

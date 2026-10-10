@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "A person actually opens the seal of a designated catalogue folder or protective bag, changing only its sealed state; no contents are pulled out, copied, moved, or authenticated.",
+  "id": "open_record",
+  "kind": "logic",
+  "name": "Open the seal of an existing evidence carrier",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually opens the seal",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "record": {
+      "description": "The existing carrier being opened",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.sealed",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": false
+  }
+}

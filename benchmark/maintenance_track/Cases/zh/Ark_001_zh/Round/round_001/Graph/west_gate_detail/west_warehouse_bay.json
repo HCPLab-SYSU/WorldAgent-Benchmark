@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "由货栈前场进入的库内空间，未增加可获取物资。",
+  "id": "west_warehouse_bay",
+  "kind": "graph",
+  "name": "货栈内部",
+  "parent_id": "west_gate_detail",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

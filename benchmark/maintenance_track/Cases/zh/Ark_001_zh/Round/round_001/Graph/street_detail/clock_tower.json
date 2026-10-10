@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "中央大道路口钟楼的建筑入口。",
+  "id": "clock_tower",
+  "kind": "graph",
+  "name": "钟楼门厅",
+  "parent_id": "street_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

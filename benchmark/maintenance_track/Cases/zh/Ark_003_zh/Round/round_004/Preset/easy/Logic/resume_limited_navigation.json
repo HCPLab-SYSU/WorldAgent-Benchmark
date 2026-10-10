@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "resume_limited_navigation",
+  "name": "限制通航",
+  "description": "将港务状态改为限制通航；不打开任何闸门",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "港务电台"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$radio",
+    "path": "state.navigation",
+    "value": "limited"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "confirm_restoration_conditions",
+  "name": "核实温室恢复条件",
+  "description": "按实际日志或真实回报分别核实停热、解隔离、两组健康苗交接及来源核认；不改写核对对象，不代替签证。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际核对者"
+    },
+    "subjects": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "本次核对涉及的实际对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "逐项核对的真实结果和依据"
+    }
+  },
+  "write": null
+}

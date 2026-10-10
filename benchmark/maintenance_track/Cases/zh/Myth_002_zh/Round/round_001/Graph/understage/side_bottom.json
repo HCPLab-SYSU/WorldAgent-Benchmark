@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "side_bottom",
+  "parent_id": "understage",
+  "name": "侧台楼梯下口",
+  "description": "上层侧台楼梯到达的下层着陆处",
+  "q": 0,
+  "r": -1,
+  "terrain": "corridor",
+  "tags": [
+    "stairs"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

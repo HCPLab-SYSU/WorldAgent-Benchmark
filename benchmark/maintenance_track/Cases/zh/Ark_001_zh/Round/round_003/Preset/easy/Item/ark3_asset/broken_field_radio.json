@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "农业站排水沟内的通信设备残骸",
+  "holder": {
+    "id": "farm_drain",
+    "kind": "second_level_graph"
+  },
+  "id": "broken_field_radio",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "踩碎的对讲机",
+  "properties": {
+    "name": "踩碎的对讲机",
+    "purpose": "农业站排水沟内的通信设备残骸"
+  },
+  "state": {
+    "status": "crushed"
+  },
+  "type": "item_instance"
+}

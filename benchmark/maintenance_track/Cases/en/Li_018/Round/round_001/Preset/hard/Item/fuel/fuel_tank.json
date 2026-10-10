@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "Forty-liter fuel tank at the generator bay, initially zero actual fuel",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "fuel_tank",
+  "item_type_id": "fuel",
+  "kind": "item",
+  "name": "Generator fuel tank",
+  "properties": {
+    "name": "Generator fuel tank"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

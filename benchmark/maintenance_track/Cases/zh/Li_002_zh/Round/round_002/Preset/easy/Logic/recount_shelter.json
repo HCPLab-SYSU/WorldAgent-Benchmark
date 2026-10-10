@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把安置点复核点名结论记入村名册；单项写入 state.content",
+  "id": "recount_shelter",
+  "kind": "logic",
+  "name": "登记安置复核点名",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "village": {
+      "description": "触发时提供的 village",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$village",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Transfer the same clearance operation into its wrap-up phase based on the actual current combat situation; this does not replace the end of any individual battlefield, nor serve as the start of a new execution.",
+  "id": "finish_clearance",
+  "kind": "logic",
+  "name": "The clearance operation enters its final phase",
+  "trigger_inputs": {
+    "operation": {
+      "description": "The actual phase carrier of the same clearance operation",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sources": {
+      "description": "The occurred source that establishes this phase change",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$operation",
+    "target_kind": "item",
+    "value": "winding_down"
+  }
+}

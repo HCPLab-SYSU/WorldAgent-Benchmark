@@ -1,0 +1,215 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "storm_inn_graph",
+  "connections": {
+    "road_outer__road_near": {
+      "id": "road_outer__road_near",
+      "a_id": "road_outer",
+      "b_id": "road_near",
+      "form": "path",
+      "name": "road_outer 至 road_near",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "road_near__porch": {
+      "id": "road_near__porch",
+      "a_id": "road_near",
+      "b_id": "porch",
+      "form": "path",
+      "name": "road_near 至 porch",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_threshold": {
+      "id": "gate_threshold",
+      "a_id": "porch",
+      "b_id": "inn_gate",
+      "form": "path",
+      "name": "porch 至 inn_gate",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inn_gate__entry_lane": {
+      "id": "inn_gate__entry_lane",
+      "a_id": "inn_gate",
+      "b_id": "entry_lane",
+      "form": "path",
+      "name": "inn_gate 至 entry_lane",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "entry_lane__dining_hall": {
+      "id": "entry_lane__dining_hall",
+      "a_id": "entry_lane",
+      "b_id": "dining_hall",
+      "form": "path",
+      "name": "entry_lane 至 dining_hall",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_hall__counter": {
+      "id": "dining_hall__counter",
+      "a_id": "dining_hall",
+      "b_id": "counter",
+      "form": "path",
+      "name": "dining_hall 至 counter",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "counter__room_lane": {
+      "id": "counter__room_lane",
+      "a_id": "counter",
+      "b_id": "room_lane",
+      "form": "path",
+      "name": "counter 至 room_lane",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "room_lane__common_room": {
+      "id": "room_lane__common_room",
+      "a_id": "room_lane",
+      "b_id": "common_room",
+      "form": "path",
+      "name": "room_lane 至 common_room",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_hall__hall_east": {
+      "id": "dining_hall__hall_east",
+      "a_id": "dining_hall",
+      "b_id": "hall_east",
+      "form": "path",
+      "name": "dining_hall 至 hall_east",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hall_east__kitchen_entry": {
+      "id": "hall_east__kitchen_entry",
+      "a_id": "hall_east",
+      "b_id": "kitchen_entry",
+      "form": "path",
+      "name": "hall_east 至 kitchen_entry",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_entry__kitchen": {
+      "id": "kitchen_entry__kitchen",
+      "a_id": "kitchen_entry",
+      "b_id": "kitchen",
+      "form": "path",
+      "name": "kitchen_entry 至 kitchen",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen__wood_lane": {
+      "id": "kitchen__wood_lane",
+      "a_id": "kitchen",
+      "b_id": "wood_lane",
+      "form": "path",
+      "name": "kitchen 至 wood_lane",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "wood_lane__wood_shed": {
+      "id": "wood_lane__wood_shed",
+      "a_id": "wood_lane",
+      "b_id": "wood_shed",
+      "form": "path",
+      "name": "wood_lane 至 wood_shed",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_hall__table1": {
+      "id": "dining_hall__table1",
+      "a_id": "dining_hall",
+      "b_id": "table1",
+      "form": "path",
+      "name": "dining_hall 至 table1",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_hall__table2": {
+      "id": "dining_hall__table2",
+      "a_id": "dining_hall",
+      "b_id": "table2",
+      "form": "path",
+      "name": "dining_hall 至 table2",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dining_hall__table3": {
+      "id": "dining_hall__table3",
+      "a_id": "dining_hall",
+      "b_id": "table3",
+      "form": "path",
+      "name": "dining_hall 至 table3",
+      "description": "真实相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

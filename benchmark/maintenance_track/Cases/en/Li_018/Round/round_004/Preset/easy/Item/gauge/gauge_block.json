@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/workpiece.json",
+  "description": "Standard gauge block in the control room, itself the reference",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "gauge_block",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "Gauge block",
+  "properties": {
+    "name": "Gauge block"
+  },
+  "state": {
+    "calibrated": true,
+    "comparison": "pending",
+    "correction": "no reading",
+    "thermal": "unsettled",
+    "valid_until": "reference"
+  },
+  "type": "item_instance"
+}

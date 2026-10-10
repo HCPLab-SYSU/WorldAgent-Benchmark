@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Chen/patient.json",
+  "description": "patient entity type in the Copper Valley case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "patient",
+  "kind": "item",
+  "name": "patient",
+  "properties": {
+    "condition": {
+      "description": "fixed description field of condition ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "treated": {
+      "description": "current state of treated ",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

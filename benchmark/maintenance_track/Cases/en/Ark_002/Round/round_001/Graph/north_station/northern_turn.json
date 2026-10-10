@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "northern_turn",
+  "parent_id": "north_station",
+  "name": "Northern Turn",
+  "description": "Clinic north-gate branch splitting off the storetrail",
+  "q": 2,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

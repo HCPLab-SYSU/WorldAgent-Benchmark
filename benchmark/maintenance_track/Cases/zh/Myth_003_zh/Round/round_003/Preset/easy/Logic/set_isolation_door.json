@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "set_isolation_door",
+  "name": "开闭实际隔音门",
+  "description": "人在门的实际连接端点一侧开闭隔音门；关闭时连接不可通行，打开后恢复通行，不自动开启或结束访谈记录。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "门旁实际操作者"
+    },
+    "door": {
+      "value_type": "connection_ref",
+      "nullable": false,
+      "description": "本扇门的实际连接"
+    },
+    "opened": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "是否实际打开"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$door",
+    "path": "state.enterable",
+    "value": "$opened"
+  }
+}

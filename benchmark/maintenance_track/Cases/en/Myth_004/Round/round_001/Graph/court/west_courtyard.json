@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "Covered passage that bypasses the central foot traffic",
+  "id": "west_courtyard",
+  "kind": "graph",
+  "name": "West Courtyard North Section",
+  "parent_id": "court",
+  "q": -2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "covered"
+  ],
+  "terrain": "courtyard",
+  "type": "second_level_graph_meta"
+}

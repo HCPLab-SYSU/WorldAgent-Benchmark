@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "住宿条呈送到侦探手中；单项写入 holder",
+  "id": "send_lodging_note",
+  "kind": "logic",
+  "name": "呈送住宿条",
+  "trigger_inputs": {
+    "object": {
+      "description": "触发时提供的 object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "触发时提供的 recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

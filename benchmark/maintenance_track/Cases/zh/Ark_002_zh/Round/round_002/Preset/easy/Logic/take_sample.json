@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "take_sample",
+  "name": "采集患者样本",
+  "description": "医护把指定患者的咽部样本采入样本管，只登记已采集样本的来源，不包含检验诊断。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "样本来自的患者"
+    },
+    "tube": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于采集的样本管"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$tube",
+    "path": "state.source",
+    "value": "$patient"
+  }
+}

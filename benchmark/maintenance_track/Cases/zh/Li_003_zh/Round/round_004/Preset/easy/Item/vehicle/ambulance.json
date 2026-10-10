@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "转运送医的救护车",
+  "holder": {
+    "id": "ambulance_bay",
+    "kind": "second_level_graph"
+  },
+  "id": "ambulance",
+  "item_type_id": "vehicle",
+  "kind": "item",
+  "name": "救护车",
+  "properties": {
+    "category": "vehicle",
+    "name": "救护车"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

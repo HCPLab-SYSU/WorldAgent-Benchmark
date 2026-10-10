@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Junction of the work corridor, manual passage and garden",
+  "id": "inner_hall",
+  "kind": "graph",
+  "name": "Inner Hall",
+  "parent_id": "rune_hall",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

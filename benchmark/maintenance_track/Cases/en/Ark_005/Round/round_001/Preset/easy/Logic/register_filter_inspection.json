@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Register a filter that was earlier inspected as workable as having passed inspection, changing only the registration state; it does not replace the actual inspection or start air exchange.",
+  "id": "register_filter_inspection",
+  "kind": "logic",
+  "name": "Register Filter Inspection Result",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the on-site registrar",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the original filter that was actually inspected earlier",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.checked",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

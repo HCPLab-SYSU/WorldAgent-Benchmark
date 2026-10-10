@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The dormitory where the dorm warden counts heads and finds two students missing.",
+  "id": "school_dormitory",
+  "kind": "graph",
+  "name": "School dormitory",
+  "parent_id": "school_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "dormitory",
+  "type": "second_level_graph_meta"
+}

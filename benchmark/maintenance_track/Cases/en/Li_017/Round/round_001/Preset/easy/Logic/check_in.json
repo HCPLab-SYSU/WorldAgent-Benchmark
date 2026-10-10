@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Check in at the lobby; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "check_in",
+  "kind": "logic",
+  "name": "Check in at the lobby",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": true
+  }
+}

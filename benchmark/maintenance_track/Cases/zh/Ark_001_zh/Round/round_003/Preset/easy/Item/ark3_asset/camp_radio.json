@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "农业站临时据点中留下的无线电设备",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "camp_radio",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "据点无线电设备",
+  "properties": {
+    "name": "据点无线电设备",
+    "purpose": "农业站临时据点中留下的无线电设备"
+  },
+  "state": {
+    "status": "present"
+  },
+  "type": "item_instance"
+}

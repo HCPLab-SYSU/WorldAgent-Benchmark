@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "ice-pass camp facility; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "pass_camp",
+    "kind": "second_level_graph"
+  },
+  "id": "ice_camp_site",
+  "item_type_id": "work",
+  "kind": "item",
+  "name": "ice-pass camp facility",
+  "properties": {
+    "name": "ice-pass camp facility"
+  },
+  "state": {
+    "phase": "unbuilt"
+  },
+  "type": "item_instance"
+}

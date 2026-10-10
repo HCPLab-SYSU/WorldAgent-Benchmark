@@ -1,0 +1,54 @@
+{
+  "kind": "object",
+  "render": "winch",
+  "sprite": null,
+  "tint": "#D6AB61",
+  "priority": 55,
+  "state_overlays": [
+    {
+      "field": "direction",
+      "equals": "platform",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "direction",
+      "equals": "refuge",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "direction",
+      "equals": "避风台",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "direction",
+      "equals": "refuge",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "working",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "complete",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "power",
+      "equals": "isolated",
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "power",
+      "equals": "on",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "power",
+      "equals": "off",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

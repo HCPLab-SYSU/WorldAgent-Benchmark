@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ridge.json",
+  "description": "climb fixed-rope section; a real cell in this bounded region",
+  "id": "ridge_climb",
+  "kind": "graph",
+  "name": "climb fixed-rope section",
+  "parent_id": "signal_ridge",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ridge",
+  "type": "second_level_graph_meta"
+}

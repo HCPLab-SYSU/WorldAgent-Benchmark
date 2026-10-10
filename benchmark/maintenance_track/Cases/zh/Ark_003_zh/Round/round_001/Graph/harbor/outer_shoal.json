@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "outer_shoal",
+  "parent_id": "harbor",
+  "name": "外湾浅礁",
+  "description": "小艇也不能进入的浅礁水域",
+  "q": 2,
+  "r": -3,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

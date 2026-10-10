@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "桥面稳定工作进行时固定东桥台支撑；单项写入 state.secured",
+  "id": "secure_east_support",
+  "kind": "logic",
+  "name": "桥面稳定工作进行时固定东桥台支撑",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "触发时提供的 bridge",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "support": {
+      "description": "触发时提供的 support",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "worker": {
+      "description": "触发时提供的 worker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$support",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "relief_guard",
+  "item_type_id": "force",
+  "name": "共管接班守渡兵",
+  "description": "共管接班守渡兵；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "guard_barracks"
+  },
+  "properties": {
+    "name": "共管接班守渡兵",
+    "side": "共管"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "breaking the barrier uses up the only barrier-breaking talisman; implements only this single-path write and does not replace arrival or other stages",
+  "id": "consume_ward_talisman",
+  "kind": "logic",
+  "name": "breaking the barrier uses up the only barrier-breaking talisman",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "Branch section leading to the original compartment door",
+  "id": "sleeper_aisle_rear",
+  "kind": "graph",
+  "name": "Sleeper rear aisle",
+  "parent_id": "train",
+  "q": -3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

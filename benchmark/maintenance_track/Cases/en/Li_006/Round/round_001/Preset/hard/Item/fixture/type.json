@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Fixed facilities and portable medic tent kits; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "convoy"
+    ],
+    "mode": "required"
+  },
+  "id": "fixture",
+  "kind": "item",
+  "name": "Fixed facilities and portable medic tent kits",
+  "properties": {
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

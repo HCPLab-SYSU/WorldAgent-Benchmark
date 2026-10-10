@@ -1,0 +1,15 @@
+{
+  "description": "撬开仓库后门时实际打开其通行连接；门体状态另行写入，不能仅凭名称让搬运穿过仍关闭的门。",
+  "id": "ark1_open_warehouse_passage",
+  "kind": "logic",
+  "name": "打开仓库后门通路",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "north_warehouse_rear__north_warehouse",
+    "target_kind": "connection",
+    "value": true
+  },
+  "asset_path": null
+}

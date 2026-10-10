@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "original_box",
+  "item_type_id": "container",
+  "name": "十七号三角钉红箱",
+  "description": "景片库原有的封口红箱，本次调查尚未检查其标记或打开箱盖",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "mark": "红色正面，底部三角铆钉，十七号原封条"
+  },
+  "state": {
+    "examination": null,
+    "mass": null,
+    "closure": "sealed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "store"
+  }
+}

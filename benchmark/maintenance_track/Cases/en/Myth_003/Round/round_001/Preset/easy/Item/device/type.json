@@ -1,0 +1,36 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "Mutually independent instruments and cabinets, retaining on/off, lock, and receipt records",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "device",
+  "kind": "item",
+  "name": "Optical devices and storage cabinets",
+  "properties": {},
+  "state": {
+    "light_mode": {
+      "description": "The current illumination mode of optical equipment; does not replace the powered state",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "locked": {
+      "description": "Whether a storage cabinet is locked",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "powered": {
+      "description": "Whether an optical device is lit",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "receipt": {
+      "description": "Sign-off record for materials received at the cabinet",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

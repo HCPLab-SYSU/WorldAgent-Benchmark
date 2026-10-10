@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_skin",
+  "item_type_id": "water_skin",
+  "name": "备用水囊",
+  "description": "备用水囊；与各轮故事所述为同一真实身份",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "备用水囊",
+    "capacity": 4
+  },
+  "state": {
+    "condition": "needs_patch",
+    "stock": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "camel_train"
+  }
+}

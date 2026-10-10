@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "west section of the town road; the physical object is located in this cell",
+  "id": "town_lane2",
+  "kind": "graph",
+  "name": "west section of the town road",
+  "parent_id": "storm_inn",
+  "q": -5,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

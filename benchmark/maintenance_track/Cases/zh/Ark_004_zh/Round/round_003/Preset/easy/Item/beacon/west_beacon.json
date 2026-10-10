@@ -1,0 +1,18 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_beacon",
+  "item_type_id": "beacon",
+  "name": "西信标",
+  "description": "西坪独立信标",
+  "asset_path": "Assets/objects/Ark/relay_station_beacon.json",
+  "properties": {},
+  "state": {
+    "tuned": false,
+    "checked": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_pad"
+  }
+}

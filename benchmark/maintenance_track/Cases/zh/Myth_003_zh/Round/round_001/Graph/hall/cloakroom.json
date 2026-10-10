@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "cloakroom",
+  "parent_id": "hall",
+  "name": "衣物暂存间",
+  "description": "阅览来客的衣物寄存区域",
+  "q": -1,
+  "r": 2,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

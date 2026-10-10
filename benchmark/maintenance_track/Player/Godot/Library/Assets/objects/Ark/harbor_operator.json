@@ -1,0 +1,14 @@
+{
+  "kind": "object",
+  "render": "sprite",
+  "sprite": "Textures/Ark/tactical_operator.png",
+  "tint": "#FFFFFF",
+  "priority": 16,
+  "state_overlays": [
+    {
+      "field": "registered",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    }
+  ]
+}

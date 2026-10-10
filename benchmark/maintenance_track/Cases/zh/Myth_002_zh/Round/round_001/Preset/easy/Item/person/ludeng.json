@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "ludeng",
+  "item_type_id": "person",
+  "name": "陆灯",
+  "description": "独立记录员，也是当晚亲见签单的人",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {
+    "role": "记录员"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "desk"
+  }
+}

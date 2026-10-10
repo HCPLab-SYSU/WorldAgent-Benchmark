@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "resident_group_28",
+  "item_type_id": "person",
+  "name": "二十八名居民群体",
+  "description": "二十八名居民群体；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "residence_south"
+  },
+  "properties": {
+    "name": "二十八名居民群体",
+    "role": "二十八名居民群体"
+  },
+  "state": {
+    "status": "在家"
+  }
+}

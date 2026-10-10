@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "guide_rope",
+  "item_type_id": "rope",
+  "name": "洞口长引导绳",
+  "description": "洞口长引导绳；布设完成时洞口固定端为唯一 holder，长尾沿入口中段洞道延伸到前厅供接触检查，永久留设，不作为另一条可回收渡隙绳使用。",
+  "properties": {
+    "name": "洞口长引导绳"
+  },
+  "state": {
+    "phase": "packed",
+    "tested": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "a_yan"
+  },
+  "asset_path": "Assets/objects/Li/rope.json"
+}

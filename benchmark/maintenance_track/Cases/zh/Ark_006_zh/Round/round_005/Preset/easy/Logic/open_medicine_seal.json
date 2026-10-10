@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_medicine_seal",
+  "name": "开启原药封",
+  "description": "在实际治疗开始时开启同一份药品封口，只改变药封状态，不代替消耗和治疗。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际开启者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次治疗所用的原药"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.sealed",
+    "value": false
+  }
+}

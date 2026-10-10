@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "被鼓动而聚集的感染者群体；与鼓动者和维持秩序军警是不同身份。",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "water_tower"
+  },
+  "id": "slum_crowd",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "旧水塔聚集感染者",
+  "properties": {
+    "name": "旧水塔聚集感染者",
+    "role": "感染者群体"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

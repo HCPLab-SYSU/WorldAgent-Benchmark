@@ -1,0 +1,18 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "weaving workshop work area",
+  "id": "weaving_hall",
+  "kind": "graph",
+  "name": "weaving workshop",
+  "parent_id": "weaving_order_graph",
+  "second_level_graph_ids": [
+    "inspect_bench",
+    "sub_rack",
+    "hall_yard",
+    "weigh_post",
+    "service_walk",
+    "yard_drain"
+  ],
+  "type": "first_level_graph_meta"
+}

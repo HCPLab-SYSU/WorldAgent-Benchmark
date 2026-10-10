@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Water before the gate reached from the lock chamber; reaching the outer bay requires passing c08, controlled by the East Gate",
+  "id": "east_gate_cell",
+  "kind": "graph",
+  "name": "East Gate Inner Mouth",
+  "parent_id": "harbor",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

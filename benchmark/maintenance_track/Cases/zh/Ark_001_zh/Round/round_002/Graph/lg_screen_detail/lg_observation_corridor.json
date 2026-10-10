@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "常规观察区后侧走廊，与后来启用的旧货仓隔离区区分。",
+  "id": "lg_observation_corridor",
+  "kind": "graph",
+  "name": "常规观察后走廊",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

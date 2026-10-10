@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Register a weather message; this action only completes this direct state change and does not automatically perform any other action.",
+  "id": "register_weather",
+  "kind": "logic",
+  "name": "Register a weather message",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "message": {
+      "description": "this weather message",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "target": {
+      "description": "The target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.weather",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$message"
+  }
+}

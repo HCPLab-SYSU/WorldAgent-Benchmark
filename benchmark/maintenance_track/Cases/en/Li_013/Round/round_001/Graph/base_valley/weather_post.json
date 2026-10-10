@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "weather post; a real cell in this bounded region",
+  "id": "weather_post",
+  "kind": "graph",
+  "name": "weather post",
+  "parent_id": "base_valley",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

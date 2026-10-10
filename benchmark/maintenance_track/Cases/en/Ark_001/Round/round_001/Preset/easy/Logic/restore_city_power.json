@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The restarted backup unit actually restores the city's power supply.",
+  "id": "restore_city_power",
+  "kind": "logic",
+  "name": "Backup unit restores the city's power supply",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "power_grid",
+    "target_kind": "item",
+    "value": "stable"
+  }
+}

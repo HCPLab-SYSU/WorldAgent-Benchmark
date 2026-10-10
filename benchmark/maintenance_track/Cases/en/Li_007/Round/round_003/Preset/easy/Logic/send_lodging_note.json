@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "Hand the lodging note to the detective; single-field write to holder",
+  "id": "send_lodging_note",
+  "kind": "logic",
+  "name": "Deliver the lodging note",
+  "trigger_inputs": {
+    "object": {
+      "description": "the object provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "the recipient provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

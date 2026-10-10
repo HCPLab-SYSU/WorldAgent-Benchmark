@@ -1,0 +1,52 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "caravan_record",
+  "name": "caravan_record",
+  "description": "沙海补水线 caravan_record 实体；holder为真实位置，记录不代替物态",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "name 的真实状态或固定属性"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "category 的真实状态或固定属性"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "content 的真实状态或固定属性"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "phase 的真实状态或固定属性"
+    },
+    "signed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "signed 的真实状态或固定属性"
+    },
+    "archived": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "archived 的真实状态或固定属性"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "work_crew",
+      "convoy_team",
+      "caravan_record"
+    ]
+  }
+}

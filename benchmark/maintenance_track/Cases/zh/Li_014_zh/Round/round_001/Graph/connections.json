@@ -1,0 +1,189 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "dune_caravan_graph",
+  "connections": {
+    "camp_court_log_tent": {
+      "id": "camp_court_log_tent",
+      "a_id": "camp_court",
+      "b_id": "log_tent",
+      "form": "road",
+      "name": "camp_court 至 log_tent",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_court_well_row": {
+      "id": "camp_court_well_row",
+      "a_id": "camp_court",
+      "b_id": "well_row",
+      "form": "road",
+      "name": "camp_court 至 well_row",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_court_camel_pen": {
+      "id": "camp_court_camel_pen",
+      "a_id": "camp_court",
+      "b_id": "camel_pen",
+      "form": "road",
+      "name": "camp_court 至 camel_pen",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_court_saddle_rack": {
+      "id": "camp_court_saddle_rack",
+      "a_id": "camp_court",
+      "b_id": "saddle_rack",
+      "form": "road",
+      "name": "camp_court 至 saddle_rack",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_court_guide_hut": {
+      "id": "camp_court_guide_hut",
+      "a_id": "camp_court",
+      "b_id": "guide_hut",
+      "form": "road",
+      "name": "camp_court 至 guide_hut",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_court_camp_gate_lane": {
+      "id": "camp_court_camp_gate_lane",
+      "a_id": "camp_court",
+      "b_id": "camp_gate_lane",
+      "form": "road",
+      "name": "camp_court 至 camp_gate_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "well_row_ration_shed": {
+      "id": "well_row_ration_shed",
+      "a_id": "well_row",
+      "b_id": "ration_shed",
+      "form": "road",
+      "name": "well_row 至 ration_shed",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_gate_lane_ration_shed": {
+      "id": "camp_gate_lane_ration_shed",
+      "a_id": "camp_gate_lane",
+      "b_id": "ration_shed",
+      "form": "road",
+      "name": "camp_gate_lane 至 ration_shed",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_gate_lane_gate_mound": {
+      "id": "camp_gate_lane_gate_mound",
+      "a_id": "camp_gate_lane",
+      "b_id": "gate_mound",
+      "form": "road",
+      "name": "camp_gate_lane 至 gate_mound",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_mound_sand_approach": {
+      "id": "gate_mound_sand_approach",
+      "a_id": "gate_mound",
+      "b_id": "sand_approach",
+      "form": "road",
+      "name": "gate_mound 至 sand_approach",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sand_approach_sand_edge": {
+      "id": "sand_approach_sand_edge",
+      "a_id": "sand_approach",
+      "b_id": "sand_edge",
+      "form": "road",
+      "name": "sand_approach 至 sand_edge",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sand_edge_edge_camp": {
+      "id": "sand_edge_edge_camp",
+      "a_id": "sand_edge",
+      "b_id": "edge_camp",
+      "form": "road",
+      "name": "sand_edge 至 edge_camp",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "sand_edge_marker_lane": {
+      "id": "sand_edge_marker_lane",
+      "a_id": "sand_edge",
+      "b_id": "marker_lane",
+      "form": "road",
+      "name": "sand_edge 至 marker_lane",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "marker_lane_marker_first": {
+      "id": "marker_lane_marker_first",
+      "a_id": "marker_lane",
+      "b_id": "marker_first",
+      "form": "road",
+      "name": "marker_lane 至 marker_first",
+      "description": "相邻地块间真实通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

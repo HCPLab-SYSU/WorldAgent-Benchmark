@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "depot_store",
+  "item_type_id": "store",
+  "name": "留粮百石的起运仓",
+  "description": "留粮百石的起运仓；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/crate.json",
+  "properties": {
+    "name": "留粮百石的起运仓",
+    "capacity": 500
+  },
+  "state": {
+    "quantity": 100,
+    "checked": 0,
+    "phase": "closed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_yard"
+  }
+}

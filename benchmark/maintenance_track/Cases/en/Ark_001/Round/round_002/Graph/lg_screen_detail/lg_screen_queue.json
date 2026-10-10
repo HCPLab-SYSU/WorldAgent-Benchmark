@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "Waiting apron outside the entrance, with no increase in the number of people waiting.",
+  "id": "lg_screen_queue",
+  "kind": "graph",
+  "name": "Screening entrance waiting apron",
+  "parent_id": "lg_screen_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

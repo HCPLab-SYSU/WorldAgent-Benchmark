@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mark_flag",
+  "item_type_id": "gear",
+  "name": "残骸标记旗",
+  "description": "残骸标记旗；全故事中保持同一身份，不以登记册代替此实物",
+  "properties": {
+    "name": "残骸标记旗"
+  },
+  "state": {
+    "phase": "packed",
+    "quantity": 1
+  },
+  "holder": {
+    "kind": "item",
+    "id": "rescue_team"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

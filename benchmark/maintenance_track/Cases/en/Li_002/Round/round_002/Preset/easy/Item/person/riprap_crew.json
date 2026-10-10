@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "riprap crew with an independent position and state",
+  "holder": {
+    "id": "levee_head",
+    "kind": "second_level_graph"
+  },
+  "id": "riprap_crew",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "riprap crew",
+  "properties": {
+    "name": "riprap crew",
+    "role": "riprap crew"
+  },
+  "state": {
+    "status": "standing by"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/farmland.json",
+  "description": "The desolate ground around the barn, adding no vehicle appearance events.",
+  "id": "east_barn_court",
+  "kind": "graph",
+  "name": "Open ground outside the barn",
+  "parent_id": "east_outskirts",
+  "q": 4,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "farmland",
+  "type": "second_level_graph_meta"
+}

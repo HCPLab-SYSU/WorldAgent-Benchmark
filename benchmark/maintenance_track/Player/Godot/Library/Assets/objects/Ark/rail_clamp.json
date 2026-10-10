@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "winch",
+  "sprite": null,
+  "tint": "#BDA767",
+  "priority": 50,
+  "state_overlays": [
+    {
+      "field": "locked",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    },
+    {
+      "field": "locked",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    }
+  ]
+}

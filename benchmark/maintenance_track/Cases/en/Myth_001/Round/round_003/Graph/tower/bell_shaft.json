@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/void.json",
+  "description": "a sealed empty shaft beside the stairs, not passable floor",
+  "id": "bell_shaft",
+  "kind": "graph",
+  "name": "central shaft",
+  "parent_id": "tower",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "void",
+  "type": "second_level_graph_meta"
+}

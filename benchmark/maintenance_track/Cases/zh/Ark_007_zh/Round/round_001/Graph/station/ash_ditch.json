@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ash_ditch",
+  "parent_id": "station",
+  "name": "后勤排灰沟",
+  "description": "后勤出口旁的排灰深沟，不能跨过",
+  "q": 0,
+  "r": 2,
+  "terrain": "drainage",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

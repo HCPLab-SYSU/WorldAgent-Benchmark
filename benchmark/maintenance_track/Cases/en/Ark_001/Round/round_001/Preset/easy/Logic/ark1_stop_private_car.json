@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "The hospital security guard stops the private car attempting to enter the emergency room access lane; only changes that object's state.moving; does not automatically complete other movement, observation, or subsequent results.",
+  "id": "ark1_stop_private_car",
+  "kind": "logic",
+  "name": "The hospital security guard stops the private car attempting to enter the emergency room access lane",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moving",
+    "target_id": "ark1_private_car",
+    "target_kind": "item",
+    "value": false
+  }
+}

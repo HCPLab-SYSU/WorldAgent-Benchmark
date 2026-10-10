@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "shipping_note",
+  "item_type_id": "record",
+  "name": "船期问条",
+  "description": "船期问条",
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "船期问条",
+    "category": "record",
+    "source_text": "无"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

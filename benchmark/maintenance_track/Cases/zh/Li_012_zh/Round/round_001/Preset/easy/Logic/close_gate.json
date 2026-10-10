@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_gate",
+  "name": "从大门内侧关闭唯一进出连接",
+  "description": "从大门内侧关闭唯一进出连接；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已在inn_gate的伙计"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "gate_threshold",
+    "path": "state.enterable",
+    "value": false
+  },
+  "asset_path": null
+}

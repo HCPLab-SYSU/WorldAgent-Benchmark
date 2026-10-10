@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "The nine chests actually remaining at the tally; kept as a distinct identity from the one missing chest recovered later",
+  "holder": {
+    "id": "stack_store",
+    "kind": "second_level_graph"
+  },
+  "id": "remaining_chests",
+  "item_type_id": "goods",
+  "kind": "item",
+  "name": "Nine Remaining Official Silver Chests in the Warehouse",
+  "properties": {
+    "name": "Nine Remaining Official Silver Chests in the Warehouse",
+    "unit": "chest"
+  },
+  "state": {
+    "amount": 9,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "type": "item_instance"
+}

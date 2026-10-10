@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_respirator.json",
+  "description": "A respirator that can be collected from the supply room",
+  "holder": {
+    "id": "supply_room",
+    "kind": "second_level_graph"
+  },
+  "id": "respirator",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Respirator",
+  "properties": {},
+  "state": {
+    "checked": false,
+    "open": false,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

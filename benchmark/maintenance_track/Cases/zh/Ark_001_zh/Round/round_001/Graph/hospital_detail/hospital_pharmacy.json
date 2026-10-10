@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "门诊药房空间，不自动新增可用药物库存。",
+  "id": "hospital_pharmacy",
+  "kind": "graph",
+  "name": "门诊药房",
+  "parent_id": "hospital_detail",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

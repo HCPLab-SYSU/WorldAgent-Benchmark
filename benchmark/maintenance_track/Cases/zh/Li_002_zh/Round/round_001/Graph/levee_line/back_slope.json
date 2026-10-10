@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "back_slope",
+  "parent_id": "levee_line",
+  "name": "背水坡脚",
+  "description": "堤防背水侧的坡脚",
+  "q": 3,
+  "r": -1,
+  "terrain": "grass",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

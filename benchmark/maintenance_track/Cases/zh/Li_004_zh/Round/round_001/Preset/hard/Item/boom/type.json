@@ -1,0 +1,29 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "boom",
+  "name": "单线河栅及其残木",
+  "description": "单线河栅及其残木；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "名称"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "未设、封锁、已冲破、拆除、回收入库"
+    }
+  }
+}

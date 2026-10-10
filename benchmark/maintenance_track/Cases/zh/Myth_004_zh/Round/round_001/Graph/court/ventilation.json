@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ventilation",
+  "parent_id": "court",
+  "name": "通风设备基座",
+  "description": "固定设备占地，不可从包装区穿越",
+  "q": 3,
+  "r": -2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

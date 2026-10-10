@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "Independent person; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "Independent person",
+  "properties": {
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "activity": {
+      "description": "current actual work state; start and end are written separately",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "in_custody": {
+      "description": "whether this person is formally in custody",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "summoned": {
+      "description": "whether this person has actually been summoned",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The reinforcement team changes from standby to dispatch after receiving the alarm at the fire station; includes no movement to the lane mouth",
+  "id": "log_reinforce",
+  "kind": "logic",
+  "name": "Fire reinforcement dispatch",
+  "trigger_inputs": {
+    "team": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$team",
+    "target_kind": "item",
+    "value": "dispatched"
+  }
+}

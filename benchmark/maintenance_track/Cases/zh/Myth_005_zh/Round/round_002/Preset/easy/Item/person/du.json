@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "du",
+  "item_type_id": "person",
+  "name": "机务员杜衡",
+  "description": "机务员杜衡，初在调度室内侧投影台",
+  "asset_path": "Assets/objects/Myth/clerk.json",
+  "properties": {
+    "source": "机务员杜衡，初在调度室内侧投影台"
+  },
+  "state": {
+    "observing": false,
+    "interviewing": false,
+    "analyzing": false,
+    "testimony": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dispatch_projection"
+  }
+}

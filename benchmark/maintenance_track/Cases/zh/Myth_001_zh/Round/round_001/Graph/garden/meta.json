@@ -1,0 +1,31 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "garden",
+  "parent_id": "thirteenth_chime",
+  "name": "钟庭",
+  "description": "围墙内的步道环路、钟旁空地与不可穿越的水池花坛，边长3米",
+  "cell_size": 3.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "north_entry",
+    "north_path",
+    "courtyard",
+    "tower_approach",
+    "east_path",
+    "east_turn",
+    "pond",
+    "pond_reed",
+    "garden_east_wall",
+    "south_path",
+    "south_gate",
+    "west_path",
+    "west_turn",
+    "west_gate",
+    "northwest_path",
+    "flowerbed",
+    "drain",
+    "southwest_bench",
+    "south_bed"
+  ]
+}

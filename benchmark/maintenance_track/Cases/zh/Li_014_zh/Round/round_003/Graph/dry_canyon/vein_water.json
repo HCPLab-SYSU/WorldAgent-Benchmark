@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "vein_water",
+  "parent_id": "dry_canyon",
+  "name": "水脉开放水体",
+  "description": "水脉开放水体的真实空间地块",
+  "q": 3,
+  "r": 3,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

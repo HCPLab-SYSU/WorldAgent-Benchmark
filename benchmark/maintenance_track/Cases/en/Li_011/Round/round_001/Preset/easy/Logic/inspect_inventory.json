@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Count quantity on site where the actual material is; a single trigger completes only this action, not automatically its prerequisites, movement or subsequent registration.",
+  "id": "inspect_inventory",
+  "kind": "logic",
+  "name": "Count quantity on site where the actual material is",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The actual executing actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "object": {
+      "description": "The single actual object of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

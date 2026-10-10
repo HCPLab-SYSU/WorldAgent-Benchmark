@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "the patroller starts patrolling after reaching the onshore road start; does not include walking along the road or completion",
+  "id": "patrol_channel_out",
+  "kind": "logic",
+  "name": "start onshore patrol",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the person who actually performs the on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "patrolling"
+  }
+}

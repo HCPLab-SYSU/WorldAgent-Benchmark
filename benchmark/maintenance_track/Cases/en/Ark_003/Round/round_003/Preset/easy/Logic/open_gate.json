@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Open one gate via the control linkage; it performs no implicit draining or boat movement",
+  "id": "open_gate",
+  "kind": "logic",
+  "name": "Open the gate",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "gate": {
+      "description": "The gate opened this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.open",
+    "target_id": "$gate",
+    "target_kind": "item",
+    "value": true
+  }
+}

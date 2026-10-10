@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_supply.json",
+  "description": "Telegram from the disaster courier: the sand wall will arrive tonight.",
+  "holder": {
+    "id": "tower",
+    "kind": "second_level_graph"
+  },
+  "id": "disaster_telegram",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "disaster courier telegram",
+  "properties": {
+    "purpose": "Telegram from the disaster courier: the sand wall will arrive tonight."
+  },
+  "state": {
+    "consumed": false,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

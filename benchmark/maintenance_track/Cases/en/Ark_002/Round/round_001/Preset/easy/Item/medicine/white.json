@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_white.json",
+  "description": "Batch North-Med White; clinic backup antidote independent of the blue tag",
+  "holder": {
+    "id": "store",
+    "kind": "second_level_graph"
+  },
+  "id": "white",
+  "item_type_id": "medicine",
+  "kind": "item",
+  "name": "White-tag Antidote",
+  "properties": {
+    "medicine": "clinic backup antidote"
+  },
+  "state": {
+    "acceptance": "not accepted",
+    "counted": false,
+    "sealed": false,
+    "temperature": 4
+  },
+  "type": "item_instance"
+}

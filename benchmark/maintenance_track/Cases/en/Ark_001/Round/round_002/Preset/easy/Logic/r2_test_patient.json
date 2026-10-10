@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Medical staff use screening reagents to test the suspected individual on site, writing the actual result into that person's screening. positive indicates positive; examined_unspecified only records that the test was administered, and does not declare negative or clearance.",
+  "id": "r2_test_patient",
+  "kind": "logic",
+  "name": "Screen a suspected individual",
+  "trigger_inputs": {
+    "medic": {
+      "description": "On-site medical staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "patient": {
+      "description": "The person tested this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reagent": {
+      "description": "The reagent actually used",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "result": {
+      "description": "The test conclusion for this case, or a tested status with no specified conclusion",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.screening",
+    "target_id": "$patient",
+    "target_kind": "item",
+    "value": "$result"
+  }
+}

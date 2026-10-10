@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "城郊三处制高点能够直视的排热塔；观测视线不等于通路。",
+  "id": "heat_tower",
+  "kind": "graph",
+  "name": "移动引擎排热塔",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

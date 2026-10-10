@@ -1,0 +1,34 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "force",
+  "name": "具独立身份的整支队伍",
+  "description": "具独立身份的整支队伍；单一身份，位置由holder唯一表达",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "gear"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "队伍名称"
+    },
+    "side": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "阵营身份，原守军与上游残部严格分开"
+    }
+  },
+  "state": {
+    "status": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "队伍当前实际阶段"
+    }
+  }
+}

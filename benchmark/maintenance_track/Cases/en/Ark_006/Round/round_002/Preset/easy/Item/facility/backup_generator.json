@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_generator.json",
+  "description": "backup genset with an intact core, whose pressure anomaly comes from a crack in the coolant pipe",
+  "holder": {
+    "id": "shed",
+    "kind": "second_level_graph"
+  },
+  "id": "backup_generator",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "backup generator",
+  "properties": {
+    "purpose": "backup genset with an intact core, whose pressure anomaly comes from a crack in the coolant pipe"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

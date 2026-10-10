@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "水塔阵地留下的空弹壳，是否被发现需要实际观察",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "empty_casings",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "水塔空弹壳",
+  "properties": {
+    "function": "遗弃物",
+    "name": "水塔空弹壳"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

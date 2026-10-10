@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "description": "the innkeeper of the town inn",
+  "holder": {
+    "id": "town_inn",
+    "kind": "second_level_graph"
+  },
+  "id": "innkeeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Innkeeper",
+  "properties": {
+    "name": "Innkeeper",
+    "role": "Innkeeper"
+  },
+  "state": {
+    "ambush": false,
+    "knowledge": "has not yet received news of the case",
+    "ready": false,
+    "restrained": "free",
+    "summoned": false,
+    "watching": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "哨位勤务房间，与单独询问室区分。",
+  "id": "outpost2_office",
+  "kind": "graph",
+  "name": "临时哨勤务室",
+  "parent_id": "lg_outpost_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

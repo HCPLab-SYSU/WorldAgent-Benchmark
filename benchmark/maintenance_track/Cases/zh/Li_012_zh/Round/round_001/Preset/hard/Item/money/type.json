@@ -1,0 +1,30 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "money",
+  "name": "实际银钱柜或随身钱袋",
+  "description": "实际银钱柜或随身钱袋",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "柜/袋中实际银块数"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "party"
+    ]
+  }
+}

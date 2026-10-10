@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "A second entrance from the station's Central Service Corridor",
+  "id": "archive_service_entry",
+  "kind": "graph",
+  "name": "Archive Service Lobby",
+  "parent_id": "archive",
+  "q": -2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

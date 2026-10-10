@@ -1,0 +1,26 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "understage",
+  "parent_id": "double_stage",
+  "name": "台下工作层",
+  "description": "人员楼梯、独立承载位与分段后送轨道，格边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "side_bottom",
+    "crew_landing",
+    "control_landing",
+    "lower",
+    "front_side_port",
+    "side_track",
+    "lift_fence",
+    "control_steps",
+    "rear_track",
+    "rear_turn",
+    "passage",
+    "workbench",
+    "prop_rack",
+    "rear_gate"
+  ]
+}

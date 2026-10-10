@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "quay_walk",
+  "parent_id": "merchant_wharf",
+  "name": "岸侧货道",
+  "description": "验色棚与泊位之间的货运通道",
+  "q": 2,
+  "r": 0,
+  "terrain": "town",
+  "tags": [
+    "quay",
+    "road"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

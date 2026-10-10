@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record both faces' footage readings in the footage book; single-item write to state.content",
+  "id": "log_footage",
+  "kind": "logic",
+  "name": "register footage measurement",
+  "trigger_inputs": {
+    "book": {
+      "description": "the book provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "content": {
+      "description": "the content provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

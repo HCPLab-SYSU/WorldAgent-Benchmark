@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/weapon.json",
+  "description": "A cache of weapons left by Reunion beneath the water tower, not yet seized by the military police",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "seized_weapons",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "weapons left by Reunion",
+  "properties": {
+    "function": "abandoned weapons",
+    "name": "weapons left by Reunion"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

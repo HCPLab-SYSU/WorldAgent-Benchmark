@@ -1,0 +1,55 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "exhibit",
+  "name": "独立证物载体，原文与观察比对结论登记分开，允许人员或设备持有",
+  "description": "独立证物载体，原文与观察比对结论登记分开，允许人员或设备持有",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "公开原始身份与物理背景，不表示本轮已经调查"
+    }
+  },
+  "state": {
+    "finding": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "直接原物观察历史"
+    },
+    "comparison": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "独立比对历史"
+    },
+    "conclusion": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "有限结论历史，保留不同对象结论"
+    },
+    "entry": {
+      "value_type": "string_list",
+      "nullable": false,
+      "description": "实际报告接收或交接登记历史"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本次检验外套是否已加封，不表示打开原始封存"
+    },
+    "published": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "写定结论是否公开"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ]
+  }
+}

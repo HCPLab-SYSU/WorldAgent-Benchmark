@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "The road connecting the service facilities in the western part of the city.",
+  "id": "lg_west_road",
+  "kind": "graph",
+  "name": "Urban Side Road West of the Lungmen Guard Department",
+  "parent_id": "lungmen",
+  "q": -1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

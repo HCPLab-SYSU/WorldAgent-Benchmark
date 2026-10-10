@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gate_house",
+  "parent_id": "willow_manor",
+  "name": "门房",
+  "description": "门房的实际空间地块",
+  "q": -3,
+  "r": 0,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

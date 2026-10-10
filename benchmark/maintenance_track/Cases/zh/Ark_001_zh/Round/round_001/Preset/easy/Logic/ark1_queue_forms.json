@@ -1,0 +1,15 @@
+{
+  "description": "北门等候人群排成长队，只改变该对象的 state.status；不自动完成其他移动、观察或后续结果。",
+  "id": "ark1_queue_forms",
+  "kind": "logic",
+  "name": "北门等候人群排成长队",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_north_queue",
+    "target_kind": "item",
+    "value": "long_queue"
+  },
+  "asset_path": null
+}

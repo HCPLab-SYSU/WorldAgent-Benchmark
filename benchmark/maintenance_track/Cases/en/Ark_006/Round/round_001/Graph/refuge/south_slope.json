@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "off-site boundary, no entry",
+  "id": "south_slope",
+  "kind": "graph",
+  "name": "South Outer Slope",
+  "parent_id": "refuge",
+  "q": -1,
+  "r": 3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

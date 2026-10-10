@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Connects only to the North Inspection Corridor; adjacent to the west bed across a partition but not interconnected",
+  "id": "observation_niche",
+  "kind": "graph",
+  "name": "Partition Observation Niche",
+  "parent_id": "cultivation",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

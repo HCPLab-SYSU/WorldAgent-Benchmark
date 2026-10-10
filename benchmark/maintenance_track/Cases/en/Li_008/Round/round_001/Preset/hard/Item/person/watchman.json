@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Original Watchman; the object's identity is not replaced by investigation text",
+  "holder": {
+    "id": "watch_nook",
+    "kind": "second_level_graph"
+  },
+  "id": "watchman",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Original Watchman",
+  "properties": {
+    "name": "Original Watchman"
+  },
+  "state": {
+    "activity": "idle",
+    "in_custody": false,
+    "summoned": false
+  },
+  "type": "item_instance"
+}

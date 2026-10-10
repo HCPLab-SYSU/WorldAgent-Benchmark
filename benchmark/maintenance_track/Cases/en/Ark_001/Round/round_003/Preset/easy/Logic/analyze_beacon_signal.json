@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The engineer inspected the Reunion's usual band locked by the radio and the three-second static, judging it to be an encrypted beacon activation signal; actually write this content into the record.",
+  "id": "analyze_beacon_signal",
+  "kind": "logic",
+  "name": "identify encrypted beacon activation signal",
+  "trigger_inputs": {
+    "engineer": {
+      "description": "the engineer who made the identification",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "the radio already discovered",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "beacon_analysis",
+    "target_kind": "item",
+    "value": "the radio locked onto the Reunion's usual band, and the three-second static was judged to be an encrypted beacon activation signal"
+  }
+}

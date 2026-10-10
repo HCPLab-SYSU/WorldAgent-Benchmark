@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/forest.json",
+  "description": "The woodland background to the northeast; specific paths still follow Connection.",
+  "id": "east_forest_north",
+  "kind": "graph",
+  "name": "Northeastern dense forest edge",
+  "parent_id": "east_outskirts",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "forest",
+  "type": "second_level_graph_meta"
+}

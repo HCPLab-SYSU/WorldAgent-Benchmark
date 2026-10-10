@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After Inspector Chen and the civil affairs officer each put forward different positions, the actual dispute has still not reached agreement; only update the consensus status of this meeting, without replacing either side's statements or the checkpoint relocation",
+  "id": "debate_checkpoint_policy",
+  "kind": "logic",
+  "name": "Guard Department discussion of checkpoint disagreement",
+  "trigger_inputs": {
+    "chen": {
+      "description": "Inspector Chen",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "official": {
+      "description": "Civil affairs officer",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_policy_outcome",
+    "target_kind": "item",
+    "value": "The dispute between Inspector Chen and the civil affairs officer has not reached agreement"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "三十六名自治团成员中的团长，实际书写并隔铁栏递出姓名纸条；作为群体成员随自治团所在位置活动。",
+  "holder": {
+    "kind": "item",
+    "id": "school_students"
+  },
+  "id": "school_council_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "学生自治团团长",
+  "properties": {
+    "name": "学生自治团团长",
+    "role": "自治团团长"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

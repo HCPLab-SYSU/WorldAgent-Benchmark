@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Complete deck stabilization after the East Abutment support is secured; single-field write to state.stable",
+  "id": "finish_aftershock_stabilization_2",
+  "kind": "logic",
+  "name": "Complete deck stabilization after the East Abutment support is secured",
+  "trigger_inputs": {
+    "bridge": {
+      "description": "the bridge provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "support": {
+      "description": "the support provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.stable",
+    "target_id": "$bridge",
+    "target_kind": "item",
+    "value": true
+  }
+}

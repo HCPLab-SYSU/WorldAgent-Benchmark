@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "Entry hall leading from the surface handover hall down to the underground",
+  "id": "lower_entry",
+  "kind": "graph",
+  "name": "Lower Entry Hall",
+  "parent_id": "cultivation",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

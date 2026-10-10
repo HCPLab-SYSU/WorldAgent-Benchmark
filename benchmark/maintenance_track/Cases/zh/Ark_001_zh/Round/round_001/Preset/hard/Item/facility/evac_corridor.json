@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "撤离走廊可用程度；partly_open只表示打通一半，fully_open才是全通",
+  "holder": {
+    "id": "street_mid",
+    "kind": "second_level_graph"
+  },
+  "id": "evac_corridor",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "中央大道撤离走廊",
+  "properties": {
+    "name": "中央大道撤离走廊",
+    "purpose": "撤离走廊可用程度；partly_open只表示打通一半，fully_open才是全通"
+  },
+  "state": {
+    "operational": true,
+    "status": "未开放"
+  },
+  "type": "item_instance"
+}

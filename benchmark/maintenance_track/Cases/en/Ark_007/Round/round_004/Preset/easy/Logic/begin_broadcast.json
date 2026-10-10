@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The terminal actually begins sending the summary of the approved scanned copy it has received, recording only that this send has begun; does not stand in for delivery, monitoring or completion.",
+  "id": "begin_broadcast",
+  "kind": "logic",
+  "name": "Terminal begins sending the copy summary",
+  "trigger_inputs": {
+    "source": {
+      "description": "The approved copy already held by this terminal",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The terminal that actually sends",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.broadcast_started",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

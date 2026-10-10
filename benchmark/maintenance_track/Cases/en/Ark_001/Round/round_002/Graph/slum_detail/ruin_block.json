@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "The alley covered by the crossfire of the two dilapidated buildings.",
+  "id": "ruin_block",
+  "kind": "graph",
+  "name": "Advance Route Between the Dilapidated Buildings",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

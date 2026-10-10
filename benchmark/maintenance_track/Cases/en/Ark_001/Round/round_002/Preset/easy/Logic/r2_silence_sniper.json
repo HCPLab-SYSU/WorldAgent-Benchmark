@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "After the rooftop where the sniper force is positioned comes under bombardment, that force ceases its crossfire and is written into a dormant posture; the real bombardment is the cause of this change.",
+  "id": "r2_silence_sniper",
+  "kind": "logic",
+  "name": "Bombardment silences the sniper fire",
+  "trigger_inputs": {
+    "roof": {
+      "description": "The corresponding rooftop that has come under bombardment",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sniper": {
+      "description": "Sniper force that has ceased fire",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$sniper",
+    "target_kind": "item",
+    "value": "silent"
+  }
+}

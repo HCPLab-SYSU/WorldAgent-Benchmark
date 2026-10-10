@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "wreck wiring, battery and tool box; keeps the same identity throughout the story; a register does not replace this physical object",
+  "holder": {
+    "id": "wreck_slope",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_box",
+  "item_type_id": "gear",
+  "kind": "item",
+  "name": "wreck wiring, battery and tool box",
+  "properties": {
+    "name": "wreck wiring, battery and tool box"
+  },
+  "state": {
+    "phase": "available",
+    "quantity": 1
+  },
+  "type": "item_instance"
+}

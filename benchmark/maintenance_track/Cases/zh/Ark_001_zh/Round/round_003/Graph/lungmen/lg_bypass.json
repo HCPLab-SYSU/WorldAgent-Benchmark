@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "货车试图绕行进入龙门的小路，先通临时哨而非绕过哨直接入城。",
+  "id": "lg_bypass",
+  "kind": "graph",
+  "name": "城外绕行小路",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "path",
+  "type": "second_level_graph_meta"
+}

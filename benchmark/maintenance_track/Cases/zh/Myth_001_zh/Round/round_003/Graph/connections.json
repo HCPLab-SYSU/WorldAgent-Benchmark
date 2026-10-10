@@ -1,0 +1,72 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "thirteenth_chime",
+  "connections": {
+    "approach_workshop": {
+      "id": "approach_workshop",
+      "a_id": "tower_approach",
+      "b_id": "workshop",
+      "form": "detail",
+      "name": "钟楼外门",
+      "description": "从塔前步道切换至塔内尺度",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "workshop_lower": {
+      "id": "workshop_lower",
+      "a_id": "workshop",
+      "b_id": "stair_lower",
+      "form": "stairs",
+      "name": "下梯入口",
+      "description": "器材可手提随人上楼",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lower_turn": {
+      "id": "lower_turn",
+      "a_id": "stair_lower",
+      "b_id": "stair_turn",
+      "form": "stairs",
+      "name": "下段楼梯",
+      "description": "一次只完成一个梯段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "turn_upper": {
+      "id": "turn_upper",
+      "a_id": "stair_turn",
+      "b_id": "stair_upper",
+      "form": "stairs",
+      "name": "上段楼梯",
+      "description": "沿竖井外围转弯上行",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "upper_platform": {
+      "id": "upper_platform",
+      "a_id": "stair_upper",
+      "b_id": "platform",
+      "form": "door",
+      "name": "平台门",
+      "description": "最后梯段抵达听音位置",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "工业区维护空间的整体详情入口。",
+  "id": "industry_entrance",
+  "kind": "graph",
+  "name": "工业区维护入口",
+  "parent_id": "industrial_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "entrance",
+  "type": "second_level_graph_meta"
+}

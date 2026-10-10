@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The courier obtains the medicine at the medicine's location from its current holder; this trigger only changes the medicine's holder to the courier and does not change the courier's position. Afterwards the medicine is located through the holder chain as a carried item; this action does not represent transport or delivery.",
+  "id": "acquire_medicine",
+  "kind": "logic",
+  "name": "The courier obtains the medicine",
+  "trigger_inputs": {
+    "courier": {
+      "description": "the courier who actually obtains and carries the medicine",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "medicine": {
+      "description": "the medicine obtained this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$medicine",
+    "target_kind": "item",
+    "value": {
+      "id": "$courier",
+      "kind": "item"
+    }
+  }
+}

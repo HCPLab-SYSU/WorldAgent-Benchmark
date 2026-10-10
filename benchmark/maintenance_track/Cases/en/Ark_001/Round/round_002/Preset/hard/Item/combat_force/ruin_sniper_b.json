@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/insurgent.json",
+  "description": "Sniper force that will occupy the rooftop of Dilapidated Building B and cross-block the route with Building A",
+  "holder": {
+    "id": "slum_south",
+    "kind": "second_level_graph"
+  },
+  "id": "ruin_sniper_b",
+  "item_type_id": "combat_force",
+  "kind": "item",
+  "name": "Dilapidated Building B sniper force",
+  "properties": {
+    "name": "Dilapidated Building B sniper force",
+    "role": "Reunion sniper"
+  },
+  "state": {
+    "attempts": 0,
+    "posture": "waiting"
+  },
+  "type": "item_instance"
+}

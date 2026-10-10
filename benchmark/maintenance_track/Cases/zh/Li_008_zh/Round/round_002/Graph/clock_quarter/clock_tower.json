@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clock_tower",
+  "parent_id": "clock_quarter",
+  "name": "钟楼",
+  "description": "钟楼的实际空间格位",
+  "q": 0,
+  "r": 0,
+  "terrain": "tower",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/tower.json"
+}

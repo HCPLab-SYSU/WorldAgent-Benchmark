@@ -1,0 +1,787 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A020",
+          "description": "Forensic Assistant"
+        },
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A002",
+          "description": "Butler"
+        },
+        "case_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A010",
+          "description": "Case Log"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "Clerk"
+        },
+        "cook": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A029",
+          "description": "Cook"
+        },
+        "cook_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cook Statement"
+        },
+        "desk_drawer": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A014",
+          "description": "Desk Drawer"
+        },
+        "evidence_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "Four-Slot Evidence Box"
+        },
+        "footman": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A018",
+          "description": "Footman"
+        },
+        "gate_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Gatehouse Register Original"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Gatekeeper"
+        },
+        "gatekeeper_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Gatekeeper Statement"
+        },
+        "interview_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A017",
+          "description": "Interview Record Book"
+        },
+        "ledger_transcript": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "Gate Register Transcript Paper"
+        },
+        "maid": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A019",
+          "description": "Maid"
+        },
+        "maid_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A025",
+          "description": "Maid Statement"
+        },
+        "mud_print": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Mud Print Sampling Slide Beneath the Flower House Window"
+        },
+        "scene_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A012",
+          "description": "Scene Inspection Record"
+        },
+        "silver_ink_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A005",
+          "description": "Stolen Silver Ink Box"
+        },
+        "slot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A037",
+          "description": "Four-Slot Evidence Box Slot Ledger"
+        },
+        "study_desk": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A006",
+          "description": "Study Desk"
+        },
+        "type_container": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "Evidence Box and Archive Cabinet"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Portable physical evidence and sampling carriers"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A008",
+          "description": "Study Furniture and Flower House Door Lock"
+        },
+        "type_ink_box_type": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A007",
+          "description": "Silver Ink Box"
+        },
+        "type_paper": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Portable official documents"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "Manor Personnel"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Independent Case Record Book"
+        },
+        "type_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "Independent Statement Document"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A020",
+          "description": "Forensic Assistant"
+        },
+        "boot_cast_one": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A041",
+          "description": "Garden First Boot Print Cast Paper"
+        },
+        "boot_cast_two": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A043",
+          "description": "Garden Second Boot Print Cast Paper"
+        },
+        "boot_suspect": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A047",
+          "description": "Footman's Boot-Sole Cast Paper"
+        },
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A002",
+          "description": "Butler"
+        },
+        "case_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A010",
+          "description": "Case Log"
+        },
+        "clean_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A048",
+          "description": "Footman's Spare Jacket Left in the Servants' Quarters"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "Clerk"
+        },
+        "cook": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A029",
+          "description": "Cook"
+        },
+        "cook_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cook Statement"
+        },
+        "corridor_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A040",
+          "description": "Corridor Mud Trace Sampling Slide"
+        },
+        "evidence_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "Four-Slot Evidence Box"
+        },
+        "flower_key": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A051",
+          "description": "Flower House Key"
+        },
+        "flower_lock": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A052",
+          "description": "Flower House Door Lock"
+        },
+        "footman_boots": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A046",
+          "description": "Footman's Boots"
+        },
+        "garden_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A054",
+          "description": "Gardener's Night Seedling Temperature-Control Original Log"
+        },
+        "gardener": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A049",
+          "description": "Gardener"
+        },
+        "gardener_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A050",
+          "description": "Gardener Statement"
+        },
+        "gate_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Gatehouse Register Original"
+        },
+        "gate_supplement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A056",
+          "description": "Vehicle and Horse Supplementary Check Register"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Gatekeeper"
+        },
+        "kitchen_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A045",
+          "description": "Kitchen All-Night Duty Original Log"
+        },
+        "mud_print": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Mud Print Sampling Slide Beneath the Flower House Window"
+        },
+        "mud_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A055",
+          "description": "Mud Trace Common-Source Report"
+        },
+        "muddy_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "Muddy Jacket"
+        },
+        "scene_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A012",
+          "description": "Scene Inspection Record"
+        },
+        "soil_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A042",
+          "description": "Garden Soil Sample Container"
+        },
+        "type_container": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "Evidence Box and Archive Cabinet"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Portable physical evidence and sampling carriers"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A008",
+          "description": "Study Furniture and Flower House Door Lock"
+        },
+        "type_key_type": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A053",
+          "description": "Flower House Physical Key"
+        },
+        "type_paper": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Portable official documents"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "Manor Personnel"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Independent Case Record Book"
+        },
+        "type_statement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A026",
+          "description": "Independent Statement Document"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A020",
+          "description": "Forensic Assistant"
+        },
+        "boot_brush": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A065",
+          "description": "Discarded Boot Brush in the Ash Heap"
+        },
+        "boot_cast_one": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A041",
+          "description": "Garden First Boot Print Cast Paper"
+        },
+        "boot_cast_two": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A043",
+          "description": "Garden Second Boot Print Cast Paper"
+        },
+        "boot_recheck": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A061",
+          "description": "Boot Print Recheck Register"
+        },
+        "boot_suspect": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A047",
+          "description": "Footman's Boot-Sole Cast Paper"
+        },
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A002",
+          "description": "Butler"
+        },
+        "case_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A010",
+          "description": "Case Log"
+        },
+        "clean_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A048",
+          "description": "Footman's Spare Jacket Left in the Servants' Quarters"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "Clerk"
+        },
+        "clothes_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A063",
+          "description": "Clothing Size Verification Register"
+        },
+        "comparison_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Mud Print Comparison Conclusion Document"
+        },
+        "desk_drawer": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A014",
+          "description": "Desk Drawer"
+        },
+        "evidence_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "Four-Slot Evidence Box"
+        },
+        "footman": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A018",
+          "description": "Footman"
+        },
+        "gate_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Gatehouse Register Original"
+        },
+        "gate_supplement": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A056",
+          "description": "Vehicle and Horse Supplementary Check Register"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Gatekeeper"
+        },
+        "interview_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A017",
+          "description": "Interview Record Book"
+        },
+        "ledger_transcript": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "Gate Register Transcript Paper"
+        },
+        "mud_print": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Mud Print Sampling Slide Beneath the Flower House Window"
+        },
+        "muddy_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "Muddy Jacket"
+        },
+        "recheck_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "Gatehouse Re-verification Register"
+        },
+        "reset_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A068",
+          "description": "Study Reset Register"
+        },
+        "route_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A064",
+          "description": "Footman's Movements Verification Register"
+        },
+        "slot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A037",
+          "description": "Four-Slot Evidence Box Slot Ledger"
+        },
+        "soil_report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A062",
+          "description": "Mud Source Recheck Register"
+        },
+        "soil_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A042",
+          "description": "Garden Soil Sample Container"
+        },
+        "type_container": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "Evidence Box and Archive Cabinet"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Portable physical evidence and sampling carriers"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A008",
+          "description": "Study Furniture and Flower House Door Lock"
+        },
+        "type_paper": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Portable official documents"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "Manor Personnel"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Independent Case Record Book"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A020",
+          "description": "Forensic Assistant"
+        },
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A002",
+          "description": "Butler"
+        },
+        "case_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A010",
+          "description": "Case Log"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "Clerk"
+        },
+        "clothes_recheck": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A075",
+          "description": "Clothing Mud Source Recheck Register"
+        },
+        "comparison_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Mud Print Comparison Conclusion Document"
+        },
+        "confront_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A070",
+          "description": "Confrontation Record"
+        },
+        "evidence_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "Four-Slot Evidence Box"
+        },
+        "flower_search": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A072",
+          "description": "Flower House Search Register"
+        },
+        "footman": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A018",
+          "description": "Footman"
+        },
+        "gate_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Gatehouse Register Original"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Gatekeeper"
+        },
+        "interview_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A017",
+          "description": "Interview Record Book"
+        },
+        "mud_print": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Mud Print Sampling Slide Beneath the Flower House Window"
+        },
+        "muddy_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "Muddy Jacket"
+        },
+        "penalty_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A076",
+          "description": "Penalty Decision Report Document"
+        },
+        "silver_ink_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A005",
+          "description": "Stolen Silver Ink Box"
+        },
+        "study_desk": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A006",
+          "description": "Study Desk"
+        },
+        "type_container": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "Evidence Box and Archive Cabinet"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Portable physical evidence and sampling carriers"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A008",
+          "description": "Study Furniture and Flower House Door Lock"
+        },
+        "type_ink_box_type": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A007",
+          "description": "Silver Ink Box"
+        },
+        "type_paper": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Portable official documents"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "Manor Personnel"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Independent Case Record Book"
+        },
+        "unseal_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A074",
+          "description": "Study Unsealing Register"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "archive_cabinet": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A078",
+          "description": "Archive Room Evidence Cabinet"
+        },
+        "assistant": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A020",
+          "description": "Forensic Assistant"
+        },
+        "boot_cast_one": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A041",
+          "description": "Garden First Boot Print Cast Paper"
+        },
+        "boot_cast_two": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A043",
+          "description": "Garden Second Boot Print Cast Paper"
+        },
+        "boot_suspect": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A047",
+          "description": "Footman's Boot-Sole Cast Paper"
+        },
+        "butler": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A002",
+          "description": "Butler"
+        },
+        "case_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A010",
+          "description": "Case Log"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Li/investigator.json",
+          "availability_id": "A016",
+          "description": "Clerk"
+        },
+        "closing_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A081",
+          "description": "Case Closing Document"
+        },
+        "comparison_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A059",
+          "description": "Mud Print Comparison Conclusion Document"
+        },
+        "count_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A077",
+          "description": "Evidence Inventory Register"
+        },
+        "evidence_box": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A035",
+          "description": "Four-Slot Evidence Box"
+        },
+        "flower_key": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A051",
+          "description": "Flower House Key"
+        },
+        "gardener": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A049",
+          "description": "Gardener"
+        },
+        "gate_register": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A032",
+          "description": "Gatehouse Register Original"
+        },
+        "gatekeeper": {
+          "asset_path": "Assets/objects/Li/artisan.json",
+          "availability_id": "A028",
+          "description": "Gatekeeper"
+        },
+        "key_note": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A079",
+          "description": "Key Return Register"
+        },
+        "ledger_transcript": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A034",
+          "description": "Gate Register Transcript Paper"
+        },
+        "mud_print": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A022",
+          "description": "Mud Print Sampling Slide Beneath the Flower House Window"
+        },
+        "muddy_clothes": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "Muddy Jacket"
+        },
+        "notice": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A080",
+          "description": "Three-Person Exclusion Notice"
+        },
+        "slot_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A037",
+          "description": "Four-Slot Evidence Box Slot Ledger"
+        },
+        "type_container": {
+          "asset_path": "Assets/objects/Li/chest.json",
+          "availability_id": "A024",
+          "description": "Evidence Box and Archive Cabinet"
+        },
+        "type_evidence": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A023",
+          "description": "Portable physical evidence and sampling carriers"
+        },
+        "type_key_type": {
+          "asset_path": "Assets/objects/Li/keys.json",
+          "availability_id": "A053",
+          "description": "Flower House Physical Key"
+        },
+        "type_paper": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Portable official documents"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/civilian.json",
+          "availability_id": "A003",
+          "description": "Manor Personnel"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A011",
+          "description": "Independent Case Record Book"
+        }
+      }
+    }
+  },
+  "title": "Li_009: Midnight Study Theft"
+}

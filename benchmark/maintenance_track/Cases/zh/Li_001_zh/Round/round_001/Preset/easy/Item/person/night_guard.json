@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "night_guard",
+  "item_type_id": "person",
+  "name": "夜巡看守",
+  "description": "夜巡看守；位置和状态按现场实况独立记录",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lane_street"
+  },
+  "properties": {
+    "name": "夜巡看守",
+    "role": "夜巡看守"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "医院整体详情的入口；进入详情仅到正门外，不直接进入后门或科室。",
+  "id": "hospital_front",
+  "kind": "graph",
+  "name": "医院正门前场",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "forecourt",
+  "type": "second_level_graph_meta"
+}

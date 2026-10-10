@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The main house where the temporary stronghold facilities are located; the post-explosion damage and rubble search retain the same location identity.",
+  "id": "farm_room",
+  "kind": "graph",
+  "name": "Farm station main house and its remains",
+  "parent_id": "farm_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "building",
+  "type": "second_level_graph_meta"
+}

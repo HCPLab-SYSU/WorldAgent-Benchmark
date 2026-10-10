@@ -1,0 +1,50 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "The silver ledger original declared by the GT in the Great Weaving Order",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "account",
+  "kind": "item",
+  "name": "Silver ledger original",
+  "properties": {
+    "category": {
+      "description": "Entity kind",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Independent story identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "archived": {
+      "description": "Whether the silver ledger original is formally archived",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "content": {
+      "description": "Cumulative registration keeping the deposit and final payment",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "deposit_received": {
+      "description": "Whether the deposit is actually received",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "tail_received": {
+      "description": "Whether the final payment is actually received",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

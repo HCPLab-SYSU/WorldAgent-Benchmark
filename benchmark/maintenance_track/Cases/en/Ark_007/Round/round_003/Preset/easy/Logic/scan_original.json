@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "Scan the original onto a separate medium; this only completes the direct result for that object and does not automatically complete other prerequisites or follow-up actions.",
+  "id": "scan_original",
+  "kind": "logic",
+  "name": "Scan the original onto a separate medium",
+  "trigger_inputs": {
+    "actor": {
+      "description": "Actor of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "source": {
+      "description": "The original being scanned; the original is not rewritten",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "Target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.scanned",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

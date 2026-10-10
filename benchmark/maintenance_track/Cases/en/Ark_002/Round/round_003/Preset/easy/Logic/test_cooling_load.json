@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "test_cooling_load",
+  "name": "Cabinet Load Test",
+  "description": "An engineer performs a physical cabinet load test on a powered generator; this does not generate a stability certification.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "equipment": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "generator under test"
+    }
+  },
+  "write": null
+}

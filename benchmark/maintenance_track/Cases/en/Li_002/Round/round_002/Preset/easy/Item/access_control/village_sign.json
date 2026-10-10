@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "control sign for the East Village road",
+  "holder": {
+    "id": "village_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "village_sign",
+  "item_type_id": "access_control",
+  "kind": "item",
+  "name": "village road control sign",
+  "properties": {
+    "category": "control sign",
+    "name": "village road control sign"
+  },
+  "state": {
+    "status": "not controlled"
+  },
+  "type": "item_instance"
+}

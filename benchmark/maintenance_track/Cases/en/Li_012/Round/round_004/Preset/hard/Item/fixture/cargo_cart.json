@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "caravan cart parked in the rear yard; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "rear_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "cargo_cart",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "caravan cart parked in the rear yard",
+  "properties": {
+    "name": "caravan cart parked in the rear yard"
+  },
+  "state": {
+    "capacity": 30,
+    "phase": "parked"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "符工考核故事中的考官",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "exam_lobby"
+  },
+  "id": "examiner",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "考官",
+  "properties": {
+    "name": "考官",
+    "role": "评审考官"
+  },
+  "state": {
+    "ready": true,
+    "rank": "apprentice",
+    "review_phase": "idle"
+  },
+  "type": "item_instance"
+}

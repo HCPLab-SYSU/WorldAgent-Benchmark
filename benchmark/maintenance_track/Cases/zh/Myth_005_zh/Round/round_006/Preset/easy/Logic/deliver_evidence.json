@@ -1,0 +1,34 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "deliver_evidence",
+  "name": "将一件原物交入设备容器，只改该物holder，不代替登记",
+  "description": "执行者在保管柜所在地点将携带的一件原物交入设备容器，只改该物holder；不自动移动人员、其他原物或登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次执行者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次实际交入柜的一件原物"
+    },
+    "destination": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场接收该原物的保管柜"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "holder",
+    "value": {
+      "kind": "item",
+      "id": "$destination"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "light_off",
+  "name": "停止光学照明",
+  "description": "关闭一件光学设备，只结束这件设备的照明",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "关闭者"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "光学设备"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "state.powered",
+    "value": false
+  }
+}

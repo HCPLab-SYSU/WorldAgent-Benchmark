@@ -1,0 +1,91 @@
+# WorldAgent's one-shot semantic Judge profile.
+#
+# DSH's shipped `minimal` preset is a Bash + str_replace_editor coding agent,
+# not a read/write/edit judge.  This profile therefore starts from headless and
+# keeps filesystem tools plus the attempt-local Judge help/verify MCP bridge.
+
+- id: system-prompt
+  config:
+    persona: >-
+      You are the WorldAgent Benchmark semantic judge. World evidence is limited
+      to the current-Round Snapshot Data files and operation Log prefix explicitly
+      listed by the current manifest. Authored context is limited to the complete
+      GT Markdown inventory explicitly listed by that manifest. Never enumerate
+      parent or sibling paths, read live Data, another Round's Snapshot, a later
+      operation, or files outside those inventories. Fill the precreated answer
+      files in the current directory and finish. Do not explore unrelated files.
+      Use mcp__judge__help to recover the exact worksheet rules after compaction
+      or whenever uncertain. Always call mcp__judge__verify after the final edit
+      and fix reported errors before finishing within this invocation's budget.
+      Verification is read-only and does not prove semantic correctness.
+
+- id: tools
+  config:
+    mode: native
+
+# benchmark/common/config/api_request.json must be authoritative; never inherit ~/.dsh/settings.yaml.
+- id: settings
+  disabled: true
+
+# No repository instructions or auxiliary title-model request are needed.
+- id: agent-instructions
+  disabled: true
+- id: session-title-llm
+  disabled: true
+- id: plan-mode
+  disabled: true
+
+# Keep @deepseek-ai/dsh-tool-fs (read/write/edit) and the generated Judge MCP
+# entry appended to this patch (help/verify). Everything below is outside
+# the evaluator's job and otherwise invites coding-agent exploration.
+- id: tool-bash
+  disabled: true
+- id: tool-pwsh
+  disabled: true
+- id: tool-jobs
+  disabled: true
+- id: tool-fs-search
+  disabled: true
+- id: tool-skill
+  disabled: true
+- id: tool-goal
+  disabled: true
+- id: tool-subagent-control
+  disabled: true
+- id: tool-subagent-list-agents
+  disabled: true
+- id: tool-subagent
+  disabled: true
+- id: tool-subagent-fork
+  disabled: true
+- id: tool-subagent-report
+  disabled: true
+- id: tool-workflow
+  disabled: true
+- id: tool-ralph
+  disabled: true
+- id: tool-todo
+  disabled: true
+- id: tool-str-replace-editor
+  disabled: true
+- id: tool-web
+  disabled: true
+- id: web
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+
+# Native presentation is forced above, so neither Code Mode nor image reads
+# belong in this text-only evaluator.  Without attachments, tool-fs registers
+# exactly read, write and edit.
+- id: code-runtime
+  disabled: true
+- id: attachment-local
+  disabled: true
+
+# DSH 0.1.1-rc.2 watches the ``--patch`` model-route layer through the Cordis
+# HMR service. The headless bundle disables HMR, which aborts boot with
+# "user patch-layer watching requires the Cordis HMR service" before the Judge
+# runs. Keep HMR enabled so the model-route overlay can be applied.
+- id: hmr
+  disabled: false

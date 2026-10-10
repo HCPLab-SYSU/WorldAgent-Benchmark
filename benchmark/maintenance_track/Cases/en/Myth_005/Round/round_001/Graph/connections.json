@@ -1,0 +1,995 @@
+{
+  "connections": {
+    "compartment_corridor": {
+      "a_id": "sleeper_aisle_rear",
+      "b_id": "compartment",
+      "description": "Only reaches outside the door; does not pass the seal",
+      "form": "road",
+      "id": "compartment_corridor",
+      "name": "Branch before the door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_salon": {
+      "a_id": "sleeper_rear",
+      "b_id": "link_sleeper_salon",
+      "description": "Leads to the salon car vestibule",
+      "form": "door",
+      "id": "corridor_salon",
+      "name": "Sleeper rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "corridor_vestibule": {
+      "a_id": "vestibule",
+      "b_id": "sleeper_front",
+      "description": "Vestibule outer door not open",
+      "form": "door",
+      "id": "corridor_vestibule",
+      "name": "Sleeper front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "head_door": {
+      "a_id": "workshop_front",
+      "b_id": "head_bulkhead",
+      "description": "No entry to the locomotive or outside the car",
+      "form": "door",
+      "id": "head_door",
+      "name": "Head-end sealed door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "head_snow": {
+      "a_id": "head_bulkhead",
+      "b_id": "snow_head",
+      "description": "Impassable boundary",
+      "form": "border",
+      "id": "head_snow",
+      "name": "Head-end outer edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "platform_left_exit": {
+      "a_id": "vestibule",
+      "b_id": "snow_platform_left",
+      "description": "Closed outer door matching the original sealing record; not a passage between cars",
+      "form": "door",
+      "id": "platform_left_exit",
+      "name": "Vestibule left outer door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "platform_right_exit": {
+      "a_id": "vestibule",
+      "b_id": "snow_platform_right",
+      "description": "Closed outer door matching the original sealing record; not a passage between cars",
+      "form": "door",
+      "id": "platform_right_exit",
+      "name": "Vestibule right outer door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_01": {
+      "a_id": "workshop_aisle_front",
+      "b_id": "workshop_locker",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_01",
+      "name": "Tool cabinet room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_02": {
+      "a_id": "workshop_aisle_rear",
+      "b_id": "workshop_wash",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_02",
+      "name": "Workshop washroom door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_03": {
+      "a_id": "dispatch_aisle_front",
+      "b_id": "dispatch_equipment",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_03",
+      "name": "Equipment area door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_04": {
+      "a_id": "dispatch_aisle_rear",
+      "b_id": "dispatch_clerk",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_04",
+      "name": "Dispatch desk door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_05": {
+      "a_id": "crew_aisle_front",
+      "b_id": "crew_duty",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_05",
+      "name": "Crew duty room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_06": {
+      "a_id": "crew_aisle_rear",
+      "b_id": "crew_pantry",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_06",
+      "name": "Pantry door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_07": {
+      "a_id": "sleeper_aisle_front",
+      "b_id": "other_sleeper",
+      "description": "Currently not permitted to enter",
+      "form": "door",
+      "id": "room_07",
+      "name": "Private compartment door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_09": {
+      "a_id": "salon_aisle_front",
+      "b_id": "salon_cabinet",
+      "description": "No door partition; visible in the original film",
+      "form": "road",
+      "id": "room_09",
+      "name": "Open-cabinet alcove opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_10": {
+      "a_id": "salon_aisle_rear",
+      "b_id": "salon_window",
+      "description": "No door partition; visible in the original film",
+      "form": "road",
+      "id": "room_10",
+      "name": "Window-seat alcove opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_11": {
+      "a_id": "dining_aisle_front",
+      "b_id": "dining_kitchen",
+      "description": "Sole side-room entrance",
+      "form": "door",
+      "id": "room_11",
+      "name": "Kitchen door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_12": {
+      "a_id": "dining_aisle_rear",
+      "b_id": "dining_pantry",
+      "description": "Sole side-room entrance",
+      "form": "door",
+      "id": "room_12",
+      "name": "Food storage room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_13": {
+      "a_id": "baggage_aisle_front",
+      "b_id": "baggage_locker",
+      "description": "Currently not permitted to enter",
+      "form": "door",
+      "id": "room_13",
+      "name": "Private locker area door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "room_14": {
+      "a_id": "baggage_aisle_rear",
+      "b_id": "baggage_office",
+      "description": "Independent side-room entrance",
+      "form": "door",
+      "id": "room_14",
+      "name": "Baggage duty room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "salon_dining": {
+      "a_id": "salon_rear",
+      "b_id": "link_salon_dining",
+      "description": "Leads to the dining car vestibule",
+      "form": "door",
+      "id": "salon_dining",
+      "name": "Salon rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sealed_access": {
+      "a_id": "compartment",
+      "b_id": "sealed_cabin",
+      "description": "Sealed for the whole case; guarded outside by Sang Ning",
+      "form": "door",
+      "id": "sealed_access",
+      "name": "Sealed door of the original crime compartment",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sealed_wash_access": {
+      "a_id": "sealed_cabin",
+      "b_id": "sealed_wash",
+      "description": "Inside the sealed room; entry not allowed",
+      "form": "door",
+      "id": "sealed_wash_access",
+      "name": "Washroom door inside the compartment",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tail_door": {
+      "a_id": "baggage_rear",
+      "b_id": "tail_bulkhead",
+      "description": "No getting off",
+      "form": "door",
+      "id": "tail_door",
+      "name": "Tail-end sealed door",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "tail_snow": {
+      "a_id": "tail_bulkhead",
+      "b_id": "snow_tail",
+      "description": "Impassable boundary",
+      "form": "border",
+      "id": "tail_snow",
+      "name": "Tail-end outer edge",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_01": {
+      "a_id": "workshop_front",
+      "b_id": "workshop_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_01",
+      "name": "Workshop front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_02": {
+      "a_id": "workshop_aisle_front",
+      "b_id": "service_passage",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_02",
+      "name": "Workshop front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_03": {
+      "a_id": "service_passage",
+      "b_id": "workshop_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_03",
+      "name": "Workshop middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_04": {
+      "a_id": "workshop_aisle_rear",
+      "b_id": "workshop_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_04",
+      "name": "Workshop rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_05": {
+      "a_id": "workshop_rear",
+      "b_id": "link_workshop_dispatch",
+      "description": "Connects only to the sealed vestibule",
+      "form": "door",
+      "id": "walk_05",
+      "name": "Workshop rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_06": {
+      "a_id": "link_workshop_dispatch",
+      "b_id": "dispatch_front",
+      "description": "Connects only to the sealed vestibule",
+      "form": "door",
+      "id": "walk_06",
+      "name": "Dispatch front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_07": {
+      "a_id": "dispatch_front",
+      "b_id": "dispatch_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_07",
+      "name": "Dispatch front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_08": {
+      "a_id": "dispatch_aisle_front",
+      "b_id": "dispatch_passage",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_08",
+      "name": "Dispatch front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_09": {
+      "a_id": "dispatch_passage",
+      "b_id": "dispatch_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_09",
+      "name": "Dispatch middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_10": {
+      "a_id": "dispatch_aisle_rear",
+      "b_id": "dispatch_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_10",
+      "name": "Dispatch rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_11": {
+      "a_id": "dispatch_rear",
+      "b_id": "link_dispatch_crew",
+      "description": "Connects only to the sealed vestibule",
+      "form": "door",
+      "id": "walk_11",
+      "name": "Dispatch rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_12": {
+      "a_id": "link_dispatch_crew",
+      "b_id": "crew_front",
+      "description": "Connects only to the sealed vestibule",
+      "form": "door",
+      "id": "walk_12",
+      "name": "Crew front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_13": {
+      "a_id": "crew_front",
+      "b_id": "crew_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_13",
+      "name": "Crew front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_14": {
+      "a_id": "crew_aisle_front",
+      "b_id": "crew_passage",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_14",
+      "name": "Crew front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_15": {
+      "a_id": "crew_passage",
+      "b_id": "crew_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_15",
+      "name": "Crew middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_16": {
+      "a_id": "crew_aisle_rear",
+      "b_id": "crew_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_16",
+      "name": "Crew rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_17": {
+      "a_id": "crew_rear",
+      "b_id": "vestibule",
+      "description": "Connects only to the inner side of the vestibule",
+      "form": "door",
+      "id": "walk_17",
+      "name": "Crew rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_19": {
+      "a_id": "sleeper_front",
+      "b_id": "sleeper_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_19",
+      "name": "Sleeper front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_20": {
+      "a_id": "sleeper_aisle_front",
+      "b_id": "corridor",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_20",
+      "name": "Sleeper front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_21": {
+      "a_id": "corridor",
+      "b_id": "sleeper_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_21",
+      "name": "Sleeper middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_22": {
+      "a_id": "sleeper_aisle_rear",
+      "b_id": "sleeper_rear",
+      "description": "Does not pass the sealed compartment",
+      "form": "road",
+      "id": "walk_22",
+      "name": "Sleeper rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_24": {
+      "a_id": "link_sleeper_salon",
+      "b_id": "salon_front",
+      "description": "Front passage covered by the original film",
+      "form": "door",
+      "id": "walk_24",
+      "name": "Salon front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_25": {
+      "a_id": "salon_front",
+      "b_id": "salon_aisle_front",
+      "description": "Fully covered by the original film",
+      "form": "road",
+      "id": "walk_25",
+      "name": "Salon front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_26": {
+      "a_id": "salon_aisle_front",
+      "b_id": "salon",
+      "description": "Fully covered by the original film",
+      "form": "road",
+      "id": "walk_26",
+      "name": "Salon front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_27": {
+      "a_id": "salon",
+      "b_id": "salon_aisle_rear",
+      "description": "Fully covered by the original film",
+      "form": "road",
+      "id": "walk_27",
+      "name": "Salon middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_28": {
+      "a_id": "salon_aisle_rear",
+      "b_id": "salon_rear",
+      "description": "Fully covered by the original film",
+      "form": "road",
+      "id": "walk_28",
+      "name": "Salon rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_30": {
+      "a_id": "link_salon_dining",
+      "b_id": "dining_front",
+      "description": "Leads into the dining car",
+      "form": "door",
+      "id": "walk_30",
+      "name": "Dining front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_31": {
+      "a_id": "dining_front",
+      "b_id": "dining_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_31",
+      "name": "Dining front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_32": {
+      "a_id": "dining_aisle_front",
+      "b_id": "dining",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_32",
+      "name": "Dining front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_33": {
+      "a_id": "dining",
+      "b_id": "dining_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_33",
+      "name": "Dining middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_34": {
+      "a_id": "dining_aisle_rear",
+      "b_id": "dining_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_34",
+      "name": "Dining rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_35": {
+      "a_id": "dining_rear",
+      "b_id": "link_dining_baggage",
+      "description": "Leads to the baggage car vestibule",
+      "form": "door",
+      "id": "walk_35",
+      "name": "Dining rear inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_36": {
+      "a_id": "link_dining_baggage",
+      "b_id": "baggage_front",
+      "description": "Leads into the baggage car",
+      "form": "door",
+      "id": "walk_36",
+      "name": "Baggage front inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_37": {
+      "a_id": "baggage_front",
+      "b_id": "baggage_aisle_front",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_37",
+      "name": "Baggage front section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_38": {
+      "a_id": "baggage_aisle_front",
+      "b_id": "baggage_passage",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_38",
+      "name": "Baggage front-middle section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_39": {
+      "a_id": "baggage_passage",
+      "b_id": "baggage_aisle_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_39",
+      "name": "Baggage middle-rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_40": {
+      "a_id": "baggage_aisle_rear",
+      "b_id": "baggage_rear",
+      "description": "Adjacent passage within the same car",
+      "form": "road",
+      "id": "walk_40",
+      "name": "Baggage rear section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_01": {
+      "a_id": "workshop_locker",
+      "b_id": "snow_workshop_left",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_01",
+      "name": "Workshop left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_02": {
+      "a_id": "workshop_wash",
+      "b_id": "snow_workshop_right",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_02",
+      "name": "Workshop right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_03": {
+      "a_id": "dispatch_equipment",
+      "b_id": "snow_dispatch_left",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_03",
+      "name": "Dispatch left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_04": {
+      "a_id": "dispatch_clerk",
+      "b_id": "snow_dispatch_right",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_04",
+      "name": "Dispatch right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_05": {
+      "a_id": "crew_duty",
+      "b_id": "snow_crew_left",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_05",
+      "name": "Crew left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_06": {
+      "a_id": "crew_pantry",
+      "b_id": "snow_crew_right",
+      "description": "Car wall and windows sealed; not a passage",
+      "form": "border",
+      "id": "wall_06",
+      "name": "Crew right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_07": {
+      "a_id": "other_sleeper",
+      "b_id": "snow_sleeper_left",
+      "description": "Windows cannot be used to enter or leave",
+      "form": "border",
+      "id": "wall_07",
+      "name": "Sleeper left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_08": {
+      "a_id": "sealed_cabin",
+      "b_id": "snow_sleeper_right",
+      "description": "Seal and window lock must not be altered",
+      "form": "border",
+      "id": "wall_08",
+      "name": "Original compartment outer window",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_09": {
+      "a_id": "salon_cabinet",
+      "b_id": "snow_salon_left",
+      "description": "No exit behind the cabinet",
+      "form": "border",
+      "id": "wall_09",
+      "name": "Salon left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_10": {
+      "a_id": "salon_window",
+      "b_id": "snow_salon_right",
+      "description": "Windows are not a passage outside the car",
+      "form": "border",
+      "id": "wall_10",
+      "name": "Salon right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_11": {
+      "a_id": "dining_kitchen",
+      "b_id": "snow_dining_left",
+      "description": "Kitchen does not connect outside the car",
+      "form": "border",
+      "id": "wall_11",
+      "name": "Dining left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_12": {
+      "a_id": "dining_pantry",
+      "b_id": "snow_dining_right",
+      "description": "Storage room does not connect outside the car",
+      "form": "border",
+      "id": "wall_12",
+      "name": "Dining right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_13": {
+      "a_id": "baggage_locker",
+      "b_id": "snow_baggage_left",
+      "description": "Lockers do not connect outside the car",
+      "form": "border",
+      "id": "wall_13",
+      "name": "Baggage left car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    },
+    "wall_14": {
+      "a_id": "baggage_office",
+      "b_id": "snow_baggage_right",
+      "description": "Duty room does not connect outside the car",
+      "form": "border",
+      "id": "wall_14",
+      "name": "Baggage right car wall",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "snowbound_testimony",
+  "type": "graph_connections"
+}

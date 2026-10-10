@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "kitchen winter-grain batch, whose amount and position are independent of other batches",
+  "holder": {
+    "id": "freight_depot",
+    "kind": "second_level_graph"
+  },
+  "id": "winter_grain",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "kitchen winter-grain batch",
+  "properties": {
+    "name": "kitchen winter-grain batch"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

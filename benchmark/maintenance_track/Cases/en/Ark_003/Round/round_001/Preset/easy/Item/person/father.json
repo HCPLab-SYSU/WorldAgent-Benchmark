@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_civilian.json",
+  "description": "Amian's father, with his own wristband and medical record, an independent passenger",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "father",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Luzhou",
+  "properties": {
+    "medical_record": "Luzhou's medical record",
+    "role": "Amian's father, an independent passenger",
+    "wristband": "Luzhou's wristband"
+  },
+  "state": {
+    "registered": false
+  },
+  "type": "item_instance"
+}

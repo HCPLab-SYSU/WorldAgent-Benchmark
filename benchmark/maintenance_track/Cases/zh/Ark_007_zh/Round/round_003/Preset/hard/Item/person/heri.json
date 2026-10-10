@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "heri",
+  "item_type_id": "person",
+  "name": "赫里",
+  "description": "独立见证人，初在西入口，尚未进入阅览室",
+  "asset_path": "Assets/objects/Ark/archive_witness.json",
+  "properties": {
+    "purpose": "独立见证人，初在西入口，尚未进入阅览室"
+  },
+  "state": {
+    "condition": "well"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_entry"
+  }
+}

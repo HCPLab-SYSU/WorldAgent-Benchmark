@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Myth/device.json",
+  "description": "the lobby broadcast time beacon; in the background its time is accurate",
+  "holder": {
+    "id": "lobby",
+    "kind": "second_level_graph"
+  },
+  "id": "time_beacon",
+  "item_type_id": "device",
+  "kind": "item",
+  "name": "lobby broadcast time beacon",
+  "properties": {
+    "source": "the lobby broadcast time beacon; in the background its time is accurate"
+  },
+  "state": {
+    "measurement": [],
+    "running": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "the communication relay in the control tower that was initially functional, later damaged, and repaired by the engineering team",
+  "holder": {
+    "id": "tower_relay",
+    "kind": "second_level_graph"
+  },
+  "id": "tower_relay",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "control tower communication relay",
+  "properties": {
+    "function": "communication relay",
+    "name": "control tower communication relay"
+  },
+  "state": {
+    "active": true,
+    "secured": true
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Relief supplies in the Old Granary Lane story",
+  "holder": {
+    "id": "shelter",
+    "kind": "second_level_graph"
+  },
+  "id": "relief_supply",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Shelter drinking water and food",
+  "properties": {
+    "category": "supply",
+    "name": "Shelter drinking water and food"
+  },
+  "state": {
+    "quantity": 120,
+    "unit": "portions"
+  },
+  "type": "item_instance"
+}

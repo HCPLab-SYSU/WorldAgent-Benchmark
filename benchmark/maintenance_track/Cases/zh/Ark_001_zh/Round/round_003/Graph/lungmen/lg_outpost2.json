@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "陈先行命令增设的临时检查哨整体；两公里是原文位置语义。",
+  "id": "lg_outpost2",
+  "kind": "graph",
+  "name": "城外两公里临时检查哨",
+  "parent_id": "lungmen",
+  "q": 0,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "input:two_km"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

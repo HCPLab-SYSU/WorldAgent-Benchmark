@@ -1,0 +1,45 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Countable Independent Physical Batch; the field expresses only the author-declared stable identity and actual state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "goods",
+  "kind": "item",
+  "name": "Countable Independent Physical Batch",
+  "properties": {
+    "name": {
+      "description": "stable object identity",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "unit": {
+      "description": "fixed counting unit of this batch of original objects",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "actual physical quantity, not the registered ledger number",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "assay_verified": {
+      "description": "whether official silver fineness review is complete",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stamp_verified": {
+      "description": "whether the chest-bottom official stamp inspection is complete",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

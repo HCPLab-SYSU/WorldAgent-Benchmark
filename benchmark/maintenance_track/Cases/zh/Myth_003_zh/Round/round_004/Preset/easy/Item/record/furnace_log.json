@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "furnace_log",
+  "item_type_id": "record",
+  "name": "炉边连续监测册",
+  "description": "独立值守员记录与连续热压监测证明唐仪十八点零八分至二十二分一直在炉边，无无人覆盖间隙",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "独立炉边监测册",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "duty"
+  }
+}

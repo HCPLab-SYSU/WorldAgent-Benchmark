@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "急诊室护士长，清点床位并呼叫血库备血",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_nurse",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "急诊护士长",
+  "properties": {
+    "name": "急诊护士长",
+    "role": "护士长"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

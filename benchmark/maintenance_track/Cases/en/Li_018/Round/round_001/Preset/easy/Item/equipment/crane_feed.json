@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Power circuit of the overhead crane runway",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "crane_feed",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "Crane circuit",
+  "properties": {
+    "name": "Crane circuit"
+  },
+  "state": {
+    "status": "offline"
+  },
+  "type": "item_instance"
+}

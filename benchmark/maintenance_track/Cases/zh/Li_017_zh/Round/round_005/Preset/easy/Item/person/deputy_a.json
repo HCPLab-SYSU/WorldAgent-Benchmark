@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "deputy_a",
+  "item_type_id": "person",
+  "name": "副考甲",
+  "description": "副考甲；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "properties": {
+    "name": "副考甲",
+    "role": "副考甲"
+  },
+  "state": {
+    "ready": true,
+    "rank": "examiner",
+    "review_phase": "idle"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "water tank to be cleaned and winterproofed; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "water_court",
+    "kind": "second_level_graph"
+  },
+  "id": "water_tank",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "water tank to be cleaned and winterproofed",
+  "properties": {
+    "name": "water tank to be cleaned and winterproofed"
+  },
+  "state": {
+    "capacity": 0,
+    "phase": "dirty"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Actual cell of the entrance north rock wall",
+  "id": "entrance_wall",
+  "kind": "graph",
+  "name": "Entrance North Rock Wall",
+  "parent_id": "echo_cave",
+  "q": 3,
+  "r": 1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

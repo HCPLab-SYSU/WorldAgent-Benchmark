@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "灰岩驿站故事中的草料棚",
+  "holder": {
+    "id": "fodder_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "fodder_shed",
+  "item_type_id": "shed_works",
+  "kind": "item",
+  "name": "草料棚",
+  "properties": {
+    "name": "草料棚"
+  },
+  "state": {
+    "iron_status": "未动工",
+    "stone_status": "未动工",
+    "wall_status": "未动工"
+  },
+  "type": "item_instance"
+}

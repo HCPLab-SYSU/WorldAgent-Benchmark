@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "两辆车横置后仅阻断南北向机动车车流，不自动禁止步行",
+  "holder": {
+    "id": "street_junction",
+    "kind": "second_level_graph"
+  },
+  "id": "road_barrier",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "大道末尾两辆卡车",
+  "properties": {
+    "name": "大道末尾两辆卡车",
+    "purpose": "两辆车横置后仅阻断南北向机动车车流，不自动禁止步行"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_blocking"
+  },
+  "type": "item_instance"
+}

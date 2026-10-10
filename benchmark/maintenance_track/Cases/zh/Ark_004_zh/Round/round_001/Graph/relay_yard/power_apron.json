@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "power_apron",
+  "parent_id": "relay_yard",
+  "name": "供电后庭",
+  "description": "供电房与堡门之间的后勤前庭",
+  "q": 3,
+  "r": 4,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

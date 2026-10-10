@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "管涌群外围的围定区",
+  "holder": {
+    "id": "seepage_point",
+    "kind": "second_level_graph"
+  },
+  "id": "seepage_zone",
+  "item_type_id": "zone",
+  "kind": "item",
+  "name": "管涌点围定区",
+  "properties": {
+    "category": "围定区",
+    "name": "管涌点围定区"
+  },
+  "state": {
+    "status": "未围定"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "bay_rest",
+  "parent_id": "harbor",
+  "name": "外湾支航段",
+  "description": "连接北汊、浮标与主航道的水面",
+  "q": 3,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

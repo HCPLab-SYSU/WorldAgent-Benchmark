@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "Room at the end of the archive corridor storing original sealed orders",
+  "id": "archive_room",
+  "kind": "graph",
+  "name": "Archive Room",
+  "parent_id": "relay_inner",
+  "q": 4,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

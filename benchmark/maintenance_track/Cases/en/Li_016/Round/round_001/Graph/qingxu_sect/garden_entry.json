@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "entrance passage to the garden keeper's yard",
+  "id": "garden_entry",
+  "kind": "graph",
+  "name": "Garden Entry",
+  "parent_id": "qingxu_sect",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Verify water quantity on site; writes only this path and does not replace arrival or other phases",
+  "id": "check_water_quantity",
+  "kind": "logic",
+  "name": "Verify water quantity on site",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual direct result's real state or fixed property",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.checked_stock",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

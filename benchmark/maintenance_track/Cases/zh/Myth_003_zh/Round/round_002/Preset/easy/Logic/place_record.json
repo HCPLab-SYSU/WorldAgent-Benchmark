@@ -1,0 +1,39 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "place_record",
+  "name": "放置携带载体",
+  "description": "将已携带的一份载体放在所在地点或现场柜具；只改变其直接持有关系",
+  "asset_path": null,
+  "trigger_inputs": {
+    "person": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "放置人员"
+    },
+    "record": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被放置载体"
+    },
+    "holder_kind": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "second_level_graph 或 item"
+    },
+    "holder_id": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "现场地点或柜具的稳定 ID"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$record",
+    "path": "holder",
+    "value": {
+      "kind": "$holder_kind",
+      "id": "$holder_id"
+    }
+  }
+}

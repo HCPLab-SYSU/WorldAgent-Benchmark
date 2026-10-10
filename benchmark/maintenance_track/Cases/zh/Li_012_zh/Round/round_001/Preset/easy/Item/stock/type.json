@@ -1,0 +1,36 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "stock",
+  "name": "独立可计量实物批次",
+  "description": "独立可计量实物批次",
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份名"
+    }
+  },
+  "state": {
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "该批实物当前余量"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "原料、制成、盛装、封装等阶段"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "party",
+      "fixture"
+    ]
+  }
+}

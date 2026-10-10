@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "description": "personnel passage from the crew side bench; entering the storeroom still requires passing the freight-lift room",
+  "id": "maintenance_landing",
+  "kind": "graph",
+  "name": "maintenance passage landing",
+  "parent_id": "scenery",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "person_route"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

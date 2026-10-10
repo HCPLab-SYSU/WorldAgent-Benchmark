@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Close the raft-boarding passage cell after the blockage; single atomic capability that writes only the listed field; does not replace movement, another state, or a record",
+  "id": "close_gap",
+  "kind": "logic",
+  "name": "Close the raft-boarding passage cell after the blockage",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "clear_gap",
+    "target_kind": "second_level_graph",
+    "value": false
+  }
+}

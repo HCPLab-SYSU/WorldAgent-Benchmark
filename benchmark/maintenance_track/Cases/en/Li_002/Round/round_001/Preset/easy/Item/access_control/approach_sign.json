@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "control sign on the approach road",
+  "holder": {
+    "id": "approach_road",
+    "kind": "second_level_graph"
+  },
+  "id": "approach_sign",
+  "item_type_id": "access_control",
+  "kind": "item",
+  "name": "approach road control sign",
+  "properties": {
+    "category": "control sign",
+    "name": "approach road control sign"
+  },
+  "state": {
+    "status": "not controlled"
+  },
+  "type": "item_instance"
+}

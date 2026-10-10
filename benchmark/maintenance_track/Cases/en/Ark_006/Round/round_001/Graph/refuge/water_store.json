@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "description": "clinic logistics clearing storing daily water supplies",
+  "id": "water_store",
+  "kind": "graph",
+  "name": "Logistics Water-Supply Apron",
+  "parent_id": "refuge",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "货车绕行小路在哨位外的岔口，没有绕过检查哨进入城区的出口。",
+  "id": "lg_bypass_outer",
+  "kind": "graph",
+  "name": "绕行小路外侧岔口",
+  "parent_id": "lungmen",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

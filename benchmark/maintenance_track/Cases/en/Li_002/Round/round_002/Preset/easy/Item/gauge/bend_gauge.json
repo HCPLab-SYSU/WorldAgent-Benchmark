@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "the water gauge at the river bend mouth",
+  "holder": {
+    "id": "bend_gauge",
+    "kind": "second_level_graph"
+  },
+  "id": "bend_gauge",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "bend gauge",
+  "properties": {
+    "category": "water gauge",
+    "name": "bend gauge"
+  },
+  "state": {
+    "note": "none",
+    "reading": "not observed"
+  },
+  "type": "item_instance"
+}

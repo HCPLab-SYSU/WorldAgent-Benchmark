@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_bay",
+  "parent_id": "hall",
+  "name": "馆内收货台",
+  "description": "封存材料交入馆内后的临时接收面",
+  "q": 3,
+  "r": 0,
+  "terrain": "warehouse",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

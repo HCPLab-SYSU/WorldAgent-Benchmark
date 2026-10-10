@@ -1,0 +1,176 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "willow_manor_graph",
+  "connections": {
+    "flower_lane_courtyard": {
+      "id": "flower_lane_courtyard",
+      "a_id": "flower_lane",
+      "b_id": "courtyard",
+      "form": "path",
+      "name": "flower_lane 至 courtyard",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courtyard_service_lane": {
+      "id": "courtyard_service_lane",
+      "a_id": "courtyard",
+      "b_id": "service_lane",
+      "form": "path",
+      "name": "courtyard 至 service_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_lane_laundry": {
+      "id": "service_lane_laundry",
+      "a_id": "service_lane",
+      "b_id": "laundry",
+      "form": "path",
+      "name": "service_lane 至 laundry",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_lane_stable_lane": {
+      "id": "service_lane_stable_lane",
+      "a_id": "service_lane",
+      "b_id": "stable_lane",
+      "form": "path",
+      "name": "service_lane 至 stable_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_lane_stable": {
+      "id": "stable_lane_stable",
+      "a_id": "stable_lane",
+      "b_id": "stable",
+      "form": "path",
+      "name": "stable_lane 至 stable",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "stable_lane_kitchen_lane": {
+      "id": "stable_lane_kitchen_lane",
+      "a_id": "stable_lane",
+      "b_id": "kitchen_lane",
+      "form": "path",
+      "name": "stable_lane 至 kitchen_lane",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "kitchen_lane_kitchen": {
+      "id": "kitchen_lane_kitchen",
+      "a_id": "kitchen_lane",
+      "b_id": "kitchen",
+      "form": "path",
+      "name": "kitchen_lane 至 kitchen",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "flower_gate_garden_path": {
+      "id": "flower_gate_garden_path",
+      "a_id": "flower_gate",
+      "b_id": "garden_path",
+      "form": "path",
+      "name": "flower_gate 至 garden_path",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_path_courtyard": {
+      "id": "garden_path_courtyard",
+      "a_id": "garden_path",
+      "b_id": "courtyard",
+      "form": "path",
+      "name": "garden_path 至 courtyard",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "courtyard_garden_row_one": {
+      "id": "courtyard_garden_row_one",
+      "a_id": "courtyard",
+      "b_id": "garden_row_one",
+      "form": "path",
+      "name": "courtyard 至 garden_row_one",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_row_one_garden_row_two": {
+      "id": "garden_row_one_garden_row_two",
+      "a_id": "garden_row_one",
+      "b_id": "garden_row_two",
+      "form": "path",
+      "name": "garden_row_one 至 garden_row_two",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "garden_row_two_garden_shed": {
+      "id": "garden_row_two_garden_shed",
+      "a_id": "garden_row_two",
+      "b_id": "garden_shed",
+      "form": "path",
+      "name": "garden_row_two 至 garden_shed",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "laundry_garden_shed": {
+      "id": "laundry_garden_shed",
+      "a_id": "laundry",
+      "b_id": "garden_shed",
+      "form": "path",
+      "name": "laundry 至 garden_shed",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

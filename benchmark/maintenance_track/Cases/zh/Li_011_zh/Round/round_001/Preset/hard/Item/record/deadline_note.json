@@ -1,0 +1,26 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "deadline_note",
+  "item_type_id": "record",
+  "name": "交期议定条",
+  "description": "交期议定条",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "sample_desk"
+  },
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "交期议定条",
+    "category": "record",
+    "source_text": "无"
+  },
+  "state": {
+    "content": "尚无登记",
+    "owner_signed": false,
+    "merchant_signed": false,
+    "accepted": false,
+    "paid": false,
+    "archived": false
+  }
+}

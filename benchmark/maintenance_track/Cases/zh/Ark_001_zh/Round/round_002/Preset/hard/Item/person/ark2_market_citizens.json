@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "记得先前封城的早市市民；记忆是开场背景，是否发生本轮议论须看真实交谈触发。",
+  "holder": {
+    "id": "lg_market",
+    "kind": "second_level_graph"
+  },
+  "id": "ark2_market_citizens",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "龙门早市市民",
+  "properties": {
+    "name": "龙门早市市民",
+    "role": "早市市民"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

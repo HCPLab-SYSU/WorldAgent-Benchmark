@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_decoy",
+  "name": "依据清点结果登记诱局结清",
+  "description": "依据清点结果登记诱局结清；一次触发仅表达本次原子行为，不自动移动、执行前置或后续步骤。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "subject": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为直接作用的对象"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "保留此前案件材料并登记本次结清"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$subject",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "connections": {
+    "control_gauge": {
+      "a_id": "control_room",
+      "b_id": "gauge_room",
+      "description": "Beside the control room into the temperature-stabilized room",
+      "form": "door",
+      "id": "control_gauge",
+      "name": "Gauge room door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "control_walk": {
+      "a_id": "control_room",
+      "b_id": "east_walk",
+      "description": "The control room enters the south corridor",
+      "form": "door",
+      "id": "control_walk",
+      "name": "Control room east door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "crane_return": {
+      "a_id": "crane_lane",
+      "b_id": "cooling_return",
+      "description": "From the crane bay to the corridor",
+      "form": "road",
+      "id": "crane_return",
+      "name": "Bay east road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dock_light": {
+      "a_id": "loading_dock",
+      "b_id": "light_grid",
+      "description": "From the loading dock to the lighting bay",
+      "form": "road",
+      "id": "dock_light",
+      "name": "South corridor entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dock_logistics": {
+      "a_id": "loading_dock",
+      "b_id": "logistics_aisle",
+      "description": "The loading dock enters the hauling passage",
+      "form": "road",
+      "id": "dock_logistics",
+      "name": "Hauling road entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dock_material": {
+      "a_id": "loading_dock",
+      "b_id": "material_yard",
+      "description": "Material intake road on the west side of the loading yard",
+      "form": "road",
+      "id": "dock_material",
+      "name": "Material yard entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dock_service": {
+      "a_id": "loading_dock",
+      "b_id": "service_court",
+      "description": "From the loading yard to the service court",
+      "form": "road",
+      "id": "dock_service",
+      "name": "Store front court entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gallery_return": {
+      "a_id": "coolant_gallery",
+      "b_id": "cooling_return",
+      "description": "The valve platform reaches the machine corridor",
+      "form": "road",
+      "id": "gallery_return",
+      "name": "Gallery corner",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gen_gallery": {
+      "a_id": "gen_set",
+      "b_id": "coolant_gallery",
+      "description": "The generator platform reaches the valve platform",
+      "form": "road",
+      "id": "gen_gallery",
+      "name": "Gallery west entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lathe_rear_link": {
+      "a_id": "lathe_bay",
+      "b_id": "lathe_rear",
+      "description": "The workstation reaches the rear maintenance passage",
+      "form": "road",
+      "id": "lathe_rear_link",
+      "name": "Rear service entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lathe_tools": {
+      "a_id": "lathe_bay",
+      "b_id": "tool_bench",
+      "description": "The workstation reaches the east tool space",
+      "form": "road",
+      "id": "lathe_tools",
+      "name": "Tool bench passage",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "light_control": {
+      "a_id": "light_grid",
+      "b_id": "control_room",
+      "description": "The lighting bay enters the control room",
+      "form": "door",
+      "id": "light_control",
+      "name": "Control room west door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "light_rest": {
+      "a_id": "light_grid",
+      "b_id": "staff_rest",
+      "description": "Beside the lighting bay into the rest room",
+      "form": "door",
+      "id": "light_rest",
+      "name": "Staff rest door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "logistics_crane": {
+      "a_id": "logistics_aisle",
+      "b_id": "crane_lane",
+      "description": "The hauling passage reaches the crane bay",
+      "form": "road",
+      "id": "logistics_crane",
+      "name": "Hauling road east section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "logistics_gen": {
+      "a_id": "logistics_aisle",
+      "b_id": "gen_set",
+      "description": "Side ramp for pushing liquid material",
+      "form": "road",
+      "id": "logistics_gen",
+      "name": "Generator set south entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "logistics_utility": {
+      "a_id": "logistics_aisle",
+      "b_id": "utility_lane",
+      "description": "Junction of the hauling road and the service lane",
+      "form": "road",
+      "id": "logistics_utility",
+      "name": "North lane junction",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_dispatch": {
+      "a_id": "material_yard",
+      "b_id": "dispatch_gate",
+      "description": "The material yard reaches the dispatch position",
+      "form": "road",
+      "id": "material_dispatch",
+      "name": "Main gate road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "material_south": {
+      "a_id": "material_yard",
+      "b_id": "supply_aisle",
+      "description": "Personnel branch road on the south side of the material yard",
+      "form": "road",
+      "id": "material_south",
+      "name": "Material store side door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "parking_dispatch": {
+      "a_id": "yard_parking",
+      "b_id": "dispatch_gate",
+      "description": "The waiting bay enters the dispatch position",
+      "form": "road",
+      "id": "parking_dispatch",
+      "name": "Transfer side road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rear_tools": {
+      "a_id": "lathe_rear",
+      "b_id": "tool_bench",
+      "description": "The rear service passage reaches the tool bench",
+      "form": "road",
+      "id": "rear_tools",
+      "name": "Tooling maintenance opening",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "return_lathe": {
+      "a_id": "cooling_return",
+      "b_id": "lathe_bay",
+      "description": "The corridor enters the cutting bay",
+      "form": "road",
+      "id": "return_lathe",
+      "name": "Machine bay north entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_store": {
+      "a_id": "service_court",
+      "b_id": "finished_store",
+      "description": "The service court enters the finished-goods store",
+      "form": "door",
+      "id": "service_store",
+      "name": "Finished-goods store receiving door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "service_utility": {
+      "a_id": "service_court",
+      "b_id": "utility_lane",
+      "description": "From the service court to the generator service lane",
+      "form": "road",
+      "id": "service_utility",
+      "name": "North lane west section",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "south_light": {
+      "a_id": "supply_aisle",
+      "b_id": "light_grid",
+      "description": "The stock side road connects to the lighting bay",
+      "form": "road",
+      "id": "south_light",
+      "name": "South link road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "store_parking": {
+      "a_id": "finished_store",
+      "b_id": "yard_parking",
+      "description": "The store reaches the gate waiting bay",
+      "form": "door",
+      "id": "store_parking",
+      "name": "Finished-goods store outer door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "utility_gen": {
+      "a_id": "utility_lane",
+      "b_id": "gen_set",
+      "description": "The service lane reaches the generator platform",
+      "form": "road",
+      "id": "utility_gen",
+      "name": "Generator set entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "walk_lathe": {
+      "a_id": "east_walk",
+      "b_id": "lathe_bay",
+      "description": "The south corridor enters the cutting bay",
+      "form": "road",
+      "id": "walk_lathe",
+      "name": "Machine bay south entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "machine_shop_graph",
+  "type": "graph_connections"
+}

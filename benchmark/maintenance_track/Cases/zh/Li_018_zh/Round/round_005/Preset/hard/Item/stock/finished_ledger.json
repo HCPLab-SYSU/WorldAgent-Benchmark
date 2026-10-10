@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "成品库在库数量账，初为零；本批入库一件，出厂交付时核减一件",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "finished_store"
+  },
+  "id": "finished_ledger",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "成品库账",
+  "properties": {
+    "name": "成品库账"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

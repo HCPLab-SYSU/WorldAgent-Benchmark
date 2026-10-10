@@ -1,0 +1,20 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "buffer_end",
+  "parent_id": "refuge",
+  "name": "避风终端轨",
+  "description": "停靠区之后的短钢轨，末端止挡处不可继续前行",
+  "q": 1,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "description": "steep slope rising above the track bed, cannot be crossed directly",
+  "id": "retaining_north",
+  "kind": "graph",
+  "name": "West Retaining Slope",
+  "parent_id": "rail_corridor",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "high_ground",
+  "type": "second_level_graph_meta"
+}

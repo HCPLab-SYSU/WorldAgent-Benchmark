@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/grass.json",
+  "description": "The actual space cell of the garden second row",
+  "id": "garden_row_two",
+  "kind": "graph",
+  "name": "Garden Second Row",
+  "parent_id": "willow_manor",
+  "q": -2,
+  "r": 3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "grass",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "hotel",
+  "parent_id": "thirteenth_chime",
+  "name": "旅馆主楼",
+  "description": "接待保管空间、双侧走廊与检验翼，室内边长1.6米",
+  "cell_size": 1.6,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "storage",
+    "upper_hall",
+    "north_wall",
+    "guest_stair",
+    "north_hall",
+    "archive",
+    "corridor",
+    "street_walk",
+    "vestibule",
+    "lobby",
+    "desk",
+    "hotel_east_wall",
+    "rain_shelter",
+    "south_hall",
+    "lounge",
+    "service_hall",
+    "front_garden",
+    "garden_door",
+    "service_exit"
+  ]
+}

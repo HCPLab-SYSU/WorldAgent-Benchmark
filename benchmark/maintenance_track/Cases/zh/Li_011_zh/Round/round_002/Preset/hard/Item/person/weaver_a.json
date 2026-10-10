@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "weaver_a",
+  "item_type_id": "person",
+  "name": "甲织工",
+  "description": "甲织工",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "loom_bay_a"
+  },
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "properties": {
+    "name": "甲织工",
+    "category": "person"
+  },
+  "state": {
+    "activity": "空闲"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/generator.json",
+  "description": "发电机位的柴油发电机组",
+  "holder": {
+    "id": "gen_set",
+    "kind": "second_level_graph"
+  },
+  "id": "generator",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "柴油发电机组",
+  "properties": {
+    "name": "柴油发电机组"
+  },
+  "state": {
+    "status": "stopped"
+  },
+  "type": "item_instance"
+}

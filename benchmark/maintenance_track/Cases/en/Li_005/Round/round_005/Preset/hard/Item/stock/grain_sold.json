@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Grain Batch Already Sold to Civilians; independent identity, initial state per the author's GT declaration, not reset in later rounds",
+  "holder": {
+    "id": "grain_shed",
+    "kind": "second_level_graph"
+  },
+  "id": "grain_sold",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "Grain Batch Already Sold to Civilians",
+  "properties": {
+    "name": "Grain Batch Already Sold to Civilians"
+  },
+  "state": {
+    "amount": 0
+  },
+  "type": "item_instance"
+}

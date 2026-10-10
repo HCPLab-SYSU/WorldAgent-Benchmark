@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "archive_reply",
+  "name": "归档接收回执",
+  "description": "调度员将已收到的医院接收回执保存到电台档案。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "terminal": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "保存回执的电台"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "医院实际回复的接收内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$terminal",
+    "path": "state.reply",
+    "value": "$reply"
+  }
+}

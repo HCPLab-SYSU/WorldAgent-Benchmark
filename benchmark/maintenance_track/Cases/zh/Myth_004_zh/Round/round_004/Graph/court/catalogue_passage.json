@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "catalogue_passage",
+  "parent_id": "court",
+  "name": "编目走道",
+  "description": "冷光室外通往编目室的独立干燥走道",
+  "q": 1,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [
+    "covered"
+  ],
+  "asset_path": "Assets/terrain/Myth/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

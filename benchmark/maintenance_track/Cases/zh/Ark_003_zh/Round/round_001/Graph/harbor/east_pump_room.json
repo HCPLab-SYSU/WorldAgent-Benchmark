@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_pump_room",
+  "parent_id": "harbor",
+  "name": "东泵房",
+  "description": "独立东泵滤网与保养位置，步行可到共控室",
+  "q": -2,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

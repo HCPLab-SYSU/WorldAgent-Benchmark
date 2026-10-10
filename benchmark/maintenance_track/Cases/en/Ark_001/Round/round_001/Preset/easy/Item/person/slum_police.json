@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "Military police group maintaining order at the old water tower and clashing physically with the gathered crowd; not the Reunion agitator.",
+  "holder": {
+    "id": "water_tower",
+    "kind": "second_level_graph"
+  },
+  "id": "slum_police",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Military police maintaining order in the slum",
+  "properties": {
+    "name": "Military police maintaining order in the slum",
+    "role": "Military police maintaining order"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

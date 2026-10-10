@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Side gate at the south end of the inner unloading lane leading to the dye yard",
+  "id": "hall_side_gate",
+  "kind": "graph",
+  "name": "Workshop South Side Gate",
+  "parent_id": "weaving_hall",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "road",
+    "boundary"
+  ],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

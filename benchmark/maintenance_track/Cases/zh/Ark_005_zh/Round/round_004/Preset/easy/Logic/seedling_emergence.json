@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "seedling_emergence",
+  "name": "幼苗萌发",
+  "description": "原苗盘中的种子实际长成对应幼苗，只记录该组幼苗长出，不代替播种、保温或苗检。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为对象"
+    },
+    "tray": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "该组幼苗实际萌发于的原苗盘"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.emerged",
+    "value": true
+  }
+}
+

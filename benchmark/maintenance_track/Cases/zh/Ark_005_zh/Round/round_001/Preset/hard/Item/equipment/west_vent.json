@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_vent",
+  "item_type_id": "equipment",
+  "name": "西排风阀",
+  "description": "西床与公共换气干线的排风阀",
+  "asset_path": "Assets/objects/Ark/greenhouse_vent.json",
+  "properties": {},
+  "state": {
+    "phase": "idle",
+    "open": true,
+    "checked": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_bed"
+  }
+}

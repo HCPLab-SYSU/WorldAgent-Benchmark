@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "judging_desk",
+  "parent_id": "rune_hall",
+  "name": "评审台",
+  "description": "评审桌体、籍册印匣和封存柜均在可就地操作范围",
+  "q": 1,
+  "r": -1,
+  "terrain": "interior",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

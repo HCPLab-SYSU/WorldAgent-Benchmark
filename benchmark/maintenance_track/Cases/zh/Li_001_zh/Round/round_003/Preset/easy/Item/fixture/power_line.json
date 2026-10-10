@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷总闸的线路",
+  "holder": {
+    "id": "power_box",
+    "kind": "second_level_graph"
+  },
+  "id": "power_line",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "总闸线路",
+  "properties": {
+    "category": "fixture",
+    "name": "总闸线路"
+  },
+  "state": {
+    "status": "待检查"
+  },
+  "type": "item_instance"
+}

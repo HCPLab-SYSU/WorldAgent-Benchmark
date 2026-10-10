@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "A usable structure does not mean establishment, destruction, activation, or alert actions have been executed",
+  "holder": {
+    "id": "farm_room",
+    "kind": "second_level_graph"
+  },
+  "id": "farm_building",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Farm station building",
+  "properties": {
+    "name": "Farm station building",
+    "purpose": "Abandoned farm station stronghold building"
+  },
+  "state": {
+    "operational": true,
+    "status": "intact"
+  },
+  "type": "item_instance"
+}

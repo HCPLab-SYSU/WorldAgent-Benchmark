@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Depot Clerk; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_yard",
+    "kind": "second_level_graph"
+  },
+  "id": "depot_clerk",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Depot Clerk",
+  "properties": {
+    "name": "Depot Clerk"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

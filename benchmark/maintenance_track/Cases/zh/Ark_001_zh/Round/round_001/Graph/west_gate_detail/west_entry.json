@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "西门货运区整体详情的入口。",
+  "id": "west_entry",
+  "kind": "graph",
+  "name": "货运区接近道路",
+  "parent_id": "west_gate_detail",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

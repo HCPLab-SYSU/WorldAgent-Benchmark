@@ -1,0 +1,72 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "echo_cave_graph",
+  "connections": {
+    "alcove_entry_alcove_lane": {
+      "id": "alcove_entry_alcove_lane",
+      "a_id": "alcove_entry",
+      "b_id": "alcove_lane",
+      "form": "path",
+      "name": "alcove_entry 至 alcove_lane",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "alcove_lane_relic_nook": {
+      "id": "alcove_lane_relic_nook",
+      "a_id": "alcove_lane",
+      "b_id": "relic_nook",
+      "form": "path",
+      "name": "alcove_lane 至 relic_nook",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "relic_nook_carved_wall": {
+      "id": "relic_nook_carved_wall",
+      "a_id": "relic_nook",
+      "b_id": "carved_wall",
+      "form": "path",
+      "name": "relic_nook 至 carved_wall",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rubble_gap_exit_lane": {
+      "id": "rubble_gap_exit_lane",
+      "a_id": "rubble_gap",
+      "b_id": "exit_lane",
+      "form": "path",
+      "name": "rubble_gap 至 exit_lane",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "exit_lane_surface_exit": {
+      "id": "exit_lane_surface_exit",
+      "a_id": "exit_lane",
+      "b_id": "surface_exit",
+      "form": "path",
+      "name": "exit_lane 至 surface_exit",
+      "description": "真实相邻洞道；目的格封闭时不可进入",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

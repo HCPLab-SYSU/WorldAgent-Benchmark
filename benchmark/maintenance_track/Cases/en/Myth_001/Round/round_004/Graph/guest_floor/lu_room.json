@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "the room where Lu Heng claims he stayed all night; the place itself provides no continuous witness",
+  "id": "lu_room",
+  "kind": "graph",
+  "name": "Lu Heng's guest room",
+  "parent_id": "guest_floor",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

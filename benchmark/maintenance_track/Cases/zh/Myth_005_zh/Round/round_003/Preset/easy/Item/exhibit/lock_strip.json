@@ -1,0 +1,24 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "lock_strip",
+  "item_type_id": "exhibit",
+  "name": "服务间原门锁条",
+  "description": "服务间原门锁条，21:12至21:16连续外锁压痕",
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "properties": {
+    "source": "服务间原门锁条，21:12至21:16连续外锁压痕"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "service"
+  }
+}

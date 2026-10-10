@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "read_dispatch_telegram",
+  "name": "读取天灾信使电报",
+  "description": "实际读取现有电报，结论留在本次触发日志，不写回原电报或代替警报登记。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际读取者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "已有电报"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次读出的实际预警"
+    }
+  },
+  "write": null
+}

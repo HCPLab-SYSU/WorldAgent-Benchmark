@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "well_technician",
+  "item_type_id": "person",
+  "name": "围井技术员",
+  "description": "围井技术员，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "seepage_point"
+  },
+  "properties": {
+    "name": "围井技术员",
+    "role": "围井技术员"
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

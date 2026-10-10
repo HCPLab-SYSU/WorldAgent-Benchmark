@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The outpost's regular briefing space, with no new key intelligence objects added.",
+  "id": "outpost_archive",
+  "kind": "graph",
+  "name": "Command briefing room",
+  "parent_id": "outpost_detail",
+  "q": 3,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

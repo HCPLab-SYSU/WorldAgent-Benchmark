@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "The line is given as busy in the original; discovering it is busy does not occupy the line",
+  "holder": {
+    "id": "west_office",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_municipal_hotline",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Municipal hotline",
+  "properties": {
+    "name": "Municipal hotline",
+    "purpose": "The line is given as busy in the original; discovering it is busy does not occupy the line"
+  },
+  "state": {
+    "status": "busy"
+  },
+  "type": "item_instance"
+}

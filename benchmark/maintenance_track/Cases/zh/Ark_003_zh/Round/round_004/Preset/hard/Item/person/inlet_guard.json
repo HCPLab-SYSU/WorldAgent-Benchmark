@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "inlet_guard",
+  "item_type_id": "person",
+  "name": "西闸值班员",
+  "description": "未具名的港口值班员，负责守候西闸来水口",
+  "asset_path": "Assets/objects/Ark/harbor_operator.json",
+  "properties": {
+    "role": "西闸来水口值班",
+    "wristband": null,
+    "medical_record": null
+  },
+  "state": {
+    "registered": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "tide_monitor"
+  }
+}

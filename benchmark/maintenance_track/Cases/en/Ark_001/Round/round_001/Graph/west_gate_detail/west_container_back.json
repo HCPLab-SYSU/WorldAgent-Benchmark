@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "A rear passage connecting the container rows to the inspection side path.",
+  "id": "west_container_back",
+  "kind": "graph",
+  "name": "Container Rear Passage",
+  "parent_id": "west_gate_detail",
+  "q": 3,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

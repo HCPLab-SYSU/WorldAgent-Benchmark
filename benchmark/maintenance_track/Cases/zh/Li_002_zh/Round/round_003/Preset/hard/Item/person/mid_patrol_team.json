@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "mid_patrol_team",
+  "item_type_id": "person",
+  "name": "堤腰巡查组",
+  "description": "堤腰巡查组，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "watch_shed"
+  },
+  "properties": {
+    "name": "堤腰巡查组",
+    "role": "堤腰巡查组"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

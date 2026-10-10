@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "seal_door",
+  "parent_id": "warehouse_row",
+  "name": "货栈前门外封门庭",
+  "description": "货栈前门外封门庭的实际空间格位",
+  "q": -3,
+  "r": 0,
+  "terrain": "courtyard",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/courtyard.json"
+}

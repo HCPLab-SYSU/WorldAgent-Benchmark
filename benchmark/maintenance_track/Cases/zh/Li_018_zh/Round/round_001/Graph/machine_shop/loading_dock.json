@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_dock",
+  "parent_id": "machine_shop",
+  "name": "装卸台",
+  "description": "柴油桶与刀具料架所在中央装卸院",
+  "q": 0,
+  "r": 0,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

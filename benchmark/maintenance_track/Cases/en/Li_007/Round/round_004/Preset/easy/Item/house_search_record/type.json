@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "gatekeeper quarters search record type",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "required"
+  },
+  "id": "house_search_record",
+  "kind": "item",
+  "name": "house_search_record",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "current state of content ",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "whether this record is sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

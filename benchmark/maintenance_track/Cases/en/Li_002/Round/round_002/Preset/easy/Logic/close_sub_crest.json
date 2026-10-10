@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the sub-crest closure state into the crest body; a single write to state.status",
+  "id": "close_sub_crest",
+  "kind": "logic",
+  "name": "register sub-crest closure",
+  "trigger_inputs": {
+    "crest": {
+      "description": "the crest provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$crest",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

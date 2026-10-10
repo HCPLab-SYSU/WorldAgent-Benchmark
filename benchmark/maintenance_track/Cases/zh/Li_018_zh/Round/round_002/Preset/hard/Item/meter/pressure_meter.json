@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "pressure_meter",
+  "item_type_id": "meter",
+  "name": "压力表",
+  "description": "冷却通廊的压力表，尚未读数",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "压力表"
+  },
+  "state": {
+    "reading": "未读数"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "coolant_gallery"
+  }
+}

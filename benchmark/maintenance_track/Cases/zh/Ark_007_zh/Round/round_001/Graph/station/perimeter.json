@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "perimeter",
+  "parent_id": "station",
+  "name": "西侧巡检路",
+  "description": "绕过设备后院通往西庭的人员路线",
+  "q": -2,
+  "r": -1,
+  "terrain": "road",
+  "tags": [
+    "foot"
+  ],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

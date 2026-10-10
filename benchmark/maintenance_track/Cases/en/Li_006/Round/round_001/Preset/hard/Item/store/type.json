@@ -1,0 +1,45 @@
+{
+  "asset_path": "Assets/objects/Li/crate.json",
+  "description": "Real supply container or stock; keeps real identity and holder as declared by the author",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "convoy"
+    ],
+    "mode": "required"
+  },
+  "id": "store",
+  "kind": "item",
+  "name": "Real supply container or stock",
+  "properties": {
+    "capacity": {
+      "description": "fixed capacity",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "name": {
+      "description": "stable identity",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "checked": {
+      "description": "real checked; not replaced by a record",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "phase": {
+      "description": "real phase; not replaced by a record",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "quantity": {
+      "description": "real quantity; not replaced by a record",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

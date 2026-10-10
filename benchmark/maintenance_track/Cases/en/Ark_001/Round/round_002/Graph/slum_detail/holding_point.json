@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "The containment area where the wounded are gathered, questioned, and held under Rhodes Island's restrictive medical care.",
+  "id": "holding_point",
+  "kind": "graph",
+  "name": "Temporary Containment Point",
+  "parent_id": "slum_detail",
+  "q": -1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "holding",
+  "type": "second_level_graph_meta"
+}

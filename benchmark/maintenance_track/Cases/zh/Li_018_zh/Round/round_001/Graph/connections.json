@@ -1,0 +1,358 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "machine_shop_graph",
+  "connections": {
+    "dock_material": {
+      "id": "dock_material",
+      "a_id": "loading_dock",
+      "b_id": "material_yard",
+      "form": "road",
+      "name": "料区入口",
+      "description": "装卸院西侧入料道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dock_logistics": {
+      "id": "dock_logistics",
+      "a_id": "loading_dock",
+      "b_id": "logistics_aisle",
+      "form": "road",
+      "name": "运料道入口",
+      "description": "装卸台进入搬运通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "logistics_crane": {
+      "id": "logistics_crane",
+      "a_id": "logistics_aisle",
+      "b_id": "crane_lane",
+      "form": "road",
+      "name": "搬运道东段",
+      "description": "搬运通道通天车跨间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "crane_return": {
+      "id": "crane_return",
+      "a_id": "crane_lane",
+      "b_id": "cooling_return",
+      "form": "road",
+      "name": "跨间东道",
+      "description": "天车跨间到回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_lathe": {
+      "id": "return_lathe",
+      "a_id": "cooling_return",
+      "b_id": "lathe_bay",
+      "form": "road",
+      "name": "机床北入口",
+      "description": "回廊进入切削开间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dock_light": {
+      "id": "dock_light",
+      "a_id": "loading_dock",
+      "b_id": "light_grid",
+      "form": "road",
+      "name": "南廊入口",
+      "description": "装卸台至照明开间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "light_control": {
+      "id": "light_control",
+      "a_id": "light_grid",
+      "b_id": "control_room",
+      "form": "door",
+      "name": "配电室西门",
+      "description": "照明开间进入配电室",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_walk": {
+      "id": "control_walk",
+      "a_id": "control_room",
+      "b_id": "east_walk",
+      "form": "door",
+      "name": "配电室东门",
+      "description": "配电室进入南廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "walk_lathe": {
+      "id": "walk_lathe",
+      "a_id": "east_walk",
+      "b_id": "lathe_bay",
+      "form": "road",
+      "name": "机床南入口",
+      "description": "南廊进入切削开间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dock_service": {
+      "id": "dock_service",
+      "a_id": "loading_dock",
+      "b_id": "service_court",
+      "form": "road",
+      "name": "库前院口",
+      "description": "装卸院到服务院",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_utility": {
+      "id": "service_utility",
+      "a_id": "service_court",
+      "b_id": "utility_lane",
+      "form": "road",
+      "name": "北道西段",
+      "description": "服务院至机组检修道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "logistics_utility": {
+      "id": "logistics_utility",
+      "a_id": "logistics_aisle",
+      "b_id": "utility_lane",
+      "form": "road",
+      "name": "北道联络口",
+      "description": "搬运道与检修道交叉口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "utility_gen": {
+      "id": "utility_gen",
+      "a_id": "utility_lane",
+      "b_id": "gen_set",
+      "form": "road",
+      "name": "机组入口",
+      "description": "检修道抵机组平台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "logistics_gen": {
+      "id": "logistics_gen",
+      "a_id": "logistics_aisle",
+      "b_id": "gen_set",
+      "form": "road",
+      "name": "机组南入口",
+      "description": "推送液料的侧向坡道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gen_gallery": {
+      "id": "gen_gallery",
+      "a_id": "gen_set",
+      "b_id": "coolant_gallery",
+      "form": "road",
+      "name": "管廊西口",
+      "description": "机组平台通阀组平台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gallery_return": {
+      "id": "gallery_return",
+      "a_id": "coolant_gallery",
+      "b_id": "cooling_return",
+      "form": "road",
+      "name": "管廊转角",
+      "description": "阀组平台通机床回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lathe_tools": {
+      "id": "lathe_tools",
+      "a_id": "lathe_bay",
+      "b_id": "tool_bench",
+      "form": "road",
+      "name": "工装台通道",
+      "description": "工位通东侧工具空间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "lathe_rear_link": {
+      "id": "lathe_rear_link",
+      "a_id": "lathe_bay",
+      "b_id": "lathe_rear",
+      "form": "road",
+      "name": "后检修入口",
+      "description": "工位通后侧维护通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rear_tools": {
+      "id": "rear_tools",
+      "a_id": "lathe_rear",
+      "b_id": "tool_bench",
+      "form": "road",
+      "name": "工装维护口",
+      "description": "后侧检修通道通工装台",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "control_gauge": {
+      "id": "control_gauge",
+      "a_id": "control_room",
+      "b_id": "gauge_room",
+      "form": "door",
+      "name": "计量室门",
+      "description": "配电室旁进入恒温房",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "light_rest": {
+      "id": "light_rest",
+      "a_id": "light_grid",
+      "b_id": "staff_rest",
+      "form": "door",
+      "name": "休息间门",
+      "description": "照明开间旁进入休息房",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "material_south": {
+      "id": "material_south",
+      "a_id": "material_yard",
+      "b_id": "supply_aisle",
+      "form": "road",
+      "name": "料库侧门",
+      "description": "料区南侧人员支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "south_light": {
+      "id": "south_light",
+      "a_id": "supply_aisle",
+      "b_id": "light_grid",
+      "form": "road",
+      "name": "南侧联络道",
+      "description": "库侧道连接照明开间",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "service_store": {
+      "id": "service_store",
+      "a_id": "service_court",
+      "b_id": "finished_store",
+      "form": "door",
+      "name": "成品库收发门",
+      "description": "服务院进入成品库",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "store_parking": {
+      "id": "store_parking",
+      "a_id": "finished_store",
+      "b_id": "yard_parking",
+      "form": "door",
+      "name": "成品库外门",
+      "description": "库房通厂门等候湾",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "parking_dispatch": {
+      "id": "parking_dispatch",
+      "a_id": "yard_parking",
+      "b_id": "dispatch_gate",
+      "form": "road",
+      "name": "交接侧道",
+      "description": "等候湾进入交接位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "material_dispatch": {
+      "id": "material_dispatch",
+      "a_id": "material_yard",
+      "b_id": "dispatch_gate",
+      "form": "road",
+      "name": "厂门主道",
+      "description": "料区通交接位",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

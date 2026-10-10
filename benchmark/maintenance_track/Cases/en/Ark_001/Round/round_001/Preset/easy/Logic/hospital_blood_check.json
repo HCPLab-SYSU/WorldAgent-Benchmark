@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The blood bank technician actually checks the temperature of the designated blood bags beside the already-opened refrigerator; records that it has been checked, and does not automatically open the refrigerator, change blood usability, or transport.",
+  "id": "hospital_blood_check",
+  "kind": "logic",
+  "name": "Check blood bag temperature",
+  "trigger_inputs": {
+    "blood": {
+      "description": "The hospital blood bag batch being checked",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "technician": {
+      "description": "blood bank technician who actually verified",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.temperature_checked",
+    "target_id": "$blood",
+    "target_kind": "item",
+    "value": true
+  }
+}

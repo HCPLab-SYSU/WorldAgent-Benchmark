@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "Registered persons waiting, number unspecified; not yet in a queue or already in a long queue",
+  "holder": {
+    "id": "north_approach",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_north_queue",
+  "item_type_id": "ark1_actor",
+  "kind": "item",
+  "name": "Crowd waiting at the North Gate",
+  "properties": {
+    "name": "Crowd waiting at the North Gate",
+    "purpose": "Registered persons waiting, number unspecified; not yet in a queue or already in a long queue"
+  },
+  "state": {
+    "status": "not_queued"
+  },
+  "type": "item_instance"
+}

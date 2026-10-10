@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "one amount write for splitting or merging the same material; one trigger writes only one target field",
+  "id": "reallocate_same_material",
+  "kind": "logic",
+  "name": "one amount write for splitting or merging the same material",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount of this batch after this split or merge; must be conserved with the decrease or increase of the counterpart pool",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "counterpart": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "stock": {
+      "description": "the entity operated on this time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

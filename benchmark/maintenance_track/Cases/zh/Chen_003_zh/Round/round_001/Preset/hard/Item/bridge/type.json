@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Chen/bridge.json",
+  "description": "铜谷案例中的 bridge 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "bridge",
+  "kind": "item",
+  "name": "bridge",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "assessment": {
+      "description": "assessment 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "certified": {
+      "description": "certified 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "closed": {
+      "description": "closed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "stable": {
+      "description": "stable 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "work_phase": {
+      "description": "work_phase 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

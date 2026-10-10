@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "军警搜索队与罗德岛侦察组前往东侧城郊的出城位置。",
+  "id": "east_exit",
+  "kind": "graph",
+  "name": "切城东侧出城口",
+  "parent_id": "chernobog",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "exit",
+  "type": "second_level_graph_meta"
+}

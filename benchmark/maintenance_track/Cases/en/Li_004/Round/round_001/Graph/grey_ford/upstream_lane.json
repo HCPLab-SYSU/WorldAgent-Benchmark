@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "Continuous trail by which the envoy and remnant enter the north camp area from the assembly point",
+  "id": "upstream_lane",
+  "kind": "graph",
+  "name": "Upstream North Bank Trail",
+  "parent_id": "grey_ford",
+  "q": -5,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

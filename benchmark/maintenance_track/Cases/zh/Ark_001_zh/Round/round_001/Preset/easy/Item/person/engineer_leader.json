@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "工业区引擎维护班长",
+  "holder": {
+    "id": "industry_entrance",
+    "kind": "second_level_graph"
+  },
+  "id": "engineer_leader",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "引擎维护班长",
+  "properties": {
+    "name": "维护班长",
+    "role": "技工"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

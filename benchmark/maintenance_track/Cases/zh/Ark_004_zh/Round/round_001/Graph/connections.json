@@ -1,0 +1,891 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "sand_relay_graph",
+  "connections": {
+    "yard_001": {
+      "id": "yard_001",
+      "a_id": "store",
+      "b_id": "loading_apron",
+      "form": "road",
+      "name": "库房至装卸前场",
+      "description": "仓储前场至维修区的连续主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_002": {
+      "id": "yard_002",
+      "a_id": "loading_apron",
+      "b_id": "dispatch",
+      "form": "road",
+      "name": "装卸前场至调度棚",
+      "description": "仓储前场至维修区的连续主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_003": {
+      "id": "yard_003",
+      "a_id": "dispatch",
+      "b_id": "forecourt",
+      "form": "road",
+      "name": "调度棚至维修前庭",
+      "description": "仓储前场至维修区的连续主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_004": {
+      "id": "yard_004",
+      "a_id": "forecourt",
+      "b_id": "bench",
+      "form": "road",
+      "name": "维修前庭至维修台",
+      "description": "仓储前场至维修区的连续主路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_005": {
+      "id": "yard_005",
+      "a_id": "store",
+      "b_id": "store_lane",
+      "form": "road",
+      "name": "库房至库后路口",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_006": {
+      "id": "yard_006",
+      "a_id": "store_lane",
+      "b_id": "reserve_yard",
+      "form": "road",
+      "name": "库后路口至备用场",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_007": {
+      "id": "yard_007",
+      "a_id": "reserve_yard",
+      "b_id": "power_room",
+      "form": "road",
+      "name": "备用场至供电房",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_008": {
+      "id": "yard_008",
+      "a_id": "power_room",
+      "b_id": "west_pad",
+      "form": "road",
+      "name": "供电房至西测量坪",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_009": {
+      "id": "yard_009",
+      "a_id": "west_pad",
+      "b_id": "cable_walk",
+      "form": "road",
+      "name": "西测量坪至缆线步道",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_010": {
+      "id": "yard_010",
+      "a_id": "cable_walk",
+      "b_id": "bench",
+      "form": "road",
+      "name": "缆线步道至维修台",
+      "description": "经库后与供电区返回维修台的独立后路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_011": {
+      "id": "yard_011",
+      "a_id": "service_gate",
+      "b_id": "store_lane",
+      "form": "road",
+      "name": "仓区侧门至库后路口",
+      "description": "侧门连接维修区的后勤横路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_012": {
+      "id": "yard_012",
+      "a_id": "store_lane",
+      "b_id": "repair_lane",
+      "form": "road",
+      "name": "库后路口至物资横路",
+      "description": "侧门连接维修区的后勤横路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_013": {
+      "id": "yard_013",
+      "a_id": "repair_lane",
+      "b_id": "tool_apron",
+      "form": "road",
+      "name": "物资横路至维修器具场",
+      "description": "侧门连接维修区的后勤横路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_014": {
+      "id": "yard_014",
+      "a_id": "tool_apron",
+      "b_id": "bench",
+      "form": "road",
+      "name": "维修器具场至维修台",
+      "description": "侧门连接维修区的后勤横路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_015": {
+      "id": "yard_015",
+      "a_id": "loading_apron",
+      "b_id": "repair_lane",
+      "form": "road",
+      "name": "装卸前场至物资横路",
+      "description": "装卸前场通往供电区的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_016": {
+      "id": "yard_016",
+      "a_id": "repair_lane",
+      "b_id": "power_room",
+      "form": "road",
+      "name": "物资横路至供电房",
+      "description": "装卸前场通往供电区的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_017": {
+      "id": "yard_017",
+      "a_id": "dispatch",
+      "b_id": "tool_apron",
+      "form": "road",
+      "name": "调度棚至维修器具场",
+      "description": "调度棚与西测量坪的横向支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_018": {
+      "id": "yard_018",
+      "a_id": "tool_apron",
+      "b_id": "west_pad",
+      "form": "road",
+      "name": "维修器具场至西测量坪",
+      "description": "调度棚与西测量坪的横向支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_019": {
+      "id": "yard_019",
+      "a_id": "loading_apron",
+      "b_id": "north_lane",
+      "form": "road",
+      "name": "装卸前场至北巡检路",
+      "description": "前场北侧的巡检回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_020": {
+      "id": "yard_020",
+      "a_id": "north_lane",
+      "b_id": "lookout_walk",
+      "form": "road",
+      "name": "北巡检路至瞭望步道",
+      "description": "前场北侧的巡检回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_021": {
+      "id": "yard_021",
+      "a_id": "lookout_walk",
+      "b_id": "dispatch",
+      "form": "road",
+      "name": "瞭望步道至调度棚",
+      "description": "前场北侧的巡检回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_022": {
+      "id": "yard_022",
+      "a_id": "forecourt",
+      "b_id": "mast_approach",
+      "form": "road",
+      "name": "维修前庭至天线北支路",
+      "description": "前庭和台座接入东测量坪的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_023": {
+      "id": "yard_023",
+      "a_id": "mast_approach",
+      "b_id": "east_pad",
+      "form": "road",
+      "name": "天线北支路至东测量坪",
+      "description": "前庭和台座接入东测量坪的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_024": {
+      "id": "yard_024",
+      "a_id": "east_pad",
+      "b_id": "aerial_pad",
+      "form": "road",
+      "name": "东测量坪至天线台座",
+      "description": "前庭和台座接入东测量坪的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_025": {
+      "id": "yard_025",
+      "a_id": "aerial_pad",
+      "b_id": "bench",
+      "form": "road",
+      "name": "天线台座至维修台",
+      "description": "前庭和台座接入东测量坪的支路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_026": {
+      "id": "yard_026",
+      "a_id": "east_pad",
+      "b_id": "east_perimeter",
+      "form": "road",
+      "name": "东测量坪至东围步道",
+      "description": "测量区东围回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_027": {
+      "id": "yard_027",
+      "a_id": "east_perimeter",
+      "b_id": "mast_backroad",
+      "form": "road",
+      "name": "东围步道至天线后路",
+      "description": "测量区东围回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_028": {
+      "id": "yard_028",
+      "a_id": "mast_backroad",
+      "b_id": "aerial_pad",
+      "form": "road",
+      "name": "天线后路至天线台座",
+      "description": "测量区东围回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_029": {
+      "id": "yard_029",
+      "a_id": "cable_walk",
+      "b_id": "mast_backroad",
+      "form": "road",
+      "name": "缆线步道至天线后路",
+      "description": "台区后路与堡门外坪的回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_030": {
+      "id": "yard_030",
+      "a_id": "mast_backroad",
+      "b_id": "south_patrol",
+      "form": "road",
+      "name": "天线后路至堡前巡路",
+      "description": "台区后路与堡门外坪的回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_031": {
+      "id": "yard_031",
+      "a_id": "south_patrol",
+      "b_id": "fort_gate",
+      "form": "road",
+      "name": "堡前巡路至堡门外坪",
+      "description": "台区后路与堡门外坪的回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_032": {
+      "id": "yard_032",
+      "a_id": "fort_gate",
+      "b_id": "cable_walk",
+      "form": "road",
+      "name": "堡门外坪至缆线步道",
+      "description": "台区后路与堡门外坪的回环",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_033": {
+      "id": "yard_033",
+      "a_id": "reserve_yard",
+      "b_id": "spare_apron",
+      "form": "road",
+      "name": "备用场至备件后场",
+      "description": "备用场至机料库的后勤回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_034": {
+      "id": "yard_034",
+      "a_id": "spare_apron",
+      "b_id": "fuel_store",
+      "form": "road",
+      "name": "备件后场至机料库",
+      "description": "备用场至机料库的后勤回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_035": {
+      "id": "yard_035",
+      "a_id": "fuel_store",
+      "b_id": "power_room",
+      "form": "road",
+      "name": "机料库至供电房",
+      "description": "备用场至机料库的后勤回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_036": {
+      "id": "yard_036",
+      "a_id": "fuel_store",
+      "b_id": "power_apron",
+      "form": "road",
+      "name": "机料库至供电后庭",
+      "description": "供电区南侧后勤通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_037": {
+      "id": "yard_037",
+      "a_id": "power_apron",
+      "b_id": "west_pad",
+      "form": "road",
+      "name": "供电后庭至西测量坪",
+      "description": "供电区南侧后勤通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "yard_038": {
+      "id": "yard_038",
+      "a_id": "power_apron",
+      "b_id": "fort_gate",
+      "form": "road",
+      "name": "供电后庭至堡门外坪",
+      "description": "供电后庭至堡門通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_001": {
+      "id": "inner_001",
+      "a_id": "entry_hall",
+      "b_id": "north_corridor",
+      "form": "door",
+      "name": "堡内门厅至北走廊",
+      "description": "堡内门厅至档案区的工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_002": {
+      "id": "inner_002",
+      "a_id": "north_corridor",
+      "b_id": "message_corridor",
+      "form": "door",
+      "name": "北走廊至报务走廊",
+      "description": "堡内门厅至档案区的工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_003": {
+      "id": "inner_003",
+      "a_id": "message_corridor",
+      "b_id": "inner_court",
+      "form": "door",
+      "name": "报务走廊至室内中庭",
+      "description": "堡内门厅至档案区的工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_004": {
+      "id": "inner_004",
+      "a_id": "inner_court",
+      "b_id": "archive_corridor",
+      "form": "door",
+      "name": "室内中庭至档案走廊",
+      "description": "堡内门厅至档案区的工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_005": {
+      "id": "inner_005",
+      "a_id": "archive_corridor",
+      "b_id": "archive_room",
+      "form": "door",
+      "name": "档案走廊至档案室",
+      "description": "堡内门厅至档案区的工作通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_006": {
+      "id": "inner_006",
+      "a_id": "north_corridor",
+      "b_id": "record_store",
+      "form": "door",
+      "name": "北走廊至报务文具库",
+      "description": "文具库入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_007": {
+      "id": "inner_007",
+      "a_id": "message_corridor",
+      "b_id": "telegraph",
+      "form": "door",
+      "name": "报务走廊至电报室",
+      "description": "报务房与线路间的内部通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_008": {
+      "id": "inner_008",
+      "a_id": "telegraph",
+      "b_id": "signal_bay",
+      "form": "door",
+      "name": "电报室至线路检修间",
+      "description": "报务房与线路间的内部通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_009": {
+      "id": "inner_009",
+      "a_id": "signal_bay",
+      "b_id": "cipher_room",
+      "form": "door",
+      "name": "线路检修间至密写间",
+      "description": "报务房与线路间的内部通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_010": {
+      "id": "inner_010",
+      "a_id": "message_corridor",
+      "b_id": "cipher_room",
+      "form": "door",
+      "name": "报务走廊至密写间",
+      "description": "密写区至档案室的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_011": {
+      "id": "inner_011",
+      "a_id": "cipher_room",
+      "b_id": "cipher_store",
+      "form": "door",
+      "name": "密写间至密写储物间",
+      "description": "密写区至档案室的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_012": {
+      "id": "inner_012",
+      "a_id": "cipher_store",
+      "b_id": "archive_room",
+      "form": "door",
+      "name": "密写储物间至档案室",
+      "description": "密写区至档案室的房门通道",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_013": {
+      "id": "inner_013",
+      "a_id": "entry_hall",
+      "b_id": "vestibule",
+      "form": "door",
+      "name": "堡内门厅至西侧缓厅",
+      "description": "中庭接入报务与档案区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_014": {
+      "id": "inner_014",
+      "a_id": "vestibule",
+      "b_id": "crossing",
+      "form": "door",
+      "name": "西侧缓厅至堡内十字廊",
+      "description": "中庭接入报务与档案区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_015": {
+      "id": "inner_015",
+      "a_id": "crossing",
+      "b_id": "inner_court",
+      "form": "door",
+      "name": "堡内十字廊至室内中庭",
+      "description": "中庭接入报务与档案区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_016": {
+      "id": "inner_016",
+      "a_id": "archive_corridor",
+      "b_id": "cipher_room",
+      "form": "door",
+      "name": "档案走廊至密写间",
+      "description": "中庭接入报务与档案区的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_017": {
+      "id": "inner_017",
+      "a_id": "north_corridor",
+      "b_id": "crossing",
+      "form": "door",
+      "name": "北走廊至堡内十字廊",
+      "description": "西侧走廊与冷却间的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_018": {
+      "id": "inner_018",
+      "a_id": "crossing",
+      "b_id": "cooling_access",
+      "form": "door",
+      "name": "堡内十字廊至冷却后廊",
+      "description": "西侧走廊与冷却间的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_019": {
+      "id": "inner_019",
+      "a_id": "cooling_access",
+      "b_id": "cooling_room",
+      "form": "door",
+      "name": "冷却后廊至冷却间",
+      "description": "西侧走廊与冷却间的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_020": {
+      "id": "inner_020",
+      "a_id": "cooling_room",
+      "b_id": "vestibule",
+      "form": "door",
+      "name": "冷却间至西侧缓厅",
+      "description": "西侧走廊与冷却间的回路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_021": {
+      "id": "inner_021",
+      "a_id": "inner_court",
+      "b_id": "service_corridor",
+      "form": "door",
+      "name": "室内中庭至后勤走廊",
+      "description": "中庭通往冷却后廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_022": {
+      "id": "inner_022",
+      "a_id": "service_corridor",
+      "b_id": "cooling_access",
+      "form": "door",
+      "name": "后勤走廊至冷却后廊",
+      "description": "中庭通往冷却后廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_023": {
+      "id": "inner_023",
+      "a_id": "archive_corridor",
+      "b_id": "archive_ante",
+      "form": "door",
+      "name": "档案走廊至档案前室",
+      "description": "档案前室与后勤材料间回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_024": {
+      "id": "inner_024",
+      "a_id": "archive_ante",
+      "b_id": "service_corridor",
+      "form": "door",
+      "name": "档案前室至后勤走廊",
+      "description": "档案前室与后勤材料间回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_025": {
+      "id": "inner_025",
+      "a_id": "service_corridor",
+      "b_id": "rear_passage",
+      "form": "door",
+      "name": "后勤走廊至后部通廊",
+      "description": "档案前室与后勤材料间回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_026": {
+      "id": "inner_026",
+      "a_id": "rear_passage",
+      "b_id": "machine_store",
+      "form": "door",
+      "name": "后部通廊至机房材料间",
+      "description": "档案前室与后勤材料间回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_027": {
+      "id": "inner_027",
+      "a_id": "machine_store",
+      "b_id": "cooling_access",
+      "form": "door",
+      "name": "机房材料间至冷却后廊",
+      "description": "档案前室与后勤材料间回廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_028": {
+      "id": "inner_028",
+      "a_id": "archive_ante",
+      "b_id": "rear_exit",
+      "form": "door",
+      "name": "档案前室至堡内后厅",
+      "description": "后厅接回后勤通廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_029": {
+      "id": "inner_029",
+      "a_id": "rear_exit",
+      "b_id": "rear_passage",
+      "form": "door",
+      "name": "堡内后厅至后部通廊",
+      "description": "后厅接回后勤通廊",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "inner_entry": {
+      "id": "inner_entry",
+      "a_id": "fort_gate",
+      "b_id": "entry_hall",
+      "form": "detail",
+      "name": "堡内入口",
+      "description": "由堡门外坪切换进入堡内门厅",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

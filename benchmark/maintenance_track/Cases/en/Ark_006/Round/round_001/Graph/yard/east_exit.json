@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "boundary rail segment connecting the servicing yard to the outer rail corridor",
+  "id": "east_exit",
+  "kind": "graph",
+  "name": "Yard Rail Exit",
+  "parent_id": "yard",
+  "q": 3,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

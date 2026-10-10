@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/operator.json",
+  "description": "Doctor",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Doctor",
+  "properties": {
+    "name": "Doctor",
+    "role": "Rhodes Island commander"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

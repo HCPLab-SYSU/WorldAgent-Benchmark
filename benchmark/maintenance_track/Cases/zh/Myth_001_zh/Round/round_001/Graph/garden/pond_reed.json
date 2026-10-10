@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "pond_reed",
+  "parent_id": "garden",
+  "name": "池岸湿地",
+  "description": "水池南缘无可用路面",
+  "q": 2,
+  "r": -1,
+  "terrain": "water",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/water.json"
+}

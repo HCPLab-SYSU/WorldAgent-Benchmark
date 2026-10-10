@@ -1,0 +1,36 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "device",
+  "name": "光学设备与保管柜具",
+  "description": "彼此独立的仪器和柜具，保留开关、锁定、接收记录",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {},
+  "state": {
+    "powered": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "光学设备是否照明"
+    },
+    "locked": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "保管柜是否锁定"
+    },
+    "receipt": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "已到柜材料的签收记录"
+    },
+    "light_mode": {
+      "value_type": "string",
+      "nullable": true,
+      "description": "光学器材当前照射方式，不替代通电状态"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

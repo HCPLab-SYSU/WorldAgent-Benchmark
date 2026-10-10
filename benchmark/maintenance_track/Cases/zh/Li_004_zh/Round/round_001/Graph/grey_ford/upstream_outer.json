@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "upstream_outer",
+  "parent_id": "grey_ford",
+  "name": "上游岸路外缘",
+  "description": "有限区域入口，上游残部初始位置",
+  "q": -6,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

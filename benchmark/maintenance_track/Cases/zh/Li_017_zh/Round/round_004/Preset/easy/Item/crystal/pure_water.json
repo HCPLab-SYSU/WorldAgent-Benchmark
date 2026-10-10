@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "description": "依隔离规程配成的净水一份",
+  "holder": {
+    "id": "seal_room",
+    "kind": "second_level_graph"
+  },
+  "id": "pure_water",
+  "item_type_id": "crystal",
+  "kind": "item",
+  "name": "净水",
+  "properties": {
+    "name": "净水"
+  },
+  "state": {
+    "amount": 1,
+    "washed": false
+  },
+  "type": "item_instance"
+}

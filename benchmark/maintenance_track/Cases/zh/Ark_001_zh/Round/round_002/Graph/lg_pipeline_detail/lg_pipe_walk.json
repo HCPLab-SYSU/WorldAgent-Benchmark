@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "沿管线布置的检修走道，不自动完成闸门检查。",
+  "id": "lg_pipe_walk",
+  "kind": "graph",
+  "name": "管道检修走道",
+  "parent_id": "lg_pipeline_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

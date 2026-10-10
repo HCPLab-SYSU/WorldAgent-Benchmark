@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "time_beacon",
+  "item_type_id": "device",
+  "name": "大厅广播校时器",
+  "description": "大厅广播校时器，背景时间准确",
+  "asset_path": "Assets/objects/Myth/device.json",
+  "properties": {
+    "source": "大厅广播校时器，背景时间准确"
+  },
+  "state": {
+    "running": false,
+    "measurement": []
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "lobby"
+  }
+}

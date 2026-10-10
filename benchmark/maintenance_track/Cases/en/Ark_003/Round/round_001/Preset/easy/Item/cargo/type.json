@@ -1,0 +1,46 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+  "description": "The original medicine box with an independent identity; can be sealed and handed over",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "boat",
+      "storage"
+    ],
+    "mode": "required"
+  },
+  "id": "cargo",
+  "kind": "item",
+  "name": "Waterproof medicine box",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the instance",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "accepted": {
+      "description": "Whether the hospital has formally accepted it",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "inspection": {
+      "description": "Actual record obtained from inspecting the seal and water ingress",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "sealed": {
+      "description": "Whether the waterproof cover is properly sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "wet": {
+      "description": "Whether seawater has leaked in",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

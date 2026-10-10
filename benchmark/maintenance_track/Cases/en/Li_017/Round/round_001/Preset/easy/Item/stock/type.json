@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "stock entity type in the rune artisan exam case",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ],
+    "mode": "required"
+  },
+  "id": "stock",
+  "kind": "item",
+  "name": "stock",
+  "properties": {
+    "name": {
+      "description": "fixed description field of name ",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "amount": {
+      "description": "current state of amount ",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "item_type"
+}

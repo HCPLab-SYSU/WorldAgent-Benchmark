@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The seeds in the original tray actually grow into the corresponding seedlings; it records only the emergence of that seedling group and does not replace sowing, warming or seedling inspection.",
+  "id": "seedling_emergence",
+  "kind": "logic",
+  "name": "Seedling Emergence",
+  "trigger_inputs": {
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tray": {
+      "description": "the original tray where this seedling group actually emerged",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.emerged",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

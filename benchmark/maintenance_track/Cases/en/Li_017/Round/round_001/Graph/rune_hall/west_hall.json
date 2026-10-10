@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/hall.json",
+  "description": "Fork from the lobby to the work area and the judging desk",
+  "id": "west_hall",
+  "kind": "graph",
+  "name": "West Hall",
+  "parent_id": "rune_hall",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

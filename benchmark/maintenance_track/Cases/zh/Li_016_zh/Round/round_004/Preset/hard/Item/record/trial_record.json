@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "登记后山试炼评定结论的册簿",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inner_affairs_hall"
+  },
+  "id": "trial_record",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "试炼录",
+  "properties": {
+    "category": "试炼录",
+    "name": "试炼录"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

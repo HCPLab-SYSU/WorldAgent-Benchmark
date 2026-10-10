@@ -1,0 +1,21 @@
+{
+  "description": "陈督察在讨论中主张继续收紧北入口，把筛查点前移到城外两公里；仅表达真实政策主张，不表示筛查点已搬迁。",
+  "id": "ark3_chen_proposes_tighter_screening",
+  "kind": "logic",
+  "name": "陈督察提出收紧入口主张",
+  "trigger_inputs": {
+    "chen": {
+      "description": "chen",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_chen_proposal",
+    "target_kind": "item",
+    "value": "主张继续收紧北入口，将筛查点前移到城外两公里"
+  },
+  "asset_path": null
+}

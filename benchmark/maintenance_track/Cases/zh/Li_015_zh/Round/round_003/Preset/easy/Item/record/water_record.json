@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_record",
+  "item_type_id": "record",
+  "name": "水样记录",
+  "description": "水样记录；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "水样记录"
+  },
+  "state": {
+    "content": "未登记",
+    "phase": "blank"
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "水塔外围东侧可通行的狭巷，未通入地窖内部。",
+  "id": "slum_water_shadow",
+  "kind": "graph",
+  "name": "水塔东侧狭巷",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

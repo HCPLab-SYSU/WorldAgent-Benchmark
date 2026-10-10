@@ -1,0 +1,198 @@
+{
+  "format_version": 1,
+  "title": "地下温室的第二次春天",
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "west_bed": {
+          "availability_id": "A010",
+          "description": "西旧床污染床体",
+          "asset_path": "Assets/objects/Ark/greenhouse_bed.json"
+        },
+        "east_sample": {
+          "availability_id": "A011",
+          "description": "东空气样管",
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json"
+        },
+        "west_sample": {
+          "availability_id": "A012",
+          "description": "西空气样管",
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json"
+        },
+        "seed_lot": {
+          "availability_id": "A013",
+          "description": "原净种包",
+          "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json"
+        },
+        "respirator": {
+          "availability_id": "A014",
+          "description": "呼吸防护具",
+          "asset_path": "Assets/objects/Ark/greenhouse_respirator.json"
+        },
+        "agronomist": {
+          "availability_id": "A015",
+          "description": "农技员穗",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "medic": {
+          "availability_id": "A016",
+          "description": "医护白叶",
+          "asset_path": "Assets/objects/Ark/medic.json"
+        },
+        "technician": {
+          "availability_id": "A017",
+          "description": "技师荧",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        },
+        "east_planter": {
+          "availability_id": "A018",
+          "description": "育苗员槐",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "west_vent": {
+          "availability_id": "A021",
+          "description": "西排风阀",
+          "asset_path": "Assets/objects/Ark/greenhouse_vent.json"
+        },
+        "east_filter": {
+          "availability_id": "A022",
+          "description": "东过滤机",
+          "asset_path": "Assets/objects/Ark/greenhouse_filter.json"
+        },
+        "type_person": {
+          "availability_id": "A023",
+          "description": "温室人员类别的中性外观，具体人员由 Item-A 外观覆盖",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "type_bed": {
+          "availability_id": "A024",
+          "description": "可保存污染诊断与处理阶段的床体类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_bed.json"
+        },
+        "type_sample": {
+          "availability_id": "A025",
+          "description": "各自保存来源、采样与检验结果的样本类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_sample.json"
+        },
+        "type_seed_lot": {
+          "availability_id": "A026",
+          "description": "保留来源、放行和剩余份数的种包类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_seed_stock.json"
+        },
+        "type_equipment": {
+          "availability_id": "A027",
+          "description": "可独立保存工作阶段、开闭和检查事实的器具类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_equipment.json"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "waste_bag": {
+          "availability_id": "A035",
+          "description": "原污染废物袋",
+          "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json"
+        },
+        "isolation_locker": {
+          "availability_id": "A036",
+          "description": "固定隔离柜",
+          "asset_path": "Assets/objects/Ark/greenhouse_locker.json"
+        },
+        "type_waste_bag": {
+          "availability_id": "A037",
+          "description": "可密封且保留污染来源、可由人或隔离柜持有的废物袋类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_waste_container.json"
+        },
+        "type_locker": {
+          "availability_id": "A038",
+          "description": "固定位置的物资收存柜类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_locker.json"
+        },
+        "west_planter": {
+          "availability_id": "A019",
+          "description": "育苗员芦",
+          "asset_path": "Assets/objects/Ark/civilian.json"
+        },
+        "courier": {
+          "availability_id": "A020",
+          "description": "运送员苔",
+          "asset_path": "Assets/objects/Ark/operator.json"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "east_tray": {
+          "availability_id": "A047",
+          "description": "原东苗盘",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json"
+        },
+        "west_tray": {
+          "availability_id": "A048",
+          "description": "原西苗盘",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json"
+        },
+        "left_sensor": {
+          "availability_id": "A049",
+          "description": "左温度探头",
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json"
+        },
+        "right_sensor": {
+          "availability_id": "A050",
+          "description": "右温度探头",
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json"
+        },
+        "heater": {
+          "availability_id": "A051",
+          "description": "夹层加热器",
+          "asset_path": "Assets/objects/Ark/greenhouse_heater.json"
+        },
+        "temperature_record": {
+          "availability_id": "A052",
+          "description": "温度记录",
+          "asset_path": "Assets/objects/Ark/greenhouse_temperature_record.json"
+        },
+        "type_tray": {
+          "availability_id": "A053",
+          "description": "独立保存基质、播种与保温萌发阶段的苗盘类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_tray.json"
+        },
+        "type_sensor": {
+          "availability_id": "A054",
+          "description": "保留自身校准状态的温度探头类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_sensor.json"
+        },
+        "type_record": {
+          "availability_id": "A055",
+          "description": "独立保存告警、稳定与认证记录的记录载体类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_record.json"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "east_seedling": {
+          "availability_id": "A061",
+          "description": "东盘原生幼苗组",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json"
+        },
+        "west_seedling": {
+          "availability_id": "A062",
+          "description": "西盘原生幼苗组",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json"
+        },
+        "restoration_certificate": {
+          "availability_id": "A063",
+          "description": "温室恢复证明",
+          "asset_path": "Assets/objects/Ark/greenhouse_certificate.json"
+        },
+        "type_seedling": {
+          "availability_id": "A064",
+          "description": "可保存来源盘、萌发和独立健康结论、可由苗盘或人持有的幼苗类别",
+          "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json"
+        }
+      }
+    }
+  }
+}

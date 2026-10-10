@@ -1,0 +1,168 @@
+{
+  "fallback_asset": "Assets/objects/Ark/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "boat": {
+          "asset_path": "Assets/objects/Ark/harbor_boat.json",
+          "availability_id": "A020",
+          "description": "Evacuation boat"
+        },
+        "boatswain": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A018",
+          "description": "Boatswain Jilan"
+        },
+        "child": {
+          "asset_path": "Assets/objects/Ark/harbor_civilian.json",
+          "availability_id": "A026",
+          "description": "Amian"
+        },
+        "dispatcher": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A002",
+          "description": "Harbor dispatcher Shaosheng"
+        },
+        "east_gate": {
+          "asset_path": "Assets/objects/Ark/harbor_gate.json",
+          "availability_id": "A009",
+          "description": "Outer East Gate"
+        },
+        "east_pump": {
+          "asset_path": "Assets/objects/Ark/harbor_pump.json",
+          "availability_id": "A014",
+          "description": "East pump"
+        },
+        "engineer": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A012",
+          "description": "Technician Lidong"
+        },
+        "father": {
+          "asset_path": "Assets/objects/Ark/harbor_civilian.json",
+          "availability_id": "A025",
+          "description": "Luzhou"
+        },
+        "medic": {
+          "asset_path": "Assets/objects/Ark/harbor_medic.json",
+          "availability_id": "A024",
+          "description": "Medic Cen Deng"
+        },
+        "radio": {
+          "asset_path": "Assets/objects/Ark/harbor_terminal.json",
+          "availability_id": "A003",
+          "description": "Harbor radio terminal"
+        },
+        "skipper": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A019",
+          "description": "Skipper Muxi"
+        },
+        "type_boat": {
+          "asset_path": "Assets/objects/Ark/harbor_boat.json",
+          "availability_id": "A021",
+          "description": "Boat category that has mooring, gangway and gate-control-lever states and can carry people and items"
+        },
+        "type_gate": {
+          "asset_path": "Assets/objects/Ark/harbor_gate.json",
+          "availability_id": "A010",
+          "description": "Gate category that has an open/closed state"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A004",
+          "description": "Category for people with an independent identity, wristband, medical record and boarding-registration state, who can be carried by a boat or a space inside it"
+        },
+        "type_pump": {
+          "asset_path": "Assets/objects/Ark/harbor_pump.json",
+          "availability_id": "A015",
+          "description": "Pump category that has strainer-cleaning, running and casing-side maintenance-tag states"
+        },
+        "type_terminal": {
+          "asset_path": "Assets/objects/Ark/harbor_terminal.json",
+          "availability_id": "A005",
+          "description": "Harbor radio terminal category that stores messages and operational state"
+        },
+        "west_gate": {
+          "asset_path": "Assets/objects/Ark/harbor_gate.json",
+          "availability_id": "A008",
+          "description": "Inner-harbor West Gate"
+        },
+        "west_pump": {
+          "asset_path": "Assets/objects/Ark/harbor_pump.json",
+          "availability_id": "A013",
+          "description": "West pump"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "basin": {
+          "asset_path": "Assets/objects/Ark/harbor_basin.json",
+          "availability_id": "A029",
+          "description": "Lock-chamber water body and tide gauge"
+        },
+        "dock_hoist": {
+          "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json",
+          "availability_id": "A064",
+          "description": "Fixed rope hoist at the inner-harbor wharf"
+        },
+        "medicine": {
+          "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+          "availability_id": "A034",
+          "description": "Waterproof medicine box"
+        },
+        "type_basin": {
+          "asset_path": "Assets/objects/Ark/harbor_basin.json",
+          "availability_id": "A030",
+          "description": "Water-body category with an actual water level and inner/outer equalization state"
+        },
+        "type_cargo": {
+          "asset_path": "Assets/objects/Ark/harbor_cargo.json",
+          "availability_id": "A035",
+          "description": "Medicine-box category that can be carried, sealed, inspected and accepted"
+        },
+        "type_dock_hoist": {
+          "asset_path": "Assets/objects/Ark/harbor_rope_hoist.json",
+          "availability_id": "A065",
+          "description": "Fixed dock rope-hoist facility category"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "hospital_dock_signal": {
+          "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+          "availability_id": "A059",
+          "description": "Fixed pilot-signal facility in the lighthouse cell serving the adjacent hospital floating dock"
+        },
+        "type_dock_signal": {
+          "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+          "availability_id": "A060",
+          "description": "Fixed signal-facility category that records boat-reception preparation and pilot-light state"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "inlet_guard": {
+          "asset_path": "Assets/objects/Ark/harbor_operator.json",
+          "availability_id": "A067",
+          "description": "West Gate inlet duty guard"
+        },
+        "medicine_cabinet": {
+          "asset_path": "Assets/objects/Ark/crate.json",
+          "availability_id": "A048",
+          "description": "Original hospital medicine cabinet"
+        },
+        "type_storage": {
+          "asset_path": "Assets/objects/Ark/crate.json",
+          "availability_id": "A049",
+          "description": "Fixed storage-facility category that can receive items"
+        }
+      }
+    }
+  },
+  "title": "The Two Gates of Mist Harbor"
+}

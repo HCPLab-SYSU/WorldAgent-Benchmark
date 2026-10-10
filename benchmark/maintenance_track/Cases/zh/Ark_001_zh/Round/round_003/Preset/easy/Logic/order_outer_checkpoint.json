@@ -1,0 +1,21 @@
+{
+  "description": "争论没有结果后，陈督察先行命令巡警在城外两公里增设临时检查哨；实际把本次内容写入记录。",
+  "id": "order_outer_checkpoint",
+  "kind": "logic",
+  "name": "陈督察先行下达设哨命令",
+  "trigger_inputs": {
+    "chen": {
+      "description": "下令的陈督察",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "checkpoint_order",
+    "target_kind": "item",
+    "value": "城外两公里增设临时检查哨；陈督察在争论未果时先行下令"
+  },
+  "asset_path": null
+}

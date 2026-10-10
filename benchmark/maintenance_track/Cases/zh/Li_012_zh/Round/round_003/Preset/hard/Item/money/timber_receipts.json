@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "timber_receipts",
+  "item_type_id": "money",
+  "name": "木商收款袋",
+  "description": "木商收款袋；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "木商收款袋"
+  },
+  "state": {
+    "quantity": 0
+  },
+  "holder": {
+    "kind": "item",
+    "id": "timberseller"
+  },
+  "asset_path": "Assets/objects/Li/chest.json"
+}

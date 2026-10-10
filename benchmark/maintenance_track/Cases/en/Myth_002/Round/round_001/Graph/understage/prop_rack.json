@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "fixed barrier placed along the rear-transfer route; the cart cannot cut through the rack",
+  "id": "prop_rack",
+  "kind": "graph",
+  "name": "fixed scenery rack",
+  "parent_id": "understage",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

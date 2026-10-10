@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fuel_depot",
+  "parent_id": "north_station",
+  "name": "Fuel Depot",
+  "description": "One end of the logistics branch behind the depot",
+  "q": 3,
+  "r": -3,
+  "terrain": "warehouse",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/warehouse.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

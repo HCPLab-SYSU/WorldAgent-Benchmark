@@ -1,0 +1,35 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "雾灯庄园案例中的贵重财物类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "fixture"
+    ],
+    "mode": "optional"
+  },
+  "id": "valuable",
+  "kind": "item",
+  "name": "valuable",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "verified": {
+      "description": "verified 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "原物是否已经封存"
+    }
+  },
+  "type": "item_type"
+}

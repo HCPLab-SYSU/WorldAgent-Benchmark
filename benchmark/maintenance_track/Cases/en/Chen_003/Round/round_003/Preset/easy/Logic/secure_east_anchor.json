@@ -1,0 +1,36 @@
+{
+  "asset_path": null,
+  "description": "Lock one East Anchor after the East Abutment support and emergency plan are ready; single-field write to state.secured",
+  "id": "secure_east_anchor",
+  "kind": "logic",
+  "name": "Lock one East Anchor after the East Abutment support and emergency plan are ready",
+  "trigger_inputs": {
+    "anchor": {
+      "description": "the anchor provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "operator": {
+      "description": "the operator provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "plan": {
+      "description": "the plan provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "support": {
+      "description": "the support provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$anchor",
+    "target_kind": "item",
+    "value": true
+  }
+}

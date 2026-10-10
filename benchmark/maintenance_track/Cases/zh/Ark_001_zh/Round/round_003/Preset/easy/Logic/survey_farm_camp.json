@@ -1,0 +1,21 @@
+{
+  "description": "军警进入农业站观察行军床、无线电和未拆封罐头，确认整合运动临时据点；实际把本次内容写入记录。",
+  "id": "survey_farm_camp",
+  "kind": "logic",
+  "name": "发现农业站临时据点",
+  "trigger_inputs": {
+    "actor": {
+      "description": "实际执行观察或发出消息的角色",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "farm_search_notes",
+    "target_kind": "item",
+    "value": "农业站内发现行军床、无线电设备与未拆封罐头箱，确认临时据点"
+  },
+  "asset_path": null
+}

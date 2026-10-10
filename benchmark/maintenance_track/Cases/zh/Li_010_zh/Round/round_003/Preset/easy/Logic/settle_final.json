@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "全部进出项合并并登记结平；单项写入 state.content",
+  "id": "settle_final",
+  "kind": "logic",
+  "name": "总账结平",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "log": {
+      "description": "触发时提供的 log",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$log",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

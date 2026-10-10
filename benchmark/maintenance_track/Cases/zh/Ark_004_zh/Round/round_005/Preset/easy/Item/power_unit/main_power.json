@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "main_power",
+  "item_type_id": "power_unit",
+  "name": "正式主电源",
+  "description": "尚未接入的正式主电源",
+  "asset_path": "Assets/objects/Ark/relay_station_main_power.json",
+  "properties": {},
+  "state": {
+    "phase": "none",
+    "isolated": false,
+    "main_supply": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_room"
+  }
+}

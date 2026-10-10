@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "loading_garden",
+  "parent_id": "hall",
+  "name": "收货台隔离带",
+  "description": "收货台北侧种植与排水隔离带",
+  "q": 3,
+  "r": -1,
+  "terrain": "garden",
+  "tags": [
+    "barrier"
+  ],
+  "asset_path": "Assets/terrain/Myth/garden.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

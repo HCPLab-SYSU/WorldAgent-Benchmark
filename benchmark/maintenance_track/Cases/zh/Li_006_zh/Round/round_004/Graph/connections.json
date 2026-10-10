@@ -1,0 +1,254 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "grain_route_graph",
+  "connections": {
+    "ford_stack__side_path": {
+      "id": "ford_stack__side_path",
+      "a_id": "ford_stack",
+      "b_id": "side_path",
+      "form": "path",
+      "name": "ford_stack 至 side_path",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_path__side_approach": {
+      "id": "side_path__side_approach",
+      "a_id": "side_path",
+      "b_id": "side_approach",
+      "form": "path",
+      "name": "side_path 至 side_approach",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_approach__side_gate": {
+      "id": "side_approach__side_gate",
+      "a_id": "side_approach",
+      "b_id": "side_gate",
+      "form": "path",
+      "name": "side_approach 至 side_gate",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "side_gate__side_zhai": {
+      "id": "side_gate__side_zhai",
+      "a_id": "side_gate",
+      "b_id": "side_zhai",
+      "form": "path",
+      "name": "side_gate 至 side_zhai",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "branch_gully__gully_lane": {
+      "id": "branch_gully__gully_lane",
+      "a_id": "branch_gully",
+      "b_id": "gully_lane",
+      "form": "path",
+      "name": "branch_gully 至 gully_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gully_lane__night_camp_g": {
+      "id": "gully_lane__night_camp_g",
+      "a_id": "gully_lane",
+      "b_id": "night_camp_g",
+      "form": "path",
+      "name": "gully_lane 至 night_camp_g",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_camp_g__night_road": {
+      "id": "night_camp_g__night_road",
+      "a_id": "night_camp_g",
+      "b_id": "night_road",
+      "form": "path",
+      "name": "night_camp_g 至 night_road",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "night_road__dawn_turn": {
+      "id": "night_road__dawn_turn",
+      "a_id": "night_road",
+      "b_id": "dawn_turn",
+      "form": "path",
+      "name": "night_road 至 dawn_turn",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "dawn_turn__outpost_pick": {
+      "id": "dawn_turn__outpost_pick",
+      "a_id": "dawn_turn",
+      "b_id": "outpost_pick",
+      "form": "path",
+      "name": "dawn_turn 至 outpost_pick",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "outpost_pick__gate_approach": {
+      "id": "outpost_pick__gate_approach",
+      "a_id": "outpost_pick",
+      "b_id": "gate_approach",
+      "form": "path",
+      "name": "outpost_pick 至 gate_approach",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_approach__gate_pick": {
+      "id": "gate_approach__gate_pick",
+      "a_id": "gate_approach",
+      "b_id": "gate_pick",
+      "form": "path",
+      "name": "gate_approach 至 gate_pick",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gate_pick__front_gate": {
+      "id": "gate_pick__front_gate",
+      "a_id": "gate_pick",
+      "b_id": "front_gate",
+      "form": "path",
+      "name": "gate_pick 至 front_gate",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "front_gate__camp_entry": {
+      "id": "front_gate__camp_entry",
+      "a_id": "front_gate",
+      "b_id": "camp_entry",
+      "form": "path",
+      "name": "front_gate 至 camp_entry",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "camp_entry__med_lane": {
+      "id": "camp_entry__med_lane",
+      "a_id": "camp_entry",
+      "b_id": "med_lane",
+      "form": "path",
+      "name": "camp_entry 至 med_lane",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "med_lane__medic_front": {
+      "id": "med_lane__medic_front",
+      "a_id": "med_lane",
+      "b_id": "medic_front",
+      "form": "path",
+      "name": "med_lane 至 medic_front",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "branch_gully__false_entry": {
+      "id": "branch_gully__false_entry",
+      "a_id": "branch_gully",
+      "b_id": "false_entry",
+      "form": "path",
+      "name": "branch_gully 至 false_entry",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "false_entry__false_trail": {
+      "id": "false_entry__false_trail",
+      "a_id": "false_entry",
+      "b_id": "false_trail",
+      "form": "path",
+      "name": "false_entry 至 false_trail",
+      "description": "同区相邻路段",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ford_stack__branch_gully": {
+      "id": "ford_stack__branch_gully",
+      "a_id": "ford_stack",
+      "b_id": "branch_gully",
+      "form": "path",
+      "name": "ford_stack 至 branch_gully",
+      "description": "区域边界接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "false_trail__side_approach": {
+      "id": "false_trail__side_approach",
+      "a_id": "false_trail",
+      "b_id": "side_approach",
+      "form": "path",
+      "name": "false_trail 至 side_approach",
+      "description": "区域边界接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

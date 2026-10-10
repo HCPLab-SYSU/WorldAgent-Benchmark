@@ -1,0 +1,46 @@
+{
+  "asset_path": "Assets/objects/Li/camel.json",
+  "description": "Sand-Sea Water Supply Line beast_gear entity; holder is the real position, and records do not replace physical state",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "convoy_team",
+      "beast_gear",
+      "site_landmark"
+    ],
+    "mode": "required"
+  },
+  "id": "beast_gear",
+  "kind": "item",
+  "name": "beast_gear",
+  "properties": {
+    "name": {
+      "description": "name's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "role's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "phase": {
+      "description": "phase's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "ready": {
+      "description": "ready's real state or fixed property",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "secured": {
+      "description": "secured's real state or fixed property",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

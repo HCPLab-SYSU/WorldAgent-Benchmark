@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "把分段巡查结论记入对应段落巡查条目；单项写入 state.content",
+  "id": "log_segment_patrol",
+  "kind": "logic",
+  "name": "登记分段巡查",
+  "trigger_inputs": {
+    "content": {
+      "description": "触发时提供的 content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "patrol": {
+      "description": "触发时提供的 patrol",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$patrol",
+    "target_kind": "item",
+    "value": "$content"
+  }
+}

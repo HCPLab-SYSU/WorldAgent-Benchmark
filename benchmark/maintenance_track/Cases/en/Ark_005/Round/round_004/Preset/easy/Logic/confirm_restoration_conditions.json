@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Verify separately, from the actual log or real reports, the heating stop, the lifting of isolation, the handover of the two healthy seedling groups and their source verification; it does not rewrite the checked objects and does not replace signing.",
+  "id": "confirm_restoration_conditions",
+  "kind": "logic",
+  "name": "Confirm Restoration Conditions",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual verifier",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "finding": {
+      "description": "the true result and evidence of each item checked",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "subjects": {
+      "description": "the actual objects involved in this verification",
+      "nullable": false,
+      "value_type": "item_ref_list"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

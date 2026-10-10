@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "a character or a group travelling together moves along one open Connection; does not include on-site work",
+  "id": "move_person",
+  "kind": "logic",
+  "name": "people move edge by edge",
+  "trigger_inputs": {
+    "destination": {
+      "description": "an adjacent destination reachable via a Connection currently open to this kind of object",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "entity": {
+      "description": "the direct object of this move",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$entity",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

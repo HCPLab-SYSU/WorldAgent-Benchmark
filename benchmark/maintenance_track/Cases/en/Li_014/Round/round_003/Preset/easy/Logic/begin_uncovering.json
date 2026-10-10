@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Start digging sand for the rescue; writes only this path and does not replace arrival or other phases",
+  "id": "begin_uncovering",
+  "kind": "logic",
+  "name": "Start digging sand for the rescue",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "uncovering"
+  }
+}

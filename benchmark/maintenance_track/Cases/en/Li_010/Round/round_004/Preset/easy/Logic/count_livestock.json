@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "receive the draught horses at the stable and register the headcount; a single write to state.count",
+  "id": "count_livestock",
+  "kind": "logic",
+  "name": "count the stable headcount",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "book": {
+      "description": "book provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "count": {
+      "description": "count provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.count",
+    "target_id": "$book",
+    "target_kind": "item",
+    "value": "$count"
+  }
+}

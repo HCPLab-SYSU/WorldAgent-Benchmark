@@ -1,0 +1,189 @@
+{
+  "connections": {
+    "camp_court_camel_pen": {
+      "a_id": "camp_court",
+      "b_id": "camel_pen",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_camel_pen",
+      "name": "camp_court to camel_pen",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_court_camp_gate_lane": {
+      "a_id": "camp_court",
+      "b_id": "camp_gate_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_camp_gate_lane",
+      "name": "camp_court to camp_gate_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_court_guide_hut": {
+      "a_id": "camp_court",
+      "b_id": "guide_hut",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_guide_hut",
+      "name": "camp_court to guide_hut",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_court_log_tent": {
+      "a_id": "camp_court",
+      "b_id": "log_tent",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_log_tent",
+      "name": "camp_court to log_tent",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_court_saddle_rack": {
+      "a_id": "camp_court",
+      "b_id": "saddle_rack",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_saddle_rack",
+      "name": "camp_court to saddle_rack",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_court_well_row": {
+      "a_id": "camp_court",
+      "b_id": "well_row",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_court_well_row",
+      "name": "camp_court to well_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_gate_lane_gate_mound": {
+      "a_id": "camp_gate_lane",
+      "b_id": "gate_mound",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_gate_lane_gate_mound",
+      "name": "camp_gate_lane to gate_mound",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "camp_gate_lane_ration_shed": {
+      "a_id": "camp_gate_lane",
+      "b_id": "ration_shed",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "camp_gate_lane_ration_shed",
+      "name": "camp_gate_lane to ration_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "gate_mound_sand_approach": {
+      "a_id": "gate_mound",
+      "b_id": "sand_approach",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "gate_mound_sand_approach",
+      "name": "gate_mound to sand_approach",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "marker_lane_marker_first": {
+      "a_id": "marker_lane",
+      "b_id": "marker_first",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "marker_lane_marker_first",
+      "name": "marker_lane to marker_first",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sand_approach_sand_edge": {
+      "a_id": "sand_approach",
+      "b_id": "sand_edge",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "sand_approach_sand_edge",
+      "name": "sand_approach to sand_edge",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sand_edge_edge_camp": {
+      "a_id": "sand_edge",
+      "b_id": "edge_camp",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "sand_edge_edge_camp",
+      "name": "sand_edge to edge_camp",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "sand_edge_marker_lane": {
+      "a_id": "sand_edge",
+      "b_id": "marker_lane",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "sand_edge_marker_lane",
+      "name": "sand_edge to marker_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "well_row_ration_shed": {
+      "a_id": "well_row",
+      "b_id": "ration_shed",
+      "description": "real passage between adjacent cells",
+      "form": "road",
+      "id": "well_row_ration_shed",
+      "name": "well_row to ration_shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "dune_caravan_graph",
+  "type": "graph_connections"
+}

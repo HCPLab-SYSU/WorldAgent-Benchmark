@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "紧急锁闭校门并拨通罗德岛前哨联络频率的校长",
+  "holder": {
+    "id": "school_front",
+    "kind": "second_level_graph"
+  },
+  "id": "school_master",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "学校校长",
+  "properties": {
+    "name": "学校校长",
+    "role": "校长"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

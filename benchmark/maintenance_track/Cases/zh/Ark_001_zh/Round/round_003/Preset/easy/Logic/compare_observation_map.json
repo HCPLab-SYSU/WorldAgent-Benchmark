@@ -1,0 +1,26 @@
+{
+  "description": "参谋比对发现的地图，确认三个制高点直视切城移动引擎排热塔，由此判断整合运动观测引擎；实际把本次内容写入记录。",
+  "id": "compare_observation_map",
+  "kind": "logic",
+  "name": "比对排热塔观测方向",
+  "trigger_inputs": {
+    "actor": {
+      "description": "参谋",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map": {
+      "description": "已发现的半张地图",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "tower_map_analysis",
+    "target_kind": "item",
+    "value": "地图三个制高点均直视引擎排热塔，整合运动正在观测引擎状态"
+  },
+  "asset_path": null
+}

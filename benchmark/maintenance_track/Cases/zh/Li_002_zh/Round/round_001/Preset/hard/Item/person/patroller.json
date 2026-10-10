@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "秋汛夜巡堤防的巡堤人",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "back_slope"
+  },
+  "id": "patroller",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "巡堤人",
+  "properties": {
+    "name": "老周",
+    "role": "巡堤人"
+  },
+  "state": {
+    "status": "值守巡堤中"
+  },
+  "type": "item_instance"
+}

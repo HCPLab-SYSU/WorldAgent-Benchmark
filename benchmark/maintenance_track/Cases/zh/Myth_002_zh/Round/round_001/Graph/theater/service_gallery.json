@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "service_gallery",
+  "parent_id": "theater",
+  "name": "控制服务廊",
+  "description": "侧台到控制间门厅的中间通道",
+  "q": 1,
+  "r": -2,
+  "terrain": "corridor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

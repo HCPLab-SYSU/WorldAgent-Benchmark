@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/slum.json",
+  "description": "Approach route between the northern elevated platforms, not the sniper rooftops of the two dilapidated buildings.",
+  "id": "slum_roof_access",
+  "kind": "graph",
+  "name": "Northern high ground route",
+  "parent_id": "slum_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "slum",
+  "type": "second_level_graph_meta"
+}

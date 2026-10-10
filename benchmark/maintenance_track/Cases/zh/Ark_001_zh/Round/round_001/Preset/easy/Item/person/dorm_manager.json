@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "宿舍管理员",
+  "holder": {
+    "id": "school_dormitory",
+    "kind": "second_level_graph"
+  },
+  "id": "dorm_manager",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "宿舍管理员",
+  "properties": {
+    "name": "宿舍管理员",
+    "role": "宿管"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

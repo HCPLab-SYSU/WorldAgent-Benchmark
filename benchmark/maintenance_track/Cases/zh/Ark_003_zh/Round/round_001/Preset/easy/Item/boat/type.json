@@ -1,0 +1,42 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "boat",
+  "name": "避难艇",
+  "description": "人员与物品可由艇承载，实际位置沿持有链确定；艇上控制杆分别连接东西闸",
+  "asset_path": "Assets/objects/Ark/harbor_boat.json",
+  "properties": {
+    "role": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实例的现实职责"
+    },
+    "gate_controls": {
+      "value_type": "item_ref_list",
+      "nullable": false,
+      "description": "艇上控制杆所连接的水闸"
+    }
+  },
+  "state": {
+    "moored": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "缆绳当前是否系于码头"
+    },
+    "mooring_verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "系泊缆绳是否已复核"
+    },
+    "gangway": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "跳板是否放下"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

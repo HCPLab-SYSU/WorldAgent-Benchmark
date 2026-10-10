@@ -1,0 +1,124 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "frostbelt_graph",
+  "connections": {
+    "wreck_slope_ridge_foot": {
+      "id": "wreck_slope_ridge_foot",
+      "a_id": "wreck_slope",
+      "b_id": "ridge_foot",
+      "form": "trail",
+      "name": "wreck_slope 至 ridge_foot",
+      "description": "相邻雪坡与山脊脚之间的跨区块攀登入口",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_foot_rope_anchor": {
+      "id": "ridge_foot_rope_anchor",
+      "a_id": "ridge_foot",
+      "b_id": "rope_anchor",
+      "form": "road",
+      "name": "ridge_foot 至 rope_anchor",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "rope_anchor_ridge_climb": {
+      "id": "rope_anchor_ridge_climb",
+      "a_id": "rope_anchor",
+      "b_id": "ridge_climb",
+      "form": "road",
+      "name": "rope_anchor 至 ridge_climb",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_climb_ridge_base": {
+      "id": "ridge_climb_ridge_base",
+      "a_id": "ridge_climb",
+      "b_id": "ridge_base",
+      "form": "road",
+      "name": "ridge_climb 至 ridge_base",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_base_hollow_mouth": {
+      "id": "ridge_base_hollow_mouth",
+      "a_id": "ridge_base",
+      "b_id": "hollow_mouth",
+      "form": "road",
+      "name": "ridge_base 至 hollow_mouth",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hollow_mouth_snow_hollow": {
+      "id": "hollow_mouth_snow_hollow",
+      "a_id": "hollow_mouth",
+      "b_id": "snow_hollow",
+      "form": "road",
+      "name": "hollow_mouth 至 snow_hollow",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "hollow_mouth_ridge_lane": {
+      "id": "hollow_mouth_ridge_lane",
+      "a_id": "hollow_mouth",
+      "b_id": "ridge_lane",
+      "form": "road",
+      "name": "hollow_mouth 至 ridge_lane",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ridge_lane_tower_path": {
+      "id": "ridge_lane_tower_path",
+      "a_id": "ridge_lane",
+      "b_id": "tower_path",
+      "form": "road",
+      "name": "ridge_lane 至 tower_path",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "tower_path_signal_tower": {
+      "id": "tower_path_signal_tower",
+      "a_id": "tower_path",
+      "b_id": "signal_tower",
+      "form": "road",
+      "name": "tower_path 至 signal_tower",
+      "description": "连接相邻地块的实地通路；只沿此连接逐步行进",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

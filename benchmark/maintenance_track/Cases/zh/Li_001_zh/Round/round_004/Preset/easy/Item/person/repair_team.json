@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "旧仓巷故事中的电力抢修队",
+  "holder": {
+    "id": "lane_mouth",
+    "kind": "second_level_graph"
+  },
+  "id": "repair_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "电力抢修队",
+  "properties": {
+    "name": "电力抢修队",
+    "role": "电力抢修队"
+  },
+  "state": {
+    "status": "待命"
+  },
+  "type": "item_instance"
+}

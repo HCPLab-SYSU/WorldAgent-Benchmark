@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "electrician",
+  "item_type_id": "person",
+  "name": "电工",
+  "description": "电工；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "power_skid"
+  },
+  "properties": {
+    "name": "电工",
+    "role": "电工",
+    "count": 1
+  },
+  "state": {
+    "status": "待命"
+  }
+}

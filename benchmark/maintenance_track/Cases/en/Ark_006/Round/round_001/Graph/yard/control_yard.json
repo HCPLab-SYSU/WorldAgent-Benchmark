@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/plaza.json",
+  "description": "personnel assembly ground between the control tower and the maintenance track",
+  "id": "control_yard",
+  "kind": "graph",
+  "name": "Dispatch Forecourt",
+  "parent_id": "yard",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "plaza",
+  "type": "second_level_graph_meta"
+}

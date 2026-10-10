@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "sandbag batch reserved for the cofferdam",
+  "holder": {
+    "id": "sand_stock",
+    "kind": "second_level_graph"
+  },
+  "id": "sandbag_lot_cofferdam",
+  "item_type_id": "material_batch",
+  "kind": "item",
+  "name": "cofferdam sandbag batch",
+  "properties": {
+    "category": "sandbag batch",
+    "name": "cofferdam sandbag batch"
+  },
+  "state": {
+    "quantity": 0,
+    "unit": "bag"
+  },
+  "type": "item_instance"
+}

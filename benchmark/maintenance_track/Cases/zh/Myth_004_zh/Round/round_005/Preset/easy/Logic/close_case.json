@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "close_case",
+  "name": "登记更正交班完成",
+  "description": "在案卷板登记样本标签更正交班完成，不补办尚未完成的观察、换卡或旧卡封存",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "交班登记者"
+    },
+    "board": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原有案卷板"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$board",
+    "path": "state.completed",
+    "value": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_gate_item",
+  "item_type_id": "site",
+  "name": "水门门户",
+  "description": "水门门户；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/gate.json",
+  "properties": {
+    "name": "水门门户"
+  },
+  "state": {
+    "status": "未破开"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "water_gate_outer"
+  }
+}

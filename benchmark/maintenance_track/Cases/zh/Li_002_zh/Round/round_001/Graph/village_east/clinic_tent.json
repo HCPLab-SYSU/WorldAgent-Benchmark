@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "clinic_tent",
+  "parent_id": "village_east",
+  "name": "医疗棚",
+  "description": "安置点旁的医疗棚",
+  "q": 1,
+  "r": 1,
+  "terrain": "town",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/clinic.json"
+}

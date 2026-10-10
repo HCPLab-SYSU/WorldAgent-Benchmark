@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "description": "Rear Section, 4 Wagons; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "grain_convoy",
+    "kind": "item"
+  },
+  "id": "reserve_wagons",
+  "item_type_id": "convoy",
+  "kind": "item",
+  "name": "Rear Section, 4 Wagons",
+  "properties": {
+    "name": "Rear Section, 4 Wagons"
+  },
+  "state": {
+    "count": 4,
+    "phase": "parked",
+    "seal": "unchecked"
+  },
+  "type": "item_instance"
+}

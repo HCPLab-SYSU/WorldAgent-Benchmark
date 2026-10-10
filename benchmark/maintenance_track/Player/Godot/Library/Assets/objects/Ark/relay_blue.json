@@ -1,0 +1,34 @@
+{
+  "kind": "object",
+  "render": "crate",
+  "sprite": null,
+  "tint": "#539DDF",
+  "priority": 47,
+  "state_overlays": [
+    {
+      "field": "sealed",
+      "equals": false,
+      "icon": "Assets/icons/Ark/open.svg"
+    },
+    {
+      "field": "acceptance",
+      "equals": "已验收可用",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "acceptance",
+      "equals": "accepted and available",
+      "icon": "Assets/icons/Ark/medical.svg"
+    },
+    {
+      "field": "sealed",
+      "equals": true,
+      "icon": "Assets/icons/Ark/sealed.svg"
+    },
+    {
+      "field": "counted",
+      "equals": true,
+      "icon": "Assets/icons/Ark/recorded.svg"
+    }
+  ]
+}

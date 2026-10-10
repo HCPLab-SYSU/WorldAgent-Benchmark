@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/alley.json",
+  "description": "原文踩踏最严重的东侧出口。",
+  "id": "square_east_alley",
+  "kind": "graph",
+  "name": "广场东侧巷口",
+  "parent_id": "square_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "alley",
+  "type": "second_level_graph_meta"
+}

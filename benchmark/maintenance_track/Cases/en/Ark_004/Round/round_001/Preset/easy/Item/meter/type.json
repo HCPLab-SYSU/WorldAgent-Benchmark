@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_meter.json",
+  "description": "Measuring instrument that stores its own reading",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "meter",
+  "kind": "item",
+  "name": "Grounding Meter",
+  "properties": {},
+  "state": {
+    "reading": {
+      "description": "The grounding measurement actually stored this time; null when not read; no unique value is prescribed",
+      "nullable": true,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "loan_original",
+  "item_type_id": "exhibit",
+  "name": "大厅原借用簿",
+  "description": "大厅保险匣内尚未取出的原借用簿，背景陆衡准确22:45借乙、23:01还乙，本人原签名未改动",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "大厅保险匣内尚未取出的原借用簿，背景陆衡准确22:45借乙、23:01还乙，本人原签名未改动"
+  },
+  "state": {
+    "finding": [],
+    "comparison": [],
+    "conclusion": [],
+    "entry": [],
+    "image": null,
+    "sealed": false,
+    "published": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "insurance_box"
+  }
+}

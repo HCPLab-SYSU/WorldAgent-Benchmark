@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "barge_leave",
+  "parent_id": "river_bend",
+  "name": "空驳回程泊位",
+  "description": "空船停泊水域，只允许船舶航行",
+  "q": 1,
+  "r": 1,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

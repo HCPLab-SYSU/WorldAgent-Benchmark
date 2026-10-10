@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "west_ring",
+  "item_type_id": "fixture",
+  "name": "西岸天然石环",
+  "description": "西岸天然石环；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "西岸天然石环"
+  },
+  "state": {
+    "phase": "present"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "west_ledge"
+  },
+  "asset_path": "Assets/objects/Li/marker.json"
+}

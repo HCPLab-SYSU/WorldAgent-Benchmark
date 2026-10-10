@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_release",
+  "name": "正式解除火警",
+  "description": "复检完成后正式解除火警并登记；不包含撤警、居民移动或器材交还",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收本次登记的册簿"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "包含既有有效记录及本次新增事实的登记内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

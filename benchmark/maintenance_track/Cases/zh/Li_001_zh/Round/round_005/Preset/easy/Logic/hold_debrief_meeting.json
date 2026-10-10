@@ -1,0 +1,16 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "hold_debrief_meeting",
+  "name": "召开现场复盘会",
+  "description": "在损失、回访及安置结账资料齐备后实际召开复盘会，不包含归档纪要",
+  "asset_path": null,
+  "trigger_inputs": {
+    "minutes_book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "用于随后归档会议纪要的册簿"
+    }
+  },
+  "write": null
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "hoist_operator",
+  "item_type_id": "person",
+  "name": "卷扬房操作员",
+  "description": "卷扬房操作员；独立身份和实际状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "winch_house"
+  },
+  "properties": {
+    "name": "卷扬房操作员",
+    "role": "卷扬房操作员",
+    "count": 1
+  },
+  "state": {
+    "status": "在岗"
+  }
+}

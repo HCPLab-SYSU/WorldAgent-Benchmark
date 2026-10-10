@@ -1,0 +1,25 @@
+{
+  "kind": "graph",
+  "type": "first_level_graph_meta",
+  "id": "dye_yard",
+  "parent_id": "weaving_order_graph",
+  "name": "染晒场",
+  "description": "雇定的染晒场",
+  "cell_size": 1.0,
+  "asset_path": null,
+  "second_level_graph_ids": [
+    "dye_vat_row",
+    "vat_one",
+    "vat_two",
+    "dry_rack_row",
+    "rain_shed",
+    "rain_lane",
+    "dye_office",
+    "sunny_yard",
+    "dye_entrance",
+    "rack_west_walk",
+    "dye_drain",
+    "dye_east_gate",
+    "wharf_approach"
+  ]
+}

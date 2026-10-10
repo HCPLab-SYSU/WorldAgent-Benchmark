@@ -1,0 +1,21 @@
+{
+  "description": "近卫局根据自身已参与的前轮入口截获与阳性检测事实评估人员流动风险，把已有消息带入本轮设卡讨论；不虚构博士向近卫局转发消息。",
+  "id": "receive_infected_flow",
+  "kind": "logic",
+  "name": "近卫局研讨已知流动风险",
+  "trigger_inputs": {
+    "actor": {
+      "description": "研讨已知消息的近卫局人员",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "flow_message",
+    "target_kind": "item",
+    "value": "已有入口截获与阳性检测事实表明感染者继续流动，该风险进入近卫局本轮设卡讨论"
+  },
+  "asset_path": null
+}

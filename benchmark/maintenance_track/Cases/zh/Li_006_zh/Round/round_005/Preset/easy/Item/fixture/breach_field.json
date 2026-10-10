@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "breach_field",
+  "item_type_id": "fixture",
+  "name": "前沿敌营",
+  "description": "前沿敌营；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "前沿敌营"
+  },
+  "state": {
+    "phase": "enemy_held"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "breach_zhai"
+  }
+}

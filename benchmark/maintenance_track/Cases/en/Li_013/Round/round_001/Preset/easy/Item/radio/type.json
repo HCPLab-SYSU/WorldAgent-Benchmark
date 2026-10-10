@@ -1,0 +1,47 @@
+{
+  "asset_path": "Assets/objects/Li/radio.json",
+  "description": "radio and signal tower equipment; fields only express this type's physical state or record content",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "radio",
+  "kind": "item",
+  "name": "radio and signal tower equipment",
+  "properties": {
+    "name": {
+      "description": "Stable object name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "cleared": {
+      "description": "Tower-base snow cleared",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "powered": {
+      "description": "Equipment actually powered and lit",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "ready": {
+      "description": "Equipment actually usable",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "repaired": {
+      "description": "Equipment actually repaired",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sent": {
+      "description": "Confirmation signal actually sent",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

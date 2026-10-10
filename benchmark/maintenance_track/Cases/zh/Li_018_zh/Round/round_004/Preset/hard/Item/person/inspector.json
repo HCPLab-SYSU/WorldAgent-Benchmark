@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "车间复产里的质检员，初在配电室",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "inspector",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "质检员",
+  "properties": {
+    "name": "质检员",
+    "role": "质检员"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

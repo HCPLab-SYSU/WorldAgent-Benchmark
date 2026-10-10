@@ -1,0 +1,50 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "一名或多名共同接受本次救治的伤员；只用于无需区分个体去向的广场伤员或独立交警，不代表其他患者身份。",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "facility",
+      "vehicle"
+    ],
+    "mode": "required"
+  },
+  "id": "ark_patient_group",
+  "kind": "item",
+  "name": "同位置伤员",
+  "properties": {
+    "name": {
+      "description": "该名或该批伤员名称",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "origin": {
+      "description": "人物来历",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "admitted": {
+      "description": "是否已经被急诊接收",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "injured": {
+      "description": "是否已经发生本次伤情",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "iv_access": {
+      "description": "是否已建立静脉通道",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "posture": {
+      "description": "实际姿态",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化城外临时检查哨整体：路障接近、拦查地坪、等候与扣留场地、车辆检查、勤务和单独询问室；与扣车场及筛查点分开。",
+  "id": "lg_outpost_detail",
+  "kind": "graph",
+  "name": "城外临时检查哨详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "outpost2_approach",
+    "outpost2_yard",
+    "outpost2_question_room",
+    "outpost2_inspection",
+    "outpost2_waiting",
+    "outpost2_office",
+    "outpost2_barrier_approach",
+    "outpost2_aid_room",
+    "outpost2_vehicle_check",
+    "outpost2_service_yard"
+  ],
+  "type": "first_level_graph_meta"
+}

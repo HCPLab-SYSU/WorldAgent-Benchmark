@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Face One collapse boundary; before breakthrough, work may only proceed at the boundary",
+  "id": "breast_one",
+  "kind": "graph",
+  "name": "Face One Collapse Face",
+  "parent_id": "face_one",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tunnel",
+  "type": "second_level_graph_meta"
+}

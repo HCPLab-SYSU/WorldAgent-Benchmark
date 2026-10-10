@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "wolf_runner",
+  "item_type_id": "person",
+  "name": "青狼口令信使",
+  "description": "青狼口令信使；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "north_bank"
+  },
+  "properties": {
+    "name": "青狼口令信使",
+    "role": "青狼口令信使"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

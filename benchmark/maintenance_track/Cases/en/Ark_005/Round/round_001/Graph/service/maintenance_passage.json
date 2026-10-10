@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Maintenance corner east of the machine room partition connecting to the outer court",
+  "id": "maintenance_passage",
+  "kind": "graph",
+  "name": "Southeast Maintenance Corner",
+  "parent_id": "service",
+  "q": 3,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

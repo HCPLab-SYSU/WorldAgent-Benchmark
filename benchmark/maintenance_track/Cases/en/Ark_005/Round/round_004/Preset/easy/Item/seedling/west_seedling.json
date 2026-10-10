@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+  "description": "The independent seedling group corresponding to the original west tray; a record being available does not mean it has emerged",
+  "holder": {
+    "id": "west_tray",
+    "kind": "item"
+  },
+  "id": "west_seedling",
+  "item_type_id": "seedling",
+  "kind": "item",
+  "name": "West Seedling Group",
+  "properties": {
+    "source_tray": "west_tray"
+  },
+  "state": {
+    "emerged": false,
+    "health": "unknown",
+    "source_verified": false
+  },
+  "type": "item_instance"
+}

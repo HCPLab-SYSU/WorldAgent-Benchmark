@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "diagnose_aerial",
+  "name": "登记天线诊断",
+  "description": "行动者将此前检查取得的诊断写入该天线的设备记录，只登记诊断，不同时执行检查或断电。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的行动者"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为作用的对象"
+    },
+    "finding": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实际检查所得诊断"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.diagnosis",
+    "value": "$finding"
+  }
+}

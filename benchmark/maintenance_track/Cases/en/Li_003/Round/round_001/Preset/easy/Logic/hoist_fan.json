@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "begin hoisting at the fan pad; does not include completion",
+  "id": "hoist_fan",
+  "kind": "logic",
+  "name": "begin fan hoisting",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the operator actually present or at a public control post",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "hoisting"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "willow_manor_graph",
+  "connections": {
+    "garden_shed_ash_path": {
+      "id": "garden_shed_ash_path",
+      "a_id": "garden_shed",
+      "b_id": "ash_path",
+      "form": "path",
+      "name": "garden_shed 至 ash_path",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ash_path_ash_heap": {
+      "id": "ash_path_ash_heap",
+      "a_id": "ash_path",
+      "b_id": "ash_heap",
+      "form": "path",
+      "name": "ash_path 至 ash_heap",
+      "description": "相邻地块间真实门道或小径",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

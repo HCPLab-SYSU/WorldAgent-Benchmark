@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "medic_tent_kit",
+  "item_type_id": "fixture",
+  "name": "可携军医帐包",
+  "description": "可携军医帐包；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/tent.json",
+  "properties": {
+    "name": "可携军医帐包"
+  },
+  "state": {
+    "phase": "packed"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "medic_tent"
+  }
+}

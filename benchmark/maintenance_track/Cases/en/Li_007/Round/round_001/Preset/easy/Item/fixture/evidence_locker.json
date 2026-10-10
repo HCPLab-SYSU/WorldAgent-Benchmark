@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "the evidence locker set up in the study gallery",
+  "holder": {
+    "id": "study_gallery",
+    "kind": "second_level_graph"
+  },
+  "id": "evidence_locker",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Evidence Locker",
+  "properties": {
+    "name": "Evidence Locker"
+  },
+  "state": {
+    "sealed": false,
+    "status": "awaiting activation"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Archive the current rescue record; does not fill in world events that did not occur",
+  "id": "archive_rescue",
+  "kind": "logic",
+  "name": "Archive the rescue record",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "radio": {
+      "description": "The radio that stores the archive",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.archived",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Because two of the six people have a fever and the screening point lacks reagents, the Lungmen Guard Department requests emergency support from the Rhodes Island liaison office; actually write this content into the record.",
+  "id": "request_emergency_reagent",
+  "kind": "logic",
+  "name": "Request emergency reagent support from Rhodes Island",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The Lungmen Guard Department personnel making the request",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "support_request",
+    "target_kind": "item",
+    "value": "Two of the six detained Infected aboard the diverted freight truck this round have a fever; the screening point is short on reagents. Requesting urgent support from Rhodes Island."
+  }
+}

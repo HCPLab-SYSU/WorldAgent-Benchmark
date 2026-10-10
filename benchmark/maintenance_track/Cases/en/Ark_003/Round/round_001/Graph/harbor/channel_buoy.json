@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/river.json",
+  "description": "Navigable connecting water outside the hospital channel",
+  "id": "channel_buoy",
+  "kind": "graph",
+  "name": "Nearshore Buoy Water",
+  "parent_id": "harbor",
+  "q": 4,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "The existing empty yard outside the dilapidated building does not indicate that this round of shelling has occurred.",
+  "id": "ruin_east_court",
+  "kind": "graph",
+  "name": "Empty yard on the east side of the dilapidated building",
+  "parent_id": "slum_detail",
+  "q": 4,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

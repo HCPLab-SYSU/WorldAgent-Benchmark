@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_passage",
+  "parent_id": "weaving_hall",
+  "name": "东廊",
+  "description": "验布案东侧至归档阁和器具架的连续走廊",
+  "q": 6,
+  "r": 0,
+  "terrain": "indoor",
+  "tags": [
+    "aisle"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

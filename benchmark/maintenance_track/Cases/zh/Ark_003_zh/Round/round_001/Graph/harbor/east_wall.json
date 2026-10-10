@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_wall",
+  "parent_id": "harbor",
+  "name": "东闸北墙",
+  "description": "封住闸室北侧绕行，唯一出湾通口在东闸",
+  "q": 1,
+  "r": -1,
+  "terrain": "ruins",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

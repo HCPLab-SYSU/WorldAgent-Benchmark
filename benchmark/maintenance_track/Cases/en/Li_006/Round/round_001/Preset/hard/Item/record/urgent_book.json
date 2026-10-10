@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Urgent Dispatch Register; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "dispatcher",
+    "kind": "item"
+  },
+  "id": "urgent_book",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Urgent Dispatch Register",
+  "properties": {
+    "name": "Urgent Dispatch Register"
+  },
+  "state": {
+    "content": "no entry yet",
+    "phase": "blank"
+  },
+  "type": "item_instance"
+}

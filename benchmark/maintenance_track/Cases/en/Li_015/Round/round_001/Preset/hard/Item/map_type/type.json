@@ -1,0 +1,37 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Cave Sketch Map",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "map_type",
+  "kind": "item",
+  "name": "Cave Sketch Map",
+  "properties": {
+    "name": {
+      "description": "stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "notes on terrain and observed directions",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "known": {
+      "description": "cells with prior successful on-site observation evidence",
+      "nullable": false,
+      "value_type": "second_level_graph_ref_list"
+    },
+    "phase": {
+      "description": "in use or archived",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

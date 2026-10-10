@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Inspector in the workshop resumption, initially at the control room",
+  "holder": {
+    "id": "control_room",
+    "kind": "second_level_graph"
+  },
+  "id": "inspector",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Inspector",
+  "properties": {
+    "name": "Inspector",
+    "role": "Inspector"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

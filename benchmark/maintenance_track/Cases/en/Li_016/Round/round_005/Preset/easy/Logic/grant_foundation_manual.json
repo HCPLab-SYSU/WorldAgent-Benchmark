@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "grant the existing Foundation Method in the Inner Affairs Hall; implements only this single-path write and does not replace arrival or other stages",
+  "id": "grant_foundation_manual",
+  "kind": "logic",
+  "name": "grant the existing Foundation Method in the Inner Affairs Hall",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "the actual state of recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

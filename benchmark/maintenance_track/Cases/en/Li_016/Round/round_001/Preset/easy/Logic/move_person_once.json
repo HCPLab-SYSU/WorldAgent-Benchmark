@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "a character walks one step along one open adjacent edge, changing only the direct holder; implements only this single-path write and does not replace arrival or other stages",
+  "id": "move_person_once",
+  "kind": "logic",
+  "name": "a character walks one step along one open adjacent edge, changing only the direct holder",
+  "trigger_inputs": {
+    "destination": {
+      "description": "the actual state of destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

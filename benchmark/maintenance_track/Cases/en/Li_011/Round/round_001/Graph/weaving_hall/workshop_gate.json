@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/ground.json",
+  "description": "Main gate of the weaving workshop",
+  "id": "workshop_gate",
+  "kind": "graph",
+  "name": "Workshop Gate",
+  "parent_id": "weaving_hall",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "town",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Riverside Market; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "riverside_market",
+    "kind": "second_level_graph"
+  },
+  "id": "riverside_market_item",
+  "item_type_id": "operating_site",
+  "kind": "item",
+  "name": "Riverside Market",
+  "properties": {
+    "name": "Riverside Market"
+  },
+  "state": {
+    "channel_open": null,
+    "status": "operating"
+  },
+  "type": "item_instance"
+}

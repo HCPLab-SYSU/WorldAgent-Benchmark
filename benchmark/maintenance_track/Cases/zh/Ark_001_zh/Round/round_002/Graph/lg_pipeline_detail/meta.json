@@ -1,0 +1,18 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "细化地下管道整体：地面检修口、梯道、管线走道、闸门工位、集水坑沿与设备支间。",
+  "id": "lg_pipeline_detail",
+  "kind": "graph",
+  "name": "龙门地下管道详情",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "lg_pipe_entry",
+    "lg_pipe_stairs",
+    "lg_pipe_walk",
+    "lg_pipe_gate",
+    "lg_pipe_sump",
+    "lg_pipe_service"
+  ],
+  "type": "first_level_graph_meta"
+}

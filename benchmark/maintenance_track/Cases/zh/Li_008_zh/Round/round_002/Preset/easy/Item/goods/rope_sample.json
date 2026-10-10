@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "rope_sample",
+  "item_type_id": "goods",
+  "name": "船帮纤绳样本",
+  "description": "系船石岸台的一份真实纤绳样本，尚未与重车辙记录比对",
+  "asset_path": "Assets/objects/Li/rope.json",
+  "properties": {
+    "name": "船帮纤绳样本",
+    "unit": "份"
+  },
+  "state": {
+    "amount": 1,
+    "assay_verified": false,
+    "stamp_verified": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "mooring_stones"
+  }
+}

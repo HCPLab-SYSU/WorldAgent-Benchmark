@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Chen/medic.json",
+  "description": "Dr. Cen in the Copper Valley story",
+  "holder": {
+    "id": "clinic",
+    "kind": "second_level_graph"
+  },
+  "id": "doctor",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Dr. Cen",
+  "properties": {
+    "name": "Dr. Cen",
+    "role": "Doctor"
+  },
+  "state": {
+    "ready": false
+  },
+  "type": "item_instance"
+}

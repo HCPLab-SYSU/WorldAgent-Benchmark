@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_device_test",
+  "name": "记录实际器材试验",
+  "description": "在器材自身保留本次实际试验观察，包括无钥匙试转与放手观察；不改变档位、不启动线路、不以文字代替实际试验。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "现场试验者"
+    },
+    "device": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际被试验器材"
+    },
+    "observation": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际试验过程与所见"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$device",
+    "path": "state.test_record",
+    "value": "$observation"
+  }
+}

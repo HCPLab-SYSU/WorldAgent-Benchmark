@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "Wood Merchant in the Granite Reach Station story",
+  "holder": {
+    "id": "gate_road",
+    "kind": "second_level_graph"
+  },
+  "id": "wood_merchant",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Wood Merchant",
+  "properties": {
+    "name": "Wood Merchant",
+    "role": "merchant"
+  },
+  "state": {
+    "activity": "idle",
+    "employment": "existing post",
+    "ready": false
+  },
+  "type": "item_instance"
+}

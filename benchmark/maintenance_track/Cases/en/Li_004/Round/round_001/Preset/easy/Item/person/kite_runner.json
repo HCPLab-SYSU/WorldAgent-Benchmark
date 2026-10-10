@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Kite Password Runner; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "south_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "kite_runner",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Kite Password Runner",
+  "properties": {
+    "name": "Kite Password Runner",
+    "role": "Kite Password Runner"
+  },
+  "state": {
+    "battle_report": "not_reported",
+    "ready": false
+  },
+  "type": "item_instance"
+}

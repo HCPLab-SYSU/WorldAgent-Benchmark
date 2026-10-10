@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/water.json",
+  "description": "Rainwater drainage ditch; must not be waded across with a box",
+  "id": "drain",
+  "kind": "graph",
+  "name": "West Drain",
+  "parent_id": "court",
+  "q": -3,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "drain",
+  "type": "second_level_graph_meta"
+}

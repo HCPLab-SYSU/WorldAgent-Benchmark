@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "The auxiliary entrance hall between the front door and the in-hospital corridor.",
+  "id": "hospital_lobby",
+  "kind": "graph",
+  "name": "Hospital Front Entrance Hall",
+  "parent_id": "hospital_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "author_connector"
+  ],
+  "terrain": "lobby",
+  "type": "second_level_graph_meta"
+}

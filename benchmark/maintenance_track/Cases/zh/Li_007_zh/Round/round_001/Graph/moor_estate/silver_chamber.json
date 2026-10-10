@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "silver_chamber",
+  "parent_id": "moor_estate",
+  "name": "银器间",
+  "description": "银器存放及夜间监视现场；封护保护财物，人员按故事仍可进入",
+  "q": -1,
+  "r": -2,
+  "terrain": "indoor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

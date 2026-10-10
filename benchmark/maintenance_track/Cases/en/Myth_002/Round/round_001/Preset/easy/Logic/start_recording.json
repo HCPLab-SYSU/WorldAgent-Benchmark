@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Start one camera's continuous recording; changes only that camera's recording phase, without performing actions for other cameras or observers.",
+  "id": "start_recording",
+  "kind": "logic",
+  "name": "Start independent recording",
+  "trigger_inputs": {
+    "actor": {
+      "description": "operator",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "camera": {
+      "description": "this round's independent camera",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recording",
+    "target_id": "$camera",
+    "target_kind": "item",
+    "value": "recording"
+  }
+}

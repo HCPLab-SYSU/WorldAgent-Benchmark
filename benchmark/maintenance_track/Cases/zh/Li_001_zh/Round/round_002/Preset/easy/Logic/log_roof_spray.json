@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_roof_spray",
+  "name": "开始屋顶压制",
+  "description": "增援队伍从已铺设水带的第二取水点开始对粮栈屋顶喷水，火源转为压制中",
+  "asset_path": null,
+  "trigger_inputs": {
+    "fire": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的直接对象"
+    },
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次现场行为的人物"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$fire",
+    "path": "state.status",
+    "value": "压制中"
+  }
+}

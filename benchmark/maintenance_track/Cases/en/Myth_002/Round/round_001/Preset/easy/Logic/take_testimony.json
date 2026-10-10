@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "The questioner hears the witness personally finish the complete statement face to face, recording only the spoken process, without replacing the witness's subsequent writing on their own sheet.",
+  "id": "take_testimony",
+  "kind": "logic",
+  "name": "Obtain independent spoken testimony",
+  "trigger_inputs": {
+    "recorder": {
+      "description": "questioner",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "testimony": {
+      "description": "the person's actual complete spoken testimony",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "witness": {
+      "description": "speaker",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.statement",
+    "target_id": "$witness",
+    "target_kind": "item",
+    "value": "$testimony"
+  }
+}

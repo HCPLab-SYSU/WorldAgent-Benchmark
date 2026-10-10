@@ -1,0 +1,59 @@
+{
+  "connections": {
+    "cold_lobby_cold": {
+      "a_id": "cold_lobby",
+      "b_id": "cold",
+      "description": "The four boxes must pass through the buffer room before entering the workshop",
+      "form": "door",
+      "id": "cold_lobby_cold",
+      "name": "Cold-light room inner door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_cold_lobby": {
+      "a_id": "east",
+      "b_id": "cold_lobby",
+      "description": "Enters the buffer room from the east table",
+      "form": "door",
+      "id": "east_cold_lobby",
+      "name": "Cold-light wing outer door",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_gallery_technicians_corridor": {
+      "a_id": "east_gallery",
+      "b_id": "technicians_corridor",
+      "description": "Covered alternative route",
+      "form": "road",
+      "id": "east_gallery_technicians_corridor",
+      "name": "Technicians' side corridor entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "technicians_corridor_cold_lobby": {
+      "a_id": "technicians_corridor",
+      "b_id": "cold_lobby",
+      "description": "Must still pass through the same buffer room to enter the cold-light room",
+      "form": "road",
+      "id": "technicians_corridor_cold_lobby",
+      "name": "Cold-light buffer room side connecting segment",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "glass_court",
+  "type": "graph_connections"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "furnace_stub",
+  "item_type_id": "record",
+  "name": "炉边存根",
+  "description": "唐仪提供的当事人材料，原文印有批号与十八点零八分、二十二分两次打卡；不是连续监测的充分证明",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {},
+  "state": {
+    "finding": null,
+    "comparison": null,
+    "copy_text": null,
+    "identity": "炉边存根",
+    "sealed": false,
+    "inference": null,
+    "timeline": null,
+    "verification": null,
+    "completed": false,
+    "compartment": null,
+    "playing": false
+  },
+  "holder": {
+    "kind": "item",
+    "id": "tang"
+  }
+}

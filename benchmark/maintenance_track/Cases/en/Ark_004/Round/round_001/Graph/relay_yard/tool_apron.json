@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Tool-sorting and transit apron west of the repair bench",
+  "id": "tool_apron",
+  "kind": "graph",
+  "name": "Tool Apron",
+  "parent_id": "relay_yard",
+  "q": 3,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

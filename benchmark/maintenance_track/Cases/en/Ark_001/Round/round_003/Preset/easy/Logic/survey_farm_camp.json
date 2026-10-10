@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Military police enter the farm station and observe the camp beds, radio, and unopened canned food, confirming the Reunion temporary stronghold; actually write this finding into the record.",
+  "id": "survey_farm_camp",
+  "kind": "logic",
+  "name": "Discover the farm station temporary stronghold",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The role actually performing the observation or sending the message",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "farm_search_notes",
+    "target_kind": "item",
+    "value": "Camp beds, radio equipment, and boxes of unopened canned food were found in the farm station, confirming the temporary stronghold"
+  }
+}

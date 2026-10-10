@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "three-way switching center: rail_inlet__switch is the common route; initially loading selects loading__switch, and after a manual switch to refuge it selects main_gate, with gate opening and closing constrained separately; the trackside safety lane is not restricted by the turnout direction",
+  "id": "switch",
+  "kind": "graph",
+  "name": "West Turnout",
+  "parent_id": "yard",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "rail",
+    "foot"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "store_lane",
+  "parent_id": "relay_yard",
+  "name": "库后路口",
+  "description": "侧门和库房接入供电后路的路口",
+  "q": 1,
+  "r": 2,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

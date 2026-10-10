@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "由入口层通向上部平台的梯道。",
+  "id": "tower_stairs",
+  "kind": "graph",
+  "name": "塔内上行梯道",
+  "parent_id": "tower_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

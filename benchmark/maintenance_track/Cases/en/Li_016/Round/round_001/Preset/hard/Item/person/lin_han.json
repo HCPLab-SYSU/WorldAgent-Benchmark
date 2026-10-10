@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "outer disciple of Qingxu Sect; enters the inner sect after this round's spirit test",
+  "holder": {
+    "id": "sect_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "lin_han",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Lin Han",
+  "properties": {
+    "name": "Lin Han",
+    "role": "outer disciple, later inner disciple"
+  },
+  "state": {
+    "drug_phase": "none",
+    "practice_phase": "idle",
+    "rank": "outer",
+    "ready": true,
+    "realm": 0,
+    "verified": false
+  },
+  "type": "item_instance"
+}

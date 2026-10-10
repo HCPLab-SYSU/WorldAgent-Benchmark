@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Front-Line Enemy Camp; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "breach_zhai",
+    "kind": "second_level_graph"
+  },
+  "id": "breach_field",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Front-Line Enemy Camp",
+  "properties": {
+    "name": "Front-Line Enemy Camp"
+  },
+  "state": {
+    "phase": "enemy_held"
+  },
+  "type": "item_instance"
+}

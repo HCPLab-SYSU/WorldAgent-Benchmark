@@ -1,0 +1,37 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "独立人物",
+  "description": "独立人物；字段仅表达作者声明的稳定身份与实际状态",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定对象身份"
+    }
+  },
+  "state": {
+    "activity": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "当前实际作业状态；开始与结束分别写入"
+    },
+    "summoned": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本人是否实际受传"
+    },
+    "in_custody": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "本人是否正式收押"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

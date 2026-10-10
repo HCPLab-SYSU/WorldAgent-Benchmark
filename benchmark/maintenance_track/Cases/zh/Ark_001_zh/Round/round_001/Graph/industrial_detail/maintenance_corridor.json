@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "班长和两名技工检查机组时沿行的廊道。",
+  "id": "maintenance_corridor",
+  "kind": "graph",
+  "name": "检修廊道",
+  "parent_id": "industrial_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "north_gate_item",
+  "item_type_id": "site",
+  "name": "北门门扇",
+  "description": "北门门扇；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/gate.json",
+  "properties": {
+    "name": "北门门扇"
+  },
+  "state": {
+    "status": "完好"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "north_gate_outer"
+  }
+}

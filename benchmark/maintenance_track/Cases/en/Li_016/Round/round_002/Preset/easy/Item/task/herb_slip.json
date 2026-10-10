@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "herb-gathering slip recording the four spirit herbs and the completion state",
+  "holder": {
+    "id": "inner_affairs_hall",
+    "kind": "second_level_graph"
+  },
+  "id": "herb_slip",
+  "item_type_id": "task",
+  "kind": "item",
+  "name": "Herb-Gathering Slip",
+  "properties": {
+    "name": "Herb-Gathering Slip"
+  },
+  "state": {
+    "status": "pending"
+  },
+  "type": "item_instance"
+}

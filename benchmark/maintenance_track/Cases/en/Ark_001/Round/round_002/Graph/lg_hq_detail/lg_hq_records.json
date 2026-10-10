@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "An indoor counter for processing documents; it does not mean a pass has already been issued.",
+  "id": "lg_hq_records",
+  "kind": "graph",
+  "name": "Documents and Records Counter",
+  "parent_id": "lg_hq_detail",
+  "q": 1,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

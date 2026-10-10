@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Fixed Ventilation Duct; independent identity and actual state",
+  "holder": {
+    "id": "vent_pad",
+    "kind": "second_level_graph"
+  },
+  "id": "fixed_vent_duct",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Fixed Ventilation Duct",
+  "properties": {
+    "category": "Fixed Ventilation Duct",
+    "name": "Fixed Ventilation Duct"
+  },
+  "state": {
+    "status": "intact, pending connection"
+  },
+  "type": "item_instance"
+}

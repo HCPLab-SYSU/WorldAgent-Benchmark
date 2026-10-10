@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "first-night thirty portions of flour; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "kitchen",
+    "kind": "second_level_graph"
+  },
+  "id": "flour_initial",
+  "item_type_id": "stock",
+  "kind": "item",
+  "name": "first-night thirty portions of flour",
+  "properties": {
+    "name": "first-night thirty portions of flour"
+  },
+  "state": {
+    "phase": "raw",
+    "quantity": 30
+  },
+  "type": "item_instance"
+}

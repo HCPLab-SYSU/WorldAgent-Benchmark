@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "市场北侧的货棚接近空间，未预置额外物资。",
+  "id": "square_market_storage",
+  "kind": "graph",
+  "name": "市场后侧货棚",
+  "parent_id": "square_detail",
+  "q": 1,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "warehouse",
+  "type": "second_level_graph_meta"
+}

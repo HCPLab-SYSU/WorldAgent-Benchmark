@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "实际乘员从当前乘坐的车辆下到车辆所在位置，只改变该乘员 holder，不代替后续步行或移送；不得用于卸货。",
+  "id": "exit_vehicle",
+  "kind": "logic",
+  "name": "乘员离开所在车辆",
+  "trigger_inputs": {
+    "object": {
+      "description": "当前乘车的实际乘员",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "destination": {
+      "description": "该车辆当前所在地点",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "channel_surveyor",
+  "item_type_id": "person",
+  "name": "联合航道测绘员",
+  "description": "联合航道测绘员；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/investigator.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "dock_plank"
+  },
+  "properties": {
+    "name": "联合航道测绘员",
+    "role": "联合航道测绘员"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

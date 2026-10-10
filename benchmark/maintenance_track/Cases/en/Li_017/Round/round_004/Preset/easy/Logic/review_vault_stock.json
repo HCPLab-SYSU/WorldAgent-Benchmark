@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Register the on-site vault stocktake; performs only this single-path write and does not replace arrival or any other phase",
+  "id": "review_vault_stock",
+  "kind": "logic",
+  "name": "Register the on-site vault stocktake",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual state of the actual target object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual state of this direct result",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

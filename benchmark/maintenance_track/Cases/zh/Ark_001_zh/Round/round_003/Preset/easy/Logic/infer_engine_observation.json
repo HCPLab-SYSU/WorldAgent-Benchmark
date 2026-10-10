@@ -1,0 +1,36 @@
+{
+  "description": "博士依据已经收到的侦察报告、观测点比对和引擎连续三天满负荷的真实状态形成待验证的初步关联；只保存研判，不改动地图、不修改引擎、不宣布最终结论。",
+  "id": "infer_engine_observation",
+  "kind": "logic",
+  "name": "将城郊侦察与移动引擎信息作初步关联",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "依据报告作初步研判的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "engine": {
+      "description": "持续运行的同一移动引擎，实际状态为连续三天满负荷",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "observation_analysis": {
+      "description": "参谋已经形成的三个制高点观测排热塔比对结果",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "博士已经收到的侦察报告",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "intel_map",
+    "target_kind": "item",
+    "value": "城郊观测引擎的线索与移动引擎连续三天满负荷运行存在待验证的初步关联"
+  },
+  "asset_path": null
+}

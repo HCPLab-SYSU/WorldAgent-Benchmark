@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_track",
+  "parent_id": "understage",
+  "name": "后送轨道首段",
+  "description": "后滚台线共用首段及分向处：向西经侧送段到前台侧口，向东经转角入后廊；与垂直升降线独立，旁留人员安全带",
+  "q": 0,
+  "r": 1,
+  "terrain": "corridor",
+  "tags": [
+    "rear_track"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/corridor.json"
+}

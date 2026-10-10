@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "gen_set",
+  "parent_id": "machine_shop",
+  "name": "发电机位",
+  "description": "机组油箱水箱与泵本地开关的检修平台",
+  "q": 2,
+  "r": -1,
+  "terrain": "industrial",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/workshop.json"
+}

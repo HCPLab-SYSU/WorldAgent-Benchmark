@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "已经到达设施所在地点的人物实际进入该设施的可容纳空间。只改变人物 holder，不自动完成途中的空间移动、医疗处理或获得设施控制权。",
+  "id": "enter_facility",
+  "kind": "logic",
+  "name": "进入已到达的设施内部",
+  "trigger_inputs": {
+    "object": {
+      "description": "进入设施的人物",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "container": {
+      "description": "实际到达并允许进入的设施",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$container",
+      "kind": "item"
+    }
+  }
+}

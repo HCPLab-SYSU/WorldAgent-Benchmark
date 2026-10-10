@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "pause_rail_vehicle",
+  "name": "在实际轨台暂停车组",
+  "description": "司机在中继轨台实际暂停一次车组，留下实际触发；不改变位置，不以到达代替暂停，不强制额外扣制动。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "驾驶位置上的司机"
+    },
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "当前实际暂停的牵引车"
+    }
+  },
+  "write": null
+}

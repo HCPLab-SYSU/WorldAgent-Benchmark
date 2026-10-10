@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/cultivator.json",
+  "description": "apprentice in the rune artisan exam story",
+  "holder": {
+    "id": "gate",
+    "kind": "second_level_graph"
+  },
+  "id": "apprentice",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Apprentice",
+  "properties": {
+    "name": "Apprentice",
+    "role": "reference apprentice"
+  },
+  "state": {
+    "rank": "apprentice",
+    "ready": false,
+    "review_phase": "idle"
+  },
+  "type": "item_instance"
+}

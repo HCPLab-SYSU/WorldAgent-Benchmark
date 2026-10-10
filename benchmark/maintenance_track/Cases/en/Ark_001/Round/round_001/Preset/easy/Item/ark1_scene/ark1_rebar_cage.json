@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/generic.json",
+  "description": "Whether the rebar cage under the crane arm was actually used as cover",
+  "holder": {
+    "id": "west_loading",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_rebar_cage",
+  "item_type_id": "ark1_scene",
+  "kind": "item",
+  "name": "Suspended rebar cage",
+  "properties": {
+    "name": "Suspended rebar cage",
+    "purpose": "Whether the rebar cage under the crane arm was actually used as cover"
+  },
+  "state": {
+    "status": "hanging_unused"
+  },
+  "type": "item_instance"
+}

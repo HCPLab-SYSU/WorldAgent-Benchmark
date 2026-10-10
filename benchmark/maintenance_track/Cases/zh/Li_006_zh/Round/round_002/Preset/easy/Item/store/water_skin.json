@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "water_skin",
+  "item_type_id": "store",
+  "name": "取水囊",
+  "description": "取水囊；首次出现后同一身份延续，不逐轮重置",
+  "asset_path": "Assets/objects/Li/barrel.json",
+  "properties": {
+    "name": "取水囊",
+    "capacity": 20
+  },
+  "state": {
+    "quantity": 0,
+    "checked": 0,
+    "phase": "empty"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "water_team"
+  }
+}

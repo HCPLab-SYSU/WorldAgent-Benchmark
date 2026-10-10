@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Activate the post-earthquake emergency plan; single-field write to state.status",
+  "id": "activate_emergency_plan",
+  "kind": "logic",
+  "name": "Activate the post-earthquake emergency plan",
+  "trigger_inputs": {
+    "plan": {
+      "description": "the plan provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$plan",
+    "target_kind": "item",
+    "value": "active"
+  }
+}

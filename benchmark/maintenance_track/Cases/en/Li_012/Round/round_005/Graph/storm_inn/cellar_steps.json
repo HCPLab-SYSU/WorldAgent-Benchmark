@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "cellar access passage; the physical object is located in this cell",
+  "id": "cellar_steps",
+  "kind": "graph",
+  "name": "cellar access passage",
+  "parent_id": "storm_inn",
+  "q": 3,
+  "r": 4,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

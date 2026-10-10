@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "yard_lane",
+  "parent_id": "storm_inn",
+  "name": "料场入口",
+  "description": "料场入口；实物在本格定位",
+  "q": 4,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

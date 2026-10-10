@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Close the crevasse climbing cell after everyone has crossed; an independent atomic behavior that does not simultaneously perform movement, verification, recording or other behaviors",
+  "id": "close_gap",
+  "kind": "logic",
+  "name": "Close the crevasse climbing cell after everyone has crossed",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actor working at the specified bank or vent",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.enterable",
+    "target_id": "crevasse_gap",
+    "target_kind": "second_level_graph",
+    "value": false
+  }
+}

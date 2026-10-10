@@ -1,0 +1,16 @@
+{
+  "asset_path": null,
+  "description": "The control tower actually holds an emergency meeting overnight due to the farm station explosion and the on-site situation; this trigger only records that the meeting was held and does not replace the subsequent assessment on destroying evidence.",
+  "id": "ark3_open_emergency_meeting",
+  "kind": "logic",
+  "name": "Control tower holds an emergency meeting",
+  "trigger_inputs": {
+    "staff": {
+      "description": "staff",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

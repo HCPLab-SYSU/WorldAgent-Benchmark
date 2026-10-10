@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "fire_wall",
+  "parent_id": "scenery",
+  "name": "防火隔墙",
+  "description": "检修休息位与景片架间的完整隔墙",
+  "q": 1,
+  "r": 2,
+  "terrain": "wall",
+  "tags": [
+    "barrier"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Myth/wall.json"
+}

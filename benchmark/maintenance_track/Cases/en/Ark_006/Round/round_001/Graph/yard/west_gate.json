@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/checkpoint.json",
+  "description": "personnel entry/exit for the warehouse and perimeter inspection",
+  "id": "west_gate",
+  "kind": "graph",
+  "name": "West Personnel Gate",
+  "parent_id": "yard",
+  "q": -3,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "checkpoint",
+  "type": "second_level_graph_meta"
+}

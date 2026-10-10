@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "bailing",
+  "item_type_id": "person",
+  "name": "白翎",
+  "description": "演出时站在台口的演员",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {
+    "role": "演员"
+  },
+  "state": {
+    "condition": "ready",
+    "statement": null,
+    "conclusion": null
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "front"
+  }
+}

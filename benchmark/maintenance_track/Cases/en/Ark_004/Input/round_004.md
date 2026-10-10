@@ -1,0 +1,7 @@
+# Round 4: An Expired Reply
+
+The telegraph room first spits out an old receipt whose date belongs to the previous shipment. String recognizes its expired identity and stores it in quarantine so it does not mix into this round's record. The new receipt that arrives afterward carries this round's sealed-packet verification mark; only after the old one is quarantined and this order has actually been sent does String verify the new one. Once the new one passes verification, he registers in the station ledger that the convoy has confirmed the dispatch.
+
+The power room sends over two more depleted reserve batteries; the east and west groups each have their own casing and number. Gravel and Moon return to the power room, each collect their own group's battery, and carry it to a charging spot in the reserve yard to set down. The two agree to start charging their own battery at the same time, then each finishes charging, and both groups must reach reserve-ready status at the same instant.
+
+Only after the valid receipt is registered and both reserve groups are ready does Reed write the relay recovery into the station ledger. The temporary feeder is still supplying power and the aerial keeps working; the sealed packet's seal and body are unchanged. This round stops at the early morning when the new receipt is indeed valid, both reserve batteries are separate and sufficient, and the recovery record has been signed, without declaring the handover complete in advance.

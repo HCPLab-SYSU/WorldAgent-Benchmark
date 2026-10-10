@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "Portal Guard; independent identity and actual state",
+  "holder": {
+    "id": "portal_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "portal_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Portal Guard",
+  "properties": {
+    "count": 1,
+    "name": "Portal Guard",
+    "role": "Portal Guard"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

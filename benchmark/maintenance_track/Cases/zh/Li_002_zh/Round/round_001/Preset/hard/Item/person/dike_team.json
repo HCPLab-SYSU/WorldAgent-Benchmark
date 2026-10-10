@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "堤防抢险的骨干队伍",
+  "holder": {
+    "id": "patrol_post",
+    "kind": "second_level_graph"
+  },
+  "id": "dike_team",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "抢险队",
+  "properties": {
+    "name": "抢险队",
+    "role": "抢险队"
+  },
+  "state": {
+    "status": "待命中"
+  },
+  "type": "item_instance"
+}

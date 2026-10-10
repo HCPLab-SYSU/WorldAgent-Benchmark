@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "医院正门内的门诊登记空间。",
+  "id": "hospital_registration",
+  "kind": "graph",
+  "name": "门诊登记门厅",
+  "parent_id": "hospital_detail",
+  "q": 0,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

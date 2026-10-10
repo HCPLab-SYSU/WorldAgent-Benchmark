@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "行为者对文档指定的现场对象实际清点并记录所见数量或缺席结果，不凭空生成或转移被清点对象。",
+  "id": "count_present",
+  "kind": "logic",
+  "name": "实际清点现场对象",
+  "trigger_inputs": {
+    "record": {
+      "description": "具有明确内容和来源的本次行为记录",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "speaker": {
+      "description": "实际执行本能力的行为者；接报时为接收者",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$record",
+    "target_kind": "item",
+    "value": true
+  }
+}

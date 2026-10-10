@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Start one specified drainage pump via its independent circuit on the shore shared control console; actual water-level changes are recorded separately",
+  "id": "start_pump",
+  "kind": "logic",
+  "name": "Start the pump",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "pump": {
+      "description": "The pump being started",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.running",
+    "target_id": "$pump",
+    "target_kind": "item",
+    "value": true
+  }
+}

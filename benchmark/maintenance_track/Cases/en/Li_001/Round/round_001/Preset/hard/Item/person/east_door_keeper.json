@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "description": "East door keeper; position and status are recorded independently from the on-site situation",
+  "holder": {
+    "id": "warehouse_east",
+    "kind": "second_level_graph"
+  },
+  "id": "east_door_keeper",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "East door keeper",
+  "properties": {
+    "name": "East door keeper",
+    "role": "East door keeper"
+  },
+  "state": {
+    "status": "standby"
+  },
+  "type": "item_instance"
+}

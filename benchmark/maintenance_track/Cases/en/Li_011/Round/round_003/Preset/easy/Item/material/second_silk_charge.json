@@ -1,0 +1,26 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Second-batch half-dan silk for use",
+  "holder": {
+    "id": "store_room",
+    "kind": "second_level_graph"
+  },
+  "id": "second_silk_charge",
+  "item_type_id": "material",
+  "kind": "item",
+  "name": "Second-batch half-dan silk for use",
+  "properties": {
+    "category": "material",
+    "name": "Second-batch half-dan silk for use",
+    "unit": "dan"
+  },
+  "state": {
+    "amount": 0,
+    "covered": false,
+    "finish": "Raw silk",
+    "process": "Raw silk",
+    "purchased": false,
+    "quality": "Raw material"
+  },
+  "type": "item_instance"
+}

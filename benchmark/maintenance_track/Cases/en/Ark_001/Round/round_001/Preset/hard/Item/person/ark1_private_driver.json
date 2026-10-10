@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/civilian.json",
+  "description": "driver of the same private car",
+  "holder": {
+    "id": "ark1_private_car",
+    "kind": "item"
+  },
+  "id": "ark1_private_driver",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "private car driver",
+  "properties": {
+    "name": "private car driver",
+    "role": "driver of the same private car"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

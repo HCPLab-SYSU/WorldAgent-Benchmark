@@ -1,0 +1,15 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "inspect_handover",
+  "name": "核对文献实际保管关系",
+  "description": "依据实际文献持有关系及交接记录完成一次核对，留下被核对对象与结论的触发；无持久写入，不自动登记结果或改变实物位置。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "本次核对人"},
+    "target": {"value_type": "item_ref", "nullable": false, "description": "核对交接记录的终端"},
+    "documents": {"value_type": "item_ref_list", "nullable": false, "description": "本次核对的实际文献身份"},
+    "finding": {"value_type": "string", "nullable": false, "description": "依据实际保管关系得到的核对结论"}
+  },
+  "write": null
+}

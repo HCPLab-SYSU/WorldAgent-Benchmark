@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "记明灵草四株与完成状态的采药单据",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "inner_affairs_hall"
+  },
+  "id": "herb_slip",
+  "item_type_id": "task",
+  "kind": "item",
+  "name": "采药单据",
+  "properties": {
+    "name": "采药单据"
+  },
+  "state": {
+    "status": "pending"
+  },
+  "type": "item_instance"
+}

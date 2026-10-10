@@ -1,0 +1,13 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_record",
+  "name": "开启一份现存证据载体的封签",
+  "description": "人员实际打开指定目录夹或保护袋的封签，仅改变封存状态；不抽出、复制、移动内物或完成鉴定。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {"value_type": "item_ref", "nullable": false, "description": "实际开启封签的人员"},
+    "record": {"value_type": "item_ref", "nullable": false, "description": "被开启的现存载体"}
+  },
+  "write": {"target_kind": "item", "target_id": "$record", "path": "state.sealed", "value": false}
+}

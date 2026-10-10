@@ -1,0 +1,15 @@
+{
+  "asset_path": null,
+  "description": "Shops on both sides of Central Avenue pull down their roller shutters, changing only those objects' state.status; it does not automatically complete other movement, observation, or subsequent outcomes.",
+  "id": "ark1_close_shutters",
+  "kind": "logic",
+  "name": "Shopkeepers on both sides of the avenue pull down their roller shutters",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "ark1_shop_shutters",
+    "target_kind": "item",
+    "value": "closed"
+  }
+}

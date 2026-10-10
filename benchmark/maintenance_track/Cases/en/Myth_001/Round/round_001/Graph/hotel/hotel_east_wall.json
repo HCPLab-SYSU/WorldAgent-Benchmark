@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "no passable opening between the front desk and the outside",
+  "id": "hotel_east_wall",
+  "kind": "graph",
+  "name": "front desk east wall",
+  "parent_id": "hotel",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

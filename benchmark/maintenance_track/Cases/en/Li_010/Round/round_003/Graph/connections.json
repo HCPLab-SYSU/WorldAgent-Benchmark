@@ -1,0 +1,98 @@
+{
+  "connections": {
+    "eastlane_well": {
+      "a_id": "east_stable_lane",
+      "b_id": "well_point",
+      "description": "building-material road",
+      "form": "road",
+      "id": "eastlane_well",
+      "name": "East Stable Lane to Well Point",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "hall_pasture": {
+      "a_id": "hall_front",
+      "b_id": "pasture",
+      "description": "west courtyard passage",
+      "form": "road",
+      "id": "hall_pasture",
+      "name": "Hall Front to Pasture",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_eastlane": {
+      "a_id": "stable",
+      "b_id": "east_stable_lane",
+      "description": "building-material road",
+      "form": "road",
+      "id": "stable_eastlane",
+      "name": "Stable to East Stable Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_pasture": {
+      "a_id": "stable",
+      "b_id": "pasture",
+      "description": "pasture road",
+      "form": "road",
+      "id": "stable_pasture",
+      "name": "Stable to Pasture",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stable_wellcourt": {
+      "a_id": "stable",
+      "b_id": "well_court",
+      "description": "stable courtyard road",
+      "form": "road",
+      "id": "stable_wellcourt",
+      "name": "Stable to Well West Court",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stablepath_hall": {
+      "a_id": "stable_path",
+      "b_id": "hall_front",
+      "description": "enter the main hall around the south end of the west wall",
+      "form": "road",
+      "id": "stablepath_hall",
+      "name": "Stable Path to Hall Front",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "stablepath_stable": {
+      "a_id": "stable_path",
+      "b_id": "stable",
+      "description": "horse-leading road into the stable",
+      "form": "road",
+      "id": "stablepath_stable",
+      "name": "Stable Path to Stable",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "granite_reach_graph",
+  "type": "graph_connections"
+}

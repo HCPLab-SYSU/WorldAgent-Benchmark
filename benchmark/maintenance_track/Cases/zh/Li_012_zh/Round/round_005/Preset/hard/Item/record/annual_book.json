@@ -1,0 +1,17 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "annual_book",
+  "item_type_id": "record",
+  "name": "年终总账",
+  "description": "年终总账；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "年终总账"
+  },
+  "state": {
+    "content": "未登记",
+    "sealed": false
+  },
+  "holder": null,
+  "asset_path": "Assets/objects/Li/document.json"
+}

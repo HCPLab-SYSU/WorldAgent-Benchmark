@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Seal the map original inside the evidence bag; only change the bag's sealed state. Putting it in and delivering it are handled by each respective holder operation, leaving evidence behind.",
+  "id": "seal_map_bag",
+  "kind": "logic",
+  "name": "Seal the map evidence bag",
+  "trigger_inputs": {
+    "bag": {
+      "description": "The evidence bag containing the map",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.secured",
+    "target_id": "$bag",
+    "target_kind": "item",
+    "value": true
+  }
+}

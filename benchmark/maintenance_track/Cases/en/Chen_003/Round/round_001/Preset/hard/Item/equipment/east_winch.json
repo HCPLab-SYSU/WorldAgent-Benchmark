@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/winch.json",
+  "description": "East Winch in the Copper Valley story",
+  "holder": {
+    "id": "north_bridge",
+    "kind": "second_level_graph"
+  },
+  "id": "east_winch",
+  "item_type_id": "equipment",
+  "kind": "item",
+  "name": "East Winch",
+  "properties": {
+    "function": "secure the bridge cable",
+    "name": "East Winch"
+  },
+  "state": {
+    "active": false,
+    "secured": false
+  },
+  "type": "item_instance"
+}

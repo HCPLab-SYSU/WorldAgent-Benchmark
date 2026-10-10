@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "谷仓后部空置室内，不预置人员存在。",
+  "id": "barn_rear_space",
+  "kind": "graph",
+  "name": "谷仓后部空间",
+  "parent_id": "barn_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "interior",
+  "type": "second_level_graph_meta"
+}

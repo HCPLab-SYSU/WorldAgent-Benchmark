@@ -1,0 +1,39 @@
+{
+  "kind": "object",
+  "render": "marker",
+  "sprite": null,
+  "tint": "#A0B0BE",
+  "priority": 62,
+  "state_overlays": [
+    {
+      "field": "locked",
+      "equals": true,
+      "icon": "Assets/icons/Ark/locked.svg"
+    },
+    {
+      "field": "power",
+      "equals": "on",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "working",
+      "icon": "Assets/icons/Ark/active.svg"
+    },
+    {
+      "field": "repair",
+      "equals": "complete",
+      "icon": "Assets/icons/Ark/ready.svg"
+    },
+    {
+      "field": "power",
+      "equals": "isolated",
+      "icon": "Assets/icons/Ark/power_off.svg"
+    },
+    {
+      "field": "power",
+      "equals": "off",
+      "icon": "Assets/icons/Ark/idle.svg"
+    }
+  ]
+}

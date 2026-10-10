@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/cliff.json",
+  "description": "Actual cell of the crevasse climbing section",
+  "id": "crevasse_gap",
+  "kind": "graph",
+  "name": "Crevasse Climbing Section",
+  "parent_id": "echo_cave",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "cliff",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "log_water_ledger",
+  "name": "清点登记储水",
+  "description": "独立清点一个储水容器，把本次数字追加至总结算册；不改变实际水量，不把水车水灌入水箱",
+  "asset_path": null,
+  "trigger_inputs": {
+    "book": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "接收本次登记的册簿"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "包含既有有效记录及本次新增事实的登记内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$book",
+    "path": "state.content",
+    "value": "$content"
+  }
+}

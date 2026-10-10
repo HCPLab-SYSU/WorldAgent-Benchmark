@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "east_rock",
+  "parent_id": "north_station",
+  "name": "东北崖面",
+  "description": "后勤区域外的不可通行岩壁",
+  "q": 4,
+  "r": -4,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

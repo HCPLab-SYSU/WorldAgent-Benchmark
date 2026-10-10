@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/medic.json",
+  "description": "blood bank technician",
+  "holder": {
+    "id": "blood_bank",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_technician",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "blood bank technician",
+  "properties": {
+    "name": "blood bank technician",
+    "role": "blood bank technician"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

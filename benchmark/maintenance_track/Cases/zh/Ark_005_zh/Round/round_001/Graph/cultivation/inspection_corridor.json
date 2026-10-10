@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "inspection_corridor",
+  "parent_id": "cultivation",
+  "name": "北巡检廊",
+  "description": "沿地下房间北侧铺设的巡检通道",
+  "q": 2,
+  "r": 0,
+  "terrain": "corridor",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

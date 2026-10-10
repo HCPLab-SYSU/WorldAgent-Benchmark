@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "agree",
+  "name": "现场议价或订约一项明确事项",
+  "description": "现场议价或订约一项明确事项；独立原子行为，不同时完成移动、核验、登记等其他行为",
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "第一方"
+    },
+    "other": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "同址第二方"
+    },
+    "terms": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "数量单价与支付或雇佣约定"
+    }
+  },
+  "write": null,
+  "asset_path": null
+}

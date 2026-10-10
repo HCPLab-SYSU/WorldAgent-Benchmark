@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "packing",
+  "parent_id": "scenery",
+  "name": "检修休息位",
+  "description": "检修通道旁铺装空间，不连接库内景架通道",
+  "q": 0,
+  "r": 2,
+  "terrain": "floor",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Myth/floor.json"
+}

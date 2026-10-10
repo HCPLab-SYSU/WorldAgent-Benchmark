@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "attack_lane",
+  "parent_id": "front_camp",
+  "name": "反击出营路",
+  "description": "反击出营路的实际空间地块",
+  "q": 10,
+  "r": -1,
+  "terrain": "road",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/road.json"
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "seedling",
+  "name": "幼苗组",
+  "description": "来自原苗盘的独立一组幼苗",
+  "asset_path": "Assets/objects/Ark/greenhouse_seedling_group.json",
+  "properties": {
+    "source_tray": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "该组幼苗所属的原苗盘"
+    }
+  },
+  "state": {
+    "emerged": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "幼苗是否真正长出"
+    },
+    "health": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立苗检结论，未检时 unknown"
+    },
+    "source_verified": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "接苗者是否已经对本组单独核认原来源"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "tray"
+    ]
+  }
+}

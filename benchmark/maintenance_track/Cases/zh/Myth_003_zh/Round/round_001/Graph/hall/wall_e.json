@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "wall_e",
+  "parent_id": "hall",
+  "name": "西南围墙",
+  "description": "园区边界实体围墙",
+  "q": -4,
+  "r": 4,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

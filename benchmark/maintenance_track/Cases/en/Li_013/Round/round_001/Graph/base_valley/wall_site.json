@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/snow.json",
+  "description": "snow-wall site; a real cell in this bounded region",
+  "id": "wall_site",
+  "kind": "graph",
+  "name": "snow-wall site",
+  "parent_id": "base_valley",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "snow",
+  "type": "second_level_graph_meta"
+}

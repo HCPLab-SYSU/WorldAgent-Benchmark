@@ -1,0 +1,36 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "material",
+  "name": "可携带物资",
+  "description": "可携带物资；实例具有独立身份；各状态字段按对象职责使用，不适用字段保持默认值",
+  "asset_path": "Assets/objects/Ark/rail_supply.json",
+  "properties": {
+    "purpose": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "该对象的固定职责或来源"
+    }
+  },
+  "state": {
+    "consumed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "此份物资是否已经消耗"
+    },
+    "sealed": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "药品封口是否完整；非封装物资不适用并保持 false"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "facility",
+      "vehicle"
+    ]
+  }
+}

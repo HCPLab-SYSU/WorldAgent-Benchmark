@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "观测洪峰位的水尺",
+  "holder": {
+    "id": "peak_gauge",
+    "kind": "second_level_graph"
+  },
+  "id": "peak_gauge",
+  "item_type_id": "gauge",
+  "kind": "item",
+  "name": "洪峰水尺",
+  "properties": {
+    "category": "水位尺",
+    "name": "洪峰水尺"
+  },
+  "state": {
+    "note": "无",
+    "reading": "未观测"
+  },
+  "type": "item_instance"
+}

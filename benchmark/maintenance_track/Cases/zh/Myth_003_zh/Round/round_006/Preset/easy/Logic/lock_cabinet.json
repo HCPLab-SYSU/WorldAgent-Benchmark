@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "lock_cabinet",
+  "name": "锁定档案柜",
+  "description": "锁好一座档案柜，只改变柜门锁定状态",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "锁柜者"
+    },
+    "cabinet": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "被锁档案柜"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$cabinet",
+    "path": "state.locked",
+    "value": true
+  }
+}

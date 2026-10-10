@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/courtyard.json",
+  "description": "a planting area inside the stone curb, not part of the walking surface",
+  "id": "front_garden",
+  "kind": "graph",
+  "name": "front flowerbed",
+  "parent_id": "hotel",
+  "q": -2,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "garden",
+  "type": "second_level_graph_meta"
+}

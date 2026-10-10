@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "Whether power supply to hospital equipment is stable",
+  "holder": {
+    "id": "emergency_room",
+    "kind": "second_level_graph"
+  },
+  "id": "hospital_power",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "Hospital equipment power supply",
+  "properties": {
+    "name": "Hospital equipment power supply",
+    "purpose": "Whether power supply to hospital equipment is stable"
+  },
+  "state": {
+    "operational": true,
+    "status": "unstable"
+  },
+  "type": "item_instance"
+}

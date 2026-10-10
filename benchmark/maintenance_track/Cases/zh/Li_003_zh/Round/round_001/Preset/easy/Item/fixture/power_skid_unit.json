@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "洞内照明与供电保障设备",
+  "holder": {
+    "id": "power_skid",
+    "kind": "second_level_graph"
+  },
+  "id": "power_skid_unit",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "洞内供电电源滑台",
+  "properties": {
+    "category": "fixture",
+    "name": "洞内照明与电源滑台"
+  },
+  "state": {
+    "status": "未送电"
+  },
+  "type": "item_instance"
+}

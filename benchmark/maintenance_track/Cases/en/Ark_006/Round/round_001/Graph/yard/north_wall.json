@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ruins.json",
+  "description": "enclosed steel-plate barrier outside the storage yard",
+  "id": "north_wall",
+  "kind": "graph",
+  "name": "North Barrier",
+  "parent_id": "yard",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "ruins",
+  "type": "second_level_graph_meta"
+}

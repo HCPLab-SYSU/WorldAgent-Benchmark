@@ -1,0 +1,47 @@
+{
+  "description": "铜谷案例中的 water_component 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "water_component",
+  "kind": "item",
+  "name": "water_component",
+  "properties": {
+    "category": {
+      "description": "category 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "closed": {
+      "description": "closed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "remediation": {
+      "description": "remediation 的当前状态",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "safe": {
+      "description": "safe 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "source_confirmed": {
+      "description": "source_confirmed 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type",
+  "asset_path": null
+}

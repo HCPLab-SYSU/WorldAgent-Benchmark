@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "control_order",
+  "item_type_id": "document",
+  "name": "后送控制原单",
+  "description": "当晚手写并压印的原始控制单，尚未核验原纸与压痕",
+  "asset_path": "Assets/objects/Myth/document.json",
+  "properties": {
+    "source": "当晚控制台原单"
+  },
+  "state": {
+    "content": "原箱后送、空景箱升起；双联启动的前后两线记录同刻。纸页编号和原始压痕保留。",
+    "verified": false,
+    "sealed": false,
+    "conclusion": null,
+    "custody": "未登记"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "records"
+  }
+}

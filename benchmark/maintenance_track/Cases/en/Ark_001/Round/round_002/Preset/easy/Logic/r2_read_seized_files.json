@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The military police actually read the seized documents, identifying the two terms Catastrophe Messenger and outskirts observation point, and record that the documents have been read; they do not assume a search order has been issued.",
+  "id": "r2_read_seized_files",
+  "kind": "logic",
+  "name": "Read keywords from the seized documents",
+  "trigger_inputs": {
+    "files": {
+      "description": "Actually seized leftover documents",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "reader": {
+      "description": "Reader",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.recorded",
+    "target_id": "$files",
+    "target_kind": "item",
+    "value": true
+  }
+}

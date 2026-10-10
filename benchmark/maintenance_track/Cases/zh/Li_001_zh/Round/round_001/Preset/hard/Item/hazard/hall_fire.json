@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "东仓作业区独立的东侧火源",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "east_inside"
+  },
+  "id": "hall_fire",
+  "item_type_id": "hazard",
+  "kind": "item",
+  "name": "东侧明火",
+  "properties": {
+    "category": "hazard",
+    "name": "仓内明火"
+  },
+  "state": {
+    "count": 1,
+    "status": "燃烧中"
+  },
+  "type": "item_instance"
+}

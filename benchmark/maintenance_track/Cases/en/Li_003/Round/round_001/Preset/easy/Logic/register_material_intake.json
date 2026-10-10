@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record the material count and entry in the yard ledger; single-item write to state.note",
+  "id": "register_material_intake",
+  "kind": "logic",
+  "name": "register material intake",
+  "trigger_inputs": {
+    "note": {
+      "description": "the note provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "yard": {
+      "description": "the yard provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.note",
+    "target_id": "$yard",
+    "target_kind": "item",
+    "value": "$note"
+  }
+}

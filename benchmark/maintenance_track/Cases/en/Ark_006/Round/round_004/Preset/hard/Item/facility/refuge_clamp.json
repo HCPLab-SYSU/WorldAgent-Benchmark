@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_clamp.json",
+  "description": "wheel-stop device inspected and locked after the consist is parked",
+  "holder": {
+    "id": "platform",
+    "kind": "second_level_graph"
+  },
+  "id": "refuge_clamp",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "wind-shelter platform wheel chock",
+  "properties": {
+    "purpose": "wheel-stop device inspected and locked after the consist is parked"
+  },
+  "state": {
+    "direction": null,
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "off",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

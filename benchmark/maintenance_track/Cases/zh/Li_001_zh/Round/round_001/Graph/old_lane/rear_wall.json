@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "rear_wall",
+  "parent_id": "old_lane",
+  "name": "旧仓后墙",
+  "description": "实体围墙，不能形成后门捷径",
+  "q": 1,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "boundary"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

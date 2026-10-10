@@ -1,0 +1,22 @@
+{
+  "asset_path": null,
+  "cell_size": 1.0,
+  "description": "residential area, well lane, shelter medical point and field side road",
+  "id": "village_east",
+  "kind": "graph",
+  "name": "East Village",
+  "parent_id": "flood_levee_graph",
+  "second_level_graph_ids": [
+    "village_gate",
+    "east_field",
+    "shelter_yard",
+    "clinic_tent",
+    "well_lane",
+    "return_lane",
+    "granary_check",
+    "village_houses",
+    "west_lane",
+    "west_field"
+  ],
+  "type": "first_level_graph_meta"
+}

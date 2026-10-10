@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "independent branch path from the forecourt to the true-lineage courtyard",
+  "id": "true_approach",
+  "kind": "graph",
+  "name": "True Approach",
+  "parent_id": "qingxu_sect",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

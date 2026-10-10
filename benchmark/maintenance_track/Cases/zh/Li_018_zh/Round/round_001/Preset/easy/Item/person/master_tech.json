@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "车间点亮故事中的老师傅",
+  "holder": {
+    "id": "loading_dock",
+    "kind": "second_level_graph"
+  },
+  "id": "master_tech",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "老师傅",
+  "properties": {
+    "name": "老师傅",
+    "role": "检修老师傅"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

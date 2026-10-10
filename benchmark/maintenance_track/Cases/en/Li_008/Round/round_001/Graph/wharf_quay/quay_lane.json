@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "actual space cell of the Berth Front Road",
+  "id": "quay_lane",
+  "kind": "graph",
+  "name": "Berth Front Road",
+  "parent_id": "wharf_quay",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

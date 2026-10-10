@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "storehouse",
+  "parent_id": "storm_inn",
+  "name": "货栈",
+  "description": "货栈；实物在本格定位",
+  "q": 3,
+  "r": 3,
+  "terrain": "warehouse",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/warehouse.json"
+}

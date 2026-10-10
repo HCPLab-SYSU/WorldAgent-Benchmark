@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "name_card",
+  "item_type_id": "carry",
+  "name": "名帖",
+  "description": "名帖；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": "名帖"
+  },
+  "state": {
+    "status": "valid"
+  },
+  "holder": {
+    "kind": "item",
+    "id": "lin_han"
+  }
+}

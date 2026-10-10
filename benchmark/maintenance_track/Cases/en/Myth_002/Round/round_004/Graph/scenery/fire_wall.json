@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "complete partition wall between the maintenance rest spot and the scenery rack",
+  "id": "fire_wall",
+  "kind": "graph",
+  "name": "fire partition wall",
+  "parent_id": "scenery",
+  "q": 1,
+  "r": 2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "barrier"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

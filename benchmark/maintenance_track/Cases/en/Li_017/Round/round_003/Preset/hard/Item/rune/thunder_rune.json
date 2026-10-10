@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "thunder rune in the rune artisan exam story",
+  "holder": {
+    "id": "inscribing_desk",
+    "kind": "second_level_graph"
+  },
+  "id": "thunder_rune",
+  "item_type_id": "rune",
+  "kind": "item",
+  "name": "Thunder Rune",
+  "properties": {
+    "element": "thunder",
+    "name": "Thunder Rune"
+  },
+  "state": {
+    "inspected": false,
+    "slot": "none",
+    "status": "unmade"
+  },
+  "type": "item_instance"
+}

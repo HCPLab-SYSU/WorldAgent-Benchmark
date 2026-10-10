@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "dispense_relief",
+  "name": "实际配发安置补给",
+  "description": "从安置院库存发出已确定的补给，写入扣减后余量；原库存176份全部配发后应为0，库存变化与操作记录共同证明配发",
+  "asset_path": null,
+  "trigger_inputs": {
+    "target": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "单次写入的库存或批次"
+    },
+    "quantity": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "按本次实际收付后的余额，非任意数字"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$target",
+    "path": "state.quantity",
+    "value": "$quantity"
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "kind": "graph",
+  "type": "graph_connections",
+  "parent_id": "tide_wharf_graph",
+  "connections": {
+    "mud_flat__shed_approach": {
+      "id": "mud_flat__shed_approach",
+      "a_id": "mud_flat",
+      "b_id": "shed_approach",
+      "form": "path",
+      "name": "mud_flat 至 shed_approach",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "shed_approach__hidden_shed": {
+      "id": "shed_approach__hidden_shed",
+      "a_id": "shed_approach",
+      "b_id": "hidden_shed",
+      "form": "path",
+      "name": "shed_approach 至 hidden_shed",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "evidence_room__quay_justice_lane": {
+      "id": "evidence_room__quay_justice_lane",
+      "a_id": "evidence_room",
+      "b_id": "quay_justice_lane",
+      "form": "path",
+      "name": "evidence_room 至 quay_justice_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "quay_justice_lane__ferry_steps": {
+      "id": "quay_justice_lane__ferry_steps",
+      "a_id": "quay_justice_lane",
+      "b_id": "ferry_steps",
+      "form": "path",
+      "name": "quay_justice_lane 至 ferry_steps",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ferry_steps__ferry_slip": {
+      "id": "ferry_steps__ferry_slip",
+      "a_id": "ferry_steps",
+      "b_id": "ferry_slip",
+      "form": "path",
+      "name": "ferry_steps 至 ferry_slip",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "ferry_slip__return_lane": {
+      "id": "ferry_slip__return_lane",
+      "a_id": "ferry_slip",
+      "b_id": "return_lane",
+      "form": "path",
+      "name": "ferry_slip 至 return_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_lane__return_wharf": {
+      "id": "return_lane__return_wharf",
+      "a_id": "return_lane",
+      "b_id": "return_wharf",
+      "form": "path",
+      "name": "return_lane 至 return_wharf",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "return_wharf__merchant_lane1": {
+      "id": "return_wharf__merchant_lane1",
+      "a_id": "return_wharf",
+      "b_id": "merchant_lane1",
+      "form": "path",
+      "name": "return_wharf 至 merchant_lane1",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "merchant_lane1__merchant_lane2": {
+      "id": "merchant_lane1__merchant_lane2",
+      "a_id": "merchant_lane1",
+      "b_id": "merchant_lane2",
+      "form": "path",
+      "name": "merchant_lane1 至 merchant_lane2",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "merchant_lane2__merchant_house": {
+      "id": "merchant_lane2__merchant_house",
+      "a_id": "merchant_lane2",
+      "b_id": "merchant_house",
+      "form": "path",
+      "name": "merchant_lane2 至 merchant_house",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "merchant_house__evidence_side": {
+      "id": "merchant_house__evidence_side",
+      "a_id": "merchant_house",
+      "b_id": "evidence_side",
+      "form": "path",
+      "name": "merchant_house 至 evidence_side",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "evidence_side__evidence_room": {
+      "id": "evidence_side__evidence_room",
+      "a_id": "evidence_side",
+      "b_id": "evidence_room",
+      "form": "path",
+      "name": "evidence_side 至 evidence_room",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "justice_entry__justice_lane": {
+      "id": "justice_entry__justice_lane",
+      "a_id": "justice_entry",
+      "b_id": "justice_lane",
+      "form": "path",
+      "name": "justice_entry 至 justice_lane",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "justice_lane__gaol_gate": {
+      "id": "justice_lane__gaol_gate",
+      "a_id": "justice_lane",
+      "b_id": "gaol_gate",
+      "form": "path",
+      "name": "justice_lane 至 gaol_gate",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "gaol_gate__gaol_inner": {
+      "id": "gaol_gate__gaol_inner",
+      "a_id": "gaol_gate",
+      "b_id": "gaol_inner",
+      "form": "path",
+      "name": "gaol_gate 至 gaol_inner",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "evidence_room__archive_steps": {
+      "id": "evidence_room__archive_steps",
+      "a_id": "evidence_room",
+      "b_id": "archive_steps",
+      "form": "path",
+      "name": "evidence_room 至 archive_steps",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_steps__archive_hall": {
+      "id": "archive_steps__archive_hall",
+      "a_id": "archive_steps",
+      "b_id": "archive_hall",
+      "form": "path",
+      "name": "archive_steps 至 archive_hall",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "archive_hall__archive_loft": {
+      "id": "archive_hall__archive_loft",
+      "a_id": "archive_hall",
+      "b_id": "archive_loft",
+      "form": "path",
+      "name": "archive_hall 至 archive_loft",
+      "description": "区域内相邻通路",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "berth_row__return_wharf": {
+      "id": "berth_row__return_wharf",
+      "a_id": "berth_row",
+      "b_id": "return_wharf",
+      "form": "path",
+      "name": "berth_row 至 return_wharf",
+      "description": "区域边界道路接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    },
+    "mud_flat__ferry_slip": {
+      "id": "mud_flat__ferry_slip",
+      "a_id": "mud_flat",
+      "b_id": "ferry_slip",
+      "form": "path",
+      "name": "mud_flat 至 ferry_slip",
+      "description": "区域边界道路接合",
+      "tags": [],
+      "state": {
+        "visible": true,
+        "enterable": true
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "open_gate",
+  "name": "解除隔离门封闭",
+  "description": "行动者解除一扇隔离门的封闭，只恢复该门通行。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际行动者"
+    },
+    "gate": {
+      "value_type": "connection_ref",
+      "nullable": false,
+      "description": "要开放的原隔离门"
+    }
+  },
+  "write": {
+    "target_kind": "connection",
+    "target_id": "$gate",
+    "path": "state.enterable",
+    "value": true
+  }
+}
+

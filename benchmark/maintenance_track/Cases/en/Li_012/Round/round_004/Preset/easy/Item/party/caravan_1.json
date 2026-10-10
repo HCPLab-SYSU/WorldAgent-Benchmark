@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/civilian.json",
+  "description": "leader and one companion; keeps the same identity; recorded content does not substitute for physical change",
+  "holder": {
+    "id": "road_outer",
+    "kind": "second_level_graph"
+  },
+  "id": "caravan_1",
+  "item_type_id": "party",
+  "kind": "item",
+  "name": "leader and one companion",
+  "properties": {
+    "name": "leader and one companion"
+  },
+  "state": {
+    "count": 2,
+    "lodging": "none",
+    "phase": "arriving"
+  },
+  "type": "item_instance"
+}

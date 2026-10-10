@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_filter_new.json",
+  "description": "A clean replacement filter cartridge in the Machine Room",
+  "holder": {
+    "id": "workshop",
+    "kind": "second_level_graph"
+  },
+  "id": "clean_filter",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Clean Filter Cartridge",
+  "properties": {
+    "purpose": "A clean replacement filter cartridge in the Machine Room"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": false,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "Maintenance road on the east side of the inspection area.",
+  "id": "industry_east_service",
+  "kind": "graph",
+  "name": "East maintenance road of the generator unit",
+  "parent_id": "industrial_detail",
+  "q": 2,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

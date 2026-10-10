@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/generator.json",
+  "description": "surface backup generator",
+  "holder": {
+    "id": "power_skid",
+    "kind": "second_level_graph"
+  },
+  "id": "backup_generator",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Backup Generator",
+  "properties": {
+    "category": "fixture",
+    "name": "Backup Generator"
+  },
+  "state": {
+    "status": "not test-run"
+  },
+  "type": "item_instance"
+}

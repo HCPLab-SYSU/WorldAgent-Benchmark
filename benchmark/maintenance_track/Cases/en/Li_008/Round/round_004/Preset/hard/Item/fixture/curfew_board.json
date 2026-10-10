@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Current wharf curfew facility; changes only the current hour, not the historical street-gate record of the night; the exact new hour is unspecified but must differ from the old value",
+  "holder": {
+    "id": "gate_house",
+    "kind": "second_level_graph"
+  },
+  "id": "curfew_board",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Current Curfew Notice Facility",
+  "properties": {
+    "capacity": null,
+    "name": "Current Curfew Notice Facility"
+  },
+  "state": {
+    "curfew_hour": "original_curfew_hour",
+    "custodian": null,
+    "sealed": false
+  },
+  "type": "item_instance"
+}

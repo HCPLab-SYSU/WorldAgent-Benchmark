@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "ice_shelf",
+  "parent_id": "ice_pass",
+  "name": "峡口侧冰檐",
+  "description": "峡口侧冰檐；本有限区域中的真实地块",
+  "q": 2,
+  "r": 1,
+  "terrain": "ice",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/ice.json"
+}

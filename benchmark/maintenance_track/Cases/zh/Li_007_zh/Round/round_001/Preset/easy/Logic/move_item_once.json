@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "把一个对象的位置改变到本次指定的目标地块；单项写入 holder",
+  "id": "move_item_once",
+  "kind": "logic",
+  "name": "位置移动一次",
+  "trigger_inputs": {
+    "destination": {
+      "description": "触发时提供的 destination",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    },
+    "mover": {
+      "description": "触发时提供的 mover",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$mover",
+    "target_kind": "item",
+    "value": {
+      "id": "$destination",
+      "kind": "second_level_graph"
+    }
+  }
+}

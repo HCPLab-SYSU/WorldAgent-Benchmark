@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "remnant_envoy",
+  "item_type_id": "person",
+  "name": "上游残部使者",
+  "description": "上游残部使者；独立实体，实际位置和状态不得以记录替代",
+  "asset_path": "Assets/objects/Li/guard.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "upstream_reach"
+  },
+  "properties": {
+    "name": "上游残部使者",
+    "role": "上游残部使者"
+  },
+  "state": {
+    "ready": false,
+    "battle_report": "未报"
+  }
+}

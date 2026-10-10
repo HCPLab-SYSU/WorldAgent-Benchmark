@@ -1,0 +1,35 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "record",
+  "name": "有真实持有者的文书或档柜",
+  "description": "有真实持有者的文书或档柜；按作者声明保持真实身份与holder",
+  "asset_path": "Assets/objects/Li/document.json",
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "稳定身份"
+    }
+  },
+  "state": {
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "真实content；不以记录替代"
+    },
+    "phase": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "真实phase；不以记录替代"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "record"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "感染者在旧水塔下实际聚集；将该群体由尚未集结变为已集结就绪。与鼓动者呼喊和随后军警肢体冲突分别发生、分别可查。",
+  "id": "gather_slum_crowd",
+  "kind": "logic",
+  "name": "旧水塔感染者形成聚集",
+  "trigger_inputs": {
+    "crowd": {
+      "description": "参与聚集的同一感染者群体",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.ready",
+    "target_id": "$crowd",
+    "target_kind": "item",
+    "value": true
+  }
+}

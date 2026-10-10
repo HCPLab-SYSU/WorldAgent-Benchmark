@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Li/road.json",
+  "description": "in-between stretch where the garden lane runs toward the servant row",
+  "id": "servant_walk",
+  "kind": "graph",
+  "name": "Servant Row Front Road",
+  "parent_id": "moor_estate",
+  "q": 0,
+  "r": 2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "mud_path"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

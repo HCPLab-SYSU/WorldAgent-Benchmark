@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Camp Captive Guard; same identity persists after first appearance, not reset each Round",
+  "holder": {
+    "id": "front_granary",
+    "kind": "second_level_graph"
+  },
+  "id": "captive_guard",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Camp Captive Guard",
+  "properties": {
+    "name": "Camp Captive Guard"
+  },
+  "state": {
+    "captive": false,
+    "health": "fit",
+    "phase": "waiting"
+  },
+  "type": "item_instance"
+}

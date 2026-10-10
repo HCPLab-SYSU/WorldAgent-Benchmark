@@ -1,0 +1,22 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "alchemy_cash",
+  "item_type_id": "supply",
+  "name": "丹房收款处",
+  "description": "丹房收款处；与逐轮故事为同一实物",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "丹房收款处"
+  },
+  "state": {
+    "amount": 0,
+    "burning": false,
+    "bundled": false,
+    "weighed": false
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "alchemy_room"
+  }
+}

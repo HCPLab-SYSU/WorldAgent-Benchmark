@@ -1,0 +1,30 @@
+{
+  "asset_path": "Assets/objects/Li/guard.json",
+  "description": "Camp-following Soldiers and Wounded Unit; a single identity whose position is expressed solely through holder",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "force",
+      "stretcher"
+    ],
+    "mode": "required"
+  },
+  "id": "casualty",
+  "kind": "item",
+  "name": "Camp-following Soldiers and Wounded Unit",
+  "properties": {
+    "name": {
+      "description": "Name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "status": {
+      "description": "healthy, wounded, under_treatment, treated, arrived_at_tent, handed_over",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

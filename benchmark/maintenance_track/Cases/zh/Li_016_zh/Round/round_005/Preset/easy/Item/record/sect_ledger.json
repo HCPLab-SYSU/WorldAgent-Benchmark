@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "记明弟子修行始末的山门册簿",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "true_hall"
+  },
+  "id": "sect_ledger",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "山门修行录",
+  "properties": {
+    "category": "山门修行录",
+    "name": "山门修行录"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

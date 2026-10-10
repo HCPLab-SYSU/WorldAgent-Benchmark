@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "channel_patroller",
+  "item_type_id": "person",
+  "name": "渠外巡查员",
+  "description": "渠外巡查员，具有独立位置和状态",
+  "asset_path": "Assets/objects/Li/rescue_worker.json",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "pump_house"
+  },
+  "properties": {
+    "name": "渠外巡查员",
+    "role": "渠外巡查员"
+  },
+  "state": {
+    "status": "待命"
+  }
+}

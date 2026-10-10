@@ -1,0 +1,36 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "copy_record",
+  "name": "摹写工作副本",
+  "description": "把一个既有载体的文字或方向信息摹写到一个独立工作载体，只完成一次复制",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "摹写者"
+    },
+    "source": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原有信息来源"
+    },
+    "copy": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "独立工作载体"
+    },
+    "content": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "本次实际摹写内容"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$copy",
+    "path": "state.copy_text",
+    "value": "$content"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Li/river.json",
+  "description": "the outer-slope area where stone is placed from the adjacent gravel bank platform; pedestrian entry forbidden",
+  "id": "riprap_zone",
+  "kind": "graph",
+  "name": "outer-slope riprap placement zone",
+  "parent_id": "river_bend",
+  "q": 1,
+  "r": -2,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "river",
+  "type": "second_level_graph_meta"
+}

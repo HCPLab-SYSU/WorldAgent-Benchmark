@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "description": "城界设备维护使用的地坪，不引入新的天灾观测证据。",
+  "id": "city_outer_service",
+  "kind": "graph",
+  "name": "北部城界维护坪",
+  "parent_id": "chernobog",
+  "q": 1,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "industrial",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Chen/culvert.json",
+  "description": "North Culvert in the Copper Valley story",
+  "holder": {
+    "id": "north_culvert",
+    "kind": "second_level_graph"
+  },
+  "id": "north_culvert_asset",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "North Culvert",
+  "properties": {
+    "name": "North Culvert",
+    "purpose": "flood drainage"
+  },
+  "state": {
+    "operational": true,
+    "status": "blocked"
+  },
+  "type": "item_instance"
+}

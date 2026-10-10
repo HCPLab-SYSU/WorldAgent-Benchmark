@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "sale_site",
+  "item_type_id": "site",
+  "name": "城内粮棚",
+  "description": "城内粮棚；独立身份，初态见作者GT声明，后续不随轮次重置",
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "城内粮棚"
+  },
+  "state": {
+    "status": "未启用"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "grain_shed"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "Archive cabinet",
+  "holder": {
+    "id": "ledger_room",
+    "kind": "second_level_graph"
+  },
+  "id": "archive_cabinet",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "Archive cabinet",
+  "properties": {
+    "capacity": 0,
+    "capacity_unit": "None",
+    "category": "fixture",
+    "name": "Archive cabinet"
+  },
+  "state": {
+    "note": "Not yet recorded",
+    "status": "Available"
+  },
+  "type": "item_instance"
+}

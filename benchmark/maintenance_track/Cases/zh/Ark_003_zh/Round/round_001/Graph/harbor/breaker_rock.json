@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "breaker_rock",
+  "parent_id": "harbor",
+  "name": "外海礁脊",
+  "description": "不能穿越的破浪礁脊",
+  "q": 2,
+  "r": -4,
+  "terrain": "high_ground",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/high_ground.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

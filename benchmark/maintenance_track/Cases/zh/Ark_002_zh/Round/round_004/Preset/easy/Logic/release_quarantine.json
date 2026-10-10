@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "release_quarantine",
+  "name": "解除隔离许可",
+  "description": "隔离员依据检疫结论签发一位患者的解除隔离许可，不同时移动患者或实施治疗。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次行为的人员"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "取得许可的患者"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$patient",
+    "path": "state.isolation",
+    "value": "已解除"
+  }
+}

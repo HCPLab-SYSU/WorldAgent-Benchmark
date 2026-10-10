@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "start or end a character's procurement task; one trigger writes only one target field",
+  "id": "set_work_activity",
+  "kind": "logic",
+  "name": "start or end a character's procurement task",
+  "trigger_inputs": {
+    "activity": {
+      "description": "the actual activity state after starting or ending",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.activity",
+    "target_id": "$actor",
+    "target_kind": "item",
+    "value": "$activity"
+  }
+}

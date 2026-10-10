@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "登记弟子炼气层级的簿册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "quiet_porch"
+  },
+  "id": "realm_book",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "境界簿",
+  "properties": {
+    "category": "境界簿",
+    "name": "境界簿"
+  },
+  "state": {
+    "content": "empty",
+    "level": 0,
+    "verified_level": 0,
+    "balance": 0,
+    "verified_amount": 0
+  },
+  "type": "item_instance"
+}

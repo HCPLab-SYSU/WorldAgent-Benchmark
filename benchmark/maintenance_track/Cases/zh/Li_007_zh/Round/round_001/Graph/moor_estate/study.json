@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "study",
+  "parent_id": "moor_estate",
+  "name": "书房",
+  "description": "首饰匣与原钥匙串的存放处",
+  "q": 2,
+  "r": 0,
+  "terrain": "indoor",
+  "tags": [
+    "indoor"
+  ],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/hall.json"
+}

@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "旧仓巷故事中的东仓门",
+  "holder": {
+    "id": "warehouse_east",
+    "kind": "second_level_graph"
+  },
+  "id": "east_door",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "东仓门",
+  "properties": {
+    "category": "fixture",
+    "name": "东仓门"
+  },
+  "state": {
+    "status": "关闭"
+  },
+  "type": "item_instance"
+}

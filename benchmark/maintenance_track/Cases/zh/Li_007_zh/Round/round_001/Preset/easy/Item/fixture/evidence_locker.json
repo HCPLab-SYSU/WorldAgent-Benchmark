@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/chest.json",
+  "description": "书房外廊建立的证物柜",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "study_gallery"
+  },
+  "id": "evidence_locker",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "证物柜",
+  "properties": {
+    "name": "证物柜"
+  },
+  "state": {
+    "sealed": false,
+    "status": "待启用"
+  },
+  "type": "item_instance"
+}

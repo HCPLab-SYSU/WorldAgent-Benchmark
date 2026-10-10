@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The screening point checks its current stock and confirms the shortage, recording the fact supporting an emergency request; actually write this content into the record.",
+  "id": "confirm_reagent_shortage",
+  "kind": "logic",
+  "name": "Confirm the screening point's reagent shortage",
+  "trigger_inputs": {
+    "actor": {
+      "description": "verify personnel",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "stock": {
+      "description": "the screening point stock that is actually insufficient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "shortage_note",
+    "target_kind": "item",
+    "value": "The screening point's current reagents are insufficient and cannot meet the current recheck demand"
+  }
+}

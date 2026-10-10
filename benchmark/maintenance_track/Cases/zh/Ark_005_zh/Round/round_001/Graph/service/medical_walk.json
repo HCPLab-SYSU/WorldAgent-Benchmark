@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "medical_walk",
+  "parent_id": "service",
+  "name": "医务接苗步道",
+  "description": "医务角和接苗站之间的地面步道",
+  "q": 4,
+  "r": 1,
+  "terrain": "road",
+  "tags": [],
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

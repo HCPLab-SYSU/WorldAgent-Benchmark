@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_station_cooling.json",
+  "description": "Radiator in the cooling room that starts automatically and is stopped by on-site personnel; initially on standby",
+  "holder": {
+    "id": "cooling_room",
+    "kind": "second_level_graph"
+  },
+  "id": "radiator",
+  "item_type_id": "power_unit",
+  "kind": "item",
+  "name": "Radiator",
+  "properties": {},
+  "state": {
+    "isolated": false,
+    "main_supply": false,
+    "phase": "idle"
+  },
+  "type": "item_instance"
+}

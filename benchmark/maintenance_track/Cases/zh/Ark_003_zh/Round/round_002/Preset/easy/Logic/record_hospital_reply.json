@@ -1,0 +1,31 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "record_hospital_reply",
+  "name": "记录医院回电",
+  "description": "将已经收到的医院同意接收答复存入港务电台；不呼叫医院，也不代替收到回电",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际执行本次行为的人员"
+    },
+    "radio": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "通信电台"
+    },
+    "reply": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "收到的接收答复"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$radio",
+    "path": "state.hospital_reply",
+    "value": "$reply"
+  }
+}

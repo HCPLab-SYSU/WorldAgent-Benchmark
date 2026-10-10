@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "Touch and re-check the workpiece temperature; records only a fact that has already happened, preserves prior history, and does not perform the other recorded behaviors",
+  "id": "confirm_workpiece_temp",
+  "kind": "logic",
+  "name": "Touch and re-check the workpiece temperature",
+  "trigger_inputs": {
+    "value": {
+      "description": "the direct result produced by this atomic action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "trial_sheet",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

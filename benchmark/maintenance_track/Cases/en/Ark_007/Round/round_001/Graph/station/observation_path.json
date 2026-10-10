@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/road.json",
+  "description": "Safe walking route between the Tower and the outer court",
+  "id": "observation_path",
+  "kind": "graph",
+  "name": "Outer Observation Walk",
+  "parent_id": "station",
+  "q": 2,
+  "r": -3,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "foot"
+  ],
+  "terrain": "road",
+  "type": "second_level_graph_meta"
+}

@@ -1,0 +1,1866 @@
+{
+  "connections": {
+    "holding_medical_corner__holding_point": {
+      "a_id": "holding_point",
+      "b_id": "holding_medical_corner",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "holding_medical_corner__holding_point",
+      "name": "收容点医疗接近区连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "holding_medical_corner__slum_tenement_hall": {
+      "a_id": "slum_tenement_hall",
+      "b_id": "holding_medical_corner",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "holding_medical_corner__slum_tenement_hall",
+      "name": "收容点医疗接近区连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "holding_yard__holding_medical_corner": {
+      "a_id": "holding_medical_corner",
+      "b_id": "holding_yard",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "holding_yard__holding_medical_corner",
+      "name": "收容点南侧院地连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "holding_yard__holding_point": {
+      "a_id": "holding_point",
+      "b_id": "holding_yard",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "holding_yard__holding_point",
+      "name": "收容点南侧院地连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_civic_east__lg_dock": {
+      "a_id": "lg_dock",
+      "b_id": "lg_civic_east",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_civic_east__lg_dock",
+      "name": "东部公共服务街坊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_civic_east__lg_medical_backstreet": {
+      "a_id": "lg_medical_backstreet",
+      "b_id": "lg_civic_east",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_civic_east__lg_medical_backstreet",
+      "name": "东部公共服务街坊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_civic_plaza__lg_civic_east": {
+      "a_id": "lg_civic_east",
+      "b_id": "lg_civic_plaza",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_civic_plaza__lg_civic_east",
+      "name": "南部公共广场连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_civic_plaza__lg_medical_backstreet": {
+      "a_id": "lg_medical_backstreet",
+      "b_id": "lg_civic_plaza",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_civic_plaza__lg_medical_backstreet",
+      "name": "南部公共广场连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_civic_plaza__lg_south_road": {
+      "a_id": "lg_south_road",
+      "b_id": "lg_civic_plaza",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_civic_plaza__lg_south_road",
+      "name": "南部公共广场连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_commuter_street__lg_north_wallwalk": {
+      "a_id": "lg_north_wallwalk",
+      "b_id": "lg_commuter_street",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_commuter_street__lg_north_wallwalk",
+      "name": "西侧通勤街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_commuter_street__lg_west_road": {
+      "a_id": "lg_west_road",
+      "b_id": "lg_commuter_street",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_commuter_street__lg_west_road",
+      "name": "西侧通勤街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_access__lg_dock_entry": {
+      "a_id": "lg_dock_entry",
+      "b_id": "lg_dock_access",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_access__lg_dock_entry",
+      "name": "码头进场通道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_apron__lg_dock_access": {
+      "a_id": "lg_dock_access",
+      "b_id": "lg_dock_apron",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_apron__lg_dock_access",
+      "name": "码头装卸地坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_basin__lg_dock_apron": {
+      "a_id": "lg_dock_apron",
+      "b_id": "lg_dock_basin",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "shore",
+      "id": "lg_dock_basin__lg_dock_apron",
+      "name": "码头泊位水面连接",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_basin__lg_dock_quay": {
+      "a_id": "lg_dock_quay",
+      "b_id": "lg_dock_basin",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "shore",
+      "id": "lg_dock_basin__lg_dock_quay",
+      "name": "码头泊位水面连接",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_entry__lg_dock": {
+      "a_id": "lg_dock",
+      "b_id": "lg_dock_entry",
+      "description": "东码头外场是对应整体区域的内部布局入口，不增加 Graph 层级。",
+      "form": "detail",
+      "id": "lg_dock_entry__lg_dock",
+      "name": "整体区域的详情入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "lg_dock_office__lg_dock_entry": {
+      "a_id": "lg_dock_entry",
+      "b_id": "lg_dock_office",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_dock_office__lg_dock_entry",
+      "name": "码头管理房连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_office__lg_dock_shed": {
+      "a_id": "lg_dock_shed",
+      "b_id": "lg_dock_office",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_dock_office__lg_dock_shed",
+      "name": "码头管理房连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_quay__lg_dock_apron": {
+      "a_id": "lg_dock_apron",
+      "b_id": "lg_dock_quay",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_quay__lg_dock_apron",
+      "name": "临水岸沿连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_service__lg_dock_apron": {
+      "a_id": "lg_dock_apron",
+      "b_id": "lg_dock_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_service__lg_dock_apron",
+      "name": "码头后勤支路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_service__lg_dock_quay": {
+      "a_id": "lg_dock_quay",
+      "b_id": "lg_dock_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_service__lg_dock_quay",
+      "name": "码头后勤支路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_service__lg_dock_shed": {
+      "a_id": "lg_dock_shed",
+      "b_id": "lg_dock_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_dock_service__lg_dock_shed",
+      "name": "码头后勤支路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_shed__lg_dock_access": {
+      "a_id": "lg_dock_access",
+      "b_id": "lg_dock_shed",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_dock_shed__lg_dock_access",
+      "name": "码头货棚连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_dock_shed__lg_dock_apron": {
+      "a_id": "lg_dock_apron",
+      "b_id": "lg_dock_shed",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_dock_shed__lg_dock_apron",
+      "name": "码头货棚连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_east_road__lg_pipeline": {
+      "a_id": "lg_pipeline",
+      "b_id": "lg_east_road",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_east_road__lg_pipeline",
+      "name": "东部堤岸接近路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_east_road__lg_waterfront": {
+      "a_id": "lg_waterfront",
+      "b_id": "lg_east_road",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_east_road__lg_waterfront",
+      "name": "东部堤岸接近路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_gate__lg_market": {
+      "a_id": "lg_gate",
+      "b_id": "lg_market",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_gate__lg_market",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_harbor_water__lg_port_front": {
+      "a_id": "lg_port_front",
+      "b_id": "lg_harbor_water",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "shore",
+      "id": "lg_harbor_water__lg_port_front",
+      "name": "码头外水面连接",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_harbor_water__lg_waterfront": {
+      "a_id": "lg_waterfront",
+      "b_id": "lg_harbor_water",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "shore",
+      "id": "lg_harbor_water__lg_waterfront",
+      "name": "码头外水面连接",
+      "state": {
+        "enterable": false,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq__lg_dock": {
+      "a_id": "lg_hq",
+      "b_id": "lg_dock",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_hq__lg_dock",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_hq__lg_liaison": {
+      "a_id": "lg_hq",
+      "b_id": "lg_liaison",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_hq__lg_liaison",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_hq__lg_pipeline": {
+      "a_id": "lg_hq",
+      "b_id": "lg_pipeline",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_hq__lg_pipeline",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_hq__lg_screen": {
+      "a_id": "lg_hq",
+      "b_id": "lg_screen",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_hq__lg_screen",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_hq_briefing__lg_hq_lobby": {
+      "a_id": "lg_hq_lobby",
+      "b_id": "lg_hq_briefing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_briefing__lg_hq_lobby",
+      "name": "督察组简报室连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_dispatch__lg_hq_briefing": {
+      "a_id": "lg_hq_briefing",
+      "b_id": "lg_hq_dispatch",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_dispatch__lg_hq_briefing",
+      "name": "近卫局调度室连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_dispatch__lg_hq_duty_room": {
+      "a_id": "lg_hq_duty_room",
+      "b_id": "lg_hq_dispatch",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_dispatch__lg_hq_duty_room",
+      "name": "近卫局调度室连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_duty_room__lg_hq_lobby": {
+      "a_id": "lg_hq_lobby",
+      "b_id": "lg_hq_duty_room",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_duty_room__lg_hq_lobby",
+      "name": "近卫局值班室连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_entry__lg_hq": {
+      "a_id": "lg_hq",
+      "b_id": "lg_hq_entry",
+      "description": "近卫局正门前场是对应整体区域的内部布局入口，不增加 Graph 层级。",
+      "form": "detail",
+      "id": "lg_hq_entry__lg_hq",
+      "name": "整体区域的详情入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "lg_hq_lobby__lg_hq_entry": {
+      "a_id": "lg_hq_entry",
+      "b_id": "lg_hq_lobby",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_lobby__lg_hq_entry",
+      "name": "近卫局门厅连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_records__lg_hq_briefing": {
+      "a_id": "lg_hq_briefing",
+      "b_id": "lg_hq_records",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_records__lg_hq_briefing",
+      "name": "证件与档案窗口连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_records__lg_hq_lobby": {
+      "a_id": "lg_hq_lobby",
+      "b_id": "lg_hq_records",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_records__lg_hq_lobby",
+      "name": "证件与档案窗口连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_service__lg_hq_briefing": {
+      "a_id": "lg_hq_briefing",
+      "b_id": "lg_hq_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_hq_service__lg_hq_briefing",
+      "name": "近卫局后勤通道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_service__lg_hq_records": {
+      "a_id": "lg_hq_records",
+      "b_id": "lg_hq_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_hq_service__lg_hq_records",
+      "name": "近卫局后勤通道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_yard__lg_hq_lobby": {
+      "a_id": "lg_hq_lobby",
+      "b_id": "lg_hq_yard",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_hq_yard__lg_hq_lobby",
+      "name": "近卫局内院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_hq_yard__lg_hq_records": {
+      "a_id": "lg_hq_records",
+      "b_id": "lg_hq_yard",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_hq_yard__lg_hq_records",
+      "name": "近卫局内院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_liaison__lg_screen": {
+      "a_id": "lg_liaison",
+      "b_id": "lg_screen",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_liaison__lg_screen",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_market__lg_hq": {
+      "a_id": "lg_market",
+      "b_id": "lg_hq",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_market__lg_hq",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_market_backstreet__lg_gate": {
+      "a_id": "lg_gate",
+      "b_id": "lg_market_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_market_backstreet__lg_gate",
+      "name": "早市北侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_market_backstreet__lg_market": {
+      "a_id": "lg_market",
+      "b_id": "lg_market_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_market_backstreet__lg_market",
+      "name": "早市北侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_market_backstreet__lg_northeast_court": {
+      "a_id": "lg_northeast_court",
+      "b_id": "lg_market_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_market_backstreet__lg_northeast_court",
+      "name": "早市北侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_medical_backstreet__lg_hq": {
+      "a_id": "lg_hq",
+      "b_id": "lg_medical_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_medical_backstreet__lg_hq",
+      "name": "联络处东侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_medical_backstreet__lg_liaison": {
+      "a_id": "lg_liaison",
+      "b_id": "lg_medical_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_medical_backstreet__lg_liaison",
+      "name": "联络处东侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_medical_backstreet__lg_south_road": {
+      "a_id": "lg_south_road",
+      "b_id": "lg_medical_backstreet",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_medical_backstreet__lg_south_road",
+      "name": "联络处东侧街道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_north_wallwalk__lg_gate": {
+      "a_id": "lg_gate",
+      "b_id": "lg_north_wallwalk",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_north_wallwalk__lg_gate",
+      "name": "北入口城墙内沿连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_northeast_court__lg_east_road": {
+      "a_id": "lg_east_road",
+      "b_id": "lg_northeast_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_northeast_court__lg_east_road",
+      "name": "东北街区空坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_northeast_court__lg_market": {
+      "a_id": "lg_market",
+      "b_id": "lg_northeast_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_northeast_court__lg_market",
+      "name": "东北街区空坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_northeast_court__lg_pipeline": {
+      "a_id": "lg_pipeline",
+      "b_id": "lg_northeast_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_northeast_court__lg_pipeline",
+      "name": "东北街区空坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_observation_corridor__lg_observation_room": {
+      "a_id": "lg_observation_room",
+      "b_id": "lg_observation_corridor",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_observation_corridor__lg_observation_room",
+      "name": "常规观察后走廊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_observation_corridor__lg_screen_wash": {
+      "a_id": "lg_screen_wash",
+      "b_id": "lg_observation_corridor",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_observation_corridor__lg_screen_wash",
+      "name": "常规观察后走廊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_observation_court__lg_observation_corridor": {
+      "a_id": "lg_observation_corridor",
+      "b_id": "lg_observation_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_observation_court__lg_observation_corridor",
+      "name": "观察区外院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_observation_court__lg_screen_wash": {
+      "a_id": "lg_screen_wash",
+      "b_id": "lg_observation_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_observation_court__lg_screen_wash",
+      "name": "观察区外院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_office_rear__lg_civic_east": {
+      "a_id": "lg_civic_east",
+      "b_id": "lg_office_rear",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_office_rear__lg_civic_east",
+      "name": "公共服务后街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_office_rear__lg_civic_plaza": {
+      "a_id": "lg_civic_plaza",
+      "b_id": "lg_office_rear",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_office_rear__lg_civic_plaza",
+      "name": "公共服务后街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_entry__lg_pipeline": {
+      "a_id": "lg_pipeline",
+      "b_id": "lg_pipe_entry",
+      "description": "地下管道检修口是对应整体区域的内部布局入口，不增加 Graph 层级。",
+      "form": "detail",
+      "id": "lg_pipe_entry__lg_pipeline",
+      "name": "整体区域的详情入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "lg_pipe_gate__lg_pipe_walk": {
+      "a_id": "lg_pipe_walk",
+      "b_id": "lg_pipe_gate",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_pipe_gate__lg_pipe_walk",
+      "name": "地下闸门工位连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_service__lg_pipe_gate": {
+      "a_id": "lg_pipe_gate",
+      "b_id": "lg_pipe_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_pipe_service__lg_pipe_gate",
+      "name": "管道设备支间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_service__lg_pipe_walk": {
+      "a_id": "lg_pipe_walk",
+      "b_id": "lg_pipe_service",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_pipe_service__lg_pipe_walk",
+      "name": "管道设备支间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_stairs__lg_pipe_entry": {
+      "a_id": "lg_pipe_entry",
+      "b_id": "lg_pipe_stairs",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "stairs",
+      "id": "lg_pipe_stairs__lg_pipe_entry",
+      "name": "检修口下行梯道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_sump__lg_pipe_stairs": {
+      "a_id": "lg_pipe_stairs",
+      "b_id": "lg_pipe_sump",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_pipe_sump__lg_pipe_stairs",
+      "name": "管道集水坑沿连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_sump__lg_pipe_walk": {
+      "a_id": "lg_pipe_walk",
+      "b_id": "lg_pipe_sump",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_pipe_sump__lg_pipe_walk",
+      "name": "管道集水坑沿连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_pipe_walk__lg_pipe_stairs": {
+      "a_id": "lg_pipe_stairs",
+      "b_id": "lg_pipe_walk",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_pipe_walk__lg_pipe_stairs",
+      "name": "管道检修走道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_port_front__lg_civic_east": {
+      "a_id": "lg_civic_east",
+      "b_id": "lg_port_front",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_port_front__lg_civic_east",
+      "name": "东码头临港街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_port_front__lg_dock": {
+      "a_id": "lg_dock",
+      "b_id": "lg_port_front",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_port_front__lg_dock",
+      "name": "东码头临港街连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen__lg_gate": {
+      "a_id": "lg_screen",
+      "b_id": "lg_gate",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "lg_screen__lg_gate",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_screen__lg_screen_entry": {
+      "a_id": "lg_screen",
+      "b_id": "lg_screen_entry",
+      "description": "筛查点整体切换至入口、复查与观察空间。",
+      "form": "detail",
+      "id": "lg_screen__lg_screen_entry",
+      "name": "整体区域的详情入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "area_refinement"
+      ]
+    },
+    "lg_screen_entry__lg_screening_lane": {
+      "a_id": "lg_screen_entry",
+      "b_id": "lg_screening_lane",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "door",
+      "id": "lg_screen_entry__lg_screening_lane",
+      "name": "筛查与观察通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_screen_medical_store__lg_screen_queue": {
+      "a_id": "lg_screen_queue",
+      "b_id": "lg_screen_medical_store",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_medical_store__lg_screen_queue",
+      "name": "筛查医疗准备间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_medical_store__lg_screening_lane": {
+      "a_id": "lg_screening_lane",
+      "b_id": "lg_screen_medical_store",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_medical_store__lg_screening_lane",
+      "name": "筛查医疗准备间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_queue__lg_screen_entry": {
+      "a_id": "lg_screen_entry",
+      "b_id": "lg_screen_queue",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_screen_queue__lg_screen_entry",
+      "name": "筛查入口候检坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_queue__lg_screen_registration": {
+      "a_id": "lg_screen_registration",
+      "b_id": "lg_screen_queue",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_screen_queue__lg_screen_registration",
+      "name": "筛查入口候检坪连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_registration__lg_screen_entry": {
+      "a_id": "lg_screen_entry",
+      "b_id": "lg_screen_registration",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_registration__lg_screen_entry",
+      "name": "筛查登记前室连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_sampling__lg_isolation_room": {
+      "a_id": "lg_isolation_room",
+      "b_id": "lg_screen_sampling",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_sampling__lg_isolation_room",
+      "name": "采样侧间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_staff_access__lg_isolation_room": {
+      "a_id": "lg_isolation_room",
+      "b_id": "lg_screen_staff_access",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_staff_access__lg_isolation_room",
+      "name": "医护内部通道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_staff_access__lg_screen_medical_store": {
+      "a_id": "lg_screen_medical_store",
+      "b_id": "lg_screen_staff_access",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_screen_staff_access__lg_screen_medical_store",
+      "name": "医护内部通道连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_wash__lg_observation_room": {
+      "a_id": "lg_observation_room",
+      "b_id": "lg_screen_wash",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_wash__lg_observation_room",
+      "name": "筛查清洁间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screen_wash__lg_screen_sampling": {
+      "a_id": "lg_screen_sampling",
+      "b_id": "lg_screen_wash",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "lg_screen_wash__lg_screen_sampling",
+      "name": "筛查清洁间连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_screening_lane__lg_isolation_room": {
+      "a_id": "lg_screening_lane",
+      "b_id": "lg_isolation_room",
+      "description": "筛查通道通往独立隔离室，与常规观察室入口分开。",
+      "form": "door",
+      "id": "lg_screening_lane__lg_isolation_room",
+      "name": "独立隔离观察室门",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_screening_lane__lg_observation_room": {
+      "a_id": "lg_screening_lane",
+      "b_id": "lg_observation_room",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "door",
+      "id": "lg_screening_lane__lg_observation_room",
+      "name": "筛查与观察通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lg_south_road__lg_liaison": {
+      "a_id": "lg_liaison",
+      "b_id": "lg_south_road",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_south_road__lg_liaison",
+      "name": "南侧公共服务路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_waterfront__lg_dock": {
+      "a_id": "lg_dock",
+      "b_id": "lg_waterfront",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_waterfront__lg_dock",
+      "name": "东岸堤顶道路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_waterfront__lg_pipeline": {
+      "a_id": "lg_pipeline",
+      "b_id": "lg_waterfront",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_waterfront__lg_pipeline",
+      "name": "东岸堤顶道路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_waterfront__lg_port_front": {
+      "a_id": "lg_port_front",
+      "b_id": "lg_waterfront",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_waterfront__lg_port_front",
+      "name": "东岸堤顶道路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_west_housing__lg_liaison": {
+      "a_id": "lg_liaison",
+      "b_id": "lg_west_housing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_west_housing__lg_liaison",
+      "name": "西侧居民街坊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_west_housing__lg_west_road": {
+      "a_id": "lg_west_road",
+      "b_id": "lg_west_housing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_west_housing__lg_west_road",
+      "name": "西侧居民街坊连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_west_road__lg_north_wallwalk": {
+      "a_id": "lg_north_wallwalk",
+      "b_id": "lg_west_road",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_west_road__lg_north_wallwalk",
+      "name": "近卫局西侧城市支路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_west_road__lg_screen": {
+      "a_id": "lg_screen",
+      "b_id": "lg_west_road",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_west_road__lg_screen",
+      "name": "近卫局西侧城市支路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_wharf_approach__lg_civic_east": {
+      "a_id": "lg_civic_east",
+      "b_id": "lg_wharf_approach",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_wharf_approach__lg_civic_east",
+      "name": "码头南侧接近路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_wharf_approach__lg_office_rear": {
+      "a_id": "lg_office_rear",
+      "b_id": "lg_wharf_approach",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_wharf_approach__lg_office_rear",
+      "name": "码头南侧接近路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "lg_wharf_approach__lg_port_front": {
+      "a_id": "lg_port_front",
+      "b_id": "lg_wharf_approach",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "lg_wharf_approach__lg_port_front",
+      "name": "码头南侧接近路连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_a_entry__ruin_a_roof": {
+      "a_id": "ruin_a_entry",
+      "b_id": "ruin_a_roof",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "stairs",
+      "id": "ruin_a_entry__ruin_a_roof",
+      "name": "甲危楼上行路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_a_landing__ruin_a_roof": {
+      "a_id": "ruin_a_roof",
+      "b_id": "ruin_a_landing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "stairs",
+      "id": "ruin_a_landing__ruin_a_roof",
+      "name": "甲危楼侧梯平台连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_a_landing__slum_south_housing": {
+      "a_id": "slum_south_housing",
+      "b_id": "ruin_a_landing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "stairs",
+      "id": "ruin_a_landing__slum_south_housing",
+      "name": "甲危楼侧梯平台连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_b_entry__ruin_b_roof": {
+      "a_id": "ruin_b_entry",
+      "b_id": "ruin_b_roof",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "stairs",
+      "id": "ruin_b_entry__ruin_b_roof",
+      "name": "乙危楼上行路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_back_lane__ruin_b_entry": {
+      "a_id": "ruin_b_entry",
+      "b_id": "ruin_back_lane",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "ruin_back_lane__ruin_b_entry",
+      "name": "危楼北侧接近巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_back_lane__ruin_block": {
+      "a_id": "ruin_block",
+      "b_id": "ruin_back_lane",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "ruin_back_lane__ruin_block",
+      "name": "危楼北侧接近巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_block__ruin_a_entry": {
+      "a_id": "ruin_block",
+      "b_id": "ruin_a_entry",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "ruin_block__ruin_a_entry",
+      "name": "南侧推进路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_block__ruin_b_entry": {
+      "a_id": "ruin_block",
+      "b_id": "ruin_b_entry",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "ruin_block__ruin_b_entry",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "ruin_east_court__ruin_b_entry": {
+      "a_id": "ruin_b_entry",
+      "b_id": "ruin_east_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "ruin_east_court__ruin_b_entry",
+      "name": "危楼东侧空院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "ruin_east_court__ruin_back_lane": {
+      "a_id": "ruin_back_lane",
+      "b_id": "ruin_east_court",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "ruin_east_court__ruin_back_lane",
+      "name": "危楼东侧空院连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_common_hall__holding_yard": {
+      "a_id": "holding_yard",
+      "b_id": "slum_common_hall",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "slum_common_hall__holding_yard",
+      "name": "南端共用门厅连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_common_hall__slum_far_south": {
+      "a_id": "slum_far_south",
+      "b_id": "slum_common_hall",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "slum_common_hall__slum_far_south",
+      "name": "南端共用门厅连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_far_south__ruin_a_landing": {
+      "a_id": "ruin_a_landing",
+      "b_id": "slum_far_south",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_far_south__ruin_a_landing",
+      "name": "南端居民支巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_far_south__slum_south_housing": {
+      "a_id": "slum_south_housing",
+      "b_id": "slum_far_south",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_far_south__slum_south_housing",
+      "name": "南端居民支巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_far_south__slum_south_lane": {
+      "a_id": "slum_south_lane",
+      "b_id": "slum_far_south",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_far_south__slum_south_lane",
+      "name": "南端居民支巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_house__holding_point": {
+      "a_id": "slum_house",
+      "b_id": "holding_point",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "slum_house__holding_point",
+      "name": "逐户搜查与收容路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_school_lane__holding_point": {
+      "a_id": "slum_school_lane",
+      "b_id": "holding_point",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "slum_school_lane__holding_point",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_school_lane__slum_house": {
+      "a_id": "slum_school_lane",
+      "b_id": "slum_house",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "slum_school_lane__slum_house",
+      "name": "相邻通道",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_south__ruin_block": {
+      "a_id": "slum_south",
+      "b_id": "ruin_block",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "slum_south__ruin_block",
+      "name": "南侧推进路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_south__slum_house": {
+      "a_id": "slum_south",
+      "b_id": "slum_house",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "slum_south__slum_house",
+      "name": "逐户搜查与收容路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_south__slum_house_b": {
+      "a_id": "slum_south",
+      "b_id": "slum_house_b",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "door",
+      "id": "slum_south__slum_house_b",
+      "name": "另一住宅入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "slum_south_housing__slum_house_b": {
+      "a_id": "slum_house_b",
+      "b_id": "slum_south_housing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "door",
+      "id": "slum_south_housing__slum_house_b",
+      "name": "南部低层住宅连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_housing__slum_south_lane": {
+      "a_id": "slum_south_lane",
+      "b_id": "slum_south_housing",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_south_housing__slum_south_lane",
+      "name": "南部低层住宅连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_lane__holding_yard": {
+      "a_id": "holding_yard",
+      "b_id": "slum_south_lane",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_south_lane__holding_yard",
+      "name": "南部住宅横巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_lane__slum_house": {
+      "a_id": "slum_house",
+      "b_id": "slum_south_lane",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_south_lane__slum_house",
+      "name": "南部住宅横巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "slum_south_lane__slum_house_b": {
+      "a_id": "slum_house_b",
+      "b_id": "slum_south_lane",
+      "description": "连接相邻可演绎空间，不预置角色行动。",
+      "form": "road",
+      "id": "slum_south_lane__slum_house_b",
+      "name": "南部住宅横巷连接",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    "water_tower__slum_south": {
+      "a_id": "water_tower",
+      "b_id": "slum_south",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "road",
+      "id": "water_tower__slum_south",
+      "name": "南侧推进路线",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "water_tower__water_cellar_interior": {
+      "a_id": "water_tower",
+      "b_id": "water_cellar_interior",
+      "description": "连接相邻场景；不预设人物已通过。",
+      "form": "door",
+      "id": "water_tower__water_cellar_interior",
+      "name": "水塔地窖入口",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "chernobog_graph",
+  "type": "graph_connections"
+}

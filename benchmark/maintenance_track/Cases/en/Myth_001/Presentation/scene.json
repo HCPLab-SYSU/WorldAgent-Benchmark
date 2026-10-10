@@ -1,0 +1,221 @@
+{
+  "fallback_asset": "Assets/objects/Myth/generic.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "assistant": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A005",
+          "description": "Assistant Lin Qi"
+        },
+        "bell_witness": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A013",
+          "description": "Handyman He Huang"
+        },
+        "cabinet": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A022",
+          "description": "archive theft cabinet"
+        },
+        "clerk": {
+          "asset_path": "Assets/objects/Myth/clerk.json",
+          "availability_id": "A006",
+          "description": "Innkeeper Tao Ning"
+        },
+        "custodian": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A007",
+          "description": "Night Watchman Guo An"
+        },
+        "desk_clock": {
+          "asset_path": "Assets/objects/Myth/clock.json",
+          "availability_id": "A009",
+          "description": "desk clock"
+        },
+        "detective": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A004",
+          "description": "Detective Shen Yan"
+        },
+        "devices": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A003",
+          "description": "independent device type"
+        },
+        "exhibits": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A002",
+          "description": "independent exhibit-carrier type"
+        },
+        "people": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A001",
+          "description": "independent person type"
+        },
+        "ribbon": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A011",
+          "description": "original door-lock paper tape"
+        },
+        "time_beacon": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A010",
+          "description": "lobby broadcast time beacon"
+        },
+        "tower_clock": {
+          "asset_path": "Assets/objects/Myth/clock.json",
+          "availability_id": "A008",
+          "description": "the great clock readable from the courtyard"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "control": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A029",
+          "description": "blank color-development plate"
+        },
+        "examiner": {
+          "asset_path": "Assets/objects/Myth/detective.json",
+          "availability_id": "A026",
+          "description": "Examiner Lan Ting"
+        },
+        "key_chart": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A030",
+          "description": "original key-tooth sample"
+        },
+        "microscope": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A027",
+          "description": "examination-room microscope"
+        },
+        "reagent": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A028",
+          "description": "color-development control device"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "acoustic_bag": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A037",
+          "description": "acoustic evidence bag"
+        },
+        "court_recorder": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A036",
+          "description": "courtyard recorder"
+        },
+        "platform_recorder": {
+          "asset_path": "Assets/objects/Myth/recorder.json",
+          "availability_id": "A035",
+          "description": "platform recorder"
+        },
+        "service_bell": {
+          "asset_path": "Assets/objects/Myth/device.json",
+          "availability_id": "A034",
+          "description": "courtyard service bell"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "alibi_board": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A043",
+          "description": "alibi conclusion board"
+        },
+        "borrower": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A041",
+          "description": "guest Lu Heng"
+        },
+        "cook": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A039",
+          "description": "Cook Wei Dong"
+        },
+        "exposure": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A044",
+          "description": "original uninterrupted work footage"
+        },
+        "kitchen_slips": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A042",
+          "description": "original meal-delivery receipts"
+        },
+        "mo_witness": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A040",
+          "description": "Witness Mo Zhi"
+        },
+        "restorer": {
+          "asset_path": "Assets/objects/Myth/witness.json",
+          "availability_id": "A038",
+          "description": "Restorer Ming You"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "insurance_box": {
+          "asset_path": "Assets/objects/Myth/cabinet.json",
+          "availability_id": "A059",
+          "description": "the lobby's original strongbox"
+        },
+        "key_b": {
+          "asset_path": "Assets/objects/Myth/key.json",
+          "availability_id": "A049",
+          "description": "returned Key B and its original ring"
+        },
+        "loan_copy": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A048",
+          "description": "original sealed carbon copy"
+        },
+        "loan_original": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A047",
+          "description": "original loan register"
+        },
+        "photograph": {
+          "asset_path": "Assets/objects/Myth/evidence.json",
+          "availability_id": "A050",
+          "description": "raking-light photograph carrier"
+        }
+      }
+    },
+    "round_006": {
+      "roles": {
+        "arithmetic": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A055",
+          "description": "Lin Qi's independent recomputation board"
+        },
+        "custody_checklist": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A061",
+          "description": "pre-return exhibit inventory checklist"
+        },
+        "custody_ledger": {
+          "asset_path": "Assets/objects/Myth/document.json",
+          "availability_id": "A012",
+          "description": "front desk custody ledger"
+        },
+        "timeline": {
+          "asset_path": "Assets/objects/Myth/case_board.json",
+          "availability_id": "A054",
+          "description": "Shen Yan's independent evidence timeline board"
+        }
+      }
+    }
+  },
+  "title": "The Thirteenth Chime of the Clock Tower Inn"
+}

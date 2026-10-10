@@ -1,0 +1,41 @@
+{
+  "description": "博士实际读取指挥塔通报、侦察报告、地图照片及主任转来的本轮六人货车联络内容，综合农业站爆炸、谷仓车辙、观测点地图、龙门货车四类线索，形成等待引擎停转时机的判断；四类研判来源不同于随后对本舰发送的三类材料。",
+  "id": "connect_four_clues",
+  "kind": "logic",
+  "name": "四线索联合研判",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "作判断的博士",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "map_photo": {
+      "description": "实际存档地图照片",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout_report": {
+      "description": "实际收到的侦察报告",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "tower_report": {
+      "description": "实际收到指挥塔通报",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "truck_contact": {
+      "description": "主任已经转达的本轮六人货车情况，不能用未发生的联络模板代替",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "doctor_conclusion",
+    "target_kind": "item",
+    "value": "农业站爆炸、谷仓车辙、观测点地图、龙门货车共同指向：整合运动在等待引擎停转时机"
+  },
+  "asset_path": null
+}

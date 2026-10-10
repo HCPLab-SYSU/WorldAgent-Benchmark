@@ -1,0 +1,15 @@
+{
+  "description": "工程组在引擎维护班配合下重启备用发电机，只写该机组已运行；不指定唯一零件更换过程。",
+  "id": "restart_backup_generator",
+  "kind": "logic",
+  "name": "协作重启备用发电机",
+  "trigger_inputs": {},
+  "type": "logic_definition",
+  "write": {
+    "path": "state.active",
+    "target_id": "backup_generator",
+    "target_kind": "item",
+    "value": true
+  },
+  "asset_path": null
+}

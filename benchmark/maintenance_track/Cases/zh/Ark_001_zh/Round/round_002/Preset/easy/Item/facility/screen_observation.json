@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "筛查点内可用于阳性人员隔离观察的位置，尚无人入内",
+  "holder": {
+    "id": "lg_isolation_room",
+    "kind": "second_level_graph"
+  },
+  "id": "screen_observation",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "筛查隔离观察处",
+  "properties": {
+    "name": "筛查隔离观察处",
+    "purpose": "隔离观察"
+  },
+  "state": {
+    "operational": true,
+    "status": "available"
+  },
+  "type": "item_instance"
+}

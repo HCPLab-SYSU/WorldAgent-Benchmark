@@ -1,0 +1,22 @@
+{
+  "asset_path": "Assets/objects/Li/rune_stone.json",
+  "description": "Deep Ore Deposit; the same physical object as in the round-by-round story",
+  "holder": {
+    "id": "mine_chamber",
+    "kind": "second_level_graph"
+  },
+  "id": "deep_ore",
+  "item_type_id": "supply",
+  "kind": "item",
+  "name": "Deep Ore Deposit",
+  "properties": {
+    "name": "Deep Ore Deposit"
+  },
+  "state": {
+    "amount": 3,
+    "bundled": false,
+    "burning": false,
+    "weighed": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/study.json",
+  "description": "Inner area of the sound-insulated room; the only entrance is salon_west and there is no connecting door to the east room; when the door is closed the walls and door block conversation",
+  "id": "west_room",
+  "kind": "graph",
+  "name": "West side room",
+  "parent_id": "train",
+  "q": 2,
+  "r": -1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "sound_insulated"
+  ],
+  "terrain": "study",
+  "type": "second_level_graph_meta"
+}

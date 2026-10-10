@@ -1,0 +1,215 @@
+{
+  "connections": {
+    "dry_rack_row__sunny_yard": {
+      "a_id": "dry_rack_row",
+      "b_id": "sunny_yard",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dry_rack_row__sunny_yard",
+      "name": "dry_rack_row to sunny_yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dry_rack_row__vat_one": {
+      "a_id": "dry_rack_row",
+      "b_id": "vat_one",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dry_rack_row__vat_one",
+      "name": "dry_rack_row to vat_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dye_entrance_to_rain_lane": {
+      "a_id": "dye_entrance",
+      "b_id": "rain_lane",
+      "description": "West continuous cargo road",
+      "form": "road",
+      "id": "dye_entrance_to_rain_lane",
+      "name": "Dye-yard west entrance to Rain Shelter Lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dye_office__dye_vat_row": {
+      "a_id": "dye_office",
+      "b_id": "dye_vat_row",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dye_office__dye_vat_row",
+      "name": "dye_office to dye_vat_row",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dye_vat_row__rain_lane": {
+      "a_id": "dye_vat_row",
+      "b_id": "rain_lane",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dye_vat_row__rain_lane",
+      "name": "dye_vat_row to rain_lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dye_vat_row__vat_one": {
+      "a_id": "dye_vat_row",
+      "b_id": "vat_one",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dye_vat_row__vat_one",
+      "name": "dye_vat_row to vat_one",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "dye_vat_row__vat_two": {
+      "a_id": "dye_vat_row",
+      "b_id": "vat_two",
+      "description": "Dye-yard passage",
+      "form": "path",
+      "id": "dye_vat_row__vat_two",
+      "name": "dye_vat_row to vat_two",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "east_gate_to_approach": {
+      "a_id": "dye_east_gate",
+      "b_id": "wharf_approach",
+      "description": "Middle road segment from the dye yard to the wharf",
+      "form": "road",
+      "id": "east_gate_to_approach",
+      "name": "East cargo gate to Riverside Cargo Road",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "inner_to_side_gate": {
+      "a_id": "gate_inner",
+      "b_id": "hall_side_gate",
+      "description": "Enter and exit along the west of the storehouse, without crossing the yard drain",
+      "form": "path",
+      "id": "inner_to_side_gate",
+      "name": "Inner lane to the south side gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "lane_to_dye_entrance": {
+      "a_id": "south_lane",
+      "b_id": "dye_entrance",
+      "description": "Road segment bordering adjacent regions",
+      "form": "road",
+      "id": "lane_to_dye_entrance",
+      "name": "Workshop South Cargo Lane to dye-yard west entrance",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "office_to_sunny": {
+      "a_id": "dye_office",
+      "b_id": "sunny_yard",
+      "description": "South working passage",
+      "form": "path",
+      "id": "office_to_sunny",
+      "name": "Dye-yard counting room to the sun yard",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rack_walk_to_racks": {
+      "a_id": "rack_west_walk",
+      "b_id": "dry_rack_row",
+      "description": "Access route for salvage onto the racks",
+      "form": "path",
+      "id": "rack_walk_to_racks",
+      "name": "Rack West Walk to the drying racks",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "rack_walk_to_shed": {
+      "a_id": "rack_west_walk",
+      "b_id": "rain_shed",
+      "description": "Rain-shelter passage around the dye drain",
+      "form": "path",
+      "id": "rack_walk_to_shed",
+      "name": "Rack West Walk to the rain shed",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "racks_to_east_gate": {
+      "a_id": "dry_rack_row",
+      "b_id": "dye_east_gate",
+      "description": "Cargo road for dry cloth outbound",
+      "form": "path",
+      "id": "racks_to_east_gate",
+      "name": "Drying racks to the east cargo gate",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "side_gate_to_lane": {
+      "a_id": "hall_side_gate",
+      "b_id": "south_lane",
+      "description": "A solid cargo lane segment outside the gate",
+      "form": "gate",
+      "id": "side_gate_to_lane",
+      "name": "South side gate to the cargo lane",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    },
+    "vat_two_to_rack_walk": {
+      "a_id": "vat_two",
+      "b_id": "rack_west_walk",
+      "description": "Vat Two's cloth output first passes Rack West Walk",
+      "form": "path",
+      "id": "vat_two_to_rack_walk",
+      "name": "Vat Two to Rack West Walk",
+      "state": {
+        "enterable": true,
+        "visible": true
+      },
+      "tags": []
+    }
+  },
+  "kind": "graph",
+  "parent_id": "weaving_order_graph",
+  "type": "graph_connections"
+}

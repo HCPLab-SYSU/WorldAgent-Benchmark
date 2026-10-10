@@ -1,0 +1,25 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "钤印终评结论的记录册",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  },
+  "id": "verdict_record",
+  "item_type_id": "register",
+  "kind": "item",
+  "name": "终评结论记录",
+  "properties": {
+    "category": "终评结论记录",
+    "name": "终评结论记录"
+  },
+  "state": {
+    "content": "未开记",
+    "review": "pending",
+    "archived": false,
+    "self_check": "pending",
+    "decision": "pending",
+    "sealed": false
+  },
+  "type": "item_instance"
+}

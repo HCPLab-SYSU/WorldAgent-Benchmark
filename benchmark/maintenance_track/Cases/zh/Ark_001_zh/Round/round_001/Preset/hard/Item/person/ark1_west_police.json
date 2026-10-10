@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/guard.json",
+  "description": "西门增援，不是尚未到北门的主力",
+  "holder": {
+    "id": "west_entry",
+    "kind": "second_level_graph"
+  },
+  "id": "ark1_west_police",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "赶赴西门的军警",
+  "properties": {
+    "name": "赶赴西门的军警",
+    "role": "西门增援，不是尚未到北门的主力"
+  },
+  "state": {
+    "ready": true
+  },
+  "type": "item_instance"
+}

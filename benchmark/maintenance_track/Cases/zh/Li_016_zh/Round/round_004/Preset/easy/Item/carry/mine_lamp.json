@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/lantern.json",
+  "description": "洞内照明用的矿灯，出洞须交回",
+  "holder": {
+    "id": "rear_mountain_gate",
+    "kind": "second_level_graph"
+  },
+  "id": "mine_lamp",
+  "item_type_id": "carry",
+  "kind": "item",
+  "name": "矿灯",
+  "properties": {
+    "name": "矿灯"
+  },
+  "state": {
+    "status": "在库"
+  },
+  "type": "item_instance"
+}

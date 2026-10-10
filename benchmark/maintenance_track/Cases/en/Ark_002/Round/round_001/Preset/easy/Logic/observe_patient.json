@@ -1,0 +1,21 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "observe_patient",
+  "name": "Observe Patient",
+  "description": "Medical staff observe the specified patient's current presentation; this does not record a chart conclusion.",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "person performing this action"
+    },
+    "patient": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "patient being observed"
+    }
+  },
+  "write": null
+}

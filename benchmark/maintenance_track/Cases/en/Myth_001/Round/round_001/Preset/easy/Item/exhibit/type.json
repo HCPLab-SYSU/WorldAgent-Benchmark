@@ -1,0 +1,60 @@
+{
+  "asset_path": "Assets/objects/Myth/evidence.json",
+  "description": "the independent exhibit-carrier type, keeping the original text separate from observations, comparisons and conclusions, and allowed to be held by a person or device",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "device"
+    ],
+    "mode": "required"
+  },
+  "id": "exhibit",
+  "kind": "item",
+  "name": "the independent exhibit-carrier type, keeping the original text separate from observations, comparisons and conclusions, and allowed to be held by a person or device",
+  "properties": {
+    "source": {
+      "description": "Declares the background identity and the original physical facts; it does not mean the investigation has taken place",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "comparison": {
+      "description": "independent comparison history",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "conclusion": {
+      "description": "inference history; keeps conclusions about different objects",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "entry": {
+      "description": "history of inventory and receipt registration",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "finding": {
+      "description": "direct observation history; keeps the original readings",
+      "nullable": false,
+      "value_type": "string_list"
+    },
+    "image": {
+      "description": "records of the raking-light images actually captured",
+      "nullable": true,
+      "value_type": "string"
+    },
+    "published": {
+      "description": "whether the limited conclusion has been published",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "whether the examination sleeve has been sealed",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

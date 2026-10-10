@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/corridor.json",
+  "description": "医护区通向隔离观察室的内部通道。",
+  "id": "lg_screen_staff_access",
+  "kind": "graph",
+  "name": "医护内部通道",
+  "parent_id": "lg_screen_detail",
+  "q": 2,
+  "r": -2,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "corridor",
+  "type": "second_level_graph_meta"
+}

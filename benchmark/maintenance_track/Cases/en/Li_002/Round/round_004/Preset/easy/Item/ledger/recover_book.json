@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "the ledger that registers material count and recovery",
+  "holder": null,
+  "id": "recover_book",
+  "item_type_id": "ledger",
+  "kind": "item",
+  "name": "recovery ledger",
+  "properties": {
+    "category": "material recovery",
+    "name": "recovery ledger"
+  },
+  "state": {
+    "content": "not recovered"
+  },
+  "type": "item_instance"
+}

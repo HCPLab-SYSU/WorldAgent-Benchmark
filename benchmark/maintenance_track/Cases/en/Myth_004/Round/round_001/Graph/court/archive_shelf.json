@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "description": "Footprint of the fixed cabinet wall in the north wing; not a walking passage",
+  "id": "archive_shelf",
+  "kind": "graph",
+  "name": "North Closed Archive Cabinets",
+  "parent_id": "court",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "closed_storage"
+  ],
+  "terrain": "wall",
+  "type": "second_level_graph_meta"
+}

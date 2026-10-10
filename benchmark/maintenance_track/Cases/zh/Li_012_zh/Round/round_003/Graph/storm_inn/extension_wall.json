@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "extension_wall",
+  "parent_id": "storm_inn",
+  "name": "新房外墙",
+  "description": "新房外墙；实物在本格定位",
+  "q": 2,
+  "r": 5,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

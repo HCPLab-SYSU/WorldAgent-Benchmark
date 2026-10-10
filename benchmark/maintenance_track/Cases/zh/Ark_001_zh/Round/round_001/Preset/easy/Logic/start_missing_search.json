@@ -1,0 +1,21 @@
+{
+  "description": "已经实际到达贫民区的学生组使用自治团交付并由本组持有的姓名纸条开展寻找失踪学生的行动。此触发记录真实搜索行动而不是搜索报告；不移动人员、不声称已经找到或带回学生，搜索出发须由实际 holder 写入支持。",
+  "id": "start_missing_search",
+  "kind": "logic",
+  "name": "按纸条姓名开展失踪学生搜索",
+  "trigger_inputs": {
+    "name_list": {
+      "description": "本组实际持有并用于搜索的两名失踪学生姓名纸条",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "team": {
+      "description": "已经实际进入贫民区开展搜索的学生组",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null,
+  "asset_path": null
+}

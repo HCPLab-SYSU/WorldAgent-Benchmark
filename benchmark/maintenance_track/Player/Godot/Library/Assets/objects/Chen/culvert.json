@@ -1,0 +1,19 @@
+{
+  "kind": "object",
+  "render": "culvert",
+  "sprite": null,
+  "tint": "#a0b6b0",
+  "priority": 8,
+  "state_overlays": [
+    {
+      "field": "status",
+      "equals": "clear",
+      "icon": "Assets/icons/Chen/ready.svg"
+    },
+    {
+      "field": "status",
+      "equals": "blocked",
+      "icon": "Assets/icons/Chen/closed.svg"
+    }
+  ]
+}

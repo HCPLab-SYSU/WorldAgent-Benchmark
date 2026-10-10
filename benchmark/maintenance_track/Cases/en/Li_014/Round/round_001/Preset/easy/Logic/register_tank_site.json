@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "Select the site on site and write the note; writes only this path and does not replace arrival or other phases",
+  "id": "register_tank_site",
+  "kind": "logic",
+  "name": "Select the site on site and write the note",
+  "trigger_inputs": {
+    "object": {
+      "description": "the actual object's real state or fixed property",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the actual direct result's real state or fixed property",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

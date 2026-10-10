@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "Where operators complete grouping and depart separately.",
+  "id": "assembly_yard",
+  "kind": "graph",
+  "name": "Outpost grouping area",
+  "parent_id": "outpost_detail",
+  "q": 0,
+  "r": 1,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "assembly",
+  "type": "second_level_graph_meta"
+}

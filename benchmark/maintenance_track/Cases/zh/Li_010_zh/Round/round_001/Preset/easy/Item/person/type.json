@@ -1,0 +1,42 @@
+{
+  "asset_path": "Assets/objects/Li/artisan.json",
+  "description": "灰岩驿站案例中的 person 实体类型",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "person",
+  "kind": "item",
+  "name": "person",
+  "properties": {
+    "name": {
+      "description": "name 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "role": {
+      "description": "role 的固定描述字段",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "ready": {
+      "description": "ready 的当前状态",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "activity": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "人物正在执行的实际采备作业"
+    },
+    "employment": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "人物当前雇佣与雇期状态"
+    }
+  },
+  "type": "item_type"
+}

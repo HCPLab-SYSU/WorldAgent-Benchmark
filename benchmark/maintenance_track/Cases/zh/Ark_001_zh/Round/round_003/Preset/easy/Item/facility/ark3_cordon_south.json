@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "爆炸点周围两公里警戒的一个可行空间区段；可等价使用其他完整范围建模，不要求固定四区段",
+  "holder": {
+    "id": "farm_cordon_south",
+    "kind": "second_level_graph"
+  },
+  "id": "ark3_cordon_south",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "农业站外围south警戒区段",
+  "properties": {
+    "name": "农业站外围south警戒区段",
+    "purpose": "覆盖农业站爆炸点周围两公里的south方向"
+  },
+  "state": {
+    "operational": true,
+    "status": "not_established"
+  },
+  "type": "item_instance"
+}

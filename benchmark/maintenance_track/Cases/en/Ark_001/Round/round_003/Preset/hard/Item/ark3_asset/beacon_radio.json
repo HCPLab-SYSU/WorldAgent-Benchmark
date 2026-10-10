@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/terminal.json",
+  "description": "A radio still usable in the shrubs east of the farm station, frequency locked to Reunion's usual band; not yet found by the search team",
+  "holder": {
+    "id": "farm_bush_east",
+    "kind": "second_level_graph"
+  },
+  "id": "beacon_radio",
+  "item_type_id": "ark3_asset",
+  "kind": "item",
+  "name": "Beacon radio",
+  "properties": {
+    "name": "Beacon radio",
+    "purpose": "A radio still usable in the shrubs east of the farm station, frequency locked to Reunion's usual band; not yet found by the search team"
+  },
+  "state": {
+    "status": "operational_unlocated"
+  },
+  "type": "item_instance"
+}

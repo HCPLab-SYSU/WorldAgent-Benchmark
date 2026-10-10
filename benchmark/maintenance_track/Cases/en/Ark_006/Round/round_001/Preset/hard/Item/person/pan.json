@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_crew.json",
+  "description": "West operator, independent of Laish",
+  "holder": {
+    "id": "switch",
+    "kind": "second_level_graph"
+  },
+  "id": "pan",
+  "item_type_id": "person",
+  "kind": "item",
+  "name": "Pan",
+  "properties": {
+    "purpose": "West operator, independent of Laish"
+  },
+  "state": {
+    "condition": "uninjured",
+    "seat": null
+  },
+  "type": "item_instance"
+}

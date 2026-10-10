@@ -1,0 +1,20 @@
+{
+  "asset_path": "Assets/objects/Li/tent.json",
+  "description": "first-aid shed staffed by the medical team",
+  "holder": {
+    "id": "camp_tent",
+    "kind": "second_level_graph"
+  },
+  "id": "medical_shed",
+  "item_type_id": "fixture",
+  "kind": "item",
+  "name": "First-Aid Shed",
+  "properties": {
+    "category": "fixture",
+    "name": "medical team and first-aid shed"
+  },
+  "state": {
+    "status": "not on standby"
+  },
+  "type": "item_instance"
+}

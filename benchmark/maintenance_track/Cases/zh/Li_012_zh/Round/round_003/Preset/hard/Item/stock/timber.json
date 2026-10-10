@@ -1,0 +1,20 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "timber",
+  "item_type_id": "stock",
+  "name": "木料十二根",
+  "description": "木料十二根；保持同一身份，记录内容不替代实体变化",
+  "properties": {
+    "name": "木料十二根"
+  },
+  "state": {
+    "quantity": 12,
+    "phase": "raw"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "timber_shop"
+  },
+  "asset_path": "Assets/objects/Li/crate.json"
+}

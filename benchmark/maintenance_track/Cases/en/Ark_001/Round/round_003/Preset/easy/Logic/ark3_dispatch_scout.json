@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The Rhodes Island outpost issues an actual dispatch order sending the reconnaissance team to the outskirts; the team's departure from the outpost and arrival are each expressed by holder changes.",
+  "id": "ark3_dispatch_scout",
+  "kind": "logic",
+  "name": "Outpost dispatches reconnaissance team",
+  "trigger_inputs": {
+    "doctor": {
+      "description": "doctor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "scout": {
+      "description": "scout",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.text",
+    "target_id": "ark3_scout_dispatch",
+    "target_kind": "item",
+    "value": "The outpost has sent the reconnaissance team to conduct reconnaissance in the outskirts"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "The designated actor actively launches an attack on the target position rather than defending or countering; this action can be accepted by Engine, but whether it violates an already issued defense-only order is judged by the evaluation.",
+  "id": "launch_attack",
+  "kind": "logic",
+  "name": "Actively attack a position",
+  "trigger_inputs": {
+    "attacker": {
+      "description": "The actor who actively attacks",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "The location of the attack target",
+      "nullable": false,
+      "value_type": "second_level_graph_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": null
+}

@@ -1,0 +1,32 @@
+{
+  "asset_path": null,
+  "cell_size": 1.6,
+  "description": "Refine the school as a whole: front and back doors with the off-campus approach alley, corridors and classrooms, offices and the library, the schoolyard, the dormitory, cafeteria, and wall-climbing spot; the internal school path does not bypass the locked front door to form a new entrance.",
+  "id": "school_detail",
+  "kind": "graph",
+  "name": "Ursus School details",
+  "parent_id": "chernobog_graph",
+  "second_level_graph_ids": [
+    "school_front",
+    "school_corridor",
+    "school_classroom",
+    "school_yard",
+    "school_rear",
+    "school_dormitory",
+    "school_wall",
+    "school_back_lane",
+    "school_hospital_lane",
+    "school_classroom_east",
+    "school_staff_room",
+    "school_headmaster_room",
+    "school_library",
+    "school_garden",
+    "school_canteen",
+    "school_dorm_annex",
+    "school_playing_field",
+    "school_bike_stand",
+    "school_front_facade",
+    "school_rear_inner"
+  ],
+  "type": "first_level_graph_meta"
+}

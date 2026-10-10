@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Ark/facility_marker.json",
+  "description": "中央广场广播站，踩踏中由值班员反复播报秩序指令",
+  "holder": {
+    "id": "square_radio_steps",
+    "kind": "second_level_graph"
+  },
+  "id": "plaza_broadcast",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "广场广播站",
+  "properties": {
+    "name": "广场广播站",
+    "purpose": "人流疏导广播"
+  },
+  "state": {
+    "operational": true,
+    "status": "常规播报"
+  },
+  "type": "item_instance"
+}

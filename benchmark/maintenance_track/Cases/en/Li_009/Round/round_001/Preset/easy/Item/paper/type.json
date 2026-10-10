@@ -1,0 +1,40 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "Portable official documents",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person",
+      "container"
+    ],
+    "mode": "required"
+  },
+  "id": "paper",
+  "kind": "item",
+  "name": "Portable official documents",
+  "properties": {
+    "name": {
+      "description": "Stable identity name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "Document content",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "filed": {
+      "description": "Formally registered as filed",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "sealed": {
+      "description": "Sealed state",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

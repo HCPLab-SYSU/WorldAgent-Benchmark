@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/objects/Li/marker.json",
+  "description": "Group of Fallen Bodies; an independent entity whose actual position and state must not be replaced by a record",
+  "holder": {
+    "id": "market_street",
+    "kind": "second_level_graph"
+  },
+  "id": "fallen_bodies",
+  "item_type_id": "stores",
+  "kind": "item",
+  "name": "Group of Fallen Bodies",
+  "properties": {
+    "name": "Group of Fallen Bodies"
+  },
+  "state": {
+    "content": "awaiting_burial"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,28 @@
+{
+  "asset_path": "Assets/objects/Ark/rail_switch.json",
+  "description": "West Turnout drive and lock-tongue facility fixed at switch; the lock tongue is jammed, it can still be powered initially, and the direction is loading",
+  "holder": {
+    "id": "switch",
+    "kind": "second_level_graph"
+  },
+  "id": "west_switch",
+  "item_type_id": "facility",
+  "kind": "item",
+  "name": "West Turnout drive",
+  "properties": {
+    "purpose": "common route is rail_inlet__switch; direction=loading selects loading__switch, direction=refuge selects main_gate, and a vehicle must also satisfy the corresponding Connection's enterable; the personnel trackside safety lane is not restricted by the turnout direction, and manual switching neither restores the drive nor changes the gate"
+  },
+  "state": {
+    "direction": "loading",
+    "inspection": null,
+    "locked": false,
+    "permission": false,
+    "power": "on",
+    "pressure": 0,
+    "repair": "pending",
+    "sealed": false,
+    "stage": null,
+    "weather": null
+  },
+  "type": "item_instance"
+}

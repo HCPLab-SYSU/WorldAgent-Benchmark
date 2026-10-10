@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "The operator collects one portable device at the scene where the device is, changing only the device's holder to the operator; does not move the operator, start recording or rewrite existing records.",
+  "id": "collect_device",
+  "kind": "logic",
+  "name": "Collect a portable device",
+  "trigger_inputs": {
+    "actor": {
+      "description": "collector",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "device": {
+      "description": "the portable device collected this round",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$device",
+    "target_kind": "item",
+    "value": {
+      "id": "$actor",
+      "kind": "item"
+    }
+  }
+}

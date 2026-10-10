@@ -1,0 +1,23 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "cloth_rack",
+  "item_type_id": "fixture",
+  "name": "布架",
+  "description": "布架",
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "loom_row"
+  },
+  "asset_path": "Assets/objects/Li/marker.json",
+  "properties": {
+    "name": "布架",
+    "category": "fixture",
+    "capacity": 80,
+    "capacity_unit": "匹"
+  },
+  "state": {
+    "status": "可用",
+    "note": "尚无登记"
+  }
+}

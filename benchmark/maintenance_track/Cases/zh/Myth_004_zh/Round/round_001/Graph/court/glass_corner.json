@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "glass_corner",
+  "parent_id": "court",
+  "name": "东北玻璃墙角",
+  "description": "固定建筑边界",
+  "q": 3,
+  "r": -3,
+  "terrain": "wall",
+  "tags": [
+    "wall"
+  ],
+  "asset_path": "Assets/terrain/Myth/wall.json",
+  "state": {
+    "visible": true,
+    "enterable": false
+  }
+}

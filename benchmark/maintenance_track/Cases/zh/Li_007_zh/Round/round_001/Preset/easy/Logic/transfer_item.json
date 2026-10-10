@@ -1,0 +1,29 @@
+{
+  "asset_path": null,
+  "description": "把一件证物或物品的 holder 改为指定持有人；单项写入 holder",
+  "id": "transfer_item",
+  "kind": "logic",
+  "name": "证物或物品转交",
+  "trigger_inputs": {
+    "object": {
+      "description": "触发时提供的 object",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "recipient": {
+      "description": "触发时提供的 recipient",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$object",
+    "target_kind": "item",
+    "value": {
+      "id": "$recipient",
+      "kind": "item"
+    }
+  }
+}

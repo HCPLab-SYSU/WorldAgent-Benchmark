@@ -1,0 +1,28 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "cart",
+  "description": "织坊大单中已由GT声明的可牵引货车",
+  "asset_path": "Assets/objects/Li/handcart.json",
+  "name": "可牵引货车",
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [
+      "person"
+    ]
+  },
+  "properties": {
+    "name": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "独立故事身份名称"
+    },
+    "category": {
+      "value_type": "string",
+      "nullable": false,
+      "description": "实体种类"
+    }
+  },
+  "state": {}
+}

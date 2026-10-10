@@ -1,0 +1,19 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "electric_room",
+  "parent_id": "service",
+  "name": "配电间",
+  "description": "南侧机房区的夹层供暖设备房间",
+  "q": 3,
+  "r": 2,
+  "terrain": "industrial",
+  "tags": [
+    "machine_room"
+  ],
+  "asset_path": "Assets/terrain/Ark/industrial.json",
+  "state": {
+    "visible": true,
+    "enterable": true
+  }
+}

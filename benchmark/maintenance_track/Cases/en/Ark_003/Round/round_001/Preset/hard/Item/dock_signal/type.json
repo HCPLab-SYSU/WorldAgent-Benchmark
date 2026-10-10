@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Ark/harbor_dock_signal.json",
+  "description": "Fixed facility that records boat-reception preparation and pilot-light state at the hospital floating dock",
+  "holder": {
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": [],
+    "mode": "required"
+  },
+  "id": "dock_signal",
+  "kind": "item",
+  "name": "Dock pilot-signal facility",
+  "properties": {
+    "role": {
+      "description": "The real-world role of the facility",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "guidance_light": {
+      "description": "Whether the floating dock's pilot light is on",
+      "nullable": false,
+      "value_type": "boolean"
+    },
+    "receiving_prepared": {
+      "description": "Whether the hospital has begun preparing to receive the boat",
+      "nullable": false,
+      "value_type": "boolean"
+    }
+  },
+  "type": "item_type"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "item",
+  "type": "item_instance",
+  "id": "seal_cabinet",
+  "item_type_id": "ward",
+  "name": "封存柜",
+  "description": "封存柜；与作者逐轮 GT 所述同一实物",
+  "asset_path": "Assets/objects/Li/chest.json",
+  "properties": {
+    "name": "封存柜"
+  },
+  "state": {
+    "status": "available"
+  },
+  "holder": {
+    "kind": "second_level_graph",
+    "id": "judging_desk"
+  }
+}

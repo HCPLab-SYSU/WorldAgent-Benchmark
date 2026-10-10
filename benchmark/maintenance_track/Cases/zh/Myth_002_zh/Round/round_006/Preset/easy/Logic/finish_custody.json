@@ -1,0 +1,26 @@
+{
+  "kind": "logic",
+  "type": "logic_definition",
+  "id": "finish_custody",
+  "name": "登记保管交接完成",
+  "description": "结束一宗已开始的原物保管登记，仅把该文书的保管状态改为交接完成；不自动转移或制造任何物证。",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "登记者"
+    },
+    "document": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "原有保管登记文书"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$document",
+    "path": "state.custody",
+    "value": "交接完成"
+  }
+}

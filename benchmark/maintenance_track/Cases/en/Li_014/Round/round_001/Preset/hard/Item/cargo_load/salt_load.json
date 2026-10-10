@@ -1,0 +1,21 @@
+{
+  "asset_path": "Assets/objects/Li/supply_sack.json",
+  "description": "Salt Load; the same real identity as described in every Round",
+  "holder": {
+    "id": "camp_court",
+    "kind": "second_level_graph"
+  },
+  "id": "salt_load",
+  "item_type_id": "cargo_load",
+  "kind": "item",
+  "name": "Salt Load",
+  "properties": {
+    "count": 40,
+    "goods": "Salt Load",
+    "name": "Salt Load"
+  },
+  "state": {
+    "status": "unchecked"
+  },
+  "type": "item_instance"
+}

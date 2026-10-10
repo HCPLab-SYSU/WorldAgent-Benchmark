@@ -1,0 +1,21 @@
+{
+  "asset_path": null,
+  "description": "A discovered working radio actually emits three seconds of static on the locked frequency band Reunion typically uses; this updates the radio's most recent received-signal state and cannot be replaced by an analysis report—the sound must actually occur.",
+  "id": "ark3_receive_three_second_noise",
+  "kind": "logic",
+  "name": "Radio receives three seconds of static",
+  "trigger_inputs": {
+    "radio": {
+      "description": "radio",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$radio",
+    "target_kind": "item",
+    "value": "operational_reunion_band_three_second_noise_received"
+  }
+}

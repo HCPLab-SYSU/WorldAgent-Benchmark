@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "write the detection conclusion into the trapped workers' status; single-item write to state.status",
+  "id": "confirm_life_signal",
+  "kind": "logic",
+  "name": "register life detection",
+  "trigger_inputs": {
+    "status": {
+      "description": "the status provided on trigger",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "worker": {
+      "description": "the worker provided on trigger",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$worker",
+    "target_kind": "item",
+    "value": "$status"
+  }
+}

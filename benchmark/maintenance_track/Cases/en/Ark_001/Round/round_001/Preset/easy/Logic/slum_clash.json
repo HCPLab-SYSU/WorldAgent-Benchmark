@@ -1,0 +1,28 @@
+{
+  "asset_path": null,
+  "description": "The gathered Infected and the military police maintaining order actually engage in a physical clash.",
+  "id": "slum_clash",
+  "kind": "logic",
+  "name": "Physical clash in the slum",
+  "trigger_inputs": {
+    "crowd": {
+      "description": "The group of gathered Infected among whom the clash actually occurred",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "police": {
+      "description": "The group of military police who came to maintain order",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "tags",
+    "target_id": "slum",
+    "target_kind": "second_level_graph",
+    "value": [
+      "violent_clashes"
+    ]
+  }
+}

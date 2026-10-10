@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "garden_wall",
+  "parent_id": "willow_manor",
+  "name": "花房边界墙",
+  "description": "花房边界墙的实际空间地块",
+  "q": 3,
+  "r": 3,
+  "terrain": "cliff",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/cliff.json"
+}

@@ -1,0 +1,632 @@
+{
+  "fallback_asset": "Assets/objects/Li/marker.json",
+  "format_version": 1,
+  "rounds": {
+    "round_001": {
+      "roles": {
+        "a_che": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A004",
+          "description": "Ache"
+        },
+        "a_yan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A002",
+          "description": "Ayan"
+        },
+        "camp": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A016",
+          "description": "Camp Gear"
+        },
+        "cave_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Caving Log"
+        },
+        "cave_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Cave Sketch Map"
+        },
+        "clearing_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A015",
+          "description": "Rubble-Clearing Tool"
+        },
+        "crossing_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A009",
+          "description": "Independent Retrievable Crevasse-Crossing Rope"
+        },
+        "entry_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A038",
+          "description": "Cave-Mouth Return Marker"
+        },
+        "equipment_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A027",
+          "description": "Equipment Inventory Book"
+        },
+        "food": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A012",
+          "description": "Party Rations"
+        },
+        "fuel_pack": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A014",
+          "description": "Spare Torch Refuel Pack"
+        },
+        "guide_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A008",
+          "description": "Cave-Mouth Guide Rope"
+        },
+        "main_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A006",
+          "description": "Main Torch"
+        },
+        "piton_a": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A010",
+          "description": "East-Side First Piton"
+        },
+        "piton_b": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "East-Side Second Piton"
+        },
+        "rubbing": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A018",
+          "description": "Carved-Symbol Rubbing Paper"
+        },
+        "spare_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A007",
+          "description": "Spare Torch"
+        },
+        "type_camp_type": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A023",
+          "description": "Foldable Camp Gear"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Fixed Socket, Natural Rock Ring and Permanent Marker"
+        },
+        "type_map_type": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cave Sketch Map"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A003",
+          "description": "Caver"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Caving Record Document"
+        },
+        "type_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A020",
+          "description": "Guide Rope and Independent Crevasse Rope"
+        },
+        "type_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A024",
+          "description": "Real Sample Bottle and Rubbing"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A022",
+          "description": "Carried Independent Supply Batch"
+        },
+        "type_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "Portable Caver's Tool"
+        },
+        "type_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A019",
+          "description": "Refuelable Caver's Torch"
+        },
+        "water": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A013",
+          "description": "Party Water"
+        },
+        "water_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "Pool-Water Sample Bottle"
+        }
+      }
+    },
+    "round_002": {
+      "roles": {
+        "a_che": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A004",
+          "description": "Ache"
+        },
+        "a_yan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A002",
+          "description": "Ayan"
+        },
+        "camp": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A016",
+          "description": "Camp Gear"
+        },
+        "cave_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Caving Log"
+        },
+        "cave_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Cave Sketch Map"
+        },
+        "equipment_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A027",
+          "description": "Equipment Inventory Book"
+        },
+        "food": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A012",
+          "description": "Party Rations"
+        },
+        "fuel_pack": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A014",
+          "description": "Spare Torch Refuel Pack"
+        },
+        "hall_socket": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A044",
+          "description": "Main Hall Torch Socket"
+        },
+        "main_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A006",
+          "description": "Main Torch"
+        },
+        "spare_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A007",
+          "description": "Spare Torch"
+        },
+        "type_camp_type": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A023",
+          "description": "Foldable Camp Gear"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Fixed Socket, Natural Rock Ring and Permanent Marker"
+        },
+        "type_map_type": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cave Sketch Map"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A003",
+          "description": "Caver"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Caving Record Document"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A022",
+          "description": "Carried Independent Supply Batch"
+        },
+        "type_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A019",
+          "description": "Refuelable Caver's Torch"
+        },
+        "water": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A013",
+          "description": "Party Water"
+        }
+      }
+    },
+    "round_003": {
+      "roles": {
+        "a_che": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A004",
+          "description": "Ache"
+        },
+        "a_yan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A002",
+          "description": "Ayan"
+        },
+        "camp": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A016",
+          "description": "Camp Gear"
+        },
+        "cave_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Caving Log"
+        },
+        "cave_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Cave Sketch Map"
+        },
+        "crossing_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A009",
+          "description": "Independent Retrievable Crevasse-Crossing Rope"
+        },
+        "equipment_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A027",
+          "description": "Equipment Inventory Book"
+        },
+        "food": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A012",
+          "description": "Party Rations"
+        },
+        "main_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A006",
+          "description": "Main Torch"
+        },
+        "piton_a": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A010",
+          "description": "East-Side First Piton"
+        },
+        "piton_b": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A011",
+          "description": "East-Side Second Piton"
+        },
+        "spare_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A007",
+          "description": "Spare Torch"
+        },
+        "type_camp_type": {
+          "asset_path": "Assets/objects/Li/tent.json",
+          "availability_id": "A023",
+          "description": "Foldable Camp Gear"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Fixed Socket, Natural Rock Ring and Permanent Marker"
+        },
+        "type_map_type": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cave Sketch Map"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A003",
+          "description": "Caver"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Caving Record Document"
+        },
+        "type_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A020",
+          "description": "Guide Rope and Independent Crevasse Rope"
+        },
+        "type_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A024",
+          "description": "Real Sample Bottle and Rubbing"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A022",
+          "description": "Carried Independent Supply Batch"
+        },
+        "type_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "Portable Caver's Tool"
+        },
+        "type_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A019",
+          "description": "Refuelable Caver's Torch"
+        },
+        "water": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A013",
+          "description": "Party Water"
+        },
+        "water_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A049",
+          "description": "Water Sample Record"
+        },
+        "water_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A017",
+          "description": "Pool-Water Sample Bottle"
+        },
+        "west_ring": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A050",
+          "description": "West-Bank Natural Rock Ring"
+        }
+      }
+    },
+    "round_004": {
+      "roles": {
+        "a_che": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A004",
+          "description": "Ache"
+        },
+        "a_yan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A002",
+          "description": "Ayan"
+        },
+        "cave_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Caving Log"
+        },
+        "cave_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Cave Sketch Map"
+        },
+        "clearing_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A015",
+          "description": "Rubble-Clearing Tool"
+        },
+        "crossing_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A009",
+          "description": "Independent Retrievable Crevasse-Crossing Rope"
+        },
+        "food": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A012",
+          "description": "Party Rations"
+        },
+        "fuel_pack": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A014",
+          "description": "Spare Torch Refuel Pack"
+        },
+        "main_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A006",
+          "description": "Main Torch"
+        },
+        "rubble": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A059",
+          "description": "Vent Blocking Rubble"
+        },
+        "spare_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A007",
+          "description": "Spare Torch"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Fixed Socket, Natural Rock Ring and Permanent Marker"
+        },
+        "type_hazard": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A061",
+          "description": "Rubble or Wind Environment"
+        },
+        "type_map_type": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cave Sketch Map"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A003",
+          "description": "Caver"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Caving Record Document"
+        },
+        "type_rope": {
+          "asset_path": "Assets/objects/Li/rope.json",
+          "availability_id": "A020",
+          "description": "Guide Rope and Independent Crevasse Rope"
+        },
+        "type_stock": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A022",
+          "description": "Carried Independent Supply Batch"
+        },
+        "type_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "Portable Caver's Tool"
+        },
+        "type_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A019",
+          "description": "Refuelable Caver's Torch"
+        },
+        "vent_socket": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A062",
+          "description": "Vent Torch Socket"
+        },
+        "water": {
+          "asset_path": "Assets/objects/Li/supply_sack.json",
+          "availability_id": "A013",
+          "description": "Party Water"
+        },
+        "wind": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A060",
+          "description": "Vent Wind"
+        }
+      }
+    },
+    "round_005": {
+      "roles": {
+        "a_che": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A004",
+          "description": "Ache"
+        },
+        "a_yan": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A002",
+          "description": "Ayan"
+        },
+        "cave_log": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A033",
+          "description": "Caving Log"
+        },
+        "cave_map": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A030",
+          "description": "Cave Sketch Map"
+        },
+        "clearing_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A015",
+          "description": "Rubble-Clearing Tool"
+        },
+        "exit_mark": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A077",
+          "description": "Vent Permanent Marker"
+        },
+        "inscription": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A073",
+          "description": "Deep-Alcove Carved Symbols"
+        },
+        "main_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A006",
+          "description": "Main Torch"
+        },
+        "report": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A078",
+          "description": "Caving Report"
+        },
+        "rubbing": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A018",
+          "description": "Carved-Symbol Rubbing Paper"
+        },
+        "rubbing_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A076",
+          "description": "Rubbing Archive Record"
+        },
+        "rubble": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A059",
+          "description": "Vent Blocking Rubble"
+        },
+        "type_fixture": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A025",
+          "description": "Fixed Socket, Natural Rock Ring and Permanent Marker"
+        },
+        "type_hazard": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A061",
+          "description": "Rubble or Wind Environment"
+        },
+        "type_map_type": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A031",
+          "description": "Cave Sketch Map"
+        },
+        "type_person": {
+          "asset_path": "Assets/objects/Li/traveler.json",
+          "availability_id": "A003",
+          "description": "Caver"
+        },
+        "type_record": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A028",
+          "description": "Caving Record Document"
+        },
+        "type_sample": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A024",
+          "description": "Real Sample Bottle and Rubbing"
+        },
+        "type_tool": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A021",
+          "description": "Portable Caver's Tool"
+        },
+        "type_torch": {
+          "asset_path": "Assets/objects/Li/torch.json",
+          "availability_id": "A019",
+          "description": "Refuelable Caver's Torch"
+        },
+        "type_vestige_type": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A071",
+          "description": "In-Place Relic and Wall Carving"
+        },
+        "vestige": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A070",
+          "description": "Old Caver's Relic"
+        },
+        "wind": {
+          "asset_path": "Assets/objects/Li/marker.json",
+          "availability_id": "A060",
+          "description": "Vent Wind"
+        },
+        "window_book": {
+          "asset_path": "Assets/objects/Li/document.json",
+          "availability_id": "A066",
+          "description": "Wind-Lull Window Record"
+        }
+      }
+    }
+  },
+  "title": "Li_015: Echo Cave"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/interior.json",
+  "description": "The interior of the storeroom where military rations and first-aid kits are kept.",
+  "id": "north_warehouse",
+  "kind": "graph",
+  "name": "Checkpoint Supplies Warehouse",
+  "parent_id": "north_gate_detail",
+  "q": 2,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "storage",
+  "type": "second_level_graph_meta"
+}

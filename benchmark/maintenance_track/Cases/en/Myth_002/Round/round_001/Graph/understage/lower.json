@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Myth/platform.json",
+  "description": "front-lift carrier position and the rear edge of the scenery rack; the independent cart is rear-transferred from here; the front-lift line has a local jog control point",
+  "id": "lower",
+  "kind": "graph",
+  "name": "lower stage",
+  "parent_id": "understage",
+  "q": 0,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "platform",
+  "type": "second_level_graph_meta"
+}

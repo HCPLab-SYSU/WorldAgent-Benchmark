@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Ark/ground.json",
+  "description": "The walking strip under the eaves of the building on the west side of the plaza.",
+  "id": "square_colonnade",
+  "kind": "graph",
+  "name": "Plaza west-side eaves",
+  "parent_id": "square_detail",
+  "q": -1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [
+    "environment"
+  ],
+  "terrain": "ground",
+  "type": "second_level_graph_meta"
+}

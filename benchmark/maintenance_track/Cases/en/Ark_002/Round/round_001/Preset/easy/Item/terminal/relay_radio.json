@@ -1,0 +1,24 @@
+{
+  "asset_path": "Assets/objects/Ark/relay_terminal.json",
+  "description": "communication facility used by Captain Qiao for the medical relay",
+  "holder": {
+    "id": "radio",
+    "kind": "second_level_graph"
+  },
+  "id": "relay_radio",
+  "item_type_id": "terminal",
+  "kind": "item",
+  "name": "Relay Radio",
+  "properties": {
+    "service": "relay communication, weather and traffic arrangements"
+  },
+  "state": {
+    "convoy": false,
+    "plan": "not started",
+    "reply": "not recorded",
+    "summary": "not recorded",
+    "traffic_paused": false,
+    "weather": "not recorded"
+  },
+  "type": "item_instance"
+}

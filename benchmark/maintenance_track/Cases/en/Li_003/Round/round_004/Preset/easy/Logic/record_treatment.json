@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "record only the completed treatment of the corresponding patient, preserving already-registered content",
+  "id": "record_treatment",
+  "kind": "logic",
+  "name": "independently register a patient treatment entry",
+  "trigger_inputs": {
+    "target": {
+      "description": "the direct target of this single state change",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "value": {
+      "description": "the real field content produced by this single action",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.content",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": "$value"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "description": "狙击力量所在楼顶受到炮击后，该力量停止交叉火力，写入沉寂姿态；真实炮击是本次变化的原因。",
+  "id": "r2_silence_sniper",
+  "kind": "logic",
+  "name": "炮击使狙击火力沉寂",
+  "trigger_inputs": {
+    "roof": {
+      "description": "已受到炮击的相应楼顶",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "sniper": {
+      "description": "停止火力的狙击力量",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.posture",
+    "target_id": "$sniper",
+    "target_kind": "item",
+    "value": "silent"
+  },
+  "asset_path": null
+}

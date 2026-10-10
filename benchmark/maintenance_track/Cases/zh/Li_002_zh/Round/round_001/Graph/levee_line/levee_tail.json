@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "levee_tail",
+  "parent_id": "levee_line",
+  "name": "堤尾巡查段",
+  "description": "完整堤线最东巡查段",
+  "q": 6,
+  "r": 0,
+  "terrain": "ground",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": true
+  },
+  "asset_path": "Assets/terrain/Li/ground.json"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "graph",
+  "type": "second_level_graph_meta",
+  "id": "spring_water",
+  "parent_id": "ridge_road",
+  "name": "山溪水体",
+  "description": "山溪水体的实际空间地块",
+  "q": 9,
+  "r": -2,
+  "terrain": "river",
+  "tags": [],
+  "state": {
+    "visible": true,
+    "enterable": false
+  },
+  "asset_path": "Assets/terrain/Li/river.json"
+}

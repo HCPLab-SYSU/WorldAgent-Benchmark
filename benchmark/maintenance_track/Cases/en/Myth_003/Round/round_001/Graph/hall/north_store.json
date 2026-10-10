@@ -1,0 +1,19 @@
+{
+  "asset_path": "Assets/terrain/Myth/laboratory.json",
+  "description": "The workshop of Tang Yi's historical work at the furnace; entry is suspended during the investigation, and the work records are kept by the institution",
+  "id": "north_store",
+  "kind": "graph",
+  "name": "Restoration workshop",
+  "parent_id": "hall",
+  "q": 0,
+  "r": -3,
+  "state": {
+    "enterable": false,
+    "visible": true
+  },
+  "tags": [
+    "closed_workspace"
+  ],
+  "terrain": "laboratory",
+  "type": "second_level_graph_meta"
+}

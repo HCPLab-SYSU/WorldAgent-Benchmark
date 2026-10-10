@@ -1,0 +1,29 @@
+{
+  "asset_path": "Assets/objects/Ark/archive_filter_old.json",
+  "description": "Old filter frame initially installed in the ventilator",
+  "holder": {
+    "id": "ventilator",
+    "kind": "item"
+  },
+  "id": "old_filter_frame",
+  "item_type_id": "record",
+  "kind": "item",
+  "name": "Old Filter Frame",
+  "properties": {
+    "purpose": "Old filter frame initially installed in the ventilator"
+  },
+  "state": {
+    "catalogued": false,
+    "compartment": null,
+    "inspection": null,
+    "notes": [],
+    "public_allowed": false,
+    "received": false,
+    "scanned": false,
+    "sealed": false,
+    "stabilization": "pending",
+    "text": null,
+    "verified": false
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "reallocate_same_material",
+  "name": "同种物料拆分或归并的一次数量写入",
+  "description": "同种物料拆分或归并的一次数量写入；一次触发只写一个目标字段",
+  "kind": "logic",
+  "type": "logic_definition",
+  "asset_path": null,
+  "trigger_inputs": {
+    "actor": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "实际到场执行本次动作的人物或商队"
+    },
+    "stock": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "counterpart": {
+      "value_type": "item_ref",
+      "nullable": false,
+      "description": "本次被操作的实体"
+    },
+    "amount": {
+      "value_type": "integer",
+      "nullable": false,
+      "description": "本次分合后该批次的量；必须与对方池的减增守恒"
+    }
+  },
+  "write": {
+    "target_kind": "item",
+    "target_id": "$stock",
+    "path": "state.amount",
+    "value": "$amount"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "asset_path": null,
+  "description": "deducts only the fuel inventory actually present before the kiln and does not replace the kiln's operating state",
+  "id": "light_kiln",
+  "kind": "logic",
+  "name": "consume the current kiln's fuel",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the character or caravan that actually arrives on site to perform this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "amount": {
+      "description": "amount provided at trigger time",
+      "nullable": false,
+      "value_type": "integer"
+    },
+    "stock": {
+      "description": "stock provided at trigger time",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.amount",
+    "target_id": "$stock",
+    "target_kind": "item",
+    "value": "$amount"
+  }
+}

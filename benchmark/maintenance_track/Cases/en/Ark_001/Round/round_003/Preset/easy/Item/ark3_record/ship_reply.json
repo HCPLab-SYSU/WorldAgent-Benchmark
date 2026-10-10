@@ -1,0 +1,20 @@
+{
+  "asset_path": null,
+  "description": "A record medium for actual observation, judgment, or read/write entry; an unrecorded initial value does not mean the event has not occurred",
+  "holder": {
+    "id": "command_table",
+    "kind": "second_level_graph"
+  },
+  "id": "ship_reply",
+  "item_type_id": "ark3_record",
+  "kind": "item",
+  "name": "Reply from this ship",
+  "properties": {
+    "name": "Reply from this ship",
+    "purpose": "Promise to arrive at the Chernobog outskirts within twelve hours, not an arrival that has already happened"
+  },
+  "state": {
+    "text": "Not yet recorded"
+  },
+  "type": "item_instance"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "item",
+  "type": "item_type",
+  "id": "person",
+  "name": "样本核验人员",
+  "description": "人员独立身份、位置及持续看护状态",
+  "asset_path": "Assets/objects/Myth/witness.json",
+  "properties": {},
+  "state": {
+    "guarding": {
+      "value_type": "boolean",
+      "nullable": false,
+      "description": "持续样本看护是否进行"
+    }
+  },
+  "holder": {
+    "mode": "required",
+    "allow_second_level_graph": true,
+    "allowed_item_type_ids": []
+  }
+}

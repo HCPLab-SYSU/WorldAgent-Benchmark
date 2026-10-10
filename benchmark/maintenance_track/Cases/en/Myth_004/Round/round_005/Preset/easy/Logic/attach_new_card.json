@@ -1,0 +1,34 @@
+{
+  "asset_path": null,
+  "description": "Insert a written new card that is present at the scene into the empty slot of its corresponding box; it changes only the new card's holding relation and does not automatically remove the old card",
+  "id": "attach_new_card",
+  "kind": "logic",
+  "name": "Insert the written new card",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The card inserter",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "box": {
+      "description": "The box with the corresponding empty slot",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "card": {
+      "description": "The new card being inserted",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "holder",
+    "target_id": "$card",
+    "target_kind": "item",
+    "value": {
+      "id": "$box",
+      "kind": "item"
+    }
+  }
+}

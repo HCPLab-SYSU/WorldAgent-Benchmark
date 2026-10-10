@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The actor moistens the substrate of one seedling tray without sowing at the same time.",
+  "id": "moisten_tray",
+  "kind": "logic",
+  "name": "Moisten Tray",
+  "trigger_inputs": {
+    "actor": {
+      "description": "the actual actor",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "target": {
+      "description": "the target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.moist",
+    "target_id": "$target",
+    "target_kind": "item",
+    "value": true
+  }
+}

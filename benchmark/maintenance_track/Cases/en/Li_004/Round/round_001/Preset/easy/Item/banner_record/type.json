@@ -1,0 +1,32 @@
+{
+  "asset_path": "Assets/objects/Li/document.json",
+  "description": "banner_record entity type in the Grey River Ford case",
+  "holder": {
+    "allow_second_level_graph": false,
+    "allowed_item_type_ids": [],
+    "mode": "none"
+  },
+  "id": "banner_record",
+  "kind": "item",
+  "name": "banner_record",
+  "properties": {
+    "category": {
+      "description": "Fixed description field of category",
+      "nullable": false,
+      "value_type": "string"
+    },
+    "name": {
+      "description": "Fixed description field of name",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "state": {
+    "content": {
+      "description": "Current state of content",
+      "nullable": false,
+      "value_type": "string"
+    }
+  },
+  "type": "item_type"
+}

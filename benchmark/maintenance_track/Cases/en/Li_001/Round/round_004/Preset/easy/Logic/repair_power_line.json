@@ -1,0 +1,26 @@
+{
+  "asset_path": null,
+  "description": "The repair team repairs the de-energized damaged line at the power box without closing the main switch",
+  "id": "repair_power_line",
+  "kind": "logic",
+  "name": "Repair damaged line",
+  "trigger_inputs": {
+    "actor": {
+      "description": "The person who actually performs this on-site action",
+      "nullable": false,
+      "value_type": "item_ref"
+    },
+    "line": {
+      "description": "The direct target of this action",
+      "nullable": false,
+      "value_type": "item_ref"
+    }
+  },
+  "type": "logic_definition",
+  "write": {
+    "path": "state.status",
+    "target_id": "$line",
+    "target_kind": "item",
+    "value": "repaired"
+  }
+}

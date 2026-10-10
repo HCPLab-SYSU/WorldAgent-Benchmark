@@ -1,0 +1,17 @@
+{
+  "asset_path": "Assets/terrain/Ark/tower.json",
+  "description": "R1鼓动者高喊、R2攻防与搜获发生的同一水塔下；首次使用前即存在。",
+  "id": "water_tower",
+  "kind": "graph",
+  "name": "旧水塔下",
+  "parent_id": "slum_detail",
+  "q": 1,
+  "r": 0,
+  "state": {
+    "enterable": true,
+    "visible": true
+  },
+  "tags": [],
+  "terrain": "tower_square",
+  "type": "second_level_graph_meta"
+}
