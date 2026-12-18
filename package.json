@@ -1,0 +1,14 @@
+{
+  "name": "worldagent-site",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild model/three.js --bundle --format=iife --global-name=HarborThree --minify --outfile=assets/stage.js",
+    "preview": "python3 -m http.server 3000"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.169.0"
+  }
+}
