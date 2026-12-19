@@ -296,6 +296,11 @@ h1 {
   gap: 0.75vw;
   margin-top: 2.7vw;
 }
+.code-status {
+  margin-top: 0.65em;
+  color: var(--text);
+  font-size: clamp(13px, 0.92vw, 17px);
+}
 .pill {
   height: 3.35em;
   gap: 0.58em;
