@@ -1,0 +1,346 @@
+#method {
+  --method-rule: #d2d9e6;
+  --method-muted: #5c6881;
+  --method-heading: clamp(23px, 2.23vw, 42px);
+  --method-meta: clamp(11px, .89vw, 16px);
+  display: grid;
+  grid-template-columns: 51% 45%;
+  column-gap: 4%;
+  align-items: end;
+  background: var(--paper);
+  color: var(--ink);
+}
+#method > :is(.eyebrow, .switches, .protocol, .audit) {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+#method h2 {
+  margin: 2.2vw 0 0;
+  font-size: clamp(40px, 5.16vw, 99px);
+  line-height: 1.06;
+  letter-spacing: -.035em;
+}
+#method p {
+  color: #4c5971;
+  font-size: clamp(16px, 1.24vw, 23px);
+  line-height: 1.56;
+  letter-spacing: -.012em;
+}
+#method h3,
+#method .switches button {
+  font-size: var(--method-heading);
+  font-weight: 560;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+#method :is(h2,h3,p):lang(zh-CN) {
+  letter-spacing: -.02em;
+  line-height: 1.25;
+}
+#method p:lang(zh-CN) {
+  letter-spacing: .01em;
+  line-height: 1.75;
+}
+#method .switches {
+  display: grid;
+  grid-template-columns: 48% 48%;
+  gap: 4%;
+  margin-top: 4.2vw;
+  border-bottom: 1px solid var(--method-rule);
+}
+#method .switches button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .56em;
+  padding: 1.48vw 0;
+  color: var(--method-muted);
+}
+#method .switches button::before {
+  content: "";
+  width: .55em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid;
+  box-sizing: border-box;
+}
+#method .switches button::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  background: var(--blue);
+  transform: scaleX(0);
+  transition: transform .32s ease;
+}
+#method .switches button[aria-pressed=true]::after {
+  transform: scaleX(1);
+}
+#method .switches button[aria-pressed=true]::before {
+  background: currentColor;
+}
+#method .switches small,
+#method .method-example span {
+  margin-left: auto;
+  font: 500 var(--method-meta)/1.4 var(--mono);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+#method button[aria-pressed=true],
+#method button:focus-visible {
+  color: var(--blue);
+}
+
+/* The connectors sit behind the drawings, joining the edges of each plate. */
+.method-flow {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--method-rule);
+}
+.method-flow::before {
+  position: absolute;
+  content: "";
+  inset: 0 0 auto;
+  width: 100%;
+  aspect-ratio: 4;
+  background: radial-gradient(circle, #acc1f8 0, transparent 1.6px) center / 1.74% 6.96%;
+  mask-image: linear-gradient(transparent, black 29% 74%, transparent);
+}
+.method-flow > svg {
+  position: absolute;
+  width: 8.33%;
+  height: auto;
+  /* Percent heights refer to the flow; size the offset from its width. */
+  top: 0;
+  margin-top: 13.55%;
+  left: 29.17%;
+  color: var(--blue);
+  stroke-width: 1;
+  pointer-events: none;
+}
+.method-flow > svg:last-child {
+  left: 62.5%;
+}
+.method-flow button {
+  position: relative;
+  min-width: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-bottom: 2.1vw;
+}
+.method-flow button > svg {
+  width: 100%;
+  height: auto;
+  transition: transform .32s ease;
+}
+.method-caption {
+  display: flex;
+  align-items: center;
+  gap: .65em;
+  margin-top: 1.7vw;
+  font-size: clamp(16px, 1.55vw, 28px);
+  font-weight: 550;
+  line-height: 1.25;
+  letter-spacing: -.03em;
+}
+.method-caption > :first-child {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.35em;
+  aspect-ratio: 1;
+  border: 1px solid #9cafce;
+  border-radius: 50%;
+  font: 500 .55em var(--mono);
+  letter-spacing: 0;
+  transition: color .2s, background-color .2s;
+}
+.method-flow [aria-pressed=true] .method-caption > :first-child {
+  color: white;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.method-flow [aria-pressed=true]::after {
+  position: absolute;
+  content: "";
+  bottom: -1px;
+  left: 50%;
+  width: 11px;
+  height: 11px;
+  border: 1px solid var(--method-rule);
+  border-width: 1px 0 0 1px;
+  background: var(--paper);
+  transform: translate(-50%, 50%) rotate(45deg);
+}
+.method-detail {
+  display: grid;
+  grid-template-columns: 11% 89%;
+  align-items: start;
+  padding: 2.8vw 0;
+}
+.method-nav {
+  display: flex;
+  gap: .65vw;
+}
+.method-nav button {
+  display: grid;
+  place-items: center;
+  width: clamp(38px, 3.3vw, 58px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #a9bad7;
+}
+.method-nav button:first-child svg {
+  transform: rotate(180deg);
+}
+#method-detail {
+  display: grid;
+  grid-template-columns: 54% 41%;
+  gap: 5%;
+  align-items: start;
+}
+#method-detail h3 {
+  margin-bottom: .55em;
+}
+.method-example {
+  border-left: 1px solid var(--method-rule);
+  padding-left: 2.6vw;
+}
+#method .method-example span {
+  color: var(--blue);
+}
+#method .method-example p {
+  color: var(--ink);
+  margin-top: .62em;
+}
+#method .audit {
+  border-top: 1px solid var(--method-rule);
+  padding-top: 2.8vw;
+  display: grid;
+  grid-template-columns: 32% 66%;
+  gap: 2%;
+}
+@media (hover: hover) {
+  #method button:hover {
+    color: var(--blue);
+  }
+  #method .method-nav button:hover {
+    color: white;
+    background: var(--blue);
+    border-color: var(--blue);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .method-flow :is(.method-pin,.method-slip,.method-boat) {
+    transition:transform .56s cubic-bezier(.2,.75,.25,1);
+  }
+  .method-flow button:is(:hover,:focus-visible) .method-pin {transform:translateY(-6px)}
+  .method-flow button:is(:hover,:focus-visible) .method-slip {transform:translateY(-5px)}
+  .method-flow button:is(:hover,:focus-visible) .method-boat {transform:translate(6px,3px)}
+  .method-flow button:is(:hover,:focus-visible) .method-cores ellipse {
+    animation:read-core .45s ease-in-out;
+  }
+  .method-cores ellipse:nth-child(n+4) {animation-delay:.08s !important}
+  .method-cores ellipse:nth-child(n+7) {animation-delay:.16s !important}
+  .method-flow button:is(:hover,:focus-visible) .route-segment {
+    stroke-dasharray:1;
+    animation:trace-route .75s ease-out;
+  }
+  @keyframes trace-route {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+  @keyframes read-core {50% {fill:#8cabff}}
+}
+@media (max-width: 950px) {
+  .method-detail {
+    grid-template-columns: 100px 1fr;
+  }
+  #method-detail {
+    grid-template-columns: 52% 44%;
+    gap: 4%;
+  }
+}
+@media (max-width: 760px) {
+  #method {
+    grid-template-columns: minmax(0,1fr);
+  }
+  #method h2 {
+    margin: 24px 0 16px;
+    font-size: clamp(36px, 8.6vw, 54px);
+    max-width: 10em;
+    text-wrap: wrap;
+  }
+  #method .switches {
+    margin-top: 32px;
+  }
+  #method .switches button {
+    padding: 14px 0;
+    font-size: clamp(16px, 4.5vw, 22px);
+    display: grid;
+    grid-template-columns: .55em 1fr;
+    text-align: left;
+    gap: .32em .4em;
+  }
+  #method .switches small {
+    grid-column: 2;
+    margin-left: 0;
+  }
+  .method-flow {
+    padding: 10px 0 0;
+  }
+  .method-flow > svg {
+    top: 10px;
+  }
+  .method-flow button {
+    padding-bottom: 20px;
+  }
+  .method-caption {
+    flex-direction: column;
+    font-size: clamp(13px, 3.2vw, 16px);
+    margin-top: 8px;
+    gap: 8px;
+    text-wrap: balance;
+  }
+  .method-caption > :first-child {
+    font-size: 10px;
+  }
+  .method-caption > :last-child {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .method-detail {
+    display: block;
+    position: relative;
+    padding: 28px 0;
+  }
+  .method-nav {
+    position: absolute;
+    top: 24px;
+    right: 0;
+    gap: 8px;
+  }
+  .method-nav button {
+    width: 40px;
+  }
+  #method-detail,
+  #method .audit {
+    display: block;
+  }
+  #method-detail h3 {
+    min-height: 32px;
+    margin-right: 96px;
+  }
+  .method-example {
+    margin-top: 22px;
+    padding-left: 16px;
+  }
+  #method .audit {
+    padding-top: 26px;
+  }
+  #method .audit h3 {
+    margin-bottom: .55em;
+  }
+}
+
