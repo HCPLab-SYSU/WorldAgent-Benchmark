@@ -1,0 +1,23 @@
+{
+  "slug": "05-teacart",
+  "bounds_min": [
+    -0.6483837366104126,
+    0,
+    -0.2574999928474426
+  ],
+  "bounds_max": [
+    0.6483837366104126,
+    1.1019999980926514,
+    0.2574999928474426
+  ],
+  "triangles": 118434,
+  "mesh_primitives": 18,
+  "material_count": 18,
+  "lights": [],
+  "attribution": "Ebony Manor project — original geometry and authored procedural maps; see CREDITS.md",
+  "known_limitations": [
+    "Static prop; wheel and service pieces do not articulate.",
+    "Cut-glass body uses partial transmission on one faceted shell, without alpha blending; amber facets remain readable without it. Windows Godot 4.5.1 headless reported opaque glass with refraction disabled; no sorting dependency. The GLB retains KHR_materials_transmission for supporting viewers. The shipped Godot fallback is faceted amber.",
+    "Baked wood color and linen tangent normal are original procedural maps; no third-party textures."
+  ]
+}

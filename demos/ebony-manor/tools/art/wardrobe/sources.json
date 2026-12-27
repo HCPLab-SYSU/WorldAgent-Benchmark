@@ -1,0 +1,401 @@
+{
+  "rocketbox": "0943055db6ec570bcef9f2c8b41c9e5467c808f9",
+  "roles": {
+    "host": [
+      "candidates/man-in-gray-suit.glb",
+      "rocket/Male_Adult_14/Male_Adult_14_facial.fbx",
+      "rocket/Male_Adult_14/m012_head_color.tga",
+      "rocket/Male_Adult_14/m012_body_color.tga"
+    ],
+    "gardener": [
+      "candidates/gardener-character.glb",
+      "rocket/Male_Adult_20/Male_Adult_20_facial.fbx",
+      "rocket/Male_Adult_20/m027_head_color.tga"
+    ],
+    "hunter": [
+      "candidates/man-in-flat-cap.glb",
+      "rocket/Male_Adult_02/Male_Adult_02_facial.fbx",
+      "rocket/Male_Adult_02/m003_head_color.tga",
+      "rocket/Male_Adult_02/m003_opacity_color.tga"
+    ],
+    "maid": [
+      "candidates/hotel-maid-character.glb",
+      "rocket/Female_Adult_04/Female_Adult_04_facial.fbx",
+      "rocket/Female_Adult_04/f004_head_color.tga",
+      "rocket/Female_Adult_04/f004_opacity_color.tga"
+    ],
+    "nurse": [
+      "candidates/nurse-in-white-uniform.glb",
+      "rocket/Female_Adult_05/Female_Adult_05_facial.fbx",
+      "rocket/Female_Adult_05/f005_head_color.tga",
+      "rocket/Female_Adult_05/f005_opacity_color.tga",
+      "rocket/Female_Adult_05/f005_body_color.tga"
+    ],
+    "old_lady": [
+      "candidates/victorian-lady.glb",
+      "candidates/old-woman-head.glb"
+    ],
+    "doctor": [
+      "candidates/male-doctor-character.glb",
+      "rocket/Business_Male_05/Business_Male_05_facial.fbx",
+      "rocket/Business_Male_05/m016_head_color.tga"
+    ],
+    "cook": [
+      "candidates/female-chef-character.glb",
+      "rocket/Female_Adult_09/Female_Adult_09_facial.fbx",
+      "rocket/Female_Adult_09/f009_head_color.tga",
+      "rocket/Female_Adult_09/f009_opacity_color.tga",
+      "rocket/Female_Adult_09/f009_body_color.tga"
+    ],
+    "writer": [
+      "candidates/professor-character.glb",
+      "rocket/Male_Adult_05/Male_Adult_05_facial.fbx",
+      "rocket/Male_Adult_05/m009_head_color.tga",
+      "rocket/Male_Adult_05/m009_opacity_color.tga",
+      "rocket/Male_Adult_05/m009_body_color.tga"
+    ],
+    "merchant": [
+      "candidates/man-in-business-suit.glb",
+      "rocket/Business_Male_04/Business_Male_04_facial.fbx",
+      "rocket/Business_Male_04/m015_head_color.tga",
+      "rocket/Business_Male_04/m015_body_color.tga"
+    ],
+    "butler": [
+      "candidates/butler-character.glb",
+      "rocket/Male_Adult_03/Male_Adult_03_facial.fbx",
+      "rocket/Male_Adult_03/m004_head_color.tga",
+      "rocket/Male_Adult_03/m004_opacity_color.tga"
+    ],
+    "pianist": [
+      "candidates/woman-in-evening-gown.glb",
+      "rocket/Female_Adult_07/Female_Adult_07_facial.fbx",
+      "rocket/Female_Adult_07/f007_head_color.tga",
+      "rocket/Female_Adult_07/f007_opacity_color.tga"
+    ],
+    "detective": [
+      "candidates/man-in-trench-coat.glb",
+      "rocket/Business_Male_01/Business_Male_01_facial.fbx",
+      "rocket/Business_Male_01/m005_head_color.tga",
+      "rocket/Business_Male_01/m005_opacity_color.tga"
+    ],
+    "host-pass1": [
+      "candidates/old-man-in-suit.glb",
+      "rocket/Male_Adult_14/Male_Adult_14_facial.fbx",
+      "rocket/Male_Adult_14/m012_head_color.tga"
+    ]
+  },
+  "source": {
+    "candidates/man-in-gray-suit.glb": {
+      "src": "https://mint.gg/free-3d-models/man-in-gray-suit",
+      "bytes": 1411620,
+      "sha256": "df31c6f8f529c027789a43e9c9372b185b4692fdac0de16c5f2a03ad82d74c6b",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_14/Male_Adult_14_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Export/Male_Adult_14_facial.fbx",
+      "bytes": 1765696,
+      "sha256": "b6db6c4e264dcdb8735a91158c1d5f9f182d4a2f6a77f904a59e98c6af9d33bc",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_14/m012_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "520e067d7c117af8471f32e6e66dd80b0e87717c1218f0a3759dfd6db504a729",
+      "license": "MIT"
+    },
+    "candidates/gardener-character.glb": {
+      "src": "https://mint.gg/free-3d-models/gardener-character",
+      "bytes": 1481996,
+      "sha256": "de17c89ef9cf000032a42df2b81a691d2aae0e79200cdbee21bff34f9319e654",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_20/Male_Adult_20_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20_facial.fbx",
+      "bytes": 1840944,
+      "sha256": "127a8cf9ed93a530ecb24ebc06a3ed226ec460051d5090f174db2ed4096b9f82",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_20/m027_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "61c117bea375ea983f697c5b1acdf0ebff86ff69e21c956d27d10bc4ecc9be63",
+      "license": "MIT"
+    },
+    "candidates/man-in-flat-cap.glb": {
+      "src": "https://mint.gg/free-3d-models/man-in-flat-cap",
+      "bytes": 2315304,
+      "sha256": "262edf65a77e6ba7435247961cbab06ff6bda73b11d56574b96b38edeeebee12",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_02/Male_Adult_02_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_02/Export/Male_Adult_02_facial.fbx",
+      "bytes": 1981328,
+      "sha256": "0f8dea5317896e16a4490ca76f7273cdaf513cc50eb855d228826ed874a15186",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_02/m003_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "f7d7d06bc9e3bee73bb037a0c55ca2915593fa5ef7b08da3f6a59409ed5cfc8f",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_02/m003_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_02/Textures/m003_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "2c0751e05d78587d3898ce60bbea8b3f23e78150b7e497b7e97fe8c66e91ee1e",
+      "license": "MIT"
+    },
+    "candidates/hotel-maid-character.glb": {
+      "src": "https://mint.gg/free-3d-models/hotel-maid-character",
+      "bytes": 1476008,
+      "sha256": "eaedbe0862e570ddb214e9ac1e8d7af2e91491000a7490c24cc8cfe701e5a014",
+      "license": "CC0-1.0"
+    },
+    "rocket/Female_Adult_04/Female_Adult_04_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Export/Female_Adult_04_facial.fbx",
+      "bytes": 2349152,
+      "sha256": "ce83b428828314ef675d1a64ca17d8c3d2178cc4f8b3e80273483f83f08748fb",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_04/f004_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "61b418a825e85514541f28c5968e9e0a0d1897506f7c7bccd27eef336e1473ef",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_04/f004_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_04/Textures/f004_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "cf9b868f3f2b9f48ee3d764d1b8f611df94167e393f6275c04779963b3ddd506",
+      "license": "MIT"
+    },
+    "candidates/nurse-in-white-uniform.glb": {
+      "src": "https://mint.gg/free-3d-models/nurse-in-white-uniform",
+      "bytes": 1577760,
+      "sha256": "f55b12892fa50899281a0d90c79019fab9b734825eb731d04723a973a8cb26fb",
+      "license": "CC0-1.0"
+    },
+    "rocket/Female_Adult_05/Female_Adult_05_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Export/Female_Adult_05_facial.fbx",
+      "bytes": 2158576,
+      "sha256": "8fdc024d3a1088839712b9ea2510322d3e9b03e2f20b9f9554e4c7cb30f58d16",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_05/f005_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "4e3be559aab4a52d5b55c65447daa8922e633cac049361386a185753d072f1e6",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_05/f005_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "8573246d70931d4a2b0fc330024c2b3df4f450de368b4eedd21bb3276855d456",
+      "license": "MIT"
+    },
+    "candidates/victorian-lady.glb": {
+      "src": "https://mint.gg/free-3d-models/victorian-lady",
+      "bytes": 1735720,
+      "sha256": "611994e223407303a47d204fdce32b78eb4c4609e50ab09f64e202bf25ddf566",
+      "license": "CC0-1.0"
+    },
+    "candidates/old-woman-head.glb": {
+      "src": "https://mint.gg/free-3d-models/old-woman-head",
+      "bytes": 1724748,
+      "sha256": "4941fff2de1b7b56d60c1747535e31153eb124fb7d4667eed922b775d8734462",
+      "license": "CC0-1.0"
+    },
+    "candidates/male-doctor-character.glb": {
+      "src": "https://mint.gg/free-3d-models/male-doctor-character",
+      "bytes": 1493104,
+      "sha256": "4d696c5ef6571b220b6777744ab542f0a202f0fec7d2fd275670ced7ee05aa0c",
+      "license": "CC0-1.0"
+    },
+    "rocket/Business_Male_05/Business_Male_05_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_05/Export/Business_Male_05_facial.fbx",
+      "bytes": 1801712,
+      "sha256": "52b0e9f70fb2954702dae3092b1af51946fb59a4b523b5d265271ff449d21f94",
+      "license": "MIT"
+    },
+    "rocket/Business_Male_05/m016_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_05/Textures/m016_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "fc70452d6916baa122078ffe759a1278b8ae44993b3aa570c250b5d40f0ea666",
+      "license": "MIT"
+    },
+    "candidates/female-chef-character.glb": {
+      "src": "https://mint.gg/free-3d-models/female-chef-character",
+      "bytes": 2028312,
+      "sha256": "17d88a07e3b2a207c39b8a86fa7b44b6becea5038b8b97866a780cf2241b7c33",
+      "license": "CC0-1.0"
+    },
+    "rocket/Female_Adult_09/Female_Adult_09_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_09/Export/Female_Adult_09_facial.fbx",
+      "bytes": 2135024,
+      "sha256": "4378899297e2acde9b331e6e55f83acff70ae5c26c86438231fb83770831f04a",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_09/f009_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "b311e6f30a9b587d62e4fd301354b24ea7f58a6cdf2c39abb73d46d9d40e799a",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_09/f009_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "868688524e4427758e716da5cc9bc3a6c6b35cf640e4fbe81c99618a750babf4",
+      "license": "MIT"
+    },
+    "candidates/professor-character.glb": {
+      "src": "https://mint.gg/free-3d-models/professor-character",
+      "bytes": 2051872,
+      "sha256": "64dac7663e079fec4a7b6d5e9060f8bf9ef0250cc1ac3c7cba3228947959bcf9",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_05/Male_Adult_05_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_05/Export/Male_Adult_05_facial.fbx",
+      "bytes": 1978688,
+      "sha256": "2ae6474a98d477d3c46553cb93ea3d452179afa4756db18c23e8aec97982a161",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_05/m009_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "2ff27ddb9b4b63ec75ab121813890c34be569c26de99687cbf29e84cb814a22e",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_05/m009_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "959801169cfd2274b72d8c7a052d4b83029c5f9a8afddf8d69837361fd411cf2",
+      "license": "MIT"
+    },
+    "candidates/man-in-business-suit.glb": {
+      "src": "https://mint.gg/free-3d-models/man-in-business-suit",
+      "bytes": 1198004,
+      "sha256": "583e1cce2b84793c4b713eff68eb28dd16eae0b49a8d09f6e3e2d626a15b235b",
+      "license": "CC0-1.0"
+    },
+    "rocket/Business_Male_04/Business_Male_04_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_04/Export/Business_Male_04_facial.fbx",
+      "bytes": 1804720,
+      "sha256": "af940f866c1bc087c816999fd68941b9b370ed36084bf54b80a0ff3985c47e70",
+      "license": "MIT"
+    },
+    "rocket/Business_Male_04/m015_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "45c56d522276b146a824d76aaa7167d96f8b6a2849e0682246f4b161464e6e9c",
+      "license": "MIT"
+    },
+    "candidates/butler-character.glb": {
+      "src": "https://mint.gg/free-3d-models/butler-character",
+      "bytes": 1274840,
+      "sha256": "0b1e2f12046493a693d5b2d1f38ef7b7c0c489b657f6804358b71cc112c45e17",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_03/Male_Adult_03_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03_facial.fbx",
+      "bytes": 1907328,
+      "sha256": "88aedb2f47ce68dab7ddaf1f53f6357290dc4edb69fc26e3d5fa27d18ee0785a",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_03/m004_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "96130ef4c94702d8ee6004ce7d1c48f4b5fb6383ad70410f7316ff4031b031e4",
+      "license": "MIT"
+    },
+    "rocket/Male_Adult_03/m004_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_opacity_color.tga",
+      "bytes": 8388652,
+      "sha256": "7b7255ae4042577edbf3dff253b2a32231db6fe281cd8781306d9e26fcf9d03a",
+      "license": "MIT"
+    },
+    "candidates/woman-in-evening-gown.glb": {
+      "src": "https://mint.gg/free-3d-models/woman-in-evening-gown",
+      "bytes": 1380340,
+      "sha256": "62a99e58273da3664ca228da175556fd965f926e047b05f7810e044ac042cae7",
+      "license": "CC0-1.0"
+    },
+    "rocket/Female_Adult_07/Female_Adult_07_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Export/Female_Adult_07_facial.fbx",
+      "bytes": 2136864,
+      "sha256": "88b359300657ea0efdbb34de7ab804db8b43c58b2dc143c62ed2615e75936fbc",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_07/f007_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "65e399a091d27b2e66f202ba3628c270f513f80a1ea5776771f5e9239ddeed15",
+      "license": "MIT"
+    },
+    "rocket/Female_Adult_07/f007_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_opacity_color.tga",
+      "bytes": 16777260,
+      "sha256": "c7c59dfb5f79160ac7cb88091b7c3e9148f9868008915f35ebfe29dc34e917c1",
+      "license": "MIT"
+    },
+    "candidates/man-in-trench-coat.glb": {
+      "src": "https://mint.gg/free-3d-models/man-in-trench-coat",
+      "bytes": 1373340,
+      "sha256": "fe457aea6f77fa8212437aee049f75045119340c68c172f61fb9dbab1b7f5618",
+      "license": "CC0-1.0"
+    },
+    "rocket/Business_Male_01/Business_Male_01_facial.fbx": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_01/Export/Business_Male_01_facial.fbx",
+      "bytes": 1942752,
+      "sha256": "b67ec2bf6ed22c8b9401ce4f528de1b87632514db6d90225f54be2f78d712a0c",
+      "license": "MIT"
+    },
+    "rocket/Business_Male_01/m005_head_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_01/Textures/m005_head_color.tga",
+      "bytes": 12582956,
+      "sha256": "a0f95b2f4b17b92c6c0bd21c2a76ae7e2b561f6623c33ef3e83c35dba75d210a",
+      "license": "MIT"
+    },
+    "rocket/Business_Male_01/m005_opacity_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_01/Textures/m005_opacity_color.tga",
+      "bytes": 4194348,
+      "sha256": "7793ea45a31c2153cf1ef7319ce67c60fd6c84d59767ceb3e9f7f88160a720d9",
+      "license": "MIT"
+    },
+    "candidates/old-man-in-suit.glb": {
+      "src": "https://mint.gg/free-3d-models/old-man-in-suit",
+      "bytes": 1383112,
+      "sha256": "0061684814ff1ef9df75b3a4bd0cf8bcd84d0ffc69c2c81ded579a661223e1ed",
+      "license": "CC0-1.0"
+    },
+    "rocket/Male_Adult_14/m012_body_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_14/Textures/m012_body_color.tga",
+      "license": "MIT",
+      "bytes": 12582956,
+      "sha256": "04b656f0f0119ca6b5a4aa00fdccc19918fd18976a446f2f192753a4e73f0147"
+    },
+    "rocket/Male_Adult_05/m009_body_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_color.tga",
+      "license": "MIT",
+      "bytes": 12582956,
+      "sha256": "cf5704a0c083d57dab9b7cfdb797d8440fffd0128c7b560b8daad15c5dbcaad7"
+    },
+    "rocket/Business_Male_04/m015_body_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_color.tga",
+      "license": "MIT",
+      "bytes": 12582956,
+      "sha256": "cb5e2a26dbd67f2ebe4cae00c204d5740f17c3eeec3dd1376568df9f26f49ba6"
+    },
+    "rocket/Female_Adult_09/f009_body_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_09/Textures/f009_body_color.tga",
+      "license": "MIT",
+      "bytes": 12582956,
+      "sha256": "7e2a7688798489cb2a124947c581c1f5c0cd62b36303d5cee1d9b0baf320724b"
+    },
+    "rocket/Female_Adult_05/f005_body_color.tga": {
+      "src": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_color.tga",
+      "license": "MIT",
+      "bytes": 12582956,
+      "sha256": "e15c1c5c0a7fca62be865c426c69ecad703da904d2456d040bbba73cedae8e81"
+    }
+  }
+}

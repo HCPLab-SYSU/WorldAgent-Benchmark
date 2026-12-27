@@ -1,0 +1,78 @@
+/* The two illustrated entrances double as a cover selector. */
+.winter {
+  position:absolute; inset:-12px; opacity:0;
+  background:#0a2033;
+  transform:translate(var(--pan-x,0),var(--pan-y,0));
+  transition:opacity .6s,transform 1.35s var(--ease);
+}
+.hero:has(.estate:focus-visible) .winter {opacity:1}
+@media (hover:hover) {
+  .hero:has(.estate:hover) .winter {opacity:1}
+}
+.hero .intro {padding-block:0}
+.hero .destinations {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  width:min(100%,36vw,600px);min-width:min(440px,100%);
+  margin-top:clamp(24px,3.7vh,44px);gap:13px;
+}
+.destinations a {
+  isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:center;
+  border:1px solid #f6d9a5a1;border-radius:2px;overflow:hidden;
+  min-height:clamp(84px,6.7vw,107px);padding:12px clamp(14px,1.2vw,24px);
+  color:#fff4df;background:#102339;box-shadow:0 5px 24px #07142135;
+}
+.destinations a::before,.destinations a::after {
+  content:"";position:absolute;inset:0;z-index:-1;transition:scale .65s var(--ease);
+}
+.destinations .port::before {background:url("./media/harbor-3.webp") 60% 52% / cover}
+.destinations .estate::before {background:url("./media/manor-dusk.jpg") 79% 55% / cover}
+.destinations a::after {
+  background:linear-gradient(90deg,#061a2be3,#0d1c30a6 46%,#13243714),linear-gradient(0deg,#09152b95,transparent);
+  outline:1px solid #ffe3ab26;outline-offset:-5px;
+}
+.destinations a:is(:hover,:focus-visible) {border-color:#ffdc8b;color:#ffde9f;transform:translateY(-3px)}
+.destinations a:is(:hover,:focus-visible)::before {scale:1.1}
+.destinations small {color:#ffda9c;font:500 clamp(11px,.76vw,14px) DM,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.destinations strong {font:500 clamp(21px,1.7vw,32px)/1.1 var(--serif);margin-top:7px;letter-spacing:-.015em}
+.destinations strong:lang(zh-CN) {letter-spacing:.09em;font-weight:600}
+.destinations svg {position:absolute;right:8%;bottom:24%;width:17px;height:17px;color:#ffdc9d}
+.destinations .port svg {width:13px}
+.resources,.resources a,.sample {display:flex;align-items:center}
+.resources {gap:1.75em;margin-top:clamp(14px,2vh,24px);font-size:clamp(14px,1.03vw,18px)}
+.resources a,.sample {gap:.53em;padding:5px 0}
+.resources a:hover,.sample:hover {color:#f9d080}
+.resources svg,.sample svg {width:1.2em}
+.illustration {display:block;color:var(--text);font-size:.89em;margin-top:1.1em}
+.case-foot {flex-wrap:wrap}
+.case-foot a:last-child {color:#983f29}
+#results .result-notes {flex-wrap:wrap;row-gap:.8em}
+#results .result-notes p:nth-child(2) {order:3;flex-basis:100%;border-top:1px solid var(--rule);padding-top:.8em}
+@media (min-width:981px) and (max-width:1190px) {#menu {gap:1.4vw;font-size:13px;left:51.5%}}
+@media (min-width:851px) and (max-height:780px) {
+  .hero .intro h1 {width:min(36vw,64vh)}
+  .hero .subtitle,.hero .thesis {margin-top:15px}
+  .hero .kicker {margin-bottom:15px}
+  .hero .destinations {margin-top:21px}
+  .destinations a {min-height:79px}
+  .resources {margin-top:10px}
+}
+@media (max-width:980px) {
+  #menu {max-height:calc(100dvh - 68px);overflow:auto}
+  #menu a {padding:.52em 0}
+}
+@media (max-width:850px) {
+  .hero {height:auto;min-height:max(100svh,660px)}
+  .hero .destinations {max-width:500px;width:100%;gap:10px}
+  .destinations a {min-height:85px;padding:14px 12px}
+  .destinations small {font-size:10px;letter-spacing:.04em}
+  .destinations strong {font-size:clamp(17px,4.7vw,23px)}
+  .destinations svg {right:10px;width:12px}
+  .destinations .port svg {width:10px}
+}
+@media (max-width:420px) {
+  .destinations svg {display:none}
+}
+@media (max-width:365px) {
+  .destinations small {font-size:9px}
+  .destinations a {padding-inline:9px}
+}

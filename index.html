@@ -7,20 +7,50 @@
     <title>WorldAgent: Toward Executable and Event-Driven Interactive Worlds</title>
     <meta
       name="description"
-      content="Explore WorldAgent through the two gates of Mist Harbor. Discover how Reconstruction and Deduction test whether models can write and execute the rules of an interactive world."
+      content="Explore the WorldAgent benchmark through Mist Harbor and Ebony Manor. Cross the locks in 3D, follow the evidence in a snowbound house and see how models handle events beyond the camera."
     />
     <link rel="icon" href="./assets/mark.svg" />
+    <link rel="canonical" href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WorldAgent" />
+    <meta property="og:title" content="WorldAgent · World Model Benchmark" />
+    <meta property="og:description" content="Can an agent keep a world running? Explore the benchmark and two interactive examples, Mist Harbor and Ebony Manor." />
+    <meta property="og:url" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/" />
+    <meta property="og:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/worldagent.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WorldAgent overlooking a harbor at dusk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/worldagent.jpg" />
     <link rel="preload" as="image" href="./assets/harbor-wash.webp" />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./style.css?v=2" />
     <link rel="stylesheet" href="./atlas.css?v=credits3" />
     <link rel="stylesheet" href="./method.css" />
-    <link rel="stylesheet" href="./results.css" />
-    <script defer src="./assets/stage.js"></script>
-    <script defer src="./model/stage.js"></script>
+    <link rel="stylesheet" href="./results.css?v=5" />
+    <script defer src="./assets/stage.js?v=orb1"></script>
+    <script defer src="./model/stage.js?v=orb1"></script>
     <script defer src="./method.js"></script>
-    <script defer src="./results.js"></script>
-    <script defer src="./world.js?v=credits3"></script>
-    <link rel="stylesheet" href="./harbor.css" />
+    <script defer src="./results.js?v=8"></script>
+    <script defer src="./world.js?v=3"></script>
+    <link rel="stylesheet" href="./harbor.css?v=2" />
+    <link rel="stylesheet" href="./cases/cover.css?v=dusk4" />
+    <link rel="stylesheet" href="./type.css?v=serif" />
+    <link rel="stylesheet" href="./cases/manor.css?v=hall" />
+    <script defer src="./cases/manor.js?v=hall3"></script>
+    <link rel="stylesheet" href="./cases/entrance.css">
+  <script defer src="./cases/entrance.js"></script>
+  <link rel="stylesheet" href="./cases/horology.css">
+  <script defer src="./cases/horology.js"></script>
+  <link rel="stylesheet" href="./cases/ebony-manor/winter.css">
+  <script defer src="./cases/ebony-manor/winter.js"></script>
+  <link rel="stylesheet" href="./cases/ebony-manor/orbit.css">
+  <script defer src="./cases/ebony-manor/orbit.js"></script>
+    <link rel="stylesheet" href="./cases/passage.css">
+    <script defer src="./cases/passage.js"></script>
+    <link rel="stylesheet" href="./cases/folio.css?v=dusk4">
+    <script defer src="./cases/folio.js?v=dusk4"></script>
+    <link rel="stylesheet" href="./cases/publication.css">
+    <script defer src="./cases/publication.js?v=2"></script>
   </head>
   <body>
     <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -67,14 +97,12 @@
         <a href="#overview" data-zh="概览" aria-current="location">Overview</a>
         <a href="#abstract" data-zh="摘要">Abstract</a>
         <a href="#harbor" data-zh="雾港">Mist Harbor</a>
+        <a href="#manor" data-zh="乌木庄园">Ebony Manor</a>
         <a href="#method" data-zh="研究方法">Method</a>
         <a href="#results" data-zh="实验结果">Results</a>
         <a href="#authors" data-zh="作者">Authors</a>
       </nav>
       <div class="tools">
-        <button id="audio" aria-label="Harbor sound" aria-pressed="false">
-          <i></i><i></i><i></i><i></i><i></i>
-        </button>
         <div class="lang">
           <button lang="en" aria-pressed="true">EN</button><span>/</span
           ><button lang="zh-CN" aria-pressed="false">中文</button>
@@ -103,6 +131,7 @@
         </div>
         <section id="overview" class="hero">
           <div class="panorama" aria-hidden="true">
+            <div class="winter"></div>
             <svg class="gulls" viewBox="0 0 240 90">
               <path d="M15 46q12 -1 19 6 5-9 19-12-12 5-18 16-7-7-20-10M87 18q12 0 17 6 5-9 21-10-14 4-20 14-6-6-18-10M132 54q7-2 12 2 3-6 13-8-9 4-12 11-5-4-13-5M196 31q6-1 10 2 4-5 11-5-8 3-10 8-5-4-11-5"/>
             </svg>
@@ -116,24 +145,20 @@
             <p class="thesis" data-zh="模型能否写出一个世界的运行规则，追踪每个事件的后果，哪怕它们发生在镜头之外？">
               Can AI models write the rules of a world and trace the consequences of every event, even beyond the camera’s view?
             </p>
-            <div class="actions">
-              <a
-                class="pill main"
-                href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demo/#harbor"
-                data-demo
-                target="_blank"
-                rel="noopener"
-                ><svg><use href="#play" /></svg><span data-zh="在线演示">Live Demo</span></a
-              >
-              <a class="pill" href="https://arxiv.org/abs/2609.32692" target="_blank" rel="noopener"
-                ><svg><use href="#doc" /></svg><span data-zh="预印本">Preprint</span
-                ><svg class="out"><use href="#out" /></svg
-              ></a>
-              <a class="pill" href="https://github.com/HCPLab-SYSU/WorldAgent-Benchmark" target="_blank" rel="noopener"
-                ><svg><use href="#github" /></svg><span data-zh="代码">Code</span
-              ></a>
+            <div class="actions destinations">
+              <a href="./cases/mist-harbor/" data-demo class="port">
+                <small data-zh="案例 01　·　海上救援">Case 01　·　Rescue</small>
+                <strong data-zh="雾港">Mist Harbor</strong><svg><use href="#arrow"/></svg>
+              </a>
+              <a href="./cases/ebony-manor/" data-demo class="estate">
+                <small data-zh="案例 02　·　雪夜调查">Case 02　·　Mystery</small>
+                <strong data-zh="乌木庄园">Ebony Manor</strong><svg><use href="#arrow"/></svg>
+              </a>
             </div>
-            <p class="code-status" data-zh="新版本代码仍在整理中。">The new version of the code is still being organized.</p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2609.32692v2" target="_blank" rel="noopener"><svg><use href="#doc"/></svg><span data-zh="论文预印本">Preprint</span></a>
+              <a href="https://github.com/HCPLab-SYSU/WorldAgent-Benchmark" target="_blank" rel="noopener"><svg><use href="#github"/></svg><span data-zh="公开代码">Public code</span></a>
+            </div>
           </div>
           <div class="soundings" aria-hidden="true"></div>
           <button class="chart-key" aria-haspopup="dialog">
@@ -220,15 +245,15 @@
           <div class="eyebrow"><i>01</i><span data-zh="摘要">Abstract</span></div>
           <h2><span data-zh="在镜头之外，">Beyond the frame,</span>
             <em data-zh="世界仍在运转。">the world keeps moving.</em></h2>
-          <p data-zh="救援船顺利过闸。镜头外，电台漏记了一条到港消息，医院因此没做好接收准备。WorldAgent 将世界状态的模拟与画面渲染、玩家操作分开，检验模型能否让不同地点、不同时间发生的事在因果上保持一致。">A rescue boat clears the lock. Out of sight, a missed radio message leaves the hospital unprepared. WorldAgent separates simulation from rendering and player input to test whether models can keep events like these consistent across time and space.</p>
-          <p><span data-zh="在">In </span><a href="#method" data-task="0" data-zh="重建">Reconstruction</a><span data-zh="中，模型把故事写成可执行的规则。在">, models turn stories into executable rules. In </span><a href="#method" data-task="1" data-zh="推演">Deduction</a><span data-zh="中，模型按给定规则推演每一次变化。程序逐项核对事件记录后发现，模型往往能判断单个事件，却难以追踪整条因果链。">, they apply given rules to trace each change. Programmatic checks of the event logs reveal a gap. Models often get individual events right but struggle to follow an entire causal chain.</span></p>
+          <p data-zh="救援艇驶过了船闸。镜头外，电台漏记了一条消息，医院还在等通知。如果画面完全一样，模型能察觉两次航行的后果有何不同吗？">A rescue boat clears the lock. Off camera, a radio operator misses a message. The hospital is still waiting for word. Can a model tell the two outcomes apart if the voyage looks exactly the same?</p>
+          <p><span data-zh="WorldAgent 把世界状态与画面渲染、玩家操作分开。在">WorldAgent separates simulation from rendering and player input. In </span><a href="#method" data-task="0" data-zh="重建">Reconstruction</a><span data-zh="中，模型把故事写成可执行的规则。在">, models turn a story into executable rules. In </span><a href="#method" data-task="1" data-zh="推演">Deduction</a><span data-zh="中，模型根据规则推演每一次变化。核对事件记录可以看出，模型常常能答对单个事件，却跟不上整条因果链。">, they use the rules to predict what changes. We check the event logs. Models often get individual events right but lose track of the causal chain.</span></p>
           <a class="crossing" href="#harbor"><span data-zh="试着驾驶救援船过闸">Try the crossing</span><svg><use href="#arrow"/></svg></a>
         </section>
         <section id="harbor" class="chapter">
           <div class="eyebrow">
             <i>02</i><span data-zh="雾港 · 重建案例 Ark 003">Mist Harbor · Ark 003</span>
           </div>
-          <h2 data-zh="船过了闸，医院就准备好了吗？">The boat gets through. Is the hospital ready?</h2>
+          <h2><span data-zh="船过了闸，">The boat gets through.</span> <em data-zh="医院就准备好了吗？">Is the hospital ready?</em></h2>
           <p
             data-zh="镜头里，救援船带着药箱驶出船闸。镜头外，电台还要记录到港消息，医院才会准备接收。沿着事件链走一遍，再试试改变其中一步。"
           >
@@ -252,15 +277,124 @@
             </div>
           </div>
           <div class="case-foot">
-            <small data-zh="据图 1 和附录 E.6 简化演示">Illustration from Fig. 1 &amp; Appendix E.6</small
-            ><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demo/#harbor" data-demo target="_blank" rel="noopener"
-              ><span data-zh="完整演示">Full demo</span><svg><use href="#out" /></svg
-            ></a>
+            <a href="./cases/mist-harbor/" data-demo><span data-zh="雾港案例与章节">Case &amp; chapters</span><svg><use href="#arrow"/></svg></a>
+            <a href="./demos/mist-harbor/" data-demo><svg><use href="#play"/></svg><span data-zh="进入完整演示">Launch 3D demo</span></a>
           </div>
+          <small class="illustration" data-zh="上方交互据图 1 和附录 E.6 简化，完整演示按四章故事回放。">A simplified example from Fig. 1 and Appendix E.6. The full replay follows four chapters.</small>
         </section>
       </div>
+      <div class="em-passage">
+      <section id="manor" aria-labelledby="manor-title" data-scene="estate" data-act="0">
+        <div class="em-header">
+          <div class="eyebrow"><i>03</i><span data-zh="乌木庄园 · 九点钟声">Ebony Manor · The Nine O’Clock Bell</span></div>
+          <h2 id="manor-title"><span>Did the light come on</span> <span>before five?</span></h2>
+          <p id="em-intro">The pianist wrote two times on the back of her sheet music. She took both from the clock in the hall.</p>
+        </div>
+        <figure class="em-figure">
+          <div class="em-stage">
+            <svg class="em-dial" aria-hidden="true" viewBox="-300 -300 600 600">
+              <circle r="291"/><circle r="286"/><circle r="265"/><circle r="243"/>
+              <g id="em-ticks"></g>
+              <path d="M0 -330V330M-330 0H330" stroke-dasharray="1 7"/>
+            </svg>
+            <div class="em-estate">
+              <img src="./cases/media/estate.webp" alt="" width="2400" height="1424" loading="lazy" />
+              <img class="em-cast" src="./cases/media/estate-drawing.webp" alt="" width="2400" height="1424" loading="lazy">
+              <div class="em-flakes" aria-hidden="true"></div>
+              <button type="button" id="em-door" data-view="hall">
+                <span data-zh="进入大厅">Enter the hall</span><svg><use href="#arrow"/></svg>
+              </button>
+            </div>
+            <div class="em-interior" hidden>
+              <div class="em-window">
+                <img class="em-photo" alt="" />
+                <canvas id="em-canvas" tabindex="-1"></canvas>
+              </div>
+              <div class="em-pins">
+                <button data-view="clock" style="--x:40%;--y:27%"><span data-zh="座钟">Clock</span></button>
+                <button data-view="phone" style="--x:56.5%;--y:45%"><span data-zh="接线灯">Lamp</span></button>
+                <button data-view="coat" style="--x:79.6%;--y:45%"><span data-zh="衣帽架">Coat stand</span></button>
+              </div>
+              <button id="em-wide" data-view="hall" hidden>
+                <svg viewBox="0 0 24 24"><path d="M3 8V3H8M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg>
+                <span data-zh="返回全景">Full view</span>
+              </button>
+            </div>
+          </div>
+          <figcaption>
+            <div><i id="em-plate">I</i><strong id="em-location"></strong></div>
+            <button type="button" class="em-compare" hidden><svg viewBox="0 0 24 24"><path d="M11 2v20M7 5H2v14h5m8 0h7V5h-7M15 9l4-4m-4 9 7-7m-7 12 7-7"/></svg><span data-zh="对比灰模">Compare</span></button>
+            <button type="button" id="em-toggle" data-view="hall"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg><span></span></button>
+            <span id="em-hint" hidden><svg viewBox="0 0 24 24"><path d="M9 19 4 16l4-4M4 16c9 4 18 0 18-4s-6-6-11-6-9 3-9 5"/></svg><span data-zh="拖动旋转">Drag to rotate</span></span>
+          </figcaption>
+        </figure>
+        <div class="em-book">
+          <div class="em-index">
+            <span id="em-number"></span>
+            <span id="em-progress" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <button type="button" id="em-reset"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg><span data-zh="重置">Reset</span></button>
+          </div>
+          <div class="em-notes" aria-live="polite" aria-atomic="true">
+            <div id="em-sheet">
+              <button data-view="phone" class="em-entry">
+                <svg viewBox="0 0 32 32"><path d="M6 26h20v3H6zM9 23V14a7 7 0 0 1 14 0v9zm3 0h8M13 19v-5a3 3 0 0 1 6 0M16 1v2M5 5l2 2M27 5l-2 2M2 15h3m22 0h3"/></svg>
+                <time>17:02</time><span data-zh="接线台上的灯亮了">The switchboard lights up</span><svg><use href="#arrow"/></svg>
+              </button>
+              <button data-view="coat" class="em-entry">
+                <svg viewBox="0 0 32 32"><path d="m13 3-8 5-3 16 4 1 4-12-2 15h16l-2-15 4 12 4-1-3-16-8-5M13 3h6l-3 13v12M13 3l3 13m-6-9 6 9 6-9M12 21h1m6 0h1"/></svg>
+                <time>17:09</time><span data-zh="医生取走了大衣">The doctor takes the coat</span><svg><use href="#arrow"/></svg>
+              </button>
+              <button class="em-action" type="button" id="em-begin"><span data-zh="翻开校时簿">Open the clock log</span><svg><use href="#arrow"/></svg></button>
+            </div>
+            <div id="em-log" hidden>
+              <div class="em-ledger">
+                <div><span data-zh="广播报时">Radio signal</span><time>16:30</time><time>17:30</time></div>
+                <div><span data-zh="大厅钟面">Hall clock</span><time>16:37</time><time>17:37</time></div>
+              </div>
+              <p data-zh="把大厅钟的读数换成实际时间，该怎么调？">How should you correct the hall clock readings?</p>
+              <div class="em-options">
+                <button data-adjust="7" data-zh="加 7 分">+7 min</button>
+                <button data-adjust="-7" data-zh="减 7 分">−7 min</button>
+                <button data-adjust="0" data-zh="不变">No change</button>
+                <button data-adjust="-2" data-zh="减 2 分">−2 min</button>
+              </div>
+            </div>
+            <div id="em-question" hidden>
+              <div class="em-ledger">
+                <div><span data-zh="大厅钟面">Hall clock</span><time>17:02</time><time>17:09</time></div>
+                <div><span data-zh="乐谱背面">Pencil notes</span><span data-zh="灯亮">Lamp lit</span><span data-zh="取衣">Coat taken</span></div>
+              </div>
+              <p data-zh="当电台报时五点整，哪件事已经发生了？">Which events had happened by five on the radio?</p>
+              <div class="em-options">
+                <button data-guess="0" data-zh="都没发生">Neither</button>
+                <button data-guess="1" data-zh="只有灯亮过">Only the light</button>
+                <button data-guess="2" data-zh="两件都发生了">Both</button>
+              </div>
+            </div>
+            <div id="em-replay" hidden>
+              <div class="em-times">
+                <label for="em-slider"><span data-zh="实际时间">True time</span><b id="em-actual"></b></label>
+                <span><span data-zh="大厅钟面">Hall clock</span><b id="em-reading"></b></span>
+              </div>
+              <div class="em-line">
+                <input type="range" id="em-slider" min="1013" max="1024" step="1" value="1020" />
+                <button data-at="1015" style="left:18.18%"><span>16:55</span><span data-zh="灯亮">Light</span></button>
+                <button data-at="1022" style="left:81.82%"><span>17:02</span><span data-zh="取衣">Coat</span></button>
+              </div>
+              <div class="em-playbar"><button id="em-play" class="em-action"><svg><use href="#play"/></svg><span></span></button><span id="em-event"></span></div>
+            </div>
+            <p id="em-feedback" hidden></p>
+          </div>
+          <div class="em-links">
+            <a href="./cases/ebony-manor/" data-demo class="em-case-link"><span data-zh="打开乌木庄园案卷">Open the case file</span><svg><use href="#arrow"/></svg></a>
+            <a href="./cases/ebony-manor/#download" data-demo><span data-zh="Windows 版">Windows edition</span><svg><use href="#out"/></svg></a>
+          </div>
+          <small data-zh="改编自侦探篇《九点钟声》第一章，场景为交互示意。">Interactive illustration adapted from Chapter I of the detective campaign.</small>
+        </div>
+      </section>
+      </div>
       <section class="chapter" id="method">
-        <div class="eyebrow"><i>03</i><span data-zh="研究方法">Method</span></div>
+        <div class="eyebrow"><i>04</i><span data-zh="研究方法">Method</span></div>
           <h2 data-zh="谁来决定世界的下一步？">Who decides what happens next?</h2>
         <p
           class="lead"
@@ -305,18 +439,9 @@
       <section class="chapter" id="results">
         <div class="wrap">
           <div class="eyebrow">
-            <b>04</b><span data-zh="实验结果">Benchmark results</span>
+            <b>05</b><span data-zh="实验结果">Benchmark results</span>
           </div>
-          <div class="split">
-            <h2 data-zh="单个事件正确，整条链就成立吗？">Can models connect the events?</h2>
-            <p
-              data-zh="在统一的 DSH 框架下，八个模型的重建完成率均低于 40%。在推演中，GPT-6.1-sol 的基础项得分高达 98.80%，但当多项证据必须同时成立时，得分降至 48.78%。"
-            >
-              All eight models score below 40% on Reconstruction completion under the shared DSH harness. In
-              Deduction, GPT-6.1-sol scores 98.80% on basic checks but drops to 48.78% when multiple pieces of
-              evidence must agree.
-            </p>
-          </div>
+          <div class="result-lead" aria-live="polite" aria-atomic="true"></div>
           <div class="plot-controls">
             <div class="modes">
               <button data-zh="重建" aria-pressed="true">Reconstruction</button
@@ -327,18 +452,19 @@
           <div id="plot" role="table" aria-label="Results (%)"></div>
           <div class="notes">
             <p id="scope"></p>
+            <p data-zh="本页采用研究稿的评测协议。重建赛道共 42 案，表中选取 6 案。推演赛道共 6 案。公开代码使用另一版协议，包含 31 个世界维护案例和 6 个世界模型演绎案例。雾港和乌木庄园的演示不计入评分。">The manuscript reports six of 42 Reconstruction cases and all six Deduction cases. The public code uses a different protocol with 31 World Maintenance and six World-Model Deduction cases. Neither demo contributes to the scores.</p>
             <p
-              data-zh="* Hy4 的 12 个重建超时单元按零分计。† 单列的 Claude Code 实验采用外部编程框架，与上方 DSH 实验分开报告。"
+              data-zh="* Hy4 的 12 个重建超时单元按零分计。仅 Codex 使用修订后的推演检查和重建 v2 离线重评，论文成绩保持不变。"
             >
-              * Twelve Hy4 Reconstruction timeouts count as zero. † The separate Claude Code run uses an
-              external coding harness and is reported apart from DSH.
+              * Twelve Hy4 Reconstruction timeouts count as zero. Only Codex was rescored offline with revised Deduction checks and Reconstruction v2.
+              The paper scores are unchanged.
             </p>
           </div>
         </div>
       </section>
       <section id="authors" class="chapter">
         <div class="wrap">
-          <div class="eyebrow"><b>05</b><span data-zh="作者与论文">Authors &amp; paper</span></div>
+          <div class="eyebrow"><b>06</b><span data-zh="作者与论文">Authors &amp; paper</span></div>
           <h2>
             <img class="wordmark" src="./assets/wordmark.svg" alt="WorldAgent" /><span data-zh="迈向可执行的事件驱动型交互世界"
               >Toward Executable and Event‑Driven Interactive Worlds</span
@@ -359,11 +485,10 @@
             <li><sup>2</sup><span>X-Era AI Lab</span></li>
             <li><sup>3</sup><span>Peng Cheng Laboratory</span></li>
           </ul>
-          <a class="preprint" href="https://arxiv.org/abs/2609.32692" target="_blank" rel="noopener">
-            <div><strong data-zh="公开预印本">Public preprint</strong><span>arXiv:2609.32692</span></div>
-            <p data-zh="此链接指向较早的公开版本。标题、署名和评测协议与本站介绍的稿件不同。">
-              This earlier version has a different title, author list and evaluation protocol from the
-              manuscript presented here.
+          <a class="preprint" href="https://arxiv.org/abs/2609.32692v2" target="_blank" rel="noopener">
+            <div><strong data-zh="公开预印本">Public preprint</strong><span>arXiv:2609.32692v2</span></div>
+            <p data-zh="2026 年 12 月 19 日修订。阅读重建与推演两条赛道的任务设计、评分规则和实验结果。">
+              Revised December 19, 2026. Read the task definitions, scoring rules and results for Reconstruction and Deduction.
             </p>
             <span class="circle"
               ><svg><use href="#out" /></svg

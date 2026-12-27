@@ -1,0 +1,62 @@
+# 一只空箱子 | 第四天 · 清晨
+@ dinner RAL 70 doubt | 第四天　清晨五点三十六分
+-5.8 view:dinner chapter
+D view:dinner low still vo id:05_001 | 那天，玛莎和费恩同桌吃早饭。后来我问过她，也问过露西。
+A>R talk warm offer id:05_002 | 趁热吃吧，费恩。贝拉把最后一点黄油都抹在你这片面包上了。
+R>A talk sad deny id:05_003 | 劳驾，先替我留着。等胃里好受些。
+L>R talk calm lean id:05_004 | 先生，您放心，蜡封还好好的。红套子我替您拿吧。
+R>L talk shock turn id:05_005 | 别碰！
+-2.4 hold
+R>L talk sad fold id:05_006 | 对不起，露西。吓着你了。
+A>R talk low look id:05_007 | 费恩，你瞧瞧你的手。叫格林去你房里看看吧？
+R>A talk afraid deny id:05_008 | 别叫他来。今晚谁敲门，我都不开。
+L>R talk warm offer id:05_009 | 后廊结了冰。那我给您提灯，好吗？
+R>L talk low nod id:05_010 | 我自己走。露西，替我跟贝拉说一声，面包我待会儿来吃。
+-4.4 view:merchant
+D view:merchant think still vo id:05_011 | 十一点三十六分，费恩带着红封套回房。十一点四十六分，才安顿下来。
+@ east DMB 79.1 blackout | 当天下午　东廊入口
+M>D enter sharp point id:05_012 | 罗伊，那口袋怎么了？一路上你都按着它。
+D>M talk warm deny id:05_013 | 您的账单，医生。怕您拿回去。
+M>D talk low turn id:05_014 | 玛莎给你的？
+D>M talk calm nod id:05_015 | 她说，您催得急，维克多才卖了《冬园》。
+M>D talk sad still id:05_016 | 你问问玛莎，那间病房要是关了，她打算把人往哪儿送……
+B>M talk firm lean id:05_017 | 医生，您要的热水好了。
+M>B talk low nod id:05_018 | 我这就来。留神，别烫着手。
+-2.8 hold
+@ hall DBL 80 danger | 下午三点三十六分　大厅
+D view:window think still vo id:05_019 | 马丁去添柴了。我提着箱子穿过大厅，听见背后有人轻轻叫了声我的名字。
+-1.8 view:blackout shiver
+-1.7 prop:case thud
+-2.7 view:hall blackout
+L>D talk shock flinch id:05_020 | 罗伊先生！您听得见我吗？
+// 罗伊抬手指向门。露西顺着手指看过去，才撤手退开。
+L>D talk afraid look id:05_021 | 门？……哦，我挡着您了。
+B>L enter firm lean id:05_022 | 露西，看清那个人了吗？
+L>B talk afraid deny id:05_023 | 我进来时，门口就一双鞋的影子，一晃就过去了。
+B>L talk low look id:05_024 | 轻点儿。还在外头。
+L>B talk afraid deny id:05_025 | 那块地我刚打过蜡。我听见鞋底一滑，接着，墙上咚的一声。
+// 第四天 15:46 后，脚步声渐远，罗伊才把视线从门移向箱子。
+B>D talk low offer id:05_026 | 走远了。先生，您的箱子……全翻空了。
+-3.2 prop:case
+// 罗伊指内衬。马丁探手，提起夹层，抽手向罗伊点头。两人都不出声。
+-4.4 hold
+-3.7 hold
+-3.9 hold
+L>D talk afraid look id:05_030 | 您想叫谁？
+// 罗伊竭力叫费恩，只出了一口气。
+-2.6 view:blackout
+@ hearth DHP 90 blackout | 第五天　凌晨一点三十六分　大厅
+-4.2 view:clock
+D view:clock sad still vo id:05_032 | 再看见钟，已经过了半夜。我以为下午就喊出了费恩的名字。
+H>D talk low fold id:05_033 | 我耳朵都贴到你嘴上了。就听见你喘。
+P>D talk afraid nod id:05_034 | 一点三十六分，我刚回大厅。你握住我的手，我才听清。费恩。
+D>P talk low lean id:05_035 | 有人去叫他吗？
+P>D talk sad deny id:05_036 | 我让露西去的。她又敲又喊，没人应。一推，门就开了。
+-3.4 hold
+P>D talk low look id:05_037 | 露西跑回来，说费恩死了。人倒在地上。旁边的钟停在十二点三十六分。
+D>P talk firm nod id:05_038 | 那是钟停的时候。少了什么吗？
+P>D talk calm deny id:05_039 | 钱夹还压在他胳膊底下。两枚戒指都在。
+P>D talk sad still id:05_040 | 你说的红封套，找不到了。
+D>P talk afraid fold id:05_041 | 我答应过他，雪一停，我们就一起下山作证。
+P>D talk sad look id:05_042 | 露西还替他留着那片面包。
+-3.7 hold

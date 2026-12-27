@@ -1,0 +1,59 @@
+# 回来的人 | 第五天 · 大厅
+@ hall DWB 98 doubt | 第五天　上午九点三十六分　大厅
+// 科尔从门口进来，湿外套先入画。十分钟后，马丁递上毛巾。
+-5.9 hold chapter
+W>D enter warm offer id:06_007 | 谢谢，马丁。罗伊，听说你挨了一下。
+D>W talk calm look id:06_008 | 听谁说的？
+W>D talk low nod id:06_009 | 老乔。在门外碰见的。他还问，费恩的书店归谁了。
+B>W talk firm turn id:06_010 | 先生，外套给我吧。您瞧，袖口还在滴水。
+W>B talk sharp deny id:06_011 | 别碰口袋！里头有纸。
+D>W talk think lean id:06_012 | 科尔，你在外头待了多久？
+W>D talk sad fold id:06_013 | 一整夜。都在玻璃房里。艾琳托我把她母亲的花搬进去。
+D>W talk calm nod id:06_014 | 她见你在那儿？
+W>D talk low look id:06_015 | 你去问艾琳吧。我可不敢替她答话。
+@ arch DHG 98.3 snow | 上午九点五十四分　信箱旁
+-5.9 view:trail
+G>D talk low point id:06_001 | 先生，您拿自己的鞋底比比。哪头是脚尖，哪头是脚跟？
+D>G talk think turn id:06_002 | 皮鞋。脚尖朝着庄园。这人正往回走。
+G>D talk warm nod id:06_003 | 对喽。可您看，脚印从信箱这儿才有。再往外，连个鞋跟都没有。
+H>D talk firm lean id:06_004 | 从屋后绕一圈，再走回大门。好叫咱们以为有外人闯进来。
+D>H talk calm look id:06_005 | 也许是想走，没走成。
+G>H talk sad deny id:06_006 | 穿双皮鞋，走这么深的雪？还没到桥头，十个脚趾头就得留在这儿。
+-3.5 hold
+@ sick NLM 101 blackout | 医护室　根据两人的证词
+-3.6 view:merchant
+N>L talk warm offer id:06_016 | 露西，水是温的。来，先放一只手。
+L>N talk afraid deny id:06_017 | 我喊了两遍，还当他睡熟了。
+M>L talk calm lean id:06_018 | 你说门从里头锁上了？
+L>M talk think nod id:06_019 | 里头的钥匙横着。我以为锁了。可一推就开，锁舌还缩着。
+N>L talk low look id:06_020 | 那就是门关着。谁关的，你没看见。
+M>N talk sharp turn id:06_021 | 安娜，昨晚你一直在餐厅？
+N>M talk firm deny id:06_022 | 一直在。谁从厨房过来我都能瞧见。除非……
+L>N talk afraid lean id:06_023 | 送煤那条道！小时候我藏在那儿，贝拉找了我一下午。
+M>L talk think look id:06_024 | 那条道通哪儿？
+L>M talk low fold id:06_025 | 一头在费恩先生卧房门口，另一头通到屋后。
+-3.2 hold
+@ east DCP 104 doubt | 下午　厨房通往大厅的门口
+C>D talk firm point id:06_026 | 找着她的时候，我哭得直打嗝。她倒好，还分我一颗葡萄干。
+D>C talk calm lean id:06_027 | 贝拉，昨天傍晚，谁走过厨房这道门？
+C>D talk think nod id:06_028 | 人没见着。门上有道黑印，煤灰混着地板蜡。一股松节油味。
+P>D talk sharp turn id:06_029 | 你袖口也有一块。我还当是血，搓了好久。
+D>P talk low look id:06_030 | 看着像。谁走那条道，袖子都可能蹭上。
+C>P talk warm nod id:06_031 | 哦，小姐，您问的那几盆花，乔说他早搬进去了。
+P>C talk shock turn id:06_032 | 乔搬的？什么时候？
+C>P talk calm nod id:06_033 | 昨天中午。怎么，您还叫了别人？
+@ glass PG 106 hearth | 冬园　艾琳的回忆
+-3.4 view:window
+P>G enter afraid lean id:06_034 | 乔，昨晚科尔在这儿，对吗？
+G>P talk low nod id:06_035 | 他的外套就在那儿挂着。袖口滴水，我还替他卷了两折。
+P>G talk think turn id:06_036 | 他人呢？
+G>P talk sad deny id:06_037 | 小姐，我也盼着能说见过他。我只见着那件外套。
+-2.9 hold
+@ piano DP 109 doubt | 当晚　钢琴前
+P>D talk sad fold id:06_038 | 玻璃房的钥匙是我给他的。你怎么不问我昨晚在哪儿？
+D>P talk warm deny id:06_039 | 你回大厅以后，一直握着我的手。
+P>D talk low look id:06_040 | 你叫了我一声爸爸。问我，船怎么还不靠岸。
+D>P talk sad nod id:06_041 | 他答应带我去看鲸鱼。船都沉了，我还在码头等。
+P>D talk afraid offer id:06_042 | 我从小叫科尔哥哥。我也在等。等他跟我说句真话。
+D>P talk low turn id:06_043 | 那就问他一件只有你们俩知道的事。
+-4.4 hold

@@ -1,0 +1,77 @@
+# 雪一停 | 第七天 · 午后
+@ hall DPW 150.1 doubt | 第七天　下午一点四十二分
+-5.7 view:hall chapter
+P>D talk firm nod id:08_001 | 科尔来了。罗伊，把费恩的遗书念给他听吧。
+D>P talk low look id:08_002 | 费恩把这封信，写在我亲手封进红套的那张纸上。
+-3.1 hold
+D>P talk calm fold id:08_003 | 我，费恩，杀了维克多。为了拿回唱片，我又打伤了罗伊。
+P>D talk sad still id:08_004 | 够了。
+D>P talk firm lean id:08_005 | 还有一行。那天早上，是艾琳替我开的书房门。
+P>D talk shock turn id:08_006 | 罗伊。你答应过我的。
+W>D talk sharp deny id:08_007 | 她没开门。把纸拿出来！
+D>W talk calm nod id:08_008 | 你认得费恩的笔迹？
+W>D talk sharp point id:08_009 | 你骗人！那条蓝鲸才巴掌大，尾巴还缺了一块，哪儿写得下？
+-2.2 hold
+D>W talk low lean id:08_010 | 你怎么知道是鲸鱼？
+W>D talk afraid still id:08_011 | 我说的是……
+D>W talk think offer id:08_012 | 尾巴那道豁口，是我剪的。眼睛，是拿针扎的。
+-4.3 prop:menu recall
+D>W talk firm turn id:08_013 | 封口那会儿，只有我跟费恩。科尔，你什么时候见过它？
+P>W talk sad look id:08_014 | 哥哥？
+W>P talk sad fold id:08_015 | 别这么叫我。封是我拆的。那时候，费恩已经倒下了。
+D>W talk low still id:08_016 | 那天早晨，你走出书房的时候，维克多还活着吗？
+@ study WO 0 danger | 六天前　早晨七点　书房　科尔的供述
+-3.3 hold shiver
+O>W talk firm offer id:08_017 | 今天，整整十年。《冬园》该还给薇拉了。
+W>O talk afraid lean id:08_018 | 再给我一个月。新书就快写完了。
+O>W talk sad deny id:08_019 | 十年了，科尔。你自己写的，还是只有那半句。
+W>O talk sharp turn id:08_020 | 是你叫我签的字！这十年，你叫我怎么还？
+-2.4 prop:weight
+-3.1 side shove
+W prop:weight low still vo id:08_021 | 我杀了他。攥着镇纸，还等他起来骂我。
+-2.6 prop:scratch needle
+W prop:disc afraid still vo id:08_022 | 誊稿时我就知道，背面空了三分钟。七点零四分，我落了针。
+D view:hall think still vo id:08_023 | 五分，你来借火。到了七分，就有我替你作证了。
+-2.3 view:door knock
+-2.3 prop:tea glass
+O prop:disc low still record id:08_024 | 马丁，把茶端下去吧。让我一个人待一会儿。
+D prop:scratch low still vo id:08_025 | 针卡在后半句。七点一刻费恩听见了，后来还亲自回针核对。
+@ hall WD 80 danger | 第四天　大厅　科尔的供述
+W>D enter low look id:08_026 | 罗伊。
+-2.7 side strike
+-2.2 prop:case thud
+W prop:case sad still vo id:08_027 | 头晚我砸了书房的试压片。后来只见你提箱，没见你藏盘。我是猜的。
+@ merchant WR 89 danger | 第五天　零点三十六分　商人房　科尔的供述
+-3.2 view:merchant
+W view:merchant afraid still vo id:08_028 | 费恩，罗伊受伤了。他托我来取唱片。
+R>W talk shock deny id:08_029 | 等等。你袖子上是什么？
+W>R talk sharp point id:08_030 | 把唱片给我！
+R>W talk afraid look id:08_031 | 你听我说，里面只有……
+-3.7 side shove
+-3.8 prop:menu shiver
+W prop:menu sad still vo id:08_032 | 我推了他。他撞上钟，就不动了。我拆了封，拿走了那条纸鲸。
+@ arch DWP 151.8 truth | 第七天　风停以前
+D>W talk low lean id:08_033 | 后门，信箱。雪太深，你又从大门绕回来了。
+W>P talk sad nod id:08_034 | 我没在玻璃房过夜。乔只看见了外套。你早知道了吧？
+P>W talk low fold id:08_035 | 我在等你自己说。
+W>P talk afraid lean id:08_036 | 要是我一个字也没写过，你还会叫我哥哥吗？
+P>W talk sad nod id:08_037 | 会啊。
+-3.6 view:window
+@ arch DB 152 snow | 下午三点三十六分　雪停
+B>D talk shock point id:08_038 | 雪停了！哈特，快关门！
+H view:trail firm still vo id:08_039 | 科尔！回来！
+-4.6 hold
+@ gate WH 153.99 snow | 两小时后　庄园大门
+-4.2 wide flee
+D view:gate low still vo id:08_040 | 哈特留在厅里。我带着伤，追不上。两小时后，科尔越过了庄园大门。
+-4.1 view:gate
+@ piano DP 154 truth | 下午五点三十六分　大厅
+D>P talk sad offer id:08_041 | 艾琳，对不起。我不该把你写进那封信。
+P prop:draft low still vo id:08_090 | 明早，替我送到报馆，好吗？
+D>P talk warm nod id:08_042 | 好，我去送。《冬园》。作者，薇拉。
+P>D talk low lean id:08_043 | 还有一行。
+D>P talk sad look id:08_044 | 末句，科尔。
+P>D talk warm nod id:08_045 | 妈妈说，哪怕只写了半句，也该署上他的名字。
+-3.1 hold
+D view:trail low still vo id:08_046 | 雪一停，我就把路还给你。
+-10.5 view:snow ending

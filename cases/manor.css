@@ -1,0 +1,191 @@
+/* A winter plate in the same field notebook as Mist Harbor. */
+#manor {
+  --em-accent:#943e2d;--em-rule:#374d6636;
+  display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-rows:auto auto;
+  column-gap:4.6%;align-content:center;position:relative;isolation:isolate;overflow:clip;
+  min-height:max(710px,calc(100svh - 64px));padding:clamp(50px,5.7vw,102px) var(--edge);
+  color:var(--ink);font-family:var(--ui);
+  background:var(--grain),radial-gradient(ellipse 49% 73% at 80% 49%,#bdceddae,transparent),
+    linear-gradient(116deg,#f8f4e6 15%,#f6f3e9 42%,#e4e9ea 82%);
+  border-top:1px solid var(--em-rule);border-bottom:1px solid var(--em-rule);
+}
+#manor [hidden] {display:none!important}
+#manor .em-header {grid-area:1/1;align-self:end}
+#manor .eyebrow {color:var(--em-accent)}
+#manor h2 {
+  font:500 clamp(34px,3.28vw,61px)/1.12 var(--serif);
+  margin:clamp(18px,1.55vw,32px) 0;letter-spacing:-.035em;
+}
+#manor h2 span {display:block}
+#manor h2:lang(zh-CN) {font-weight:600;line-height:1.28;letter-spacing:.02em}
+#em-intro {font-size:clamp(15px,1.1vw,19px);line-height:1.7;color:var(--text);max-width:33em;text-wrap:pretty}
+#em-intro:lang(zh-CN) {line-height:1.88;text-wrap:balance}
+.em-book {grid-area:2/1;align-self:start;margin-top:clamp(22px,2vw,38px);border-top:2px solid var(--blue)}
+.em-index,.em-entry,.em-links,.em-links a,.em-figure figcaption,.em-figure figcaption>*,#em-reset,
+.em-action,#em-door,#em-wide,.em-ledger>div,.em-times,.em-playbar,.em-options {
+  display:flex;align-items:center;
+}
+.em-index,.em-links,.em-figure figcaption,.em-times {justify-content:space-between}
+.em-index {padding:1.18em 0 .47em;gap:1em}
+#em-number,.em-figure i {font:500 .91em var(--mono),"WorldAgent Sans SC",sans-serif;color:var(--em-accent);letter-spacing:.045em}
+#em-number {white-space:pre;text-transform:uppercase}
+#em-progress {display:flex;gap:4px}
+#em-progress i {width:clamp(15px,1.86vw,33px);height:4px;background:#2a4d6b36;border-radius:4px}
+#em-progress .em-ink {background:var(--blue)}
+#em-reset {gap:.4em;font-size:.94em;color:var(--text);padding:.4em 0 .4em 1em}
+#em-reset:disabled {color:#778292;cursor:default}
+#em-reset svg {width:1.12em}
+#manor button:not(:disabled):hover:not(.em-action,#em-door,#em-wide,.em-options button),.em-links a:hover {color:var(--em-accent)}
+.em-entry {width:100%;text-align:left;gap:1.12em;min-height:3.63em;font-size:clamp(15px,1.12vw,19px)}
+.em-entry+.em-entry {border-top:1px dashed var(--em-rule)}
+.em-entry svg:first-child {width:1.58em;height:1.58em;stroke-width:1.4;color:var(--em-accent)}
+.em-entry time {font:500 1.34em/1 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:.015em}
+.em-entry span {border-left:1px solid var(--em-rule);padding-left:1.2em}
+.em-entry svg:last-child {width:1.15em;margin-left:auto;transition:transform .3s}
+.em-entry:hover svg:last-child {transform:translateX(3px)}
+.em-action {
+  margin-top:1.33em;gap:.86em;color:var(--light);background:var(--ink);border-radius:3px;
+  font-weight:570;min-height:3.28em;padding:0 1.53em;box-shadow:0 5px 15px #233c5530;
+}
+.em-action:hover,#em-door:hover,#em-wide:hover {background:var(--em-accent);color:white;transform:translateY(-2px)}
+.em-action svg,.em-links svg,#em-door svg {width:1.16em}
+.em-links {border-top:1px solid var(--em-rule);margin-top:1.7em;padding:1.3em 0 .63em;gap:.7em;flex-wrap:wrap}
+.em-links a {gap:.5em;font-weight:600}
+.em-links a:last-child {color:var(--em-accent)}
+.em-links a:hover span {text-decoration:underline;text-underline-offset:.24em}
+.em-book small {display:block;font-size:.9em;line-height:1.7;color:var(--text)}
+.em-ledger>div {display:grid;grid-template-columns:40% 30% 30%;min-height:2.6em}
+.em-ledger>div+div {border-top:1px dashed var(--em-rule)}
+.em-ledger>div>*:not(:first-child) {text-align:center}
+.em-ledger time,.em-times b {font:500 1.32em var(--mono);color:var(--blue)}
+.em-ledger>div+div time {color:var(--em-accent)}
+.em-notes p {line-height:1.6;margin:1.05em 0 .9em}
+.em-options {gap:.53em}
+.em-options button {flex:1;min-height:3em;padding:.3em .12em;font-weight:540;border:1px solid #25456088;border-radius:3px;background:#fffdf755}
+.em-options button:hover {background:var(--ink);color:white}
+.em-options button.em-wrong {color:var(--em-accent);border-color:currentColor;text-decoration:line-through}
+#em-feedback {font-size:.97em;color:var(--em-accent)}
+.em-times {margin:.6em 0 1.1em}
+.em-times b {margin-left:.45em}
+.em-times label b {color:var(--em-accent)}
+.em-line {position:relative;height:4.35em;margin-inline:.6em}
+#em-slider {appearance:none;display:block;-webkit-appearance:none;touch-action:pan-y;cursor:ew-resize;width:100%;margin:0;height:22px;
+  background:linear-gradient(to right,var(--em-accent) var(--fill),#8294a2 var(--fill)) center/100% 3px no-repeat}
+#em-slider::-webkit-slider-thumb {appearance:none;width:18px;height:18px;border-radius:50%;background:var(--em-accent);border:3px solid var(--light);box-shadow:0 0 0 1px var(--em-accent)}
+#em-slider::-moz-range-thumb {width:13px;height:13px;border-radius:50%;background:var(--em-accent);border:3px solid var(--light);box-shadow:0 0 0 1px var(--em-accent)}
+.em-line button {position:absolute;top:22px;transform:translateX(-50%);font-size:.89em;padding:.4em .8em;white-space:nowrap}
+.em-line button:before {content:"";position:absolute;top:-5px;left:50%;height:9px;width:1px;background:var(--blue)}
+.em-line button span+span {margin-left:.45em}
+.em-playbar {gap:1em;margin-top:.7em}
+.em-playbar .em-action {margin:0;flex:none;gap:.56em;padding:0 1.14em}
+.em-playing svg {display:none}
+.em-playing:before {content:"";width:.28em;height:.83em;border-inline:3px solid}
+#em-event {font-size:.97em;color:var(--text)}
+
+/* The dial surrounds the footprint of the estate and becomes a loupe inside. */
+.em-figure {margin:0;align-self:center;grid-area:1/2/3/3;min-width:0;position:relative}
+.em-stage {position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1.13}
+.em-dial {position:absolute;width:97%;height:auto;color:#354f6b;stroke-width:.8;opacity:.23;pointer-events:none;z-index:-1;overflow:visible}
+.em-dial text {font:13px Georgia,serif;fill:currentColor;stroke:none;text-anchor:middle}
+.em-dial circle:nth-child(3) {stroke-width:.65}
+.em-dial circle:nth-child(4) {stroke-dasharray:1 4}
+.em-estate {width:112%;position:absolute;aspect-ratio:2400/1424;top:50%;left:49.8%;transform:translate(-50%,-46%);isolation:isolate}
+.em-estate,.em-interior {filter:drop-shadow(-4px 10px 5px #122b4830) drop-shadow(-8px 23px 18px #14314d32)}
+.em-estate img {display:block;width:100%;height:auto}
+.em-flakes {position:absolute;inset:-9% 0 3%;pointer-events:none;overflow:hidden;mask-image:linear-gradient(transparent,#000 20%,#000 68%,transparent)}
+.em-flakes i {position:absolute;top:-2%;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.79;animation:em-snow linear infinite paused}
+.em-flakes i:nth-child(3n){width:2px;height:2px}
+.em-in-view .em-flakes i {animation-play-state:running}
+@keyframes em-snow {to {transform:translate(-4vw,50vw)}}
+#em-door,#em-wide {position:absolute;justify-content:center;gap:.55em;background:var(--ink);box-shadow:0 4px 12px #11254238;color:white;border-radius:3px;
+  left:51%;translate:-50% 0;min-height:2.84em;padding:.6em 1.25em;font-size:.97em;font-weight:540;white-space:nowrap}
+#em-door {top:79%;left:50%}
+#em-door::before,#em-door::after {content:"";position:absolute;bottom:100%;left:50%;background:#fff4ca;width:1px;height:clamp(32px,4.3vw,88px);pointer-events:none}
+#em-door::after {bottom:calc(100% + clamp(32px,4.3vw,88px));width:9px;height:9px;translate:-50% 50%;border-radius:50%;background:#ffcf7a;
+  box-shadow:0 0 0 2px #73391b,0 0 0 4px white,0 0 0 9px #fff6ce42,0 0 22px 12px #ffb74f8c}
+.em-interior {width:92%;position:absolute;aspect-ratio:1;isolation:isolate;animation:em-open .62s var(--ease) both}
+@keyframes em-open {from{opacity:0;transform:translateY(14px) scale(.89)}}
+.em-window,.em-photo,#em-canvas,.em-pins {display:block;position:absolute;inset:0;width:100%;height:100%}
+#em-canvas {opacity:0;touch-action:pan-y;cursor:grab;transition:opacity .32s;pointer-events:none}
+#em-canvas:active {cursor:grabbing}
+.em-ready #em-canvas {opacity:1;pointer-events:auto}
+.em-ready .em-photo {visibility:hidden}
+.em-pins {pointer-events:none}
+.em-pins button {position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-100%);width:44px;height:44px;pointer-events:auto}
+.em-pins button::before {position:absolute;content:"";bottom:-3px;left:50%;width:10px;height:10px;border-radius:50%;translate:-50% 0;background:var(--em-accent);
+  box-shadow:0 0 0 2px #fff4de,0 0 0 6px #ffefba66,0 2px 6px #14253b}
+.em-pins button::after {content:"";position:absolute;bottom:8px;left:50%;width:1px;height:24px;background:#fff5d7}
+.em-pins button span {position:absolute;bottom:30px;left:50%;translate:-50% 0;white-space:nowrap;font-size:.9em;padding:.38em .78em;border-radius:2px;background:#fff9eb;color:var(--ink);box-shadow:0 3px 14px #04102540}
+.em-pins button:is(:hover,:focus-visible) span {color:white;background:var(--em-accent)}
+#manor:not([data-scene="hall"]) .em-window {clip-path:circle(41.95%);background:#e2dfd7}
+#em-wide {left:50%;bottom:6%}
+.em-figure figcaption {position:relative;margin-top:clamp(38px,3.8vw,68px);gap:1em;color:var(--text);font-size:.96em;line-height:1.45}
+.em-figure figcaption>* {gap:.62em}
+.em-figure figcaption div {margin-right:auto;gap:1em}
+.em-figure figcaption strong {color:var(--ink);font-weight:540;letter-spacing:.03em;padding-left:1em;border-left:1px solid var(--em-rule)}
+.em-figure figcaption svg {width:1.22em;stroke-width:1.4}
+#em-toggle {padding:.5em 0}
+#em-hint {order:1;border-left:1px solid var(--em-rule);padding-left:1em}
+@media(min-width:851px) and (min-aspect-ratio:17/10){
+  #manor {padding-block:5vh;font-size:clamp(14px,1.68vh,16px)}
+  #manor h2,#manor h2:lang(zh-CN) {font-size:clamp(36px,5.5vh,60px);margin:2.25vh 0}
+  #manor .em-header,.em-book {width:min(100%,76vh)}
+  #em-intro {font-size:clamp(15px,1.92vh,19px)}
+  .em-book {margin-top:2.6vh}
+  .em-entry {font-size:clamp(15px,1.94vh,19px);min-height:3.3em}
+  .em-figure {width:min(100%,81vh);justify-self:center}
+  .em-figure figcaption {margin-top:5vh}
+  #em-door::before {height:7vh}
+  #em-door::after {bottom:calc(100% + 7vh)}
+}
+@media(min-width:851px) and (max-width:1110px){
+  #manor {grid-template-columns:44% 1fr;column-gap:4%}
+  #manor h2 {font-size:3.5vw}
+  .em-entry {gap:.68em}
+  .em-entry span {padding-left:.8em}
+  .em-figure figcaption {font-size:12px}
+  #em-hint {display:none}
+}
+@media(max-width:850px){
+  #manor {grid-template-columns:1fr;grid-template-rows:auto auto auto;padding-block:48px 52px}
+  #manor .em-header,.em-book,.em-figure {width:100%;max-width:590px;margin-inline:auto}
+  #manor .em-header {grid-area:1/1}
+  .em-figure {grid-area:2/1;max-width:470px;margin-block:19px 5px}
+  .em-book {grid-area:3/1;margin-top:16px}
+  #manor h2 {font-size:clamp(29px,7vw,41px);margin:15px 0}
+  #manor h2 span {display:inline}
+  #manor h2:lang(zh-CN) {font-size:clamp(24px,6.8vw,39px);letter-spacing:.01em;line-height:1.4;word-break:keep-all}
+  #manor h2:lang(zh-CN) span {white-space:nowrap}
+  #em-intro {line-height:1.65;font-size:14px}
+  .em-estate {width:108%}
+  .em-figure figcaption {font-size:12px;margin-top:22px;gap:.6em}
+  .em-figure figcaption div {gap:.6em}
+  .em-figure figcaption strong {padding-left:.6em}
+  #em-hint {display:none}
+  #em-door,#em-wide {font-size:12px;padding:.4em .88em}
+  #em-door {top:82%}
+  .em-pins button span {font-size:11px;padding:.26em .54em;bottom:22px}
+  .em-pins button::after {height:14px}
+  .em-index {padding-top:.72em}
+  .em-entry {min-height:3.3em;gap:.85em}
+  .em-entry span {padding-left:.8em}
+  .em-options,.em-links,.em-playbar {font-size:13px}
+  .em-links {margin-top:1.4em}
+  .em-action {margin-top:1em}
+  .em-times b {font-size:1.18em}
+}
+@media(max-width:390px){
+  #manor {padding-top:36px}
+  #manor .eyebrow:lang(en) {font-size:10px;letter-spacing:.025em}
+  #manor h2:lang(zh-CN) {font-size:6.75vw}
+  .em-entry {font-size:13px;gap:.62em}
+  .em-entry time {font-size:1.23em}
+  .em-entry span {padding-left:.7em}
+  .em-times,.em-links {font-size:12px}
+  .em-options {gap:.38em;font-size:12px}
+  .em-figure figcaption {font-size:11px}
+  #em-number {font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  #manor * {animation:none;transition:none}
+}

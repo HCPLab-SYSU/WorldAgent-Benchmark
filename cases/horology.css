@@ -1,0 +1,56 @@
+/* The fixed chapter ring surrounds a moving minute track. The second hand
+   gives way to a radio-time indicator while the user scrubs the replay. */
+#manor .em-watch {
+  --em-bronze:#96632c;--em-champagne:#f5c978;--em-paper:#faf4e4;
+  --em-garnet:#aa3f20;--em-etching:.34;--em-tick:.5;--em-spin:paused;
+  opacity:1;
+}
+#manor[data-fullcase] .em-watch {
+  --em-bronze:#cb9552;--em-champagne:#fff5bf;--em-paper:#15303c;
+  --em-garnet:#ffcb79;--em-etching:.4;--em-tick:.58;
+}
+#manor .em-watch.em-running {--em-spin:running}
+#manor .em-watch > :not(.em-works) {opacity:var(--em-etching)}
+#manor .em-watch #em-ticks {opacity:var(--em-tick)}
+#manor .em-watch > path {opacity:.18}
+#manor .em-watch .em-works {fill:none;stroke:none}
+/* Both SVGs have a centered viewBox (-300 -300 600 600). */
+#manor .em-works,#manor .em-works g {transform-origin:0 0;transform-box:view-box}
+#manor .em-train {opacity:.55;stroke-width:1.15}
+#manor .em-facets {opacity:.9}
+#manor .em-hh,#manor .em-mm,#manor .em-shift {
+  transition:transform .68s cubic-bezier(.24,.72,.14,1),opacity .35s;
+}
+#manor .em-hh {transform:rotate(var(--em-hour,151deg))}
+#manor .em-mm {transform:rotate(var(--em-minute,12deg))}
+#manor .em-shift {transform:rotate(var(--em-true,0deg));opacity:0}
+#manor .em-escapement {transform:rotate(-53deg);transition:opacity .35s}
+#manor[data-act="3"] :is(.em-hh,.em-mm,.em-shift) {transition-duration:.25s}
+#manor[data-act="3"] .em-shift {opacity:1}
+#manor[data-act="3"] :is(.em-train,.em-escapement) {animation-play-state:paused}
+#manor[data-act="3"] .em-escapement {opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  #manor .em-train {animation:em-wheel 80s linear infinite reverse var(--em-spin)}
+  #manor .em-escapement {animation:em-sweep 60s linear infinite var(--em-spin)}
+  #manor .em-watch.em-wound #em-ticks {
+    transform-origin:0 0;transform-box:view-box;
+    animation:em-seat 1.75s cubic-bezier(.19,.78,.16,1) both var(--em-spin);
+  }
+  #manor .em-watch.em-wound .em-works {
+    animation:em-fit 1.65s cubic-bezier(.2,.8,.17,1) both var(--em-spin);
+  }
+}
+@keyframes em-seat {
+  from {opacity:0;transform:rotate(-29deg)}
+  to {opacity:var(--em-tick);transform:rotate(0)}
+}
+@keyframes em-fit {
+  from {opacity:0;transform:rotate(-78deg)}
+  to {opacity:1;transform:rotate(0)}
+}
+@keyframes em-wheel {to {transform:rotate(1turn)}}
+@keyframes em-sweep {from {transform:rotate(-53deg)} to {transform:rotate(307deg)}}
+@media (prefers-reduced-motion:reduce) {
+  #manor .em-works g {transition:none}
+  #manor .em-escapement {display:none}
+}

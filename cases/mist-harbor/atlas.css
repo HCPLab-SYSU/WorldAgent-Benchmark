@@ -1,0 +1,89 @@
+/* A schematic plate of the lock passage. The labels remain text in both languages. */
+#chart {
+  position:relative;isolation:isolate;overflow:clip;min-height:clamp(620px,86svh,980px);
+  display:grid;grid-template-columns:31% minmax(0,1fr);column-gap:5%;align-content:center;
+  padding:clamp(56px,6vw,108px) var(--edge);background:linear-gradient(112deg,#faf5e7 2%,#f2ead5 57%,#e4e4cf);
+  border-bottom:1px solid var(--rule);color:var(--ink);
+}
+#chart::after,#chart .chart-sheet::after {
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.13;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.73' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath filter='url(%23a)' d='M0 0h180v180H0z'/%3E%3C/svg%3E")
+}
+#chart::after {z-index:-1}
+#chart [hidden] {display:none!important}
+#chart .chart-head {align-self:end;grid-area:1/1}
+#chart .eyeline {color:var(--red)}
+#chart h2 {font-size:clamp(34px,3.4vw,69px);line-height:1.1;letter-spacing:-.03em;margin:.4em 0;text-wrap:balance}
+#chart h2:lang(zh-CN) {font-size:clamp(33px,2.95vw,56px);line-height:1.3;letter-spacing:0}
+#chart p {color:#3a5260;text-wrap:pretty}
+#chart .chart-log {grid-area:2/1;align-self:start;border-top:2px solid #385363; margin-top:clamp(16px,2vw,36px)}
+#chart .chart-count,#chart .chart-count button,#chart article a,#chart figcaption,#chart figcaption span {
+  display:flex;align-items:center;gap:.58em
+}
+#chart .chart-count {padding:1.2em 0 .3em;gap:.65em}
+#chart .chart-count span,#chart .chart-count b {
+  font:500 .83em/1.4 Consolas,monospace;color:var(--red);letter-spacing:.055em;text-transform:uppercase
+}
+#chart .chart-count b{margin-right:auto}
+#chart .chart-count button {
+  justify-content:center;width:2.65em;height:2.65em;border:1px solid #2d526e66;border-radius:50%;
+  transition:background-color .25s,color .25s
+}
+#chart .ac-prev svg {transform:rotate(180deg)}
+#chart .chart-count button:hover {background:var(--ink);color:var(--ivory)}
+#chart h3 {font-size:clamp(24px,1.91vw,38px);margin:.43em 0 .53em}
+#chart article a {display:inline-flex;gap:.75em;color:var(--ivory);background:var(--ink);font-size:.93em;
+  margin-top:1.42em;padding:.74em 1.26em;border-radius:2px;font-weight:600}
+#chart article a:hover {background:var(--red)}
+#chart article a svg {width:1em;height:1em}
+#chart .ac-pages {display:grid}
+#chart article {grid-area:1/1}
+#chart article[hidden] {display:block!important;visibility:hidden;pointer-events:none}
+#chart figure {grid-area:1/2/3/3;margin:0;align-self:center;min-width:0}
+#chart .chart-sheet {aspect-ratio:880/642;position:relative;isolation:isolate;
+  box-shadow:0 22px 36px -23px #20271570,0 0 0 1px #4c584877}
+#chart .chart-map {display:block;width:100%;height:100%;stroke:none;stroke-linejoin:round}
+#chart .ac-labels {font:600 20px Georgia,var(--serif);text-anchor:middle;
+  stroke:#f4e8c6;fill:#1e414b;stroke-width:5px;paint-order:stroke fill}
+#chart .ac-labels .ac-water {fill:#fff2ce;stroke:#375c69;stroke-width:3px;font:italic 24px var(--serif)}
+#chart .chart-stops button {
+  position:absolute;transform:translate(-50%,calc(-100% - clamp(16px,2vw,35px)));
+  border-radius:50%;border:2px solid var(--ivory);width:clamp(34px,3.05vw,53px);aspect-ratio:1;
+  font:600 clamp(13px,1vw,19px) Consolas,monospace;
+  background:#193c50;color:#fff7dd;box-shadow:0 2px 8px #0d253b50
+}
+#chart .chart-stops button::after {content:"";position:absolute;inset:-8px}
+#chart .chart-stops button::before {content:"";position:absolute;left:50%;bottom:-8px;translate:-50%;
+  width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--ivory)}
+#chart .chart-stops button:is(:hover,[aria-pressed="true"]) {color:white;background:var(--red);box-shadow:0 0 0 5px #fff2c974,0 2px 12px #0b1f3777}
+#chart #ac-signal {opacity:0;transition:opacity .3s}
+#chart[data-stop="3"] #ac-signal,#chart[data-stop="4"] #ac-signal {opacity:1}
+#chart figcaption {color:#365460;gap:1.6em;margin-top:1.1em;font-size:.86em;line-height:1.5}
+#chart figcaption span::before {content:"";width:2.5em;border-top:2px dashed #ab7228}
+#chart figcaption span+span::before {border-top:3px dotted var(--red)}
+#chart figcaption small {margin-left:auto;font-size:.98em;color:#5d695e}
+@media(min-width:851px) and (max-width:1150px) {
+  #chart {grid-template-columns:35% minmax(0,1fr);gap:0 3%;padding-inline:5vw}
+  #chart .chart-count {gap:.42em}
+  #chart h2:lang(zh-CN) {font-size:3.3vw}
+}
+@media(max-width:850px) {
+  #chart {grid-template-columns:1fr;padding-block:52px;gap:0}
+  #chart .chart-head,#chart .chart-log,#chart figure {grid-area:auto;width:min(100%,630px);margin-inline:auto}
+  #chart figure {margin-block:23px 0}
+  #chart h2,#chart h2:lang(zh-CN){font-size:clamp(27px,6.6vw,40px);text-wrap:pretty}
+  #chart figcaption {font-size:11px;gap:1em}
+  #chart .chart-count {padding-top:.8em}
+  #chart .chart-count button {width:44px;height:44px}
+  #chart .ac-pages {min-height:auto}
+  #chart .chart-log {margin-top:18px}
+}
+@media(max-width:550px) {
+  #chart figure {width:106%;margin-inline:-3%}
+  #chart figcaption {padding-inline:3%;font-size:10px}
+  #chart .ac-labels {font-size:25px}
+  #chart .ac-labels text:first-child,#chart .ac-labels text:nth-child(3){display:none}
+  #chart .chart-stops button {width:30px;font-size:12px;transform:translate(-50%,calc(-100% - 14px))}
+  #chart h3 {margin-top:.15em}
+}
+@media(prefers-reduced-motion:reduce) {#chart *{transition:none}}

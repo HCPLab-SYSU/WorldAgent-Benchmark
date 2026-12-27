@@ -7,9 +7,10 @@
 衡量智能体维护和推理一个持久、结构化世界的能力的基准。
 
 <p align="center">
-  <a href="PAPER_URL"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-B31B1B"></a>
-  <a href="WEBSITE_URL"><img alt="Website" src="https://img.shields.io/badge/Website-live-4CAF50"></a>
-  <a href="DEMO_URL"><img alt="Demo" src="https://img.shields.io/badge/Demo-playable-FF9800"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=zh"><img alt="WorldAgent website" src="https://img.shields.io/badge/WorldAgent-Website-214C74"></a>
+  <a href="https://arxiv.org/abs/2609.32692v2"><img alt="WorldAgent paper" src="https://img.shields.io/badge/arXiv-2609.32692-B31B1B"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=zh"><img alt="Mist Harbor in 3D" src="https://img.shields.io/badge/Mist_Harbor-Web_3D-137B7C"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh"><img alt="乌木庄园在线查案" src="https://img.shields.io/badge/Ebony_Manor-Web_puzzle-88542F"></a>
   <a href="https://www.python.org/"><img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-blue"></a>
   <a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-required-2496ED"></a>
 </p>
@@ -17,6 +18,27 @@
 [English](./README.md) | 中文
 
 </div>
+
+## 🎬 互动演示
+
+跟着救援艇穿过两道水闸，或用大厅的钟核对证人的说法。两项网页演示均无需模型密钥。网站默认显示英文，下方链接直接打开中文版。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/?lang=zh"><img width="100%" src="cases/media/harbor-5.webp" alt="救援艇穿过外湾闸"></a>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/?lang=zh">雾港 · Mist Harbor</a></strong>　<code>Ark_003</code></p>
+      <p>救援艇已经出闸，医院收到消息了吗？在甲板、电台和岸边之间切换视角，追踪同一趟航程。</p>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=zh">三维放映</a></strong> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=zh&amp;mode=walk">漫游</a> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=zh&amp;mode=read">阅读</a> · <a href="./demos/mist-harbor/">源码</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh"><img width="100%" src="cases/media/approach.jpg" alt="从积雪的庭院望向乌木庄园"></a>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh">乌木庄园 · Ebony Manor</a></strong>　<code>manor_night</code></p>
+      <p>接线灯是在五点前亮的吗？翻开钢琴师的乐谱，对照电台报时，在微缩大厅里重演当时的情景。</p>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh">在线查案</a></strong> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh#download">Windows 下载</a> · <a href="./demos/ebony-manor/">源码</a></p>
+    </td>
+  </tr>
+</table>
 
 ## 🌍 总览
 
@@ -29,10 +51,13 @@
   <img src="assets/overview.png" alt="WorldAgent-Benchmark：Track A（世界维护）与 Track B（世界模型演绎）" width="95%">
 </p>
 
+> 本仓库包含 31 个世界维护案例和 6 个世界模型演绎案例。研究网站介绍的稿件采用另一版协议，包含 42 个重建案例和 6 个推演案例。两项演示取材于已有案例，不改变下方评测结果。
+
 ---
 
 ## 📑 目录
 
+- [互动演示](#-互动演示)
 - [TODO](#-todo)
 - [安装](#-安装)
 - [快速上手](#-快速上手)
@@ -49,19 +74,20 @@
 ## 📋 TODO
 
 - [x] 评测集与评估脚本（本次发布）
-- [ ] 播放脚本
-- [ ] 渲染引擎
-- [ ] 可玩 demo
+- [x] [雾港](./demos/mist-harbor/)的四章回放、漫游与阅读模式
+- [x] [乌木庄园](https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/?lang=zh)的在线座钟谜题，以及 [Windows 版](./demos/ebony-manor/)的双语剧情与八章中文侦探篇
+- [x] [研究网站与 Pages 构建](./SITE.md)
 - [ ] 开发接口
 
 ---
 
 ## 📦 安装
 
-环境要求：Python 3.11+、Docker、可用的模型 API。
+以下命令用于运行评测，在 Linux 或 WSL 的 Bash 中从仓库根目录执行。需要 Python 3.11+、Docker 和 Compose v2。智能体运行和模型评审需要 API，可能产生费用。
 
 ```bash
 python3.11 -m venv .venv-runner
+source .venv-runner/bin/activate
 .venv-runner/bin/pip install -r benchmark/common/config/requirements-runner.txt
 ```
 
@@ -81,6 +107,8 @@ docker build \
 [`@deepseek-ai/dsh`](https://www.npmjs.com/package/@deepseek-ai/dsh)；版本钉在
 `benchmark/common/deploy/dsh/Dockerfile`（构建命令见该文件头部注释）。
 
+世界维护线的评审在宿主机运行。请在运行评审的机器上安装 Node.js 和配置指定的 `dsh`，并用 `dsh --version` 检查。
+
 > 模型端点和限额在 `benchmark/common/config/api_request.json`。
 > 该文件只存环境变量名（`api_key_env`），不存密钥。
 
@@ -90,6 +118,15 @@ docker build \
 
 端到端跑一个案例（世界维护线，Docker 里的 PAOS 智能体）。所有命令从仓库根目录执行。
 
+启动智能体前，可以先在本地校验雾港的四个回合。这一步不调用模型。
+
+```bash
+python3 -B -m benchmark.maintenance_track.authoring.case_validator \
+  benchmark/maintenance_track/Cases/en/Ark_003
+```
+
+下面用基线案例 `Chen_003` 演示单次运行。请先在 `api_request.json` 中把 `paos.version` 和 `paos.commit` 设为实际构建镜像所用的版本与提交。
+
 ### 1. 初始化 Run
 
 冻结案例表现层资产，生成 Run 的配置、compose 文件和工作区：
@@ -98,8 +135,7 @@ docker build \
 python3 -B -m benchmark.maintenance_track.runtime.paos_runtime \
   benchmark/maintenance_track/Cases/en/Chen_003 run/demo easy \
   --config benchmark/common/config/api_request.json \
-  --image worldagent-paos:local \
-  --paos-version <你的 PAOS 版本> --paos-commit <你的 PAOS commit>
+  --image worldagent-paos:local
 ```
 
 ### 2. 启动 Runner
@@ -160,7 +196,7 @@ python3 -B -m benchmark.maintenance_track.evaluation.evaluator run/demo \
 
 每个维护案例有三个难度，区别在于智能体要自己构建多少结构：
 
-| 难度    | 开局提供                 | 智能体要构建       |
+| 难度    | 按回合提供的预设                 | 智能体要构建       |
 | :------ | :----------------------- | :----------------- |
 | easy    | 地图、类型、物品、规则   | —                  |
 | hard    | 地图、类型、物品         | 规则               |
@@ -172,7 +208,13 @@ python3 -B -m benchmark.maintenance_track.evaluation.evaluator run/demo \
 
 ## 📊 结果
 
-随论文发布的结果：8 个前沿模型、两条赛道共 840+ 次运行。世界维护线取三个难度的平均（完成 / 关系）；世界模型演绎线取 open 与 naming 两档的平均：M1（纯推演）/ M2（闭环区间预测）/ 前瞻 / 反事实。
+### 研究主页
+
+[查看模型成绩](https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=zh#results)，可在[论文表 2](https://arxiv.org/abs/2609.32692v2) 的重建和推演赛道间切换。展开任意模型可查看赛道均分、总分和已记录的用量。[GPT-6.3-Astra · Codex](https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=zh&details=astra#astra) 补测采用重建 v2 和修订后的推演检查离线重评，四项均分为 **61.32%**。论文中的其他模型沿用原评分。
+
+### 原版基准结果
+
+原版基准报告了 8 个模型在两条赛道上的 840 多次运行。世界维护线取三个难度的平均（完成 / 关系）；世界模型演绎线取 open 与 naming 两档的平均：M1（纯推演）/ M2（闭环区间预测）/ 前瞻 / 反事实。
 
 | 模型 | 维护 完成 | 维护 关系 | 演绎 M1 | 演绎 M2 | 前瞻 | 反事实 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -195,7 +237,13 @@ python3 -B -m benchmark.maintenance_track.evaluation.evaluator run/demo \
 
 ## 🔁 批量评测
 
+先加 `--dry-run` 检查任务计划。世界维护的任务文件指定了 `worldagent-paos:c74eb53`。使用本地构建时，请把任务文件中的 `paos.image`、`version` 和 `commit` 改成对应镜像的实际值。
+
 ```bash
+benchmark/maintenance_track/batches/paos-run.sh --dry-run
+benchmark/deduction_track/batches/paos-run.sh --dry-run
+
+# 以下命令会实际运行评测，按需选择一条。
 benchmark/maintenance_track/batches/paos-run.sh benchmark/maintenance_track/batches/task_test.json  # 冒烟：1 案
 benchmark/maintenance_track/batches/paos-run.sh    # 快评集：27 任务
 benchmark/deduction_track/batches/paos-run.sh      # 演绎线：全矩阵
@@ -208,6 +256,10 @@ benchmark/deduction_track/batches/paos-run.sh      # 演绎线：全矩阵
 ## 📁 仓库结构
 
 ```text
+index.html                   中英双语研究网站
+cases/                       案例页、实机画面和大厅座钟互动
+demos/                       雾港网页版与乌木庄园 Windows 版
+scripts/                     Pages 构建和本地预览
 benchmark/
 ├── common/                  两条线共享的配置与容器资产
 │   ├── config/              api_request.json、requirements-runner.txt
@@ -218,7 +270,7 @@ benchmark/
 │   ├── evaluation/          Evaluator：LLM 裁判 + 确定性结算
 │   ├── world/               表现层冻结与回放
 │   ├── Cases/               31 个案例（en/、zh/）
-│   ├── Player/              冻结进每个 Run 的表现层素材（播放器/渲染器见 TODO）
+│   ├── Player/              冻结进每个 Run 的表现层素材
 │   └── batches/             批量脚本与任务文件
 └── deduction_track/
     ├── core/                引擎与预测内核
@@ -242,17 +294,32 @@ python3 -B -m benchmark.maintenance_track.authoring.case_validator \
 
 # 直接驱动引擎
 python3 -B -m benchmark.maintenance_track.runtime.engine create benchmark/maintenance_track/Cases/en/Chen_003 run/manual easy
-python3 -B -m benchmark.maintenance_track.runtime.engine apply run/manual request.json
-python3 -B -m benchmark.maintenance_track.runtime.engine query run/manual query.json
-python3 -B -m benchmark.maintenance_track.runtime.engine next-round run/manual
-python3 -B -m benchmark.maintenance_track.runtime.engine finish run/manual
+printf '%s\n' '{"scope":"graph","mode":"list","id":null,"path":null,"query":null,"cursor":null,"limit":3}' > run/manual-query.json
+python3 -B -m benchmark.maintenance_track.runtime.engine query run/manual run/manual-query.json
 ```
+
+这条查询列出地图中的前三条记录。完整调试时，用 `apply` 提交操作和每回合的 `round_end` 请求。回合之间用 `next-round` 载入下一回合，所有回合关闭后才能调用 `finish`。
 
 ---
 
 ## 📖 引用
 
-如果 WorldAgent-Benchmark 对你的研究有帮助，请引用：
+研究网站所述的重建与推演协议见 [WorldAgent 论文](https://arxiv.org/abs/2609.32692v2)。
+
+```bibtex
+@misc{chen2026worldagent,
+  title         = {WorldAgent: Toward Executable and Event-Driven Interactive Worlds},
+  author        = {Weixing Chen and Weipeng Zhang and Hongkuan Lin and Nan An and
+                   Qing Liu and Tao Pu and Yang Liu and Liang Lin},
+  year          = {2026},
+  eprint        = {2609.32692},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2609.32692v2}
+}
+```
+
+引用本仓库的世界维护与世界模型演绎版本时，沿用以下仓库条目。
 
 ```bibtex
 @misc{worldagent2026,

@@ -1,0 +1,53 @@
+# 两只茶杯 | 第一天 · 上午
+@ west DB 2.2 doubt | 西廊入口　第一次问话
+-5.5 view:hall chapter
+B>D enter low offer id:02_001 | 照早上的样子，先生。两只杯子都没洗。
+D>B talk think lean id:02_002 | 两杯？他在等谁？
+B>D talk warm look id:02_003 | 这杯是夫人的。她走了十年了。每天早上，老爷都等我把这杯也斟满。
+D>B talk low look id:02_004 | 你敲完门，他马上就答话了？
+B>D talk think deny id:02_005 | 先听见杯沿响了一下。又一下。他这才开口。
+-2.6 prop:tea dull
+D>B talk calm nod id:02_006 | 像这样？
+B>D talk low turn id:02_007 | 轻些。像隔着一层布。
+D>B talk think lean id:02_008 | 等等。两只手都在盘底下，你怎么敲的门？
+B>D talk warm offer id:02_009 | 用鞋跟。两短一长。老爷教我的。说这样一听就知道是我。
+-3.1 view:door knock
+D>B talk low look id:02_010 | 马丁，你想进去？
+B>D talk afraid fold id:02_011 | 医生说，老爷倒下去的时候，可能还活着。
+D>B talk warm nod id:02_013 | 他叫你走。换了我，我也会走。
+B>D talk sad still id:02_012 | 我只要拧一下门把手。
+@ stair DMN 3.2 doubt | 医生早晨的检查　罗伊的笔记
+M>D talk firm deny id:02_014 | 我说的是可能。别让马丁再这么自责了。
+N>M talk calm point id:02_015 | 格林医生，检查单还在您口袋里。
+M>D talk low offer id:02_016 | 给。安娜，你先看见的。
+N>D talk think look id:02_017 | 他伤在后脑。可桌角都包着皮，毯子上哪来的黄铜屑？
+D>N talk think lean id:02_018 | 桌上少了什么？
+M>D talk low nod id:02_019 | 一枚镇纸。那一对，现在只剩一个了。
+-3.4 hold
+N>D talk firm deny id:02_020 | 七点半是我到的时间。他几时死的，我不知道。
+@ kitchen LCD 5 hearth | 厨房　露西后来告诉我的事
+D>L talk calm look id:02_090 | 哈特说，七点一刻在西廊看见费恩离开书房门口。衬衫上有块红印。
+L>C talk afraid lean id:02_021 | 贝拉……早上那只碟子，是我打碎的。
+C>L talk warm turn id:02_022 | 你十二岁就跟着我。你摔的碟子，够我开家铺子了。
+L>C talk low fold id:02_023 | 我就拿了夫人那套金边的，给老爷送茶。别赶我走。
+C>L talk warm deny id:02_024 | 傻丫头，谁赶你了？跟先生说说熨斗的事。
+L>D talk afraid look id:02_025 | 那枚银币……我可以还他的。
+D>L talk warm nod id:02_026 | 你留着。那块红的，洗得掉吗？
+L>D talk low lean id:02_027 | 红酒嘛。费恩先生给我钱，让我把衬衫熨干。
+D>L talk think nod id:02_028 | 几点？
+L>D talk calm look id:02_029 | 七点二十。他还给了我件外套，袖子里有半页纸。
+C>L talk firm point id:02_030 | 你都伸手掏出来了。往下说。
+L>D talk low offer id:02_031 | 我只认得底下的签名。薇拉。
+@ east DRL 15.5 doubt | 第一天　深夜十点以后
+-3.4 hold
+R>D enter sharp turn id:02_032 | 十年前签的合同，值得你翻我的袖子？
+D>L talk warm turn id:02_033 | 晚安，露西。熨斗的事，到我这儿就算完了。
+L>D talk warm nod id:02_034 | 晚安，先生。
+R>D talk low fold id:02_035 | 您倒会拿我的钱做人情。
+D>R talk firm lean id:02_036 | 七点一刻，你在书房门外。为什么没敲门？
+R>D talk afraid deny id:02_037 | 我没进去。催款单是从门底下塞的。里头有人说话。
+D>R talk low look id:02_038 | 说什么？
+R>D talk think still id:02_039 | 让我一个人待一会儿。卡了一下，又是这半句。
+-2.1 hold
+R>D talk low lean id:02_040 | 罗伊，您去过印刷厂吗？
+R>D talk sad still id:02_041 | 机器再响我都睡得着。就怕它突然一停。

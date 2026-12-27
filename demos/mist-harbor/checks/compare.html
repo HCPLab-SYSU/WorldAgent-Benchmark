@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雾港 · 水粉试色</title>
+<style>
+*{box-sizing:border-box}body{background:#10252c;color:#f6eeda;margin:0;font:14px/1.6 system-ui,'Microsoft YaHei',sans-serif}
+main{margin:0 auto;padding:clamp(12px,2vw,32px) 0;width:min(94vw,1440px,138vh)}
+header,footer,nav,.title{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,footer{justify-content:space-between}
+h1{font:600 clamp(22px,2.5vw,34px) SimSun,serif;letter-spacing:.12em;margin:0}small{color:#d7b579;letter-spacing:.2em}
+a{color:#183139;text-decoration:none;background:#e4c794;font-weight:600;padding:9px 16px}
+section{margin:18px 0;aspect-ratio:16/9;position:relative;isolation:isolate;--cut:42%;box-shadow:0 9px 24px #0003;overflow:hidden}
+img,input{position:absolute;inset:0;width:100%;height:100%;margin:0;user-select:none}
+#original{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+input{opacity:0;cursor:ew-resize;z-index:3;touch-action:pan-y}
+section:focus-within{outline:2px solid #ffe6b1}
+i{position:absolute;left:var(--cut);top:0;height:100%;width:2px;background:#fef3d5;box-shadow:0 0 4px #0006}
+i:after{content:"‹  ›";display:grid;place-items:center;font:600 23px Georgia,serif;position:absolute;left:1px;top:50%;width:38px;height:38px;background:#19323a;border:2px solid #fef3d5;border-radius:100%;transform:translate(-50%,-50%);white-space:pre}
+b{position:absolute;top:13px;background:#11222acc;padding:5px 12px;font-size:13px;letter-spacing:.1em}
+#old{left:13px}#fresh{right:13px}button{background:none;border:0;color:#cbdbd7;padding:6px 1px;border-bottom:2px solid transparent;font:inherit;cursor:pointer}
+button:hover,button[aria-pressed=true]{border-bottom-color:#e3c18b;color:#ffe4af}nav{gap:5px 18px}
+p,footer{color:#b7cbcd}p{margin:14px 0 0}footer{border-top:1px solid #577078;margin-top:16px;padding-top:12px;font-size:13px}
+@media(max-width:680px){.title{gap:4px}small{display:none}a{font-size:12px;padding:6px}b{font-size:11px;padding:3px 6px}nav{gap:2px 11px}i:after{width:28px;height:28px}section{margin:12px 0}}
+</style>
+<main>
+<header><div class="title"><h1>雾港 · 水粉试色</h1><small> MIST HARBOR　 /　 01</small></div><a href="Mist-Harbor.html?study=gouache&mode=walk">进入 3D 漫游　↗</a></header>
+<section><img id="painted" alt="水粉试色"><img id="original" alt="原版"><i></i><b id="old">原版</b><b id="fresh">水粉试色</b><input type="range" min="0" max="100" value="42" aria-label="原版画面所占比例"></section>
+<nav aria-label="场景"></nav><p></p>
+
+</main>
+<script>
+const q=s=>document.querySelector(s)
+const views=[
+['port','旧盐港','看近处水面的碎笔与倒影，再看远端房屋怎样消失在海雾里。'],
+['street','渔行街','看背光石阶、巷口的灯、迎光墙面与旅人背包的深浅。'],
+['village','西坡村','看石灰墙的冷暖变化和墙脚磨损。路边的裸土和窗台仍有补画的空间。'],
+['dock','内港码头','看船帮、船舱玻璃、雨衣和栈桥木板在阴影里的区分。'],
+['ridge','高栈道','看草坡的黄绿变化、栈道侧光与远处的海岬。'],
+['square','钟楼广场','看暖白墙面、冷色投影和水池边缘。广场的石缝仍然偏齐。'],
+['yard','北岸船厂','看工业建筑、木料与港水的色调关系。'],
+['clinic','东岬医院','看临海空地的浅色铺装与远处海岬的雾色。'],
+['ship','电影 · 港内','对照剧情镜头中的近景用色和边缘。'],
+['hospital','电影 · 东岬','看看转场后，近景人物和背景是否仍然容易分辨。']]
+function show(index){
+ const [key,label,note]=views[index]
+ q('#original').src=key+'-A.jpg';q('#painted').src=key+'-B.jpg'
+ q('small').textContent='MIST HARBOR　 /　 '+String(index+1).padStart(2,'0')
+ q('p').textContent=note
+ document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))
+}
+views.forEach(([,label],i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>show(i);q('nav').append(b)})
+const slider=q('input')
+slider.oninput=()=>{q('section').style.setProperty('--cut',slider.value+'%');q('#old').hidden=slider.value<13;q('#fresh').hidden=slider.value>84}
+show(0)
+</script></html>

@@ -16,3 +16,13 @@ Tests/
 
 # Working notes, not part of the release
 TODO.md
+
+# Local site build and JavaScript dependencies
+/_site/
+node_modules/
+
+# Local experiment files do not belong in the public site.
+/results/
+/runs/
+/exp_runs/
+/paper_runs/

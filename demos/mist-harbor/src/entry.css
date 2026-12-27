@@ -1,0 +1,57 @@
+/* Film and walk enter directly. Only the reader needs a book cover. */
+#loader:not(.reading) :is(.jacket-top > span, .jacket-bottom > span) {
+  display: none;
+}
+#loader .loading-inner .loading-status {
+  max-width: 35em;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+#loader.reading .jacket-links {
+  gap: clamp(14px, 2vw, 32px);
+}
+#loader.reading #openFilm {
+  padding-inline: 0;
+  border-color: transparent;
+  background: transparent;
+  text-shadow: 0 1px 5px #062132;
+}
+#loader.reading #openFilm:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  color: var(--brass);
+}
+/* When 3D is unavailable, offer the working reader as the way forward.
+   A recoverable interruption still gets a single, prominent resume button. */
+#loader .entry-recovery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+#loader .entry-recovery:has(.case-return) #retry {
+  padding-inline: 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  color: var(--ivory);
+}
+#loader .entry-recovery .case-return {
+  padding: 12px 19px;
+  font: 600 16px/1.5 var(--serif);
+  background: #f2d49a;
+  border-radius: 2px;
+  color: var(--inked);
+}
+#loader .entry-recovery .case-return:hover {background: #ffe9bd}
+#loader .entry-recovery #retry:hover {text-decoration: underline}
+#loader .case-return:focus-visible {outline: 2px solid var(--brass); outline-offset: 4px}
+@media (max-width: 520px) {
+  #loader.reading .jacket-top > span {display: none}
+  #loader.reading .jacket-top .language {margin-left: 0; margin-right: auto}
+  #loader.reading .jacket-top #people {padding-right: 0}
+  #loader .entry-recovery .case-return {padding: 12px; font-size: 14px}
+}
+@media (prefers-reduced-motion: reduce) {
+  #loader .loading-fill {animation: none}
+}

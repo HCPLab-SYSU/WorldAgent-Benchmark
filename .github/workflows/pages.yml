@@ -1,0 +1,64 @@
+name: Publish WorldAgent and case demos
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' || (github.event_name == 'release' && github.event.release.tag_name == 'ebony-manor-v3.1.1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+          # Cone mode includes the top-level website files automatically.
+          sparse-checkout: |
+            assets
+            cases
+            demo
+            demos/mist-harbor
+            model
+            scripts
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: demos/mist-harbor/package-lock.json
+      - name: Build Mist Harbor
+        working-directory: demos/mist-harbor
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
+      - name: Assemble public site and check the Windows release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_pages.py --check-release
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

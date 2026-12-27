@@ -7,9 +7,10 @@
 A benchmark that measures how well an agent maintains and reasons about a persistent, structured world.
 
 <p align="center">
-  <a href="PAPER_URL"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-B31B1B"></a>
-  <a href="WEBSITE_URL"><img alt="Website" src="https://img.shields.io/badge/Website-live-4CAF50"></a>
-  <a href="DEMO_URL"><img alt="Demo" src="https://img.shields.io/badge/Demo-playable-FF9800"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=en"><img alt="WorldAgent website" src="https://img.shields.io/badge/WorldAgent-Website-214C74"></a>
+  <a href="https://arxiv.org/abs/2609.32692v2"><img alt="WorldAgent paper" src="https://img.shields.io/badge/arXiv-2609.32692-B31B1B"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=en"><img alt="Mist Harbor in 3D" src="https://img.shields.io/badge/Mist_Harbor-Web_3D-137B7C"></a>
+  <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/"><img alt="Investigate Ebony Manor in your browser" src="https://img.shields.io/badge/Ebony_Manor-Web_puzzle-88542F"></a>
   <a href="https://www.python.org/"><img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-blue"></a>
   <a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-required-2496ED"></a>
 </p>
@@ -17,6 +18,27 @@ A benchmark that measures how well an agent maintains and reasons about a persis
 English | [中文](./README_zh.md)
 
 </div>
+
+## 🎬 Interactive demos
+
+Follow a rescue through two lock gates, or check a witness’s account against the hall clock. Both demos open in English and let you switch to Chinese. No model key is required.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/?lang=en"><img width="100%" src="cases/media/harbor-5.webp" alt="The rescue boat at the outer gate"></a>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/?lang=en">Mist Harbor</a></strong>　<code>Ark_003</code></p>
+      <p>The boat has cleared the lock. Did the hospital get the message? Follow the crossing from the deck, the radio station or the shore.</p>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=en">Watch in 3D</a></strong> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=en&amp;mode=walk">Walk</a> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/?lang=en&amp;mode=read">Read</a> · <a href="./demos/mist-harbor/">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/"><img width="100%" src="cases/media/approach.jpg" alt="Ebony Manor from the snowy courtyard"></a>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/">Ebony Manor</a></strong>　<code>manor_night</code></p>
+      <p>Did the switchboard light come on before five? Compare the pianist’s notes with two radio time signals, then replay the events in the miniature hall.</p>
+      <p><strong><a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/">Investigate online</a></strong> · <a href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/#download">Windows x64</a> · <a href="./demos/ebony-manor/">Source</a></p>
+    </td>
+  </tr>
+</table>
 
 ## 🌍 Overview
 
@@ -29,10 +51,13 @@ The agent never touches the world data directly: it interacts through a small MC
   <img src="assets/overview.png" alt="WorldAgent-Benchmark: Track A (world maintenance) and Track B (world-model deduction)" width="95%">
 </p>
 
+> This repository contains 31 World Maintenance cases and 6 World-Model Deduction cases. The research site describes a separate manuscript protocol with 42 Reconstruction and 6 Deduction cases. The demos illustrate existing cases and do not change the scores below.
+
 ---
 
 ## 📑 Contents
 
+- [Interactive demos](#-interactive-demos)
 - [TODO](#-todo)
 - [Install](#-install)
 - [Quick start](#-quick-start)
@@ -49,19 +74,20 @@ The agent never touches the world data directly: it interacts through a small MC
 ## 📋 TODO
 
 - [x] Benchmark cases and evaluation scripts (this release)
-- [ ] Playback scripts
-- [ ] Rendering engine
-- [ ] Playable demo
+- [x] [Mist Harbor](./demos/mist-harbor/) with a four-chapter replay, walking mode and reader
+- [x] [Ebony Manor](https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/) with a browser puzzle and a [Windows game](./demos/ebony-manor/) featuring a bilingual story and an eight-chapter detective campaign in Chinese
+- [x] [Research site and Pages build](./SITE.md)
 - [ ] Development interfaces
 
 ---
 
 ## 📦 Install
 
-Requirements: Python 3.11+, Docker, and API access to a model.
+The commands below run the benchmark from the repository root in Bash on Linux or WSL. Use Python 3.11+ and Docker with Compose v2. Agent runs and model-based judging require API access and may incur charges.
 
 ```bash
 python3.11 -m venv .venv-runner
+source .venv-runner/bin/activate
 .venv-runner/bin/pip install -r benchmark/common/config/requirements-runner.txt
 ```
 
@@ -83,6 +109,8 @@ The reference DSH agent installs the
 package; the version is pinned in `benchmark/common/deploy/dsh/Dockerfile`
 (build command in that file's header).
 
+For World Maintenance scoring, also install Node.js and the configured `dsh` executable on the host running the evaluator. Check `dsh --version` there.
+
 > Model endpoints and limits live in `benchmark/common/config/api_request.json`.
 > The file stores environment variable names only (`api_key_env`), never keys.
 
@@ -92,6 +120,15 @@ package; the version is pinned in `benchmark/common/deploy/dsh/Dockerfile`
 
 Run one case end to end (world-maintenance track, PAOS agent in Docker). All commands run from the repository root.
 
+Validate the Mist Harbor case locally before starting an agent. This checks the four rounds without contacting a model.
+
+```bash
+python3 -B -m benchmark.maintenance_track.authoring.case_validator \
+  benchmark/maintenance_track/Cases/en/Ark_003
+```
+
+For the single run below, set `paos.version` and `paos.commit` in `api_request.json` to match the image you built. The example uses the baseline case `Chen_003`.
+
 ### 1. Initialize a run
 
 Freezes the case's presentation assets and generates the run's config, compose file and workspace:
@@ -100,8 +137,7 @@ Freezes the case's presentation assets and generates the run's config, compose f
 python3 -B -m benchmark.maintenance_track.runtime.paos_runtime \
   benchmark/maintenance_track/Cases/en/Chen_003 run/demo easy \
   --config benchmark/common/config/api_request.json \
-  --image worldagent-paos:local \
-  --paos-version <your PAOS version> --paos-commit <your PAOS commit>
+  --image worldagent-paos:local
 ```
 
 ### 2. Start the runner
@@ -163,7 +199,7 @@ Results are written to `run/demo/Evaluation/` and `run/demo/score.json`. Two sco
 
 Every maintenance case runs at three difficulties, which differ in how much structure the agent must build itself:
 
-| Difficulty | Given at start           | The agent must build |
+| Difficulty | Presets by round           | The agent must build |
 | :--------- | :----------------------- | :------------------- |
 | easy       | map, types, items, rules | —                    |
 | hard       | map, types, items        | rules                |
@@ -175,7 +211,13 @@ Each case ships in English (`Cases/en/`) and Chinese (`Cases/zh/`).
 
 ## 📊 Results
 
-Results from the accompanying paper: 8 frontier models, 840+ runs across both tracks. World-maintenance numbers average the three difficulties (completion / relation). World-model deduction numbers average the open and naming regimes: M1 (pure deduction) / M2 (closed-loop interval prediction) / lookahead / counterfactual.
+### Research site
+
+[Compare the models](https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=en#results) on the two tracks in [Table 2](https://arxiv.org/abs/2609.32692v2). Select any model to see the track average, overall average and available usage metrics. The [GPT-6.3-Astra · Codex](https://hcplab-sysu.github.io/WorldAgent-Benchmark/?lang=en&details=astra#astra) follow-up scored **61.32%** after offline rescoring with Reconstruction v2 and revised Deduction checks. The paper results retain their original scoring.
+
+### Original benchmark release
+
+The original benchmark release reports 840+ runs across both tracks for eight models. World-maintenance numbers average the three difficulties (completion / relation). World-model deduction numbers average the open and naming regimes: M1 (pure deduction) / M2 (closed-loop interval prediction) / lookahead / counterfactual.
 
 | Model | Maintenance completion | Maintenance relation | Deduction M1 | Deduction M2 | Lookahead | Counterfactual |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -198,7 +240,13 @@ Findings that reproduce across all models:
 
 ## 🔁 Batch evaluation
 
+Preview the plan with `--dry-run`. The maintenance task files specify `worldagent-paos:c74eb53`. Before using a local build, match the task file’s `paos.image`, `version` and `commit` to that build.
+
 ```bash
+benchmark/maintenance_track/batches/paos-run.sh --dry-run
+benchmark/deduction_track/batches/paos-run.sh --dry-run
+
+# The following commands run real evaluations. Choose one.
 benchmark/maintenance_track/batches/paos-run.sh benchmark/maintenance_track/batches/task_test.json  # smoke: 1 case
 benchmark/maintenance_track/batches/paos-run.sh    # quick set: 27 tasks
 benchmark/deduction_track/batches/paos-run.sh      # deduction track: full matrix
@@ -211,6 +259,10 @@ Task files and flags: [benchmark/README.md](./benchmark/README.md).
 ## 📁 Repository layout
 
 ```text
+index.html                   bilingual research site
+cases/                       public case pages, stills and the interactive hall clock
+demos/                       Mist Harbor (web) and Ebony Manor (Windows)
+scripts/                     Pages build and local preview
 benchmark/
 ├── common/                  config + container assets shared by both tracks
 │   ├── config/              api_request.json, requirements-runner.txt
@@ -221,7 +273,7 @@ benchmark/
 │   ├── evaluation/          evaluator: LLM judge + settlement
 │   ├── world/               presentation freeze and replay
 │   ├── Cases/               the 31 cases (en/, zh/)
-│   ├── Player/              presentation assets frozen into each Run (playback/renderer: see TODO)
+│   ├── Player/              presentation assets frozen into each Run
 │   └── batches/             batch scripts and task files
 └── deduction_track/
     ├── core/                engine and prediction kernel
@@ -245,17 +297,32 @@ python3 -B -m benchmark.maintenance_track.authoring.case_validator \
 
 # drive the engine directly
 python3 -B -m benchmark.maintenance_track.runtime.engine create benchmark/maintenance_track/Cases/en/Chen_003 run/manual easy
-python3 -B -m benchmark.maintenance_track.runtime.engine apply run/manual request.json
-python3 -B -m benchmark.maintenance_track.runtime.engine query run/manual query.json
-python3 -B -m benchmark.maintenance_track.runtime.engine next-round run/manual
-python3 -B -m benchmark.maintenance_track.runtime.engine finish run/manual
+printf '%s\n' '{"scope":"graph","mode":"list","id":null,"path":null,"query":null,"cursor":null,"limit":3}' > run/manual-query.json
+python3 -B -m benchmark.maintenance_track.runtime.engine query run/manual run/manual-query.json
 ```
+
+The query lists the first three map records. In a full run, use `apply` for operations including `round_end`. Use `next-round` between rounds, then call `finish` once all rounds have closed.
 
 ---
 
 ## 📖 Citation
 
-If you use WorldAgent-Benchmark in your research, please cite:
+For the Reconstruction and Deduction protocols presented on the website, cite the [WorldAgent paper](https://arxiv.org/abs/2609.32692v2).
+
+```bibtex
+@misc{chen2026worldagent,
+  title         = {WorldAgent: Toward Executable and Event-Driven Interactive Worlds},
+  author        = {Weixing Chen and Weipeng Zhang and Hongkuan Lin and Nan An and
+                   Qing Liu and Tao Pu and Yang Liu and Liang Lin},
+  year          = {2026},
+  eprint        = {2609.32692},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2609.32692v2}
+}
+```
+
+For the World Maintenance and World-Model Deduction software in this repository, use the original repository entry below.
 
 ```bibtex
 @misc{worldagent2026,

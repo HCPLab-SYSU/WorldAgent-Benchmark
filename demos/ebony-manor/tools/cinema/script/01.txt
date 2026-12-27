@@ -1,0 +1,51 @@
+# 门里的声音 | 第一天 · 清晨
+@ piano DPW 0 snow | 第一天　清晨　大厅
+-8.0 hold
+D>P talk think lean id:01_040 | 第二遍了。还是低了半个音。
+P>D talk warm look id:01_041 | 您也听见了。爸爸平常可等不到第二遍。
+D>P talk warm turn id:01_042 | 你在叫他？
+P>D talk low fold id:01_043 | 昨晚我说，再也不跟他讲话了。总不能早饭前就认输吧。
+-2.0 view:clock
+W>D enter warm offer id:01_044 | 借个火，罗伊先生。
+-4.0 hold
+P>W talk sharp turn id:01_045 | 科尔，别在琴边抽烟。
+W>P talk warm nod id:01_046 | 好。我陪你等。
+-3.6 view:door knock
+-2.3 prop:tea glass
+O prop:tea low still record id:01_001 | 马丁，把茶端下去吧。让我一个人待一会儿。
+-3.0 view:door
+-2.5 hold
+@ hearth DPBW 0 hearth | 第一天　大厅
+-3.4 view:study
+-2.7 view:study
+B>P talk sad fold id:01_047 | 格林医生说……艾琳小姐，您父亲去世了。
+B>D talk afraid deny id:01_048 | 可七点零七分，老爷还叫我把茶端走。
+D>B talk think lean id:01_049 | 他开门了吗？
+B>D talk low still id:01_050 | 没有，先生。
+P>B talk sad offer id:01_051 | 马丁，给爸爸换壶热的……算了。
+-5.8 view:snow opening
+P>D talk afraid turn id:01_052 | 他特地请一位侦探来，是怕出事吗？
+D>P talk low offer id:01_053 | 信里就一把小钥匙，还有这么一句话。
+D>P talk low still id:01_012 | 罗伊，来听听一个死人的声音。
+P>D talk sad fold id:01_054 | 今天是妈妈的忌日。整整十年了。
+@ dinner OPWR 0 hearth | 昨晚　艾琳的回忆
+P view:dinner low still vo id:01_055 | 昨晚爸爸让人摆了十三副餐具。
+O>P talk warm offer id:01_056 | 替我敬你妈妈一杯吧。她最讨厌人替她默哀。
+P>O talk warm nod id:01_057 | 她更讨厌你拿她的杯子喝酒。
+R>O talk warm lean id:01_058 | 维克多，明天咱们就能签《冬园》的再版合同了。
+W>R talk low turn id:01_059 | 费恩，今天就别谈生意了。
+O>W talk think look id:01_060 | 这回，封面上准备印谁的名字？
+-1.8 prop:book
+O>W talk firm nod id:01_061 | 明早八点，听完再定吧。
+P>O talk sharp deny id:01_062 | 别拿妈妈的事招待客人。我不想再跟您说话了。
+-4.2 hold
+@ piano DPWB 0.2 doubt | 今天　大厅西侧
+P>D talk sad look id:01_063 | 他拿杯子的手，一直在抖。
+-1.4 hold
+W>D talk think lean id:01_064 | 七点零七……我跟你借火那会儿？
+-2.8 hold
+-2.0 view:clock
+D>W talk calm nod id:01_065 | 借火是七点零五。到七分，你一直在我身边。
+D>B talk think turn id:01_066 | 马丁，这两只杯子，动过吗？
+B>D talk firm deny id:01_067 | 没动过，先生。
+D>B talk warm offer id:01_068 | 那就照早上的样子，再走一趟。

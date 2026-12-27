@@ -13,7 +13,7 @@ header::after {background:linear-gradient(90deg,#c48460,#9a412c)}
 .brand {letter-spacing:-.025em}
 nav a:after {height:1px;background:var(--clay)}
 nav a[aria-current],nav a:hover,.kicker,.eyebrow,#figure,#steps {color:var(--clay)}
-#audio,.scroll span:first-child,.arrows button,.circle {border-color:#253f6259}
+.scroll span:first-child,.arrows button,.circle {border-color:#253f6259}
 .lang span,.drag {color:var(--text)}
 .walkthrough,.lightbox {background:#f5f0e3}
 .walkthrough::before,.lightbox::before {
@@ -131,8 +131,7 @@ header:not(.scrolled):not(.open) {
   color:var(--ink);text-shadow:0 1px 5px #06162491;
 }
 header:not(.scrolled):not(.open) .brand img {filter:brightness(0) invert(1) sepia(.4)}
-header:not(.scrolled) #audio,.hero .scroll span:first-child {border-color:#f6d69980}
-header:not(.scrolled) #audio {background:#10283b66}
+.hero .scroll span:first-child {border-color:#f6d69980}
 .hero .scroll,.chart-key {position:absolute;bottom:5svh;color:#fff4dc;font-weight:500}
 .hero .scroll {display:flex;min-height:54px}
 .hero .scroll:hover,.chart-key:hover {color:var(--brass)}

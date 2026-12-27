@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e2232">
+  <title>Ebony Manor · WorldAgent</title>
+  <meta name="description" content="A butler hears a voice behind a closed door. Test his account in the Chapter Atlas, solve the hall clock puzzle online, or investigate Ebony Manor on Windows.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="canonical" href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WorldAgent" />
+  <meta property="og:title" content="Ebony Manor · 乌木庄园 | WorldAgent" />
+  <meta property="og:description" content="Who spoke from behind the study door? Explore the branching chapter map and play a detective puzzle in your browser." />
+  <meta property="og:url" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/ebony-manor/" />
+  <meta property="og:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/ebony-manor.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ebony Manor with glowing windows in the snow" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/ebony-manor.jpg" />
+  <link rel="stylesheet" href="../case.css?v=case2">
+  <link rel="stylesheet" href="../../type.css?v=serif">
+  <link rel="stylesheet" href="../manor.css?v=hall2">
+  <link rel="stylesheet" href="./estate.css">
+  <script defer src="../case.js?v=case2"></script>
+  <script defer src="../manor.js?v=hall2"></script>
+  <script defer src="./estate.js"></script>
+  <link rel="stylesheet" href="../entrance.css">
+  <script defer src="../entrance.js"></script>
+  <link rel="stylesheet" href="../horology.css">
+  <script defer src="../horology.js"></script>
+  <link rel="stylesheet" href="./winter.css">
+  <script defer src="./winter.js"></script>
+  <link rel="stylesheet" href="./orbit.css">
+  <script defer src="./orbit.js"></script>
+  <link rel="stylesheet" href="./score.css">
+  <script defer src="./score.js"></script>
+  <link rel="stylesheet" href="./cast.css">
+  <script defer src="./cast.js"></script>
+  <link rel="stylesheet" href="../proof.css">
+  <script defer src="../proof.js"></script>
+  <link rel="stylesheet" href="./investigation.css?v=still-life">
+  <script defer src="./investigation.js"></script>
+</head>
+<body class="manor">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" data-route href="../../"><img width="36" height="36" alt="" src="../../assets/mark.svg">WorldAgent</a>
+    <nav>
+      <a href="#game" data-zh="游戏介绍" aria-current="location">The game</a>
+      <a href="#atlas" data-zh="章节图谱">Chapter Atlas</a>
+      <a href="#manor" data-zh="在线查案">Play online</a>
+      <a href="#gallery" data-zh="玩法">Game modes</a>
+      <a href="#witnesses" data-zh="人物">People</a>
+      <a href="#download" data-zh="Windows 版">Windows</a>
+    </nav>
+    <div class="languages"><button lang="en" aria-pressed="true">EN</button> / <button lang="zh-CN" aria-pressed="false">中文</button></div>
+  </header>
+  <main>
+    <section id="game" aria-labelledby="game-name">
+      <div class="stills" aria-hidden="true">
+        <img class="lit" src="tea.webp?v=still-life" fetchpriority="high" alt="">
+        <img src="piano.webp" fetchpriority="low" alt="">
+        <img src="../media/manor-dusk.jpg" fetchpriority="low" alt="">
+      </div>
+      <div class="invitation">
+        <div class="eyebrow"><span data-zh="推理冒险游戏">A detective adventure</span><i></i><span data-zh="全八章">Eight chapters</span></div>
+        <h1 id="game-name" data-zh="乌木庄园">Ebony Manor</h1>
+        <div class="prologue" aria-live="polite" aria-atomic="true">
+          <div>
+            <p data-zh="管家是怎么敲门的？">How did the butler knock?</p>
+            <p data-zh="七点零七分，马丁敲了敲书房的门。门里传来熟悉的声音，叫他把茶端走。可他坚称，当时两只手都托着茶盘。">At 7:07, Martin knocked on the study door. A familiar voice told him to take the tea away. Yet he swears both hands were under the tray.</p>
+          </div>
+          <div hidden>
+            <p data-zh="艾琳为什么故意弹错两次？">Why play the wrong note twice?</p>
+            <p data-zh="只要艾琳弹错一个音，父亲就会下楼纠正。今天清晨，她把同一小节又弹了一遍，还是低了半个音。楼梯上始终没有脚步声。">Irene’s father always comes downstairs to correct her first mistake. At dawn she plays the passage again, still half a tone flat. The stairs stay silent.</p>
+          </div>
+          <div hidden>
+            <p data-zh="谁寄来了那把钥匙？">Who sent the key?</p>
+            <p data-zh="侦探罗伊拆开信封，一把小钥匙滑了出来。信上只写了一行字，邀他来庄园听听一个死人的声音。">A small key slips out of an envelope addressed to Detective Roy. The letter is just one line long. It invites him to the manor to hear a dead man speak.</p>
+          </div>
+        </div>
+        <p class="role" data-zh="走访庄园里的十四处地点，复验物证，找出证词里说不通的地方。">Search 14 locations, re-create what witnesses saw and put their stories to the test.</p>
+        <div class="invitation-links">
+          <a href="#manor"><span data-zh="在线试玩钟表谜题">Play the clock puzzle</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#download"><svg aria-hidden="true"><use href="#down"/></svg><span data-zh="Windows 完整版">Windows edition</span></a>
+        </div>
+      </div>
+      <div class="reel">
+        <div class="reel-choices">
+          <button type="button" aria-pressed="true"><span>01</span><b data-zh="两只茶杯">Two teacups</b></button>
+          <button type="button" aria-pressed="false"><span>02</span><b data-zh="错音">A wrong note</b></button>
+          <button type="button" aria-pressed="false"><span>03</span><b data-zh="邀请信">The invitation</b></button>
+        </div>
+        <a href="#atlas">
+          <svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 21H18C30 21 28 7 42 7H61M18 21C31 21 30 34 45 34H61M18 21H61"/><circle cx="4" cy="21" r="3"/><circle cx="64" cy="7" r="3"/><circle cx="64" cy="21" r="3"/><circle cx="64" cy="34" r="3"/></svg>
+          <span data-zh="探索章节图谱">Explore the Chapter Atlas</span><svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section id="atlas" aria-labelledby="atlas-title">
+      <div class="atlas-intro">
+        <div class="eyebrow"><span data-zh="雪夜回响">Echoes in the Snow</span><i></i><span data-zh="第二章">Chapter II</span></div>
+        <h2 id="atlas-title" data-zh="两只茶杯">Two Teacups</h2>
+        <p data-zh="门内传来两声轻响，随后才有人说话。要验证马丁的证词，你会先试哪一步？">Two faint clinks, then a voice behind the study door. How would you test Martin’s account?</p>
+      </div>
+      <div class="atlas-options">
+        <button type="button" data-plate="film" aria-pressed="true"><span data-zh="追踪正片">Follow the film</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" data-plate="echo" aria-pressed="false"><span data-zh="封住门缝">Seal the gap</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" data-plate="cups" aria-pressed="false"><span data-zh="换一套茶具">Change the cups</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" data-plate="links" aria-pressed="false"><span data-zh="比对证据">Compare evidence</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+      <figure class="atlas-plate">
+        <button class="atlas-open" type="button" aria-haspopup="dialog">
+          <img width="2560" height="1440" loading="lazy" src="atlas-film-en.webp" alt="Chapter II · Two Teacups">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg><span data-zh="放大图谱">Enlarge map</span></span>
+        </button>
+        <figcaption aria-live="polite" aria-atomic="true">
+          <p data-zh="金线记录正片，银线是其他可能。试选一条假设路线，看看它从哪里分岔。">Gold follows the film. Silver marks other possibilities. Choose a test to see where the paths divide.</p>
+          <p hidden data-zh="封住门缝再敲一次，声音变闷了。沿青色路线想一想，走廊里的人到底能听清多少？">The knock sounds duller with the gap sealed. Follow the teal path. How much could someone in the corridor really hear?</p>
+          <p hidden data-zh="茶具换了，重量也变了。沿青色路线看管家的握法，重演还能还原那天早晨吗？">A different tea set changes the weight of the tray. Trace the teal path. Can Martin still hold it the way he did that morning?</p>
+          <p hidden data-zh="把听见的声音与地毯上的铜屑、医生抵达的时间并排核对。哪一条线索能证明主人当时还活着？">Compare what Martin heard with the brass filings on the rug and the doctor’s arrival time. Which clue could establish when the master was last alive?</p>
+        </figcaption>
+      </figure>
+      <div class="atlas-note">
+        <span data-zh="Windows 版实机图谱 · 假设路线仅供对照，不会改写剧情或存档。">In-game Chapter Atlas · These what-if paths leave the film and your save untouched.</span>
+        <a href="#manor"><span data-zh="动手解开大厅谜题">Try the hall puzzle</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <dialog class="map-reader" aria-labelledby="reader-title">
+        <div class="reader-bar">
+          <strong id="reader-title"></strong>
+          <button type="button" class="reader-scale" aria-pressed="false"><span data-zh="放大">Zoom in</span><span hidden data-zh="适合窗口">Fit to screen</span></button>
+          <button type="button" class="reader-close" autofocus><span data-zh="关闭">Close</span> ×</button>
+        </div>
+        <div class="reader-window" tabindex="0"><img alt="" draggable="false" width="2560" height="1440"></div>
+        <div class="reader-routes"></div>
+      </dialog>
+    </section>
+
+    <section id="manor" aria-labelledby="case-title" data-scene="hall" data-act="0" data-fullcase>
+      <div class="em-header">
+        <div class="eyebrow"><span data-zh="在线试玩">Play online</span><i></i><span data-zh="九点钟声 · 第一章试玩">The Nine O’Clock Bell · I</span></div>
+        <p id="case-title" data-zh="大厅里的钟">The hall clock</p>
+        <h2 id="manor-title"><span>Did the light come on</span> <span>before five?</span></h2>
+        <p id="em-intro">Two times on the back of a score. One clock that nobody was allowed to touch.</p>
+      </div>
+      <figure class="em-figure">
+        <div class="em-stage">
+          <svg class="em-dial" aria-hidden="true" viewBox="-300 -300 600 600">
+            <circle r="291"/><circle r="286"/><circle r="265"/><circle r="243"/>
+            <g id="em-ticks"></g>
+            <path d="M0 -330V330M-330 0H330" stroke-dasharray="1 7"/>
+          </svg>
+          <div class="em-estate" hidden>
+            <img src="../media/estate.webp" alt="" width="2400" height="1424" loading="lazy" />
+            <div class="em-flakes" aria-hidden="true"></div>
+            <button type="button" id="em-door" data-view="hall">
+              <span data-zh="进入大厅">Enter the hall</span><svg><use href="#arrow"/></svg>
+            </button>
+          </div>
+          <div class="em-interior">
+            <div class="em-window">
+              <img class="em-photo" src="../media/hall-hall.webp" alt="The entrance hall" />
+              <canvas id="em-canvas" tabindex="-1"></canvas>
+            </div>
+            <div class="em-pins">
+              <button data-view="clock" style="--x:40%;--y:27%"><span data-zh="座钟">Clock</span></button>
+              <button data-view="phone" style="--x:56.5%;--y:45%"><span data-zh="接线灯">Lamp</span></button>
+              <button data-view="coat" style="--x:79.6%;--y:45%"><span data-zh="衣帽架">Coat stand</span></button>
+            </div>
+            <button id="em-wide" data-view="hall" hidden>
+              <svg viewBox="0 0 24 24"><path d="M3 8V3H8M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg>
+              <span data-zh="返回全景">Full view</span>
+            </button>
+          </div>
+        </div>
+        <figcaption>
+          <div><i id="em-plate">I</i><strong id="em-location"></strong></div>
+          <button type="button" id="em-toggle" data-view="hall"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg><span></span></button>
+          <span id="em-hint" hidden><svg viewBox="0 0 24 24"><path d="M9 19 4 16l4-4M4 16c9 4 18 0 18-4s-6-6-11-6-9 3-9 5"/></svg><span data-zh="拖动旋转">Drag to rotate</span></span>
+        </figcaption>
+      </figure>
+      <div class="em-book">
+        <div class="em-index">
+          <span id="em-number"></span>
+          <span id="em-progress" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <button type="button" id="em-reset"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg><span data-zh="重置">Reset</span></button>
+        </div>
+        <div class="em-notes" aria-live="polite" aria-atomic="true">
+          <div id="em-sheet">
+            <button data-view="phone" class="em-entry">
+              <svg viewBox="0 0 32 32"><path d="M6 26h20v3H6zM9 23V14a7 7 0 0 1 14 0v9zm3 0h8M13 19v-5a3 3 0 0 1 6 0M16 1v2M5 5l2 2M27 5l-2 2M2 15h3m22 0h3"/></svg>
+              <time>17:02</time><span data-zh="接线台上的灯亮了">The switchboard lights up</span><svg><use href="#arrow"/></svg>
+            </button>
+            <button data-view="coat" class="em-entry">
+              <svg viewBox="0 0 32 32"><path d="m13 3-8 5-3 16 4 1 4-12-2 15h16l-2-15 4 12 4-1-3-16-8-5M13 3h6l-3 13v12M13 3l3 13m-6-9 6 9 6-9M12 21h1m6 0h1"/></svg>
+              <time>17:09</time><span data-zh="医生取走了大衣">The doctor takes the coat</span><svg><use href="#arrow"/></svg>
+            </button>
+            <button class="em-action" type="button" id="em-begin"><span data-zh="翻开校时簿">Open the clock log</span><svg><use href="#arrow"/></svg></button>
+          </div>
+          <div id="em-log" hidden>
+            <div class="em-ledger">
+              <div><span data-zh="广播报时">Radio signal</span><time>16:30</time><time>17:30</time></div>
+              <div><span data-zh="大厅钟面">Hall clock</span><time>16:37</time><time>17:37</time></div>
+            </div>
+            <p data-zh="把大厅钟的读数换成实际时间，该怎么调？">How should you correct the hall clock readings?</p>
+            <div class="em-options">
+              <button data-adjust="7" data-zh="加 7 分">+7 min</button>
+              <button data-adjust="-7" data-zh="减 7 分">−7 min</button>
+              <button data-adjust="0" data-zh="不变">No change</button>
+              <button data-adjust="-2" data-zh="减 2 分">−2 min</button>
+            </div>
+          </div>
+          <div id="em-question" hidden>
+            <div class="em-ledger">
+              <div><span data-zh="大厅钟面">Hall clock</span><time>17:02</time><time>17:09</time></div>
+              <div><span data-zh="乐谱背面">Pencil notes</span><span data-zh="灯亮">Lamp lit</span><span data-zh="取衣">Coat taken</span></div>
+            </div>
+            <p data-zh="当电台报时五点整，哪件事已经发生了？">Which events had happened by five on the radio?</p>
+            <div class="em-options">
+              <button data-guess="0" data-zh="都没发生">Neither</button>
+              <button data-guess="1" data-zh="只有灯亮过">Only the light</button>
+              <button data-guess="2" data-zh="两件都发生了">Both</button>
+            </div>
+          </div>
+          <div id="em-replay" hidden>
+            <div class="em-times">
+              <label for="em-slider"><span data-zh="实际时间">True time</span><b id="em-actual"></b></label>
+              <span><span data-zh="大厅钟面">Hall clock</span><b id="em-reading"></b></span>
+            </div>
+            <div class="em-line">
+              <input type="range" id="em-slider" min="1013" max="1024" step="1" value="1020" />
+              <button data-at="1015" style="left:18.18%"><span>16:55</span><span data-zh="灯亮">Light</span></button>
+              <button data-at="1022" style="left:81.82%"><span>17:02</span><span data-zh="取衣">Coat</span></button>
+            </div>
+            <div class="em-playbar"><button id="em-play" class="em-action"><svg><use href="#play"/></svg><span></span></button><span id="em-event"></span></div>
+          </div>
+          <p id="em-feedback" hidden></p>
+        </div>
+      </div>
+      <a href="#score" class="em-below"><svg viewBox="0 0 24 24"><path d="M12 2v19m-6-6 6 6 6-6"/></svg><span data-zh="查看乐谱">Examine the score</span></a>
+    </section>
+<section id="score" aria-labelledby="score-title">
+  <div class="sc-desk">
+    <div class="sc-book" aria-hidden="true"></div>
+    <button class="sc-turn" type="button" aria-pressed="false" aria-labelledby="sc-direction" aria-controls="sc-caption">
+      <span class="sc-page" aria-hidden="true">
+        <span class="sc-face sc-front">
+          <svg viewBox="0 0 400 492">
+            <defs>
+              <g id="sc-clef" fill="currentColor" stroke="none">
+                <path d="M7 11C-5 6 13-14 10-23C8-30 3-20 4-11L10 20Q11 26 6 26Q0 25 3 21Q8 19 7 24Q6 26 5 25C12 26 8 12 8 10C16 8 18-5 8-5C0-4 1 7 7 6C1 4 6-4 10-1C15 2 11 10 7 9C-5 7 3-4 8-12C19-27 6-32 4-17C3-6-11-3-4 7C1 14 13 13 16 5C18-4 11-8 6-4L6-2C14-6 18 10 7 11ZM5-13Q7-25 9-22Q12-20 5-10Z" fill-rule="evenodd" transform="translate(5 12) scale(.8)"/>
+                <path d="M5-4Q10 12 12 28Q12 34 8 34" fill="none" stroke="currentColor"/>
+              </g>
+              <g id="sc-bass" fill="currentColor" stroke="none">
+                <path d="M0 20C21 14 13-5 4 0C0 2 0 8 4 8C7 8 8 3 4 3C7-3 17 8 0 20Z"/>
+                <circle cx="16" cy="3" r="1.25"/><circle cx="16" cy="9" r="1.25"/>
+              </g>
+              <path id="sc-flourish" d="M0 0q-12-8-18-2t7 3q-12-5-23 2t-24 0q16 4 17-3t-11 0q6 2 12-3t-14-1t-26 1M-81 0l-5 1 5 1z" stroke-width=".8"/>
+              <g id="sc-staff">
+                <path d="M0 0H320M0 6H320M0 12H320M0 18H320M0 24H320M0 0V24M320 0V24" stroke-width=".65"/>
+              </g>
+              <g id="sc-fragment">
+                <use href="#sc-flourish" x="200" y="35"/><use href="#sc-flourish" transform="translate(200 35) scale(-1 1)"/>
+                <text x="200" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="32" letter-spacing="5.5" fill="currentColor" stroke="none">PIANO</text>
+                <text x="39" y="95" font-family="Georgia,serif" font-style="italic" font-size="12" fill="currentColor" stroke="none">Andante</text>
+                <g class="sc-music"></g>
+                <use href="#sc-flourish" transform="translate(200 461) scale(.6)"/>
+                <use href="#sc-flourish" transform="translate(200 461) scale(-.6 .6)"/>
+              </g>
+            </defs>
+            <use href="#sc-fragment"/>
+            <path d="M225 273q-27-10-20-18t22-6q23 1 11 20t-34-6M224 245q12-2 20 9M191 273l-12 8m13-4-6 8" stroke="#ad3e28" stroke-width="1.6" opacity=".82"/>
+          </svg>
+          <span class="sc-clip"></span>
+        </span>
+        <span class="sc-face sc-back">
+          <svg viewBox="0 0 400 492">
+            <use href="#sc-fragment" transform="translate(400 0) scale(-1 1)" opacity=".07"/>
+            <g transform="translate(35 104) rotate(-2)" stroke="#3c3640">
+              <path d="M0 43l14-31-3 34m12-27 22-4-19 30m5-13 14-4m11-5-1 2m-3 15-1 2m32-22c-13-16-29 29-10 25 7-2 16-26 8-31m12 10c2-15 29-16 7 6l-11 14q11-3 21-2M-2 51q55-4 123-5" stroke-width="2.5"/>
+              <path d="M4 63q65-6 99-10" stroke-width="1.1"/>
+              <text x="134" y="43" font-family="Segoe Script,Bradley Hand,Georgia,serif" font-style="italic" font-size="25" stroke="none" fill="#3c3640" data-zh="接线灯亮">Lamp on</text>
+              <path d="M286 25q-1-19 14-19t14 18l1 10h-30zm-2 12h33v4h-33zm12-9V18q5-12 10 0v9m-5-27v-7m16 16 7-5m-46 1 5 4m-4 15-8-1m50 0 7-1m-37 0 2-9" stroke-width="1.9"/>
+            </g>
+            <g transform="translate(34 257) rotate(1)" stroke="#3c3640">
+              <path d="M0 39l13-23-4 30m15-27 22-5-23 32m4-14 16-3m13-3-1 2m-4 13-1 2m31-22c-13-15-26 32-9 23 14-8 17-37 5-29m19 30q10-19 12-29c-10-9-23 21-9 14q7-3 8-8M4 52q39-5 112-6" stroke-width="2.6"/>
+              <text x="130" y="43" font-family="Segoe Script,Bradley Hand,Georgia,serif" font-size="22" font-style="italic" stroke="none" fill="#3c3640" data-zh="医生取衣">Coat gone</text>
+              <path d="M285 5l-15 8-5 25 7 3 9-18-4 33 34-3-5-34 10 21 9-3-9-27-15-5-4-4h-9l-3 4 11 18-2 26m-1-25 8-18-10 4-5-5m9 18-14-9 3-3-4-3m17 15 10-9-3-3 2-3m-10 20 1-1m-1 10 1-1" stroke-width="1.8"/>
+              <path d="M-2 61q36-7 81-5M257 62q33-5 64-1" stroke-width="1.1"/>
+            </g>
+            <path d="M31 398q133-6 314-5M65 394l202-1" stroke-width="1.1" opacity=".45"/>
+          </svg>
+          <span class="sc-clip"></span>
+        </span>
+      </span>
+    </button>
+    <span class="sc-pencil" aria-hidden="true"></span>
+  </div>
+  <div class="sc-text">
+    <div class="eyebrow"><span data-zh="现场物证">Exhibit I</span><i></i><span data-zh="铅笔与纸">Pencil on paper</span></div>
+    <h2 id="score-title" data-zh="钢琴师的乐谱">The pianist’s score</h2>
+    <div id="sc-caption" aria-live="polite">
+      <p data-zh="五线谱背后透出了铅笔印。翻到背面，看看钢琴师在演奏之间记下了什么。">Look closely. A few lines of pencil show through the paper. Turn the sheet over to see what the pianist noticed between passages.</p>
+      <p hidden data-zh="两件事，两行字。时间都来自大厅的钟。接线灯能告诉你有人打过电话，可它能告诉你是谁打来的吗？">Two entries, both timed by the hall clock. The lamp gives away a call. Can it tell you who placed it?</p>
+    </div>
+    <button class="sc-toggle" type="button" aria-pressed="false" aria-controls="sc-caption">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M6 11V4h16v7M6 19v5h16v-5M3 12c-11 10 34 10 22 0M5 15l4 4-5 3"/></svg>
+      <span id="sc-direction"><span data-zh="翻到背面">Turn the page</span><span data-zh="翻回正面" hidden>See the music</span></span>
+    </button>
+    <div class="sc-open" hidden>
+      <button type="button" data-exhibit="phone"><time>17:02</time><span data-zh="查看接线台">Inspect the switchboard</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" data-exhibit="coat"><time>17:09</time><span data-zh="查看衣帽架">Inspect the coat stand</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+    <section id="gallery" aria-labelledby="estate-title">
+      <div class="album-rule" aria-hidden="true">
+        <svg viewBox="0 0 150 46">
+          <g id="album-sprig">
+            <path d="M4 24h31c6 0 9-3 10-7s-5-5-5-1 8 3 12 8c2 3-1 10-6 8-6-2-6-9-1-9 4 0 5 4 2 5m-33-8h15c5 0 6-6 2-6-2 0-3 3-1 3"/>
+            <path d="m0 24 7-2v4zm28 4q8-3 11 2-6 2-11-2" fill="currentColor"/>
+          </g>
+          <use href="#album-sprig" transform="translate(150) scale(-1 1)"/>
+          <path d="M57 12h36v24H57zM62 12V8h7v4m10 0 2-6h5l2 6m-13 9c-3 0-4 2-4 4M57 15h36M66 36l-2 4m20-4 2 4"/>
+          <circle cx="75" cy="25" r="8"/><circle cx="75" cy="25" r="6"/><circle cx="61" cy="19" r="1"/>
+        </svg>
+      </div>
+      <div class="folio">
+        <div class="eyebrow"><span data-zh="实机相册">Field album</span><i></i><span data-zh="完整游戏">Windows edition</span></div>
+        <h2 id="estate-title" data-zh="一座庄园，三种视角">Inside the manor</h2>
+        <div class="leaves">
+          <div>
+            <button id="tab0" aria-controls="leaf0" aria-expanded="true"><i>01</i><span data-zh="侦探调查">Investigate</span><svg><use href="#arrow"/></svg></button>
+            <p id="leaf0" data-zh="在《九点钟声》中复验实物、当面对质，章末用证据为推断辩护。想换条路追查？从「足迹」里回到一次决定前，保留原案，另开分支。">Inspect objects, confront witnesses and defend your deductions at the end of each chapter. Reopen an earlier decision in History to try a different lead while keeping your original case. Testimony and puzzles are in Chinese.</p>
+          </div>
+          <div>
+            <button id="tab1" aria-controls="leaf1" aria-expanded="false"><i>02</i><span data-zh="剧情放映">Follow the story</span><svg><use href="#arrow"/></svg></button>
+            <p id="leaf1" hidden data-zh="在《雪夜回响》中跟随十三位人物。章末按 G 打开图谱，追踪分支、查看世界记录、比对证据。可切换中英文配音和字幕。">Follow thirteen characters through Echoes in the Snow with English or Mandarin voices and subtitles. Press G after a chapter to explore its paths, world log and evidence links.</p>
+          </div>
+          <div>
+            <button id="tab2" aria-controls="leaf2" aria-expanded="false"><i>03</i><span data-zh="自由观察">Observe freely</span><svg><use href="#arrow"/></svg></button>
+            <p id="leaf2" hidden data-zh="暂停时间，跟随另一位目击者，看清同一时刻别处发生的事。自由观察包含关键剧透，建议查案后再体验。">Pause the recording and follow a different witness. See what happened elsewhere at that same instant. This mode reveals spoilers, so try it after your investigation.</p>
+          </div>
+        </div>
+      </div>
+      <figure class="plate">
+        <div class="prints">
+          <img src="../media/12-watch.jpg" loading="lazy" alt="The detective campaign" class="shown">
+          <img src="../media/story-en.png" loading="lazy" alt="Echoes in the Snow">
+          <img src="../media/observe-en.png" loading="lazy" alt="Observation mode">
+        </div>
+        <figcaption>
+          <span class="plate-label" aria-live="polite" aria-atomic="true">
+            <span data-zh="怀表">The pocket watch</span>
+            <span data-zh="雪夜回响" hidden>Echoes in the Snow</span>
+            <span data-zh="跟随目击者" hidden>Following a witness</span>
+          </span>
+          <span class="plate-nav">
+            <button class="plate-prev" type="button"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg><span data-zh="上一张">Previous photo</span></button>
+            <span id="plate-num">01 / 03</span>
+            <button class="plate-next" type="button"><svg aria-hidden="true"><use href="#arrow"/></svg><span data-zh="下一张">Next photo</span></button>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+<section id="witnesses" aria-labelledby="wc-title">
+      <div class="wc-house">
+        <div class="wc-heading">
+          <p class="eyebrow"><span data-zh="雪夜回响">Echoes in the Snow</span><i></i><span data-zh="人物志">Cast</span></p>
+          <h2 id="wc-title" data-zh="庄园里的人">People of the manor</h2>
+        </div>
+        <div class="wc-stage" aria-hidden="true">
+          <svg class="wc-rose" viewBox="0 0 560 560">
+            <defs>
+              <g id="wc-lancet">
+                <path d="M0 0C-8 98-72 141 0 238C72 141 8 98 0 0ZM0 0V238M0 31C-8 98-53 155 0 217C53 155 8 98 0 31Z"/>
+                <path d="M0 256l-5-8 5-8 5 8Z" fill="currentColor"/>
+                <circle cy="265" r="2" fill="currentColor"/>
+                <g transform="rotate(11.25)"><path d="M0 30Q-2 166-47 234Q-21 236 0 202Q21 236 47 234Q2 166 0 30ZM-44 235Q-16 236 0 262Q16 236 44 235"/><circle cy="227" r="10"/><path d="M0 233l-4-6 4-6 4 6Z" fill="currentColor"/></g>
+              </g>
+              <g id="wc-lobes"><use href="#wc-lancet"/><use href="#wc-lancet" transform="rotate(22.5)"/><use href="#wc-lancet" transform="rotate(45)"/><use href="#wc-lancet" transform="rotate(67.5)"/></g>
+            </defs>
+            <g transform="translate(280 280)">
+              <circle r="273"/><circle r="269" stroke-width="2"/><circle r="262" stroke-dasharray="1 3.9"/>
+              <circle r="257"/><circle r="240" stroke-width="1.5"/>
+              <use href="#wc-lobes"/><use href="#wc-lobes" transform="rotate(90)"/><use href="#wc-lobes" transform="rotate(180)"/><use href="#wc-lobes" transform="rotate(270)"/>
+            </g>
+          </svg>
+          <div class="wc-players">
+            <img src="./person-roy.webp" alt="" width="960" height="1440" loading="lazy" decoding="async" data-place="0">
+            <img src="./person-irene.webp" alt="" width="960" height="1440" loading="lazy" decoding="async" data-place="1">
+            <img src="./person-martin.webp" alt="" width="960" height="1440" loading="lazy" decoding="async" data-place="2">
+            <img src="./person-lucy.webp" alt="" width="960" height="1440" loading="lazy" decoding="async" data-place="-2">
+            <img src="./person-hart.webp" alt="" width="960" height="1440" loading="lazy" decoding="async" data-place="-1">
+          </div>
+        </div>
+        <div class="wc-detail" aria-live="polite" aria-atomic="true">
+          <div class="wc-bio" id="wc-bio-0" role="tabpanel" aria-labelledby="wc-id-0">
+            <h3><span data-zh="罗伊">Roy</span><small data-zh="侦探">The detective</small></h3>
+            <p data-zh="罗伊应邀来到庄园。信封里藏着一把小钥匙，信上只有一行字，邀他来听听一个死人的声音。">A letter brings Roy to the manor. Inside the envelope he finds a tiny key and one line asking him to come and hear the dead speak.</p>
+            <p class="wc-clue" data-zh="小钥匙能打开什么？">What does the key open?</p>
+          </div>
+          <div class="wc-bio" id="wc-bio-1" role="tabpanel" aria-labelledby="wc-id-1" hidden>
+            <h3><span data-zh="艾琳">Irene</span><small data-zh="钢琴师">The pianist</small></h3>
+            <p data-zh="每次弹错一个音，父亲都会下楼纠正。今天清晨，艾琳把同一小节弹了两遍，两次都低了半个音。">Her father always comes downstairs at the first wrong note. This morning Irene plays the same passage twice, half a tone flat.</p>
+            <p class="wc-clue" data-zh="今天的庄园怎么这么安静？">Why is the house so quiet?</p>
+          </div>
+          <div class="wc-bio" id="wc-bio-2" role="tabpanel" aria-labelledby="wc-id-2" hidden>
+            <h3><span data-zh="马丁">Martin</span><small data-zh="管家">The butler</small></h3>
+            <p data-zh="七点零七分，马丁端着茶来到书房外。门里传出熟悉的声音，让他把茶端走。门始终没开。">At seven past seven Martin takes tea to the study. A familiar voice tells him to go away. The door stays shut.</p>
+            <p class="wc-clue" data-zh="门后是谁在说话？">Whose voice did he hear?</p>
+          </div>
+          <div class="wc-bio" id="wc-bio-3" role="tabpanel" aria-labelledby="wc-id-3" hidden>
+            <h3><span data-zh="露西">Lucy</span><small data-zh="女佣">The maid</small></h3>
+            <p data-zh="露西从十二岁起就在厨房帮忙。清晨她打碎了一只茶碟，换上了一只镶着细细金边的茶杯。">Lucy has worked in the kitchen since she was twelve. This morning she breaks a saucer and sets out a cup with a delicate gold rim.</p>
+            <p class="wc-clue" data-zh="平常是谁用这只杯子喝茶？">Who usually drinks from that cup?</p>
+          </div>
+          <div class="wc-bio" id="wc-bio-4" role="tabpanel" aria-labelledby="wc-id-4" hidden>
+            <h3><span data-zh="哈特">Hart</span><small data-zh="猎人">The hunter</small></h3>
+            <p data-zh="院子里，哈特抬头看见书房的灯亮着。有人正在翻动柜子。他没有停下脚步。">From the yard, Hart sees a light in the study. Someone is going through a cupboard. He keeps walking.</p>
+            <p class="wc-clue" data-zh="他为什么没去敲门？">Why didn’t he knock?</p>
+          </div>
+        </div>
+        <div class="wc-selector">
+          <div class="wc-names" role="tablist" aria-labelledby="wc-title">
+            <button type="button" class="wc-tab" id="wc-id-0" role="tab" aria-controls="wc-bio-0" aria-selected="true" tabindex="0"><span>01</span><b data-zh="罗伊">Roy</b></button>
+            <button type="button" class="wc-tab" id="wc-id-1" role="tab" aria-controls="wc-bio-1" aria-selected="false" tabindex="-1"><span>02</span><b data-zh="艾琳">Irene</b></button>
+            <button type="button" class="wc-tab" id="wc-id-2" role="tab" aria-controls="wc-bio-2" aria-selected="false" tabindex="-1"><span>03</span><b data-zh="马丁">Martin</b></button>
+            <button type="button" class="wc-tab" id="wc-id-3" role="tab" aria-controls="wc-bio-3" aria-selected="false" tabindex="-1"><span>04</span><b data-zh="露西">Lucy</b></button>
+            <button type="button" class="wc-tab" id="wc-id-4" role="tab" aria-controls="wc-bio-4" aria-selected="false" tabindex="-1"><span>05</span><b data-zh="哈特">Hart</b></button>
+          </div>
+          <div class="wc-turn">
+            <button type="button" class="wc-prev"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 10H27M10 1L1 10L10 19"/></svg><span data-zh="上一位">Previous person</span></button>
+            <button type="button" class="wc-next"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M1 10H27M18 1L27 10L18 19"/></svg><span data-zh="下一位">Next person</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="download">
+      <div>
+        <div class="eyeline">Windows x64 <i></i> v3.1.1</div>
+        <h2 data-zh="继续调查">Continue the investigation</h2>
+        <p data-zh="解压后运行「开始调查.cmd」，选择「开始调查」。完整菜单请运行 EbonyManor.exe。首次调查可直接离线开始，不需要账号或模型密钥。">Extract the ZIP, run Start Investigation.cmd, then choose Start case. Detective puzzles and testimony are in Chinese. For the story with English voices and subtitles, run Play Story.cmd. Both work offline.</p>
+        <p class="fine" data-zh="需要支持 Vulkan 的 64 位 Windows 电脑。程序未签名，请核对下载包的 SHA-256 校验值。">64-bit Windows with Vulkan support required. The executable is unsigned. Check the SHA-256 digest before playing.</p>
+      </div>
+      <div class="download-links">
+        <svg class="estate-seal" aria-hidden="true" viewBox="-60 -60 120 120">
+          <defs>
+            <linearGradient id="wax" x1="0%" x2="65%" y2="100%"><stop stop-color="#7e1c16"/><stop offset=".26" stop-color="#c44831"/><stop offset=".68" stop-color="#8d1e19"/><stop offset="1" stop-color="#511312"/></linearGradient>
+            <linearGradient id="impression" x1="100%" y1="5%" x2="22%" y2="95%"><stop stop-color="#ffb06e"/><stop offset=".36" stop-color="#7f1c15"/><stop offset="1" stop-color="#d34f37"/></linearGradient>
+            <path id="monogram" d="M-19-19V9M-24-19H0v6M-24 9H-1V4M-19-5H-5M-5-9v8M-8 19H1M-4 19V-10L8 12l11-22v29M-9-10h5m23 0h5m-10 29h10"/>
+          </defs>
+          <path fill="url(#wax)" stroke="#832219" stroke-width="1" d="M-9-55Q1-58 14-53T32-45Q42-44 45-33Q55-28 54-18T57-3Q58 15 51 21Q51 31 40 36Q34 49 17 50Q9 59-6 54Q-21 57-29 46Q-47 42-47 31Q-58 20-53 9Q-60-4-53-17Q-54-33-42-35Q-38-47-24-48T-9-55Z"/>
+          <circle r="45" fill="url(#wax)" stroke="url(#impression)" stroke-width="6"/>
+          <circle r="39" stroke="#dc7652" stroke-width="1"/>
+          <circle r="33" stroke="#e38960" stroke-dasharray=".35 3.55"/>
+          <use href="#monogram" transform="translate(0 1)" stroke="#51140f" stroke-width="3.8"/>
+          <use href="#monogram" stroke="#ed9063" stroke-width="1.9"/>
+          <path d="M-5-26h10l-5-3zM-5 26h10l-5 3z" fill="#f4a171"/>
+        </svg>
+        <span class="estate-signature" data-zh="乌木庄园">Ebony Manor</span>
+        <a class="primary" download href="https://github.com/HCPLab-SYSU/WorldAgent-Benchmark/releases/download/ebony-manor-v3.1.1/EbonyManor-Native-v3.1.1-Win64.zip"><svg><use href="#down"/></svg><span data-zh="下载游戏　·　331 MiB">Download game　·　331 MiB</span></a>
+        <a href="https://github.com/HCPLab-SYSU/WorldAgent-Benchmark/releases/download/ebony-manor-v3.1.1/EbonyManor-Native-v3.1.1-Win64.zip.sha256" download><span data-zh="下载 SHA-256 校验文件">Download SHA-256 checksum</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a data-route href="../../"><svg class="back"><use href="#arrow"/></svg><span data-zh="返回 WorldAgent">Back to WorldAgent</span></a>
+    <a data-route href="../mist-harbor/"><span data-zh="雾港">Mist Harbor</span><svg><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

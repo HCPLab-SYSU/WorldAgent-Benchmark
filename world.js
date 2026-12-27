@@ -13,7 +13,7 @@ const parameters = new URLSearchParams(location.search);
 let zh = parameters.get("lang") === "zh";
 let scene = 0,
   step = 0,
-  track = 1;
+  track = parameters.get("track") === "reconstruction" ? 0 : 1;
 const local = (en, cn) => (zh ? cn : en);
 const texts = all("[data-zh]").map((node) => [node, node.textContent]);
 const title = document.title;
@@ -117,59 +117,6 @@ const events = [
     "再试一次",
   ],
 ];
-// Quiet surf with a slow swell, synthesized on the device after opt-in.
-let sound;
-function harborSound() {
-  const ac = new AudioContext();
-  const buffer = ac.createBuffer(1, ac.sampleRate * 6, ac.sampleRate);
-  const data = buffer.getChannelData(0);
-  for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
-  const master = ac.createGain();
-  master.gain.setValueAtTime(0, ac.currentTime);
-  master.gain.linearRampToValueAtTime(0.28, ac.currentTime + 1.6);
-  master.connect(ac.destination);
-  for (const [hz, rate, level] of [
-    [360, 0.13, 0.6],
-    [1150, 0.182, 0.18],
-    [2200, 0.092, 0.06],
-  ]) {
-    const source = ac.createBufferSource(),
-      filter = ac.createBiquadFilter(),
-      volume = ac.createGain();
-    source.loop = true;
-    source.buffer = buffer;
-    filter.type = "lowpass";
-    filter.frequency.value = hz;
-    volume.gain.value = level;
-    const swell = ac.createOscillator(),
-      depth = ac.createGain();
-    swell.frequency.value = rate;
-    depth.gain.value = level * 0.8;
-    swell.connect(depth).connect(volume.gain);
-    swell.start();
-    source.connect(filter).connect(volume).connect(master);
-    source.start(0, Math.random() * 5);
-  }
-  return ac;
-}
-const audio = $("#audio");
-function soundLabel() {
-  audio.title =
-    audio.getAttribute("aria-pressed") === "true"
-      ? local("Mute harbor", "关闭环境音")
-      : local("Listen to the harbor", "开启环境音");
-}
-audio.onmouseenter = soundLabel;
-audio.onfocus = soundLabel;
-audio.onclick = async () => {
-  sound ??= harborSound();
-  const on = audio.getAttribute("aria-pressed") !== "true";
-  if (on) await sound.resume();
-  else await sound.suspend();
-  audio.setAttribute("aria-pressed", on);
-  soundLabel();
-};
-
 const stage = $(".stage");
 const angles = [
   ["Mist Harbor", "雾港全景"],
@@ -456,7 +403,11 @@ function language(chinese) {
     button.title = author ? names.join(" · ") : local("Highlight authors at ", "高亮该单位的作者 · ") + names[0];
   });
   all(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.lang === document.documentElement.lang));
-  all("[data-demo]").forEach((a) => (a.search = zh ? "?lang=zh" : ""));
+  all("[data-demo]").forEach((a) => {
+    const url = new URL(a.href);
+    url.searchParams.set("lang", zh ? "zh" : "en");
+    a.href = url;
+  });
   for (const [selector, en, cn] of [
     ["#toggle", "Menu", "菜单"],
     ["#waypoints", "Revisit a step", "回看已完成的步骤"],
@@ -464,7 +415,6 @@ function language(chinese) {
     [".prev", "Previous view", "上个视角"],
     [".next", "Next view", "下个视角"],
     ["#plot", "Results (%)", "实验结果（%）"],
-    ["#audio", "Harbor sound", "港湾环境音"],
     ["#dismiss", "Close", "关闭"],
     ["canvas", "Drag or use arrow keys to rotate the harbor", "拖动或用方向键旋转雾港"],
     [".switches", "Research tracks", "评测赛道"],
@@ -475,7 +425,6 @@ function language(chinese) {
   chart(track);
   renderStep(step);
   note(opened);
-  soundLabel();
   sizeLabel();
   compare();
 }

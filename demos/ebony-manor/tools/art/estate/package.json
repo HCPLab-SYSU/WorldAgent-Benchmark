@@ -1,0 +1,7 @@
+{
+  "name":"ebony-offline-mesh-authoring",
+  "private": true, "version":"1.0.0","type":"module",
+  "scripts":{"emit":"tsx compile.ts", "check":"tsc --noEmit"},
+  "dependencies":{"three":"0.180.0","tsx":"4.20.6"},
+  "devDependencies":{"@types/three":"0.180.0","typescript":"5.9.3","@types/node":"22.15.30","prettier":"3.6.2"}
+}

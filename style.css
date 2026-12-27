@@ -197,50 +197,6 @@ nav a:hover,
   font-weight: 475;
   color: var(--text);
 }
-#audio {
-  width: 2.9em;
-  height: 2.9em;
-  border: 1px solid #0a20402e;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 2.5px;
-}
-#audio:hover,
-#audio[aria-pressed="true"] {
-  color: var(--blue);
-  border-color: var(--blue);
-}
-#audio i {
-  background: currentColor;
-  width: 1.7px;
-  border-radius: 1px;
-  height: 6px;
-}
-#audio i:nth-child(2) {
-  height: 12px;
-  --shift: -0.32s;
-}
-#audio i:nth-child(3) {
-  height: 17px;
-  --shift: -0.8s;
-}
-#audio i:nth-child(4) {
-  height: 10px;
-  --shift: -0.1s;
-}
-#audio[aria-pressed="true"] i {
-  animation: sound 0.64s var(--shift, 0s) infinite alternate;
-}
-@keyframes sound {
-  from {
-    transform: scaleY(0.44);
-  }
-  to {
-    transform: scaleY(1.25);
-  }
-}
 #toggle {
   display: none;
 }
@@ -295,11 +251,6 @@ h1 {
 .actions {
   gap: 0.75vw;
   margin-top: 2.7vw;
-}
-.code-status {
-  margin-top: 0.65em;
-  color: var(--text);
-  font-size: clamp(13px, 0.92vw, 17px);
 }
 .pill {
   height: 3.35em;
@@ -1097,10 +1048,6 @@ h3,
   }
   .lang {
     gap: 6px;
-  }
-  #audio {
-    width: 32px;
-    height: 32px;
   }
   .hero {
     padding-top: calc(72px + 3svh);

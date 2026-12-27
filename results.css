@@ -125,7 +125,11 @@
   font: 500 .6em/1.4 var(--mono);
   letter-spacing: .03em;
 }
-#plot table + table { margin-top: 2.35em; }
+#plot table + table {
+  margin-top: 2.35em;
+  /* Keep the preceding models in view when opening a shared result link. */
+  scroll-margin-top: clamp(1.55em, 100svh - 68px - 13em, 43em);
+}
 #plot :is(td, th) {
   padding: 0;
   border-bottom: 1px solid var(--rule);
@@ -286,6 +290,9 @@
   #plot col:nth-child(4) { width: 15%; }
 }
 @media (max-width: 760px) {
+  #plot table + table { scroll-margin-top: clamp(1.55em, 100svh - 64px - 25em, 38em); }
+  #plot table + table caption { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35em 1em; }
+  #plot table + table caption small { margin: 0; }
   .result-notes { display: grid; gap: .7em; }
   .result-notes p:first-child { max-width: none; }
   #plot :is(table, thead, tbody, caption) { display: block; }
@@ -312,6 +319,8 @@
   #plot thead { font-size: 12px; }
 }
 @media (max-width: 540px) {
+  #plot table + table caption { line-height: 1.3; }
+  #plot table + table caption small { display: block; margin: 0; }
   #results .modes:lang(en) { width: 100%; margin-top: 1em; }
   #results .modes button { flex: 1; padding-inline: 1.1em; }
   #plot tbody small { display: block; margin-left: 0; }

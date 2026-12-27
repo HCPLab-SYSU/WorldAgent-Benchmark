@@ -1,0 +1,1170 @@
+{
+  "platform": "Windows x64",
+  "engine": "Godot 4.5.1, Vulkan Forward+",
+  "created": "2026-12-20",
+  "build_revision": "00e0591e80da400fd9d0b715adb74fef938f2ee5",
+  "base_revision": "2eed38afaea54f705ba767bdb1a575d47c2ee05d",
+  "case": "manor_night",
+  "observation_sha256": "004701a60329e376bbfe437e24f14b0062cb3da69d81b3da1b57a66accc131b4",
+  "story": {
+    "cut_sha256": "030864667cf9cdebe463208381e53f40c9dd2574ea4613e7148a22f7570253fe",
+    "fps": 30,
+    "frames": 59181,
+    "duration_seconds": 1972.7,
+    "chapters": [
+      {
+        "chapter": 1,
+        "title": "门里的声音",
+        "start": "00:00.000",
+        "first_frame": 0,
+        "frames": 7766,
+        "scenes": 4,
+        "cuts": 46,
+        "spaces": 16,
+        "lines": 31
+      },
+      {
+        "chapter": 2,
+        "title": "两只茶杯",
+        "start": "04:18.867",
+        "first_frame": 7766,
+        "frames": 6620,
+        "scenes": 4,
+        "cuts": 48,
+        "spaces": 5,
+        "lines": 42
+      },
+      {
+        "chapter": 3,
+        "title": "借出去的名字",
+        "start": "07:59.533",
+        "first_frame": 14386,
+        "frames": 6898,
+        "scenes": 4,
+        "cuts": 49,
+        "spaces": 3,
+        "lines": 42
+      },
+      {
+        "chapter": 4,
+        "title": "停电以后",
+        "start": "11:49.467",
+        "first_frame": 21284,
+        "frames": 7247,
+        "scenes": 4,
+        "cuts": 57,
+        "spaces": 3,
+        "lines": 45
+      },
+      {
+        "chapter": 5,
+        "title": "一只空箱子",
+        "start": "15:51.033",
+        "first_frame": 28531,
+        "frames": 7349,
+        "scenes": 4,
+        "cuts": 53,
+        "spaces": 4,
+        "lines": 38
+      },
+      {
+        "chapter": 6,
+        "title": "回来的人",
+        "start": "19:56.000",
+        "first_frame": 35880,
+        "frames": 7618,
+        "scenes": 6,
+        "cuts": 51,
+        "spaces": 5,
+        "lines": 43
+      },
+      {
+        "chapter": 7,
+        "title": "没有弹完的歌",
+        "start": "24:09.933",
+        "first_frame": 43498,
+        "frames": 7257,
+        "scenes": 4,
+        "cuts": 48,
+        "spaces": 3,
+        "lines": 39
+      },
+      {
+        "chapter": 8,
+        "title": "雪一停",
+        "start": "28:11.833",
+        "first_frame": 50755,
+        "frames": 8426,
+        "scenes": 8,
+        "cuts": 68,
+        "spaces": 1,
+        "lines": 47
+      }
+    ]
+  },
+  "archive_entries": 26,
+  "native": {
+    "zh": {
+      "chapters": 8,
+      "cuts": 420,
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "drawn": 59181,
+      "failures": [],
+      "fps": 30.0005640142534,
+      "latest_voice": "03_017",
+      "max_ms": 60.887,
+      "max_voice_frame_lag_ms": 33.3090000841594,
+      "over_120ms": 0,
+      "p95_ms": 33.3610000610352,
+      "p99_ms": 33.5839996337891,
+      "peak_vram_mib": 2739.55809020996,
+      "screen": "(2560, 1440)",
+      "seconds": 1972.7,
+      "spaces": 40,
+      "ui": "(2112, 1188)",
+      "ui_lang": "zh",
+      "voice": 327,
+      "voice_lang": "zh",
+      "wall": 1972.662913
+    },
+    "en": {
+      "chapters": 8,
+      "cuts": 420,
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "drawn": 59180,
+      "failures": [],
+      "fps": 30.0001449871826,
+      "latest_voice": "08_034",
+      "max_ms": 64.68,
+      "max_voice_frame_lag_ms": 24.9679996138639,
+      "over_120ms": 0,
+      "p95_ms": 33.359001159668,
+      "p99_ms": 33.5480003356934,
+      "peak_vram_mib": 2753.30055236816,
+      "screen": "(2560, 1440)",
+      "seconds": 1972.7,
+      "spaces": 40,
+      "ui": "(2112, 1188)",
+      "ui_lang": "en",
+      "voice": 327,
+      "voice_lang": "en",
+      "wall": 1972.657133
+    }
+  },
+  "videos": {
+    "zh": {
+      "frames": 59181,
+      "sections": 460,
+      "matched_source_samples": 1380,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "tracks": [
+        "zh",
+        "en"
+      ],
+      "dialogues_per_track": 327,
+      "max_dialogue_offset_samples": 0,
+      "external_cues_per_subtitle_file": 342
+    },
+    "en": {
+      "frames": 59181,
+      "sections": 460,
+      "matched_source_samples": 1380,
+      "width": 2560,
+      "height": 1440,
+      "fps": 30,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "tracks": [
+        "en",
+        "zh"
+      ],
+      "dialogues_per_track": 327,
+      "max_dialogue_offset_samples": 0,
+      "external_cues_per_subtitle_file": 342
+    }
+  },
+  "files": [
+    {
+      "path": "dist/EbonyManor-Win64.zip",
+      "bytes": 358894659,
+      "sha256": "4b4bf1fd251f98d7df865e0b02af27f65985595f842f14b650d6af80a954b107"
+    },
+    {
+      "path": "dist/EbonyManor.exe",
+      "bytes": 96786944,
+      "sha256": "6b020e7905c582ea96a49e6079df9344c79c22ec0b562bf65521d6d2310f74ab"
+    },
+    {
+      "path": "dist/EbonyManor.pck",
+      "bytes": 365710420,
+      "sha256": "cb7c79a00270e8a77d568697435b047525b577254b7ca8074e9ec13782fc8e4f"
+    },
+    {
+      "path": "dist/licenses/CAST.md",
+      "bytes": 4286,
+      "sha256": "4d5cbbf8abb1f405f3f007961c0fd8b2df96700046d56dc53a1713329da92e26"
+    },
+    {
+      "path": "dist/licenses/CINEMA-AMBIENCE.md",
+      "bytes": 2495,
+      "sha256": "cce5440869f9021dd812f592ae18affd6af6bcc3ea9f4529111b2e3390409557"
+    },
+    {
+      "path": "dist/licenses/CINEMA-MUSIC.md",
+      "bytes": 5881,
+      "sha256": "d18eeb6a8943aaf242a10e82dc9429c6eb64eab2fd765a0ef9325701b147eedc"
+    },
+    {
+      "path": "dist/licenses/CINEMA-VOICE.md",
+      "bytes": 3988,
+      "sha256": "211a73b2be5707ddb0bbfd59d7c696550f523a6d5c1ebb9125cf4d098799d3a4"
+    },
+    {
+      "path": "dist/licenses/CREDITS.md",
+      "bytes": 5571,
+      "sha256": "d8153f90a9023a38911675d5bd30bc3e63dc617ed1161c6f6263d65f5ab27dd1"
+    },
+    {
+      "path": "dist/licenses/DECOR.md",
+      "bytes": 3660,
+      "sha256": "9c393beaaf0744c04b0178badff20a0b54b6ee3e69d0bb38dc3ae54399b92f17"
+    },
+    {
+      "path": "dist/licenses/dot/01-bureau.json",
+      "bytes": 740,
+      "sha256": "97ef16efdcf085d09280fcc28f499f30c28357d70ad068e2fb68ff4ddd281825"
+    },
+    {
+      "path": "dist/licenses/dot/01-bureau.md",
+      "bytes": 820,
+      "sha256": "14185d605b855e46cd039d6e467e30b3e0d0373bbdbe15cf971996e88621db9a"
+    },
+    {
+      "path": "dist/licenses/dot/02-gramophone.json",
+      "bytes": 604,
+      "sha256": "5d8594f27f2d3e0e9b5aa907d84275438caaa0b1ca4c19be3471d1dcc9a32252"
+    },
+    {
+      "path": "dist/licenses/dot/02-gramophone.md",
+      "bytes": 937,
+      "sha256": "194c7751c59d0471b05cf7f6440c000fa3e30991b0b1e56084fb371f1d073b4b"
+    },
+    {
+      "path": "dist/licenses/dot/03-range.json",
+      "bytes": 714,
+      "sha256": "215b054185338d36ad5bee6532d095d544e216765b67eed981e65f4217adc947"
+    },
+    {
+      "path": "dist/licenses/dot/03-range.md",
+      "bytes": 936,
+      "sha256": "b075f765d33221d4e2beb984aafabbb7ba841a1bd0fb005594a422751821ae38"
+    },
+    {
+      "path": "dist/licenses/dot/04-typewriter.json",
+      "bytes": 691,
+      "sha256": "64fde5c5ed754e529e69ae825058286c0a760ea7f91b7d3f176ad58fd47b9513"
+    },
+    {
+      "path": "dist/licenses/dot/04-typewriter.md",
+      "bytes": 1226,
+      "sha256": "cf4d44f3cb84301a5acc8fab48ee6a5887bef58ae653ee5cffae1009b3348154"
+    },
+    {
+      "path": "dist/licenses/dot/05-teacart.json",
+      "bytes": 939,
+      "sha256": "7c22a4db496dee5c00f11d49698d2a241d7408e5cc57ad6cf7679902de3d7b6e"
+    },
+    {
+      "path": "dist/licenses/dot/05-teacart.md",
+      "bytes": 840,
+      "sha256": "cc252a7b566a6633ab07635fc8212860bab1f8c64b5d03cf607589f34fb3761a"
+    },
+    {
+      "path": "dist/licenses/dot/06-sewing.json",
+      "bytes": 506,
+      "sha256": "64e297c4409bec14bcfbd1149efdb7a2f20d9c6efb4a53d4debfbe958adefeb8"
+    },
+    {
+      "path": "dist/licenses/dot/06-sewing.md",
+      "bytes": 729,
+      "sha256": "829884bfd83e992ca8df12cefc2c66441471e3ddc11413eb76620c95bd160628"
+    },
+    {
+      "path": "dist/licenses/GODOT-COPYRIGHT.txt",
+      "bytes": 97253,
+      "sha256": "2039020f520ebd55592070ede2ef38dfbc28a6550140008da004143872789e5d"
+    },
+    {
+      "path": "dist/licenses/GODOT-LICENSE.txt",
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "path": "dist/licenses/LICENSE-ROCKETBOX.md",
+      "bytes": 1066,
+      "sha256": "9ffb0f829a6cf76078e8ac6f93e2a40dc818a4427410fa9751657bdade6e0523"
+    },
+    {
+      "path": "dist/preview/EbonyManor-Opening-English.mp4",
+      "bytes": 426917779,
+      "sha256": "640bea8d11aefa9274624ded82fa261b9ebc0c9b723665d1c3cb9007107b0024"
+    },
+    {
+      "path": "dist/preview/EbonyManor-Opening.mp4",
+      "bytes": 426895111,
+      "sha256": "b38c9676965c136120fce689da730386d19ec41bb0585dcb075be30c3dfdd3d9"
+    },
+    {
+      "path": "dist/preview/EbonyManor-Story-English.mp4",
+      "bytes": 2712141171,
+      "sha256": "e56d95956e256284888cb9fe77ecf6519dd5a1430748e9824096d262a630f6f0"
+    },
+    {
+      "path": "dist/preview/EbonyManor-Story.mp4",
+      "bytes": 2713476032,
+      "sha256": "054b3492b3a72c23465524d5af89c3248df6ebafdab36e89b87d4a3658088e83"
+    },
+    {
+      "path": "dist/preview/EbonyManor-Tour.mp4",
+      "bytes": 469154966,
+      "sha256": "b02aa589c61f151d81a36791dd2f11b4a885716d03b878768451d79ac13ce022"
+    },
+    {
+      "path": "dist/preview/subtitles/EbonyManor-Story/dialogue.en.srt",
+      "bytes": 31925,
+      "sha256": "4fe4c43c022bd1502dbb012c6c9901a7c9fbf3bf7dad0ee0732da26173e6152c"
+    },
+    {
+      "path": "dist/preview/subtitles/EbonyManor-Story/dialogue.zh.srt",
+      "bytes": 32446,
+      "sha256": "9212cf4b3cf5138d7293d822db821d6ddc6cd4886a2c5e7bde14393b7ac449c2"
+    },
+    {
+      "path": "dist/preview/subtitles/EbonyManor-Story-English/dialogue.en.srt",
+      "bytes": 31925,
+      "sha256": "a05f7093da815deec9a56418445279b7ee81305e37773e2c2e8d33f9ce4bfa6c"
+    },
+    {
+      "path": "dist/preview/subtitles/EbonyManor-Story-English/dialogue.zh.srt",
+      "bytes": 32446,
+      "sha256": "409b9263e9c020e329424c6c49daf0c04c521b93cfe34a5e3880f630690da7d5"
+    },
+    {
+      "path": "dist/preview/放映说明.txt",
+      "bytes": 2322,
+      "sha256": "98fec69c3e92b916bf8909d14532ca4b5ac180e4b5824e42bd3cec138a23f4dc"
+    },
+    {
+      "path": "dist/SHA256SUMS.txt",
+      "bytes": 164,
+      "sha256": "1acd36c900f41d03eafa16247d858d4c34213641f4172d69373784b472fc9f6f"
+    },
+    {
+      "path": "dist/开始游戏.txt",
+      "bytes": 6202,
+      "sha256": "0897ecbdc3b386111ef602984ab3e9c675f5769ede2cab1ee424012c9bcdfe55"
+    },
+    {
+      "path": "dist/播放剧情.cmd",
+      "bytes": 331,
+      "sha256": "903a2396ca4a2e8b96a0a4e8ccbccf9d9873335d717f52e660dad0905c57b3fb"
+    }
+  ],
+  "captures": [
+    {
+      "path": "dist/preview/stills/Observation/00-Title.png",
+      "bytes": 3595197,
+      "sha256": "1e981ca171526f716be63724a228693c3c31e894fd458cccf33d206ef04ea042"
+    },
+    {
+      "path": "dist/preview/stills/Observation/01-Walk.png",
+      "bytes": 3134213,
+      "sha256": "a734818df5ab4409db57dab26bda565ae1f85148e13cbe26b560a9d24262735c"
+    },
+    {
+      "path": "dist/preview/stills/Observation/02-Entrance.png",
+      "bytes": 3884951,
+      "sha256": "52bf7231d087f91341b0689b909f65641a0acfb7a09c1ad4abbc83fb8c94a8a4"
+    },
+    {
+      "path": "dist/preview/stills/Observation/03-Mezzanine.png",
+      "bytes": 3058276,
+      "sha256": "37961b7ce1332e3c2bafe411d39babc64b214ad068868c1ea75048d39026641e"
+    },
+    {
+      "path": "dist/preview/stills/Observation/04-Salon.png",
+      "bytes": 4353375,
+      "sha256": "208060ff8a065e0370ffed7a7499d075c9071815837a082eb245d409d5983e90"
+    },
+    {
+      "path": "dist/preview/stills/Observation/05-Study.png",
+      "bytes": 3419704,
+      "sha256": "17040280d707da96839f50b0a0add6630f8e22aae4d9da5fbceb1a38f483dde5"
+    },
+    {
+      "path": "dist/preview/stills/Observation/06-Winter-Garden.png",
+      "bytes": 3615839,
+      "sha256": "3f2c68fc17c5683466883b07b2b5f6b59dcda877bf123ddea1d1820a43e503e4"
+    },
+    {
+      "path": "dist/preview/stills/Observation/07-Dynamo.png",
+      "bytes": 3371040,
+      "sha256": "68b29a29f25549a164ef22e5c9b67c6db84c3405a0f6d8edca7de2b13cb516de"
+    },
+    {
+      "path": "dist/preview/stills/Observation/08-Dining.png",
+      "bytes": 3471787,
+      "sha256": "3a0416fb021e1098393fe2dd27d503e0e0243d1683a078c7df6a698491e205e9"
+    },
+    {
+      "path": "dist/preview/stills/Observation/09-Kitchen.png",
+      "bytes": 3344038,
+      "sha256": "4e54db2ddd93d51bded5fbc95c215e5e77dba88cd4cc9f84465e3707a6d362a2"
+    },
+    {
+      "path": "dist/preview/stills/Observation/15-Courtyard.png",
+      "bytes": 4317088,
+      "sha256": "3e235c36051706e5f050f4ae5fa3f08df6499433aaaf1bca88644a5aafdc34bf"
+    },
+    {
+      "path": "dist/preview/stills/Observation/17-Floorplan.png",
+      "bytes": 1674435,
+      "sha256": "adb8fce3517e44ea8cc907737a48fe1431bb0bf4ce95da50f33d7ac2af42346a"
+    },
+    {
+      "path": "dist/preview/stills/Observation/18-People.png",
+      "bytes": 1805529,
+      "sha256": "18e224c2b2d969d8075261b0c983093c0d15b4a5c29ae69470016403fdf9f5d8"
+    },
+    {
+      "path": "dist/preview/stills/Observation/19-Butler.png",
+      "bytes": 2793722,
+      "sha256": "a344bf148f84683bfdb15f1e0c150ee3a30d11d071bd99a5725d3ef4b78e63d7"
+    },
+    {
+      "path": "dist/preview/stills/Observation/20-Inspector.png",
+      "bytes": 2954745,
+      "sha256": "8bca22c7f62ffd356dacef3183124c815064534a3df0a8d387f68ccc9f74a779"
+    },
+    {
+      "path": "dist/preview/stills/Observation/21-Cutaway.png",
+      "bytes": 3044746,
+      "sha256": "abf91f5cddc90d1f988e3a465dd3d280ecdf370e4e8f1a561f6c38df1411c40d"
+    },
+    {
+      "path": "dist/preview/stills/Observation/22-Hall.png",
+      "bytes": 4772130,
+      "sha256": "80bb4968404d1ef73b8d8e5b2511de3f770369c35f3b88f776835fb2c0ea7508"
+    },
+    {
+      "path": "dist/preview/stills/Observation/23-Catalog.png",
+      "bytes": 2700670,
+      "sha256": "95323f46449f666d88e12e610a479a7e2dad5d333c51c666212f2d6b9131e534"
+    },
+    {
+      "path": "dist/preview/stills/Observation/24-Desk.png",
+      "bytes": 3353718,
+      "sha256": "d9a3f89c872218089b1a16079ff9920f7e88c40db8b1d31373a6c6be7f158491"
+    },
+    {
+      "path": "dist/preview/stills/Observation/26-Gramophone.png",
+      "bytes": 3677573,
+      "sha256": "e1c8fd3590d26cc89d7fef6137d60fff0982e66a9ed4ad985886ffd0bc3b3b9c"
+    },
+    {
+      "path": "dist/preview/stills/Observation/27-Trails.png",
+      "bytes": 1911174,
+      "sha256": "cb6db62d682c6178d3f6cbbea57ce25327dc89dd9ae8a98d60d0c02332b53365"
+    },
+    {
+      "path": "dist/preview/stills/Observation/28-Clock.png",
+      "bytes": 1762788,
+      "sha256": "c7b2ff23a53b56004c75809aa7457e806aef59b16ee338ad29fa98851ec053ca"
+    },
+    {
+      "path": "dist/preview/stills/Observation/29-Blackout.png",
+      "bytes": 4604122,
+      "sha256": "0f14ba7ee87afa44068b7c1729da1407fd38a9e98208011e9365e288d66fa834"
+    },
+    {
+      "path": "dist/preview/stills/Observation/30-Journal.png",
+      "bytes": 1948057,
+      "sha256": "c561344693dcc69e052a8a4989b43b1a39008638961b5eb0c947045de60b7d2f"
+    },
+    {
+      "path": "dist/preview/stills/Observation/31-Timeline.png",
+      "bytes": 4480261,
+      "sha256": "760a73171fff46d1c6407a4a09f509c6ebf79e5e3d33613d9ebd385237d347c9"
+    },
+    {
+      "path": "dist/preview/stills/Observation/32-Rehearsal.png",
+      "bytes": 5635209,
+      "sha256": "2da7c5589e76d52c89b54cca636bdb48566663be02bf02c093d08dcfdc6f8078"
+    },
+    {
+      "path": "dist/preview/stills/Observation/33-Piano.png",
+      "bytes": 1951228,
+      "sha256": "52b37dcb2d79d1c9e0358cb4aa2960ae90cdd901c7ca484d67c27d7845291f20"
+    },
+    {
+      "path": "dist/preview/stills/Observation/34-Dialogue.png",
+      "bytes": 1896467,
+      "sha256": "ecf08884d22452149f23bf7d95ce8c2fd3f75e0562ebfb3fa0a033262fd72f6d"
+    },
+    {
+      "path": "dist/preview/stills/Observation/35-Tray.png",
+      "bytes": 2620835,
+      "sha256": "2d125258aa1a1b235772889539478a2a0cb99bef0876bb3cd9a3d44467ecddca"
+    },
+    {
+      "path": "dist/preview/stills/Observation/38-Dusk.png",
+      "bytes": 4778472,
+      "sha256": "dba8496c61cd1014998a3c1bc67d08be4cf9d7c0ae85883b865c7f8042b1fadb"
+    },
+    {
+      "path": "dist/preview/stills/Observation/39-Film.png",
+      "bytes": 4648233,
+      "sha256": "913e6fd076f5db4865d76cc68c0eba2dee168780cf853d144f32cdcd7fc45f2c"
+    },
+    {
+      "path": "dist/preview/stills/Observation/43-Settings.png",
+      "bytes": 2370384,
+      "sha256": "bb62260fac411fec935b30029bd80fe3260c18ec3ba925a89178bc80c9c68121"
+    },
+    {
+      "path": "dist/preview/stills/Observation/44-Salon-Inspector.png",
+      "bytes": 3374789,
+      "sha256": "8888b91cbbe7416407b901a94c38ec65e9f882a1b7a43ef962b597f4026b0f4f"
+    },
+    {
+      "path": "dist/preview/stills/Observation/45-Stride.png",
+      "bytes": 3487560,
+      "sha256": "e1be67410055bb12975c8f8cc1c8420d3eb4e0cb102321f10e8a5bcd75b53984"
+    },
+    {
+      "path": "dist/preview/stills/Observation/46-Glasshouse.png",
+      "bytes": 3338389,
+      "sha256": "b7a5f604a21aeede4a4496b29f4db78ebea88c27a219622ee27607b522143643"
+    },
+    {
+      "path": "dist/preview/stills/Observation/47-Frost.png",
+      "bytes": 3618701,
+      "sha256": "80f846c9e9635f232c701aa267ebeffc71a5a55d7928cdda45421fff73abbce8"
+    },
+    {
+      "path": "dist/preview/stills/Observation/48-Writer.png",
+      "bytes": 2396565,
+      "sha256": "892d39345db31801e0d69258a46ffdaf49a47cc48db2f1b21095d560aaabbeef"
+    },
+    {
+      "path": "dist/preview/stills/Observation/49-Pianist.png",
+      "bytes": 2423581,
+      "sha256": "c782122de4767b60588b6317686b86fce20315b2ad9b81a11de5ec0e47bb1e0b"
+    },
+    {
+      "path": "dist/preview/stills/Observation/59-Longcase.png",
+      "bytes": 3140601,
+      "sha256": "c18d4675d7bf1b4a7657c1fc58cca119b9c7748a16349c94a794095ca01c0a0f"
+    },
+    {
+      "path": "dist/preview/stills/Observation/60-Tea.png",
+      "bytes": 2821140,
+      "sha256": "bd144e1f6975f2c2d6c73fc608a512e240099839a7d265fce2fc9edae69ce3cf"
+    },
+    {
+      "path": "dist/preview/stills/Observation/61-Glove.png",
+      "bytes": 2293383,
+      "sha256": "9fda68aacd3f47ac6519e600592786190c909667d64c7308a4ac91dc7bd8b690"
+    },
+    {
+      "path": "dist/preview/stills/Observation/62-Roof.png",
+      "bytes": 3803464,
+      "sha256": "997e3123643ae2c0b5ab34e918f45d99d3807c47c223b7777f420bd33497bc5d"
+    },
+    {
+      "path": "dist/preview/stills/Observation/63-Gate.png",
+      "bytes": 2998379,
+      "sha256": "f53f982e140cd476c498b6efd80ba1411ced04b42f9e84cf1dec02ff1ed0efe8"
+    },
+    {
+      "path": "dist/preview/stills/Observation/64-Gallery.png",
+      "bytes": 1294390,
+      "sha256": "63ca3ef3f7ba59d72269d568f811c395c185be77fa00ad902a2519d14db4a0e2"
+    },
+    {
+      "path": "dist/preview/stills/Replay/00-view-14.png",
+      "bytes": 4235880,
+      "sha256": "b124f0331d4ce5b1a5fad413ece91860063bbed08cb42922c502018793bc0355"
+    },
+    {
+      "path": "dist/preview/stills/Replay/01-view-17.png",
+      "bytes": 4781146,
+      "sha256": "33dc33cb0648954385251dfd4dd9f0d1fe48f61bdc91a784195256e622f94ada"
+    },
+    {
+      "path": "dist/preview/stills/Replay/02-view-17.png",
+      "bytes": 4717449,
+      "sha256": "b0f9f227193c30b892f1bfd394f160bc15c7e13f4bc8075f5742801328424480"
+    },
+    {
+      "path": "dist/preview/stills/Replay/03-view-17.png",
+      "bytes": 4675701,
+      "sha256": "a57b0b3eb4efdc12e346e5dca5500872f5963ecc1ee503122ae3dc19269756cf"
+    },
+    {
+      "path": "dist/preview/stills/Replay/04-view-24.png",
+      "bytes": 4549120,
+      "sha256": "31a668dfd6e9479b72d3e32462f1a85c8c27ea1064da2f2cd59ba0067856312c"
+    },
+    {
+      "path": "dist/preview/stills/Replay/05-view-28.png",
+      "bytes": 4715006,
+      "sha256": "db5def960a6fd96d14079ee9566a1493e2516fa7b79be36bf29c7de149d750de"
+    },
+    {
+      "path": "dist/preview/stills/Replay/06-view-32.png",
+      "bytes": 4613727,
+      "sha256": "e7e06f71e1da346b6e3914428775cc86b967e0a12ac0646e632101b29b3e6c6c"
+    },
+    {
+      "path": "dist/preview/stills/Replay/07-view-32.png",
+      "bytes": 4617378,
+      "sha256": "ec48854f7d79168440cc8ef4284279d6e881494a89ddb67137ec437dbbee4f08"
+    },
+    {
+      "path": "dist/preview/stills/Replay/08-view-45.png",
+      "bytes": 4302818,
+      "sha256": "44c5abe4c2be34eb5568a4cbcdd33cf4b94ee7711021c2bb31d46ef7886e0ef2"
+    },
+    {
+      "path": "dist/preview/stills/Replay/09-view-47.png",
+      "bytes": 4288330,
+      "sha256": "be3849af408a3d267682b23ed10d1823f2e764f34c581f7b02bf19c3bcb4ee72"
+    },
+    {
+      "path": "dist/preview/stills/Replay/10-view-56.png",
+      "bytes": 3865031,
+      "sha256": "5ff577976bf77a4e062772ea1693eb526a5061c7619dbf9088aeed8e9d70510d"
+    },
+    {
+      "path": "dist/preview/stills/Replay/11-view-76.png",
+      "bytes": 4307938,
+      "sha256": "5c397fe02791f2fac903c7e2a0dfc5b6305fe45adfad18fc1440816533a8ddb4"
+    },
+    {
+      "path": "dist/preview/stills/Replay/12-view-78.png",
+      "bytes": 4189176,
+      "sha256": "bbd445c7b0f689f48f4f1929d5a84b4100449652a15197570f18e222fb5b3c8f"
+    },
+    {
+      "path": "dist/preview/stills/Replay/13-view-82.png",
+      "bytes": 4488930,
+      "sha256": "cf68c97ca3414b37931d4844da2a6b06dbd395f8ebc7cc507bfb3973357d510d"
+    },
+    {
+      "path": "dist/preview/stills/Replay/14-view-88.png",
+      "bytes": 4143758,
+      "sha256": "6f4409ead1dc4f21944f1b3219328818a45429b70934ea90c4269073a5acf9f2"
+    },
+    {
+      "path": "dist/preview/stills/Replay/15-view-96.png",
+      "bytes": 4435004,
+      "sha256": "4add8d796ee754d1e7083b31e5e755a9016d10fb5b4957c39de3eaaa82f42917"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/01-0-004422.jpg",
+      "bytes": 1047272,
+      "sha256": "2fbf70b965af18b1e658389a64fd19f299bf2520af239a5b17ecc5d9e56e2028"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/01-1-000246.jpg",
+      "bytes": 1272069,
+      "sha256": "ff007d343541861d54c5e016c45c95410b40932fcfea444bc66ec3d6e6f167f2"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/01-2-001397.jpg",
+      "bytes": 759570,
+      "sha256": "c18812ee9edd4c4addfca2ce8a6d4f033ed716aa37fc67eeac006d1612184979"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/02-0-007848.jpg",
+      "bytes": 1053169,
+      "sha256": "356e015924fc8ecce699b1eaa72cd99496f787f8565643f0aa08317d29cdb240"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/02-1-008842.jpg",
+      "bytes": 704058,
+      "sha256": "90182389f7b4c65bcfc8ee91af11d3dbaa9243bb9c602614833deab32e200229"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/02-2-010238.jpg",
+      "bytes": 1380822,
+      "sha256": "09522258a21491fc386c4eca4a4e4c76b53245aa7a8162966fe9c0d63696fb18"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/03-0-014468.jpg",
+      "bytes": 744906,
+      "sha256": "7e36047d75baf852d68fc73e4e7044fbad3f78345a9714a894e3a8cbf75aadd3"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/03-1-015842.jpg",
+      "bytes": 1308737,
+      "sha256": "145e2c79fbec118d70dc3828151cc8162e37f2d711c97829d48a468c883efe3a"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/03-2-017600.jpg",
+      "bytes": 703813,
+      "sha256": "d736d2f3ca8fbb02c666ae60762e8dfbf5f22a8184694df4caa6931d553ef177"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/04-0-021525.jpg",
+      "bytes": 708009,
+      "sha256": "eb167c58c065fc94504a4a5c045d8668e9919250ad2e678c0ed86f86199a73f8"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/04-1-022305.jpg",
+      "bytes": 1197145,
+      "sha256": "638a0f267f51d91a1d8340e4caf46a4d0178d246ce191b4894c97ec8cd8230cb"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/04-2-024251.jpg",
+      "bytes": 710361,
+      "sha256": "a29ce694aba563635af313d3d14de69f13a6ebbb25094e7c8c650ab551e6eae1"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/05-0-028780.jpg",
+      "bytes": 603683,
+      "sha256": "4e45fb433238588f1d73ae73380fec363b76a0a963eebf6efe555a5a859f45aa"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/05-1-028959.jpg",
+      "bytes": 1096326,
+      "sha256": "2d34cc3f29d2111660ebb7e6db65d7e8d7abe89622124cc985d530f3e8f6ce89"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/05-2-031052.jpg",
+      "bytes": 1054871,
+      "sha256": "13b0dbf3f843c9413053188713d891029714c7614e1f09e8912f542ad11abe4e"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/06-0-036121.jpg",
+      "bytes": 823245,
+      "sha256": "b6efe7d4d109cc0db83e44a9cd19ce840ff73112e817354132298bd2d4e96bae"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/06-1-036620.jpg",
+      "bytes": 677234,
+      "sha256": "ff54e9014e873a46514a39c264318b08366e47311e40cb8d4c39f4608c0153db"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/06-2-037337.jpg",
+      "bytes": 946982,
+      "sha256": "4682e33b3df786988ca2cdef2ededca1bb6cc0200dbccf3e18c1ff932ad24908"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/07-0-043580.jpg",
+      "bytes": 616120,
+      "sha256": "b45baf57313fb623cb1854a3f3c4beb9f629a7e7a8105ca5a54273010d1ff713"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/07-1-045694.jpg",
+      "bytes": 456582,
+      "sha256": "c8a6997466fc9f7ae23ab225bda4e41e4a691ad3942780d09e0b18166fd01eb7"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/07-2-046071.jpg",
+      "bytes": 576709,
+      "sha256": "d63e7a797d0e37ae5f69a93b6122037326ffbc0a5f130dcc955da4f4417782df"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/08-0-050840.jpg",
+      "bytes": 1006750,
+      "sha256": "b64c3f8a69c7ed6ec39c9b8bd8aa64b0bfaf5cad81e1f739fa556f0084e6e3ed"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/08-1-056995.jpg",
+      "bytes": 1131519,
+      "sha256": "8ec5e15e5cd4e5cfd2d810df34bab555a63782cdcbd7b1b83a177e27b619863b"
+    },
+    {
+      "path": "dist/preview/stills/Story-en/08-2-058722.jpg",
+      "bytes": 763349,
+      "sha256": "9605518f64e052b9fb218bc660cc9324dc70e193748ca962749f9e80e05aa226"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/01-0-004422.jpg",
+      "bytes": 1048359,
+      "sha256": "b6f7b386aa3d6112d43f2880fae6c813508e3eb116d67481ef0318e4b45cae95"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/01-1-000246.jpg",
+      "bytes": 1272069,
+      "sha256": "ff007d343541861d54c5e016c45c95410b40932fcfea444bc66ec3d6e6f167f2"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/01-2-001397.jpg",
+      "bytes": 757909,
+      "sha256": "5e3b6014861cfe49324ff846f83f375284fd0211999998452c1cb943321a68b6"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/02-0-007848.jpg",
+      "bytes": 1051695,
+      "sha256": "57ec68ffaa0339deade4cd8760bf8e8ffb26d38af0d6d37ea4ece89b7879f8ac"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/02-1-008842.jpg",
+      "bytes": 704058,
+      "sha256": "90182389f7b4c65bcfc8ee91af11d3dbaa9243bb9c602614833deab32e200229"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/02-2-010238.jpg",
+      "bytes": 1381845,
+      "sha256": "2d9b2e262e15af0875ef32fc249c5302ba7cf7c6a503078a0e6a312ac61d8b65"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/03-0-014468.jpg",
+      "bytes": 745913,
+      "sha256": "22b192ad089562eb6c96dba748c12aa84dc4c28ea11b1f23fd995fe2e3c691c8"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/03-1-015842.jpg",
+      "bytes": 1310694,
+      "sha256": "46489736c9c3eb8aafed3922b44e2bac794c52d5ba89f6be9a943cdf1a6142e2"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/03-2-017600.jpg",
+      "bytes": 703761,
+      "sha256": "8448d8d77311e821ca1085ffa2f8d34dd621d8e67bbe15f95c82de022716068d"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/04-0-021525.jpg",
+      "bytes": 700449,
+      "sha256": "c460a4839126084fe91764d906dde712278ec9c3c064e8843b7067c7ffd3e2a7"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/04-1-022305.jpg",
+      "bytes": 1197325,
+      "sha256": "c20ce4a74831e64a2984a04a74ba0450fcb7e61d7b756c7431ae40f42b496c81"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/04-2-024251.jpg",
+      "bytes": 702797,
+      "sha256": "651b0f7fd36986fe8c3006ad0b2aa7e85f62abf63db989e0ead7610078c80bcd"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/05-0-028780.jpg",
+      "bytes": 600994,
+      "sha256": "0bfce0bf3bd84892cdb2154fe9b81c1a17bd39c349a240e2ce0913cf39844f2b"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/05-1-028959.jpg",
+      "bytes": 1105140,
+      "sha256": "a0114b9829ad779b323374a1f472db0e2ce98e811f543548827a316d0a32822e"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/05-2-031052.jpg",
+      "bytes": 1045465,
+      "sha256": "260e17b75f81f01f76f4ecb28d83525fbe572e1e8086884b9befc9b981947f7d"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/06-0-036121.jpg",
+      "bytes": 811849,
+      "sha256": "7749c2b5c993360ea03ab75dadcc757a3e7eda488b61520cbac218d0ea101562"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/06-1-036620.jpg",
+      "bytes": 677390,
+      "sha256": "dd24573a9396b78f8013876c714cfdfec305029f8c497a3a79fd26d4347337dd"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/06-2-037337.jpg",
+      "bytes": 948003,
+      "sha256": "14c41013cfe4e30ff96bc39fa15825910bc0ecf5bbe504b5e3bbecaf01352a97"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/07-0-043580.jpg",
+      "bytes": 618280,
+      "sha256": "9ca80b890ba5faa2c8987e7f0cb3bc34e77c62abdc5aa2364c60e8190b9e64fa"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/07-1-045694.jpg",
+      "bytes": 458983,
+      "sha256": "1cfe462f5fe670015bdafed486ef9b3bd96851b6b96396840556aea2542e1dba"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/07-2-046071.jpg",
+      "bytes": 575940,
+      "sha256": "33f52dce316614ce5edb90120decd2a5dc6988053e736707b6cb449319b4fe8a"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/08-0-050840.jpg",
+      "bytes": 994352,
+      "sha256": "c35dce52eb83a13f07ec9ab7cba1a8f0b3d621d252fa875fe3186944ce1cf309"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/08-1-056995.jpg",
+      "bytes": 1131519,
+      "sha256": "8ec5e15e5cd4e5cfd2d810df34bab555a63782cdcbd7b1b83a177e27b619863b"
+    },
+    {
+      "path": "dist/preview/stills/Story-zh/08-2-058722.jpg",
+      "bytes": 763320,
+      "sha256": "039c766ed629bfadff609423c62d242f90a95bd04a237b6d62a6bc69898fb1aa"
+    }
+  ],
+  "recording_revision": "15bbcb41e7a1bf8a4acec1ad042a5952dfd3638d",
+  "recording_difference": "Only the original-case replay camera angles changed after the eight-chapter recording build.",
+  "case_replay": {
+    "hours": 154,
+    "chapters": 7,
+    "shots": 100,
+    "seconds": 800.8,
+    "end_at": 554400,
+    "window_check": {
+      "mode": "window",
+      "shots": 100,
+      "seconds": 800.8,
+      "chapters": 7,
+      "chronicle_pages": 12,
+      "frames": 24026,
+      "end": 554400.0,
+      "return": 0.0,
+      "failures": []
+    }
+  },
+  "visibility": {
+    "samples": 5655,
+    "threshold": 0.65,
+    "minimum": 0.7,
+    "review": 0,
+    "previous_samples": 1943,
+    "retests": [
+      {
+        "role": "writer",
+        "case_second": 165749.625,
+        "before": 0.548,
+        "after": 1.0
+      },
+      {
+        "role": "writer",
+        "case_second": 167160.375,
+        "before": 0.588,
+        "after": 1.0
+      },
+      {
+        "role": "writer",
+        "case_second": 249724.125,
+        "before": 0.603,
+        "after": 1.0
+      },
+      {
+        "role": "writer",
+        "case_second": 482198.625,
+        "before": 0.515,
+        "after": 0.9
+      },
+      {
+        "role": "butler",
+        "case_second": 545661.0,
+        "before": 0.532,
+        "after": 1.0
+      }
+    ]
+  },
+  "tour": {
+    "frames": 4033,
+    "fps": 30,
+    "duration_seconds": 134.433333,
+    "chapters": 15
+  },
+  "observation_window": {
+    "mode": "window",
+    "failures": [],
+    "visits": 20,
+    "walking": 22,
+    "roles": 13,
+    "events": 17,
+    "resume_verified": true
+  },
+  "observation_performance": {
+    "driver": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "profile": "1",
+    "samples": [
+      {
+        "fps": 60.0,
+        "frames": 96,
+        "graphics_MB": 27,
+        "max_ms": 17.91,
+        "median_ms": 16.66,
+        "p95_ms": 17.1,
+        "render_cpu_ms": 0.02,
+        "render_gpu_ms": 0.01,
+        "scene": "empty",
+        "triangles": 0,
+        "visible_draws": 0
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2693,
+        "max_ms": 17.77,
+        "median_ms": 16.67,
+        "p95_ms": 17.26,
+        "render_cpu_ms": 0.42,
+        "render_gpu_ms": 13.29,
+        "scene": "title",
+        "triangles": 1959422,
+        "visible_draws": 27
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2694,
+        "max_ms": 20.04,
+        "median_ms": 16.69,
+        "p95_ms": 17.64,
+        "render_cpu_ms": 2.8,
+        "render_gpu_ms": 15.07,
+        "scene": "hall",
+        "triangles": 1042376,
+        "visible_draws": 311
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2694,
+        "max_ms": 18.58,
+        "median_ms": 16.68,
+        "p95_ms": 17.68,
+        "render_cpu_ms": 1.6,
+        "render_gpu_ms": 12.01,
+        "scene": "plan",
+        "triangles": 3581567,
+        "visible_draws": 730
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2694,
+        "max_ms": 18.59,
+        "median_ms": 16.66,
+        "p95_ms": 17.22,
+        "render_cpu_ms": 0.38,
+        "render_gpu_ms": 13.33,
+        "scene": "snow",
+        "triangles": 1915772,
+        "visible_draws": 27
+      },
+      {
+        "fps": 60.0,
+        "frames": 330,
+        "graphics_MB": 2695,
+        "max_ms": 19.82,
+        "median_ms": 16.65,
+        "p95_ms": 17.52,
+        "render_cpu_ms": 1.65,
+        "render_gpu_ms": 11.28,
+        "scene": "tracking",
+        "triangles": 767637,
+        "visible_draws": 226
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 19.11,
+        "median_ms": 16.64,
+        "p95_ms": 17.47,
+        "render_cpu_ms": 1.65,
+        "render_gpu_ms": 11.9,
+        "scene": "portrait",
+        "triangles": 618894,
+        "visible_draws": 212
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 18.57,
+        "median_ms": 16.64,
+        "p95_ms": 18.11,
+        "render_cpu_ms": 1.13,
+        "render_gpu_ms": 15.55,
+        "scene": "garden_path",
+        "triangles": 3126966,
+        "visible_draws": 405
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 18.09,
+        "median_ms": 16.66,
+        "p95_ms": 17.43,
+        "render_cpu_ms": 0.97,
+        "render_gpu_ms": 14.4,
+        "scene": "doorway",
+        "triangles": 2783042,
+        "visible_draws": 355
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 18.75,
+        "median_ms": 16.65,
+        "p95_ms": 17.39,
+        "render_cpu_ms": 1.29,
+        "render_gpu_ms": 11.33,
+        "scene": "gallery",
+        "triangles": 1557996,
+        "visible_draws": 386
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 17.83,
+        "median_ms": 16.66,
+        "p95_ms": 17.26,
+        "render_cpu_ms": 0.54,
+        "render_gpu_ms": 10.31,
+        "scene": "rear",
+        "triangles": 419836,
+        "visible_draws": 65
+      },
+      {
+        "fps": 59.2,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 20.49,
+        "median_ms": 16.87,
+        "p95_ms": 18.23,
+        "render_cpu_ms": 3.17,
+        "render_gpu_ms": 16.33,
+        "scene": "walk",
+        "triangles": 1187593,
+        "visible_draws": 372
+      },
+      {
+        "fps": 60.0,
+        "frames": 150,
+        "graphics_MB": 2695,
+        "max_ms": 19.79,
+        "median_ms": 16.67,
+        "p95_ms": 17.4,
+        "render_cpu_ms": 2.75,
+        "render_gpu_ms": 14.72,
+        "scene": "conversation",
+        "triangles": 585451,
+        "visible_draws": 240
+      }
+    ],
+    "size": "(2560, 1440)",
+    "vsync": 3
+  }
+}

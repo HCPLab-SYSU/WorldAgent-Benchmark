@@ -1,0 +1,73 @@
+/* The two world models occupy opposite pages of the research notebook. */
+.em-passage {position:relative}
+.em-passage #manor{
+  --em-split:42%;--em-cut:43%;
+  background:var(--grain),radial-gradient(ellipse 51% 80% at 18% 47%,#bfd1dda6,transparent),
+    linear-gradient(72deg,#e3e8e9 4%,#f7f4e9 59%,#f9f4e6 100%);
+}
+@media(min-width:851px){
+  .em-passage #manor{grid-template-columns:minmax(0,1fr) 42%;column-gap:5.8%}
+  .em-passage #manor .em-header{grid-area:1/2}
+  .em-passage .em-book{grid-area:2/2}
+  .em-passage .em-figure{grid-area:1/1/3/2}
+}
+@media(min-width:851px) and (max-width:1110px){
+  .em-passage #manor{grid-template-columns:minmax(0,1fr) 44%;column-gap:4.8%}
+}
+@media(min-width:851px) and (min-height:660px) and (prefers-reduced-motion:no-preference){
+  .em-passage.is-journey #manor{position:sticky;top:var(--em-stop,64px)}
+  .em-passage.is-journey:after{content:"";display:block;height:clamp(290px,54svh,640px);pointer-events:none}
+}
+.em-passage .em-estate>.em-cast{position:absolute;inset:0;width:100%;height:auto;clip-path:inset(0 calc(100% - var(--em-cut)) 0 0);pointer-events:none}
+.em-passage #manor .em-weather>.em-cast{filter:none}
+.em-passage .em-winter{clip-path:inset(0 0 0 var(--em-cut))}
+.em-passage .em-estate{user-select:none}
+.em-passage .em-stage{--cut-in:clamp(16px,var(--em-split),100% - 16px)}
+.em-blade {position:absolute;z-index:3;inset:5% 0 5%;pointer-events:none;user-select:none}
+.em-blade:before,.em-passage #manor[data-scene=estate]:not(.em-orbit-live) .em-weather:after{content:"";position:absolute;left:var(--em-split);top:0;height:100%;width:2px;translate:-50% 0;pointer-events:none;
+  background:linear-gradient(transparent,#f0f2ef 8% 90%,transparent);filter:drop-shadow(0 0 2px #10283b)}
+.em-passage #manor[data-scene=estate]:not(.em-orbit-live) .em-weather:after{left:var(--em-cut);top:-13.8%;height:120%}
+.em-passage #manor[data-scene=estate]:not(.em-orbit-live) .em-weather~.em-blade:before{display:none}
+.em-passage #manor[data-scene=estate] .em-entry time{transition:color .3s}
+.em-passage #manor[data-scene=estate][data-note="1"] .em-entry:first-child:after,
+.em-passage #manor[data-scene=estate][data-note="2"] .em-entry:nth-child(2):after{transform:scaleX(1)}
+.em-passage #manor[data-scene=estate][data-note="1"] .em-entry:first-child time,
+.em-passage #manor[data-scene=estate][data-note="2"] .em-entry:nth-child(2) time{color:var(--em-accent)}
+.em-cross{position:absolute;width:44px;height:44px;left:var(--cut-in);top:48%;translate:-50% -50%;display:grid;place-items:center;
+  color:#1b3749;background:#fff9e9;border:1px solid #b49468;border-radius:50%;box-shadow:0 0 0 3px #fff9ee88,0 2px 13px #0b23365c;
+  transition:box-shadow .25s,color .25s,background-color .25s}
+.em-cross svg{width:26px;height:26px;stroke-width:1.7}
+.em-cross:after{content:"";position:absolute;width:4px;height:4px;rotate:45deg;background:#ad7144}
+#em-slice{appearance:none;opacity:0;margin:0;position:absolute;width:44px;height:56%;left:var(--cut-in);top:40%;translate:-50% -50%;touch-action:none;cursor:ew-resize;pointer-events:auto}
+#em-slice:focus-visible+.em-cross,#em-slice:hover+.em-cross,.em-drag .em-cross{background:#182f42;color:ivory;box-shadow:0 0 0 4px #ffdf9c8f,0 4px 11px #13304666}
+#em-slice:focus-visible+.em-cross{outline:3px solid #a44f34;outline-offset:5px}
+.em-blade b{position:absolute;top:0;display:inline-flex;align-items:center;gap:.73em;color:#31485b;letter-spacing:.11em;
+  font:500 clamp(10px,.82vw,15px)/1.4 var(--mono);text-transform:uppercase}
+.em-blade b:first-of-type{left:0}
+.em-blade b:last-of-type{right:0;color:#854633}
+.em-blade b:before{content:"";box-sizing:border-box;width:.76em;height:.76em;transform:rotate(45deg);border:1px solid currentColor}
+.em-blade b:last-of-type:before{background:currentColor}
+.em-passage #manor .em-compare{white-space:nowrap;gap:.36em;min-height:36px}
+.em-passage #manor .em-compare[aria-pressed=true]{color:var(--em-accent)}
+.em-passage #manor[data-scene=hall] .em-blade{inset-block:1%}
+.em-passage #manor[data-scene=hall] #em-slice{top:66%;height:27%}
+.em-passage #manor[data-scene=hall] .em-cross{top:66%}
+.em-passage #manor[data-scene=hall] #em-hint{display:none}
+.em-passage #manor .em-instruction{white-space:nowrap;margin:0 auto;color:var(--em-accent);font-size:.93em}
+.em-passage #manor .em-instruction svg{stroke:currentColor}
+@media(max-width:1200px){.em-passage #manor .em-instruction{display:none}}
+@media(max-width:850px){
+  .em-passage #manor{background:var(--grain),radial-gradient(ellipse 74% 49% at 38% 46%,#c3d4e1,#f8f4e9)}
+  .em-blade b{font-size:10px}
+  .em-cross{width:34px;height:34px}
+  .em-cross svg{width:22px;height:22px}
+  .em-blade{inset-block:0}
+  #em-slice{width:40px;top:44%;height:56%}
+}
+@media(max-width:570px){
+  .em-passage #manor[data-scene=hall] #em-plate{display:none}
+  .em-passage #manor[data-scene=hall] #em-location{border:0;padding:0}
+  .em-passage #manor .em-figure figcaption{gap:.45em}
+  .em-passage #manor .em-compare{font-size:inherit}
+  .em-blade b{font-size:9px;letter-spacing:.06em}
+}

@@ -1,0 +1,18 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(3,1,1,0), prodvers=(3,1,1,0), mask=0x3f, flags=0x0, OS=0x40004,
+    fileType=0x1, subtype=0x0, date=(0,0)),
+  kids=[
+    StringFileInfo([
+      StringTable('080404B0', [
+        StringStruct('FileDescription', '乌木庄园 · 案件推演内核'),
+        StringStruct('FileVersion', '3.1.1'),
+        StringStruct('InternalName', 'ManorKernel'),
+        StringStruct('OriginalFilename', 'ManorKernel.exe'),
+        StringStruct('ProductName', '乌木庄园'),
+        StringStruct('ProductVersion', '3.1.1')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)

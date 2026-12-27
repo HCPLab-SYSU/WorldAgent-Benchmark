@@ -1,0 +1,24 @@
+{
+  "slug": "range",
+  "bounds_min": [
+    -1.225000023841858,
+    0,
+    -0.5600000023841858
+  ],
+  "bounds_max": [
+    1.225000023841858,
+    1.5800000429153442,
+    0.5600000023841858
+  ],
+  "triangles": 153768,
+  "materials": 17,
+  "embedded_images": 27,
+  "credits": [
+    "Original modelling, materials and offline renders: Ebony Manor / Dot, workstation 03-range (see CREDITS.md)."
+  ],
+  "known_limitations": [
+    "Static prop: oven doors, gauges, grate and cookware do not animate.",
+    "Subtle ash emission is material-only and does not create a light node.",
+    "Blender offline views rendered from the re-imported GLB; authoritative Godot Forward+ scene composition remains integration-side."
+  ]
+}

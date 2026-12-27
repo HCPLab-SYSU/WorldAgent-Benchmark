@@ -1,0 +1,36 @@
+{
+  "name": "mist-harbor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build && node tools/portable.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node checks/locale.mjs && node checks/replay.mjs && node checks/drawQueue.mjs && node checks/space.mjs && node checks/audio.mjs && npm run check:town && npm run check:actors",
+    "check:town": "node checks/grades.mjs && node checks/frontage.mjs && node checks/routes.mjs && node checks/woodland.mjs && node checks/treeDetail.mjs && node checks/visibility.mjs",
+    "check:actors": "node checks/actors.mjs && node checks/transition.mjs && node checks/residentMotion.mjs",
+    "check:qhd": "node checks/qhd.mjs",
+    "check:ui": "node checks/presentation.mjs",
+    "check:reading": "node checks/reading.mjs",
+    "check:lighting": "node checks/lighting.mjs",
+    "check:browser": "node checks/browser.mjs",
+    "check:startup": "node checks/startup.mjs",
+    "check:visitor": "node checks/visitor.mjs",
+    "check:rendering": "node checks/rendering.mjs"
+  },
+  "dependencies": {
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/three": "0.169.0",
+    "playwright-core": "1.49.1",
+    "typescript": "5.9.3",
+    "vite": "^7.3.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

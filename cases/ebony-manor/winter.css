@@ -1,0 +1,12 @@
+/* Keep the expensive ground shadow on the still image, away from the snowfall. */
+#manor .em-estate.em-weather {filter:none}
+#manor .em-weather>img {
+  filter:drop-shadow(-4px 10px 5px #122b4830) drop-shadow(-8px 23px 18px #14314d32)
+}
+#manor .em-weather>.em-flakes {display:none}
+#manor .em-estate>.em-winter {
+  position:absolute;inset:auto 0 0;width:100%;height:117.97752809%;display:block;
+  pointer-events:none;user-select:none
+}
+#manor .em-weather>#em-door {z-index:1}
+#manor.em-orbit-live .em-estate>.em-winter {display:none}

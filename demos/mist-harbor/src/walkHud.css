@@ -1,0 +1,157 @@
+/* The reader can overlay the game without changing the film's rail setting. */
+#app.walking #sea{width:100%}
+#app.walking #ui > :not(#walkTools,#novel),
+#app.walking:not(.walkReading) #novel,
+#app.walkReading #walkTools,#app.clearHud #walkTools{display:none}
+#app.walkReading #novel{display:flex}
+#app.walkReading #closeReader{display:grid}
+#ui #walkTools{
+  --brass:#f2cc83;
+  --shade:#101e25;
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(#0a161e85,transparent 100px);
+  color:#fff5df;text-shadow:0 1px 3px #061015,0 0 9px #061015;
+  font:14px var(--cjk);
+}
+#walkTools button{pointer-events:auto;text-shadow:inherit;touch-action:manipulation}
+#walkTools button:hover{color:var(--brass)}
+.course{position:absolute;top:17px;left:50%;transform:translateX(-50%);text-align:center}
+.bearings{
+  width:min(255px,100vw - 390px);height:31px;position:relative;overflow:hidden;opacity:.87;
+  mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent);
+}
+#ribbon{
+  position:absolute;top:0;left:50%;height:30px;
+  font:bold 12px Georgia,serif;letter-spacing:1px;
+}
+#ribbon:before{
+  content:"";position:absolute;bottom:1px;left:-540px;width:1080px;height:9px;
+  background:repeating-linear-gradient(90deg,#ffedc6 0 1px,transparent 1px 90px),
+    repeating-linear-gradient(90deg,#fff3d8b3 0 1px,transparent 1px 10px) left bottom / 100% 4px no-repeat;
+  border-bottom:1px solid #ffecc790;
+}
+#ribbon span{position:absolute;transform:translateX(-50%)}
+#ribbon span:nth-child(even){font-size:10px;top:4px;opacity:.86}
+.course:before{
+  content:"";position:absolute;z-index:1;left:50%;top:21px;transform:translateX(-50%);
+  width:14px;height:13px;background:var(--brass);clip-path:polygon(0 0,50% 22%,100% 0,50% 100%);
+}
+#travel{
+  margin:auto;display:flex;align-items:center;justify-content:center;gap:7px;
+  max-width:min(330px,100vw - 390px);padding:5px 9px 9px;
+  font:600 16px var(--serif);letter-spacing:.09em;
+}
+#district{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#travel i{color:var(--brass)}
+#travel svg{width:14px;height:14px}
+#obstacle{font-size:12px;letter-spacing:.15em;color:#ffe2b4}
+.walk-actions{
+  position:absolute;inset:18px 20px auto;display:flex;align-items:center;gap:7px;
+}
+.walk-actions button{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  border:1px solid #f8e4b442;border-radius:8px;background:#0b202cca;
+  height:40px;padding:0 13px;font-size:13px;font-weight:600;white-space:nowrap;
+}
+.walk-actions button:hover{background:#142d37;border-color:#e6c283b3}
+.walk-actions svg{width:17px;height:17px}
+#walkFilm{padding-left:9px;gap:4px}
+#walkFilm svg,#walkResume svg{color:var(--brass)}
+#walkTools #walkResume,#walkMap{width:40px;padding:0;gap:0}
+#walkTools #walkResume{font-size:0}
+#walkMap{margin-left:auto}
+#walkTools .walk-actions .language{display:none}
+.exchange{
+  position:absolute;bottom:6.2%;left:50%;transform:translateX(-50%);
+  text-align:center;width:max-content;max-width:95%;
+}
+#greet,#remark{
+  background:linear-gradient(90deg,transparent,#0b1922e8 16% 84%,transparent);
+  padding:13px 56px;line-height:1.65;letter-spacing:.06em;
+}
+#greet{display:flex;gap:12px;align-items:center;font-size:15px}
+#greet kbd{
+  display:grid;place-items:center;width:24px;height:24px;border-radius:3px;
+  background:#f3dfb6;color:#19242a;font:bold 15px Georgia,serif;text-shadow:none;
+  box-shadow:0 2px 0 #947448;
+}
+#remark{font:500 18px/1.75 var(--serif);max-width:660px;padding:12px 85px 17px}
+#remark b{display:block;font:600 15px var(--cjk);letter-spacing:.2em;color:var(--brass);margin-bottom:5px}
+#remark b:before,#remark b:after{content:"◆";font-size:8px;vertical-align:middle;margin:0 12px}
+#remark:not([hidden]) + #greet,#joystick,.touch-help{display:none}
+
+#walkMenu{
+  width:360px;padding:18px 22px 12px;background:linear-gradient(155deg,#20343b,#101f29 75%);
+  border-radius:12px;text-align:center;font:14px var(--cjk);--gold:#efcb8b;
+}
+#walkMenu::backdrop{background:#07131980;backdrop-filter:blur(3px)}
+#walkMenu header{display:flex;align-items:center;justify-content:center;min-height:34px;margin-bottom:12px}
+#walkMenu header i{display:none}
+#walkMenu header .language,#walkClose{
+  position:absolute;top:15px;display:grid;place-items:center;
+  width:40px;height:40px;padding:0;border-radius:6px;
+}
+#walkMenu header .language{left:12px;color:var(--gold)}
+#walkClose{right:12px}
+#walkMenu button:focus-visible{outline:1px solid var(--gold);outline-offset:-3px}
+#walkMenu h2{margin:0;font:600 19px var(--serif);letter-spacing:.08em}
+.walk-links{border-bottom:1px solid #e7d5b22e}
+.walk-links button,.walk-links span{display:flex;align-items:center;gap:11px}
+.walk-links button{width:100%;min-height:43px;padding:8px 10px;border-top:1px solid #e7d5b22e;text-align:left}
+.walk-links kbd{margin-left:auto;color:#e7d5b2a8;font:12px var(--cjk)}
+.walk-links svg{color:var(--gold)}
+.walk-links button:hover,.walk-links button:focus-visible{background:#e7d5b21a;color:var(--gold)}
+#walkMenu p{color:#c2d2d1;font:12px/1.7 var(--cjk);margin:14px 0}
+#walkBack{width:100%;padding:11px;border-radius:6px;background:#e9cc97;color:#192731;font-weight:600}
+#walkBack:hover{background:#ffdfaa}
+#walkMenu .case-return{font-size:13px;color:#eadac0;padding:12px 0 4px}
+#popover[data-owner=travel]{background:#11232bf5;border-radius:3px;min-width:182px}
+#popover[data-owner=travel] button{justify-content:center;letter-spacing:.12em}
+#popover[data-owner=travel] h3{text-align:center;color:#eac38a;border-bottom:1px solid #f8dfa939;padding-bottom:12px}
+@media(max-height:620px) and (min-width:480px){
+  #walkMenu{width:530px;padding:10px 16px 8px}
+  #walkMenu header{margin-bottom:5px}
+  #walkMenu header .language,#walkClose{top:7px}
+  .walk-links{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+  .walk-links button{min-height:37px;padding:6px 8px;font-size:13px;gap:8px;letter-spacing:0}
+  #walkMenu p{margin:7px 0;line-height:1.45}
+  #walkBack{padding:8px}
+  #walkMenu .case-return{padding:7px 0 0}
+}
+@media(max-height:350px){#walkMenu p{display:none}#walkBack{margin-top:8px}}
+@media(pointer:coarse),(max-width:700px){
+  #joystick{
+    display:grid;place-items:center;position:absolute;bottom:32px;left:24px;
+    width:94px;height:94px;border-radius:50%;border:1px solid #efe6d780;
+    background:#15202952;touch-action:none;
+  }
+  #joystick i{width:34px;height:34px;background:#ffe7bf99;transform:var(--knob);border-radius:50%;border:1px solid #fff6}
+  #greet kbd,.walk-help,.walk-links kbd{display:none}
+  .touch-help{display:block}
+  #greet{padding:14px 35px}
+}
+@media(max-width:700px){
+  .course{top:10px}
+  #travel{font-size:15px;letter-spacing:.06em}
+  .walk-actions{inset:10px 10px auto;gap:5px}
+  .walk-actions button{height:40px;padding:0 9px}
+  #walkFilm{padding:0 8px 0 5px}
+  #walkOptions{width:40px;padding:0}
+  #walkOptions span{display:none}
+  #remark{font-size:16px;padding:10px 38px;background:linear-gradient(90deg,transparent,#0b1922e8 10% 90%,transparent)}
+}
+@media(max-width:575px){
+  .course{top:57px}
+  .bearings{width:min(200px,50vw);height:28px}
+  #travel{max-width:90vw;min-height:38px}
+}
+@media(max-width:365px){
+  #walkMenu h2{font-size:16px}
+  #walkMenu{padding-inline:15px}
+}
+@media(max-width:510px){.exchange{bottom:144px}}
+@media(max-height:490px) and (min-width:576px){
+  #joystick{left:16px;bottom:14px}
+  .exchange{bottom:8px;max-width:calc(100% - 218px)}
+  #remark{padding:9px 30px;font-size:14px}
+}

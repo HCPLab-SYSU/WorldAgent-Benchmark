@@ -1,0 +1,151 @@
+/* The overview and the four film stills share the same crop and ink wash. */
+.harbor .mast {
+  position:relative;isolation:isolate;
+  min-height:clamp(590px,73svh,910px);
+  padding-block:clamp(104px,14vh,160px) clamp(132px,16vh,180px);
+  background:url("../media/harbor-1.webp") 61% 56%/cover #102636;
+  overflow:clip;
+}
+.mast .frames,.mast .frames img,.mast::before {
+  position:absolute;inset:0;width:100%;height:100%;pointer-events:none
+}
+.mast .frames {z-index:-2;overflow:hidden}
+.mast .frames img {
+  object-fit:cover;object-position:center 60%;opacity:0;
+  transition:opacity .45s,transform .75s ease-out;transform:scale(1.028)
+}
+.mast .frames .selected {opacity:1;transform:none}
+.mast::before {
+  content:"";z-index:-1;
+  background:linear-gradient(91deg,#041d30f0,#072336cf 24%,#09283892 42%,transparent 69%),
+    linear-gradient(#051928ab,transparent 31%,transparent 62%,#031927f7 97%);
+}
+.mast p {min-height:5.04em}
+.mast p:lang(zh-CN) {min-height:3.36em}
+.mast #scene-lead:not([hidden]) {display:flex;align-items:center;text-wrap:balance}
+.mast .links {margin-top:1.55rem}
+.mast .primary {min-width:11em}
+#crossing:not([hidden]) {
+  display:flex;align-items:center;gap:clamp(18px,3vw,60px);
+  position:absolute;bottom:clamp(22px,4vh,56px);left:var(--edge);right:var(--edge);
+  color:var(--ivory);text-shadow:0 1px 4px #071927
+}
+.route-label {font-size:.94em;letter-spacing:.035em}
+.ports {
+  display:flex;position:relative;align-items:center;justify-content:space-between;
+  flex:1;margin-inline:16px
+}
+.ports::before,.ports::after {
+  content:"";position:absolute;top:30px;left:0;height:1px;background:#f8e1b980;width:100%;pointer-events:none
+}
+.ports::after {width:calc(var(--port) * 100% / 3);background:var(--gold);transition:width .45s}
+.ports button {
+  position:relative;margin-inline:-22px;width:44px;height:64px;z-index:1;padding-top:42px;
+  font:14px/1 Consolas,monospace;letter-spacing:.06em;text-shadow:inherit
+}
+.ports button::before {
+  content:"";position:absolute;left:50%;top:30px;transform:translate(-50%,-50%);
+  width:7px;height:7px;border-radius:50%;background:#153144;border:1px solid currentColor;
+  box-shadow:0 0 0 4px #0b243345;transition:background .2s
+}
+.ports button:is(:hover,:focus-visible,[aria-pressed="true"]){color:var(--gold)}
+.ports button:is(:hover,:focus-visible,[aria-pressed="true"])::before{background:currentColor}
+.ports svg {
+  position:absolute;top:-7px;left:calc(var(--port) * 100% / 3);width:31px;height:28px;
+  transform:translateX(-50%);color:var(--gold);transition:left .45s;pointer-events:none
+}
+#scene-name {font:500 clamp(17px,1.5vw,27px)/1.32 var(--serif);width:16em;text-align:right;text-wrap:balance}
+#scene-name:lang(zh-CN) {width:9em;letter-spacing:.05em}
+.keys {border-top:1px solid var(--rule);margin-top:1.7em;color:#4b6070;font-size:.95em}
+.keys summary {cursor:pointer;padding-block:1em .6em}
+.keys summary:hover {color:var(--red)}
+@media(max-width:900px){
+  #scene-name {width:11em}
+}
+@media(max-width:730px){
+  .harbor .mast {min-height:635px;padding-block:130px 142px;background-position:75% center}
+  .mast::before {background:linear-gradient(90deg,#081d2cc9,#071d2d35 90%),linear-gradient(#0618269e,#06182618 21%,#06182698 49%,#06182642 67%,#061826f9 94%)}
+  #crossing:not([hidden]) {display:grid;grid-template-columns:auto 1fr;gap:18px 6px;bottom:23px}
+  #scene-name,#scene-name:lang(zh-CN) {width:auto;font-size:16px;letter-spacing:0}
+  .route-label {font-size:12px}
+  .ports {grid-area:2/1/3/3;margin-inline:22px}
+  .mast .links {gap:.8em 1.4em}
+  .mast .links a {font-size:14px}
+  .mast .links a:not(.primary) {background:none;border:0;box-shadow:none;padding:0}
+  .mast .links a:nth-child(2) svg {display:none}
+  .mast .primary {min-width:0}
+  .mast h1 {margin-block:.22em .32em}
+}
+@media(max-width:480px){
+  .mast .links {display:grid;grid-template-columns:1fr 1fr;gap:.2em 1em;width:100%;max-width:380px}
+  .mast .links a:first-child {grid-column:1/-1}
+  .mast .links a:nth-child(2) svg {display:block}
+  .mast .links a:not(.primary) {gap:.45em}
+  .mast .links a {font-size:13px}
+  .mast .frames img {object-position:64% center}
+  .mast p:lang(en) {min-height:8.4em;font-size:15px}
+  .mast p:lang(zh-CN) {min-height:6.72em;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.ports::after{transition:none}}
+
+/* Air over the bay. Other chapters open on close-ups at the lock. */
+.sea-air {position:absolute;inset:0;pointer-events:none;z-index:-2;transition:opacity .45s}
+.mast:has(.frames img.selected:not(:first-child)) .sea-air {opacity:0}
+.sea-air::before,.sea-air::after {content:"";position:absolute;inset:21% -23% 40%;
+  background:radial-gradient(ellipse 23% 12% at 53% 62%,#fff5db40,transparent),
+    radial-gradient(ellipse 31% 16% at 68% 53%,#f1fbeb59,transparent),
+    radial-gradient(ellipse 23% 9% at 76% 41%,#f8f3dc6b,transparent)}
+.sea-air::after {inset:40% -33% 31%;transform:scaleX(-1);opacity:.75}
+.sea-air svg {position:absolute;top:24%;left:72%;width:clamp(34px,3.45vw,64px);height:auto;
+  color:#14323f;fill:currentColor;stroke:none;rotate:8deg;opacity:.95}
+.sea-air svg+svg {left:77%;top:29%;width:clamp(22px,2.2vw,44px);rotate:-9deg}
+.mast .eyeline svg {width:2.05em;height:auto;margin-right:-.35em}
+.mast h1 {font-size:clamp(70px,8.05vw,158px);letter-spacing:-.036em;margin-block:.12em .2em}
+.mast h1 em {font-weight:400;letter-spacing:-.04em;word-spacing:.04em}
+.mast h1:lang(zh-CN) {font-size:clamp(68px,7.85vw,146px);letter-spacing:.085em;margin-block:.21em}
+.mast p {max-width:28em}
+.mast .primary {box-shadow:none;min-height:3.42em}
+.mast .secondary {border:0;background:none;box-shadow:none;padding-inline:.65em}
+.mast .links a:nth-child(3) {padding-inline:0}
+.mast .links a svg {transition:translate .3s}
+.mast .secondary:hover svg {translate:.32em}
+.mast::after {content:"";position:absolute;inset:auto 0 0;height:7px;opacity:.5;pointer-events:none;
+  background:repeating-linear-gradient(90deg,#dfcca4 0 1px,transparent 1px 60px),
+    repeating-linear-gradient(90deg,#dfcca4b0 0 1px,transparent 1px 12px) left bottom/100% 3px no-repeat}
+@media(min-width:731px){
+  .mast .links {gap:1.6em}
+  .mast .links a:not(.primary) {text-shadow:0 1px 5px #092030}
+  .mast .frames img:first-child {object-position:61% 56%}
+  .ports button:is(:hover,:focus-visible)::before {box-shadow:0 0 0 5px #ffdc9744}
+  #scene-name {width:15em;font-style:italic}
+  #scene-name:lang(zh-CN){font-style:normal}
+}
+@media(max-width:730px){
+  .mast h1 {font-size:clamp(45px,14vw,80px)}
+  .mast h1:lang(zh-CN){font-size:clamp(54px,15.5vw,79px)}
+  .mast .frames img:first-child {object-position:75% center}
+  .mast .eyeline {font-size:11px}
+  .sea-air svg {left:76%;top:16%}
+  .sea-air svg+svg {left:87%;top:19%}
+  .mast .primary {font-size:14px}
+}
+@media(max-width:480px){
+  .harbor .mast {justify-content:flex-start;padding-top:clamp(114px,14.5svh,154px)}
+  .mast p:lang(en) {min-height:6.72em;text-wrap:balance}
+  .mast p:lang(zh-CN) {min-height:5.04em}
+  .mast .links {margin-top:1.2em}
+  .mast::before {background:linear-gradient(#06182699,#061826a8 38%,#06182676 56%,#0618261a 69%,#061826ee 87%),
+    linear-gradient(90deg,#081d2c96,transparent 94%)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .sea-air::before {animation:bay-mist 26s ease-in-out alternate infinite}
+  .sea-air::after {animation:bay-mist 21s -9s ease-in-out alternate-reverse infinite}
+  .sea-air svg {animation:bay-drift 29s -8s ease-in-out alternate infinite}
+  .sea-air svg+svg {animation:bay-drift 26s -7s ease-in-out alternate infinite}
+  .sea-air svg>* {transform-origin:center;animation:gull-wing 6.2s ease-in-out infinite}
+  .sea-air svg+svg>* {animation-delay:-1.7s}
+  .mast.away .sea-air *,.mast.away .sea-air::before,.mast.away .sea-air::after {animation-play-state:paused}
+}
+@keyframes bay-mist {from{translate:-18% 1%}to{translate:18% -3%}}
+@keyframes bay-drift {0%{translate:8vw -2vh}50%{translate:-3vw 2vh}100%{translate:-13vw -4vh}}
+@keyframes gull-wing {0%,47%,63%,78%,100%{transform:scaleY(1)}54%,70%{transform:scaleY(-.38)}}

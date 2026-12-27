@@ -1,0 +1,33 @@
+{
+  "slug": "bureau",
+  "bounds_min": [
+    -1.175,
+    0,
+    -0.615
+  ],
+  "bounds_max": [
+    1.175,
+    1.559,
+    0.615
+  ],
+  "triangle_count": 115722,
+  "material_count": 19,
+  "embedded_texture_count": 8,
+  "lights": [
+    {
+      "position": [
+        -0.735,
+        1.43,
+        -0.137
+      ],
+      "kind": "point",
+      "radius": 1.45
+    }
+  ],
+  "credit": "Dot / bureau_retry; original geometry and procedural texture imagery made for Ebony Manor",
+  "known_limitations": [
+    "Static as furnished; drawers, watch and lamp switch are not articulated.",
+    "Emerald shade uses opaque glTF core PBR; physically transmitted light/glow is not exported.",
+    "Godot in-game appearance remains for integration review."
+  ]
+}

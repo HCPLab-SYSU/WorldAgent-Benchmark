@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e25">
+  <title>Mist Harbor · WorldAgent</title>
+  <link rel="canonical" href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/" />
+  <meta name="description" content="Watch the four-chapter rescue unfold in 3D. Pause, follow the boat and trace a message from the harbor to the hospital." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WorldAgent" />
+  <meta property="og:title" content="Mist Harbor in 3D | WorldAgent" />
+  <meta property="og:description" content="Watch the four-chapter rescue unfold in 3D. Pause, follow the boat and trace a message from the harbor to the hospital." />
+  <meta property="og:url" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/demos/mist-harbor/" />
+  <meta property="og:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/mist-harbor.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A miniature harbor with a lock gate and lighthouse" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/mist-harbor.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%23142127'/%3E%3Cpath fill='%23ebc481' d='M18 2l8 7H10zM13 10h10v5H13zM14 16h8l3 13H11zM5 30h26v2H5z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/entry.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="sea" tabindex="0" aria-label="Mist Harbor 3D replay. Drag to orbit, right-drag to pan, scroll to zoom."></canvas>
+  <div id="loader">
+    <div class="jacket-top">
+      <span><i data-icon="rose"></i> Tidewatch Strait <em></em> Old Salt Harbor</span>
+      <button id="people" aria-haspopup="dialog" aria-controls="pages"><i data-icon="people" aria-hidden="true"></i>Cast</button>
+    </div>
+    <div class="loading-inner">
+      <div class="loading-sub">THE LAST BOAT</div>
+      <h1 class="loading-title" id="loadingText">Mist Harbor</h1>
+      <p class="lead">When the harbor bell rang, Shen Xiaoman still clung to her father’s sleeve.<br>Fog rolled in from the Outer Bay. The last boat waited for the tide to fall.</p>
+      <noscript><p>Enable JavaScript and reload to explore Mist Harbor.</p></noscript>
+      <div class="loading-bar" aria-hidden="true"><div class="loading-fill"></div></div>
+      <p class="loading-status" id="loadDetail" role="status"></p>
+      <div class="jacket-links">
+        <button id="readStory" aria-haspopup="dialog" aria-controls="pages" data-icon="book">Read</button>
+        <button id="openFilm" data-icon="play">Watch in 3D</button>
+      </div>
+      <div class="entry-recovery">
+        <button hidden id="retry">Reload</button>
+      </div>
+    </div>
+    <footer class="jacket-bottom">
+      <a class="case-return" hidden></a>
+      <span>Four chapters <em></em> Harbor chronicles</span>
+    </footer>
+  </div>
+  <div id="ui" hidden>
+    <div class="theatre">
+      <header class="topbar">
+        <a class="brand">
+          <svg class="beacon" viewBox="0 0 38 44" fill="none" aria-hidden="true">
+            <path fill="currentColor" d="M11 12 19 6l8 6H11Zm3 3h10v6H14zm-2 8h14v2h-1l2 10h-5v-5h-5v5h-6l2-10h-1z"/>
+            <path stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M19 4V1M9 16l-6-2m6 6-6 2m26-6 6-2m-6 6 6 2M2 39q4-3 8 0t9 0q4-3 8 0t9 0"/>
+            <path fill="#17333b" d="M17.5 16h3v4h-3z"/>
+          </svg>
+          <span class="brand-type"><b class="brand-mark">Mist Harbor</b><span class="brand-sub">WorldAgent</span></span>
+          <div class="camstatus" id="cam-status"><span class="camstatus-detail" id="place"></span></div>
+        </a>
+        <div class="modebar" id="modebar" role="group" aria-label="Camera mode"></div>
+        <nav class="topbar-tools" aria-label="Playback tools">
+          <button class="tool" id="import" title="Load replay" aria-label="Load replay" data-icon="folder"></button>
+          <button class="tool" id="atlas" title="Harbor map (M)" aria-label="Harbor map" data-icon="map"></button>
+          <button class="tool" id="book" title="Hide story (B)" aria-label="Hide story" data-icon="book"></button>
+          <button class="tool" id="share" title="Copy link to this moment" aria-label="Copy link to this moment" data-icon="share"></button>
+          <button class="tool" id="quality" title="Graphics (G)" aria-label="Graphics" aria-haspopup="true" data-icon="quality"></button>
+          <button class="tool" id="keyboard" title="Controls (?)" aria-label="Controls" data-icon="keyboard"></button>
+          <button id="playbackTools" hidden></button>
+          <button class="tool" id="more" title="More tools" aria-label="More tools" aria-haspopup="true" data-icon="more"></button>
+        </nav>
+      </header>
+      <nav class="viewrail" aria-label="Views" id="viewrail">
+        <div class="compass" id="compass" data-icon="compass" aria-hidden="true"></div>
+        <button id="points" title="All views" aria-label="All views" aria-haspopup="true" data-label="All views" data-icon="focus"></button>
+      </nav>
+      <div class="lower-third" id="caption" hidden>
+        <div class="lt-kicker" id="lt-kicker"></div>
+        <div class="lt-title" id="lt-title"></div>
+        <div class="lt-rule"><i id="lt-fill"></i></div>
+      </div>
+      <footer class="transport" id="reel">
+        <div class="scrub">
+          <div class="round-band" id="chapters" role="group" aria-label="Jump to chapter"></div>
+          <div class="timeline">
+            <div class="timeline-track"><div id="tl-fill" class="timeline-fill"></div></div>
+            <div class="timeline-marks" id="notches"></div>
+            <output class="timeline-tip" id="hover" hidden></output>
+            <input id="time" type="range" min="0" max="1000" step="any" value="0" aria-label="World time">
+          </div>
+        </div>
+        <div class="transport-row">
+          <div class="transport-buttons">
+            <button class="tbtn" id="reset" data-icon="reset" title="Restart (Home)" aria-label="Restart"></button>
+            <button class="tbtn" id="prev" data-icon="prev" title="Previous event (←)" aria-label="Previous event"></button>
+            <button class="tbtn play" id="play" data-icon="play" title="Play (Space)" aria-label="Play"></button>
+            <button class="tbtn" id="next" data-icon="next" title="Next event (→)" aria-label="Next event"></button>
+            <button class="tbtn" id="reverse" data-icon="rewind" title="Reverse (R)" aria-label="Reverse"></button>
+          </div>
+          <button id="events" hidden title="Event list (L)" aria-label="Event list" data-icon="list"></button>
+          <button class="tl-event" id="chapterMenu" title="Jump to chapter" aria-label="Jump to chapter" aria-haspopup="true">
+            <span class="tl-round"><b id="ordinal"></b><span id="tl-round-title"></span><i data-icon="down"></i></span>
+            <span class="tl-current"><span id="current"></span><span id="count"></span></span>
+          </button>
+          <span class="tl-now"><time id="elapsed"></time><i>/</i><time id="duration"></time></span>
+          <div class="transport-side">
+            <button class="tool" id="full" title="Full screen (F)" aria-label="Full screen" data-icon="expand"></button>
+            <button id="sound" class="tbtn" data-icon="speaker" title="Sound (V)" aria-label="Sound"></button>
+            <input type="range" id="volume" value=".75" min="0" max="1" step=".01" aria-label="Volume">
+            <button class="speed" id="speed" aria-label="Playback speed" aria-haspopup="true"><span id="rate"></span><i data-icon="down"></i></button>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <button id="paperShade" tabindex="-1" aria-label="Close sidebar"></button>
+    <aside class="dossier" id="novel" aria-label="Mist Harbor story">
+      <header class="dossier-head">
+        <div class="dossier-head-row">
+          <div class="reading-tools">
+            <button id="toc" data-icon="contents" aria-label="Chapter list" title="Chapter list" aria-haspopup="true">Contents</button>
+            <button id="openCast" data-icon="people" aria-label="Cast" title="Cast" aria-haspopup="dialog">Cast</button>
+          </div>
+          <div class="reading-tools">
+            <button id="typography" aria-label="Reading settings" title="Reading settings" aria-haspopup="true">Aa</button>
+            <button id="closeReader" data-icon="close" aria-label="Hide story" title="Hide story (B)"></button>
+          </div>
+        </div>
+        <div class="folio"><i></i><span id="dossier-folio"></span><i></i></div>
+        <h2 class="dossier-title" id="heading"></h2>
+        <div class="chapter-nav">
+          <button id="backChapter" data-icon="left" title="Previous" aria-label="Previous"></button>
+          <div class="rounds" id="rounds" role="group" aria-label="Chapters"></div>
+          <button id="nextChapter" data-icon="right" title="Next" aria-label="Next"></button>
+        </div>
+      </header>
+      <article class="dossier-body" id="article" tabindex="0" role="tabpanel" aria-labelledby="tabText">
+        <div class="narrative" id="prose"></div>
+        <button id="continueStory" class="end-page"></button>
+      </article>
+      <div class="events dossier-body" id="event-list" role="tabpanel" aria-labelledby="tabLog" hidden></div>
+      <div class="inspector dossier-body" id="inspectPane" role="tabpanel" aria-labelledby="tabState" hidden>
+        <label class="select-label" for="entity-select">Current state</label>
+        <select class="entity-select" id="entity-select" aria-label="Select entity"></select>
+        <div id="entity-kv" class="entity-panel"></div>
+      </div>
+      <nav class="paper-tabs" role="tablist" aria-label="Reading panels">
+        <button id="tabText" role="tab" aria-selected="true" aria-controls="article" data-icon="book">Story</button>
+        <button id="tabLog" role="tab" aria-selected="false" tabindex="-1" aria-controls="event-list" data-icon="list">Events<span id="event-count"></span></button>
+        <button id="tabState" role="tab" aria-selected="false" tabindex="-1" aria-controls="inspectPane" data-icon="boxes">State</button>
+      </nav>
+    </aside>
+    <div id="walkTools" hidden>
+      <div class="course">
+        <div class="bearings" aria-hidden="true"><div id="ribbon"></div></div>
+        <button id="travel" aria-haspopup="true" title="Choose a destination"><span id="district"></span><i data-icon="down"></i></button>
+        <span id="obstacle" hidden>Path blocked</span>
+      </div>
+      <div class="walk-actions">
+        <button id="walkMap" data-icon="map" title="Island map (M)" aria-label="Island map"></button>
+        <button id="walkOptions" data-icon="contents" title="Explore menu (Esc)" aria-label="Explore menu" aria-haspopup="dialog"></button>
+      </div>
+      <button id="walkResume" hidden></button>
+      <div class="exchange">
+        <div id="remark" role="status" hidden><b></b><span></span></div>
+        <button id="greet" hidden><kbd>T</kbd><span></span></button>
+      </div>
+      <button id="joystick" aria-label="Drag to walk"><i></i></button>
+    </div>
+  </div>
+</main>
+  <div id="popover" hidden></div>
+  <div role="status" id="toast" hidden></div>
+  <dialog id="pages" aria-labelledby="pageTitle">
+    <header><span>Mist Harbor</span><button id="closePages" aria-label="Close book" data-icon="close"></button></header>
+    <article id="pageBody" tabindex="0"><div id="folio"></div><h2 id="pageTitle"></h2><div id="textBody"></div></article>
+    <nav aria-label="Book navigation"><button id="prevPage">Previous</button><button id="changePage">Cast</button><button id="nextPage">Next</button></nav>
+  </dialog>
+  <dialog id="walkMenu" aria-labelledby="walkTitle">
+    <button id="walkClose" data-icon="close" aria-label="Close explore menu"></button>
+    <header><i data-icon="rose"></i><h2 id="walkTitle">Explore Mist Harbor</h2></header>
+    <div class="walk-links">
+      <button data-action="play"><span></span><kbd>Space</kbd></button>
+      <button data-action="atlas" data-icon="map">Island map<kbd>M</kbd></button>
+      <button data-action="book" data-icon="book">Read story<kbd>B</kbd></button>
+      <button data-action="quality" data-icon="quality">Graphics<kbd>G</kbd></button>
+      <button data-action="sound"><span></span><kbd>V</kbd></button>
+      <button data-action="share" data-icon="share">Copy link to this moment</button>
+      <button data-action="mode" data-icon="film">Back to film<kbd>3</kbd></button>
+    </div>
+    <p class="walk-help">WASD walk · Shift run · Drag to look<br>Tap location to travel · T greet · H hide UI</p>
+    <p class="touch-help">Left to walk · Right to look · Pinch to zoom<br>Tap the place name to travel</p>
+    <button id="walkBack">Resume exploring</button>
+    <a class="case-return" hidden></a>
+  </dialog>
+  <dialog id="dialog">
+    <div class="dialogHead"><h2 id="dialogTitle"></h2><button data-icon="close" title="Close" aria-label="Close" id="close"></button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <input id="file" type="file" accept=".json,application/json" hidden>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

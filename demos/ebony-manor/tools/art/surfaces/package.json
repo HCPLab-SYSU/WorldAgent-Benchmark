@@ -1,0 +1,8 @@
+{
+  "name": "ebony-material-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "check": "node inspect.mjs" },
+  "dependencies": { "sharp": "0.34.4" }
+}

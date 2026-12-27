@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e2232">
+  <title>Mist Harbor · WorldAgent</title>
+  <meta name="description" content="Follow the last boat out of Mist Harbor through a four-chapter 3D replay, a walking tour and an illustrated reader.">
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="canonical" href="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WorldAgent" />
+  <meta property="og:title" content="Mist Harbor · 雾港 | WorldAgent" />
+  <meta property="og:description" content="A rescue boat clears the locks. Did the hospital get the message? Choose a chapter, walk the harbor or read the story." />
+  <meta property="og:url" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/cases/mist-harbor/" />
+  <meta property="og:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/mist-harbor.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A miniature harbor with a lock gate and lighthouse" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hcplab-sysu.github.io/WorldAgent-Benchmark/assets/share/mist-harbor.jpg" />
+  <link rel="stylesheet" href="../case.css">
+  <link rel="stylesheet" href="./crossing.css">
+  <script defer src="../case.js"></script>
+  <script defer src="./crossing.js"></script>
+  <link rel="stylesheet" href="../../type.css">
+  <link rel="stylesheet" href="./atlas.css">
+  <script defer src="./atlas.js"></script>
+  <link rel="stylesheet" href="./tide.css">
+  <script defer src="./tide.js"></script>
+  <link rel="stylesheet" href="../proof.css">
+  <script defer src="../proof.js"></script>
+</head>
+<body class="harbor">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14Q7 17 12 20Q17 17 22 19V5Q17 3 12 6v14"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" data-route href="../../"><img width="36" height="36" alt="" src="../../assets/mark.svg">WorldAgent</a>
+    <nav>
+      <a href="#voyage" data-zh="启航">Voyage</a>
+      <a href="#chart" data-zh="海图">Chart</a>
+      <a href="#perspectives" data-zh="视角">Perspectives</a>
+      <a href="#chapters" data-zh="章节">Chapters</a>
+    </nav>
+    <a class="sibling" data-route href="../ebony-manor/"><span data-zh="乌木庄园">Ebony Manor</span><svg><use href="#arrow"/></svg></a>
+    <div class="languages"><button lang="en" aria-pressed="true">EN</button> / <button lang="zh-CN" aria-pressed="false">中文</button></div>
+  </header>
+  <main>
+    <section class="mast" id="voyage">
+      <div class="frames" aria-hidden="true"></div>
+      <div class="sea-air" aria-hidden="true">
+        <svg viewBox="0 0 100 44"><g id="skimming-gull"><path d="M1 31Q26 3 50 26Q68 4 99 11Q74 10 51 35Q28 13 1 31Z"/></g></svg>
+        <svg viewBox="0 0 100 44"><use href="#skimming-gull"/></svg>
+      </div>
+      <div class="eyeline">
+        <svg aria-hidden="true" viewBox="0 0 40 28"><path d="M3 24V3m0 1Q11 1 20 5t17 2l-9 6 6 7q-9 1-16-3T3 16" fill="currentColor"/><path d="M1 26h6"/></svg>
+        <span data-zh="案例 01">Case 01</span><i></i>Ark_003
+      </div>
+      <h1><span data-zh="雾港">Mist</span><em data-zh=""> Harbor</em></h1>
+      <p data-zh="封航钟响了。小满攥着父亲的衣袖，望向最后一艘救援艇。药箱能过两道闸门，消息能传到医院吗？">The harbor bell rings. Xiaoman grips her father’s sleeve as the last rescue boat waits at the locks. The medicine is on board. Has anyone told the hospital?</p>
+      <p id="scene-lead" hidden></p>
+      <div class="links">
+        <a class="primary" href="../../demos/mist-harbor/" data-route><svg><use href="#play"/></svg><span data-zh="进入三维放映">Watch in 3D</span></a>
+        <a class="secondary" href="../../demos/mist-harbor/?mode=walk" data-route><span data-zh="自由漫游">Walk the harbor</span><svg><use href="#arrow"/></svg></a>
+        <a href="../../demos/mist-harbor/?mode=read" data-route><svg><use href="#book"/></svg><span data-zh="阅读故事">Read the story</span></a>
+      </div>
+      <div id="crossing" hidden>
+        <span class="route-label" id="preview-label" data-zh="预览章节">Preview chapters</span>
+        <div class="ports" role="group" aria-labelledby="preview-label">
+          <button type="button">01</button>
+          <button type="button">02</button>
+          <button type="button">03</button>
+          <button type="button">04</button>
+          <svg aria-hidden="true" viewBox="0 0 36 30"><path d="M3 20h30l-5 6H9zM17 4v13H7zM20 1l10 16H20z" fill="currentColor" stroke="none"/><path d="M1 28q4-2 8 0t8 0t8 0t10 0"/></svg>
+        </div>
+        <span id="scene-name" aria-live="polite" aria-atomic="true"></span>
+      </div>
+    </section>
+<section id="chart" aria-labelledby="chart-title">
+  <div class="chart-head">
+    <div class="eyeline"><span data-zh="航线图">Passage chart</span><i></i>Ark_003</div>
+    <h2 id="chart-title" data-zh="谁通知了医院？">Who alerted the hospital?</h2>
+    <p data-zh="救援艇载着药箱出港。点按航线上的编号，看看同一时刻岸上发生了什么。">The rescue boat carries the medicine. Follow the numbered stops to see what happens on shore.</p>
+  </div>
+  <figure>
+    <div class="chart-sheet">
+      <svg class="chart-map" viewBox="0 0 880 642" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ac-sea" x1="0" y1="0" x2=".8" y2="1">
+            <stop stop-color="#94bdbd"/><stop offset="1" stop-color="#466f82"/>
+          </linearGradient>
+          <pattern id="ac-waves" width="101" height="37" patternUnits="userSpaceOnUse" fill="none" stroke="#fffad9" stroke-width=".8" opacity=".45">
+            <path d="M3 17q8 2 25-1t38-1M54 29q10-3 19-1t24-1M22 6h23M40 21h6M7 33q8-3 14-2"/>
+          </pattern>
+          <pattern id="ac-grid" width="54" height="54" patternUnits="userSpaceOnUse" fill="none" stroke="#faf6db" stroke-width=".8" opacity=".46">
+            <path d="M54 0H0V54"/>
+          </pattern>
+          <pattern id="ac-hatch" width="6" height="7" patternTransform="rotate(27)" patternUnits="userSpaceOnUse">
+            <path d="M0 0v7" stroke="#284a4f" stroke-width="1.6"/>
+          </pattern>
+          <pattern id="ac-pier" width="6" height="6" patternUnits="userSpaceOnUse">
+            <rect width="6" height="6" fill="#c19b71"/><path d="M0 0h6" stroke="#493f32" stroke-width="1"/>
+          </pattern>
+          <pattern id="ac-trim" width="26" height="26" patternUnits="userSpaceOnUse">
+            <path d="M0 6.5H13M6.5 0V13" stroke="#284855" stroke-width="13"/>
+          </pattern>
+          <path id="ac-land" d="M-10-10H617Q598 6 608 28L641 55 645 79 667 96 663 126 633 156 631 180 604 206 604 266 357 266 322 227 278 227 246 211 217 184 167 165 125 168 99 189 61 191 19 211-10 203Z
+            M-10 349L21 349 52 361 64 381 83 386 87 401 146 401 146 420 204 420 204 412 249 410 261 400 278 390 304 363 340 352 600 352 638 365 662 399 681 419 713 439 719 472 742 483 743 557 717 582 685 590 652 571 629 578 580 598 546 589 530 622 504 653H-10Z"/>
+          <clipPath id="ac-lands"><use href="#ac-land"/></clipPath>
+          <g id="ac-fir" stroke="#344f48" stroke-linejoin="round" stroke-width=".9">
+            <path d="M1 1l12 2-7-4z" fill="#3b463f" opacity=".32"/>
+            <path d="M0-7v10" stroke-width="2"/>
+            <path fill="#91a47d" d="M0-25l-5 11 2-1-4 8 3-1-5 8 9-2 8 2-5-8 3 1-4-8 3 1Z"/>
+            <path fill="#476d60" d="M0-23v21l8 2-5-8 3 1-4-8 3 1Z"/>
+            <path fill="none" d="M-5-3l5-3m-4-2 4-2m-2-3 2-2"/>
+          </g>
+          <g id="ac-house" stroke="#493f35" stroke-width="1.3" stroke-linejoin="round">
+            <path d="M-14 0v-19L-4-30H15l12 9V1z" fill="#fff1c9"/>
+            <path fill="#c7af8a" d="M-14-18H8V1h-22z"/>
+            <path fill="#a95a41" d="M-18-17l12-14H17L7-17z"/>
+            <path d="M-14-18l10-12M-8-18l9-12M-2-18l9-12m-4 12 9-12" opacity=".5"/>
+            <path d="M6-16l11-15 13 14" fill="none" stroke-width="2.4"/>
+            <path d="M16 0v-10h5V0M-9-12h4v6h-4zm9 0h4v6H0zm16-8h4v4h-4z" fill="#345160"/>
+            <path d="M27 1l12 4H-5l-9-4" fill="#414638" opacity=".37" stroke="none"/>
+          </g>
+          <g id="ac-gate" stroke="#253f42" fill="#b27c50">
+            <path d="M-5 259h10v17H-5zM-5 342h10v17H-5zM-3 273H3v70h-6z" stroke-width="2"/>
+            <path d="M-3 277l6 7-6 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7" fill="none"/>
+            <circle cy="269" r="4"/><circle cy="349" r="4"/>
+          </g>
+          <g id="ac-wind">
+            <path d="M0-67L10-10 67 0 10 10 0 67-10 10-67 0-10-10Z" fill="#fff0c0"/>
+            <path d="M0-67V0l-10-10ZM67 0H0l10-10ZM0 67V0l10 10ZM-67 0H0l-10 10Z" fill="#183f4e"/>
+          </g>
+          <path id="ac-route" d="M160 355C241 355 262 309 352 309H617Q788 309 788 463"/>
+          <path id="ac-road" d="M-12 509C90 493 185 506 246 483S300 397 384 392 544 368 616 405 661 484 690 518L693 566M110 665L175 516 171 440M226 488Q355 542 521 497T680 510M60 650L92 502M308 661L345 534 339 400M450 654L482 493 490 379M-10 575Q185 561 261 596T537 538L554 396M-15 87Q108 91 160 119T423 131Q506 104 618 116M60-5L51 137 89 199M223-20L204 125 222 194M380-20L353 141 430 222M573-16L533 102 554 245"/>
+          <g id="ac-bird" fill="none" stroke="#305666" stroke-width="2.5"><path d="M-16 0Q-4-2 0 5 3-4 15-6"/></g>
+          <g id="ac-boat" stroke="#243f49" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M-33 3q32 19 66 0l-8 13q-36 7-52 0z" fill="#466272" opacity=".38" stroke="none"/>
+            <path d="M-32 3H9l25-5-8 13q-23 6-51 2z" fill="#193947"/>
+            <path d="M-32 3H9l25-5-2 5Q2 13-31 7Z" fill="#cf6842"/>
+            <path d="M-14 3v-15h25V2" fill="#f7e1b0"/>
+            <path d="M-17-11h32l-5-6h-24Z" fill="#a4462b"/>
+            <path d="M-10-8h6v5h-6zm11 0h6v5H1z" fill="#1f5062"/>
+            <path d="M-2-17v-13h12l-3 5H-2" fill="#e88b42"/>
+            <path d="M-39 12h-9m16 4h-12m35 3h-27" stroke="#fff6d7" stroke-width="1.5"/>
+          </g>
+        </defs>
+        <rect width="880" height="642" fill="url(#ac-sea)"/>
+        <rect width="880" height="642" fill="url(#ac-grid)"/>
+        <rect width="880" height="642" fill="url(#ac-waves)"/>
+        <g stroke-linejoin="round" fill="none">
+          <use href="#ac-land" stroke="#e0edd4" stroke-width="70" opacity=".13"/>
+          <use href="#ac-land" stroke="#f1f5da" stroke-width="48" opacity=".16"/>
+          <use href="#ac-land" stroke="#deead5" stroke-width="29" opacity=".28"/>
+          <use href="#ac-land" stroke="#eeeccd" stroke-width="12" opacity=".8"/>
+          <use href="#ac-land" stroke="#335356" stroke-width="2" fill="#e4d7b7"/>
+        </g>
+        <g clip-path="url(#ac-lands)">
+          <use href="#ac-land" stroke="url(#ac-hatch)" stroke-width="30" fill="#e4d7b7"/>
+          <path d="M-20-5H622L680 110 619 171Q574 130 513 145T402 132Q288 126 254 54T100 116L-20 62ZM-10 548Q164 615 252 598T491 566L544 647H-10ZM331 452L433 414 604 435 648 522 546 545 511 513 395 516Z" fill="#a5af87" opacity=".7"/>
+          <g id="ac-contours" fill="none" stroke="#627859"></g>
+          <use href="#ac-road" stroke="#aa956b" stroke-width="8" fill="none"/>
+          <use href="#ac-road" stroke="#fff1c9" stroke-width="6" fill="none"/>
+          <g id="ac-town"></g>
+        </g>
+        <g stroke="#594f40" stroke-width="1.7" fill="url(#ac-pier)">
+          <path d="M104 403v-69h12v54h38v-10h15v28H99v-3Z"/>
+          <path d="M725 481h91v21h-91z"/>
+          <path d="M179 178v36h10v-36zm89 30v41h10v-41zm-19-8v33h8v-33z"/>
+          <path d="M100 121v-20h40v20z" transform="translate(0 20)"/>
+        </g>
+        <g stroke="#49534a" stroke-width="1.4" fill="#ac9974">
+          <path d="M340 253h272v14H345Zm0 100h267v12H340Z"/>
+          <path d="M345 257h260m-259 103h257" fill="none"/>
+        </g>
+        <use href="#ac-gate" x="364"/><use href="#ac-gate" x="587"/>
+        <g transform="translate(470 222)">
+          <use href="#ac-house" x="-32" transform="scale(1.45)"/>
+          <use href="#ac-house" x="24" transform="scale(1.45)"/>
+          <path d="M-39 0v17h76V1M0 17v20" stroke="#36525a" stroke-width="5" fill="none"/>
+          <g stroke="#263e41" stroke-width="1.5" fill="#b36a49"><circle cx="-41" r="11"/><circle cx="37" r="11"/></g>
+          <path d="M-48 0h14m-7-7V7M30 0h14m-7-7V7" stroke="#f2db9f" stroke-width="2"/>
+        </g>
+        <g transform="translate(152 439)">
+          <use href="#ac-house" transform="scale(1.25)"/>
+          <path d="M-35-14v-63h52v19M-35-15l5-59m-5 30 33-33" fill="none" stroke="#344349" stroke-width="3"/>
+          <path d="M10-57h14v12H10z" fill="#995838" stroke="#493b31"/>
+        </g>
+        <g transform="translate(393 485)">
+          <path d="M-18 0 0-81 18 0ZM-12-23 6-51H-6l18 28h-24L14-6h-28l26-17" stroke="#29434b" fill="none" stroke-width="2.5"/>
+          <use href="#ac-house" x="-18" y="6"/>
+          <circle cy="-81" r="4.5" fill="#a5492c"/>
+          <path d="M-17-91q-10 11 0 22m34-22q10 11 0 22m-42-30q-16 19 0 38m50-38q16 19 0 38" fill="none" stroke="#a5492c" stroke-width="2.7"/>
+        </g>
+        <g transform="translate(666 536)" stroke="#394644" stroke-width="1.6">
+          <use href="#ac-house" x="-21" y="-3" transform="scale(1.42)"/>
+          <use href="#ac-house" x="22" y="-3" transform="scale(1.42)"/>
+          <path fill="#fff5d0" d="M-22-41 0-66 22-41V2H-22Z"/>
+          <path d="M-27-40 0-69 27-40" stroke="#9f472f" stroke-width="6" fill="none"/>
+          <path d="M-4-48h8v8h8v8H4v8h-8v-8h-8v-8h8Z" fill="#a34734" stroke="none"/>
+          <path d="M-6 1v-15H6V1" fill="#476064"/>
+        </g>
+        <g transform="translate(760 118)" stroke="#183e4b" stroke-width="1.3">
+          <circle r="68" fill="#e9dfc1" opacity=".8"/>
+          <circle r="63" fill="none" stroke-width="6" stroke-dasharray="1 3.123"/>
+          <circle r="54" fill="none"/>
+          <use href="#ac-wind" transform="rotate(45) scale(.65)"/>
+          <use href="#ac-wind"/>
+          <circle r="6" fill="#ac5435"/>
+          <text y="-76" text-anchor="middle" font-family="Georgia,serif" font-size="19" stroke="none" fill="#ffefd3">N</text>
+        </g>
+        <use href="#ac-bird" transform="translate(764 239) rotate(-9)"/>
+        <use href="#ac-bird" transform="translate(789 211) scale(.7)"/>
+        <use href="#ac-bird" transform="translate(738 214) scale(.57)"/>
+        <g class="ac-labels">
+          <text x="128" y="267" class="ac-water" data-zh="内港">Inner Harbor</text>
+          <text x="768" y="596" class="ac-water" data-zh="外湾">Outer Bay</text>
+          <text x="479" y="157" data-zh="双泵房">Pump houses</text>
+          <text x="151" y="474" data-zh="内港码头">Inner pier</text>
+          <text x="388" y="524" data-zh="港务电台">Harbor radio</text>
+          <text x="660" y="566" data-zh="东岬医院">East Cape Hospital</text>
+        </g>
+        <use href="#ac-route" stroke="#17394b" stroke-width="7" fill="none" opacity=".55"/>
+        <use href="#ac-route" stroke="#ffd485" stroke-width="4" stroke-dasharray="9 8" fill="none"/>
+        <use id="ac-sailed" href="#ac-route" stroke="#ffde8e" stroke-width="4" fill="none"/>
+        <g id="ac-signal" fill="none" stroke="#9a442b" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="1 8">
+          <path d="M699 319Q568 372 393 404Q547 390 666 468" stroke="#fff3be" stroke-width="6"/>
+          <path d="M699 319Q568 372 393 404Q547 390 666 468"/>
+        </g>
+        <use id="ac-vessel" href="#ac-boat" transform="translate(160 355)"/>
+        <rect x="5" y="5" width="870" height="632" stroke="#f6e8c9" stroke-width="11" fill="none"/>
+        <rect x="6" y="6" width="868" height="630" stroke="url(#ac-trim)" stroke-width="5" fill="none"/>
+        <rect x="11" y="11" width="858" height="620" stroke="#324b50" stroke-width="1.5" fill="none"/>
+      </svg>
+      <div class="chart-stops" role="group" aria-labelledby="chart-title">
+        <button style="left:18.18%;top:55.3%" aria-controls="ac-stop-1" aria-pressed="true">01</button>
+        <button style="left:54%;top:48.13%" aria-controls="ac-stop-2" aria-pressed="false">02</button>
+        <button style="left:79.09%;top:47.8%" aria-controls="ac-stop-3" aria-pressed="false">03</button>
+        <button style="left:89.55%;top:72.12%" aria-controls="ac-stop-4" aria-pressed="false">04</button>
+      </div>
+    </div>
+    <figcaption><span data-zh="船只航线">Boat route</span><span data-zh="电台通报">Radio message</span><small data-zh="示意图 · 非等比例">Not to scale</small></figcaption>
+  </figure>
+  <div class="chart-log">
+    <div class="chart-count">
+      <span data-zh="航行日志">Ship’s log</span><b>01 / 04</b>
+      <button class="ac-prev" aria-label="Previous stop"><svg><use href="#arrow"/></svg></button>
+      <button class="ac-next" aria-label="Next stop"><svg><use href="#arrow"/></svg></button>
+    </div>
+    <div class="ac-pages" aria-live="polite" aria-atomic="true">
+      <article id="ac-stop-1">
+        <h3 data-zh="医院留好了泊位">A berth is promised</h3>
+        <p data-zh="药箱刚吊上船，医院回话了。浮码头空着，药柜也留好了位置。陶青把这份接收许可记进电台日志，船才获准准备出发。">The hospital promises a berth and space in the medicine cabinet. Tao Qing logs the reply as the sealed case is hoisted aboard. The crew can now prepare to leave.</p>
+        <a data-route href="../../demos/mist-harbor/?t=9.286"><svg><use href="#play"/></svg><span data-zh="查看装船现场">Watch the loading</span></a>
+      </article>
+      <article id="ac-stop-2" hidden>
+        <h3 data-zh="两扇闸门之间">Between the gates</h3>
+        <p data-zh="艇尾越过内港闸，船工关上身后的闸门。两扇门都关好后，岸上的顾衡才打开平衡阀。船和药箱随水面一起下降一米。">The stern clears the inner gate. With both gates shut, Gu Heng opens the equalizing valve on shore. The boat and the medicine descend a full meter together.</p>
+        <a data-route href="../../demos/mist-harbor/?t=13.336"><svg><use href="#play"/></svg><span data-zh="查看闸室降水">Watch the water fall</span></a>
+      </article>
+      <article id="ac-stop-3" hidden>
+        <h3 data-zh="出闸后的第二条消息">A second message</h3>
+        <p data-zh="救援艇驶入外湾，船长报告了船位。陶青将到达码写进日志，医院这才开始准备接船。先前的许可只确认了泊位。">The skipper radios the boat’s position in the bay. When Tao Qing logs the arrival code, the hospital starts preparing to meet them. The first call only reserved space.</p>
+        <a data-route href="../../demos/mist-harbor/?t=18.786"><svg><use href="#play"/></svg><span data-zh="查看电台通报">Watch the radio call</span></a>
+      </article>
+      <article id="ac-stop-4" hidden>
+        <h3 data-zh="沿栈道赶来的医护">The medic comes by land</h3>
+        <p data-zh="父女走下跳板，许砚秋还在沿高栈道赶来。她得认出这两名乘客，再检查药箱的防水封条，才能办完交接。">Father and daughter step ashore. Xu Yanqiu is still on the high boardwalk. She must identify both passengers and check the waterproof seal before accepting the medicine.</p>
+        <a data-route href="../../demos/mist-harbor/?t=23.765"><svg><use href="#play"/></svg><span data-zh="查看浮码头交接">Watch the handover</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="perspectives" aria-labelledby="view-heading">
+  <div class="lens-label"><span data-zh="实机游览">In the viewer</span><i></i><span>01 — 03</span></div>
+  <h2 id="view-heading" data-zh="一场救援，三种视角">One rescue, three perspectives</h2>
+  <div class="lens-run">
+    <div class="lens-strip">
+      <article>
+        <small data-zh="01　／　放映">01　/　Film</small>
+        <h3 data-zh="登上救援艇">On deck</h3>
+        <p data-zh="看船头顶开水面。第一道闸门已经在身后，等艇尾也越过第二道闸线，岸上的人才能发出下一条消息。">Watch the bow cut a path through the lock. The boat is almost out, but the people ashore are watching its stern. The next message has to wait until it clears the gate.</p>
+        <a data-route href="../../demos/mist-harbor/?t=9.286"><svg><use href="#play"/></svg><span data-zh="放映第三章">Play chapter three</span></a>
+      </article>
+      <article>
+        <small data-zh="02　／　漫游">02　/　Walk</small>
+        <h3 data-zh="穿过鱼市">Through the fish market</h3>
+        <p data-zh="换到旅人闻夏的视角。从鱼市的小摊之间穿过去，在岸上重看刚才的航程。打开海图找路，走近居民打个招呼。">Take the footpath between the market stalls as Wen Xia. Get your bearings on the map, stop to greet a neighbor, then follow the same boat from the quay.</p>
+        <a data-route href="../../demos/mist-harbor/?mode=walk"><span data-zh="在港口散步">Explore on foot</span><svg><use href="#arrow"/></svg></a>
+      </article>
+      <article>
+        <small data-zh="03　／　阅读">03　/　Read</small>
+        <h3 data-zh="听见封航钟的人">Who heard the bell?</h3>
+        <p data-zh="回到钟声响起时，读读小满和父亲的故事。翻开人物志，看看当时还有谁留在码头。阅读模式无需三维渲染。">Go back to the first peal of the bell. Read Xiaoman’s story with her father, then open the cast profiles to see who else was on the pier. The reader works without 3D graphics.</p>
+        <a data-route href="../../demos/mist-harbor/?mode=read"><svg><use href="#book"/></svg><span data-zh="阅读四章故事">Read all four chapters</span></a>
+      </article>
+    </div>
+    <div class="lens-pin">
+      <div class="lens-screen">
+        <img loading="lazy" class="shown" src="../media/film-en.jpg" alt="The rescue boat passing through the second lock">
+        <img loading="lazy" src="../media/walk-en.jpg" alt="Walking through the market as Wen Xia">
+        <img loading="lazy" src="../media/read-en.jpg" alt="The illustrated reader in English">
+      </div>
+      <div class="lens-foot">
+        <span data-zh="游戏实机画面">In-game view</span>
+        <div><button type="button">01</button><button type="button">02</button><button type="button">03</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="chapters" class="paper">
+      <div class="eyeline"><span data-zh="放映目录">Chapter index</span><i></i>Ark_003</div>
+      <div class="section-title">
+        <h2 data-zh="从哪一章起航？">Where will you board?</h2>
+        <p data-zh="选择一章，再按空格或点击播放。">Choose a chapter, then press Space or tap play.</p>
+      </div>
+      <div class="chapters">
+        <a data-route href="../../demos/mist-harbor/?t=0">
+          <div class="still"><img alt="" src="../media/harbor-1.webp"><svg><use href="#play"/></svg></div>
+          <small>01<svg aria-hidden="true" viewBox="0 0 42 32"><path d="M7 24q5-3 5-11a9 9 0 0 1 18 0q0 8 5 11ZM18 24a3 3 0 0 0 6 0M21 4V1m-13 8-3 2-2 4m31-6 3 2 2 4M13 20h16M16 14q0-4 3-6"/></svg></small>
+          <h3 data-zh="雾中的封航钟">The Harbor Bell in the Fog</h3>
+          <p data-zh="封航钟响，谁还在码头等船？">A bell closes the harbor. Who is still waiting at the pier?</p>
+        </a>
+        <a data-route href="../../demos/mist-harbor/?t=2.429">
+          <div class="still"><img alt="" src="../media/harbor-2.webp"><svg><use href="#play"/></svg></div>
+          <small>02<svg aria-hidden="true" viewBox="0 0 42 32"><path d="M16 22V3h10v18M16 7h5m-5 4h3m-3 4h5m-5 4h3M2 23q5-4 10 0t10 0 10 0 9 0M5 28q4-3 8 0t8 0 8 0 9 0"/></svg></small>
+          <h3 data-zh="水位尺上的白线">The White Line on the Gauge</h3>
+          <p data-zh="双泵启动。留意水位尺和跳板落下的先后。">Two pumps run together. Watch the gauge and the gangway.</p>
+        </a>
+        <a data-route href="../../demos/mist-harbor/?t=9.286">
+          <div class="still"><img alt="" src="../media/harbor-3.webp"><svg><use href="#play"/></svg></div>
+          <small>03<svg aria-hidden="true" viewBox="0 0 42 32"><path d="M15 28 21 9l6 19m-15 0h18m-13-6h8M12 4q-6 7 0 14M8 1q-9 10 0 20m8-14q-3 4 0 8M30 4q6 7 0 14m4-17q9 10 0 20M26 7q3 4 0 8"/><circle cx="21" cy="11" r="2" fill="currentColor"/></svg></small>
+          <h3 data-zh="艇尾越过闸线">The Stern Clears the Gate</h3>
+          <p data-zh="等艇尾越过闸线，再追踪传到电台的那声应答。">Wait for the stern to clear. Then follow the call to the radio desk.</p>
+        </a>
+        <a data-route href="../../demos/mist-harbor/?t=21.215">
+          <div class="still"><img alt="" src="../media/harbor-4.webp"><svg><use href="#play"/></svg></div>
+          <small>04<svg aria-hidden="true" viewBox="0 0 42 32"><path d="M15 28h12l-1-6H16Zm1-6-2-12h14l-2 12m-14-12 9-6 9 6M21 4V1m-11 13H3m29 0h7m-29-4-5-3m27 3 5-3M10 19l-4 2m26-2 4 2m-16-8v6m3-6v6"/></svg></small>
+          <h3 data-zh="浮码头的灯">The Light at the Floating Dock</h3>
+          <p data-zh="医护沿栈道赶到。药箱上的封条还完好吗？">The medic arrives on foot. Is the seal on the case still intact?</p>
+        </a>
+      </div>
+    </section>
+    <section id="signal">
+      <div class="note">
+        <div class="eyeline"><span data-zh="电台日志">Radio log</span><i></i><svg aria-hidden="true" viewBox="0 0 86 24"><path d="M1 12h13l3-5 3 10 4-14 5 18 3-13 2 7 3-3h11l3-7 3 12 5-16 5 20 3-15 3 10 3-4h12"/></svg></div>
+        <h3 data-zh="如果漏记那条消息呢？">What if the message went missing?</h3>
+        <div>
+          <p data-zh="回到主站，只改一条电台记录，让救援艇走完相同的航程。两次靠岸的画面一样，医院做好接诊准备了吗？">Return to the model and leave one line out of the radio log. The rescue boat makes the same trip. Is the hospital still ready when it arrives?</p>
+          <a class="inline" href="../../#harbor" data-route><span data-zh="试试另一种结果">Try a different outcome</span><svg><use href="#arrow"/></svg></a>
+          <details class="keys">
+            <summary data-zh="键盘操作与设备支持">Keyboard controls and device support</summary>
+            <p data-zh="按 M 展开海图，按 6 切换到旅人闻夏。用 WASD 行走，靠近居民按 T 打招呼，按 3 回到电影。按 B 可对照小说、事件和状态。若设备不支持 WebGL 2，可直接阅读完整故事与人物志。">Press M for the map or 6 to walk as Wen Xia. Move with WASD, greet a neighbor with T, then press 3 to return to the film. B opens the story, event log and state panel. The reader and cast profiles work without WebGL 2.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a data-route href="../../#harbor"><svg class="back"><use href="#arrow"/></svg><span data-zh="返回 WorldAgent">Back to WorldAgent</span></a>
+    <a data-route href="../ebony-manor/"><span data-zh="乌木庄园">Ebony Manor</span><svg><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

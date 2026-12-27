@@ -1,0 +1,62 @@
+# 停电以后 | 第三天 · 最后一桶油
+@ stair DRP 47.75 doubt | 第三天　清晨七点二十一分
+-5.3 view:wheel chapter
+R>D talk low fold id:04_001 | 三家书店全押出去了。再版签不成，我就得关门。
+P>R talk sharp deny id:04_002 | 所以您就拿妈妈的书要挟爸爸？
+R>P talk firm turn id:04_003 | 我去求他宽限几天。他却问起我的唱片。
+D>R talk think lean id:04_004 | 他的原话呢？
+R>D talk low offer id:04_005 | “八点，把你那张带来。”科尔就在旁边，也听见了。
+D>R talk calm point id:04_006 | 您带来了吗？
+-3.8 view:wheel
+-2.5 view:blackout cut
+P>D talk afraid flinch id:04_007 | 罗伊？
+D>P talk warm offer id:04_008 | 我在。别退，身后是楼梯。
+-3.4 view:still
+D view:still low still vo id:04_009 | 七点三十六分，油烧完了。费恩没再开口。
+@ kitchen CPL 51 blackout | 贝拉的厨房　停电以后三小时
+C>L talk sharp point id:04_010 | 露西，汤都快凉了。你趴在那儿听什么呢？
+L>C talk afraid look id:04_011 | 嘘……又响了。楼上谁在放唱片？
+P>L talk think turn id:04_012 | 电都停了三个钟头了，唱机还能转？
+C>P talk warm offer id:04_013 | 哟，忘啦？小时候，谁老扯着我的围裙喊“再来一遍”？
+C>P talk warm nod id:04_014 | 握住摇把，像这样。发条上紧了，它就唱。
+P>L talk think lean id:04_015 | 露西，听得出是哪支曲子吗？
+L>P talk low deny id:04_016 | 没听见曲子。叮，叮。像小勺敲了两下杯沿。
+-2.3 prop:scratch needle
+L>P talk afraid still id:04_017 | 接着就翻来覆去那一句……让我一个人待一会儿。
+@ salon DPR 60.5 doubt | 二层会客室　依艾琳的描述
+V prop:disc warm still vo id:04_090 | 雪一停……
+P>R talk sad still id:04_018 | 妈妈……我都快忘了她的声音了。
+R>P talk warm nod id:04_019 | 这是正面。你们在楼下听见的是背面。
+D>R talk think lean id:04_020 | 怎么老是那一句？
+R>D talk low nod id:04_021 | 是我把针拨回去的。想听听，是不是七点一刻门里那半句。
+R>D talk calm offer id:04_022 | 十三号。原盘是我带来的，书房里那张是试压片。
+R>P talk low look id:04_023 | 十年前，薇拉在正面口述《冬园》的结尾。背面是维克多试音。
+D>R talk firm lean id:04_024 | 翻面，从最外圈落针。艾琳，看表。
+-2.2 prop:scratch needle
+P view:clock firm still vo id:04_091 | 三分钟整。
+-2.3 prop:disc glass
+O prop:disc low still record id:04_025 | 马丁，把茶端下去吧。让我一个人待一会儿。
+-2.3 view:door needle
+O prop:scratch low still record id:04_026 | 让我一个人待一会儿。
+P>D talk sad still id:04_027 | 我差点就答应他了。
+R>D talk afraid still id:04_028 | 就是这半句。
+@ west DR 61.2 blackout | 西廊入口　两人独处
+R>D enter afraid turn id:04_029 | 七点零七，马丁听见的也可能是试音。等等，科尔看见咱们了。
+D>R talk calm lean id:04_030 | 他只看见咱俩提箱出来。这里没人。
+R>D talk firm look id:04_031 | 盘给您。拿那把钥匙试试箱底内衬的锁。
+-3.7 prop:case
+D>R talk shock lean id:04_032 | 开了。这箱子也是维克多送的。
+R>D talk afraid look id:04_033 | 锁好它。罗伊，我想活着下山。
+D>R talk think turn id:04_034 | 那只红封套呢？
+R>D talk calm offer id:04_035 | 我拿着。让贼抢个空。
+-2.2 hold
+D>R talk warm nod id:04_036 | 等等。给我那张蓝菜单。
+R>D talk warm lean id:04_037 | 您还没吃饱啊？
+D>R talk think offer id:04_038 | 在船上，父亲教我剪的。拿针给它点只眼睛。
+-3.1 prop:menu
+R>D talk warm look id:04_039 | 蓝鲸。尾巴还缺了一角。
+D>R talk firm nod id:04_040 | 红套里只装这条鲸。封好蜡，别让旁人瞧见它。
+R>D talk low lean id:04_041 | 明天我回房锁上门。雪一停，我跟您下山作证。
+D>R talk low look id:04_042 | 那封信也说？
+R>D talk firm still id:04_043 | 我认。勒索维克多的信……是我写的。
+-3.2 hold

@@ -1,0 +1,39 @@
+.language{font:600 13px/1.1 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap;min-width:35px;min-height:34px;color:inherit;cursor:pointer}
+.language:hover{color:var(--gold)}
+.jacket-top .language,#pages header .language{margin-left:auto;margin-right:8px}
+.topbar-tools .language{border-radius:5px;color:#f2d39b}
+html:lang(en) .brand-mark{font-size:17px;letter-spacing:.01em}
+html:lang(en) #walkMenu h2{letter-spacing:.025em;text-indent:0}
+html:lang(en) :is(#pages,#loader,#novel){font-kerning:normal}
+@media(min-width:901px){#novel .language{display:none}}
+@media(max-width:520px){
+  html:lang(en) .jacket-top em{display:block;width:0;height:0}
+  html:lang(en) .jacket-top span{display:block}
+  html:lang(en) .jacket-top span em{display:block}
+}
+@container screen (min-width:556px) and (max-width:930px){
+  html:lang(en) .camstatus{display:none}
+}
+html:lang(en) .mode-btn{letter-spacing:0;padding-inline:clamp(6px,1cqw,12px)}
+html:lang(en) #article p{text-indent:0;text-align:left;letter-spacing:0;line-height:1.68;margin:0 0 1em}
+html:lang(en) #heading{font-size:clamp(19px,2.2vw,25px);letter-spacing:0;line-height:1.14}
+html:lang(en) :is(#ordinal,#tl-round-title,#district,.camstatus-detail,#walkMenu,.paper-tabs button){letter-spacing:.015em}
+html:lang(en) #walkResume{letter-spacing:0}
+@container screen (max-width:1020px){
+  #import,#keyboard,#share{display:none} #more{display:grid}
+}
+@container screen (min-width:556px) and (max-width:750px){
+  html:lang(en) .brand-type{display:none}
+  html:lang(en) .mode-btn{padding-inline:5px}
+}
+@container screen (max-width:555px){
+  html:lang(en) .mode-btn{padding:0;font-size:12px}
+}
+@media(max-width:570px){
+  .walk-actions .language{display:none}
+  #walkMenu .language{margin-inline:auto;display:block}
+  html:lang(en) #walkResume{max-width:24vw;font-size:11px;padding-inline:6px}
+  html:lang(en) .walk-help,html:lang(en) .touch-help{letter-spacing:0}
+}
+@media(min-width:571px){#walkMenu .language{display:none}}
+@container screen (max-width:465px){html:lang(en) :is(.camstatus,#tl-round-title){display:none}}

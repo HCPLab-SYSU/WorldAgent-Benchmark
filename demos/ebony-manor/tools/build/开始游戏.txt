@@ -1,0 +1,177 @@
+乌木庄园     ·     原生版 3.1.1
+EBONY MANOR   /   THE NINTH BELL
+
+请把 EbonyManor-Native-v3.1.1-Win64.zip 完整解压到新目录，保留旧版本以便回退。
+请勿只替换 EXE 或混用不同版本的 PCK 与 runtime。启动时无需安装其它软件或打开浏览器。
+想亲自破案，双击「开始调查.cmd」。双击 EbonyManor.exe 可打开完整庄园主菜单。
+英文快捷方式 Start Investigation.cmd、Play Story.cmd 和 Windowed.cmd 分别打开英文侦探入口、英语剧情和英文窗口模式。
+首次打开 EbonyManor.exe 默认为英文，中文快捷方式指定中文界面与中文剧情配音。庄园主菜单第一项 Play as Detective 即「扮演侦探」。按 D 可直达侦探篇。右上角可切换中文。
+主菜单按 G 打开章节图谱，按 1–8 选章。未收录的章节会提示剧透，确认后仅本次可预览。
+查看第四章《停电以后》时点「预先补充燃料」可看青色路线。播放剧情时按 G 可回看已经播完的章节。
+「开始调查.cmd」进入独立侦探篇。要查看剧情图谱，请回庄园主菜单。
+方向键上下换路线、左右逐步查看，Tab 切换页面。金线是正片，青色为假设。Esc 返回。
+侦探入口用方向键选择、回车确认。没有存档时「开始调查」直接进入离线长篇。有进度时默认继续调查。
+「雪夜回响」和「九点钟声」是独立案件与进度，建议先玩调查，再看全知放映。
+
+侦探篇　九点钟声
+
+  第一次游玩，选择「开始调查」即可进入《九点钟声》，无需账号或模型。
+  想选快案、故事扩展或联网调查，可按 N 进入选案页，或点「自选案卷」（有存档时为「新的调查」）。
+  初次到大厅，读完开场后可以点击「走在前面的钟」。翻阅对话提示，校准三只转盘。
+  现场优先标出可调查的线索。点「全部标记」查看出入口，点「收起标记」可暂时隐藏，点「显示线索标记」恢复。
+  右下角的金色按钮提示下一步，按 F 随时查看行动列表。
+  每次正式行动后自动保存，若只想回顾旧进度，请打开「足迹」选择过去的一步。
+  选择从此重查会新建分支。原案可从案件存档继续。存档只保存在本机。
+  全庄园快案和经典六区采用另一套流程，移动和等待会推进时钟。
+  使用随附故事或从 runtime\packs 导入社区故事，需在开始新案前选择。
+
+  WASD 走动、Shift 加速、鼠标点地寻路。右键拖动视角，Q/E 环绕，滚轮缩放，空格回正。
+  F 行动、M 地图、L 长篇线索、T 快案等待、J 案卷、R 足迹、H 标记、Tab 隐藏界面。Esc 返回或暂停。
+  地图选好目的地后可追踪，回到现场按 G 查看下一站，确认后才会移动。
+  案卷里可固定一份原文，再选另一份，点「关联材料」写笔记。用空格组合关键词。
+  对话时空格继续，A 自动，P 暂停，L 已读对白，V 本机中文朗读（需可用中文语音）。
+  检查物证时可拖动翻转实物，查看不同方向的细节。卡住时请用题目旁的「提示」。
+  侦探篇导航提供英文，案情、证词与谜题保留中文。原版「雪夜回响」保留中英文字幕和配音。
+
+联网调查（可选）
+
+  主界面或调查菜单打开「模型设置」。可选 X-Era 预设，核对服务地址与模型后填入自己的密钥。
+  保存配置不会请求模型。选择联网调查后，调查与人物决策都可能产生费用。首次演示可限 2 次。
+  密钥仅在本次侦探会话使用。返回庄园主菜单或退出游戏会清除配置。
+  走访座钟后打开「足迹」→「逐步记录」，选取调查步骤，检查条件、实际状态与执行顺序。
+  额度用完、网络失败或规则不合格时，使用本机规则继续。暂停页提供最近一次生成的状态。
+  请保留 runtime 文件夹，内含侦探案卷服务、社区包与许可。不要单独打开 ManorKernel.exe。
+
+原版　雪夜回响
+EBONY MANOR   —   ECHOES IN THE SNOW
+
+完整解压后，双击「播放剧情.cmd」直接看八章《雪夜回响》。
+首次从雪路开场，中途退出后自动接着看。全片约 32 分 53 秒。
+主菜单中的「探索庄园」收纳会客室试走、自由观察、步行游览和全知放映。按 Esc 可返回主菜单。
+「全知放映」会提前揭示案情，建议看完剧情后再打开。
+
+在 Windows x64 上把压缩包完整解压到新文件夹，双击 EbonyManor.exe。
+请把 EbonyManor.pck、runtime 和 licenses 文件夹留在程序旁。游戏支持离线运行，
+需要支持 Vulkan 的显卡。若启动后画面不可见，可双击「窗口启动.cmd」回到主屏窗口。
+
+显示与游戏设置
+
+  随时按 F1 或点放映底栏的「设置」。按 Esc 关闭，恢复进入设置前的播放状态。
+  F11 或 Alt + Enter 在窗口和上次选用的全屏方式之间切换。首次使用无边框全屏。
+  在「显示与画质」可选显示器、窗口大小、无边框全屏或独占全屏。
+  可在首次入场前打开「渲染细节」的「节省纹理内存」。场景已加载时下次启动生效。
+  预览时按 Enter 保留，按 Esc 或等 12 秒恢复。全屏跟随桌面分辨率。
+  鼠标可拖动滑块。用 Tab 换页，上下键选择，左右键调整，Enter 切换。连按两次 R 重置本页。
+
+  精细档采用原生分辨率。想减轻显卡负载，先试均衡或轻量，也可单独降低渲染比例。
+  「渲染细节」可调抗锯齿、阴影、体积雾、环境遮蔽和间接光。按 F3 查看帧率。
+  观察与行走默认上限 60 帧，最右侧的 Hz 档跟随屏幕，最高 240。剧情与菜单上限 30 帧。
+  在「声音与字幕」分别调总音量、音乐、剧情配音。字幕可放大到 115% 或 130%。
+  「游玩偏好」可调视角灵敏度、反转上下方向和默认快走。按住 Shift 临时切换快慢。
+  默认切到后台时暂停，静止观察时自动节能。剧情可选自适应画幅或固定 16∶9。
+
+剧情放映
+
+  首次启动默认英文配音、英文字幕和英文界面。已有语言偏好会保留。两种配音均为离线合成。
+  画面两侧的立绘有冷暖变化，说话的一方会亮起。
+  对白间有时会安静几秒，三维场景里人物的走位和手上动作也在讲案情，不用连按 Enter。
+  移动鼠标可调出控制栏。想中途离开，按 Esc 逐层返回主菜单。
+  有进度时，主菜单默认选中「继续剧情」。按回车接着看，选「剧情放映」从头开始。
+
+  空格         暂停或继续。也可以单击画面空白处。
+  P            在自动和逐句之间切换。逐句时，每句说完按空格或点击对白框继续。
+  ↑ / ↓        上一句或下一句。Enter 也能进入下一句。
+  ← / →        后退或前进 10 秒。拖动进度条可直接定位。
+  J            打开或收起侦探手记。翻看手记时剧情会暂停。
+  Tab          打开或收起章节。点击章名可直接跳转。
+  收起章节和手记后，按 Page Up / Page Down 切到上一章或下一章。
+  C / V        分别开关字幕和配音。
+  F6           切换界面和字幕语言。
+  F7           依次切换配音跟随界面、中文、英文。
+
+  想对照两个人的说法，打开手记，按「线索」或「人物」查找片中原话。
+  手记随播放进度解锁。倒回时，后面的记录会收起。跳到后面的章节，
+  此前的记录也会解锁，第一次观看建议按顺序播放。
+
+全知放映与自由观察（含剧透）
+
+  全知放映用七章、100 个镜头回放原案的 154 小时，正常速度约 13 分 21 秒。
+  想看同一时刻别处发生了什么，先按空格暂停，再按 C 切到自由观察。
+  这里的按键和剧情放映不同。
+
+  Tab 打开双层地图，选择房间直接前往。G 切换外景与全馆剖面。
+  左键拖动旋转，右键拖动平移，滚轮缩放。F 切换飞行，Q / E 升降。
+  单击人物跟随，1 切换随身视角，2 切换近景，退格键退出跟随。
+  P 查看人物，L 查行踪，O 看陈设，J 翻纪事。出现「原镜头」时，
+  按 Alt + ← 可回到跳转前的时刻和位置。
+
+  空格播放或暂停，R 倒放，上下键调速。普通观察 1 倍速每秒推进 7 分 30 秒。
+  左右键前后移动 10 分钟，按住 Shift 则移动 1 小时。[ 和 ] 跳到相邻纪事。
+  鼠标移到画面下沿展开时间轴。拖动定位，滚轮缩放时间范围，右键恢复全程。
+  时钟显示案件开始后的累计时间。按 T 可选择天数并输入时、分、秒。
+  B 收藏当前镜头，最多保留 12 枚。按 T 可查看、返回和移除书签。
+
+剧情重演（含剧透）
+
+  在全知放映、自由观察或步行游览中，先收起地图或档案。
+  按 K 或点右上角「剧情重演」，按数字键 1 至 4 或点击列表选择片段。
+  片段结束后自动返回原来的时刻和视角。想提前返回，按 Esc 或点左上角「返回」。
+  重演不会改写观察存档或「继续剧情」的进度。重演时不开放手记和章节。
+
+步行游览（含剧透）
+
+  从正门穿过前厅，在大厅右转上主梯。到彩窗前左转，沿回廊去二层会客室。
+  WASD 移动，Shift 加速，拖动鼠标环视，Q / E 转身。靠近门扇会自动开门。
+  V 在步行和自由观察之间切换。H 收起或恢复界面，F1 查看按键和设置。
+
+会客室试走
+
+  用 WASD 或单击地面走动。单击钢琴师、管家或菱形标记即可走近。
+  行走时按 2 切换全室与近景，右键拖动环绕，滚轮缩放，R 恢复初始视角。
+  E 与附近目标互动，数字键 1、2 选择回答，空格继续，Esc 离开对话。
+  退格键回到原先的观察时刻。这里的短对话用文字和动作呈现，没有配音。
+
+M 静音，F11 切换全屏，F12 将照片保存到系统图片目录的「乌木庄园」。
+观看进度、书签、声音与画质偏好保存在本机。
+
+从命令行启动（可选）
+
+在游戏目录打开 PowerShell，运行 .\EbonyManor.exe -- --story 可从头播放剧情。
+运行 .\EbonyManor.exe -- --continue-story 可直接续看，没有进度时自动从头开始。
+运行 .\EbonyManor.exe -- --windowed 可在主屏用 1280 × 720 窗口启动，屏幕较小时自动缩小。
+将 --story 换成 --film 可直接进入全知放映（含剧透）。
+
+English quick start
+
+  Extract the full archive, keep the .pck, runtime and licenses next to EbonyManor.exe,
+  and choose Story. Voices, subtitles and menus default to English.
+  Run Play Story.cmd to resume in English. With no saved progress, it starts at the beginning.
+  Choose Explore the Manor for the Parlour Trial and observation modes.
+  Save All-Seeing Replay, Free Observation and Explore on Foot for after
+  the eight chapters. All three can reveal the solution.
+  Press G in the main menu for the Chapter Atlas. Choose 1–8 to browse.
+  Unseen chapters require a spoiler confirmation. Previewing does not change
+  your place in the film. Use the arrow keys for routes, Tab for views and
+  Esc to return. In Render Details, Reduce Texture Memory applies on entry.
+
+  F1 opens settings. Esc closes the panel and restores your previous playback state.
+  F11 or Alt + Enter switches between windowed and full screen. Choose Borderless
+  or Exclusive under Display. Confirm a display change with Enter within 12 seconds.
+  To recover a visible window, run 窗口启动.cmd or .\EbonyManor.exe -- --windowed
+  Try Balanced or Low to reduce GPU load. F3 shows frame rate and render scale.
+  Audio & Text has independent music and dialogue levels and larger subtitles.
+  Gameplay covers mouse sensitivity, walking speed, background pause and framing.
+
+  Space pauses or resumes. P switches between automatic and line-by-line playback.
+  Use Up and Down to revisit a line, Left and Right to skip ten seconds, J for
+  the notebook, Tab for chapters and Esc to return. C toggles captions and V
+  toggles speech. F6 changes the interface and captions. F7 cycles the voice
+  track between matching the interface, Mandarin and English. Both use offline
+  synthetic voices. For Chinese, run .\EbonyManor.exe -- --story --lang=zh --voice=zh
+
+关于原案与改编
+
+全知放映和自由观察依据 manor_night 的零干预观察记录。剧情放映中的对白、
+调查过程与推理含有创作补写。手记引用的台词和会客室试演都不构成原案证据。
+第一阶段的故事和结局固定，暂不支持指挥案件人物寻路、提交证据或干预案情。
+引擎、素材许可和贡献记录见 licenses 目录。

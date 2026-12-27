@@ -1,0 +1,118 @@
+/* The opening print is a still camera pass baked from the local scene. */
+#loader{
+  --ivory:#fff0d3;--inked:#162e36;--brass:#edc885;
+  --gutter:clamp(28px,6vw,118px);
+  padding:clamp(24px,5vh,66px) var(--gutter) clamp(22px,4vh,56px);
+  display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;
+  background:linear-gradient(90deg,#061f2dce 0%,#102733a6 22%,#0e243330 54%,transparent 83%),
+    linear-gradient(#0b293c61,transparent 23% 66%,#071f2bd9),
+    #164550 url('./jacket.webp?inline') 55% 50% / cover;
+  color:var(--ivory);overflow:auto;
+}
+.jacket-top,.jacket-bottom,.jacket-top span,.jacket-bottom span,.jacket-top button,.jacket-links,.jacket-links button{
+  display:flex;align-items:center;gap:15px;
+}
+.jacket-top{justify-content:space-between}
+.jacket-bottom{justify-content:flex-end}
+.jacket-top,.jacket-bottom span:last-child{font:600 15px var(--serif);letter-spacing:.18em;text-shadow:0 1px 5px #081b2a}
+.jacket-top button{letter-spacing:inherit;gap:7px;padding:10px;text-shadow:inherit}
+.jacket-top button:hover{color:var(--brass)}
+.jacket-top i{display:flex;color:var(--brass)}
+.jacket-top span svg{width:31px;height:31px}
+.jacket-top em,.jacket-bottom em{width:34px;height:1px;background:#f4d597ac}
+#loader .loading-inner{width:auto;text-align:left;margin:35px 0 42px 2%}
+#loader .loading-sub{
+  display:flex;align-items:center;gap:18px;font:600 clamp(12px,1vw,17px) Georgia,serif;letter-spacing:.42em;
+  margin:0;color:var(--brass);text-shadow:0 1px 6px #0c2532;
+}
+#loader .loading-sub:after{content:'';width:85px;height:1px;background:linear-gradient(90deg,#f6d9a1,transparent)}
+#loader .loading-title{
+  font:700 clamp(44px,8.65vw,154px)/1.16 var(--serif);color:#fff3da;letter-spacing:.075em;
+  margin:22px 0 24px -.035em;text-shadow:0 4px 24px #071b2782,0 2px 4px #02142455;
+}
+#loader .lead{font:500 clamp(16px,1.25vw,23px)/2 var(--serif);letter-spacing:.06em;color:#fffae9;text-shadow:0 1px 6px #102634,0 1px 15px #0e2534}
+#loader .loading-bar{width:min(380px,80vw)}
+#loader .loading-status{text-align:left;margin:14px 0}
+#loader .loading-status:empty{display:none}
+.jacket-links{margin-top:38px;gap:16px}
+#loader .jacket-links button,#loader #retry{
+  min-height:50px;padding:0 25px;font:600 16px var(--serif);letter-spacing:.1em;gap:10px;
+  border:1px solid #f4d79999;border-radius:2px;
+}
+#loader #readStory,#loader #retry{background:#f2d49a;color:#142e36;box-shadow:0 4px 22px #041e2933}
+#loader #readStory:hover,#loader #retry:hover{background:#ffe9bd}
+#loader #openFilm{background:#0a2636b0;color:var(--ivory)}
+#loader #openFilm:hover{background:#113748;border-color:var(--brass)}
+
+#loader:not(.reading) :is(.lead,.jacket-links,#people){display:none}
+#pages{
+  padding:0;width:min(740px,93vw);height:min(840px,91dvh);border-radius:3px;border:0;
+  background:#f8f1e1;color:#263f43;font:16px/1.95 var(--serif);--rule:#d9cbb2;
+}
+#pages[open]{display:flex;flex-direction:column}
+#pages header,#pages nav{
+  display:flex;align-items:center;padding:13px 6%;justify-content:space-between;
+  font:14px var(--cjk);color:#875137;border-bottom:1px solid var(--rule);
+}
+#pages header span{letter-spacing:.17em}
+#pages button{padding:9px 12px;border-radius:2px}
+#pages button:hover{background:#eae0c9}
+#pages nav{border:0;border-top:1px solid var(--rule)}
+#pages nav:has(#prevPage[hidden]){justify-content:center}
+#pageBody{overflow:auto;padding:5% 10% 7%;outline:none;flex:1;scrollbar-width:thin;scrollbar-color:#c0ae8b transparent}
+#folio{color:#9b5437;font:14px var(--cjk);letter-spacing:.22em}
+#pageTitle{font:700 30px/1.4 var(--serif);letter-spacing:.1em;margin:12px 0 24px}
+#textBody p{font-size:18px;line-height:2.1;margin:0 0 1.2em;letter-spacing:.04em}
+#textBody p:first-child:first-letter{float:left;font-size:3.25em;line-height:1.19;margin:3px 8px 0 0;color:#a25337}
+#textBody section{padding:15px 0;border-top:1px solid var(--rule)}
+#textBody h3{font-size:18px;margin:0 0 4px;color:#87462d}
+@media(max-width:700px){
+  #loader{--gutter:6vw;background-position:80% center}
+  #loader:before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#041f2bd6 3%,#13293499 42%,transparent 78%)}
+  #loader>*{position:relative}
+  #loader .loading-inner{margin:auto 0 8vh}
+  #loader .loading-title{font-size:21vw;letter-spacing:.04em;margin:16px 0 19px}
+  #loader .lead{font-size:clamp(13px,3.8vw,17px);letter-spacing:0}
+  #loader .jacket-links button{min-height:46px;padding:0 12px;font-size:14px;letter-spacing:.03em}
+  .jacket-links{gap:10px;margin-top:28px}
+  .jacket-top{font-size:14px;letter-spacing:.06em}
+  .jacket-top span{gap:9px}
+  .jacket-top em{width:19px}
+  .jacket-bottom span:last-child{display:none}
+
+  #pageBody{padding:7%}
+  #textBody p{font-size:16px}
+}
+@media(max-height:510px){
+  #loader{padding-block:12px}
+  #loader .loading-inner{margin:12px 0}
+  #loader .loading-title{margin:8px 0;font-size:39px}
+  #loader .lead{font-size:14px;line-height:1.7;margin:8px 0}
+  .jacket-links{margin-top:12px}
+  .jacket-bottom span:last-child{display:none}
+}
+
+html:lang(en) .jacket-top,html:lang(en) .jacket-bottom span:last-child{letter-spacing:.045em}
+html:lang(en) #loader .loading-title{letter-spacing:-.025em;text-wrap:balance}
+html:lang(en) #loader .lead{max-width:41em;line-height:1.6;letter-spacing:0;text-wrap:pretty}
+html:lang(en) #loader .jacket-links button{letter-spacing:.015em}
+html:lang(en) #pages :is(header span,#folio){letter-spacing:.055em}
+html:lang(en) #pageTitle{letter-spacing:0;text-wrap:balance}
+html:lang(en) #textBody p{line-height:1.72;letter-spacing:0;text-wrap:pretty}
+@media(max-width:700px){
+  html:lang(en) #loader .loading-title{font-size:min(15vw,77px)}
+  html:lang(en) .jacket-top{gap:6px;font-size:13px;letter-spacing:0}
+  html:lang(en) .jacket-top span{flex-wrap:wrap;gap:3px 8px;line-height:1.4}
+  html:lang(en) .jacket-top button{flex-shrink:0;padding-inline:4px}
+  html:lang(en) #loader .jacket-links{flex-wrap:wrap}
+  html:lang(en) #loader .jacket-links button{padding-inline:9px;gap:6px}
+  html:lang(en) #pages :is(header,nav){padding-inline:3%}
+  html:lang(en) #pages button{padding-inline:7px}
+}
+@media(max-width:520px){
+  html:lang(en) .jacket-top span{flex-direction:column;align-items:start}
+  html:lang(en) .jacket-top span :is(i,em){display:none}
+}
+@media(max-height:510px){
+  html:lang(en) #loader .loading-title{font-size:39px}
+}

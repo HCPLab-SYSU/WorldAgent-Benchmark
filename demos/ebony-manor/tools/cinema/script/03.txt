@@ -1,0 +1,54 @@
+# 借出去的名字 | 第二天 · 雪势未减
+@ hall DBH 24 doubt | 第二天　早晨七点三十六分
+-5.5 view:engine chapter
+D view:wheel think still vo id:03_001 | 山下的电话还是打不通。发电机烧完了一桶油。只剩一桶了。
+B>D enter low offer id:03_002 | 先生，书房那只挂钟后面，藏着这个。
+-2.6 prop:packet
+D>B talk think look id:03_003 | 唱片套。十三号……唱片呢？
+B>D talk low deny id:03_004 | 找着就空了。您看，蜡封都撕开了。
+H>D talk firm turn id:03_005 | 昨晚在院里，我看见书房亮着灯。有人在翻柜子。
+D>H talk calm lean id:03_006 | 没去敲门，问问他找什么？
+H>D talk low fold id:03_007 | 我倒想去。可我自己……也在偷东西。
+@ court HGD 26.5 snow | 北院　哈特的口述
+-4.7 hold
+H>G talk warm turn id:03_008 | 乔，给我做个证。昨晚我偷了庄园一只兔子。
+G>H talk firm deny id:03_009 | 好大的案子。连夹子一块儿偷的？
+H>G talk sharp lean id:03_010 | 我拆的夹子！再晚点，它那条腿就没了。
+G>D talk warm nod id:03_011 | 听见没？抱到我棚里，非叫我给它包脚。
+D>G talk warm look id:03_012 | 这小贼还偷了什么？
+H>D talk low point id:03_013 | 这包东西。兔子一蹬腿，从篱笆底下蹬出来的。
+G>D talk calm offer id:03_014 | 您掂掂。小小的一包，压手得很。
+-3.1 prop:weight thud
+D prop:weight low still vo id:03_015 | 丢的那枚镇纸。外头裹了两层，都是《冬园》的护封。
+@ dinner ADPN 29 hearth | 餐厅　玛莎的证词
+A>D talk warm lean id:03_016 | 翻到二十七页。劳驾，念给我听听。
+D>A talk low look id:03_017 | 她把手伸进口袋里，攥紧那把永远也打不开门的钥匙。
+A>D talk warm nod id:03_018 | 我妹妹写到这儿，自己先笑了。笑了好半天。
+P>A talk shock turn id:03_019 | 妈妈写的？姨妈，她那时候连笔都握不住了。
+A>N talk low look id:03_020 | 薇拉一段段地念，录在蜡盘上。安娜，谁替她誊的？
+N>A enter calm offer id:03_021 | 我接班时，上一位护士交给我十二张蜡盘。没提过谁誊的。
+D>N talk think lean id:03_022 | 十二张？那第十三张呢？
+N>D talk think point id:03_023 | 您看，这儿画了个圈。后头写着，已交还本人。
+P>A talk sad look id:03_024 | 我那年九岁。爸爸说，妈妈就留了些琴谱。
+A>P talk low lean id:03_025 | 医生在催最后那笔账。你爸爸……把她的小说卖了。
+D>A talk firm turn id:03_026 | 这话，您怎么忍心瞒她十年？
+A>D talk sad still id:03_027 | 我怎么跟她说？那张收据上，我是见证人。
+-3.3 prop:draft recall
+@ piano DWP 32.2 hearth | 钢琴旁　第二天下午
+W>P enter warm look id:03_028 | 艾琳，还记得你在琴盖里刻了什么吗？
+D>W talk calm lean id:03_029 | 科尔，《冬园》里，哪几句是你写的？
+W>D talk think nod id:03_030 | 最后一句。雪一停，我就把路还给你。
+P>W talk afraid turn id:03_031 | 一整句？
+W>P talk low deny id:03_032 | 半句。她只说到，雪一停。后面是我接的。
+W>P talk sad offer id:03_033 | 我替她誊稿。她知道我饿，把自己的面包留给我。
+D>W talk firm lean id:03_034 | 那封面上，怎么就成了你的名字？
+W>D talk low deny id:03_035 | 维克多说，她一死，钱就全归债主了。叫我署自己的名。
+W>P talk low look id:03_036 | 艾琳，头一笔稿费，给你买了第一架琴。
+P>W talk sad still id:03_037 | 我记得。我在琴盖里面，刻了你的名字。
+-3.1 hold
+D>W talk think nod id:03_038 | 昨早你几点离开书房？
+W>D talk firm look id:03_039 | 七点。维克多还坐在桌边。我走时，他还在骂我。
+W>D talk calm lean id:03_040 | 七分钟后，马丁也听见他了。您问马丁。
+D>W talk low look id:03_041 | 七点的事，只有你说。书的事，为什么肯认？
+W>D talk sad still id:03_042 | 偷了人家的书……总比杀了人好一点吧。
+-3.1 hold

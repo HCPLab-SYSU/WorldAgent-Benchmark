@@ -1,0 +1,59 @@
+{
+  "version": "3.1.1",
+  "tag": "ebony-manor-v3.1.1",
+  "platform": "Windows x64",
+  "engine": "Godot 4.5.1, Vulkan Forward+",
+  "release_url": "https://github.com/HCPLab-SYSU/WorldAgent-Benchmark/releases/tag/ebony-manor-v3.1.1",
+  "source": {
+    "version": "v3.1.1",
+    "upstream_commit": "b04169e57af53211c9c28f0e5658d39b7d0ff309",
+    "path": "demos/ebony-manor",
+    "upstream_version": "v3.1.0"
+  },
+  "archive": {
+    "name": "EbonyManor-Native-v3.1.1-Win64.zip",
+    "url": "https://github.com/HCPLab-SYSU/WorldAgent-Benchmark/releases/download/ebony-manor-v3.1.1/EbonyManor-Native-v3.1.1-Win64.zip",
+    "size": 346609972,
+    "sha256": "fc5dab47fa10e0996a193d4d23a587ff871c5a22a408680f629db3eed2fad762",
+    "checksum_url": "https://github.com/HCPLab-SYSU/WorldAgent-Benchmark/releases/download/ebony-manor-v3.1.1/EbonyManor-Native-v3.1.1-Win64.zip.sha256",
+    "root": "EbonyManor-Native",
+    "signed": false
+  },
+  "files": {
+    "EbonyManor.exe": "a53aab1bbeb24c9a6d59700dfcb76b2d48b071ca5b921ad7484928b93695b181",
+    "EbonyManor.pck": "ac41143f06e125555ef0fb9fab9a5131a76e5e6003bb7bf454a38dd5e94d3852",
+    "runtime/ManorKernel.exe": "593485a50d4106fc3ca4dd9cf721c307578b4ef427993ddbeb627577f02f2d30",
+    "SHA256SUMS.txt": "3173bb3b937c79819e0680a5c60236d702dc50c5921e60b1c30ef8a0bb2b5d98"
+  },
+  "story": {
+    "chapters": 8,
+    "frames": 59181,
+    "cut_sha256": "030864667cf9cdebe463208381e53f40c9dd2574ea4613e7148a22f7570253fe",
+    "actors": 13,
+    "lines": 327,
+    "takes_per_language": 324
+  },
+  "observation_sha256": "004701a60329e376bbfe437e24f14b0062cb3da69d81b3da1b57a66accc131b4",
+  "checks": {
+    "archive_sha256_entries": 100,
+    "pck_entries": 1234,
+    "matched_project_files": 1233,
+    "bilingual_archive": true,
+    "offline_kernel": true,
+    "headless_first_visit": {
+      "title_clicks": 24,
+      "direct_clicks": 23,
+      "clock_hint": true,
+      "resume": true,
+      "first_material": true,
+      "default_ui": "en",
+      "default_story_voice": "en",
+      "direct_ui": "zh",
+      "direct_story_voice": "zh"
+    },
+    "paid_model_calls": 0
+  },
+  "historical_manifest": "release-phase1.json",
+  "release_tag": "ebony-manor-v3.1.1",
+  "built": "2026-12-27"
+}

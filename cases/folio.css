@@ -1,0 +1,144 @@
+/* Cover plates, then two facing pages from the field book. */
+.hero .intro{width:min(53vw,850px)}
+.hero .kicker{letter-spacing:.16em;font-size:clamp(12px, .91vw, 17px)}
+.hero .intro h1{width:min(43vw,78vh,820px)}
+.hero .subtitle{font-size:clamp(23px,min(2.22vw,3.75vh),46px);line-height:1.17;max-width:16.3em;margin-top:clamp(17px,2.9vh,40px)}
+.hero .thesis{max-width:29em;line-height:1.6;color:#fcf6e9;margin-top:clamp(13px,2.1vh,28px)}
+.hero .destinations{
+  width:min(44vw,700px);min-width:min(100%,485px);gap:clamp(12px,1vw,20px);
+  margin-top:clamp(22px,3.7vh,49px)
+}
+.destinations a{
+  background:#0b2538;border-radius:1px;padding:clamp(15px,1.26vw,26px);min-height:clamp(106px,8.35vw,149px);
+  justify-content:space-between;border-color:#f1d6a382;box-shadow:0 12px 25px #031e3233;
+  transition:border-color .35s,transform .45s var(--ease),box-shadow .4s;
+}
+.destinations .port:before{background:url("./media/harbor-5.webp") center 57%/cover}
+.destinations .estate:before{background:url("./media/approach.jpg") 70% 43%/cover}
+.destinations a:after{
+  outline:0;background:linear-gradient(116deg,#061826ae,#0a20341a 81%,transparent),
+    linear-gradient(0deg,#081a2df2 0%,#0c1e346b 53%,transparent);
+}
+.destinations a:hover,.destinations a:focus-visible{box-shadow:0 12px 42px #04182a75}
+.destinations small{font:500 clamp(11px,.79vw,14px)/1.35 var(--mono);color:#ffe2a2;letter-spacing:.1em}
+.destinations strong{font-size:clamp(23px,1.95vw,37px);font-weight:500;text-shadow:0 1px 8px #0c2032}
+.destinations a>svg:last-of-type{width:1.3em;height:1.3em;right:7%;bottom:19%;transition:translate .35s}
+.destinations a:hover>svg:last-of-type{translate:4px 0}
+.destinations a .etch{position:absolute;top:14%;right:6.8%;bottom:auto;width:clamp(23px,2vw,37px);height:auto;color:#fff1c9;stroke-width:1.4;filter:drop-shadow(0 2px 4px #00192d)}
+.destinations .etch line{stroke-width:1}
+.hero .resources{margin-top:1.1rem;gap:1.35em}
+.hero .resources a{gap:.65em}
+.hero .resources a+a{position:relative;padding-left:1.5em}
+.hero .resources a+a:before{content:"";width:1px;height:1em;position:absolute;left:0;background:#e0bc8187}
+.hero .resources span{padding-block:2px;background:linear-gradient(var(--brass),var(--brass)) bottom left / 0 1px no-repeat;transition:background-size .35s}
+.hero .resources a:hover span{background-size:100% 1px}
+.panorama:after{background:var(--grain),linear-gradient(90deg,#051c2df5 0%,#071e30cc 23%,#08233e66 46%,#08233e08 67%,transparent 83%),linear-gradient(#092238bd 0%,transparent 23%,transparent 62%,#0a1c2bb5 91%,#091929e0)}
+/* A clean in-game frame, looking across the forecourt toward the clock. */
+.panorama .winter{
+  background:linear-gradient(90deg,#06192870,transparent 66%),
+    url("./media/manor-dusk.jpg") 75% 46% / cover no-repeat;
+  filter:saturate(1.16) contrast(1.05);
+}
+.hero .destinations .estate::before{
+  background:url("./media/manor-dusk.jpg") 79% 55% / 148% auto no-repeat #182f45;
+}
+@media(min-aspect-ratio: 2/1){
+  .panorama .winter{background-position:75% 34%}
+}
+@media(max-width:850px){
+  .panorama .winter{background-position:73% center}
+}
+.sea-glints{position:absolute;inset:0;width:100%;height:100%;transition:opacity .9s}
+.hero.frost .gulls{opacity:0}
+.hero.frost .winter{opacity:1}
+.hero .gulls{transition:opacity .7s}
+#abstract h2,#harbor h2,.em-passage #manor h2{text-wrap:balance;letter-spacing:-.037em}
+#harbor h2 em,.em-passage #manor h2 span:last-child{font-style:italic;color:#355978}
+#harbor h2 em:lang(zh-CN),.em-passage #manor h2 span:last-child:lang(zh-CN){font-style:normal;letter-spacing:.02em}
+#abstract .crossing{gap:.92em}
+#harbor .illustration,.em-passage .em-book small{font-size:clamp(12px,.88vw,16px)}
+#abstract p a{background:linear-gradient(#c4725121,#c4725121) 0 100%/100% 0 no-repeat;transition:background-size .25s}
+#abstract p a:hover{background-size:100% 100%}
+#harbor .timeline,#manor .em-index{font-variant-numeric:tabular-nums}
+#harbor .case-foot a,.em-passage .em-links a{min-height:32px}
+#harbor .case-foot a:hover,.em-passage .em-links a:hover{color:var(--clay)}
+.em-passage #manor{
+  --em-accent:var(--clay);
+  background:var(--grain),radial-gradient(ellipse 49% 79% at 23% 51%,#abc9d87a,transparent 99%),linear-gradient(75deg,#e2e8e4 4%,#f9f5e9 65%,#fcf7e9 100%)
+}
+.em-passage #manor:before,.em-passage #manor:after{content:"";pointer-events:none;position:absolute;z-index:-1;inset:0}
+.em-passage #manor:before{background-image:linear-gradient(#33557016 1px,transparent 1px),linear-gradient(90deg,#33557016 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(95deg,#0006 0%,#0002 44%,transparent 62%)}
+.em-passage #manor:after{background-image:radial-gradient(#0d355055 .8px,transparent 1px);background-position:-1px 0;background-size:42px 42px;mask-image:linear-gradient(95deg,#000 0%,#0007 40%,transparent 64%)}
+.em-passage #manor .em-watch{--em-etching:.26;--em-tick:.52;--em-bronze:#395772;--em-champagne:#d2e0df;--em-garnet:#a2522d}
+.em-passage #manor .em-works{opacity:.69}
+.em-passage #manor .em-facets{opacity:.54}
+.em-passage #manor .em-blade b{color:#2f536e;letter-spacing:.15em}
+.em-passage #manor .em-blade b:last-of-type{color:#924b34}
+.em-passage #manor .em-cross{width:42px;height:42px;box-shadow:0 3px 12px #071f3740;border:1px solid #fffcf4}
+.em-passage #manor .em-cross:after{display:none}
+.em-passage .em-cross svg{width:23px;height:23px}
+.em-passage #manor .em-weather:after,.em-passage #manor .em-blade:before{width:1.4px}
+.em-passage #manor #em-door,.em-passage #manor .em-action{background:#224a6c;border-radius:3px;box-shadow:0 5px 16px #2438451c}
+.em-passage #manor :is(#em-door,.em-action):hover{background:#98452f}
+.em-passage .em-entry time{font-size:1.26em;color:#233d56}
+.em-passage .em-book{border-top:1px solid #395b7561;position:relative}
+.em-passage .em-book:before{position:absolute;content:"";top:-1px;left:0;width:25%;height:2px;background:var(--blue);transition:width .55s var(--ease)}
+.em-passage [data-act="1"] .em-book:before{width:50%}
+.em-passage [data-act="2"] .em-book:before{width:75%}
+.em-passage [data-act="3"] .em-book:before{width:100%}
+.em-passage #manor .em-instruction{font-size:1em;color:var(--text)}
+.em-passage #em-progress i{height:3px}
+.em-passage #em-reset{font-size:.96em;text-decoration:underline;text-underline-offset:4px}
+.em-passage #em-reset svg{display:none}
+.em-passage #manor #em-orbit{border-color:transparent;border-bottom-color:#21466350;font-weight:550;padding-inline:.16em}
+.em-passage #manor #em-orbit:hover{color:var(--em-accent);border-color:transparent;border-bottom-color:currentColor}
+@media(min-width:851px){
+  .hero .intro{padding-block:56px 46px}
+  #harbor h2 em{display:block}
+  .em-passage #manor .em-figure figcaption{font-size:clamp(12px,.95vw,17px)}
+  .hero .destinations{max-width:min(47vw,745px)}
+}
+@media(min-width:851px) and (max-height:780px){
+  .hero .intro{padding-block:0}
+  .hero .intro h1{width:min(41vw,64vh)}
+  .hero .subtitle,.hero .thesis{margin-top:14px}
+  .hero .destinations{margin-top:20px}
+  .destinations a{min-height:87px;padding:14px 16px}
+  .hero .resources{margin-top:10px}
+}
+@media(max-width:1050px){
+ .hero .intro{width:min(61vw,590px)}
+ .destinations .etch{width:23px;top:12%}
+ .destinations small{letter-spacing:.04em}
+}
+@media(max-width:850px){
+  .hero .intro{width:100%}
+  .hero .intro h1{width:min(100%,530px)}
+  .hero .destinations{min-width:0;width:min(100%,540px);gap:10px}
+  .hero .resources{margin-top:15px}
+  .hero .thesis{font-size:clamp(15px,2.46vw,18px)}
+  .hero .panorama:after{background:var(--grain),linear-gradient(97deg,#051c2dde,#071e3096 60%,#0d2b4461 95%),linear-gradient(#092238ae,transparent 23%,transparent 52%,#0a1c2bb5 85%,#091929e0)}
+  .destinations a{min-height:97px;padding:14px}
+  .destinations strong{font-size:clamp(17px,4.75vw,26px)}
+  .em-passage #manor .em-cross{width:36px;height:36px}
+  .em-passage #manor{background:var(--grain),radial-gradient(ellipse 74% 47% at 40% 48%,#c6d9df,#faf5e7)}
+}
+@media(max-width:520px){
+  .hero .kicker{font-size:10px;letter-spacing:.09em}
+  .hero .subtitle{font-size:22px}
+  .destinations .etch{display:none}
+  .destinations small{font-size:10px;letter-spacing:.035em}
+  .destinations a{padding:12px;min-height:89px}
+  .hero .intro .thesis{max-width:25em}
+  .em-passage #manor .em-blade b{font-size:9px}
+}
+@media(max-width:360px){
+  .destinations a{padding:10px}
+  .destinations small{font-size:9px;letter-spacing:0}
+  .hero .subtitle{font-size:19px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .panorama .gulls{animation:coast-birds 26s ease-in-out alternate infinite paused}
+  .hero.above-fold .gulls{animation-play-state:running}
+  @keyframes coast-birds{to{translate:8vw -2.2vh}}
+}

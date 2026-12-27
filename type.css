@@ -1,0 +1,48 @@
+/* Keep the Chinese headings and navigational labels consistent across platforms. */
+@font-face {
+  font-family: "WorldAgent Serif SC";
+  src: url("./assets/fonts/noto-serif-sc-600.woff2") format("woff2");
+  font-weight:600;
+  font-display:swap;
+}
+@font-face {
+  font-family: "WorldAgent Sans SC";
+  src: url("./assets/fonts/noto-sans-sc-500.woff2") format("woff2");
+  font-weight:500;
+  font-display:swap;
+}
+:root {
+  --serif: Georgia, "WorldAgent Serif SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --ui: DM, "WorldAgent Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+body:lang(zh-CN) {font-family:var(--ui)}
+:lang(zh-CN):is(h2,h3,.eyebrow) {font-synthesis:none}
+.eyebrow:lang(zh-CN) {font-family:var(--mono),"WorldAgent Sans SC",sans-serif}
+#menu,header .lang {font-family:var(--ui);font-synthesis:none}
+#menu {font-weight:570;letter-spacing:.005em}
+#menu:lang(zh-CN) {font-family:var(--serif);font-weight:600;letter-spacing:.105em}
+#menu a {line-height:1.55}
+#menu a[aria-current],#menu a:hover {color:var(--clay)}
+#menu a:after {
+  width:40px;height:7px;left:calc(50% - 20px);bottom:.23em;
+  background:currentColor;
+  clip-path:polygon(0 3px,17px 3px,20px 0,23px 3px,100% 3px,100% 4px,23px 4px,20px 7px,17px 4px,0 4px);
+  transform-origin:center;
+}
+header:not(.scrolled):not(.open) #menu :is([aria-current],a:hover) {color:#ffda96}
+header .lang button:lang(zh-CN) {font-family:var(--serif);font-weight:600;letter-spacing:.06em}
+@media(min-width:981px) {
+  #menu {gap:clamp(16px,2vw,38px);font-size:clamp(14px,1.02vw,17px)}
+  #menu:lang(zh-CN) {gap:clamp(21px,2.45vw,48px);font-size:clamp(15px,1.1vw,18px)}
+  #menu a {padding:1em 0}
+  #menu a:after {bottom:.4em}
+  header .lang {font-size:clamp(14px,1vw,16px)}
+}
+@media(min-width:981px) and (max-width:1250px){
+  #menu {font-size:13px;gap:1.25vw;left:51.5%}
+  #menu:lang(zh-CN) {font-size:15px;gap:1.9vw}
+}
+@media(max-width:980px) {
+  #menu:lang(zh-CN){font-size:19px}
+  #menu a:after {left:0;bottom:.12em}
+}

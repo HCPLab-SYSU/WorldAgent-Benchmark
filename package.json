@@ -4,7 +4,9 @@
   "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "build": "esbuild model/three.js --bundle --format=iife --global-name=HarborThree --minify --outfile=assets/stage.js",
+    "build": "npm run build:harbor && npm run build:manor",
+    "build:harbor": "esbuild model/three.js --bundle --format=iife --global-name=HarborThree --minify --outfile=assets/stage.js",
+    "build:manor": "esbuild model/manor/room.js --bundle --format=esm --minify --outfile=assets/manor-view.js",
     "preview": "python3 -m http.server 3000"
   },
   "devDependencies": {

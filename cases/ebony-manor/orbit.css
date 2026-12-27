@@ -1,0 +1,26 @@
+#manor.em-orbit-available .em-estate,
+#em-orbit-canvas {touch-action:pan-y pinch-zoom;user-select:none;cursor:grab}
+#manor.em-orbit-available .em-estate:active,#em-orbit-canvas:active {cursor:grabbing}
+#manor.em-orbit-pending .em-estate{cursor:progress}
+#manor.em-orbit-live .em-estate {visibility:hidden;pointer-events:none;opacity:0}
+#em-orbit-canvas {display:block;position:absolute;z-index:2;width:112%;height:100%;top:2%;left:-6%;
+ filter:drop-shadow(-4px 10px 5px #122b4830) drop-shadow(-8px 23px 18px #14314d32)}
+#em-orbit-canvas:focus-visible{outline:1px dashed currentColor;outline-offset:-12px}
+#manor .em-figure figcaption{align-items:center}
+#manor #em-orbit,#manor #em-orbit-enter {align-items:center;justify-content:center;font:inherit;
+  color:inherit;gap:.48em;white-space:nowrap;min-height:2.6em;padding:.5em .85em;
+  background:transparent;border:1px solid;border-color:color-mix(in srgb,currentColor 42%,transparent);border-radius:2px}
+#manor #em-orbit:not([hidden]),#manor #em-orbit-enter:not([hidden]){display:inline-flex}
+#manor #em-orbit-enter{color:var(--ink);border-color:transparent}
+#manor #em-orbit:hover,#manor #em-orbit-enter:hover{border-color:currentColor;color:var(--em-accent)}
+#em-orbit-status {display:block;position:absolute;right:0;top:100%;font-size:.88em}
+#em-orbit-status:empty{display:none}
+@media(max-width:1140px){
+  #manor.em-orbit-live .em-figure figcaption {flex-wrap:wrap;justify-content:space-between}
+  #manor.em-orbit-live .em-figure figcaption>div{width:100%}
+}
+@media(max-width:400px){
+  #manor[data-scene="estate"] #em-plate{display:none}
+  #manor[data-scene="estate"] #em-location{border-left:0;padding-left:0}
+  #manor #em-orbit,#manor #em-orbit-enter {padding-inline:.6em}
+}

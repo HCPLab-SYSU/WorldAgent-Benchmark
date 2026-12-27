@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>雾港 · 界面图册</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#0c202a;color:#f5f0e4;font:14px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+    main{width:min(95vw,1512px);margin:auto;padding:20px 0}
+    header,nav,figcaption{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+    header,figcaption{justify-content:space-between}
+    h1{font:600 24px SimSun,serif;letter-spacing:.18em;margin:0}
+    small{font:12px Georgia,serif;letter-spacing:.16em;color:#efcd92}
+    nav{margin:12px 0 16px;gap:4px 19px}
+    button{color:#d7e2e4;cursor:pointer;background:none;border:0;border-bottom:2px solid transparent;font:inherit;padding:6px 0}
+    button:focus-visible{outline:2px solid #f0c879;outline-offset:3px}
+    button:hover,button[aria-pressed=true]{color:#f2cd8e;border-bottom-color:currentColor}
+    figure{margin:0}
+    img{width:100%;height:clamp(275px,100dvh - 185px,910px);background:#081922;object-fit:contain;display:block}
+    figcaption{margin-top:12px;font-size:13px;color:#bfced0}
+    a{color:#efcf9f;text-underline-offset:4px}
+    @media(max-width:740px){nav{gap:2px 13px}img{height:auto;max-height:75dvh}main{padding-top:14px}small{font-size:10px}}
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>雾港 · 界面图册</h1><small>MIST HARBOR</small></header>
+  <nav aria-label="界面截图"></nav>
+  <figure>
+    <a id="original" href="film.jpg" aria-label="打开原尺寸截图"><img alt="放映与小说" src="film.jpg"></a>
+    <figcaption><span id="label" aria-live="polite"></span><span>静态实机截图　·　← → 切换　·　<a href="film.jpg" id="full">原图</a></span></figcaption>
+  </figure>
+</main>
+<script>
+  const views=[
+    ['film','放映','本章正文和海港开场，水彩与 HDR 间接光照。'],
+    ['ledger','事件','点选一条事件，画面跳到对应时刻。'],
+    ['state','状态','查看人物所在位置、登记情况和跟随入口。'],
+    ['ink','深色纸张','从 Aa 菜单调整字号与纸色。'],
+    ['quality','画面设置','画质、光照和画风可以分别选择。'],
+    ['wide','全幅观看','按 B 收起右侧小说。'],
+    ['phone','竖屏放映','窄窗口将部分工具收进右上角的更多菜单。'],
+    ['phone-reader','竖屏阅读','正文、事件与状态共用底部切换栏。'],
+    ['landscape','横屏放映','横屏下优先保留播放、时间轴和相机。'],
+    ['walk-menu','游玩菜单','游戏中按 Esc 打开菜单，按 3 返回放映。']
+  ]
+  const get=id=>document.getElementById(id)
+  const nav=document.querySelector('nav'),image=document.querySelector('img')
+  let pos=0
+  function show(i){
+    pos=(i+views.length)%views.length
+    const [file,name,caption]=views[pos]
+    get('label').textContent=caption
+    image.src=get('original').href=get('full').href=file+'.jpg'
+    image.alt=name
+    Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===pos)))
+  }
+  views.forEach(([,name],i)=>{
+    const b=document.createElement('button')
+    b.textContent=name
+    b.onclick=()=>show(i)
+    nav.append(b)
+  })
+  document.onkeydown=e=>{
+    if(e.altKey||e.ctrlKey||e.metaKey)return
+    if(['ArrowLeft','ArrowRight'].includes(e.key)){
+      show(pos+(e.key==='ArrowLeft'?-1:1))
+      if(nav.contains(document.activeElement))nav.children[pos].focus()
+    }
+  }
+  show(0)
+</script>
+</body>
+</html>

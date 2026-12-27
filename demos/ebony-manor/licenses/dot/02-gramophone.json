@@ -1,0 +1,29 @@
+{
+  "slug": "02-gramophone",
+  "bounds_min": [
+    -0.3075,
+    0.0,
+    -0.287095
+  ],
+  "bounds_max": [
+    0.4285,
+    1.715146,
+    0.344073
+  ],
+  "triangles": 122820,
+  "materials": 15,
+  "lights": [],
+  "credits": "Dot 02 / original, no external material",
+  "limitations": [
+    "Static prop: no audio or movable assemblies.",
+    "No in-engine room assembly or Forward+ acceptance claimed."
+  ],
+  "validation": {
+    "format": "glTF 2.0 GLB",
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "texture_count": 6,
+    "roundtrip": "Blender GLB reimport + offline CPU previews"
+  }
+}
